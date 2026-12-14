@@ -40,9 +40,10 @@ p{margin:0}
 html[dir="rtl"] .back-btn svg{transform:scaleX(-1)}
 .brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:1.14rem;color:var(--text);padding:2px 4px;min-width:0}
 .brand img{border-radius:9px;flex:0 0 auto}
-.brand span{white-space:nowrap}
+.brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .spacer{flex:1}
-.globe-btn{width:auto;padding:0 10px;border:1px solid var(--border);background:var(--surface)}
+.globe-btn{width:auto;height:44px;padding:4px 8px;border:1px solid var(--border);background:var(--surface);border-radius:14px;box-shadow:0 2px 8px rgba(90,70,20,.08)}
+.globe-btn .globe-chevron{width:16px;height:16px;color:var(--muted)}
 .globe-label{font-size:.86rem;font-weight:700;white-space:nowrap}
 
 /* القائمة الجانبية */
@@ -93,12 +94,35 @@ html[dir="ltr"] .switch input:checked + i::after{transform:translateX(20px)}
   border:1px solid var(--border);border-radius:16px;margin-bottom:9px;background:var(--surface);
 }
 .country-row.selected{border-color:var(--teal);background:color-mix(in srgb,var(--teal) 8%,var(--surface))}
-.country-row:disabled{opacity:.5;cursor:default}
+.country-row:disabled{cursor:default}
+.country-row.soon-row{background:color-mix(in srgb,var(--surface2) 45%,var(--surface))}
+.country-row.soon-row .flag{filter:saturate(.88)}
 .country-row .grow{flex:1;min-width:0}
 .country-row>svg{width:24px;height:24px;flex:0 0 auto;color:var(--teal)}
 .country-row small{display:block;color:var(--muted)}
-.flag{width:46px;height:32px;object-fit:cover;border-radius:7px;border:1px solid var(--border);flex:0 0 auto;background:var(--surface2)}
-.flag-fallback{display:inline-flex;align-items:center;justify-content:center;font-weight:800;color:var(--teal-dark);font-size:.8rem}
+/* أعلام الدول: SVG محلية موحدة 4:3، إطار وظل خفيف، لا إيموجي ولا روابط خارجية */
+.flag-wrap{display:inline-flex;flex:0 0 auto;line-height:0}
+.flag{width:56px;height:42px;object-fit:fill;border-radius:9px;border:1px solid rgba(33,50,58,.22);flex:0 0 auto;background:#fff;box-shadow:0 3px 10px rgba(33,50,58,.16),inset 0 0 0 1px rgba(255,255,255,.35)}
+.flag-top{width:40px;height:30px;border-radius:7px}
+.flag-mini{width:34px;height:26px;border-radius:6px}
+.flag-row{width:64px;height:48px;border-radius:10px}
+.flag-card{width:76px;height:57px;border-radius:11px}
+.flag-sheet{width:72px;height:54px;border-radius:11px}
+.flag-drawer{width:58px;height:44px;border-radius:10px}
+.flag-page{width:104px;height:78px;border-radius:14px;box-shadow:0 6px 18px rgba(33,50,58,.20)}
+.flag-fallback{display:inline-flex;align-items:center;justify-content:center;font-weight:800;color:var(--teal-dark);font-size:.8rem;background:var(--surface2)}
+.sheet-head{display:flex;align-items:center;gap:13px;margin-bottom:13px}
+.sheet-head h2{margin:0}
+.sheet-head small{color:var(--muted)}
+.sheet-head .grow,.country-head .grow,.drawer-head .grow{flex:1;min-width:0}
+.country-search{margin-bottom:6px}
+.sheet-section{font-size:.92rem;color:var(--teal-dark);margin:16px 2px 9px}
+.country-alt{display:block;color:var(--muted);font-size:.84rem;font-weight:600;line-height:1.35;text-align:start;unicode-bidi:isolate}
+.country-row b{font-size:1.02rem}
+.check-badge{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;flex:0 0 auto}
+.check-badge svg{width:17px;height:17px}
+.country-head{display:flex;align-items:center;gap:16px}
+@media(max-width:560px){.brand{flex:1 1 auto}.globe-label{max-width:96px;overflow:hidden;text-overflow:ellipsis}.flag-page{width:88px;height:66px}.country-head{gap:12px}.flag-row{width:58px;height:44px}}
 .soon{font-size:.78rem;color:var(--gold);border:1px solid var(--gold-soft);padding:2px 9px;border-radius:99px;white-space:nowrap}
 .lang-row{display:flex;gap:9px;margin-top:6px}
 .lang-row button{flex:1;padding:11px;border:1px solid var(--border);border-radius:14px;font-weight:700}
@@ -131,7 +155,8 @@ html[dir="ltr"] .switch input:checked + i::after{transform:translateX(20px)}
   padding:14px;box-shadow:var(--shadow);min-width:0;
 }
 .country-card.selected{border-color:var(--teal);outline:2px solid color-mix(in srgb,var(--teal) 35%,transparent)}
-.country-card .flag{width:52px;height:36px;margin-bottom:9px}
+.country-card .flag-wrap{margin-bottom:10px}
+.country-card.selected .flag{outline:2px solid color-mix(in srgb,var(--teal) 55%,transparent);outline-offset:2px}
 .country-card b{font-size:1.06rem;display:block}
 .country-card .tag{color:var(--muted);font-size:.86rem;display:block;min-height:1.4em}
 .counts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
@@ -323,7 +348,7 @@ html[dir="rtl"] .gal-btn,html[dir="rtl"] .lb-btn.lb-prev,html[dir="rtl"] .lb-btn
 .book-form .gold-btn{grid-column:1/-1;background:var(--gold);border-color:var(--gold)}
 @media(max-width:420px){.book-form{grid-template-columns:1fr 1fr}.book-form label:first-child{grid-column:1/-1}}
 .map-fallback{border:1px dashed var(--gold-soft);background:color-mix(in srgb,var(--gold) 10%,var(--surface));border-radius:14px;padding:14px;margin-top:10px}
-.coords{color:var(--muted);font-size:.86rem;margin-top:10px;unicode-bidi:plaintext}
+.coords{color:var(--muted);font-size:.86rem;margin-top:10px;text-align:start;unicode-bidi:isolate}
 .near-list{display:grid;gap:8px;margin-top:8px}
 .near-list button{display:flex;justify-content:space-between;gap:10px;text-align:start;border:1px solid var(--border);border-radius:12px;padding:10px 12px;background:var(--bg);font-weight:700;color:var(--teal-dark)}
 .plan-head{display:flex;justify-content:space-between;align-items:center;gap:10px}

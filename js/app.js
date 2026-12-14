@@ -59,7 +59,9 @@ var T = {
     viewCountry: "صفحة الدولة", placesInRegion: "أماكن المنطقة",
     choosePlan: "اختر خطة", orNew: "أو أنشئ خطة جديدة",
     prevPhoto: "الصورة السابقة", nextPhoto: "الصورة التالية", close: "إغلاق",
-    searchInOther: "ابحث في", tapPhoto: "اضغط الصورة لتكبيرها"
+    searchInOther: "ابحث في", tapPhoto: "اضغط الصورة لتكبيرها",
+    searchCountry: "ابحث عن دولة بالعربية أو الإنجليزية…", availableCountries: "دول متاحة الآن",
+    comingCountries: "دول قادمة", currentCountry: "الدولة الحالية", flagOf: "علم"
   },
   en: {
     app: "Rahhal World", loading: "Loading…", countries: "Choose your country", comingSoon: "Coming soon",
@@ -103,7 +105,9 @@ var T = {
     viewCountry: "Country page", placesInRegion: "Places in this region",
     choosePlan: "Choose a plan", orNew: "or create a new plan",
     prevPhoto: "Previous photo", nextPhoto: "Next photo", close: "Close",
-    searchInOther: "Search in", tapPhoto: "Tap photo to enlarge"
+    searchInOther: "Search in", tapPhoto: "Tap photo to enlarge",
+    searchCountry: "Search countries in Arabic or English…", availableCountries: "Available now",
+    comingCountries: "Coming countries", currentCountry: "Current country", flagOf: "Flag of"
   }
 };
 
@@ -430,6 +434,11 @@ function applyChrome() {
   $("#btnBack").hidden = stack.length <= 1;
   var meta = state.country && countryMeta(state.country);
   $("#globeLabel").textContent = meta ? nameOf(meta) : "";
+  var gf = $("#globeFlag");
+  if (gf) {
+    if (meta && meta.code) { gf.src = meta.flag || ("flags/" + meta.code + ".svg"); gf.alt = t("flagOf") + " " + nameOf(meta); gf.hidden = false; }
+    else gf.hidden = true;
+  }
   $("#loadingText") && ($("#loadingText").textContent = t("loading"));
 }
 
@@ -470,11 +479,13 @@ function drawerItem(icon, label, sub, action, extra) {
 }
 function renderDrawer() {
   var notif = store.get("notifications", false);
+  var cur = state.country && countryMeta(state.country);
   $("#drawer").innerHTML =
-    '<div class="drawer-head"><img src="icons/icon.svg" alt="" width="46" height="46"><span><b>' + t("app") + "</b><small>" +
-      esc(state.country && countryMeta(state.country) ? nameOf(countryMeta(state.country)) : "") + "</small></span></div>" +
+    '<div class="drawer-head"><img src="icons/icon.svg" alt="" width="46" height="46"><span class="grow"><b>' + t("app") + "</b><small>" +
+      esc(cur ? nameOf(cur) + (cur.nameEn && state.lang === "ar" ? " · " + cur.nameEn : "") : "") + "</small></span>" +
+      (cur ? flagHTML(cur, "flag-drawer") : "") + "</div>" +
     drawerItem(ICON.user, AUTH_ON && RahhalAuth.user() ? RahhalAuth.displayName() : t("login"), AUTH_ON ? (RahhalAuth.user() ? RahhalAuth.user().email : t("loginSub")) : t("loginSub"), "login") +
-    drawerItem(ICON.globe, t("changeCountry"), "", "country") +
+    drawerItem(ICON.globe, t("changeCountry"), cur ? t("currentCountry") + ": " + nameOf(cur) : "", "country", cur ? flagHTML(cur, "flag-mini") : "") +
     '<div class="drawer-item">' + ICON.bell + '<span class="grow">' + t("notifications") + "<small>" + t("notifSub") + '</small></span>' +
       '<label class="switch"><input type="checkbox" id="notifToggle"' + (notif ? " checked" : "") + '><i></i></label></div>' +
     '<div class="drawer-sep"></div>' +
@@ -517,36 +528,73 @@ function setNotifications(on, input) {
 
 /* ---------- ورقة الدولة/اللغة ---------- */
 function flagHTML(c, cls) {
-  if (c && c.flag) return '<img class="flag ' + (cls || "") + '" src="' + esc(c.flag) + '" alt="" onerror="this.outerHTML=\'<span class=&quot;flag flag-fallback&quot;>' + esc((c.code || "").toUpperCase()) + '</span>\'">';
-  return '<span class="flag flag-fallback">' + esc(((c && c.code) || "").toUpperCase()) + "</span>";
+  var code = c && c.code ? String(c.code).toLowerCase() : "";
+  var src = (c && c.flag) || (code ? "flags/" + code + ".svg" : "");
+  var alt = c ? t("flagOf") + " " + (c.name || "") + (c.nameEn ? " / " + c.nameEn : "") : "";
+  if (src) return '<span class="flag-wrap" dir="ltr"><img class="flag ' + (cls || "") + '" src="' + esc(src) +
+    '" alt="' + esc(alt) + '" loading="lazy" onerror="this.outerHTML=\'<span class=&quot;flag flag-fallback ' +
+    esc(cls || "") + '&quot;>' + esc(code.toUpperCase()) + '</span>\'"></span>';
+  return '<span class="flag flag-fallback ' + (cls || "") + '">' + esc(code.toUpperCase()) + "</span>";
 }
-function openSheet() {
-  var countries = (state.index && state.index.countries) || [];
+function countryNamesHTML(c) {
+  var primary = nameOf(c);
+  var secondary = state.lang === "ar" ? c.nameEn : c.name;
+  return "<b>" + esc(primary) + "</b>" +
+    (secondary && secondary !== primary ? '<span class="country-alt">' + esc(secondary) + "</span>" : "");
+}
+function openSheet(filter) {
+  var countries = ((state.index && state.index.countries) || []).slice().sort(function (a, b) {
+    return (b.code === state.country) - (a.code === state.country);
+  });
   var soon = (state.index && state.index.comingSoon) || [];
-  $("#sheet").innerHTML = '<div class="grab"></div><h2>' + t("countries") + "</h2>" +
+  if (typeof filter !== "string") filter = "";
+  var q = normSearch(filter);
+  function match(c) {
+    if (!q) return true;
+    return normSearch([c.name, c.nameEn, c.code, c.region, c.regionEn, c.capital, c.capitalEn].filter(Boolean).join(" ")).indexOf(q) !== -1;
+  }
+  countries = countries.filter(match); soon = soon.filter(match);
+  var cur = state.country && countryMeta(state.country);
+  $("#sheet").innerHTML = '<div class="grab"></div>' +
+    '<div class="sheet-head">' + (cur ? flagHTML(cur, "flag-sheet") : "") +
+    '<span class="grow"><h2>' + t("countries") + "</h2>" +
+    (cur ? "<small>" + t("currentCountry") + ": <b>" + esc(nameOf(cur)) + "</b></small>" : "") + "</span></div>" +
+    '<label class="search-box country-search">' + ICON.search +
+    '<input id="countrySearch" type="search" placeholder="' + esc(t("searchCountry")) + '" value="' + esc(filter || "") + '"></label>' +
+    (countries.length ? '<h3 class="sheet-section">' + t("availableCountries") + " · " + countries.length + "</h3>" : "") +
     countries.map(function (c) {
       var counts = c.counts || {};
       return '<button class="country-row' + (state.country === c.code ? " selected" : "") + '" data-country="' + esc(c.code) + '"' + (c.available === false ? " disabled" : "") + ">" +
-        flagHTML(c) + '<span class="grow"><b>' + esc(nameOf(c)) + "</b><small>" +
+        flagHTML(c, "flag-row") + '<span class="grow">' + countryNamesHTML(c) + "<small>" +
         esc(taglineOf(c) || (c.capital ? t("capital") + ": " + capitalOf(c) : "")) +
         (counts.landmarks != null ? " · " + counts.landmarks + " " + t("landmarks") : "") + "</small></span>" +
-        (state.country === c.code ? ICON.check : "") + "</button>";
+        (state.country === c.code ? '<span class="check-badge" aria-label="' + esc(t("currentCountry")) + '">' + ICON.check + "</span>" : "") + "</button>";
     }).join("") +
+    (soon.length ? '<h3 class="sheet-section">' + t("comingCountries") + " · " + soon.length + "</h3>" : "") +
     soon.map(function (c) {
-      return '<button class="country-row" disabled>' + flagHTML(c) +
-        '<span class="grow"><b>' + esc(nameOf(c)) + "</b>" + (c.region ? "<small>" + esc(state.lang !== "ar" && c.regionEn ? c.regionEn : c.region) + "</small>" : "") +
+      return '<button class="country-row soon-row" disabled>' + flagHTML(c, "flag-row") +
+        '<span class="grow">' + countryNamesHTML(c) +
+        (c.region ? "<small>" + esc(state.lang !== "ar" && c.regionEn ? c.regionEn : c.region) + "</small>" : "") +
         '</span><span class="soon">' + t("comingSoon") + "</span></button>";
     }).join("") +
+    (!countries.length && !soon.length ? '<div class="empty">' + t("noResults") + "</div>" : "") +
     '<h2 style="margin-top:18px">' + t("language") + '</h2><div class="lang-row lang-grid">' +
     LANGS.map(function (l) {
       return '<button data-lang="' + l.code + '" class="' + (state.lang === l.code ? "selected" : "") + '">' + esc(l.label) + "</button>";
     }).join("") + "</div>";
   $("#sheetWrap").hidden = false;
+  var input = $("#countrySearch", $("#sheet"));
+  if (input) input.addEventListener("input", function () {
+    var v = input.value, pos = input.selectionStart;
+    openSheet(v);
+    var again = $("#countrySearch", $("#sheet"));
+    if (again) { again.focus(); try { again.setSelectionRange(pos, pos); } catch (e) {} }
+  });
   $("#sheet").querySelectorAll("[data-country]").forEach(function (b) {
     b.addEventListener("click", function () { selectCountry(b.dataset.country); closeSheet(); });
   });
   $("#sheet").querySelectorAll("[data-lang]").forEach(function (b) {
-    b.addEventListener("click", function () { setLang(b.dataset.lang); openSheet(); });
+    b.addEventListener("click", function () { setLang(b.dataset.lang); openSheet(filter); });
   });
 }
 function closeSheet() { $("#sheetWrap").hidden = true; }
@@ -733,7 +781,7 @@ function renderHome(app) {
       countries.map(function (c) {
         var n = c.counts || {};
         return '<button class="country-card' + (state.country === c.code ? " selected" : "") + '" data-country-card="' + esc(c.code) + '">' +
-          flagHTML(c) + "<b>" + esc(nameOf(c)) + "</b>" +
+          flagHTML(c, "flag-card") + countryNamesHTML(c) +
           '<span class="tag">' + esc(taglineOf(c)) + "</span>" +
           '<span class="counts">' +
           (n.landmarks != null ? "<span>" + n.landmarks + " " + t("landmarks") + "</span>" : "") +
@@ -741,7 +789,7 @@ function renderHome(app) {
           (n.regions != null ? "<span>" + n.regions + " " + t("regions") + "</span>" : "") +
           "</span></button>";
       }).join("") + "</div>" +
-      '<p style="margin-top:10px"><button class="action-btn" data-view-country>' + ICON.globe + t("viewCountry") + ": " + esc(nameOf(pack)) + "</button></p></section>" +
+      '<p style="margin-top:10px"><button class="action-btn" data-view-country>' + flagHTML(countryMeta(state.country) || pack, "flag-mini") + t("viewCountry") + ": " + esc(nameOf(pack)) + "</button></p></section>" +
       '<section class="tools"><div class="tabs" role="tablist">' +
       '<button data-tab="landmarks" class="' + (state.tab === "landmarks" ? "selected" : "") + '">' + t("landmarks") + "</button>" +
       '<button data-tab="hotels" class="' + (state.tab === "hotels" ? "selected" : "") + '">' + t("hotels") + "</button></div>" +
@@ -910,8 +958,11 @@ function renderCountry(app, code) {
     var gallery = countryGallery(pack);
     var counts = meta.counts || {};
     app.innerHTML =
-      '<div class="page-head"><h1>' + esc(nameOf(pack)) + "</h1>" +
-      (pack.capital ? '<p class="muted">' + t("capital") + ": " + esc(capitalOf(pack)) + "</p>" : "") +
+      '<div class="page-head country-head">' + flagHTML(meta.code ? meta : pack, "flag-page") +
+      '<span class="grow"><h1>' + esc(nameOf(pack)) + "</h1>" +
+      (pack.nameEn && state.lang === "ar" ? '<p class="country-alt">' + esc(pack.nameEn) + "</p>" : "") +
+      (pack.capital ? '<p class="muted">' + t("capital") + ": " + esc(capitalOf(pack)) + "</p>" : "") + "</span></div>" +
+      '<div class="page-head" style="margin-top:0">' +
       '<div class="chips">' +
       "<span>" + (counts.landmarks != null ? counts.landmarks : (pack.landmarks || []).length) + " " + t("landmarks") + "</span>" +
       "<span>" + (counts.hotels != null ? counts.hotels : (pack.hotels || []).length) + " " + t("hotels") + "</span>" +
@@ -1726,7 +1777,7 @@ function init() {
   applyChrome();
   $("#btnMenu").addEventListener("click", openDrawer);
   $("#btnBack").addEventListener("click", goBack);
-  $("#btnGlobe").addEventListener("click", openSheet);
+  $("#btnGlobe").addEventListener("click", function () { openSheet(); });
   $("#brand").addEventListener("click", function () { stack = [{ view: "home" }]; render(); });
   $("#scrim").addEventListener("click", closeDrawer);
   document.querySelector("[data-close-sheet]").addEventListener("click", closeSheet);

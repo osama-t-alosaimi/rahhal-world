@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 60" role="img" aria-label="علم اليمن (رمز مبسط)">
-  <!-- علم رمزي مبسط: أحمر / أبيض / أسود -->
-  <rect width="90" height="20" fill="#ce1126"/>
-  <rect y="20" width="90" height="20" fill="#ffffff"/>
-  <rect y="40" width="90" height="20" fill="#000000"/>
+<svg xmlns="http://www.w3.org/2000/svg" id="flag-icons-ye" viewBox="0 0 640 480" role="img" aria-label="علم اليمن / Flag of Yemen"><title>علم اليمن — Yemen</title>
+  <g fill-rule="evenodd" stroke-width="1pt">
+    <path fill="#fff" d="M0 0h640v472.8H0z"/>
+    <path fill="#f10600" d="M0 0h640v157.4H0z"/>
+    <path fill="#000001" d="M0 322.6h640V480H0z"/>
+  </g>
 </svg>

@@ -1,6 +1,6 @@
 {
   "app": "rahhal-world",
-  "version": 7,
+  "version": 8,
   "files": [
     {
       "path": "admin.html",
@@ -14,8 +14,8 @@
     },
     {
       "path": "css/style.css",
-      "sha256": "4e338ae3defa28d9eba3e667109b473a5145eb464ff38e04bb4ee351804aca5d",
-      "bytes": 21877
+      "sha256": "ab067f98bc635bc45d8d6ddb37bfe2fcbb18c43199d16fea4d9464faf77a7f10",
+      "bytes": 23970
     },
     {
       "path": "data/countries/sa.json",
@@ -29,18 +29,183 @@
     },
     {
       "path": "data/index.json",
-      "sha256": "597d2be26c15175df605117438f4c17dc3a687b5dfa5bff13417133574cacaf3",
-      "bytes": 12810
+      "sha256": "b3f9602d6d90c000ebc9b062dfab2f390d39863dd43cd6f1cd48835eb303cbb0",
+      "bytes": 13674
+    },
+    {
+      "path": "flags/LICENSE-flag-icons.txt",
+      "sha256": "5d980a830b5cd9c37b800d11b5abbc5efff1d03e5355439663efca675a96423e",
+      "bytes": 1199
+    },
+    {
+      "path": "flags/ae.svg",
+      "sha256": "23721a2602a19a9ef8e7eab9d8584a83adbab9e855f7b1cd9d232257b6b8b030",
+      "bytes": 374
+    },
+    {
+      "path": "flags/bh.svg",
+      "sha256": "bf84135685f4073617bab88fe5c88184d622f9439fde7f4a7fcd991dbbc59055",
+      "bytes": 364
+    },
+    {
+      "path": "flags/cn.svg",
+      "sha256": "199421a6e7e79006a1d02deea56ebbea4814630af71eec63a223feca47831652",
+      "bytes": 913
+    },
+    {
+      "path": "flags/dj.svg",
+      "sha256": "b7a427588509bae56d7f3579066de23d68c590fb2f8c772527892aca5efa2fb6",
+      "bytes": 695
+    },
+    {
+      "path": "flags/dz.svg",
+      "sha256": "181ecc6affa6f9af1e51fb4eb9083f1d77614a81c3a6b96dd39a2fc36ccefd17",
+      "bytes": 406
+    },
+    {
+      "path": "flags/eg.svg",
+      "sha256": "ac5624a61ba35dc93fc71883da6e192dea0e6b02b2d16b6807b661a57a61cf06",
+      "bytes": 9946
+    },
+    {
+      "path": "flags/es.svg",
+      "sha256": "4503ae39dfbeb0d7ffad54804f62e5d905cd7faedbfdecb35126fd225fadbe93",
+      "bytes": 91119
+    },
+    {
+      "path": "flags/fr.svg",
+      "sha256": "0cba700a866dbcd832bcf764d1f7cf161a6827a1912916d89558ad5edd648893",
+      "bytes": 333
+    },
+    {
+      "path": "flags/gb.svg",
+      "sha256": "d9b6a148babc14bd9e3c69b3cd82f35b1c1e9a81eb55c25df83ee1e4e7f74ca6",
+      "bytes": 634
+    },
+    {
+      "path": "flags/id.svg",
+      "sha256": "f9651520db25ec91060ea6ef3eb535231dd6c6521657027996965a577bfe3458",
+      "bytes": 302
+    },
+    {
+      "path": "flags/in.svg",
+      "sha256": "8c11b7b20849337b7141731d2c03982b218f06a4778ae84db2b73c19bc9349d1",
+      "bytes": 1190
+    },
+    {
+      "path": "flags/iq.svg",
+      "sha256": "b3b81e8c91782560075eeeb5c10235340c84c0dfd487ed0f35d3b70481ad543e",
+      "bytes": 1568
+    },
+    {
+      "path": "flags/it.svg",
+      "sha256": "096f79069a5dd4c4574b207672c2c97b2aacadea73118b98f920afcd0e0cf17e",
+      "bytes": 397
+    },
+    {
+      "path": "flags/jo.svg",
+      "sha256": "59fa014661092a9f971c7c62ce0b23619e80c16cb161bca544d316496078877f",
+      "bytes": 833
+    },
+    {
+      "path": "flags/jp.svg",
+      "sha256": "fb2e86f700c1f932ef7fa24b1c16f6d3c23b992ceabcdd1693d5d3b308bee4ca",
+      "bytes": 578
+    },
+    {
+      "path": "flags/km.svg",
+      "sha256": "c76adbc74b5c5009b377e10266303ac62357eab721383e3c9a949ff2152d2012",
+      "bytes": 1171
+    },
+    {
+      "path": "flags/kw.svg",
+      "sha256": "07e024af65cb5cc4ce6dacd4396b7e67c962f4b3a49a25f292c6cd4eebb87549",
+      "bytes": 623
+    },
+    {
+      "path": "flags/lb.svg",
+      "sha256": "b1e10ec5b24e3789cd912d22d0d8c2066ba952924413fb76323fdf8a4fb7da21",
+      "bytes": 2907
+    },
+    {
+      "path": "flags/ly.svg",
+      "sha256": "a8cf25868149d6be7ae53275a67ce5b09e57b118bc7ffc5bedc02ee0210cad68",
+      "bytes": 649
+    },
+    {
+      "path": "flags/ma.svg",
+      "sha256": "115f9a240efe23645cec5e92f1d48c6464efafe952632b8f0c3736d1515df6bb",
+      "bytes": 355
+    },
+    {
+      "path": "flags/mr.svg",
+      "sha256": "f9d71681f831ef3dc55e2dd0662fc8202ed1a5c3609e9feefcd0e3ab1b39f13f",
+      "bytes": 571
+    },
+    {
+      "path": "flags/my.svg",
+      "sha256": "42a9209ca0c10ad19aa37a6ae900be7ec3badc4f0ace235b4e14e841ddc07314",
+      "bytes": 1500
+    },
+    {
+      "path": "flags/om.svg",
+      "sha256": "2e50c4c4cf7648b78564d3bd792cd82ef48341c2c39a1dab265c5baa9644e133",
+      "bytes": 22721
+    },
+    {
+      "path": "flags/ps.svg",
+      "sha256": "796e16c4a6ff7058eff7ae4b3ec462fb72a748f75a421ee452cfa22696c03681",
+      "bytes": 680
+    },
+    {
+      "path": "flags/qa.svg",
+      "sha256": "c5b1c529fc3444adb9d554b6273da2315c7daa477c34c75f8132c9282fb5695f",
+      "bytes": 446
     },
     {
       "path": "flags/sa.svg",
-      "sha256": "09321de13050fd8fe1b1fe39d2c4bfd7b2aa758287c2f8884e50577438e4870e",
-      "bytes": 839
+      "sha256": "8c42853783f1005c6bb452b2682128019973d76353e307413cb7720eb0e850da",
+      "bytes": 10363
+    },
+    {
+      "path": "flags/sd.svg",
+      "sha256": "80f3e0d39355334259528f9fa94623cc4a950d83fb4aba8cf5d47cda323e7caf",
+      "bytes": 613
+    },
+    {
+      "path": "flags/so.svg",
+      "sha256": "d0010394bab04c383a8595e3750b6b721eacf6251b85225f6fa753040d1074a1",
+      "bytes": 595
+    },
+    {
+      "path": "flags/sy.svg",
+      "sha256": "6bc0953079781a6d66f09a0545f41f6fbdee6b460cb1df089e850e49a478848e",
+      "bytes": 974
+    },
+    {
+      "path": "flags/th.svg",
+      "sha256": "62028cf7416de405ebafe42586a94d90b6a947d4f875c661623ff4a6d763fc58",
+      "bytes": 398
+    },
+    {
+      "path": "flags/tn.svg",
+      "sha256": "0ca62b317cbed125ae27382d668e6e894a8572b7aea932f4c94a780189ec7dba",
+      "bytes": 443
+    },
+    {
+      "path": "flags/tr.svg",
+      "sha256": "b4eafd1c6f2d861bb034c0b3d365bc2df4cb83d69efd811003a86bd19ad3d68b",
+      "bytes": 655
+    },
+    {
+      "path": "flags/us.svg",
+      "sha256": "48289a11f96637a1947a01dada1ccd4af351eaacbfc8bdf5e29d68b96ff81a64",
+      "bytes": 768
     },
     {
       "path": "flags/ye.svg",
-      "sha256": "69ff6f00d7ec2cba2e3a364dc9f72a4f80afc15948555179eb60e7f26282d1db",
-      "bytes": 354
+      "sha256": "c869bdcb7d8de6bc62864ac850c6f36018dbeb6cf9312054b868fb2b9bdd335c",
+      "bytes": 387
     },
     {
       "path": "icons/apple-touch-icon.png",
@@ -69,8 +234,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "f7d0203f62ae489456c85fcaa73510c50ebf935f3249ef1d4456976591ffd6fa",
-      "bytes": 3019
+      "sha256": "5d142513f8d0c4cf242c87e3c9a41111d60a3851c945380395769c4f82e56889",
+      "bytes": 2981
     },
     {
       "path": "js/admin.js",
@@ -79,8 +244,8 @@
     },
     {
       "path": "js/app.js",
-      "sha256": "9d2b4ff1c003d10ae75c15838659cb6169547426b8e98bae7f72d2862ec9b436",
-      "bytes": 116773
+      "sha256": "7a8483aeb3e76d2af2fc638aa87e2307ead4ef3f060d33561fe7f5d09f9630ec",
+      "bytes": 120276
     },
     {
       "path": "js/auth.js",
@@ -89,7 +254,7 @@
     },
     {
       "path": "js/config.js",
-      "sha256": "ae4197b5988e7b3fd671a401ddc4e6898507ee7f6db68908fb2ab1c959db9231",
+      "sha256": "f8f68c424c9174210ff3fe03461654f21b29c05d8d947634b57d29a0136c3adc",
       "bytes": 732
     },
     {
@@ -114,7 +279,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "77fdae9a546f80cfefb21515f8ad3313ee029f174c00e26103099c71f2a55e13",
+      "sha256": "beb9c3f7ddad3728ce71292db8e6cb799a4cb27508b6fa600bc3daa9543ab3dc",
       "bytes": 2068
     }
   ]
