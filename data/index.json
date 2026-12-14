@@ -201,260 +201,1934 @@
  ],
  "comingSoon": [
   {
-   "code": "ae",
-   "name": "الإمارات",
-   "nameEn": "UAE",
-   "region": "الخليج العربي",
-   "regionEn": "Arabian Gulf",
-   "flag": "flags/ae.svg"
+   "code": "az",
+   "name": "أذربيجان",
+   "nameEn": "Azerbaijan",
+   "flag": "flags/az.svg",
+   "region": "غرب آسيا",
+   "regionEn": "Western Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
   },
   {
-   "code": "kw",
-   "name": "الكويت",
-   "nameEn": "Kuwait",
-   "region": "الخليج العربي",
-   "regionEn": "Arabian Gulf",
-   "flag": "flags/kw.svg"
+   "code": "am",
+   "name": "أرمينيا",
+   "nameEn": "Armenia",
+   "flag": "flags/am.svg",
+   "region": "غرب آسيا",
+   "regionEn": "Western Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
   },
   {
-   "code": "qa",
-   "name": "قطر",
-   "nameEn": "Qatar",
-   "region": "الخليج العربي",
-   "regionEn": "Arabian Gulf",
-   "flag": "flags/qa.svg"
+   "code": "af",
+   "name": "أفغانستان",
+   "nameEn": "Afghanistan",
+   "flag": "flags/af.svg",
+   "region": "جنوب آسيا",
+   "regionEn": "Southern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
   },
   {
-   "code": "bh",
-   "name": "البحرين",
-   "nameEn": "Bahrain",
-   "region": "الخليج العربي",
-   "regionEn": "Arabian Gulf",
-   "flag": "flags/bh.svg"
+   "code": "uz",
+   "name": "أوزباكستان",
+   "nameEn": "Uzbekistan",
+   "flag": "flags/uz.svg",
+   "region": "آسيا الوسطى",
+   "regionEn": "Central Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
   },
   {
-   "code": "om",
-   "name": "عُمان",
-   "nameEn": "Oman",
-   "region": "الخليج العربي",
-   "regionEn": "Arabian Gulf",
-   "flag": "flags/om.svg"
-  },
-  {
-   "code": "iq",
-   "name": "العراق",
-   "nameEn": "Iraq",
-   "region": "المشرق العربي",
-   "regionEn": "Levant",
-   "flag": "flags/iq.svg"
-  },
-  {
-   "code": "jo",
-   "name": "الأردن",
-   "nameEn": "Jordan",
-   "region": "المشرق العربي",
-   "regionEn": "Levant",
-   "flag": "flags/jo.svg"
-  },
-  {
-   "code": "lb",
-   "name": "لبنان",
-   "nameEn": "Lebanon",
-   "region": "المشرق العربي",
-   "regionEn": "Levant",
-   "flag": "flags/lb.svg"
-  },
-  {
-   "code": "sy",
-   "name": "سوريا",
-   "nameEn": "Syria",
-   "region": "المشرق العربي",
-   "regionEn": "Levant",
-   "flag": "flags/sy.svg"
-  },
-  {
-   "code": "ps",
-   "name": "فلسطين",
-   "nameEn": "Palestine",
-   "region": "المشرق العربي",
-   "regionEn": "Levant",
-   "flag": "flags/ps.svg"
-  },
-  {
-   "code": "eg",
-   "name": "مصر",
-   "nameEn": "Egypt",
-   "region": "شمال أفريقيا",
-   "regionEn": "North Africa",
-   "flag": "flags/eg.svg"
-  },
-  {
-   "code": "ly",
-   "name": "ليبيا",
-   "nameEn": "Libya",
-   "region": "شمال أفريقيا",
-   "regionEn": "North Africa",
-   "flag": "flags/ly.svg"
-  },
-  {
-   "code": "tn",
-   "name": "تونس",
-   "nameEn": "Tunisia",
-   "region": "شمال أفريقيا",
-   "regionEn": "North Africa",
-   "flag": "flags/tn.svg"
-  },
-  {
-   "code": "dz",
-   "name": "الجزائر",
-   "nameEn": "Algeria",
-   "region": "شمال أفريقيا",
-   "regionEn": "North Africa",
-   "flag": "flags/dz.svg"
-  },
-  {
-   "code": "ma",
-   "name": "المغرب",
-   "nameEn": "Morocco",
-   "region": "شمال أفريقيا",
-   "regionEn": "North Africa",
-   "flag": "flags/ma.svg"
-  },
-  {
-   "code": "mr",
-   "name": "موريتانيا",
-   "nameEn": "Mauritania",
-   "region": "شمال أفريقيا",
-   "regionEn": "North Africa",
-   "flag": "flags/mr.svg"
-  },
-  {
-   "code": "sd",
-   "name": "السودان",
-   "nameEn": "Sudan",
-   "region": "شرق أفريقيا",
-   "regionEn": "East Africa",
-   "flag": "flags/sd.svg"
-  },
-  {
-   "code": "so",
-   "name": "الصومال",
-   "nameEn": "Somalia",
-   "region": "شرق أفريقيا",
-   "regionEn": "East Africa",
-   "flag": "flags/so.svg"
-  },
-  {
-   "code": "dj",
-   "name": "جيبوتي",
-   "nameEn": "Djibouti",
-   "region": "شرق أفريقيا",
-   "regionEn": "East Africa",
-   "flag": "flags/dj.svg"
-  },
-  {
-   "code": "km",
-   "name": "جزر القمر",
-   "nameEn": "Comoros",
-   "region": "شرق أفريقيا",
-   "regionEn": "East Africa",
-   "flag": "flags/km.svg"
-  },
-  {
-   "code": "tr",
-   "name": "تركيا",
-   "nameEn": "Türkiye",
-   "region": "آسيا",
-   "regionEn": "Asia",
-   "flag": "flags/tr.svg"
+   "code": "il",
+   "name": "إسرائيل",
+   "nameEn": "Israel",
+   "flag": "flags/il.svg",
+   "region": "غرب آسيا",
+   "regionEn": "Western Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
   },
   {
    "code": "id",
    "name": "إندونيسيا",
    "nameEn": "Indonesia",
+   "flag": "flags/id.svg",
    "region": "آسيا",
    "regionEn": "Asia",
-   "flag": "flags/id.svg"
+   "continent": "آسيا",
+   "continentEn": "Asia"
   },
   {
-   "code": "my",
-   "name": "ماليزيا",
-   "nameEn": "Malaysia",
-   "region": "آسيا",
-   "regionEn": "Asia",
-   "flag": "flags/my.svg"
+   "code": "ir",
+   "name": "إيران",
+   "nameEn": "Iran",
+   "flag": "flags/ir.svg",
+   "region": "جنوب آسيا",
+   "regionEn": "Southern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
   },
   {
-   "code": "th",
-   "name": "تايلاند",
-   "nameEn": "Thailand",
-   "region": "آسيا",
-   "regionEn": "Asia",
-   "flag": "flags/th.svg"
+   "code": "jo",
+   "name": "الأردن",
+   "nameEn": "Jordan",
+   "flag": "flags/jo.svg",
+   "region": "المشرق العربي",
+   "regionEn": "Levant",
+   "continent": "آسيا",
+   "continentEn": "Asia"
   },
   {
-   "code": "jp",
-   "name": "اليابان",
-   "nameEn": "Japan",
-   "region": "آسيا",
-   "regionEn": "Asia",
-   "flag": "flags/jp.svg"
+   "code": "ae",
+   "name": "الإمارات",
+   "nameEn": "UAE",
+   "flag": "flags/ae.svg",
+   "region": "الخليج العربي",
+   "regionEn": "Arabian Gulf",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "bh",
+   "name": "البحرين",
+   "nameEn": "Bahrain",
+   "flag": "flags/bh.svg",
+   "region": "الخليج العربي",
+   "regionEn": "Arabian Gulf",
+   "continent": "آسيا",
+   "continentEn": "Asia"
   },
   {
    "code": "cn",
    "name": "الصين",
    "nameEn": "China",
+   "flag": "flags/cn.svg",
    "region": "آسيا",
    "regionEn": "Asia",
-   "flag": "flags/cn.svg"
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "iq",
+   "name": "العراق",
+   "nameEn": "Iraq",
+   "flag": "flags/iq.svg",
+   "region": "المشرق العربي",
+   "regionEn": "Levant",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "ph",
+   "name": "الفلبين",
+   "nameEn": "Philippines",
+   "flag": "flags/ph.svg",
+   "region": "جنوب شرق آسيا",
+   "regionEn": "South-Eastern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "kw",
+   "name": "الكويت",
+   "nameEn": "Kuwait",
+   "flag": "flags/kw.svg",
+   "region": "الخليج العربي",
+   "regionEn": "Arabian Gulf",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "mv",
+   "name": "المالديف",
+   "nameEn": "Maldives",
+   "flag": "flags/mv.svg",
+   "region": "جنوب آسيا",
+   "regionEn": "Southern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
   },
   {
    "code": "in",
    "name": "الهند",
    "nameEn": "India",
+   "flag": "flags/in.svg",
    "region": "آسيا",
    "regionEn": "Asia",
-   "flag": "flags/in.svg"
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "jp",
+   "name": "اليابان",
+   "nameEn": "Japan",
+   "flag": "flags/jp.svg",
+   "region": "آسيا",
+   "regionEn": "Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "pk",
+   "name": "باكستان",
+   "nameEn": "Pakistan",
+   "flag": "flags/pk.svg",
+   "region": "جنوب آسيا",
+   "regionEn": "Southern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "bn",
+   "name": "بروناي",
+   "nameEn": "Brunei",
+   "flag": "flags/bn.svg",
+   "region": "جنوب شرق آسيا",
+   "regionEn": "South-Eastern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "bd",
+   "name": "بنغلاديش",
+   "nameEn": "Bangladesh",
+   "flag": "flags/bd.svg",
+   "region": "جنوب آسيا",
+   "regionEn": "Southern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "bt",
+   "name": "بوتان",
+   "nameEn": "Bhutan",
+   "flag": "flags/bt.svg",
+   "region": "جنوب آسيا",
+   "regionEn": "Southern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "th",
+   "name": "تايلاند",
+   "nameEn": "Thailand",
+   "flag": "flags/th.svg",
+   "region": "آسيا",
+   "regionEn": "Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "tm",
+   "name": "تركمانستان",
+   "nameEn": "Turkmenistan",
+   "flag": "flags/tm.svg",
+   "region": "آسيا الوسطى",
+   "regionEn": "Central Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "tr",
+   "name": "تركيا",
+   "nameEn": "Türkiye",
+   "flag": "flags/tr.svg",
+   "region": "آسيا",
+   "regionEn": "Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "tl",
+   "name": "تيمور الشرقية",
+   "nameEn": "Timor-Leste",
+   "flag": "flags/tl.svg",
+   "region": "جنوب شرق آسيا",
+   "regionEn": "South-Eastern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "ge",
+   "name": "جورجيا",
+   "nameEn": "Georgia",
+   "flag": "flags/ge.svg",
+   "region": "غرب آسيا",
+   "regionEn": "Western Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "lk",
+   "name": "سريلانكا",
+   "nameEn": "Sri Lanka",
+   "flag": "flags/lk.svg",
+   "region": "جنوب آسيا",
+   "regionEn": "Southern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "sg",
+   "name": "سنغافورة",
+   "nameEn": "Singapore",
+   "flag": "flags/sg.svg",
+   "region": "جنوب شرق آسيا",
+   "regionEn": "South-Eastern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "sy",
+   "name": "سوريا",
+   "nameEn": "Syria",
+   "flag": "flags/sy.svg",
+   "region": "المشرق العربي",
+   "regionEn": "Levant",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "tj",
+   "name": "طاجيكستان",
+   "nameEn": "Tajikistan",
+   "flag": "flags/tj.svg",
+   "region": "آسيا الوسطى",
+   "regionEn": "Central Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "om",
+   "name": "عُمان",
+   "nameEn": "Oman",
+   "flag": "flags/om.svg",
+   "region": "الخليج العربي",
+   "regionEn": "Arabian Gulf",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "ps",
+   "name": "فلسطين",
+   "nameEn": "Palestine",
+   "flag": "flags/ps.svg",
+   "region": "المشرق العربي",
+   "regionEn": "Levant",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "vn",
+   "name": "فيتنام",
+   "nameEn": "Vietnam",
+   "flag": "flags/vn.svg",
+   "region": "جنوب شرق آسيا",
+   "regionEn": "South-Eastern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "qa",
+   "name": "قطر",
+   "nameEn": "Qatar",
+   "flag": "flags/qa.svg",
+   "region": "الخليج العربي",
+   "regionEn": "Arabian Gulf",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "kg",
+   "name": "قيرغيزستان",
+   "nameEn": "Kyrgyzstan",
+   "flag": "flags/kg.svg",
+   "region": "آسيا الوسطى",
+   "regionEn": "Central Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "kz",
+   "name": "كازاخستان",
+   "nameEn": "Kazakhstan",
+   "flag": "flags/kz.svg",
+   "region": "آسيا الوسطى",
+   "regionEn": "Central Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "kh",
+   "name": "كمبوديا",
+   "nameEn": "Cambodia",
+   "flag": "flags/kh.svg",
+   "region": "جنوب شرق آسيا",
+   "regionEn": "South-Eastern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "kr",
+   "name": "كوريا الجنوبية",
+   "nameEn": "South Korea",
+   "flag": "flags/kr.svg",
+   "region": "شرق آسيا",
+   "regionEn": "Eastern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "kp",
+   "name": "كوريا الشمالية",
+   "nameEn": "North Korea",
+   "flag": "flags/kp.svg",
+   "region": "شرق آسيا",
+   "regionEn": "Eastern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "la",
+   "name": "لاوس",
+   "nameEn": "Laos",
+   "flag": "flags/la.svg",
+   "region": "جنوب شرق آسيا",
+   "regionEn": "South-Eastern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "lb",
+   "name": "لبنان",
+   "nameEn": "Lebanon",
+   "flag": "flags/lb.svg",
+   "region": "المشرق العربي",
+   "regionEn": "Levant",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "my",
+   "name": "ماليزيا",
+   "nameEn": "Malaysia",
+   "flag": "flags/my.svg",
+   "region": "آسيا",
+   "regionEn": "Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "mn",
+   "name": "منغوليا",
+   "nameEn": "Mongolia",
+   "flag": "flags/mn.svg",
+   "region": "شرق آسيا",
+   "regionEn": "Eastern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "mm",
+   "name": "ميانمار",
+   "nameEn": "Myanmar",
+   "flag": "flags/mm.svg",
+   "region": "جنوب شرق آسيا",
+   "regionEn": "South-Eastern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "np",
+   "name": "نيبال",
+   "nameEn": "Nepal",
+   "flag": "flags/np.svg",
+   "region": "جنوب آسيا",
+   "regionEn": "Southern Asia",
+   "continent": "آسيا",
+   "continentEn": "Asia"
+  },
+  {
+   "code": "ug",
+   "name": "أوغندا",
+   "nameEn": "Uganda",
+   "flag": "flags/ug.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "Eastern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "et",
+   "name": "إثيوبيا",
+   "nameEn": "Ethiopia",
+   "flag": "flags/et.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "Eastern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "er",
+   "name": "إريتريا",
+   "nameEn": "Eritrea",
+   "flag": "flags/er.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "Eastern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "sz",
+   "name": "إسواتيني",
+   "nameEn": "Eswatini",
+   "flag": "flags/sz.svg",
+   "region": "جنوب أفريقيا",
+   "regionEn": "Southern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "dz",
+   "name": "الجزائر",
+   "nameEn": "Algeria",
+   "flag": "flags/dz.svg",
+   "region": "شمال أفريقيا",
+   "regionEn": "North Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "sn",
+   "name": "السنغال",
+   "nameEn": "Senegal",
+   "flag": "flags/sn.svg",
+   "region": "غرب أفريقيا",
+   "regionEn": "Western Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "sd",
+   "name": "السودان",
+   "nameEn": "Sudan",
+   "flag": "flags/sd.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "East Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "so",
+   "name": "الصومال",
+   "nameEn": "Somalia",
+   "flag": "flags/so.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "East Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "ga",
+   "name": "الغابون",
+   "nameEn": "Gabon",
+   "flag": "flags/ga.svg",
+   "region": "وسط أفريقيا",
+   "regionEn": "Middle Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "cm",
+   "name": "الكاميرون",
+   "nameEn": "Cameroon",
+   "flag": "flags/cm.svg",
+   "region": "وسط أفريقيا",
+   "regionEn": "Middle Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "cd",
+   "name": "الكونغو",
+   "nameEn": "DR Congo",
+   "flag": "flags/cd.svg",
+   "region": "وسط أفريقيا",
+   "regionEn": "Middle Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "ma",
+   "name": "المغرب",
+   "nameEn": "Morocco",
+   "flag": "flags/ma.svg",
+   "region": "شمال أفريقيا",
+   "regionEn": "North Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "ne",
+   "name": "النيجر",
+   "nameEn": "Niger",
+   "flag": "flags/ne.svg",
+   "region": "غرب أفريقيا",
+   "regionEn": "Western Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "bj",
+   "name": "بنين",
+   "nameEn": "Benin",
+   "flag": "flags/bj.svg",
+   "region": "غرب أفريقيا",
+   "regionEn": "Western Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "bw",
+   "name": "بوتسوانا",
+   "nameEn": "Botswana",
+   "flag": "flags/bw.svg",
+   "region": "جنوب أفريقيا",
+   "regionEn": "Southern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "bf",
+   "name": "بوركينا فاسو",
+   "nameEn": "Burkina Faso",
+   "flag": "flags/bf.svg",
+   "region": "غرب أفريقيا",
+   "regionEn": "Western Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "bi",
+   "name": "بوروندي",
+   "nameEn": "Burundi",
+   "flag": "flags/bi.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "Eastern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "td",
+   "name": "تشاد",
+   "nameEn": "Chad",
+   "flag": "flags/td.svg",
+   "region": "وسط أفريقيا",
+   "regionEn": "Middle Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "tz",
+   "name": "تنزانيا",
+   "nameEn": "Tanzania",
+   "flag": "flags/tz.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "Eastern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "tg",
+   "name": "توغو",
+   "nameEn": "Togo",
+   "flag": "flags/tg.svg",
+   "region": "غرب أفريقيا",
+   "regionEn": "Western Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "tn",
+   "name": "تونس",
+   "nameEn": "Tunisia",
+   "flag": "flags/tn.svg",
+   "region": "شمال أفريقيا",
+   "regionEn": "North Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "km",
+   "name": "جزر القمر",
+   "nameEn": "Comoros",
+   "flag": "flags/km.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "East Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "cf",
+   "name": "جمهورية أفريقيا الوسطى",
+   "nameEn": "Central African Republic",
+   "flag": "flags/cf.svg",
+   "region": "وسط أفريقيا",
+   "regionEn": "Middle Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "ao",
+   "name": "جمهورية أنغولا",
+   "nameEn": "Angola",
+   "flag": "flags/ao.svg",
+   "region": "وسط أفريقيا",
+   "regionEn": "Middle Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "cg",
+   "name": "جمهورية الكونغو",
+   "nameEn": "Congo",
+   "flag": "flags/cg.svg",
+   "region": "وسط أفريقيا",
+   "regionEn": "Middle Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "za",
+   "name": "جنوب أفريقيا",
+   "nameEn": "South Africa",
+   "flag": "flags/za.svg",
+   "region": "جنوب أفريقيا",
+   "regionEn": "Southern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "ss",
+   "name": "جنوب السودان",
+   "nameEn": "South Sudan",
+   "flag": "flags/ss.svg",
+   "region": "وسط أفريقيا",
+   "regionEn": "Middle Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "dj",
+   "name": "جيبوتي",
+   "nameEn": "Djibouti",
+   "flag": "flags/dj.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "East Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "rw",
+   "name": "رواندا",
+   "nameEn": "Rwanda",
+   "flag": "flags/rw.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "Eastern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "zm",
+   "name": "زامبيا",
+   "nameEn": "Zambia",
+   "flag": "flags/zm.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "Eastern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "zw",
+   "name": "زيمبابوي",
+   "nameEn": "Zimbabwe",
+   "flag": "flags/zw.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "Eastern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "ci",
+   "name": "ساحل العاج",
+   "nameEn": "Ivory Coast",
+   "flag": "flags/ci.svg",
+   "region": "غرب أفريقيا",
+   "regionEn": "Western Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "st",
+   "name": "ساو تومي وبرينسيب",
+   "nameEn": "São Tomé and Príncipe",
+   "flag": "flags/st.svg",
+   "region": "وسط أفريقيا",
+   "regionEn": "Middle Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "sl",
+   "name": "سيراليون",
+   "nameEn": "Sierra Leone",
+   "flag": "flags/sl.svg",
+   "region": "غرب أفريقيا",
+   "regionEn": "Western Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "sc",
+   "name": "سيشل",
+   "nameEn": "Seychelles",
+   "flag": "flags/sc.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "Eastern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "gm",
+   "name": "غامبيا",
+   "nameEn": "Gambia",
+   "flag": "flags/gm.svg",
+   "region": "غرب أفريقيا",
+   "regionEn": "Western Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "gh",
+   "name": "غانا",
+   "nameEn": "Ghana",
+   "flag": "flags/gh.svg",
+   "region": "غرب أفريقيا",
+   "regionEn": "Western Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "gn",
+   "name": "غينيا",
+   "nameEn": "Guinea",
+   "flag": "flags/gn.svg",
+   "region": "غرب أفريقيا",
+   "regionEn": "Western Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "gq",
+   "name": "غينيا الاستوائية",
+   "nameEn": "Equatorial Guinea",
+   "flag": "flags/gq.svg",
+   "region": "وسط أفريقيا",
+   "regionEn": "Middle Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "gw",
+   "name": "غينيا بيساو",
+   "nameEn": "Guinea-Bissau",
+   "flag": "flags/gw.svg",
+   "region": "غرب أفريقيا",
+   "regionEn": "Western Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "cv",
+   "name": "كابو فيردي",
+   "nameEn": "Cape Verde",
+   "flag": "flags/cv.svg",
+   "region": "غرب أفريقيا",
+   "regionEn": "Western Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "ke",
+   "name": "كينيا",
+   "nameEn": "Kenya",
+   "flag": "flags/ke.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "Eastern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "ly",
+   "name": "ليبيا",
+   "nameEn": "Libya",
+   "flag": "flags/ly.svg",
+   "region": "شمال أفريقيا",
+   "regionEn": "North Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "lr",
+   "name": "ليبيريا",
+   "nameEn": "Liberia",
+   "flag": "flags/lr.svg",
+   "region": "غرب أفريقيا",
+   "regionEn": "Western Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "ls",
+   "name": "ليسوتو",
+   "nameEn": "Lesotho",
+   "flag": "flags/ls.svg",
+   "region": "جنوب أفريقيا",
+   "regionEn": "Southern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "mw",
+   "name": "مالاوي",
+   "nameEn": "Malawi",
+   "flag": "flags/mw.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "Eastern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "ml",
+   "name": "مالي",
+   "nameEn": "Mali",
+   "flag": "flags/ml.svg",
+   "region": "غرب أفريقيا",
+   "regionEn": "Western Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "mg",
+   "name": "مدغشقر",
+   "nameEn": "Madagascar",
+   "flag": "flags/mg.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "Eastern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "eg",
+   "name": "مصر",
+   "nameEn": "Egypt",
+   "flag": "flags/eg.svg",
+   "region": "شمال أفريقيا",
+   "regionEn": "North Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "mr",
+   "name": "موريتانيا",
+   "nameEn": "Mauritania",
+   "flag": "flags/mr.svg",
+   "region": "شمال أفريقيا",
+   "regionEn": "North Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "mu",
+   "name": "موريشيوس",
+   "nameEn": "Mauritius",
+   "flag": "flags/mu.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "Eastern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "mz",
+   "name": "موزمبيق",
+   "nameEn": "Mozambique",
+   "flag": "flags/mz.svg",
+   "region": "شرق أفريقيا",
+   "regionEn": "Eastern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "na",
+   "name": "ناميبيا",
+   "nameEn": "Namibia",
+   "flag": "flags/na.svg",
+   "region": "جنوب أفريقيا",
+   "regionEn": "Southern Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "ng",
+   "name": "نيجيريا",
+   "nameEn": "Nigeria",
+   "flag": "flags/ng.svg",
+   "region": "غرب أفريقيا",
+   "regionEn": "Western Africa",
+   "continent": "أفريقيا",
+   "continentEn": "Africa"
+  },
+  {
+   "code": "is",
+   "name": "آيسلندا",
+   "nameEn": "Iceland",
+   "flag": "flags/is.svg",
+   "region": "شمال أوروبا",
+   "regionEn": "Northern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "al",
+   "name": "ألبانيا",
+   "nameEn": "Albania",
+   "flag": "flags/al.svg",
+   "region": "جنوب شرق أوروبا",
+   "regionEn": "Southeast Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "de",
+   "name": "ألمانيا",
+   "nameEn": "Germany",
+   "flag": "flags/de.svg",
+   "region": "غرب أوروبا",
+   "regionEn": "Western Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "ad",
+   "name": "أندورا",
+   "nameEn": "Andorra",
+   "flag": "flags/ad.svg",
+   "region": "جنوب أوروبا",
+   "regionEn": "Southern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "ua",
+   "name": "أوكرانيا",
+   "nameEn": "Ukraine",
+   "flag": "flags/ua.svg",
+   "region": "شرق أوروبا",
+   "regionEn": "Eastern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "ie",
+   "name": "أيرلندا",
+   "nameEn": "Ireland",
+   "flag": "flags/ie.svg",
+   "region": "شمال أوروبا",
+   "regionEn": "Northern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
   },
   {
    "code": "es",
    "name": "إسبانيا",
    "nameEn": "Spain",
+   "flag": "flags/es.svg",
    "region": "أوروبا",
    "regionEn": "Europe",
-   "flag": "flags/es.svg"
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "ee",
+   "name": "إستونيا",
+   "nameEn": "Estonia",
+   "flag": "flags/ee.svg",
+   "region": "شمال أوروبا",
+   "regionEn": "Northern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
   },
   {
    "code": "it",
    "name": "إيطاليا",
    "nameEn": "Italy",
+   "flag": "flags/it.svg",
    "region": "أوروبا",
    "regionEn": "Europe",
-   "flag": "flags/it.svg"
+   "continent": "أوروبا",
+   "continentEn": "Europe"
   },
   {
-   "code": "fr",
-   "name": "فرنسا",
-   "nameEn": "France",
-   "region": "أوروبا",
-   "regionEn": "Europe",
-   "flag": "flags/fr.svg"
+   "code": "pt",
+   "name": "البرتغال",
+   "nameEn": "Portugal",
+   "flag": "flags/pt.svg",
+   "region": "جنوب أوروبا",
+   "regionEn": "Southern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "ba",
+   "name": "البوسنة والهرسك",
+   "nameEn": "Bosnia and Herzegovina",
+   "flag": "flags/ba.svg",
+   "region": "جنوب شرق أوروبا",
+   "regionEn": "Southeast Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "cz",
+   "name": "التشيك",
+   "nameEn": "Czechia",
+   "flag": "flags/cz.svg",
+   "region": "وسط أوروبا",
+   "regionEn": "Central Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "me",
+   "name": "الجبل الاسود",
+   "nameEn": "Montenegro",
+   "flag": "flags/me.svg",
+   "region": "جنوب شرق أوروبا",
+   "regionEn": "Southeast Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "dk",
+   "name": "الدنمارك",
+   "nameEn": "Denmark",
+   "flag": "flags/dk.svg",
+   "region": "شمال أوروبا",
+   "regionEn": "Northern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "se",
+   "name": "السويد",
+   "nameEn": "Sweden",
+   "flag": "flags/se.svg",
+   "region": "شمال أوروبا",
+   "regionEn": "Northern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "hu",
+   "name": "المجر",
+   "nameEn": "Hungary",
+   "flag": "flags/hu.svg",
+   "region": "وسط أوروبا",
+   "regionEn": "Central Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "no",
+   "name": "النرويج",
+   "nameEn": "Norway",
+   "flag": "flags/no.svg",
+   "region": "شمال أوروبا",
+   "regionEn": "Northern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "at",
+   "name": "النمسا",
+   "nameEn": "Austria",
+   "flag": "flags/at.svg",
+   "region": "وسط أوروبا",
+   "regionEn": "Central Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "gr",
+   "name": "اليونان",
+   "nameEn": "Greece",
+   "flag": "flags/gr.svg",
+   "region": "جنوب أوروبا",
+   "regionEn": "Southern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
   },
   {
    "code": "gb",
    "name": "بريطانيا",
    "nameEn": "United Kingdom",
+   "flag": "flags/gb.svg",
    "region": "أوروبا",
    "regionEn": "Europe",
-   "flag": "flags/gb.svg"
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "be",
+   "name": "بلجيكا",
+   "nameEn": "Belgium",
+   "flag": "flags/be.svg",
+   "region": "غرب أوروبا",
+   "regionEn": "Western Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "bg",
+   "name": "بلغاريا",
+   "nameEn": "Bulgaria",
+   "flag": "flags/bg.svg",
+   "region": "جنوب شرق أوروبا",
+   "regionEn": "Southeast Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "pl",
+   "name": "بولندا",
+   "nameEn": "Poland",
+   "flag": "flags/pl.svg",
+   "region": "وسط أوروبا",
+   "regionEn": "Central Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "by",
+   "name": "بيلاروسيا",
+   "nameEn": "Belarus",
+   "flag": "flags/by.svg",
+   "region": "شرق أوروبا",
+   "regionEn": "Eastern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "ru",
+   "name": "روسيا",
+   "nameEn": "Russia",
+   "flag": "flags/ru.svg",
+   "region": "شرق أوروبا",
+   "regionEn": "Eastern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "ro",
+   "name": "رومانيا",
+   "nameEn": "Romania",
+   "flag": "flags/ro.svg",
+   "region": "جنوب شرق أوروبا",
+   "regionEn": "Southeast Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "sm",
+   "name": "سان مارينو",
+   "nameEn": "San Marino",
+   "flag": "flags/sm.svg",
+   "region": "جنوب أوروبا",
+   "regionEn": "Southern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "sk",
+   "name": "سلوفاكيا",
+   "nameEn": "Slovakia",
+   "flag": "flags/sk.svg",
+   "region": "وسط أوروبا",
+   "regionEn": "Central Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "si",
+   "name": "سلوفينيا",
+   "nameEn": "Slovenia",
+   "flag": "flags/si.svg",
+   "region": "وسط أوروبا",
+   "regionEn": "Central Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "ch",
+   "name": "سويسرا",
+   "nameEn": "Switzerland",
+   "flag": "flags/ch.svg",
+   "region": "غرب أوروبا",
+   "regionEn": "Western Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "mk",
+   "name": "شمال مقدونيا",
+   "nameEn": "North Macedonia",
+   "flag": "flags/mk.svg",
+   "region": "جنوب شرق أوروبا",
+   "regionEn": "Southeast Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "rs",
+   "name": "صيربيا",
+   "nameEn": "Serbia",
+   "flag": "flags/rs.svg",
+   "region": "جنوب شرق أوروبا",
+   "regionEn": "Southeast Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "fr",
+   "name": "فرنسا",
+   "nameEn": "France",
+   "flag": "flags/fr.svg",
+   "region": "أوروبا",
+   "regionEn": "Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "fi",
+   "name": "فنلندا",
+   "nameEn": "Finland",
+   "flag": "flags/fi.svg",
+   "region": "شمال أوروبا",
+   "regionEn": "Northern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "cy",
+   "name": "قبرص",
+   "nameEn": "Cyprus",
+   "flag": "flags/cy.svg",
+   "region": "جنوب أوروبا",
+   "regionEn": "Southern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "hr",
+   "name": "كرواتيا",
+   "nameEn": "Croatia",
+   "flag": "flags/hr.svg",
+   "region": "جنوب شرق أوروبا",
+   "regionEn": "Southeast Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "lv",
+   "name": "لاتفيا",
+   "nameEn": "Latvia",
+   "flag": "flags/lv.svg",
+   "region": "شمال أوروبا",
+   "regionEn": "Northern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "lu",
+   "name": "لوكسمبورغ",
+   "nameEn": "Luxembourg",
+   "flag": "flags/lu.svg",
+   "region": "غرب أوروبا",
+   "regionEn": "Western Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "lt",
+   "name": "ليتوانيا",
+   "nameEn": "Lithuania",
+   "flag": "flags/lt.svg",
+   "region": "شمال أوروبا",
+   "regionEn": "Northern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "li",
+   "name": "ليختنشتاين",
+   "nameEn": "Liechtenstein",
+   "flag": "flags/li.svg",
+   "region": "غرب أوروبا",
+   "regionEn": "Western Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "mt",
+   "name": "مالطا",
+   "nameEn": "Malta",
+   "flag": "flags/mt.svg",
+   "region": "جنوب أوروبا",
+   "regionEn": "Southern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "va",
+   "name": "مدينة الفاتيكان",
+   "nameEn": "Vatican City",
+   "flag": "flags/va.svg",
+   "region": "جنوب أوروبا",
+   "regionEn": "Southern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "md",
+   "name": "مولدوڤا",
+   "nameEn": "Moldova",
+   "flag": "flags/md.svg",
+   "region": "شرق أوروبا",
+   "regionEn": "Eastern Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "mc",
+   "name": "موناكو",
+   "nameEn": "Monaco",
+   "flag": "flags/mc.svg",
+   "region": "غرب أوروبا",
+   "regionEn": "Western Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
+  },
+  {
+   "code": "nl",
+   "name": "هولندا",
+   "nameEn": "Netherlands",
+   "flag": "flags/nl.svg",
+   "region": "غرب أوروبا",
+   "regionEn": "Western Europe",
+   "continent": "أوروبا",
+   "continentEn": "Europe"
   },
   {
    "code": "us",
    "name": "أمريكا",
    "nameEn": "United States",
+   "flag": "flags/us.svg",
    "region": "أمريكا الشمالية",
    "regionEn": "North America",
-   "flag": "flags/us.svg"
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "ag",
+   "name": "أنتيغوا وباربودا",
+   "nameEn": "Antigua and Barbuda",
+   "flag": "flags/ag.svg",
+   "region": "الكاريبي",
+   "regionEn": "Caribbean",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "ar",
+   "name": "الأرجنتين",
+   "nameEn": "Argentina",
+   "flag": "flags/ar.svg",
+   "region": "أمريكا الجنوبية",
+   "regionEn": "South America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "uy",
+   "name": "الأوروغواي",
+   "nameEn": "Uruguay",
+   "flag": "flags/uy.svg",
+   "region": "أمريكا الجنوبية",
+   "regionEn": "South America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "ec",
+   "name": "الإكوادور",
+   "nameEn": "Ecuador",
+   "flag": "flags/ec.svg",
+   "region": "أمريكا الجنوبية",
+   "regionEn": "South America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "br",
+   "name": "البرازيل",
+   "nameEn": "Brazil",
+   "flag": "flags/br.svg",
+   "region": "أمريكا الجنوبية",
+   "regionEn": "South America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "bs",
+   "name": "البهاما",
+   "nameEn": "Bahamas",
+   "flag": "flags/bs.svg",
+   "region": "الكاريبي",
+   "regionEn": "Caribbean",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "sv",
+   "name": "السلفادور",
+   "nameEn": "El Salvador",
+   "flag": "flags/sv.svg",
+   "region": "أمريكا الوسطى",
+   "regionEn": "Central America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "mx",
+   "name": "المسكيك",
+   "nameEn": "Mexico",
+   "flag": "flags/mx.svg",
+   "region": "أمريكا الشمالية",
+   "regionEn": "North America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "py",
+   "name": "باراغواي",
+   "nameEn": "Paraguay",
+   "flag": "flags/py.svg",
+   "region": "أمريكا الجنوبية",
+   "regionEn": "South America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "bb",
+   "name": "باربادوس",
+   "nameEn": "Barbados",
+   "flag": "flags/bb.svg",
+   "region": "الكاريبي",
+   "regionEn": "Caribbean",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "bz",
+   "name": "بليز",
+   "nameEn": "Belize",
+   "flag": "flags/bz.svg",
+   "region": "أمريكا الوسطى",
+   "regionEn": "Central America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "pa",
+   "name": "بنما",
+   "nameEn": "Panama",
+   "flag": "flags/pa.svg",
+   "region": "أمريكا الوسطى",
+   "regionEn": "Central America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "bo",
+   "name": "بوليفيا",
+   "nameEn": "Bolivia",
+   "flag": "flags/bo.svg",
+   "region": "أمريكا الجنوبية",
+   "regionEn": "South America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "pe",
+   "name": "بيرو",
+   "nameEn": "Peru",
+   "flag": "flags/pe.svg",
+   "region": "أمريكا الجنوبية",
+   "regionEn": "South America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "tt",
+   "name": "ترينيداد وتوباغو",
+   "nameEn": "Trinidad and Tobago",
+   "flag": "flags/tt.svg",
+   "region": "الكاريبي",
+   "regionEn": "Caribbean",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "cl",
+   "name": "تشيلي",
+   "nameEn": "Chile",
+   "flag": "flags/cl.svg",
+   "region": "أمريكا الجنوبية",
+   "regionEn": "South America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "jm",
+   "name": "جامايكا",
+   "nameEn": "Jamaica",
+   "flag": "flags/jm.svg",
+   "region": "الكاريبي",
+   "regionEn": "Caribbean",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "do",
+   "name": "جمهورية الدومينيكان",
+   "nameEn": "Dominican Republic",
+   "flag": "flags/do.svg",
+   "region": "الكاريبي",
+   "regionEn": "Caribbean",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "dm",
+   "name": "دومينيكا",
+   "nameEn": "Dominica",
+   "flag": "flags/dm.svg",
+   "region": "الكاريبي",
+   "regionEn": "Caribbean",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "vc",
+   "name": "سانت فينسنت والغرينادين",
+   "nameEn": "Saint Vincent and the Grenadines",
+   "flag": "flags/vc.svg",
+   "region": "الكاريبي",
+   "regionEn": "Caribbean",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "kn",
+   "name": "سانت كيتس ونيفيس",
+   "nameEn": "Saint Kitts and Nevis",
+   "flag": "flags/kn.svg",
+   "region": "الكاريبي",
+   "regionEn": "Caribbean",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "lc",
+   "name": "سانت لوسيا",
+   "nameEn": "Saint Lucia",
+   "flag": "flags/lc.svg",
+   "region": "الكاريبي",
+   "regionEn": "Caribbean",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "sr",
+   "name": "سورينام",
+   "nameEn": "Suriname",
+   "flag": "flags/sr.svg",
+   "region": "أمريكا الجنوبية",
+   "regionEn": "South America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "gd",
+   "name": "غرينادا",
+   "nameEn": "Grenada",
+   "flag": "flags/gd.svg",
+   "region": "الكاريبي",
+   "regionEn": "Caribbean",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "gt",
+   "name": "غواتيمالا",
+   "nameEn": "Guatemala",
+   "flag": "flags/gt.svg",
+   "region": "أمريكا الوسطى",
+   "regionEn": "Central America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "gy",
+   "name": "غيانا",
+   "nameEn": "Guyana",
+   "flag": "flags/gy.svg",
+   "region": "أمريكا الجنوبية",
+   "regionEn": "South America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "ve",
+   "name": "فنزويلا",
+   "nameEn": "Venezuela",
+   "flag": "flags/ve.svg",
+   "region": "أمريكا الجنوبية",
+   "regionEn": "South America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "ca",
+   "name": "كندا",
+   "nameEn": "Canada",
+   "flag": "flags/ca.svg",
+   "region": "أمريكا الشمالية",
+   "regionEn": "North America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "cu",
+   "name": "كوبا",
+   "nameEn": "Cuba",
+   "flag": "flags/cu.svg",
+   "region": "الكاريبي",
+   "regionEn": "Caribbean",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "cr",
+   "name": "كوستاريكا",
+   "nameEn": "Costa Rica",
+   "flag": "flags/cr.svg",
+   "region": "أمريكا الوسطى",
+   "regionEn": "Central America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "co",
+   "name": "كولومبيا",
+   "nameEn": "Colombia",
+   "flag": "flags/co.svg",
+   "region": "أمريكا الجنوبية",
+   "regionEn": "South America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "ni",
+   "name": "نيكاراغوا",
+   "nameEn": "Nicaragua",
+   "flag": "flags/ni.svg",
+   "region": "أمريكا الوسطى",
+   "regionEn": "Central America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "ht",
+   "name": "هايتي",
+   "nameEn": "Haiti",
+   "flag": "flags/ht.svg",
+   "region": "الكاريبي",
+   "regionEn": "Caribbean",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "hn",
+   "name": "هندوراس",
+   "nameEn": "Honduras",
+   "flag": "flags/hn.svg",
+   "region": "أمريكا الوسطى",
+   "regionEn": "Central America",
+   "continent": "الأمريكتان",
+   "continentEn": "Americas"
+  },
+  {
+   "code": "au",
+   "name": "أستراليا",
+   "nameEn": "Australia",
+   "flag": "flags/au.svg",
+   "region": "أستراليا ونيوزيلندا",
+   "regionEn": "Australia and New Zealand",
+   "continent": "أوقيانوسيا",
+   "continentEn": "Oceania"
+  },
+  {
+   "code": "pg",
+   "name": "بابوا غينيا الجديدة",
+   "nameEn": "Papua New Guinea",
+   "flag": "flags/pg.svg",
+   "region": "ميلانيزيا",
+   "regionEn": "Melanesia",
+   "continent": "أوقيانوسيا",
+   "continentEn": "Oceania"
+  },
+  {
+   "code": "pw",
+   "name": "بالاو",
+   "nameEn": "Palau",
+   "flag": "flags/pw.svg",
+   "region": "ميكرونيزيا",
+   "regionEn": "Micronesia",
+   "continent": "أوقيانوسيا",
+   "continentEn": "Oceania"
+  },
+  {
+   "code": "tv",
+   "name": "توفالو",
+   "nameEn": "Tuvalu",
+   "flag": "flags/tv.svg",
+   "region": "بولينيزيا",
+   "regionEn": "Polynesia",
+   "continent": "أوقيانوسيا",
+   "continentEn": "Oceania"
+  },
+  {
+   "code": "to",
+   "name": "تونغا",
+   "nameEn": "Tonga",
+   "flag": "flags/to.svg",
+   "region": "بولينيزيا",
+   "regionEn": "Polynesia",
+   "continent": "أوقيانوسيا",
+   "continentEn": "Oceania"
+  },
+  {
+   "code": "sb",
+   "name": "جزر سليمان",
+   "nameEn": "Solomon Islands",
+   "flag": "flags/sb.svg",
+   "region": "ميلانيزيا",
+   "regionEn": "Melanesia",
+   "continent": "أوقيانوسيا",
+   "continentEn": "Oceania"
+  },
+  {
+   "code": "mh",
+   "name": "جزر مارشال",
+   "nameEn": "Marshall Islands",
+   "flag": "flags/mh.svg",
+   "region": "ميكرونيزيا",
+   "regionEn": "Micronesia",
+   "continent": "أوقيانوسيا",
+   "continentEn": "Oceania"
+  },
+  {
+   "code": "ws",
+   "name": "ساموا",
+   "nameEn": "Samoa",
+   "flag": "flags/ws.svg",
+   "region": "بولينيزيا",
+   "regionEn": "Polynesia",
+   "continent": "أوقيانوسيا",
+   "continentEn": "Oceania"
+  },
+  {
+   "code": "vu",
+   "name": "فانواتو",
+   "nameEn": "Vanuatu",
+   "flag": "flags/vu.svg",
+   "region": "ميلانيزيا",
+   "regionEn": "Melanesia",
+   "continent": "أوقيانوسيا",
+   "continentEn": "Oceania"
+  },
+  {
+   "code": "fj",
+   "name": "فيجي",
+   "nameEn": "Fiji",
+   "flag": "flags/fj.svg",
+   "region": "ميلانيزيا",
+   "regionEn": "Melanesia",
+   "continent": "أوقيانوسيا",
+   "continentEn": "Oceania"
+  },
+  {
+   "code": "ki",
+   "name": "كيريباتي",
+   "nameEn": "Kiribati",
+   "flag": "flags/ki.svg",
+   "region": "ميكرونيزيا",
+   "regionEn": "Micronesia",
+   "continent": "أوقيانوسيا",
+   "continentEn": "Oceania"
+  },
+  {
+   "code": "fm",
+   "name": "ميكرونيسيا",
+   "nameEn": "Micronesia",
+   "flag": "flags/fm.svg",
+   "region": "ميكرونيزيا",
+   "regionEn": "Micronesia",
+   "continent": "أوقيانوسيا",
+   "continentEn": "Oceania"
+  },
+  {
+   "code": "nr",
+   "name": "ناورو",
+   "nameEn": "Nauru",
+   "flag": "flags/nr.svg",
+   "region": "ميكرونيزيا",
+   "regionEn": "Micronesia",
+   "continent": "أوقيانوسيا",
+   "continentEn": "Oceania"
+  },
+  {
+   "code": "nz",
+   "name": "نيوزيلندا",
+   "nameEn": "New Zealand",
+   "flag": "flags/nz.svg",
+   "region": "أستراليا ونيوزيلندا",
+   "regionEn": "Australia and New Zealand",
+   "continent": "أوقيانوسيا",
+   "continentEn": "Oceania"
   }
  ]
 }

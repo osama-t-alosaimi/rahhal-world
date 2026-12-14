@@ -61,7 +61,7 @@ var T = {
     prevPhoto: "الصورة السابقة", nextPhoto: "الصورة التالية", close: "إغلاق",
     searchInOther: "ابحث في", tapPhoto: "اضغط الصورة لتكبيرها",
     searchCountry: "ابحث عن دولة بالعربية أو الإنجليزية…", availableCountries: "دول متاحة الآن",
-    comingCountries: "دول قادمة", currentCountry: "الدولة الحالية", flagOf: "علم"
+    comingCountries: "دول قادمة", currentCountry: "الدولة الحالية", flagOf: "علم", showMoreCountries: "عرض المزيد من الدول", allWorldCountries: "دولة حول العالم"
   },
   en: {
     app: "Rahhal World", loading: "Loading…", countries: "Choose your country", comingSoon: "Coming soon",
@@ -107,7 +107,7 @@ var T = {
     prevPhoto: "Previous photo", nextPhoto: "Next photo", close: "Close",
     searchInOther: "Search in", tapPhoto: "Tap photo to enlarge",
     searchCountry: "Search countries in Arabic or English…", availableCountries: "Available now",
-    comingCountries: "Coming countries", currentCountry: "Current country", flagOf: "Flag of"
+    comingCountries: "Coming countries", currentCountry: "Current country", flagOf: "Flag of", showMoreCountries: "Show more countries", allWorldCountries: "countries worldwide"
   }
 };
 
@@ -542,7 +542,7 @@ function countryNamesHTML(c) {
   return "<b>" + esc(primary) + "</b>" +
     (secondary && secondary !== primary ? '<span class="country-alt">' + esc(secondary) + "</span>" : "");
 }
-function openSheet(filter) {
+function openSheet(filter, limit) {
   var countries = ((state.index && state.index.countries) || []).slice().sort(function (a, b) {
     return (b.code === state.country) - (a.code === state.country);
   });
@@ -551,9 +551,11 @@ function openSheet(filter) {
   var q = normSearch(filter);
   function match(c) {
     if (!q) return true;
-    return normSearch([c.name, c.nameEn, c.code, c.region, c.regionEn, c.capital, c.capitalEn].filter(Boolean).join(" ")).indexOf(q) !== -1;
+    return normSearch([c.name, c.nameEn, c.code, c.region, c.regionEn, c.continent, c.continentEn, c.capital, c.capitalEn].filter(Boolean).join(" ")).indexOf(q) !== -1;
   }
   countries = countries.filter(match); soon = soon.filter(match);
+  var soonTotal = soon.length;
+  var shownSoon = q ? soon : soon.slice(0, limit || 48);
   var cur = state.country && countryMeta(state.country);
   $("#sheet").innerHTML = '<div class="grab"></div>' +
     '<div class="sheet-head">' + (cur ? flagHTML(cur, "flag-sheet") : "") +
@@ -570,13 +572,19 @@ function openSheet(filter) {
         (counts.landmarks != null ? " · " + counts.landmarks + " " + t("landmarks") : "") + "</small></span>" +
         (state.country === c.code ? '<span class="check-badge" aria-label="' + esc(t("currentCountry")) + '">' + ICON.check + "</span>" : "") + "</button>";
     }).join("") +
-    (soon.length ? '<h3 class="sheet-section">' + t("comingCountries") + " · " + soon.length + "</h3>" : "") +
-    soon.map(function (c) {
-      return '<button class="country-row soon-row" disabled>' + flagHTML(c, "flag-row") +
+    (soon.length ? '<h3 class="sheet-section">' + t("comingCountries") + " · " + soonTotal + " · " +
+      (countries.length + soonTotal) + " " + t("allWorldCountries") + "</h3>" : "") +
+    shownSoon.map(function (c, i) {
+      var head = (!i || shownSoon[i - 1].continentEn !== c.continentEn)
+        ? '<h4 class="continent-head">' + esc(state.lang === "ar" ? (c.continent || c.region) : (c.continentEn || c.regionEn)) + "</h4>" : "";
+      return head + '<button class="country-row soon-row" disabled>' + flagHTML(c, "flag-row") +
         '<span class="grow">' + countryNamesHTML(c) +
         (c.region ? "<small>" + esc(state.lang !== "ar" && c.regionEn ? c.regionEn : c.region) + "</small>" : "") +
         '</span><span class="soon">' + t("comingSoon") + "</span></button>";
     }).join("") +
+    (!q && shownSoon.length < soonTotal
+      ? '<p style="text-align:center;margin:6px 0 2px"><button class="action-btn" id="moreCountries">' +
+        t("showMoreCountries") + " (" + shownSoon.length + "/" + soonTotal + ")</button></p>" : "") +
     (!countries.length && !soon.length ? '<div class="empty">' + t("noResults") + "</div>" : "") +
     '<h2 style="margin-top:18px">' + t("language") + '</h2><div class="lang-row lang-grid">' +
     LANGS.map(function (l) {
@@ -593,6 +601,8 @@ function openSheet(filter) {
   $("#sheet").querySelectorAll("[data-country]").forEach(function (b) {
     b.addEventListener("click", function () { selectCountry(b.dataset.country); closeSheet(); });
   });
+  var more = $("#moreCountries", $("#sheet"));
+  if (more) more.addEventListener("click", function () { openSheet(filter, (limit || 48) + 72); });
   $("#sheet").querySelectorAll("[data-lang]").forEach(function (b) {
     b.addEventListener("click", function () { setLang(b.dataset.lang); openSheet(filter); });
   });

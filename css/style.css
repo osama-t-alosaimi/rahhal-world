@@ -117,6 +117,7 @@ html[dir="ltr"] .switch input:checked + i::after{transform:translateX(20px)}
 .sheet-head .grow,.country-head .grow,.drawer-head .grow{flex:1;min-width:0}
 .country-search{margin-bottom:6px}
 .sheet-section{font-size:.92rem;color:var(--teal-dark);margin:16px 2px 9px}
+.continent-head{font-size:.86rem;color:var(--gold);margin:14px 2px 8px}
 .country-alt{display:block;color:var(--muted);font-size:.84rem;font-weight:600;line-height:1.35;text-align:start;unicode-bidi:isolate}
 .country-row b{font-size:1.02rem}
 .check-badge{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;flex:0 0 auto}
