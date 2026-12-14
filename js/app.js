@@ -32,9 +32,9 @@ var T = {
     location: "الموقع", rooms: "الغرف والأجنحة", amenities: "المرافق", contact: "التواصل",
     officialSite: "الموقع الرسمي", bookWhats: "طلب حجز عبر واتساب", capacity: "ضيوف",
     rate: "قيّم تجربتك", comments: "التعليقات", yourName: "اسمك", yourComment: "اكتب تعليقك…",
-    publish: "نشر", localNote: "التقييمات والتعليقات محلية على جهازك حالياً، وتُفعّل للمشاركة بعد ربط Appwrite.",
+    publish: "نشر", localNote: "التقييمات والتعليقات مشتركة بين الزوار؛ سجّل دخولك للمشاركة.",
     sources: "المصادر", photoBy: "تصوير", license: "الترخيص",
-    menu: "القائمة", login: "تسجيل الدخول", loginSub: "يُفعّل بعد ربط حسابات رحّال العالم", videos: "فيديوهات", culture: "الزي الشعبي والأكلات", clothing: "الزي الشعبي", food: "الأكلات الشعبية", founded: "التأسيس/النشأة", narration: "التعليق الصوتي", play: "تشغيل", pause: "إيقاف مؤقت", visits: "زيارة", heartsShared: "قلب", report: "إبلاغ", deleteMine: "حذف تعليقي", logout: "تسجيل الخروج", deleteAccount: "حذف حسابي ومحتواي نهائياً", yourDisplayName: "اسمك الظاهر", save: "حفظ", codeSent: "أُرسل رمز من 6 أرقام إلى بريدك، صالح 15 دقيقة. تحقق من Spam إن لم يصلك.", needLogin: "سجّل دخولك أولاً للمشاركة", sharedNote: "التعليقات والتقييمات مشتركة بين الزوار", avgRating: "متوسط التقييم", profile: "عن المنطقة", social: "منشورات وفيديوهات المصورين",
+    menu: "القائمة", login: "تسجيل الدخول", loginSub: "برمز يصلك على بريدك", videos: "فيديوهات", culture: "الزي الشعبي والأكلات", clothing: "الزي الشعبي", food: "الأكلات الشعبية", founded: "التأسيس/النشأة", narration: "التعليق الصوتي", play: "تشغيل", pause: "إيقاف مؤقت", visits: "زيارة", heartsShared: "قلب", report: "إبلاغ", deleteMine: "حذف تعليقي", logout: "تسجيل الخروج", deleteAccount: "حذف حسابي ومحتواي نهائياً", yourDisplayName: "اسمك الظاهر", save: "حفظ", codeSent: "أُرسل رمز من 6 أرقام إلى بريدك، صالح 15 دقيقة. تحقق من Spam إن لم يصلك.", needLogin: "سجّل دخولك أولاً للمشاركة", sharedNote: "التعليقات والتقييمات مشتركة بين الزوار", avgRating: "متوسط التقييم", profile: "عن المنطقة", social: "منشورات وفيديوهات المصورين",
     changeCountry: "تغيير الدولة", notifications: "الإشعارات", notifSub: "تنبيهات محلية على هذا الجهاز",
     myFavorites: "المفضلة", myVisited: "زرتها", myPlans: "خطط رحلاتي", language: "اللغة",
     appearance: "المظهر", light: "فاتح", dark: "داكن", settings: "الإعدادات", support: "الدعم",
@@ -78,7 +78,7 @@ var T = {
     rate: "Rate your visit", comments: "Comments", yourName: "Your name", yourComment: "Write a comment…",
     publish: "Post", localNote: "Ratings and comments are local to this device for now; shared ones activate after Appwrite is connected.",
     sources: "Sources", photoBy: "Photo", license: "License",
-    menu: "Menu", login: "Sign in", loginSub: "Activates after Rahhal World accounts are connected", videos: "Videos", culture: "Traditional dress & food", clothing: "Traditional dress", food: "Local food", founded: "Founded", narration: "Narration", play: "Play", pause: "Pause", visits: "visits", heartsShared: "hearts", report: "Report", deleteMine: "Delete my comment", logout: "Sign out", deleteAccount: "Delete my account and content", yourDisplayName: "Your display name", save: "Save", codeSent: "A 6-digit code was sent to your email, valid for 15 minutes. Check Spam if it does not arrive.", needLogin: "Sign in first to join in", sharedNote: "Comments and ratings are shared with all visitors", avgRating: "Average rating", profile: "About the region", social: "Photographers' posts & videos",
+    menu: "Menu", login: "Sign in", loginSub: "With a code sent to your email", videos: "Videos", culture: "Traditional dress & food", clothing: "Traditional dress", food: "Local food", founded: "Founded", narration: "Narration", play: "Play", pause: "Pause", visits: "visits", heartsShared: "hearts", report: "Report", deleteMine: "Delete my comment", logout: "Sign out", deleteAccount: "Delete my account and content", yourDisplayName: "Your display name", save: "Save", codeSent: "A 6-digit code was sent to your email, valid for 15 minutes. Check Spam if it does not arrive.", needLogin: "Sign in first to join in", sharedNote: "Comments and ratings are shared with all visitors", avgRating: "Average rating", profile: "About the region", social: "Photographers' posts & videos",
     changeCountry: "Change country", notifications: "Notifications", notifSub: "Local alerts on this device",
     myFavorites: "Favorites", myVisited: "Visited", myPlans: "My trip plans", language: "Language",
     appearance: "Appearance", light: "Light", dark: "Dark", settings: "Settings", support: "Support",
@@ -444,6 +444,26 @@ function closeDrawer() {
   $("#drawer").classList.remove("open"); $("#drawer").setAttribute("aria-hidden", "true");
   $("#scrim").hidden = true;
 }
+/* رسائل أخطاء الدخول/التفاعل بلغة الواجهة، لا نصوص خادم خام */
+function authErr(err) {
+  var m = String((err && err.message) || err || "");
+  var code = err && err.code;
+  var ar = state.lang === "ar";
+  if (m === "invalid-email") return ar ? "أدخل بريداً إلكترونياً صحيحاً." : "Enter a valid email address.";
+  if (m === "invalid-code") return ar ? "الرمز 6 أرقام — تحقق منه وحاول مجدداً." : "The code is 6 digits — check it and try again.";
+  if (m === "no-pending-code") return ar ? "اطلب رمزاً أولاً ثم أدخله هنا." : "Request a code first, then enter it here.";
+  if (m === "code-expired") return ar ? "انتهت صلاحية الرمز (15 دقيقة) — اطلب رمزاً جديداً." : "The code expired (15 minutes) — request a new one.";
+  if (m === "login-required") return t("needLogin");
+  if (m === "empty-comment") return ar ? "اكتب تعليقك أولاً." : "Write your comment first.";
+  if (m === "invalid-name") return ar ? "أدخل اسماً ظاهراً." : "Enter a display name.";
+  if (code === 401) return ar ? "الرمز غير صحيح أو انتهت الجلسة — اطلب رمزاً جديداً." : "Wrong code or session ended — request a new code.";
+  if (code === 403) return ar ? "لا صلاحية لهذا الإجراء على هذا المحتوى." : "You do not have permission for this content.";
+  if (code === 404) return ar ? "المحتوى غير موجود — ربما حُذف." : "Content not found — it may have been deleted.";
+  if (code === 409) return ar ? "موجود مسبقاً — حدّث الصفحة." : "Already exists — refresh the page.";
+  if (code === 429) return ar ? "محاولات كثيرة — انتظر قليلاً ثم حاول مجدداً." : "Too many attempts — wait a little and retry.";
+  if (!code) return ar ? "تعذّر الاتصال بالخادم — تحقق من الإنترنت وحاول مجدداً. التصفح يعمل دون دخول." : "Could not reach the server — check your connection and retry. Browsing works without signing in.";
+  return ar ? "حدث خطأ غير متوقع (" + code + ") — حاول مجدداً." : "Unexpected error (" + code + ") — please retry.";
+}
 function drawerItem(icon, label, sub, action, extra) {
   return '<button class="drawer-item" data-action="' + action + '">' + icon +
     '<span class="grow">' + esc(label) + (sub ? "<small>" + esc(sub) + "</small>" : "") + "</span>" + (extra || "") + "</button>";
@@ -453,7 +473,7 @@ function renderDrawer() {
   $("#drawer").innerHTML =
     '<div class="drawer-head"><img src="icons/icon.svg" alt="" width="46" height="46"><span><b>' + t("app") + "</b><small>" +
       esc(state.country && countryMeta(state.country) ? nameOf(countryMeta(state.country)) : "") + "</small></span></div>" +
-    drawerItem(ICON.user, AUTH_ON && window.RahhalAuth.user ? RahhalAuth.displayName() : t("login"), AUTH_ON ? (window.RahhalAuth.user ? RahhalAuth.user.email : "") : t("loginSub"), "login") +
+    drawerItem(ICON.user, AUTH_ON && RahhalAuth.user() ? RahhalAuth.displayName() : t("login"), AUTH_ON ? (RahhalAuth.user() ? RahhalAuth.user().email : t("loginSub")) : t("loginSub"), "login") +
     drawerItem(ICON.globe, t("changeCountry"), "", "country") +
     '<div class="drawer-item">' + ICON.bell + '<span class="grow">' + t("notifications") + "<small>" + t("notifSub") + '</small></span>' +
       '<label class="switch"><input type="checkbox" id="notifToggle"' + (notif ? " checked" : "") + '><i></i></label></div>' +
@@ -1247,16 +1267,16 @@ function renderPlace(app, code, id) {
         var ratePanel = $("#rateRow"); if (ratePanel) ratePanel.closest("section").after(sec);
         var hb = $("#sharedHeartBtn", sec);
         if (hb) hb.addEventListener("click", function () {
-          if (!RahhalAuth.user) { toast(t("needLogin")); nav({ view: "login" }); return; }
-          RahhalAuth.toggleHeart(key).then(render).catch(function (e) { toast(String(e.message || e)); });
+          if (!RahhalAuth.user()) { toast(t("needLogin")); nav({ view: "login" }); return; }
+          RahhalAuth.toggleHeart(key).then(render).catch(function (e) { toast(authErr(e)); });
         });
         sec.querySelectorAll("[data-del-comment]").forEach(function (b) {
-          b.addEventListener("click", function () { RahhalAuth.deleteComment(b.dataset.delComment).then(render).catch(function (e) { toast(String(e.message || e)); }); });
+          b.addEventListener("click", function () { RahhalAuth.deleteComment(b.dataset.delComment).then(render).catch(function (e) { toast(authErr(e)); }); });
         });
         sec.querySelectorAll("[data-report-comment]").forEach(function (b) {
           b.addEventListener("click", function () {
-            if (!RahhalAuth.user) { toast(t("needLogin")); nav({ view: "login" }); return; }
-            RahhalAuth.reportComment(key, b.dataset.reportComment, "").then(function () { toast(t("report")); }).catch(function (e) { toast(String(e.message || e)); });
+            if (!RahhalAuth.user()) { toast(t("needLogin")); nav({ view: "login" }); return; }
+            RahhalAuth.reportComment(key, b.dataset.reportComment, "").then(function () { toast(t("report")); }).catch(function (e) { toast(authErr(e)); });
           });
         });
       }).catch(function () {});
@@ -1265,8 +1285,8 @@ function renderPlace(app, code, id) {
     app.querySelectorAll("[data-rate]").forEach(function (b) {
       b.addEventListener("click", function () {
         if (AUTH_ON) {
-          if (!RahhalAuth.user) { toast(t("needLogin")); nav({ view: "login" }); return; }
-          RahhalAuth.setRating(key, +b.dataset.rate).then(render).catch(function (e) { toast(String(e.message || e)); });
+          if (!RahhalAuth.user()) { toast(t("needLogin")); nav({ view: "login" }); return; }
+          RahhalAuth.setRating(key, +b.dataset.rate).then(render).catch(function (e) { toast(authErr(e)); });
           return;
         }
         var r = store.get("ratings", {}); r[key] = +b.dataset.rate; store.set("ratings", r); render();
@@ -1276,8 +1296,8 @@ function renderPlace(app, code, id) {
       e.preventDefault();
       var fd = new FormData(e.target);
       if (AUTH_ON) {
-        if (!RahhalAuth.user) { toast(t("needLogin")); nav({ view: "login" }); return; }
-        RahhalAuth.postComment(key, String(fd.get("text") || "")).then(render).catch(function (err) { toast(String(err.message || err)); });
+        if (!RahhalAuth.user()) { toast(t("needLogin")); nav({ view: "login" }); return; }
+        RahhalAuth.postComment(key, String(fd.get("text") || "")).then(render).catch(function (err) { toast(authErr(err)); });
         return;
       }
       var all = store.get("comments", {});
@@ -1502,7 +1522,7 @@ function renderPlans(app) {
   });
 }
 function renderLogin(app) {
-  var user = AUTH_ON && window.RahhalAuth ? RahhalAuth.user : null;
+  var user = AUTH_ON ? RahhalAuth.user() : null;
   if (!AUTH_ON) {
     app.innerHTML = '<div class="page-head"><h1>' + t("login") + "</h1></div>" +
       '<p class="notice">' + t("loginOff") + "</p>" +
@@ -1520,17 +1540,17 @@ function renderLogin(app) {
     $("#nameForm").addEventListener("submit", function (e) {
       e.preventDefault();
       RahhalAuth.setName(new FormData(e.target).get("name")).then(function () { toast(t("save")); render(); })
-        .catch(function (err) { toast(String(err.message || err)); });
+        .catch(function (err) { toast(authErr(err)); });
     });
     $("#logoutBtn").addEventListener("click", function () { RahhalAuth.logout().then(render); });
     $("#deleteAcctBtn").addEventListener("click", function () {
       if (!confirm(t("deleteAccount") + "?")) return;
-      RahhalAuth.deleteAccount().then(render).catch(function (err) { toast(String(err.message || err)); });
+      RahhalAuth.deleteAccount().then(render).catch(function (err) { toast(authErr(err)); });
     });
     return;
   }
   app.innerHTML = '<div class="page-head"><h1>' + t("login") + "</h1></div>" +
-    '<form class="panel" id="loginForm"><div class="field"><label for="loginEmail">' + t("email") + '</label>' +
+    '<form class="panel" id="loginForm" novalidate><div class="field"><label for="loginEmail">' + t("email") + '</label>' +
     '<input id="loginEmail" type="email" autocomplete="email" placeholder="name@example.com" required></div>' +
     '<p style="margin-top:14px"><button class="btn" type="submit" id="sendCodeBtn">' + t("sendCode") + "</button></p>" +
     '<p class="notice" id="codeSentNote" hidden>' + t("codeSent") + "</p>" +
@@ -1543,11 +1563,11 @@ function renderLogin(app) {
     RahhalAuth.sendCode($("#loginEmail").value).then(function () {
       $("#codeSentNote").hidden = false; $("#loginCode").focus();
       setTimeout(function () { btn.disabled = false; }, 60000);
-    }).catch(function (err) { btn.disabled = false; toast(String(err.message || err)); });
+    }).catch(function (err) { btn.disabled = false; toast(authErr(err)); });
   });
   $("#confirmBtn").addEventListener("click", function () {
     RahhalAuth.verifyCode($("#loginCode").value).then(function () { toast(t("login")); render(); })
-      .catch(function (err) { toast(String(err.message || err)); });
+      .catch(function (err) { toast(authErr(err)); });
   });
 }
 function renderSettings(app) {
