@@ -1,5 +1,5 @@
 /* رحّال العالم — Service Worker: هيكل التطبيق من الكاش، البيانات شبكة أولاً */
-var CACHE = "rahhal-world-v1.1.3";
+var CACHE = "rahhal-world-v1.2.0";
 var SHELL = [
   "./", "index.html", "css/style.css", "js/config.js", "js/i18n.js", "js/qr.js", "js/app.js",
   "admin.html", "admin.webmanifest", "js/admin.js",

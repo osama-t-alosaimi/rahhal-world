@@ -1,0 +1,1725 @@
+{
+ "code": "ma",
+ "name": "المغرب",
+ "nameEn": "Morocco",
+ "capital": "الرباط",
+ "capitalEn": "Rabat",
+ "currency": "الدرهم المغربي (MAD)",
+ "language": "العربية والأمازيغية",
+ "tagline": "من المدن العتيقة إلى الأطلس والصحراء",
+ "taglineEn": "From ancient medinas to the Atlas and the desert",
+ "about": "المغرب دولة في شمال غرب أفريقيا عاصمتها الرباط، عملتها الدرهم المغربي ولغتاها الرسميتان العربية والأمازيغية. تجمع بين مدن عتيقة كفاس ومراكش، وجبال الأطلس والريف، وسواحل الأطلسي والمتوسط، وواحات وقصبات الجنوب على أبواب الصحراء. تراثها العالمي يشمل فاس البالي ومراكش وآيت بن حدو ووليلي والرباط والمدينة البرتغالية بالجديدة.",
+ "aboutEn": "Morocco is a North African country whose capital is Rabat, currency the Moroccan dirham and official languages Arabic and Amazigh. It combines ancient medinas such as Fes and Marrakech, the Atlas and Rif mountains, Atlantic and Mediterranean coasts, and southern oases and kasbahs at the edge of the Sahara.",
+ "heritage": [
+  {
+   "title": "فاس البالي والقرويين",
+   "text": "مدينة قديمة بأزقة وأسواق وحرف، وفيها جامعة القرويين من أقدم جامعات العالم."
+  },
+  {
+   "title": "مراكش وجامع الفنا",
+   "text": "ساحة حية بالحكواتيين والطعام، وقصور وحدائق عند سفح الأطلس الكبير."
+  },
+  {
+   "title": "القصبات والواحات",
+   "text": "آيت بن حدو وقصبات درعة وتافيلالت الطينية على طرق القوافل القديمة."
+  },
+  {
+   "title": "الرباط ووليلي والجديدة",
+   "text": "صومعة حسان وقصبة الوداية، وآثار وليلي الرومانية، والمدينة البرتغالية على الأطلسي."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Morocco",
+   "url": "https://whc.unesco.org/en/statesparties/ma"
+  },
+  {
+   "name": "Visit Morocco",
+   "url": "https://www.visitmorocco.com/"
+  },
+  {
+   "name": "Wikipedia – Morocco",
+   "url": "https://en.wikipedia.org/wiki/Morocco"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Hassan_Tower%2C_Rabat%2C_Marocco_%28%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_%29.jpg/1280px-Hassan_Tower%2C_Rabat%2C_Marocco_%28%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_%29.jpg",
+   "author": "Petar Milošević",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Hassan_Tower,_Rabat,_Marocco_(%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_).jpg",
+   "placeName": "صومعة حسان"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Fortifications_of_Rabat%2C_Kasbah_Udayas_%28%D8%A3%D8%B3%D9%88%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7%29.jpg/1280px-Fortifications_of_Rabat%2C_Kasbah_Udayas_%28%D8%A3%D8%B3%D9%88%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7%29.jpg",
+   "author": "Petar Milošević",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Fortifications_of_Rabat,_Kasbah_Udayas_(%D8%A3%D8%B3%D9%88%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7).jpg",
+   "placeName": "قصبة الوداية"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sunshine_on_mosque_Hassan_II_in_Casablanca%2C_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg/1280px-Sunshine_on_mosque_Hassan_II_in_Casablanca%2C_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg",
+   "author": "Milamber's portfolio",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunshine_on_mosque_Hassan_II_in_Casablanca,_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg",
+   "placeName": "مسجد الحسن الثاني"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/El_Jadida_cistern.jpg/1280px-El_Jadida_cistern.jpg",
+   "author": "Axel Rouvin from Bordeaux, France",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:El_Jadida_cistern.jpg",
+   "placeName": "المدينة البرتغالية بالجديدة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Djemaa_el_Fna.jpg/1280px-Djemaa_el_Fna.jpg",
+   "author": "Boris Macek",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna.jpg",
+   "placeName": "ساحة جامع الفنا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._04.jpg/1280px-%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._04.jpg",
+   "author": "Holger Uwe Schmitt",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._04.jpg",
+   "placeName": "قصر الباهية"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/29610-Fez_%2828134041211%29_%28qarawiyyin_crop%29.jpg/1280px-29610-Fez_%2828134041211%29_%28qarawiyyin_crop%29.jpg",
+   "author": "xiquinhosilva from Cacau (cropped by Robert Prazeres",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:29610-Fez_(28134041211)_(qarawiyyin_crop).jpg",
+   "placeName": "جامعة القرويين"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Triumphal_Arch_in_Volubilis_03.jpg/1280px-Triumphal_Arch_in_Volubilis_03.jpg",
+   "author": "Dorieo",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Triumphal_Arch_in_Volubilis_03.jpg",
+   "placeName": "آثار وليلي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Chefchaouen_26.10.2024.jpg/1280px-Chefchaouen_26.10.2024.jpg",
+   "author": "August Dominus",
+   "license": "CC0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Chefchaouen_26.10.2024.jpg",
+   "placeName": "مدينة شفشاون الزرقاء"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Cuevas_de_H%C3%A9rcules%2C_Cabo_Espartel%2C_Marruecos%2C_2015-12-11%2C_DD_07-09_HDR.JPG/1280px-Cuevas_de_H%C3%A9rcules%2C_Cabo_Espartel%2C_Marruecos%2C_2015-12-11%2C_DD_07-09_HDR.JPG",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Cuevas_de_H%C3%A9rcules,_Cabo_Espartel,_Marruecos,_2015-12-11,_DD_07-09_HDR.JPG",
+   "placeName": "مغارة هرقل"
+  }
+ ],
+ "regions": [
+  {
+   "name": "الرباط-سلا-القنيطرة",
+   "nameEn": "Rabat-Salé-Kénitra",
+   "capital": "الرباط",
+   "capitalEn": "Rabat",
+   "about": "جهة العاصمة المغربية على مصب نهر أبي رقراق في الأطلسي، تضم الرباط وسلا وصومعة حسان وقصبة الوداية وحدائق أندلسية.",
+   "lat": 34.0209,
+   "lng": -6.8416,
+   "tagline": "عاصمة الأنوار على الأطلسي",
+   "taglineEn": "Capital of lights on the Atlantic",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Hassan_Tower%2C_Rabat%2C_Marocco_%28%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_%29.jpg/1280px-Hassan_Tower%2C_Rabat%2C_Marocco_%28%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_%29.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hassan_Tower,_Rabat,_Marocco_(%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_).jpg",
+     "placeName": "صومعة حسان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Hassan_Tower_Columns_Rabat_Nov25_A7CR_08839.jpg/1280px-Hassan_Tower_Columns_Rabat_Nov25_A7CR_08839.jpg",
+     "author": "This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but please ment",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hassan_Tower_Columns_Rabat_Nov25_A7CR_08839.jpg",
+     "placeName": "صومعة حسان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Fortifications_of_Rabat%2C_Kasbah_Udayas_%28%D8%A3%D8%B3%D9%88%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7%29.jpg/1280px-Fortifications_of_Rabat%2C_Kasbah_Udayas_%28%D8%A3%D8%B3%D9%88%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7%29.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fortifications_of_Rabat,_Kasbah_Udayas_(%D8%A3%D8%B3%D9%88%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7).jpg",
+     "placeName": "قصبة الوداية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Walls_of_Kasbah_of_Udayas_and_new_Mohammed_VI_Tower_%282024%29.jpg/1280px-Walls_of_Kasbah_of_Udayas_and_new_Mohammed_VI_Tower_%282024%29.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Walls_of_Kasbah_of_Udayas_and_new_Mohammed_VI_Tower_(2024).jpg",
+     "placeName": "قصبة الوداية"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "القفطان والجلابة",
+     "text": "يُلبس القفطان المطرز في المناسبات والجلابة اليومية للرجال والنساء مع البلغة."
+    },
+    "food": {
+     "title": "الكسكس والطاجين",
+     "text": "يُقدَّم الكسكس يوم الجمعة مع الخضار واللحم، وتتنوع الطواجن بالسمك والخضار."
+    }
+   }
+  },
+  {
+   "name": "الدار البيضاء-سطات",
+   "nameEn": "Casablanca-Settat",
+   "capital": "الدار البيضاء",
+   "capitalEn": "Casablanca",
+   "about": "الجهة الاقتصادية الأولى في المغرب على الأطلسي، تضم الدار البيضاء ومسجد الحسن الثاني والمدينة البرتغالية في الجديدة.",
+   "lat": 33.5731,
+   "lng": -7.5898,
+   "tagline": "قلب المغرب الاقتصادي على المحيط",
+   "taglineEn": "Morocco's economic heart on the ocean",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sunshine_on_mosque_Hassan_II_in_Casablanca%2C_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg/1280px-Sunshine_on_mosque_Hassan_II_in_Casablanca%2C_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg",
+     "author": "Milamber's portfolio",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunshine_on_mosque_Hassan_II_in_Casablanca,_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg",
+     "placeName": "مسجد الحسن الثاني"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Hassan_II_Mosque_Plaza.jpg/1280px-Hassan_II_Mosque_Plaza.jpg",
+     "author": "FuriousYogi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hassan_II_Mosque_Plaza.jpg",
+     "placeName": "مسجد الحسن الثاني"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/El_Jadida_cistern.jpg/1280px-El_Jadida_cistern.jpg",
+     "author": "Axel Rouvin from Bordeaux, France",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:El_Jadida_cistern.jpg",
+     "placeName": "المدينة البرتغالية بالجديدة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/El_Jadida_DSCF9300.jpg/1280px-El_Jadida_DSCF9300.jpg",
+     "author": "R Prazeres",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:El_Jadida_DSCF9300.jpg",
+     "placeName": "المدينة البرتغالية بالجديدة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "جلابة عصرية",
+     "text": "تجمع المدينة بين الجلابة والقفطان والملابس العصرية بحكم طابعها التجاري."
+    },
+    "food": {
+     "title": "الحريرة والسمك",
+     "text": "تشتهر بالحريرة وأسماك الأطلسي المشوية والمقليات في أسواق المدينة القديمة."
+    }
+   }
+  },
+  {
+   "name": "مراكش-آسفي",
+   "nameEn": "Marrakech-Safi",
+   "capital": "مراكش",
+   "capitalEn": "Marrakech",
+   "about": "جهة تضم مراكش الحمراء وساحل آسفي والصويرة، وتشتهر بساحة جامع الفنا والقصور والحدائق وأطلسها القريب.",
+   "lat": 31.6295,
+   "lng": -7.9811,
+   "tagline": "المدينة الحمراء عند سفح الأطلس",
+   "taglineEn": "The red city at the foot of the Atlas",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Djemaa_el_Fna.jpg/1280px-Djemaa_el_Fna.jpg",
+     "author": "Boris Macek",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna.jpg",
+     "placeName": "ساحة جامع الفنا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Jemaa_el-Fnaa_Marrakech_at_sunset.jpg/1280px-Jemaa_el-Fnaa_Marrakech_at_sunset.jpg",
+     "author": "Herokk",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jemaa_el-Fnaa_Marrakech_at_sunset.jpg",
+     "placeName": "ساحة جامع الفنا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._04.jpg/1280px-%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._04.jpg",
+     "author": "Holger Uwe Schmitt",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._04.jpg",
+     "placeName": "قصر الباهية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._12.jpg/1280px-%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._12.jpg",
+     "author": "Holger Uwe Schmitt",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._12.jpg",
+     "placeName": "قصر الباهية"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الجلابة والبلغة",
+     "text": "تُلبس الجلابة المراكشية الخفيفة والبلغة الجلدية، وتُطرَّز القفاطين بخيوط ذهبية."
+    },
+    "food": {
+     "title": "الطنجية المراكشية",
+     "text": "الطنجية لحم يُطهى ببطء في جرة فخارية، وهي أشهر أطباق مراكش مع المشويات في جامع الفنا."
+    }
+   }
+  },
+  {
+   "name": "فاس-مكناس",
+   "nameEn": "Fès-Meknès",
+   "capital": "فاس",
+   "capitalEn": "Fes",
+   "about": "جهة العاصمة العلمية والروحية، تضم فاس البالي وجامعة القرويين ومكناس الإسماعيلية وآثار وليلي الرومانية.",
+   "lat": 34.0181,
+   "lng": -5.0078,
+   "tagline": "عاصمة العلم والتراث الأندلسي",
+   "taglineEn": "Capital of learning and Andalusian heritage",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/29610-Fez_%2828134041211%29_%28qarawiyyin_crop%29.jpg/1280px-29610-Fez_%2828134041211%29_%28qarawiyyin_crop%29.jpg",
+     "author": "xiquinhosilva from Cacau (cropped by Robert Prazeres",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:29610-Fez_(28134041211)_(qarawiyyin_crop).jpg",
+     "placeName": "جامعة القرويين"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Al-Karaouine_University_%28Al-Qarawiyyin%29_in_the_city_of_Fes%2C_Morocco_%28Image_6_of_9%29.jpg",
+     "author": "Anderson sady",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Karaouine_University_(Al-Qarawiyyin)_in_the_city_of_Fes,_Morocco_(Image_6_of_9).jpg",
+     "placeName": "جامعة القرويين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Triumphal_Arch_in_Volubilis_03.jpg/1280px-Triumphal_Arch_in_Volubilis_03.jpg",
+     "author": "Dorieo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Triumphal_Arch_in_Volubilis_03.jpg",
+     "placeName": "آثار وليلي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Volubilis_2016.jpg/1280px-Volubilis_2016.jpg",
+     "author": "Anas Sabbane",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Volubilis_2016.jpg",
+     "placeName": "آثار وليلي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "القفطان الفاسي",
+     "text": "يُعرف القفطان الفاسي بتطريزه الدقيق وحزامه المذهّب، وتُلبس الجلابة في الأسواق القديمة."
+    },
+    "food": {
+     "title": "البسطيلة والحريرة",
+     "text": "البسطيلة بالحمام أو الدجاج واللوز والقرفة من رموز المطبخ الفاسي الراقي."
+    }
+   }
+  },
+  {
+   "name": "طنجة-تطوان-الحسيمة",
+   "nameEn": "Tanger-Tétouan-Al Hoceima",
+   "capital": "طنجة",
+   "capitalEn": "Tangier",
+   "about": "جهة الشمال بين الأطلسي والمتوسط، تضم طنجة وتطوان وشفشاون الزرقاء وجبال الريف وسواحل صخرية.",
+   "lat": 35.7595,
+   "lng": -5.834,
+   "tagline": "بوابة المغرب على مضيق جبل طارق",
+   "taglineEn": "Morocco's gateway on the Strait of Gibraltar",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Chefchaouen_26.10.2024.jpg/1280px-Chefchaouen_26.10.2024.jpg",
+     "author": "August Dominus",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chefchaouen_26.10.2024.jpg",
+     "placeName": "مدينة شفشاون الزرقاء"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Chefchaouen%2C_Maroko_24._listopada_2024.jpg/1280px-Chefchaouen%2C_Maroko_24._listopada_2024.jpg",
+     "author": "August Dominus",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chefchaouen,_Maroko_24._listopada_2024.jpg",
+     "placeName": "مدينة شفشاون الزرقاء"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Cuevas_de_H%C3%A9rcules%2C_Cabo_Espartel%2C_Marruecos%2C_2015-12-11%2C_DD_07-09_HDR.JPG/1280px-Cuevas_de_H%C3%A9rcules%2C_Cabo_Espartel%2C_Marruecos%2C_2015-12-11%2C_DD_07-09_HDR.JPG",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cuevas_de_H%C3%A9rcules,_Cabo_Espartel,_Marruecos,_2015-12-11,_DD_07-09_HDR.JPG",
+     "placeName": "مغارة هرقل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/The_caves_of_Hercules%2C_Morocco.jpg/1280px-The_caves_of_Hercules%2C_Morocco.jpg",
+     "author": "Pierre Nordström",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_caves_of_Hercules,_Morocco.jpg",
+     "placeName": "مغارة هرقل"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الجلابة الجبلية والشاشية",
+     "text": "في شفشاون والريف تُلبس الجلابة الصوفية المخططة والقبعة الشاشية المصنوعة من القش."
+    },
+    "food": {
+     "title": "البيصارة والسمك",
+     "text": "البيصارة حساء الفول أو البازلاء الشمالي، وتشتهر السواحل بالسردين والسمك المشوي."
+    }
+   }
+  },
+  {
+   "name": "سوس-ماسة",
+   "nameEn": "Souss-Massa",
+   "capital": "أكادير",
+   "capitalEn": "Agadir",
+   "about": "جهة جنوبية على الأطلسي تضم أكادير ومنتزه سوس ماسة الوطني ووادي سوس وجبال الأطلس الصغير وزيت الأركان.",
+   "lat": 30.4278,
+   "lng": -9.5981,
+   "tagline": "شمس الأطلسي وبلاد الأركان",
+   "taglineEn": "Atlantic sun and land of argan",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Kasbah_of_Agadir_Oufella.jpg/1280px-Kasbah_of_Agadir_Oufella.jpg",
+     "author": "Mwintirew",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kasbah_of_Agadir_Oufella.jpg",
+     "placeName": "قصبة أكادير أوفلا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Renovated_walls_-_Kasbah_of_Agadir_Oufella_2.jpg/1280px-Renovated_walls_-_Kasbah_of_Agadir_Oufella_2.jpg",
+     "author": "Abdeaitali",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Renovated_walls_-_Kasbah_of_Agadir_Oufella_2.jpg",
+     "placeName": "قصبة أكادير أوفلا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Greater_Flamingo_Feeding_Oued_Massa_Oct25_A7CR_08274.jpg/1280px-Greater_Flamingo_Feeding_Oued_Massa_Oct25_A7CR_08274.jpg",
+     "author": "This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but please ment",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Greater_Flamingo_Feeding_Oued_Massa_Oct25_A7CR_08274.jpg",
+     "placeName": "منتزه سوس ماسة الوطني"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Little_Egret_Souss-Massa_Park_Oct25_A7CR_08141.jpg/1280px-Little_Egret_Souss-Massa_Park_Oct25_A7CR_08141.jpg",
+     "author": "Timothy A. Gonsalves",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Little_Egret_Souss-Massa_Park_Oct25_A7CR_08141.jpg",
+     "placeName": "منتزه سوس ماسة الوطني"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "اللباس الأمازيغي السوسي",
+     "text": "تلبس النساء الأمازيغيات في سوس ثياباً ملونة وحلياً فضية، ويلبس الرجال الجلابة والعمامة."
+    },
+    "food": {
+     "title": "أملو وطاجين السمك",
+     "text": "أملو خليط اللوز وزيت الأركان والعسل، ويُقدَّم مع الخبز، إلى جانب طواجن سمك أكادير."
+    }
+   }
+  },
+  {
+   "name": "درعة-تافيلالت",
+   "nameEn": "Drâa-Tafilalet",
+   "capital": "الرشيدية",
+   "capitalEn": "Errachidia",
+   "about": "جهة الواحات والقصبات جنوب الأطلس الكبير، تضم آيت بن حدو وورزازات ومضايق تودغا ودادس وواحات النخيل.",
+   "lat": 31.9314,
+   "lng": -4.4244,
+   "tagline": "واحات وقصبات على طريق القوافل",
+   "taglineEn": "Oases and kasbahs on the caravan route",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ait_Zineb_-_Ksar_of_A%C3%AFt_Benhaddou_-_20190716174408.jpg/1280px-Ait_Zineb_-_Ksar_of_A%C3%AFt_Benhaddou_-_20190716174408.jpg",
+     "author": "C messier",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ait_Zineb_-_Ksar_of_A%C3%AFt_Benhaddou_-_20190716174408.jpg",
+     "placeName": "قصر آيت بن حدو"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/A%C3%AFt_Benhaddou%2C_a_Kasbah.JPG",
+     "author": "Donar Reiskoffer",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:A%C3%AFt_Benhaddou,_a_Kasbah.JPG",
+     "placeName": "قصر آيت بن حدو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Gorge_de_todgha.JPG/1280px-Gorge_de_todgha.JPG",
+     "author": "Loukili fatima zahra",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gorge_de_todgha.JPG",
+     "placeName": "مضايق تودغا"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Gorges_du_todra.jpg",
+     "author": "Hans Peter Schaefer Url : http://www.reserv-a-rt.de . Hps-poll at de.wikipedia",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gorges_du_todra.jpg",
+     "placeName": "مضايق تودغا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "لباس الواحات والعمامة",
+     "text": "يلبس سكان الواحات الثياب الفضفاضة والعمائم الزرقاء أو البيضاء اتقاءً لشمس الصحراء."
+    },
+    "food": {
+     "title": "التمر والطاجين",
+     "text": "تمر المجهول من تافيلالت مشهور عالمياً، ويُقدَّم مع الحليب، وتتنوع طواجن الواحات بالخضار."
+    }
+   }
+  },
+  {
+   "name": "الجهة الشرقية",
+   "nameEn": "Oriental",
+   "capital": "وجدة",
+   "capitalEn": "Oujda",
+   "about": "جهة شرق المغرب على حدود الجزائر والمتوسط، تضم وجدة القديمة وشاطئ السعيدية وجبال بني يزناسن.",
+   "lat": 34.6867,
+   "lng": -1.9114,
+   "tagline": "شرق المغرب بين الجبل والبحر",
+   "taglineEn": "Morocco's east between mountain and sea",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Saidia_MOROCCO_BEACH.jpg/1280px-Saidia_MOROCCO_BEACH.jpg",
+     "author": "Assia ouajdi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Saidia_MOROCCO_BEACH.jpg",
+     "placeName": "شاطئ السعيدية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Sa%C3%AFdia_Beach%2C_Morocco.jpg/1280px-Sa%C3%AFdia_Beach%2C_Morocco.jpg",
+     "author": "Youssef Aouni",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sa%C3%AFdia_Beach,_Morocco.jpg",
+     "placeName": "شاطئ السعيدية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Oujda._medina._ruelle.JPG/1280px-Oujda._medina._ruelle.JPG",
+     "author": "Iznassen",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Oujda._medina._ruelle.JPG",
+     "placeName": "مدينة وجدة القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Remparts_medina_Oujda_Brahim_FARAJI.jpg/1280px-Remparts_medina_Oujda_Brahim_FARAJI.jpg",
+     "author": "Farajiibrahim",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Remparts_medina_Oujda_Brahim_FARAJI.jpg",
+     "placeName": "مدينة وجدة القديمة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الجلابة الشرقية",
+     "text": "تُلبس الجلابة والعباية في وجدة، مع أثواب مطرزة في المناسبات والأعراس."
+    },
+    "food": {
+     "title": "الكاران وسمك السعيدية",
+     "text": "الكاران أكلة وجدة الشعبية من دقيق الحمص، وتشتهر السعيدية بأسماك المتوسط."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "ma-hassan-tower",
+   "type": "landmark",
+   "name": "صومعة حسان",
+   "nameEn": "Hassan Tower",
+   "region": "الرباط-سلا-القنيطرة",
+   "regionEn": "Rabat-Salé-Kénitra",
+   "city": "الرباط",
+   "cityEn": "Rabat",
+   "category": "أثري",
+   "lat": 34.0241,
+   "lng": -6.8226,
+   "summary": "مئذنة موحدية لم تكتمل تطل على نهر أبي رقراق.",
+   "summaryEn": "Unfinished Almohad minaret overlooking the Bou Regreg river.",
+   "description": "ترتفع الصومعة الحجرية الحمراء فوق ساحة واسعة تصطف فيها أعمدة جامع لم يكتمل. زخارفها الهندسية المنحوتة تروي طموح الموحدين لبناء أكبر مساجد الغرب الإسلامي. بجانبها ضريح محمد الخامس، ويطل الموقع على الرباط وسلا ونهر أبي رقراق.",
+   "history": "بدأ بناؤها في القرن الثاني عشر في عهد يعقوب المنصور وتوقف العمل بعد وفاته.",
+   "importance": "رمز العاصمة الرباط وموقع تراث عالمي ضمن مدينة الرباط التاريخية.",
+   "facts": [
+    "يبلغ ارتفاعها نحو 44 متراً",
+    "بدأت في القرن الثاني عشر",
+    "بجوارها ضريح محمد الخامس"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Hassan_Tower%2C_Rabat%2C_Marocco_%28%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_%29.jpg/1280px-Hassan_Tower%2C_Rabat%2C_Marocco_%28%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_%29.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hassan_Tower,_Rabat,_Marocco_(%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Hassan_Tower_Columns_Rabat_Nov25_A7CR_08839.jpg/1280px-Hassan_Tower_Columns_Rabat_Nov25_A7CR_08839.jpg",
+     "author": "This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but please ment",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hassan_Tower_Columns_Rabat_Nov25_A7CR_08839.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hassan_Tower"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-kasbah-udayas",
+   "type": "landmark",
+   "name": "قصبة الوداية",
+   "nameEn": "Kasbah of the Udayas",
+   "region": "الرباط-سلا-القنيطرة",
+   "regionEn": "Rabat-Salé-Kénitra",
+   "city": "الرباط",
+   "cityEn": "Rabat",
+   "category": "مدن تاريخية",
+   "lat": 34.0339,
+   "lng": -6.836,
+   "summary": "قصبة تاريخية بأزقة زرقاء وبيضاء عند مصب أبي رقراق.",
+   "summaryEn": "Historic kasbah with blue-and-white alleys at the Bou Regreg mouth.",
+   "description": "تختبئ القصبة خلف أسوار موحدية عند التقاء النهر بالمحيط، وأزقتها الضيقة مطلية بالأزرق والأبيض. فيها حدائق أندلسية هادئة ومقهى يطل على سلا والمحيط. التجول فيها رحلة قصيرة في تاريخ الرباط البحري والعسكري.",
+   "history": "أُسست في العصر الموحدي وسكنها الأندلسيون المهاجرون في القرن السابع عشر.",
+   "importance": "من أجمل أحياء الرباط التاريخية وموقع تراث عالمي.",
+   "facts": [
+    "تطل على نهر أبي رقراق",
+    "فيها حدائق أندلسية",
+    "أزقتها زرقاء وبيضاء"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Fortifications_of_Rabat%2C_Kasbah_Udayas_%28%D8%A3%D8%B3%D9%88%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7%29.jpg/1280px-Fortifications_of_Rabat%2C_Kasbah_Udayas_%28%D8%A3%D8%B3%D9%88%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7%29.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fortifications_of_Rabat,_Kasbah_Udayas_(%D8%A3%D8%B3%D9%88%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Walls_of_Kasbah_of_Udayas_and_new_Mohammed_VI_Tower_%282024%29.jpg/1280px-Walls_of_Kasbah_of_Udayas_and_new_Mohammed_VI_Tower_%282024%29.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Walls_of_Kasbah_of_Udayas_and_new_Mohammed_VI_Tower_(2024).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kasbah_of_the_Udayas"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-hassan-ii-mosque",
+   "type": "landmark",
+   "name": "مسجد الحسن الثاني",
+   "nameEn": "Hassan II Mosque",
+   "region": "الدار البيضاء-سطات",
+   "regionEn": "Casablanca-Settat",
+   "city": "الدار البيضاء",
+   "cityEn": "Casablanca",
+   "category": "ديني",
+   "lat": 33.6086,
+   "lng": -7.6325,
+   "summary": "مسجد ضخم على المحيط بمئذنة من الأطول في العالم.",
+   "summaryEn": "Vast oceanfront mosque with one of the world's tallest minarets.",
+   "description": "يقف المسجد على منصة فوق مياه الأطلسي، ومئذنته الشاهقة تُرى من أنحاء الدار البيضاء. قاعة الصلاة مزخرفة بالزليج والجبس وخشب الأرز، وسقفها القابل للفتح يطل على السماء. ساحاته الواسعة تستقبل الزوار والمصلين على إيقاع أمواج المحيط.",
+   "history": "اكتمل بناؤه عام 1993 في عهد الملك الحسن الثاني بمشاركة حرفيين مغاربة من أنحاء البلاد.",
+   "importance": "أيقونة الدار البيضاء وتحفة حرفية مغربية معاصرة.",
+   "facts": [
+    "مئذنته من الأطول عالمياً",
+    "بُني جزئياً فوق المحيط",
+    "اكتمل عام 1993"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sunshine_on_mosque_Hassan_II_in_Casablanca%2C_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg/1280px-Sunshine_on_mosque_Hassan_II_in_Casablanca%2C_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg",
+     "author": "Milamber's portfolio",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunshine_on_mosque_Hassan_II_in_Casablanca,_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Hassan_II_Mosque_Plaza.jpg/1280px-Hassan_II_Mosque_Plaza.jpg",
+     "author": "FuriousYogi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hassan_II_Mosque_Plaza.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hassan_II_Mosque"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-el-jadida-portuguese-city",
+   "type": "landmark",
+   "name": "المدينة البرتغالية بالجديدة",
+   "nameEn": "Portuguese City of El Jadida",
+   "region": "الدار البيضاء-سطات",
+   "regionEn": "Casablanca-Settat",
+   "city": "الجديدة",
+   "cityEn": "El Jadida",
+   "category": "مدن تاريخية",
+   "lat": 33.256,
+   "lng": -8.502,
+   "summary": "حصن برتغالي قديم بصهريج مائي شهير على الأطلسي.",
+   "summaryEn": "Old Portuguese fortress with a famous cistern on the Atlantic.",
+   "description": "تحيط أسوار حجرية وأبراج بالمدينة القديمة على ساحل الأطلسي، وأزقتها تحمل أثر الوجود البرتغالي. أشهر معالمها الصهريج المائي المقبب الذي ينعكس ضوؤه على الماء في مشهد سينمائي. من الأسوار يمتد منظر الميناء والشاطئ الرملي.",
+   "history": "أسسها البرتغاليون في القرن السادس عشر باسم مازاغان وبقيت بأيديهم حتى القرن الثامن عشر.",
+   "importance": "موقع تراث عالمي وشاهد على التبادل المغربي البرتغالي.",
+   "facts": [
+    "اسمها القديم مازاغان",
+    "فيها صهريج مائي مقبب شهير",
+    "مدرجة في التراث العالمي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/El_Jadida_cistern.jpg/1280px-El_Jadida_cistern.jpg",
+     "author": "Axel Rouvin from Bordeaux, France",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:El_Jadida_cistern.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/El_Jadida_DSCF9300.jpg/1280px-El_Jadida_DSCF9300.jpg",
+     "author": "R Prazeres",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:El_Jadida_DSCF9300.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/El_Jadida"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-jemaa-el-fnaa",
+   "type": "landmark",
+   "name": "ساحة جامع الفنا",
+   "nameEn": "Jemaa el-Fnaa",
+   "region": "مراكش-آسفي",
+   "regionEn": "Marrakech-Safi",
+   "city": "مراكش",
+   "cityEn": "Marrakech",
+   "category": "ثقافي",
+   "lat": 31.6258,
+   "lng": -7.9891,
+   "summary": "ساحة مراكش الشهيرة بالحكواتيين وأكشاك الطعام.",
+   "summaryEn": "Marrakech's famous square of storytellers and food stalls.",
+   "description": "تنبض الساحة من الصباح بعصّاري البرتقال وباعة الحرف، وتتحول مساءً إلى مسرح مفتوح للحكواتيين والموسيقيين. دخان المشويات يتصاعد من أكشاك الطعام حول حلقات الفرجة الشعبية. ومن مقاهيها العالية تبدو الكتبية وجبال الأطلس في الخلفية.",
+   "history": "كانت ملتقى القوافل والأسواق منذ تأسيس مراكش في القرن الحادي عشر.",
+   "importance": "تراث شفهي عالمي حي وقلب مراكش النابض.",
+   "facts": [
+    "مدرجة في التراث الثقافي غير المادي",
+    "تشتهر بالحكواتيين وأكشاك الطعام",
+    "تقع عند مدخل المدينة القديمة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Djemaa_el_Fna.jpg/1280px-Djemaa_el_Fna.jpg",
+     "author": "Boris Macek",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Jemaa_el-Fnaa_Marrakech_at_sunset.jpg/1280px-Jemaa_el-Fnaa_Marrakech_at_sunset.jpg",
+     "author": "Herokk",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jemaa_el-Fnaa_Marrakech_at_sunset.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jemaa_el-Fnaa"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-bahia-palace",
+   "type": "landmark",
+   "name": "قصر الباهية",
+   "nameEn": "Bahia Palace",
+   "region": "مراكش-آسفي",
+   "regionEn": "Marrakech-Safi",
+   "city": "مراكش",
+   "cityEn": "Marrakech",
+   "category": "أثري",
+   "lat": 31.6216,
+   "lng": -7.9839,
+   "summary": "قصر مزخرف بالزليج والجبس في المدينة القديمة بمراكش.",
+   "summaryEn": "Palace decorated with zellige and stucco in Marrakech medina.",
+   "description": "تتعاقب أفنية القصر وحدائقه الداخلية مزخرفة بالزليج الملون والجبس المنقوش وخشب الأرز المرسوم. نوافيره وأشجار البرتقال تمنح ظلاً وبرودة في حر مراكش. كل قاعة تحكي ذوق وزراء القرن التاسع عشر وحرفيي فاس ومراكش.",
+   "history": "بُني في أواخر القرن التاسع عشر لوزير السلطان، وتوسع على مراحل.",
+   "importance": "نموذج راقٍ للعمارة المغربية الأندلسية في عصرها المتأخر.",
+   "facts": [
+    "بُني في القرن التاسع عشر",
+    "يشتهر بالزليج والجبس المنقوش",
+    "فيه أفنية وحدائق داخلية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._04.jpg/1280px-%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._04.jpg",
+     "author": "Holger Uwe Schmitt",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._04.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._12.jpg/1280px-%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._12.jpg",
+     "author": "Holger Uwe Schmitt",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._12.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bahia_Palace"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-al-qarawiyyin",
+   "type": "landmark",
+   "name": "جامعة القرويين",
+   "nameEn": "University of al-Qarawiyyin",
+   "region": "فاس-مكناس",
+   "regionEn": "Fès-Meknès",
+   "city": "فاس",
+   "cityEn": "Fes",
+   "category": "ديني",
+   "lat": 34.0646,
+   "lng": -4.9739,
+   "summary": "جامع وجامعة في فاس البالي من أقدم جامعات العالم.",
+   "summaryEn": "Mosque-university in Fes el Bali among the world's oldest.",
+   "description": "تختبئ القرويين في قلب أزقة فاس البالي، ومئذنتها المربعة تطل على أسطح المدينة القديمة. صحنها وبلاطاتها الخضراء وأقواسها تحكي قروناً من العلم والعبادة. مكتبتها تضم مخطوطات نادرة، وترميمها الحديث أعاد إحياء دورها الثقافي.",
+   "history": "أسستها فاطمة الفهرية عام 859 ميلادية، وتُعد من أقدم مؤسسات التعليم المستمر في العالم.",
+   "importance": "رمز فاس العلمي وموقع تراث عالمي ضمن فاس البالي.",
+   "facts": [
+    "أُسست عام 859 ميلادية",
+    "أسستها فاطمة الفهرية",
+    "تضم مكتبة مخطوطات عريقة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/29610-Fez_%2828134041211%29_%28qarawiyyin_crop%29.jpg/1280px-29610-Fez_%2828134041211%29_%28qarawiyyin_crop%29.jpg",
+     "author": "xiquinhosilva from Cacau (cropped by Robert Prazeres",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:29610-Fez_(28134041211)_(qarawiyyin_crop).jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Al-Karaouine_University_%28Al-Qarawiyyin%29_in_the_city_of_Fes%2C_Morocco_%28Image_6_of_9%29.jpg",
+     "author": "Anderson sady",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Karaouine_University_(Al-Qarawiyyin)_in_the_city_of_Fes,_Morocco_(Image_6_of_9).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-volubilis",
+   "type": "landmark",
+   "name": "آثار وليلي",
+   "nameEn": "Volubilis",
+   "region": "فاس-مكناس",
+   "regionEn": "Fès-Meknès",
+   "city": "مكناس",
+   "cityEn": "Meknes",
+   "category": "أثري",
+   "lat": 34.0722,
+   "lng": -5.5547,
+   "summary": "مدينة رومانية قديمة بأقواس وفسيفساء قرب مكناس.",
+   "summaryEn": "Ancient Roman city with arches and mosaics near Meknes.",
+   "description": "تمتد أطلال وليلي على سهل خصب عند سفح جبل زرهون، وأعمدتها وقوس نصرها يبرزان بين حقول القمح والزيتون. فسيفساء بيوتها الرومانية ما تزال ملونة تحكي أساطير وحياة يومية. الموقع هادئ وواسع ويمنح إحساساً بمدينة كاملة نائمة.",
+   "history": "كانت عاصمة لمملكة موريطانية ثم مدينة رومانية مزدهرة حتى القرن الثالث الميلادي.",
+   "importance": "موقع تراث عالمي وأهم شاهد روماني في المغرب.",
+   "facts": [
+    "فيها قوس نصر وفسيفساء ملونة",
+    "قرب مدينة مولاي إدريس زرهون",
+    "مدرجة في التراث العالمي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Triumphal_Arch_in_Volubilis_03.jpg/1280px-Triumphal_Arch_in_Volubilis_03.jpg",
+     "author": "Dorieo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Triumphal_Arch_in_Volubilis_03.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Volubilis_2016.jpg/1280px-Volubilis_2016.jpg",
+     "author": "Anas Sabbane",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Volubilis_2016.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Volubilis"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-chefchaouen",
+   "type": "landmark",
+   "name": "مدينة شفشاون الزرقاء",
+   "nameEn": "Chefchaouen",
+   "region": "طنجة-تطوان-الحسيمة",
+   "regionEn": "Tanger-Tétouan-Al Hoceima",
+   "city": "شفشاون",
+   "cityEn": "Chefchaouen",
+   "category": "مدن تاريخية",
+   "lat": 35.1688,
+   "lng": -5.2636,
+   "summary": "مدينة جبلية بأزقة وبيوت مطلية بدرجات الأزرق.",
+   "summaryEn": "Mountain town with alleys and houses painted in shades of blue.",
+   "description": "تتدرج بيوت شفشاون على سفح جبال الريف مطلية بالأزرق والأبيض، وأزقتها الضيقة مليئة بالحرفيين والمقاهي الصغيرة. ساحة وطاء الحمام ومسجدها الكبير قلب المدينة القديمة. فوقها تطل القصبة وأطلال المسجد الإسباني على وادٍ أخضر.",
+   "history": "أُسست في القرن الخامس عشر حصناً ضد البرتغاليين واستقبلت أندلسيين ويهوداً مهاجرين.",
+   "importance": "أيقونة الشمال المغربي ووجهة عالمية للتصوير والهدوء الجبلي.",
+   "facts": [
+    "تشتهر بدرجات اللون الأزرق",
+    "تقع في جبال الريف",
+    "أُسست في القرن الخامس عشر"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Chefchaouen_26.10.2024.jpg/1280px-Chefchaouen_26.10.2024.jpg",
+     "author": "August Dominus",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chefchaouen_26.10.2024.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Chefchaouen%2C_Maroko_24._listopada_2024.jpg/1280px-Chefchaouen%2C_Maroko_24._listopada_2024.jpg",
+     "author": "August Dominus",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chefchaouen,_Maroko_24._listopada_2024.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chefchaouen"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-hercules-cave",
+   "type": "landmark",
+   "name": "مغارة هرقل",
+   "nameEn": "Cave of Hercules",
+   "region": "طنجة-تطوان-الحسيمة",
+   "regionEn": "Tanger-Tétouan-Al Hoceima",
+   "city": "طنجة",
+   "cityEn": "Tangier",
+   "category": "طبيعي",
+   "lat": 35.759,
+   "lng": -5.939,
+   "summary": "مغارة بحرية قرب رأس سبارطيل تفتح على الأطلسي.",
+   "summaryEn": "Sea cave near Cape Spartel opening onto the Atlantic.",
+   "description": "تقع المغارة على ساحل الأطلسي غرب طنجة، ومدخلها البحري يشبه خريطة أفريقيا عند النظر من الداخل. تربطها الأساطير ب هرقل الذي فصل بين قارتين عند مضيق جبل طارق. قربها رأس سبارطيل حيث يلتقي البحر المتوسط بالمحيط.",
+   "history": "عرفها الفينيقيون والرومان، واستُخدمت محاجر حجر عبر العصور.",
+   "importance": "معلم أسطوري وطبيعي من أشهر معالم طنجة الساحلية.",
+   "facts": [
+    "قرب رأس سبارطيل",
+    "مدخلها البحري يشبه خريطة أفريقيا",
+    "ترتبط بأسطورة هرقل"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Cuevas_de_H%C3%A9rcules%2C_Cabo_Espartel%2C_Marruecos%2C_2015-12-11%2C_DD_07-09_HDR.JPG/1280px-Cuevas_de_H%C3%A9rcules%2C_Cabo_Espartel%2C_Marruecos%2C_2015-12-11%2C_DD_07-09_HDR.JPG",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cuevas_de_H%C3%A9rcules,_Cabo_Espartel,_Marruecos,_2015-12-11,_DD_07-09_HDR.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/The_caves_of_Hercules%2C_Morocco.jpg/1280px-The_caves_of_Hercules%2C_Morocco.jpg",
+     "author": "Pierre Nordström",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_caves_of_Hercules,_Morocco.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Caves_of_Hercules"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-agadir-oufella",
+   "type": "landmark",
+   "name": "قصبة أكادير أوفلا",
+   "nameEn": "Agadir Oufella Kasbah",
+   "region": "سوس-ماسة",
+   "regionEn": "Souss-Massa",
+   "city": "أكادير",
+   "cityEn": "Agadir",
+   "category": "أثري",
+   "lat": 30.429,
+   "lng": -9.624,
+   "summary": "قصبة على تلة تطل على خليج أكادير والميناء.",
+   "summaryEn": "Kasbah on a hill overlooking Agadir bay and port.",
+   "description": "تقف أسوار القصبة على تلة فوق أكادير، ومنها يمتد منظر الخليج الرملي والميناء والمدينة الحديثة. هي بقايا أكادير القديمة التي دمرها زلزال عام 1960، وأعيد ترميم أسوارها وبوابتها. الصعود إليها عند الغروب يمنح أجمل إطلالة على الساحل.",
+   "history": "بُنيت في القرن السادس عشر في العهد السعدي لحماية الميناء من البرتغاليين.",
+   "importance": "ذاكرة أكادير القديمة وأفضل نقطة إطلالة على المدينة.",
+   "facts": [
+    "دمر زلزال 1960 المدينة القديمة حولها",
+    "تطل على الخليج والميناء",
+    "أصلها من العهد السعدي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Kasbah_of_Agadir_Oufella.jpg/1280px-Kasbah_of_Agadir_Oufella.jpg",
+     "author": "Mwintirew",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kasbah_of_Agadir_Oufella.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Renovated_walls_-_Kasbah_of_Agadir_Oufella_2.jpg/1280px-Renovated_walls_-_Kasbah_of_Agadir_Oufella_2.jpg",
+     "author": "Abdeaitali",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Renovated_walls_-_Kasbah_of_Agadir_Oufella_2.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Agadir_Oufla"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-souss-massa-park",
+   "type": "landmark",
+   "name": "منتزه سوس ماسة الوطني",
+   "nameEn": "Souss-Massa National Park",
+   "region": "سوس-ماسة",
+   "regionEn": "Souss-Massa",
+   "city": "أكادير",
+   "cityEn": "Agadir",
+   "category": "طبيعي",
+   "lat": 30.083,
+   "lng": -9.65,
+   "summary": "منتزه ساحلي يحمي طائر أبو منجل الأصلع ومصب وادي ماسة.",
+   "summaryEn": "Coastal park protecting the northern bald ibis and Massa estuary.",
+   "description": "يمتد المنتزه على ساحل الأطلسي جنوب أكادير بين مصبي واديي سوس وماسة والكثبان والمنحدرات. يعيش فيه طائر أبو منجل الأصلع النادر وغزلان وطيور مهاجرة كثيرة. مساراته الهادئة تمر بقرى صيد وشواطئ برية بعيدة عن صخب المنتجعات.",
+   "history": "أُنشئ عام 1991 لحماية الطيور والأنظمة الساحلية في سوس.",
+   "importance": "ملاذ عالمي لطائر أبو منجل الأصلع المهدد بالانقراض.",
+   "facts": [
+    "أُنشئ عام 1991",
+    "يحمي أبو منجل الأصلع",
+    "يضم مصب وادي ماسة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Greater_Flamingo_Feeding_Oued_Massa_Oct25_A7CR_08274.jpg/1280px-Greater_Flamingo_Feeding_Oued_Massa_Oct25_A7CR_08274.jpg",
+     "author": "This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but please ment",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Greater_Flamingo_Feeding_Oued_Massa_Oct25_A7CR_08274.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Little_Egret_Souss-Massa_Park_Oct25_A7CR_08141.jpg/1280px-Little_Egret_Souss-Massa_Park_Oct25_A7CR_08141.jpg",
+     "author": "Timothy A. Gonsalves",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Little_Egret_Souss-Massa_Park_Oct25_A7CR_08141.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Souss-Massa_National_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-ait-benhaddou",
+   "type": "landmark",
+   "name": "قصر آيت بن حدو",
+   "nameEn": "Aït Benhaddou",
+   "region": "درعة-تافيلالت",
+   "regionEn": "Drâa-Tafilalet",
+   "city": "ورزازات",
+   "cityEn": "Ouarzazate",
+   "category": "مدن تاريخية",
+   "lat": 31.047,
+   "lng": -7.129,
+   "summary": "قصر طيني محصن على طريق القوافل بين الصحراء ومراكش.",
+   "summaryEn": "Fortified earthen ksar on the caravan route between desert and Marrakech.",
+   "description": "تتكدس بيوت القصر الطينية الحمراء على تلة فوق وادي أونيلا، تحيط بها أسوار وأبراج مزخرفة. أزقته الصاعدة تنتهي بمخزن جماعي يطل على النخيل والجبال. ظهر القصر في أفلام عالمية كثيرة حتى صار صورة المغرب الصحراوي الأشهر.",
+   "history": "ازدهر منذ القرن الحادي عشر محطة لقوافل الذهب والملح عبر الأطلس.",
+   "importance": "موقع تراث عالمي ونموذج فريد للعمارة الطينية في جنوب المغرب.",
+   "facts": [
+    "مدرج في التراث العالمي",
+    "كان محطة قوافل عبر الأطلس",
+    "ظهر في أفلام عالمية عديدة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ait_Zineb_-_Ksar_of_A%C3%AFt_Benhaddou_-_20190716174408.jpg/1280px-Ait_Zineb_-_Ksar_of_A%C3%AFt_Benhaddou_-_20190716174408.jpg",
+     "author": "C messier",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ait_Zineb_-_Ksar_of_A%C3%AFt_Benhaddou_-_20190716174408.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/A%C3%AFt_Benhaddou%2C_a_Kasbah.JPG",
+     "author": "Donar Reiskoffer",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:A%C3%AFt_Benhaddou,_a_Kasbah.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/A%C3%AFt_Benhaddou"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-todra-gorge",
+   "type": "landmark",
+   "name": "مضايق تودغا",
+   "nameEn": "Todra Gorge",
+   "region": "درعة-تافيلالت",
+   "regionEn": "Drâa-Tafilalet",
+   "city": "تنغير",
+   "cityEn": "Tinghir",
+   "category": "طبيعي",
+   "lat": 31.589,
+   "lng": -5.593,
+   "summary": "مضيق صخري ضيق تعبره مياه وادي تودغا قرب تنغير.",
+   "summaryEn": "Narrow rocky gorge crossed by the Todra river near Tinghir.",
+   "description": "ترتفع جدران الحجر الجيري مئات الأمتار فوق مجرى وادٍ صافٍ يضيق حتى يكاد يلامس الصخر. على ضفافه نخيل وقرى طينية، ويقصده متسلقو الصخور من أنحاء العالم. ضوء الصباح يلون الجدران بالوردي والذهبي في مشهد مهيب.",
+   "history": "نحتت المياه المضيق عبر ملايين السنين في جبال الأطلس الكبير الشرقي.",
+   "importance": "من أشهر المضايق الطبيعية في المغرب ووجهة تسلق عالمية.",
+   "facts": [
+    "جدرانه ترتفع مئات الأمتار",
+    "يمر به وادي تودغا",
+    "قرب واحة تنغير"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Gorge_de_todgha.JPG/1280px-Gorge_de_todgha.JPG",
+     "author": "Loukili fatima zahra",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gorge_de_todgha.JPG"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Gorges_du_todra.jpg",
+     "author": "Hans Peter Schaefer Url : http://www.reserv-a-rt.de . Hps-poll at de.wikipedia",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gorges_du_todra.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Todgha_Gorge"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-saidia-beach",
+   "type": "landmark",
+   "name": "شاطئ السعيدية",
+   "nameEn": "Saidia Beach",
+   "region": "الجهة الشرقية",
+   "regionEn": "Oriental",
+   "city": "السعيدية",
+   "cityEn": "Saidia",
+   "category": "ساحلي",
+   "lat": 35.085,
+   "lng": -2.232,
+   "summary": "شاطئ رملي طويل على البحر المتوسط شرق المغرب.",
+   "summaryEn": "Long sandy Mediterranean beach in eastern Morocco.",
+   "description": "يمتد شاطئ السعيدية رمالاً ذهبية على مياه المتوسط الهادئة قرب مصب وادي ملوية. كورنيشه وماريناه يستقبلان المصطافين من وجدة وبركان صيفاً. قرب الشاطئ محمية مصب ملوية للطيور المهاجرة تضيف بعداً طبيعياً للزيارة.",
+   "history": "تطورت السعيدية منتجعاً ساحلياً في العقود الأخيرة مع الحفاظ على شاطئها الطويل.",
+   "importance": "لقبها الجوهرة الزرقاء وهي أشهر شواطئ شرق المغرب.",
+   "facts": [
+    "تُلقب بالجوهرة الزرقاء",
+    "قرب مصب وادي ملوية",
+    "شاطئها من الأطول على المتوسط المغربي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Saidia_MOROCCO_BEACH.jpg/1280px-Saidia_MOROCCO_BEACH.jpg",
+     "author": "Assia ouajdi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Saidia_MOROCCO_BEACH.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Sa%C3%AFdia_Beach%2C_Morocco.jpg/1280px-Sa%C3%AFdia_Beach%2C_Morocco.jpg",
+     "author": "Youssef Aouni",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sa%C3%AFdia_Beach,_Morocco.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Saïdia",
+     "url": "https://en.wikipedia.org/wiki/Sa%C3%AFdia"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-oujda-medina",
+   "type": "landmark",
+   "name": "مدينة وجدة القديمة",
+   "nameEn": "Oujda Old Medina",
+   "region": "الجهة الشرقية",
+   "regionEn": "Oriental",
+   "city": "وجدة",
+   "cityEn": "Oujda",
+   "category": "مدن تاريخية",
+   "lat": 34.683,
+   "lng": -1.911,
+   "summary": "مدينة قديمة بأسوار وأسواق ومسجد كبير في شرق المغرب.",
+   "summaryEn": "Old medina with walls, souks and a grand mosque in eastern Morocco.",
+   "description": "تحيط الأسوار بوجدة القديمة، وبواباتها مثل باب سيدي عبد الوهاب تفتح على أسواق ضيقة ومقاهٍ شعبية. المسجد الكبير ومدرسته المرينية قلب المدينة الروحي منذ قرون. أجواؤها أندلسية جزائرية الطابع بحكم موقعها الحدودي وتاريخها التجاري.",
+   "history": "أُسست في القرن العاشر الميلادي وتناوب عليها المرابطون والمرينيون والعثمانيون مجاورةً.",
+   "importance": "عاصمة الشرق المغربي وذاكرته الحدودية والتجارية.",
+   "facts": [
+    "فيها باب سيدي عبد الوهاب",
+    "مسجدها الكبير من العهد المريني",
+    "قريبة من الحدود الجزائرية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Oujda._medina._ruelle.JPG/1280px-Oujda._medina._ruelle.JPG",
+     "author": "Iznassen",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Oujda._medina._ruelle.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Remparts_medina_Oujda_Brahim_FARAJI.jpg/1280px-Remparts_medina_Oujda_Brahim_FARAJI.jpg",
+     "author": "Farajiibrahim",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Remparts_medina_Oujda_Brahim_FARAJI.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Oujda",
+     "url": "https://en.wikipedia.org/wiki/Oujda"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "ma-sofitel-rabat",
+   "type": "hotel",
+   "name": "فندق سوفيتيل الرباط حديقة الورود",
+   "nameEn": "Sofitel Rabat Jardin des Roses",
+   "region": "الرباط-سلا-القنيطرة",
+   "regionEn": "Rabat-Salé-Kénitra",
+   "city": "الرباط",
+   "cityEn": "Rabat",
+   "category": "فندق",
+   "lat": 33.994,
+   "lng": -6.833,
+   "summary": "فندق في الرباط بمنطقة الرباط-سلا-القنيطرة.",
+   "summaryEn": "Hotel in Rabat, Rabat-Salé-Kénitra region.",
+   "description": "يقع فندق سوفيتيل الرباط حديقة الورود في الرباط ضمن منطقة الرباط-سلا-القنيطرة، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في الرباط يستقبل زوار منطقة الرباط-سلا-القنيطرة.",
+   "importance": "خيار إقامة لزوار الرباط ومعالم الرباط-سلا-القنيطرة.",
+   "facts": [
+    "يقع في الرباط",
+    "ضمن منطقة الرباط-سلا-القنيطرة",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Rabat",
+     "url": "https://en.wikipedia.org/wiki/Rabat"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-four-seasons-casablanca",
+   "type": "hotel",
+   "name": "فندق فور سيزونز الدار البيضاء",
+   "nameEn": "Four Seasons Hotel Casablanca",
+   "region": "الدار البيضاء-سطات",
+   "regionEn": "Casablanca-Settat",
+   "city": "الدار البيضاء",
+   "cityEn": "Casablanca",
+   "category": "فندق",
+   "lat": 33.602,
+   "lng": -7.663,
+   "summary": "فندق في الدار البيضاء بمنطقة الدار البيضاء-سطات.",
+   "summaryEn": "Hotel in Casablanca, Casablanca-Settat region.",
+   "description": "يقع فندق فور سيزونز الدار البيضاء في الدار البيضاء ضمن منطقة الدار البيضاء-سطات، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في الدار البيضاء يستقبل زوار منطقة الدار البيضاء-سطات.",
+   "importance": "خيار إقامة لزوار الدار البيضاء ومعالم الدار البيضاء-سطات.",
+   "facts": [
+    "يقع في الدار البيضاء",
+    "ضمن منطقة الدار البيضاء-سطات",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Casablanca",
+     "url": "https://en.wikipedia.org/wiki/Casablanca"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-la-mamounia",
+   "type": "hotel",
+   "name": "فندق المأمونية مراكش",
+   "nameEn": "La Mamounia Marrakech",
+   "region": "مراكش-آسفي",
+   "regionEn": "Marrakech-Safi",
+   "city": "مراكش",
+   "cityEn": "Marrakech",
+   "category": "فندق",
+   "lat": 31.622,
+   "lng": -7.998,
+   "summary": "فندق في مراكش بمنطقة مراكش-آسفي.",
+   "summaryEn": "Hotel in Marrakech, Marrakech-Safi region.",
+   "description": "يقع فندق المأمونية مراكش في مراكش ضمن منطقة مراكش-آسفي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في مراكش يستقبل زوار منطقة مراكش-آسفي.",
+   "importance": "خيار إقامة لزوار مراكش ومعالم مراكش-آسفي.",
+   "facts": [
+    "يقع في مراكش",
+    "ضمن منطقة مراكش-آسفي",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Entrance_to_Hotel_Mamounia.jpeg/1280px-Entrance_to_Hotel_Mamounia.jpeg",
+     "author": "Abderrahman Ait Ali",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Entrance_to_Hotel_Mamounia.jpeg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/La_Mamounia_interior.jpg/1280px-La_Mamounia_interior.jpg",
+     "author": "Pi3.124",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:La_Mamounia_interior.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/La_Mamounia"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-palais-faraj-fes",
+   "type": "hotel",
+   "name": "فندق قصر فرج فاس",
+   "nameEn": "Palais Faraj Fes",
+   "region": "فاس-مكناس",
+   "regionEn": "Fès-Meknès",
+   "city": "فاس",
+   "cityEn": "Fes",
+   "category": "فندق",
+   "lat": 34.064,
+   "lng": -4.984,
+   "summary": "فندق في فاس بمنطقة فاس-مكناس.",
+   "summaryEn": "Hotel in Fes, Fès-Meknès region.",
+   "description": "يقع فندق قصر فرج فاس في فاس ضمن منطقة فاس-مكناس، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في فاس يستقبل زوار منطقة فاس-مكناس.",
+   "importance": "خيار إقامة لزوار فاس ومعالم فاس-مكناس.",
+   "facts": [
+    "يقع في فاس",
+    "ضمن منطقة فاس-مكناس",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Fez, Morocco",
+     "url": "https://en.wikipedia.org/wiki/Fez,_Morocco"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-fairmont-tazi-tangier",
+   "type": "hotel",
+   "name": "فندق فيرمونت قصر التازي طنجة",
+   "nameEn": "Fairmont Tazi Palace Tangier",
+   "region": "طنجة-تطوان-الحسيمة",
+   "regionEn": "Tanger-Tétouan-Al Hoceima",
+   "city": "طنجة",
+   "cityEn": "Tangier",
+   "category": "فندق",
+   "lat": 35.783,
+   "lng": -5.819,
+   "summary": "فندق في طنجة بمنطقة طنجة-تطوان-الحسيمة.",
+   "summaryEn": "Hotel in Tangier, Tanger-Tétouan-Al Hoceima region.",
+   "description": "يقع فندق فيرمونت قصر التازي طنجة في طنجة ضمن منطقة طنجة-تطوان-الحسيمة، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في طنجة يستقبل زوار منطقة طنجة-تطوان-الحسيمة.",
+   "importance": "خيار إقامة لزوار طنجة ومعالم طنجة-تطوان-الحسيمة.",
+   "facts": [
+    "يقع في طنجة",
+    "ضمن منطقة طنجة-تطوان-الحسيمة",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Tangier",
+     "url": "https://en.wikipedia.org/wiki/Tangier"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-sofitel-agadir-thalassa",
+   "type": "hotel",
+   "name": "فندق سوفيتيل أكادير ثالاسا",
+   "nameEn": "Sofitel Agadir Thalassa Sea and Spa",
+   "region": "سوس-ماسة",
+   "regionEn": "Souss-Massa",
+   "city": "أكادير",
+   "cityEn": "Agadir",
+   "category": "فندق",
+   "lat": 30.403,
+   "lng": -9.599,
+   "summary": "فندق في أكادير بمنطقة سوس-ماسة.",
+   "summaryEn": "Hotel in Agadir, Souss-Massa region.",
+   "description": "يقع فندق سوفيتيل أكادير ثالاسا في أكادير ضمن منطقة سوس-ماسة، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أكادير يستقبل زوار منطقة سوس-ماسة.",
+   "importance": "خيار إقامة لزوار أكادير ومعالم سوس-ماسة.",
+   "facts": [
+    "يقع في أكادير",
+    "ضمن منطقة سوس-ماسة",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Hotel_Sofitel_Agadir_Thalassa_Sea_%26_Spa_-_sea_view.png/1280px-Hotel_Sofitel_Agadir_Thalassa_Sea_%26_Spa_-_sea_view.png",
+     "author": "Buonasera",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Sofitel_Agadir_Thalassa_Sea_%26_Spa_-_sea_view.png"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Interior%2C_lobby_Sofitel_Agadir_Thalassa_Sea_%26_Spa.png",
+     "author": "Buonasera",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Interior,_lobby_Sofitel_Agadir_Thalassa_Sea_%26_Spa.png"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Thalassa_Sea_%26_Spa"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-xaluca-arfoud",
+   "type": "hotel",
+   "name": "فندق قصبة خالوكا أرفود",
+   "nameEn": "Kasbah Hotel Xaluca Arfoud",
+   "region": "درعة-تافيلالت",
+   "regionEn": "Drâa-Tafilalet",
+   "city": "أرفود",
+   "cityEn": "Arfoud",
+   "category": "فندق",
+   "lat": 31.431,
+   "lng": -4.231,
+   "summary": "فندق في أرفود بمنطقة درعة-تافيلالت.",
+   "summaryEn": "Hotel in Arfoud, Drâa-Tafilalet region.",
+   "description": "يقع فندق قصبة خالوكا أرفود في أرفود ضمن منطقة درعة-تافيلالت، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أرفود يستقبل زوار منطقة درعة-تافيلالت.",
+   "importance": "خيار إقامة لزوار أرفود ومعالم درعة-تافيلالت.",
+   "facts": [
+    "يقع في أرفود",
+    "ضمن منطقة درعة-تافيلالت",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Erfoud",
+     "url": "https://en.wikipedia.org/wiki/Erfoud"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ma-atlas-orient-oujda",
+   "type": "hotel",
+   "name": "فندق أطلس أورينت وجدة",
+   "nameEn": "Atlas Orient Oujda",
+   "region": "الجهة الشرقية",
+   "regionEn": "Oriental",
+   "city": "وجدة",
+   "cityEn": "Oujda",
+   "category": "فندق",
+   "lat": 34.681,
+   "lng": -1.908,
+   "summary": "فندق في وجدة بمنطقة الجهة الشرقية.",
+   "summaryEn": "Hotel in Oujda, Oriental region.",
+   "description": "يقع فندق أطلس أورينت وجدة في وجدة ضمن منطقة الجهة الشرقية، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في وجدة يستقبل زوار منطقة الجهة الشرقية.",
+   "importance": "خيار إقامة لزوار وجدة ومعالم الجهة الشرقية.",
+   "facts": [
+    "يقع في وجدة",
+    "ضمن منطقة الجهة الشرقية",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Oujda",
+     "url": "https://en.wikipedia.org/wiki/Oujda"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدرهم المغربي (MAD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ]
+}

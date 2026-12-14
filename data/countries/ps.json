@@ -1,0 +1,1542 @@
+{
+ "code": "ps",
+ "name": "فلسطين",
+ "nameEn": "Palestine",
+ "capital": "القدس",
+ "capitalEn": "Jerusalem",
+ "currency": "شيكل",
+ "language": "العربية",
+ "tagline": "أرض الزيتون والمدن العريقة",
+ "taglineEn": "Land of olives and ancient cities",
+ "about": "فلسطين أرض تاريخية على الساحل الشرقي للبحر المتوسط، عاصمتها القدس ولغتها العربية وعملتها المتداولة الشيكل. تضم مدناً من أقدم مدن العالم مثل أريحا والقدس والخليل وغزة ونابلس وبيت لحم، وتراثاً غنياً من العمارة الحجرية والتطريز والحرف والمطبخ الشامي، وتلال زيتون وساحلاً وغوراً خصيباً.",
+ "aboutEn": "Palestine is a historic land on the eastern Mediterranean coast. Its capital is Jerusalem, its language Arabic, and its circulating currency the shekel. It holds some of the world's oldest cities — Jericho, Jerusalem, Hebron, Gaza, Nablus and Bethlehem — with rich stone architecture, embroidery, crafts, Levantine cuisine, olive hills, a coast and a fertile valley.",
+ "heritage": [
+  {
+   "title": "مدن من أقدم مدن العالم",
+   "text": "أريحا والقدس والخليل وغزة ونابلس مدن مأهولة منذ آلاف السنين، وتل السلطان في أريحا شاهد على نشأة الاستقرار والزراعة في العالم."
+  },
+  {
+   "title": "التراث العالمي",
+   "text": "تضم فلسطين مواقع تراث عالمي منها القدس القديمة وكنيسة المهد والخليل القديمة وتل السلطان، تجمع العمارة الدينية والمدن الحجرية والتلال المدرجة."
+  },
+  {
+   "title": "التطريز والثوب الفلسطيني",
+   "text": "التطريز الفلسطيني فن تراثي تختلف ألوانه ورسومه بين المناطق، وأدرجته اليونسكو في قائمة التراث الثقافي غير المادي."
+  },
+  {
+   "title": "الحرف والمطبخ",
+   "text": "تشتهر فلسطين بصابون نابلس وزجاج الخليل وخزفها وخشب زيتون بيت لحم، وبأطباق المسخن والمقلوبة والكنافة النابلسية."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO World Heritage Centre – Palestine",
+   "url": "https://whc.unesco.org/en/statesparties/ps"
+  },
+  {
+   "name": "Wikipedia – Palestine",
+   "url": "https://en.wikipedia.org/wiki/Palestine"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg/1280px-Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg",
+   "author": "Godot13",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg",
+   "placeName": "قبة الصخرة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/ISR-2013-Jerusalem-Holy_Sepulchre-dome.jpg/1280px-ISR-2013-Jerusalem-Holy_Sepulchre-dome.jpg",
+   "author": "Godot13",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:ISR-2013-Jerusalem-Holy_Sepulchre-dome.jpg",
+   "placeName": "كنيسة القيامة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Church_of_the_Nativity_%287703592746%29.jpg/1280px-Church_of_the_Nativity_%287703592746%29.jpg",
+   "author": "Neil Ward",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_(7703592746).jpg",
+   "placeName": "كنيسة المهد"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Palestine-2013-Aerial-Mar_Saba_Monastery.jpg/1280px-Palestine-2013-Aerial-Mar_Saba_Monastery.jpg",
+   "author": "Godot13",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Palestine-2013-Aerial-Mar_Saba_Monastery.jpg",
+   "placeName": "دير مار سابا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Hebron_Cave_of_the_Patriarchs.jpg/1280px-Hebron_Cave_of_the_Patriarchs.jpg",
+   "author": "Utilisateur:Djampa - User:Djampa",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg",
+   "placeName": "المسجد الإبراهيمي"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Old_city_of_Hebron.jpg",
+   "author": "Lelyan Abu Snenah",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_city_of_Hebron.jpg",
+   "placeName": "الخليل القديمة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Old_city_nablus%2C_old_houses.jpg/1280px-Old_city_nablus%2C_old_houses.jpg",
+   "author": "Razein99",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_city_nablus,_old_houses.jpg",
+   "placeName": "نابلس القديمة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Jacob%27s_Well_in_2013.jpg/1280px-Jacob%27s_Well_in_2013.jpg",
+   "author": "Jeremiah K Garrett",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Jacob%27s_Well_in_2013.jpg",
+   "placeName": "بئر يعقوب"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Jericho-5959-hisham-palace.jpg/1280px-Jericho-5959-hisham-palace.jpg",
+   "author": "Bukvoed",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Jericho-5959-hisham-palace.jpg",
+   "placeName": "قصر هشام"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Tell_es-Sultan%2C_Jericho%2C_Palestine2.jpg/1280px-Tell_es-Sultan%2C_Jericho%2C_Palestine2.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Tell_es-Sultan,_Jericho,_Palestine2.jpg",
+   "placeName": "تل السلطان (أريحا القديمة)"
+  }
+ ],
+ "regions": [
+  {
+   "name": "القدس",
+   "nameEn": "Jerusalem",
+   "capital": "القدس",
+   "capitalEn": "Jerusalem",
+   "about": "مدينة تاريخية ببلدة قديمة مسوّرة تضم قبة الصخرة والمسجد الأقصى وكنيسة القيامة وأسواقاً عريقة.",
+   "lat": 31.778,
+   "lng": 35.235,
+   "tagline": "البلدة القديمة وأسوارها",
+   "taglineEn": "The old city and its walls",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg/1280px-Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg",
+     "placeName": "قبة الصخرة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Jerusalem-2013%282%29-Temple_Mount-Dome_of_the_Rock_%28SE_exposure%29.jpg/1280px-Jerusalem-2013%282%29-Temple_Mount-Dome_of_the_Rock_%28SE_exposure%29.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013(2)-Temple_Mount-Dome_of_the_Rock_(SE_exposure).jpg",
+     "placeName": "قبة الصخرة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/ISR-2013-Jerusalem-Holy_Sepulchre-dome.jpg/1280px-ISR-2013-Jerusalem-Holy_Sepulchre-dome.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:ISR-2013-Jerusalem-Holy_Sepulchre-dome.jpg",
+     "placeName": "كنيسة القيامة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Catholicon%2C_Church_of_the_Holy_Sepulchre%2C_Jerusalem1.jpg/1280px-Catholicon%2C_Church_of_the_Holy_Sepulchre%2C_Jerusalem1.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Catholicon,_Church_of_the_Holy_Sepulchre,_Jerusalem1.jpg",
+     "placeName": "كنيسة القيامة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الثوب المقدسي المطرز",
+     "text": "يشتهر الثوب الفلسطيني المطرز بالتطريز الأحمر في منطقة القدس، وتلبس النساء الثوب مع الشال في المناسبات التراثية."
+    },
+    "food": {
+     "title": "الكعك بالسمسم والمقلوبة",
+     "text": "كعك القدس بالسمسم فطور المدينة الشهير، وتحضر المقلوبة والمسخن في البيوت والمطاعم القديمة."
+    }
+   }
+  },
+  {
+   "name": "بيت لحم",
+   "nameEn": "Bethlehem",
+   "capital": "بيت لحم",
+   "capitalEn": "Bethlehem",
+   "about": "مدينة كنيسة المهد والحرف الخشبية والصدفية، تحيط بها قرى وأديرة في البرية والتلال.",
+   "lat": 31.7054,
+   "lng": 35.2024,
+   "tagline": "مدينة المهد والحرف",
+   "taglineEn": "City of the Nativity and crafts",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Church_of_the_Nativity_%287703592746%29.jpg/1280px-Church_of_the_Nativity_%287703592746%29.jpg",
+     "author": "Neil Ward",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_(7703592746).jpg",
+     "placeName": "كنيسة المهد"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Bethlehem-Nativity-200.jpg/1280px-Bethlehem-Nativity-200.jpg",
+     "author": "Bukvoed",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bethlehem-Nativity-200.jpg",
+     "placeName": "كنيسة المهد"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Palestine-2013-Aerial-Mar_Saba_Monastery.jpg/1280px-Palestine-2013-Aerial-Mar_Saba_Monastery.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palestine-2013-Aerial-Mar_Saba_Monastery.jpg",
+     "placeName": "دير مار سابا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Aerial_view_of_Mar_Saba_02.jpg/1280px-Aerial_view_of_Mar_Saba_02.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Mar_Saba_02.jpg",
+     "placeName": "دير مار سابا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الثوب البيت لحمي",
+     "text": "يتميز ثوب بيت لحم بتطريز غني وخيوط ذهبية في صدر الثوب، وهو من أشهر الأثواب الفلسطينية التراثية."
+    },
+    "food": {
+     "title": "المسخن والقدرة",
+     "text": "يحضر المسخن بالدجاج والبصل وزيت الزيتون، وتشتهر المنطقة بالقدرة والمشاوي والحلويات الشرقية."
+    }
+   }
+  },
+  {
+   "name": "الخليل",
+   "nameEn": "Hebron",
+   "capital": "الخليل",
+   "capitalEn": "Hebron",
+   "about": "مدينة حجرية عريقة حول المسجد الإبراهيمي، تشتهر بالعنب والزجاج المنفوخ والخزف.",
+   "lat": 31.5326,
+   "lng": 35.0998,
+   "tagline": "العنب والزجاج والخزف",
+   "taglineEn": "Grapes, glass and pottery",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Hebron_Cave_of_the_Patriarchs.jpg/1280px-Hebron_Cave_of_the_Patriarchs.jpg",
+     "author": "Utilisateur:Djampa - User:Djampa",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg",
+     "placeName": "المسجد الإبراهيمي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Visit_a_Cave_of_the_Patriarchs_in_Hebron%2C_Palestine_18.jpg/1280px-Visit_a_Cave_of_the_Patriarchs_in_Hebron%2C_Palestine_18.jpg",
+     "author": "Daniel Ventura",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Visit_a_Cave_of_the_Patriarchs_in_Hebron,_Palestine_18.jpg",
+     "placeName": "المسجد الإبراهيمي"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Old_city_of_Hebron.jpg",
+     "author": "Lelyan Abu Snenah",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_city_of_Hebron.jpg",
+     "placeName": "الخليل القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Hebron_Old_city-souq.jpg/1280px-Hebron_Old_city-souq.jpg",
+     "author": "Obada A Zatari",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hebron_Old_city-souq.jpg",
+     "placeName": "الخليل القديمة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الثوب الخليلي",
+     "text": "يتميز الثوب الخليلي بتطريز كثيف بألوان دافئة ورسوم نباتية، ويلبس في الأعراس والمناسبات."
+    },
+    "food": {
+     "title": "القدرة الخليلية",
+     "text": "القدرة بالأرز واللحم في قدور فخارية أشهر أطباق الخليل، إلى جانب عنبها ودبسها المشهور."
+    }
+   }
+  },
+  {
+   "name": "نابلس",
+   "nameEn": "Nablus",
+   "capital": "نابلس",
+   "capitalEn": "Nablus",
+   "about": "مدينة بين جبلين ببلدة قديمة وأسواق ومصابن صابون، عاصمة الكنافة الفلسطينية.",
+   "lat": 32.2211,
+   "lng": 35.2544,
+   "tagline": "الصابون والكنافة",
+   "taglineEn": "Soap and kunafa",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Old_city_nablus%2C_old_houses.jpg/1280px-Old_city_nablus%2C_old_houses.jpg",
+     "author": "Razein99",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_city_nablus,_old_houses.jpg",
+     "placeName": "نابلس القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Old_city_in_Nablus_4.jpg/1280px-Old_city_in_Nablus_4.jpg",
+     "author": "Mohammad Hijjawi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_city_in_Nablus_4.jpg",
+     "placeName": "نابلس القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Jacob%27s_Well_in_2013.jpg/1280px-Jacob%27s_Well_in_2013.jpg",
+     "author": "Jeremiah K Garrett",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jacob%27s_Well_in_2013.jpg",
+     "placeName": "بئر يعقوب"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Jacob%27s_well_church_interior_with_dome.jpg/1280px-Jacob%27s_well_church_interior_with_dome.jpg",
+     "author": "Granke",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jacob%27s_well_church_interior_with_dome.jpg",
+     "placeName": "بئر يعقوب"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الثوب النابلسي",
+     "text": "تلبس النساء الثوب المطرز في المناسبات، وتشتهر نابلس بأسواق القماش والتطريز التقليدي."
+    },
+    "food": {
+     "title": "الكنافة النابلسية",
+     "text": "الكنافة بالجبن البلدي والقطر أشهر حلويات فلسطين، ويحضر المسخن والزرب في المنطقة."
+    }
+   }
+  },
+  {
+   "name": "أريحا",
+   "nameEn": "Jericho",
+   "capital": "أريحا",
+   "capitalEn": "Jericho",
+   "about": "واحة غور الأردن وأقدم مدن العالم، نخيل وينابيع وقصور أموية وتلال أثرية.",
+   "lat": 31.8611,
+   "lng": 35.4619,
+   "tagline": "الواحة وأقدم المدن",
+   "taglineEn": "The oasis and oldest city",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Jericho-5959-hisham-palace.jpg/1280px-Jericho-5959-hisham-palace.jpg",
+     "author": "Bukvoed",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jericho-5959-hisham-palace.jpg",
+     "placeName": "قصر هشام"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Jericho-6005-hisham-palace.jpg/1280px-Jericho-6005-hisham-palace.jpg",
+     "author": "Bukvoed",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jericho-6005-hisham-palace.jpg",
+     "placeName": "قصر هشام"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Tell_es-Sultan%2C_Jericho%2C_Palestine2.jpg/1280px-Tell_es-Sultan%2C_Jericho%2C_Palestine2.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tell_es-Sultan,_Jericho,_Palestine2.jpg",
+     "placeName": "تل السلطان (أريحا القديمة)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Jericho_Tell_es_Sultan_P1190770.JPG/1280px-Jericho_Tell_es_Sultan_P1190770.JPG",
+     "author": "Deror_avi",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jericho_Tell_es_Sultan_P1190770.JPG",
+     "placeName": "تل السلطان (أريحا القديمة)"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الزي الغوري",
+     "text": "يسود اللباس الخفيف المناسب لحرارة الغور، مع الثوب المطرز للنساء في المناسبات."
+    },
+    "food": {
+     "title": "تمر المجهول",
+     "text": "تشتهر أريحا بتمر المجهول والموز والحمضيات، وتحضر أطباق الخضار والسمك النهري من الأردن."
+    }
+   }
+  },
+  {
+   "name": "غزة",
+   "nameEn": "Gaza",
+   "capital": "غزة",
+   "capitalEn": "Gaza",
+   "about": "مدينة ساحلية عريقة على البحر المتوسط، مساجد وأسواق تاريخية وميناء وصيد بحري.",
+   "lat": 31.5017,
+   "lng": 34.4668,
+   "tagline": "مدينة البحر والتاريخ",
+   "taglineEn": "City of the sea and history",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Great_Mosque_of_Gaza_%28Omari_Mosque%29.jpg/1280px-Great_Mosque_of_Gaza_%28Omari_Mosque%29.jpg",
+     "author": "Dan Palraz",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Gaza_(Omari_Mosque).jpg",
+     "placeName": "المسجد العمري الكبير"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/AL_Omari_Mosque_in_Gaza_Palestine.jpg/1280px-AL_Omari_Mosque_in_Gaza_Palestine.jpg",
+     "author": "Assef Khozondar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:AL_Omari_Mosque_in_Gaza_Palestine.jpg",
+     "placeName": "المسجد العمري الكبير"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Pasha%27s_Palace_Museum_%28Qasr_al-Basha%29%2C_Gaza_City.jpg/1280px-Pasha%27s_Palace_Museum_%28Qasr_al-Basha%29%2C_Gaza_City.jpg",
+     "author": "Dan Palraz",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pasha%27s_Palace_Museum_(Qasr_al-Basha),_Gaza_City.jpg",
+     "placeName": "قصر الباشا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%A7%D8%B4%D8%A7_%D9%81%D9%8A_%D8%BA%D8%B2%D8%A9.jpg/1280px-%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%A7%D8%B4%D8%A7_%D9%81%D9%8A_%D8%BA%D8%B2%D8%A9.jpg",
+     "author": "Ramez Habboub",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%A7%D8%B4%D8%A7_%D9%81%D9%8A_%D8%BA%D8%B2%D8%A9.jpg",
+     "placeName": "قصر الباشا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الثوب الغزي",
+     "text": "يتميز الثوب في منطقة غزة بتطريز بألوان زاهية، وتلبسه النساء في المناسبات التراثية والأعراس."
+    },
+    "food": {
+     "title": "السمك والفلفل الحار",
+     "text": "تشتهر غزة بأطباق السمك والصيادية والفلفل الأحمر الحار، وبسلطة الدقة الغزية."
+    }
+   }
+  },
+  {
+   "name": "رام الله",
+   "nameEn": "Ramallah",
+   "capital": "رام الله",
+   "capitalEn": "Ramallah",
+   "about": "مدينة جبلية ثقافية شمال القدس، متاحف ومسارح وبلدات قديمة حولها مثل بيرزيت.",
+   "lat": 31.9038,
+   "lng": 35.2034,
+   "tagline": "مدينة الثقافة والتلال",
+   "taglineEn": "City of culture and hills",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Mahmoud_Darwish_Museum_IMG_4087.jpg/1280px-Mahmoud_Darwish_Museum_IMG_4087.jpg",
+     "author": "بدارين",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mahmoud_Darwish_Museum_IMG_4087.jpg",
+     "placeName": "متحف محمود درويش"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/PS-Mahmoud_Darwish_memorial%2C_Ramallah_%2811%29.JPG/1280px-PS-Mahmoud_Darwish_memorial%2C_Ramallah_%2811%29.JPG",
+     "author": "Soman",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:PS-Mahmoud_Darwish_memorial,_Ramallah_(11).JPG",
+     "placeName": "متحف محمود درويش"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Old_town_-_Birzeit_2.jpg/1280px-Old_town_-_Birzeit_2.jpg",
+     "author": "Beireke1",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_town_-_Birzeit_2.jpg",
+     "placeName": "بيرزيت القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Old_town_-_Birzeit.jpg/1280px-Old_town_-_Birzeit.jpg",
+     "author": "Beireke1",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_town_-_Birzeit.jpg",
+     "placeName": "بيرزيت القديمة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الثوب الرام اللهي",
+     "text": "يشتهر ثوب منطقة رام الله بتطريز أحمر على قماش كتاني، وهو من أقدم أنماط التطريز الفلسطيني."
+    },
+    "food": {
+     "title": "المسخن والزيتون",
+     "text": "يحضر المسخن بزيت زيتون التلال المحيطة، وتشتهر المنطقة بالعنب والتين والزيتون."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "ps-dome-of-the-rock",
+   "type": "landmark",
+   "name": "قبة الصخرة",
+   "nameEn": "Dome of the Rock",
+   "region": "القدس",
+   "regionEn": "Jerusalem",
+   "city": "القدس",
+   "cityEn": "Jerusalem",
+   "category": "ديني",
+   "lat": 31.778,
+   "lng": 35.2354,
+   "summary": "القبة الذهبية في قلب المسجد الأقصى بالقدس القديمة، من أقدم العمائر الإسلامية الباقية.",
+   "summaryEn": "The golden dome at the heart of Al-Aqsa Mosque compound in old Jerusalem, among the oldest surviving Islamic buildings.",
+   "description": "ترتفع قبة الصخرة الذهبية فوق صخرة المشرفة في وسط ساحات المسجد الأقصى، وتغطي جدرانها الخارجية بلاطات القيشاني الزرقاء والزخارف النباتية. بناؤها المثمن وقبتها المذهبة جعلاها العلامة البصرية الأشهر للقدس القديمة. داخلها تتعاقب الفسيفساء الأموية والزخارف عبر العصور في عمل فني استثنائي.",
+   "history": "بنيت في عهد الخليفة الأموي عبد الملك بن مروان واكتملت عام 691-692م، ورممت وزخرفت في عصور لاحقة منها العثماني.",
+   "importance": "من أقدم نماذج العمارة الإسلامية القائمة، وجزء من موقع القدس القديمة المدرج في التراث العالمي.",
+   "facts": [
+    "اكتمل بناؤها عام 691-692م في العهد الأموي",
+    "قبتها مغطاة بصفائح مذهبة",
+    "تقع في قلب ساحات المسجد الأقصى بالقدس القديمة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg/1280px-Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Jerusalem-2013%282%29-Temple_Mount-Dome_of_the_Rock_%28SE_exposure%29.jpg/1280px-Jerusalem-2013%282%29-Temple_Mount-Dome_of_the_Rock_%28SE_exposure%29.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013(2)-Temple_Mount-Dome_of_the_Rock_(SE_exposure).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Jerusalem-2013-Temple_Mount-Dome_of_the_Rock-Detail_01.jpg/1280px-Jerusalem-2013-Temple_Mount-Dome_of_the_Rock-Detail_01.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Dome_of_the_Rock-Detail_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/148"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dome_of_the_Rock"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-holy-sepulchre",
+   "type": "landmark",
+   "name": "كنيسة القيامة",
+   "nameEn": "Church of the Holy Sepulchre",
+   "region": "القدس",
+   "regionEn": "Jerusalem",
+   "city": "القدس",
+   "cityEn": "Jerusalem",
+   "category": "ديني",
+   "lat": 31.7785,
+   "lng": 35.2296,
+   "summary": "كنيسة تاريخية في الحي المسيحي بالقدس القديمة، مقصد للحجاج من أنحاء العالم.",
+   "summaryEn": "A historic church in the Christian Quarter of old Jerusalem, a destination for pilgrims worldwide.",
+   "description": "تقع كنيسة القيامة في الحي المسيحي من القدس القديمة، وتجمع تحت سقف واحد مواقع مرتبطة بتقاليد دينية مسيحية عريقة. داخلها كنائس ومصليات تديرها طوائف مسيحية مختلفة، وتعلوها قبة كبيرة ترى من أسطح المدينة القديمة. أزقة الأسواق المؤدية إليها جزء من تجربة زيارة القدس التاريخية.",
+   "history": "بنيت الكنيسة الأولى في القرن الرابع الميلادي في عهد قسطنطين، وأعيد بناؤها وترميمها مرات عدة عبر القرون.",
+   "importance": "من أهم الكنائس التاريخية في العالم وجزء من نسيج القدس القديمة المدرجة في التراث العالمي.",
+   "facts": [
+    "تقع في الحي المسيحي بالقدس القديمة",
+    "يعود أصل بنائها إلى القرن الرابع الميلادي",
+    "تديرها طوائف مسيحية متعددة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/ISR-2013-Jerusalem-Holy_Sepulchre-dome.jpg/1280px-ISR-2013-Jerusalem-Holy_Sepulchre-dome.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:ISR-2013-Jerusalem-Holy_Sepulchre-dome.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Catholicon%2C_Church_of_the_Holy_Sepulchre%2C_Jerusalem1.jpg/1280px-Catholicon%2C_Church_of_the_Holy_Sepulchre%2C_Jerusalem1.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Catholicon,_Church_of_the_Holy_Sepulchre,_Jerusalem1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/ISR-2013-Jerusalem-Church_of_the_Holy_Sepulchre-Candles.jpg/1280px-ISR-2013-Jerusalem-Church_of_the_Holy_Sepulchre-Candles.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:ISR-2013-Jerusalem-Church_of_the_Holy_Sepulchre-Candles.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/148"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-church-of-nativity",
+   "type": "landmark",
+   "name": "كنيسة المهد",
+   "nameEn": "Church of the Nativity",
+   "region": "بيت لحم",
+   "regionEn": "Bethlehem",
+   "city": "بيت لحم",
+   "cityEn": "Bethlehem",
+   "category": "ديني",
+   "lat": 31.7043,
+   "lng": 35.2076,
+   "summary": "كنيسة تاريخية في بيت لحم فوق مغارة المهد، وموقع تراث عالمي.",
+   "summaryEn": "A historic church in Bethlehem above the Grotto of the Nativity, and a World Heritage site.",
+   "description": "تقف كنيسة المهد في قلب بيت لحم القديمة بساحة المهد، وبابها المنخفض المعروف بباب التواضع يقود إلى صحن بأعمدة قديمة وفسيفساء جدارية. أسفل الكنيسة مغارة المهد التي يقصدها الزوار والحجاج من أنحاء العالم. حولها أسواق وورش خشب الزيتون والصدف التي تشتهر بها المدينة.",
+   "history": "بنيت الكنيسة الأولى في القرن الرابع الميلادي، وأعيد بناؤها في عهد جستنيان في القرن السادس، مع إضافات لاحقة.",
+   "importance": "أدرجتها اليونسكو مع طريق الحجاج ضمن التراث العالمي عام 2012.",
+   "facts": [
+    "موقع تراث عالمي منذ عام 2012",
+    "بابها الرئيس منخفض ويعرف بباب التواضع",
+    "تشتهر بيت لحم حولها بحرف خشب الزيتون والصدف"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Church_of_the_Nativity_%287703592746%29.jpg/1280px-Church_of_the_Nativity_%287703592746%29.jpg",
+     "author": "Neil Ward",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_(7703592746).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Bethlehem-Nativity-200.jpg/1280px-Bethlehem-Nativity-200.jpg",
+     "author": "Bukvoed",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bethlehem-Nativity-200.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Palestine%2C_Bethlehem%2C_Church_of_the_Nativity_or_Birthplace_of_Jesus_%281%29.jpg/1280px-Palestine%2C_Bethlehem%2C_Church_of_the_Nativity_or_Birthplace_of_Jesus_%281%29.jpg",
+     "author": "Britchi Mirela",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palestine,_Bethlehem,_Church_of_the_Nativity_or_Birthplace_of_Jesus_(1).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1433"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Church_of_the_Nativity"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-mar-saba",
+   "type": "landmark",
+   "name": "دير مار سابا",
+   "nameEn": "Mar Saba Monastery",
+   "region": "بيت لحم",
+   "regionEn": "Bethlehem",
+   "city": "بيت لحم",
+   "cityEn": "Bethlehem",
+   "category": "ديني",
+   "lat": 31.705,
+   "lng": 35.331,
+   "summary": "دير أثري معلق على منحدرات وادي قدرون في برية بيت لحم.",
+   "summaryEn": "An ancient monastery clinging to the cliffs of the Kidron Valley in the Bethlehem wilderness.",
+   "description": "يتدلى دير مار سابا على منحدر صخري في وادي قدرون شرق بيت لحم، بمبان حجرية وقباب تندمج مع لون الصخر. أسسه الراهب سابا في القرن الخامس الميلادي، وما يزال مأهولاً بالرهبان حتى اليوم. المنظر من الضفة المقابلة، خاصة عند الشروق والغروب، من أجمل مشاهد البرية الفلسطينية.",
+   "history": "تأسس الدير نحو عام 483م، وكان مركزاً للرهبنة والنسخ والترجمة في العصر البيزنطي.",
+   "importance": "نموذج حي للرهبنة الصحراوية البيزنطية وعمارة الأديرة المعلقة على المنحدرات.",
+   "facts": [
+    "تأسس نحو عام 483م",
+    "يقع في وادي قدرون شرق بيت لحم",
+    "ما يزال ديراً مأهولاً بالرهبان"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Palestine-2013-Aerial-Mar_Saba_Monastery.jpg/1280px-Palestine-2013-Aerial-Mar_Saba_Monastery.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palestine-2013-Aerial-Mar_Saba_Monastery.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Aerial_view_of_Mar_Saba_02.jpg/1280px-Aerial_view_of_Mar_Saba_02.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Mar_Saba_02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mar_saba.jpg/1280px-Mar_saba.jpg",
+     "author": "AnasNashashibi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mar_saba.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mar_Saba"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-ibrahimi-mosque",
+   "type": "landmark",
+   "name": "المسجد الإبراهيمي",
+   "nameEn": "Ibrahimi Mosque (Cave of the Patriarchs)",
+   "region": "الخليل",
+   "regionEn": "Hebron",
+   "city": "الخليل",
+   "cityEn": "Hebron",
+   "category": "ديني",
+   "lat": 31.5246,
+   "lng": 35.1107,
+   "summary": "مبنى حجري ضخم في الخليل القديمة يضم مقامات الأنبياء، وقلب موقع تراث عالمي.",
+   "summaryEn": "A massive stone building in old Hebron housing the patriarchs' tombs, heart of a World Heritage site.",
+   "description": "يقوم المسجد الإبراهيمي داخل سور حجري ضخم من العهد الهيرودي في قلب الخليل القديمة، تعلوه مئذنتان وقباب. يضم مقامات مرتبطة بإبراهيم وإسحاق ويعقوب وزوجاتهم في التقاليد الدينية. تحيط به أسواق البلدة القديمة ومحال الزجاج والخزف الخليلي الشهير.",
+   "history": "بني السور الحجري في القرن الأول قبل الميلاد، وتحول المبنى عبر العصور بين كنيسة ومسجد مع إضافات مملوكية وعثمانية.",
+   "importance": "قلب موقع الخليل القديمة المدرج في التراث العالمي عام 2017.",
+   "facts": [
+    "جزء من موقع تراث عالمي منذ عام 2017",
+    "سوره الحجري من العهد الهيرودي",
+    "تشتهر الخليل حوله بالزجاج المنفوخ والخزف"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Hebron_Cave_of_the_Patriarchs.jpg/1280px-Hebron_Cave_of_the_Patriarchs.jpg",
+     "author": "Utilisateur:Djampa - User:Djampa",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Visit_a_Cave_of_the_Patriarchs_in_Hebron%2C_Palestine_18.jpg/1280px-Visit_a_Cave_of_the_Patriarchs_in_Hebron%2C_Palestine_18.jpg",
+     "author": "Daniel Ventura",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Visit_a_Cave_of_the_Patriarchs_in_Hebron,_Palestine_18.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Visit_a_Cave_of_the_Patriarchs_in_Hebron%2C_Palestine_16.jpg/1280px-Visit_a_Cave_of_the_Patriarchs_in_Hebron%2C_Palestine_16.jpg",
+     "author": "Daniel Ventura",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Visit_a_Cave_of_the_Patriarchs_in_Hebron,_Palestine_16.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1565"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cave_of_the_Patriarchs"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-hebron-old-city",
+   "type": "landmark",
+   "name": "الخليل القديمة",
+   "nameEn": "Old City of Hebron",
+   "region": "الخليل",
+   "regionEn": "Hebron",
+   "city": "الخليل",
+   "cityEn": "Hebron",
+   "category": "مدن تاريخية",
+   "lat": 31.529,
+   "lng": 35.095,
+   "summary": "بلدة قديمة حجرية بأسواق مقنطرة وأحياء تاريخية حول المسجد الإبراهيمي.",
+   "summaryEn": "An old stone town with vaulted souqs and historic quarters around the Ibrahimi Mosque.",
+   "description": "تمتد الخليل القديمة بأحيائها الحجرية وأسواقها المقنطرة حول المسجد الإبراهيمي، ومنها سوق القزازين وسوق اللبن. بيوتها ذات القباب والعقود بنيت بالحجر المحلي عبر العصور المملوكية والعثمانية. ما تزال حرف الزجاج المنفوخ والخزف والجلود حية في ورشها وأسواقها.",
+   "history": "الخليل من أقدم مدن المنطقة، وازدهر نسيجها الحالي في العهدين المملوكي والعثماني على طرق التجارة والحج.",
+   "importance": "موقع تراث عالمي منذ عام 2017 لما يحفظه من نسيج عمراني وحرف تقليدية.",
+   "facts": [
+    "موقع تراث عالمي منذ عام 2017",
+    "تشتهر بالزجاج المنفوخ والخزف الخليلي",
+    "أسواقها مقنطرة وبيوتها حجرية مقببة"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Old_city_of_Hebron.jpg",
+     "author": "Lelyan Abu Snenah",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_city_of_Hebron.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Hebron_Old_city-souq.jpg/1280px-Hebron_Old_city-souq.jpg",
+     "author": "Obada A Zatari",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hebron_Old_city-souq.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/An_old_house_in_the_old_city_of_Hebron_99.jpg",
+     "author": "Morjana Jalal",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:An_old_house_in_the_old_city_of_Hebron_99.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1565"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hebron"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-nablus-old-city",
+   "type": "landmark",
+   "name": "نابلس القديمة",
+   "nameEn": "Old City of Nablus",
+   "region": "نابلس",
+   "regionEn": "Nablus",
+   "city": "نابلس",
+   "cityEn": "Nablus",
+   "category": "مدن تاريخية",
+   "lat": 32.218,
+   "lng": 35.263,
+   "summary": "بلدة قديمة بين جبلي عيبال وجرزيم، بأسواق وحمامات ومصابن صابون تاريخية.",
+   "summaryEn": "An old town between Mounts Ebal and Gerizim, with historic souqs, baths and soap factories.",
+   "description": "تقع نابلس القديمة في واد ضيق بين جبلي عيبال وجرزيم، بأزقة حجرية وأسواق مسقوفة وبيوت ذات أفنية داخلية. تشتهر بمصابن الصابون النابلسي المصنوع من زيت الزيتون، وبحماماتها التاريخية ومساجدها القديمة. الكنافة النابلسية بالجبن البلدي أشهر ما يتذوقه زائر أسواقها.",
+   "history": "أسست المدينة الرومانية نيابوليس عام 72م قرب شكيم القديمة، وازدهرت في العصور الإسلامية والعثمانية.",
+   "importance": "نموذج حي للمدينة الشامية التقليدية وحرفها، خاصة الصابون والحلويات.",
+   "facts": [
+    "تقع بين جبلي عيبال وجرزيم",
+    "تشتهر بالصابون النابلسي من زيت الزيتون",
+    "الكنافة النابلسية أشهر حلوياتها"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Old_city_nablus%2C_old_houses.jpg/1280px-Old_city_nablus%2C_old_houses.jpg",
+     "author": "Razein99",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_city_nablus,_old_houses.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Old_city_in_Nablus_4.jpg/1280px-Old_city_in_Nablus_4.jpg",
+     "author": "Mohammad Hijjawi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_city_in_Nablus_4.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Old_city_in_Nablus_8.jpg/1280px-Old_city_in_Nablus_8.jpg",
+     "author": "Mohammad Hijjawi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_city_in_Nablus_8.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nablus"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-jacobs-well",
+   "type": "landmark",
+   "name": "بئر يعقوب",
+   "nameEn": "Jacob's Well",
+   "region": "نابلس",
+   "regionEn": "Nablus",
+   "city": "نابلس",
+   "cityEn": "Nablus",
+   "category": "ديني",
+   "lat": 32.209,
+   "lng": 35.285,
+   "summary": "بئر تاريخية وكنيسة في شرق نابلس قرب موقع شكيم القديمة.",
+   "summaryEn": "A historic well and church in eastern Nablus near ancient Shechem.",
+   "description": "تقع بئر يعقوب في شرق نابلس أسفل كنيسة أرثوذكسية حديثة البناء على الطراز البيزنطي، وتنزل إليها درجات إلى سرداب البئر العميقة. يرتبط الموقع بتقاليد دينية قديمة وبمدينة شكيم المجاورة عند سفح جبل جرزيم. المكان محطة هادئة تجمع بين الأثر والطبيعة الخضراء حول نابلس.",
+   "history": "عرفت البئر منذ عصور قديمة، وبنيت فوقها كنائس في العهدين البيزنطي والصليبي ثم الكنيسة الحالية في القرن العشرين.",
+   "importance": "معلم ديني وتاريخي يربط نابلس الحديثة بشكيم القديمة وتاريخ المنطقة المبكر.",
+   "facts": [
+    "تقع قرب موقع شكيم القديمة",
+    "تعلوها كنيسة على الطراز البيزنطي",
+    "عند سفح جبل جرزيم شرق نابلس"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Jacob%27s_Well_in_2013.jpg/1280px-Jacob%27s_Well_in_2013.jpg",
+     "author": "Jeremiah K Garrett",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jacob%27s_Well_in_2013.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Jacob%27s_well_church_interior_with_dome.jpg/1280px-Jacob%27s_well_church_interior_with_dome.jpg",
+     "author": "Granke",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jacob%27s_well_church_interior_with_dome.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Jacob%27s_well.jpg/1280px-Jacob%27s_well.jpg",
+     "author": "Granke",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jacob%27s_well.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jacob%27s_Well"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-hisham-palace",
+   "type": "landmark",
+   "name": "قصر هشام",
+   "nameEn": "Hisham's Palace",
+   "region": "أريحا",
+   "regionEn": "Jericho",
+   "city": "أريحا",
+   "cityEn": "Jericho",
+   "category": "أثري",
+   "lat": 31.882,
+   "lng": 35.46,
+   "summary": "قصر أموي في أريحا يشتهر بفسيفساء شجرة الحياة وحماماته المزخرفة.",
+   "summaryEn": "An Umayyad palace in Jericho famed for its Tree of Life mosaic and decorated baths.",
+   "description": "يقع قصر هشام شمال أريحا، وهو مجمع أموي ضخم يضم قصراً وحمامات وجامعاً وبقايا أسوار وأبراج. أشهر ما فيه فسيفساء أرضية الحمامات الكبيرة ولوحة شجرة الحياة التي تعد من روائع الفسيفساء الإسلامية المبكرة. الزخارف الجصية والحجرية المنحوتة المعروضة في الموقع تظهر ذوق البلاط الأموي وفنونه.",
+   "history": "بني القصر في القرن الثامن الميلادي في عهد الخليفة هشام بن عبد الملك أو الوليد بن يزيد، وتضرر بزلزال قبل اكتماله.",
+   "importance": "من أهم شواهد العمارة والفن الأموي في فلسطين، وفسيفساؤه ذات قيمة عالمية.",
+   "facts": [
+    "يعود إلى العصر الأموي في القرن الثامن الميلادي",
+    "يشتهر بفسيفساء شجرة الحياة",
+    "يقع شمال مدينة أريحا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Jericho-5959-hisham-palace.jpg/1280px-Jericho-5959-hisham-palace.jpg",
+     "author": "Bukvoed",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jericho-5959-hisham-palace.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Jericho-6005-hisham-palace.jpg/1280px-Jericho-6005-hisham-palace.jpg",
+     "author": "Bukvoed",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jericho-6005-hisham-palace.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Jericho-6012-hisham-palace.jpg/1280px-Jericho-6012-hisham-palace.jpg",
+     "author": "Bukvoed",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jericho-6012-hisham-palace.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hisham%27s_Palace"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-tell-es-sultan",
+   "type": "landmark",
+   "name": "تل السلطان (أريحا القديمة)",
+   "nameEn": "Tell es-Sultan (Ancient Jericho)",
+   "region": "أريحا",
+   "regionEn": "Jericho",
+   "city": "أريحا",
+   "cityEn": "Jericho",
+   "category": "أثري",
+   "lat": 31.871,
+   "lng": 35.444,
+   "summary": "تل أثري في أريحا من أقدم مدن العالم، ببرج حجري من العصر الحجري الحديث.",
+   "summaryEn": "An archaeological mound in Jericho, among the world's oldest cities, with a Neolithic stone tower.",
+   "description": "يرتفع تل السلطان غرب أريحا الحديثة قرب عين السلطان، وتكشف طبقاته عن استيطان يعود إلى أكثر من عشرة آلاف عام. يبرز فيه البرج الحجري الدائري من العصر الحجري الحديث وأسوار متعاقبة من عصور لاحقة. من قمة التل يطل الزائر على واحة أريحا وجبل قرنطل وغور الأردن.",
+   "history": "بدأ الاستيطان في الموقع في العصر الحجري الحديث، وتعاقبت عليه مدن الكنعانيين وعصور لاحقة حتى العصر البيزنطي.",
+   "importance": "أدرجته اليونسكو ضمن التراث العالمي عام 2023 بوصفه شاهداً على نشأة الاستقرار والزراعة.",
+   "facts": [
+    "موقع تراث عالمي منذ عام 2023",
+    "من أقدم أماكن الاستيطان المستمر في العالم",
+    "يضم برجاً حجرياً من العصر الحجري الحديث"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Tell_es-Sultan%2C_Jericho%2C_Palestine2.jpg/1280px-Tell_es-Sultan%2C_Jericho%2C_Palestine2.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tell_es-Sultan,_Jericho,_Palestine2.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Jericho_Tell_es_Sultan_P1190770.JPG/1280px-Jericho_Tell_es_Sultan_P1190770.JPG",
+     "author": "Deror_avi",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jericho_Tell_es_Sultan_P1190770.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Tell_es-sultan.jpg/1280px-Tell_es-sultan.jpg",
+     "author": "Fullo88 at Italian Wikipedia",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tell_es-sultan.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1687"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tell_es-Sultan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-omari-mosque-gaza",
+   "type": "landmark",
+   "name": "المسجد العمري الكبير",
+   "nameEn": "Great Omari Mosque of Gaza",
+   "region": "غزة",
+   "regionEn": "Gaza",
+   "city": "غزة",
+   "cityEn": "Gaza",
+   "category": "ديني",
+   "lat": 31.504,
+   "lng": 34.464,
+   "summary": "أكبر مساجد غزة القديمة وأقدمها، بمئذنة مملوكية في قلب المدينة التاريخية.",
+   "summaryEn": "The largest and oldest mosque of old Gaza, with a Mamluk minaret in the historic city centre.",
+   "description": "يقع المسجد العمري الكبير في قلب غزة القديمة قرب سوق القيسارية، وتعلوه مئذنة مملوكية الطراز ترى من أحياء المدينة. بني على موقع كنيسة بيزنطية قديمة، وتعاقبت عليه الترميمات في العصور الأيوبية والمملوكية والعثمانية. صحنه وأروقته الحجرية شاهد على تاريخ غزة مدينة ساحلية على طريق الشام ومصر.",
+   "history": "يعود أصل الموقع إلى العهد البيزنطي، وبني المسجد في العصر الإسلامي المبكر ورمم ووسع مرات عدة، منها في العهد المملوكي.",
+   "importance": "أهم معالم غزة التاريخية والدينية وذاكرة عمرانية لمدينة من أقدم مدن الساحل الشرقي للمتوسط.",
+   "facts": [
+    "أكبر مساجد غزة القديمة وأقدمها",
+    "مئذنته على الطراز المملوكي",
+    "يقع قرب سوق القيسارية التاريخي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Great_Mosque_of_Gaza_%28Omari_Mosque%29.jpg/1280px-Great_Mosque_of_Gaza_%28Omari_Mosque%29.jpg",
+     "author": "Dan Palraz",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Gaza_(Omari_Mosque).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/AL_Omari_Mosque_in_Gaza_Palestine.jpg/1280px-AL_Omari_Mosque_in_Gaza_Palestine.jpg",
+     "author": "Assef Khozondar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:AL_Omari_Mosque_in_Gaza_Palestine.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Omari_Mosque_in_Gaza_City.jpg/1280px-Omari_Mosque_in_Gaza_City.jpg",
+     "author": "Ramez Habboub",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Omari_Mosque_in_Gaza_City.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Gaza"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-qasr-al-basha",
+   "type": "landmark",
+   "name": "قصر الباشا",
+   "nameEn": "Qasr al-Basha (Pasha's Palace Museum)",
+   "region": "غزة",
+   "regionEn": "Gaza",
+   "city": "غزة",
+   "cityEn": "Gaza",
+   "category": "متحف",
+   "lat": 31.503,
+   "lng": 34.466,
+   "summary": "قصر تاريخي في غزة القديمة تحول إلى متحف يعرض آثار المدينة وتراثها.",
+   "summaryEn": "A historic palace in old Gaza turned into a museum displaying the city's antiquities and heritage.",
+   "description": "يقع قصر الباشا في حي الدرج بغزة القديمة، وهو مبنى حجري من طابقين حول فناء داخلي بأقواس وقباب. ارتبط اسمه بحكام غزة في العهدين المملوكي والعثماني، وتحول في العصر الحديث إلى متحف يعرض قطعاً أثرية من عصور غزة المتعاقبة. عمارته نموذج للبيوت والقصور الحضرية في الساحل الفلسطيني.",
+   "history": "بني القصر في العهد المملوكي في القرن الثالث عشر الميلادي وأضيفت إليه عناصر عثمانية لاحقاً، ثم رمم وحول إلى متحف.",
+   "importance": "شاهد معماري ومتحفي يحفظ ذاكرة غزة التاريخية وحرفها وآثارها.",
+   "facts": [
+    "يعود بناؤه إلى العهد المملوكي",
+    "يقع في حي الدرج بغزة القديمة",
+    "يعرض آثاراً من عصور غزة المتعاقبة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Pasha%27s_Palace_Museum_%28Qasr_al-Basha%29%2C_Gaza_City.jpg/1280px-Pasha%27s_Palace_Museum_%28Qasr_al-Basha%29%2C_Gaza_City.jpg",
+     "author": "Dan Palraz",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pasha%27s_Palace_Museum_(Qasr_al-Basha),_Gaza_City.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%A7%D8%B4%D8%A7_%D9%81%D9%8A_%D8%BA%D8%B2%D8%A9.jpg/1280px-%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%A7%D8%B4%D8%A7_%D9%81%D9%8A_%D8%BA%D8%B2%D8%A9.jpg",
+     "author": "Ramez Habboub",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A8%D8%A7%D8%B4%D8%A7_%D9%81%D9%8A_%D8%BA%D8%B2%D8%A9.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Qasr_Al_Basha_Gaza.jpg",
+     "author": "User:Freedom's Falcon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Qasr_Al_Basha_Gaza.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Qasr_al-Basha"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-darwish-museum",
+   "type": "landmark",
+   "name": "متحف محمود درويش",
+   "nameEn": "Mahmoud Darwish Museum",
+   "region": "رام الله",
+   "regionEn": "Ramallah",
+   "city": "رام الله",
+   "cityEn": "Ramallah",
+   "category": "ثقافي",
+   "lat": 31.89,
+   "lng": 35.208,
+   "summary": "متحف وحديقة في رام الله يحتفيان بالشاعر محمود درويش ويضمان ضريحه ومقتنياته.",
+   "summaryEn": "A museum and garden in Ramallah celebrating poet Mahmoud Darwish, housing his tomb and belongings.",
+   "description": "يقع متحف محمود درويش على تلة في رام الله تحيط بها حديقة واسعة تطل على المدينة، ويضم ضريح الشاعر وقاعات تعرض مخطوطاته وصوره ومقتنياته الشخصية. صمم المبنى بحجر فلسطيني وخطوط حديثة تليق بمكانة درويش في الشعر العربي الحديث. تقام فيه أمسيات شعرية ومعارض تجعل منه فضاء ثقافياً حياً.",
+   "history": "افتتح المتحف عام 2012 قرب ضريح درويش الذي توفي عام 2008 ودفن في رام الله.",
+   "importance": "مركز ثقافي يحفظ إرث أحد أشهر الشعراء العرب في العصر الحديث.",
+   "facts": [
+    "افتتح عام 2012",
+    "يضم ضريح محمود درويش ومقتنياته",
+    "يقع على تلة تطل على رام الله"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Mahmoud_Darwish_Museum_IMG_4087.jpg/1280px-Mahmoud_Darwish_Museum_IMG_4087.jpg",
+     "author": "بدارين",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mahmoud_Darwish_Museum_IMG_4087.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/PS-Mahmoud_Darwish_memorial%2C_Ramallah_%2811%29.JPG/1280px-PS-Mahmoud_Darwish_memorial%2C_Ramallah_%2811%29.JPG",
+     "author": "Soman",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:PS-Mahmoud_Darwish_memorial,_Ramallah_(11).JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/PS-Mahmoud_Darwish_memorial%2C_Ramallah_%2810%29.JPG/1280px-PS-Mahmoud_Darwish_memorial%2C_Ramallah_%2810%29.JPG",
+     "author": "Soman",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:PS-Mahmoud_Darwish_memorial,_Ramallah_(10).JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mahmoud_Darwish_Museum"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-birzeit-old-town",
+   "type": "landmark",
+   "name": "بيرزيت القديمة",
+   "nameEn": "Birzeit Old Town",
+   "region": "رام الله",
+   "regionEn": "Ramallah",
+   "city": "بيرزيت",
+   "cityEn": "Birzeit",
+   "category": "مدن تاريخية",
+   "lat": 31.974,
+   "lng": 35.193,
+   "summary": "بلدة قديمة حجرية شمال رام الله ببيوت تراثية مرممة وأزقة ضيقة.",
+   "summaryEn": "An old stone town north of Ramallah with restored heritage houses and narrow alleys.",
+   "description": "تقع بيرزيت القديمة شمال رام الله بين تلال الزيتون، ببيوت حجرية ذات عقود وقباب رممت كثير منها وتحولت إلى مراكز ثقافية ومقاه ومحال حرفية. أزقتها الضيقة وساحاتها الصغيرة تحفظ نسيج قرية فلسطينية جبلية تقليدية. تشتهر البلدة أيضاً بجامعتها وبموسم الزيتون والعنب في محيطها الزراعي.",
+   "history": "بيرزيت بلدة قديمة ازدهرت في العهد العثماني، وجرت في بلدتها القديمة مشاريع ترميم واسعة في العقود الأخيرة.",
+   "importance": "نموذج ناجح لإحياء البلدات القديمة الفلسطينية وربط التراث بالحياة الثقافية.",
+   "facts": [
+    "تقع شمال رام الله بين تلال الزيتون",
+    "بيوتها الحجرية مرممة وتضم مراكز ثقافية",
+    "تشتهر بمحيطها الزراعي من الزيتون والعنب"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Old_town_-_Birzeit_2.jpg/1280px-Old_town_-_Birzeit_2.jpg",
+     "author": "Beireke1",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_town_-_Birzeit_2.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Old_town_-_Birzeit.jpg/1280px-Old_town_-_Birzeit.jpg",
+     "author": "Beireke1",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_town_-_Birzeit.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Birzeit"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "ps-american-colony",
+   "type": "hotel",
+   "name": "فندق الأميركان كولوني",
+   "nameEn": "American Colony Hotel",
+   "region": "القدس",
+   "regionEn": "Jerusalem",
+   "city": "القدس",
+   "cityEn": "Jerusalem",
+   "category": "فندق",
+   "lat": 31.789,
+   "lng": 35.232,
+   "summary": "فندق تاريخي خمس نجوم في مبنى حجري قديم شمال البلدة القديمة بالقدس.",
+   "summaryEn": "A historic five-star hotel in an old stone building north of Jerusalem's old city.",
+   "description": "فندق تاريخي خمس نجوم في مبنى حجري قديم شمال البلدة القديمة بالقدس.",
+   "history": null,
+   "importance": null,
+   "facts": [],
+   "images": [],
+   "sources": [
+    {
+     "name": "الموقع الرسمي",
+     "url": "https://www.americancolony.com"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": "https://www.americancolony.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-jacir-palace",
+   "type": "hotel",
+   "name": "فندق قصر جاسر",
+   "nameEn": "Jacir Palace Hotel",
+   "region": "بيت لحم",
+   "regionEn": "Bethlehem",
+   "city": "بيت لحم",
+   "cityEn": "Bethlehem",
+   "category": "فندق",
+   "lat": 31.718,
+   "lng": 35.194,
+   "summary": "فندق خمس نجوم في قصر تاريخي ببيت لحم قرب كنيسة المهد.",
+   "summaryEn": "A five-star hotel in a historic palace in Bethlehem near the Church of the Nativity.",
+   "description": "فندق خمس نجوم في قصر تاريخي ببيت لحم قرب كنيسة المهد.",
+   "history": null,
+   "importance": null,
+   "facts": [],
+   "images": [],
+   "sources": [],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-grand-park-ramallah",
+   "type": "hotel",
+   "name": "فندق جراند بارك رام الله",
+   "nameEn": "Grand Park Hotel Ramallah",
+   "region": "رام الله",
+   "regionEn": "Ramallah",
+   "city": "رام الله",
+   "cityEn": "Ramallah",
+   "category": "فندق",
+   "lat": 31.903,
+   "lng": 35.196,
+   "summary": "فندق خمس نجوم في رام الله قرب مركز المدينة الثقافي والتجاري.",
+   "summaryEn": "A five-star hotel in Ramallah near the city's cultural and commercial centre.",
+   "description": "فندق خمس نجوم في رام الله قرب مركز المدينة الثقافي والتجاري.",
+   "history": null,
+   "importance": null,
+   "facts": [],
+   "images": [],
+   "sources": [],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-al-yasmeen-nablus",
+   "type": "hotel",
+   "name": "فندق الياسمين نابلس",
+   "nameEn": "Al-Yasmeen Hotel Nablus",
+   "region": "نابلس",
+   "regionEn": "Nablus",
+   "city": "نابلس",
+   "cityEn": "Nablus",
+   "category": "فندق",
+   "lat": 32.222,
+   "lng": 35.262,
+   "summary": "فندق في نابلس قرب البلدة القديمة وأسواقها التاريخية.",
+   "summaryEn": "A hotel in Nablus near the old city and its historic souqs.",
+   "description": "فندق في نابلس قرب البلدة القديمة وأسواقها التاريخية.",
+   "history": null,
+   "importance": null,
+   "facts": [],
+   "images": [],
+   "sources": [],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-oasis-jericho",
+   "type": "hotel",
+   "name": "فندق أواسيس أريحا",
+   "nameEn": "Oasis Hotel Jericho",
+   "region": "أريحا",
+   "regionEn": "Jericho",
+   "city": "أريحا",
+   "cityEn": "Jericho",
+   "category": "فندق",
+   "lat": 31.862,
+   "lng": 35.457,
+   "summary": "فندق منتجع في واحة أريحا قرب البحر الميت وتلال المدينة الأثرية.",
+   "summaryEn": "A resort hotel in the Jericho oasis near the Dead Sea and the city's ancient mounds.",
+   "description": "فندق منتجع في واحة أريحا قرب البحر الميت وتلال المدينة الأثرية.",
+   "history": null,
+   "importance": null,
+   "facts": [],
+   "images": [],
+   "sources": [],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-al-mashtal-gaza",
+   "type": "hotel",
+   "name": "فندق المشتل غزة",
+   "nameEn": "Al-Mashtal Hotel Gaza",
+   "region": "غزة",
+   "regionEn": "Gaza",
+   "city": "غزة",
+   "cityEn": "Gaza",
+   "category": "فندق",
+   "lat": 31.531,
+   "lng": 34.442,
+   "summary": "فندق خمس نجوم على ساحل غزة شمال المدينة.",
+   "summaryEn": "A five-star hotel on Gaza's coast north of the city.",
+   "description": "فندق خمس نجوم على ساحل غزة شمال المدينة.",
+   "history": null,
+   "importance": null,
+   "facts": [],
+   "images": [],
+   "sources": [],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ps-queen-plaza-hebron",
+   "type": "hotel",
+   "name": "فندق كوين بلازا الخليل",
+   "nameEn": "Queen Plaza Hotel Hebron",
+   "region": "الخليل",
+   "regionEn": "Hebron",
+   "city": "الخليل",
+   "cityEn": "Hebron",
+   "category": "فندق",
+   "lat": 31.545,
+   "lng": 35.095,
+   "summary": "فندق في الخليل يخدم زوار المدينة القديمة والمسجد الإبراهيمي.",
+   "summaryEn": "A hotel in Hebron serving visitors to the old city and Ibrahimi Mosque.",
+   "description": "فندق في الخليل يخدم زوار المدينة القديمة والمسجد الإبراهيمي.",
+   "history": null,
+   "importance": null,
+   "facts": [],
+   "images": [],
+   "sources": [],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "شيكل",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ]
+}

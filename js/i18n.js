@@ -36,6 +36,7 @@ window.RAHHAL_I18N = {
       approxTotal: "مسافة تقريبية لليوم", plannerNote: "المسافات مستقيمة تقريبية بين الأماكن، لا مسار قيادة.",
       planEmptyItems: "الخطة فارغة — أضف أماكن من صفحاتها أو من المفضلة.",
       contentArabicNote: "", adminPanel: "لوحة الإدارة",
+      nearYou: "قريب منك", nearHotels: "أقرب الفنادق", nearLandmarks: "أقرب المعالم", nearRegions: "أقرب المناطق", youAreIn: "أنت الآن في", locAskTitle: "أين أنت الآن؟", locAskText: "حدد موقعك لنبدّل لدولتك ونعرض أقرب الفنادق والمعالم. موقعك يبقى على جهازك ولا يُرسل لأي خادم.", locLater: "لاحقاً", locDenied: "لم يُسمح بالموقع — اختر دولتك يدوياً من زر الكرة الأرضية، أو فعّل إذن الموقع من إعدادات المتصفح.", locComing: "دولتك قادمة قريباً في رحّال العالم — هذه أقرب الأماكن المتاحة الآن.", chooseManually: "اختيار الدولة يدوياً", locUnknown: "تعذّر تحديد دولتك من موقعك — اخترها يدوياً.", 
       searchHint: "يفهم مرادفات: شاطئ، beach، plage، playa، قلعة، فندق…"
     },
     en: {
@@ -62,6 +63,7 @@ window.RAHHAL_I18N = {
       planEmptyItems: "This plan is empty — add places from their pages or from favorites.",
       contentArabicNote: "Place names are in English; detailed text is currently in Arabic.",
       adminPanel: "Admin panel",
+      nearYou: "Near you", nearHotels: "Nearest hotels", nearLandmarks: "Nearest landmarks", nearRegions: "Nearest regions", youAreIn: "You are now in", locAskTitle: "Where are you now?", locAskText: "Set your location to switch to your country and show the nearest hotels and landmarks. Your location stays on your device and is never sent to a server.", locLater: "Later", locDenied: "Location was not allowed — choose your country manually with the globe button, or enable location permission in your browser settings.", locComing: "Your country is coming soon to Rahhal World — here are the nearest available places.", chooseManually: "Choose country manually", locUnknown: "Could not tell your country from your location — choose it manually.", 
       searchHint: "Understands synonyms: beach, plage, playa, castle, hotel…"
     },
     fr: {
@@ -128,6 +130,7 @@ window.RAHHAL_I18N = {
       approxTotal: "Distance approx. du jour", plannerNote: "Distances à vol d'oiseau, pas d'itinéraire routier.",
       planEmptyItems: "Plan vide — ajoutez des lieux depuis leurs pages ou vos favoris.",
       contentArabicNote: "Noms en anglais ; texte détaillé actuellement en arabe.",
+      nearYou: "Près de vous", nearHotels: "Hôtels les plus proches", nearLandmarks: "Sites les plus proches", nearRegions: "Régions les plus proches", youAreIn: "Vous êtes en", locAskTitle: "Où êtes-vous ?", locAskText: "Activez votre position pour afficher votre pays et les lieux les plus proches. Elle reste sur votre appareil.", locLater: "Plus tard", locDenied: "Position refusée — choisissez votre pays manuellement.", locComing: "Votre pays arrive bientôt — voici les lieux disponibles les plus proches.", chooseManually: "Choisir le pays", locUnknown: "Pays introuvable — choisissez-le manuellement.", 
       adminPanel: "Administration", searchHint: "Synonymes : plage, beach, playa, château, hôtel…"
     },
     es: {
@@ -194,6 +197,7 @@ window.RAHHAL_I18N = {
       approxTotal: "Distancia aprox. del día", plannerNote: "Distancias en línea recta, no rutas por carretera.",
       planEmptyItems: "Plan vacío — añade lugares desde sus páginas o tus favoritos.",
       contentArabicNote: "Nombres en inglés; texto detallado actualmente en árabe.",
+      nearYou: "Cerca de ti", nearHotels: "Hoteles más cercanos", nearLandmarks: "Lugares más cercanos", nearRegions: "Regiones más cercanas", youAreIn: "Estás en", locAskTitle: "¿Dónde estás?", locAskText: "Activa tu ubicación para ver tu país y los lugares más cercanos. Permanece en tu dispositivo.", locLater: "Más tarde", locDenied: "Ubicación denegada — elige tu país manualmente.", locComing: "Tu país llegará pronto — estos son los lugares disponibles más cercanos.", chooseManually: "Elegir país", locUnknown: "No se pudo determinar tu país — elígelo manualmente.", 
       adminPanel: "Administración", searchHint: "Sinónimos: playa, beach, plage, castillo, hotel…"
     },
     ur: {
@@ -260,6 +264,7 @@ window.RAHHAL_I18N = {
       approxTotal: "دن کا تقریبی فاصلہ", plannerNote: "فاصلے سیدھی لکیر کے تقریبی ہیں، سڑک کا راستہ نہیں۔",
       planEmptyItems: "منصوبہ خالی ہے — مقامات شامل کریں۔",
       contentArabicNote: "نام انگریزی میں ہیں؛ تفصیلی متن فی الحال عربی میں ہے۔",
+      nearYou: "آپ کے قریب", nearHotels: "قریب ترین ہوٹل", nearLandmarks: "قریب ترین مقامات", nearRegions: "قریب ترین علاقے", youAreIn: "آپ اس وقت یہاں ہیں", locAskTitle: "آپ کہاں ہیں؟", locAskText: "اپنا مقام بتائیں تاکہ آپ کا ملک اور قریب ترین مقامات دکھائیں۔ مقام آپ کے آلے پر رہتا ہے۔", locLater: "بعد میں", locDenied: "مقام کی اجازت نہیں ملی — ملک خود منتخب کریں۔", locComing: "آپ کا ملک جلد آ رہا ہے — یہ قریب ترین دستیاب مقامات ہیں۔", chooseManually: "ملک خود منتخب کریں", locUnknown: "ملک معلوم نہ ہو سکا — خود منتخب کریں۔", 
       adminPanel: "انتظامی پینل", searchHint: "مترادفات: ساحل، beach، plage، قلعہ، ہوٹل…"
     },
     zh: {
@@ -326,6 +331,7 @@ window.RAHHAL_I18N = {
       approxTotal: "当天约距离", plannerNote: "距离为直线近似，非驾车路线。",
       planEmptyItems: "计划为空 — 从地点页或收藏添加。",
       contentArabicNote: "名称为英文；详细文本目前为阿拉伯语。",
+      nearYou: "您附近", nearHotels: "最近的酒店", nearLandmarks: "最近的景点", nearRegions: "最近的地区", youAreIn: "您现在位于", locAskTitle: "您现在在哪里？", locAskText: "开启定位以切换到您的国家并显示最近的酒店和景点。位置只留在您的设备上。", locLater: "稍后", locDenied: "定位未获许可 — 请手动选择国家。", locComing: "您的国家即将上线 — 这是最近的可用地点。", chooseManually: "手动选择国家", locUnknown: "无法确定您的国家 — 请手动选择。", 
       adminPanel: "管理面板", searchHint: "同义词：海滩、beach、plage、城堡、酒店…"
     }
   },

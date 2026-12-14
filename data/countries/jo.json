@@ -1,0 +1,1764 @@
+{
+ "code": "jo",
+ "name": "الأردن",
+ "nameEn": "Jordan",
+ "capital": "عمّان",
+ "capitalEn": "Amman",
+ "currency": "JOD",
+ "language": "العربية",
+ "tagline": "البتراء ووادي رم والبحر الميت",
+ "taglineEn": "Petra, Wadi Rum and the Dead Sea",
+ "about": "المملكة الأردنية الهاشمية دولة في بلاد الشام عاصمتها عمّان، عملتها الدينار الأردني ولغتها الرسمية العربية. تضم البتراء النبطية ووادي رم وموقع المغطس وقصير عمرة ومدينة السلط في قائمة التراث العالمي لليونسكو. تتنوع طبيعتها من غابات عجلون وسهل حوران شمالاً إلى صحراء رم وشاطئ العقبة جنوباً، وبينهما البحر الميت أخفض نقطة على الأرض.",
+ "aboutEn": "The Hashemite Kingdom of Jordan lies in the Levant; its capital is Amman, its currency the Jordanian dinar and its official language Arabic. UNESCO lists Petra, Wadi Rum, the Baptism Site, Qasr Amra and As-Salt as World Heritage, across landscapes from Ajloun's forests to Aqaba's Red Sea shore.",
+ "heritage": [
+  {
+   "title": "الأنباط والبتراء",
+   "text": "حفر الأنباط عاصمتهم البتراء في الصخر الوردي وسيطروا على طرق البخور بين جزيرة العرب والشام."
+  },
+  {
+   "title": "مدن الديكابوليس",
+   "text": "ازدهرت جرش وعمّان وأم قيس وطبقة فحل مدناً رومانية بشوارع معمدة ومسارح ما زالت قائمة."
+  },
+  {
+   "title": "الفسيفساء البيزنطية",
+   "text": "تحفظ مادبا وجبل نيبو خرائط ولوحات فسيفسائية بيزنطية من القرن السادس تصور المنطقة ومدنها."
+  },
+  {
+   "title": "البادية والضيافة",
+   "text": "يمثل المنسف بالجميد والقهوة العربية والشماغ الأحمر رموز الضيافة والهوية الأردنية في البادية والمدن."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO World Heritage — Jordan",
+   "url": "https://whc.unesco.org/en/statesparties/jo"
+  },
+  {
+   "name": "Visit Jordan",
+   "url": "https://www.visitjordan.com"
+  },
+  {
+   "name": "Wikipedia — Jordan",
+   "url": "https://en.wikipedia.org/wiki/Jordan"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/20100923_amman04.JPG/1280px-20100923_amman04.JPG",
+   "author": "Jean Housen",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:20100923_amman04.JPG",
+   "placeName": "جبل القلعة في عمّان"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Amman_-_Roman_Theatre_seen_from_the_Citadel.jpg/1280px-Amman_-_Roman_Theatre_seen_from_the_Citadel.jpg",
+   "author": "Alena Belova for Exhibo",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Amman_-_Roman_Theatre_seen_from_the_Citadel.jpg",
+   "placeName": "المدرج الروماني في عمّان"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Al_Khazneh_02.jpg/1280px-Al_Khazneh_02.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Khazneh_02.jpg",
+   "placeName": "الخزنة في البتراء"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Al_Deir_Petra.JPG/1280px-Al_Deir_Petra.JPG",
+   "author": "Azurfrog",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG",
+   "placeName": "الدير في البتراء"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ancient_and_Modern_jerash.jpg/1280px-Ancient_and_Modern_jerash.jpg",
+   "author": "ZaBanker",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Ancient_and_Modern_jerash.jpg",
+   "placeName": "آثار جرش"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Ajloun_Castle.jpg/1280px-Ajloun_Castle.jpg",
+   "author": "Hiking in Jordan website and guidebook",
+   "license": "CC BY-SA 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Ajloun_Castle.jpg",
+   "placeName": "قلعة عجلون"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Mosaic_at_MountNebo.jpg",
+   "author": "DuiMDog",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Mosaic_at_MountNebo.jpg",
+   "placeName": "جبل نيبو"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Byzantine_floor_mosaic_map_at_St._George_Church_Madaba_P1090113.JPG/1280px-Byzantine_floor_mosaic_map_at_St._George_Church_Madaba_P1090113.JPG",
+   "author": "Deror Avi",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Byzantine_floor_mosaic_map_at_St._George_Church_Madaba_P1090113.JPG",
+   "placeName": "خريطة مادبا الفسيفسائية"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Dead_Sea%2C_Jordanian_Shore.jpg/1280px-Dead_Sea%2C_Jordanian_Shore.jpg",
+   "author": "Alexandermcnabb",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Dead_Sea,_Jordanian_Shore.jpg",
+   "placeName": "البحر الميت"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Al-Maghtas_-_Steps_to_the_baptism_pool.jpg/1280px-Al-Maghtas_-_Steps_to_the_baptism_pool.jpg",
+   "author": "Alena Belova for Exhibo",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Maghtas_-_Steps_to_the_baptism_pool.jpg",
+   "placeName": "موقع المغطس"
+  }
+ ],
+ "regions": [
+  {
+   "name": "عمّان",
+   "nameEn": "Amman",
+   "capital": "عمّان",
+   "capitalEn": "Amman",
+   "about": "عاصمة الأردن وأكبر مدنه، مدينة جبال تجمع جبل القلعة والمدرج الروماني ووسط البلد القديم بأحياء حديثة ومقاهٍ ثقافية.",
+   "lat": 31.954,
+   "lng": 35.91,
+   "tagline": "مدينة الجبال السبعة",
+   "taglineEn": "City of seven hills",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/20100923_amman04.JPG/1280px-20100923_amman04.JPG",
+     "author": "Jean Housen",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20100923_amman04.JPG",
+     "placeName": "جبل القلعة في عمّان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Amman_BW_18.JPG/1280px-Amman_BW_18.JPG",
+     "author": "Berthold Werner",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Amman_BW_18.JPG",
+     "placeName": "جبل القلعة في عمّان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Amman_BW_22.JPG/1280px-Amman_BW_22.JPG",
+     "author": "Berthold Werner",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Amman_BW_22.JPG",
+     "placeName": "جبل القلعة في عمّان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Amman_Citadel.jpg/1280px-Amman_Citadel.jpg",
+     "author": "David Bjorgen",
+     "license": "CC BY 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Amman_Citadel.jpg",
+     "placeName": "جبل القلعة في عمّان"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الشماغ والثوب",
+     "text": "يظهر الشماغ الأحمر والأبيض مع الثوب في المناسبات، وتلبس النساء الثوب المطرز بالتطريز الفلسطيني والأردني في الأعراس."
+    },
+    "food": {
+     "title": "منسف وكنافة وسط البلد",
+     "text": "عمّان مدينة المنسف بالجميد ولحم الضأن، وكنافة وسط البلد الشهيرة ومطاعم الحمص والفلافل الشعبية."
+    }
+   }
+  },
+  {
+   "name": "البتراء",
+   "nameEn": "Petra",
+   "capital": "وادي موسى",
+   "capitalEn": "Wadi Musa",
+   "about": "مدينة الأنباط الوردية المنحوتة في جبال الشراة جنوب الأردن، إحدى عجائب الدنيا السبع الجديدة وموقع تراث عالمي.",
+   "lat": 30.325,
+   "lng": 35.46,
+   "tagline": "المدينة الوردية المنحوتة في الصخر",
+   "taglineEn": "The rose-red city carved in rock",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Al_Khazneh_02.jpg/1280px-Al_Khazneh_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Khazneh_02.jpg",
+     "placeName": "الخزنة في البتراء"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Al_khazneh.jpg/1280px-Al_khazneh.jpg",
+     "author": "Susanahajer",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_khazneh.jpg",
+     "placeName": "الخزنة في البتراء"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Capital_at_Al-Khazneh.jpg/1280px-Capital_at_Al-Khazneh.jpg",
+     "author": "Daniel Case",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Capital_at_Al-Khazneh.jpg",
+     "placeName": "الخزنة في البتراء"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/First_vision_of_Khazneh.JPG/1280px-First_vision_of_Khazneh.JPG",
+     "author": "Azurfrog",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:First_vision_of_Khazneh.JPG",
+     "placeName": "الخزنة في البتراء"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "لباس البدو في الجنوب",
+     "text": "يرتدي أهل وادي موسى وبادية البتراء الثوب والشماغ، وتلبس النساء الثوب الأسود المطرز والمدرقة في المناسبات."
+    },
+    "food": {
+     "title": "زرب البدو",
+     "text": "يشتهر جنوب الأردن بالزرب، لحم وخضار يطهى في حفرة تحت الأرض، وبخبز الشراك والشاي بالمريمية."
+    }
+   }
+  },
+  {
+   "name": "جرش وعجلون",
+   "nameEn": "Jerash and Ajloun",
+   "capital": "جرش",
+   "capitalEn": "Jerash",
+   "about": "شمال الأردن الأخضر؛ مدينة جرش الرومانية وغابات عجلون وقلعتها الأيوبية بين تلال البلوط والزيتون.",
+   "lat": 32.3,
+   "lng": 35.8,
+   "tagline": "روما وغابات الشمال",
+   "taglineEn": "Rome and the northern forests",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ancient_and_Modern_jerash.jpg/1280px-Ancient_and_Modern_jerash.jpg",
+     "author": "ZaBanker",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ancient_and_Modern_jerash.jpg",
+     "placeName": "آثار جرش"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Arch_of_Hadrian_%28Gerasa%2C_Jerash%3B_Jordan%29_-_%D9%82%D9%88%D8%B3_%D9%87%D8%A7%D8%AF%D8%B1%D9%8A%D8%A7%D9%86_%28%D8%AC%D8%B1%D8%B4%29.jpg/1280px-Arch_of_Hadrian_%28Gerasa%2C_Jerash%3B_Jordan%29_-_%D9%82%D9%88%D8%B3_%D9%87%D8%A7%D8%AF%D8%B1%D9%8A%D8%A7%D9%86_%28%D8%AC%D8%B1%D8%B4%29.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Arch_of_Hadrian_(Gerasa,_Jerash;_Jordan)_-_%D9%82%D9%88%D8%B3_%D9%87%D8%A7%D8%AF%D8%B1%D9%8A%D8%A7%D9%86_(%D8%AC%D8%B1%D8%B4).jpg",
+     "placeName": "آثار جرش"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Cardo_maximus%2C_Jerash%2C_Jordan5.jpg/1280px-Cardo_maximus%2C_Jerash%2C_Jordan5.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cardo_maximus,_Jerash,_Jordan5.jpg",
+     "placeName": "آثار جرش"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Inside-Jerash.jpg/1280px-Inside-Jerash.jpg",
+     "author": "Steven C. Price",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Inside-Jerash.jpg",
+     "placeName": "آثار جرش"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ثوب الشمال المطرز",
+     "text": "يتميز ثوب نساء الشمال بتطريز أحمر على قماش أسود أو أبيض، مع الشماغ والعباءة للرجال في المناسبات."
+    },
+    "food": {
+     "title": "زيت الزيتون والمكمورة",
+     "text": "تشتهر جرش وعجلون بزيت الزيتون البكر والمكمورة والمسخن، وأطباق تعتمد على خضار التلال وموسم الزيتون."
+    }
+   }
+  },
+  {
+   "name": "مادبا والبحر الميت",
+   "nameEn": "Madaba and the Dead Sea",
+   "capital": "مادبا",
+   "capitalEn": "Madaba",
+   "about": "مدينة الفسيفساء مادبا وجبل نيبو وموقع المغطس، تنحدر غرباً إلى شاطئ البحر الميت أخفض نقطة على الأرض.",
+   "lat": 31.65,
+   "lng": 35.65,
+   "tagline": "فسيفساء وأخفض بحر في العالم",
+   "taglineEn": "Mosaics and the lowest sea on Earth",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Mosaic_at_MountNebo.jpg",
+     "author": "DuiMDog",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mosaic_at_MountNebo.jpg",
+     "placeName": "جبل نيبو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Mount_Nebo-Siyagha%2C_Jordan_%282009%29.jpg/1280px-Mount_Nebo-Siyagha%2C_Jordan_%282009%29.jpg",
+     "author": "Lars Curfs ( Grashoofd )",
+     "license": "CC BY-SA 3.0 nl",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Nebo-Siyagha,_Jordan_(2009).jpg",
+     "placeName": "جبل نيبو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mount_Nebo_%282007-05-826%29_%281330156315%29.jpg/1280px-Mount_Nebo_%282007-05-826%29_%281330156315%29.jpg",
+     "author": "Vyacheslav Argenberg from Seattle, WA, USA",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Nebo_(2007-05-826)_(1330156315).jpg",
+     "placeName": "جبل نيبو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Mount_Nebo_BW_6.JPG/1280px-Mount_Nebo_BW_6.JPG",
+     "author": "Berthold Werner",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Nebo_BW_6.JPG",
+     "placeName": "جبل نيبو"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "تطريز مادبا",
+     "text": "تحمل أثواب نساء مادبا تطريزاً ملوناً يعكس حرفة المدينة الفنية، ويقابله الشماغ والثوب للرجال."
+    },
+    "food": {
+     "title": "مطبخ البحر الميت ومادبا",
+     "text": "تجمع المنطقة بين أطباق مادبا الشعبية كالمقلوبة والمنسف ومطاعم منتجعات البحر الميت العالمية."
+    }
+   }
+  },
+  {
+   "name": "وادي رم والعقبة",
+   "nameEn": "Wadi Rum and Aqaba",
+   "capital": "العقبة",
+   "capitalEn": "Aqaba",
+   "about": "جنوب الأردن الصحراوي والبحري؛ جبال وادي رم الحمراء وميناء العقبة الوحيد على البحر الأحمر بشعابه المرجانية.",
+   "lat": 29.6,
+   "lng": 35.2,
+   "tagline": "صحراء حمراء وبحر أحمر",
+   "taglineEn": "Red desert and Red Sea",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Flight_of_Fancy%2C_Jebel_Rum.jpg/1280px-Flight_of_Fancy%2C_Jebel_Rum.jpg",
+     "author": "Limelightangel",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Flight_of_Fancy,_Jebel_Rum.jpg",
+     "placeName": "وادي رم"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Jordan%2C_Wadi_Rum_Desert%2C_Jebel_Khazali.jpg/1280px-Jordan%2C_Wadi_Rum_Desert%2C_Jebel_Khazali.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jordan,_Wadi_Rum_Desert,_Jebel_Khazali.jpg",
+     "placeName": "وادي رم"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Jordan%2C_Wadi_Rum_Desert%2C_Khor_al_Ajram.jpg/1280px-Jordan%2C_Wadi_Rum_Desert%2C_Khor_al_Ajram.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jordan,_Wadi_Rum_Desert,_Khor_al_Ajram.jpg",
+     "placeName": "وادي رم"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2019_Israel_Jordanien_0744_Wadi_Rum_-_Red_Sand_Dune.JPG/1280px-2019_Israel_Jordanien_0744_Wadi_Rum_-_Red_Sand_Dune.JPG",
+     "author": "Steffen 962",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:2019_Israel_Jordanien_0744_Wadi_Rum_-_Red_Sand_Dune.JPG",
+     "placeName": "وادي رم"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "لباس بدو رم",
+     "text": "يرتدي بدو وادي رم الثوب والشماغ والعقال، وتلبس النساء الثوب المطرز والبرقع في المخيمات والمناسبات."
+    },
+    "food": {
+     "title": "صيادية العقبة وزرب رم",
+     "text": "تشتهر العقبة بالصيادية، أرز بالسمك والبصل المحمر، ويشتهر وادي رم بالزرب البدوي تحت الرمل."
+    }
+   }
+  },
+  {
+   "name": "الكرك والشوبك",
+   "nameEn": "Karak and Shobak",
+   "capital": "الكرك",
+   "capitalEn": "Karak",
+   "about": "هضاب مؤاب على طريق الملوك القديم، تضم قلعتي الكرك والشوبك الصليبيتين وبساتين الشوبك ووديان مؤاب العميقة.",
+   "lat": 31.0,
+   "lng": 35.65,
+   "tagline": "قلاع طريق الملوك",
+   "taglineEn": "Castles of the King's Highway",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Karak_Castle_01.jpg/1280px-Karak_Castle_01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Karak_Castle_01.jpg",
+     "placeName": "قلعة الكرك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Karak_Castle_02.jpg/1280px-Karak_Castle_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Karak_Castle_02.jpg",
+     "placeName": "قلعة الكرك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Karak_Castle_03.jpg/1280px-Karak_Castle_03.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Karak_Castle_03.jpg",
+     "placeName": "قلعة الكرك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Karak_Castle_and_al-Karak%2C_Jordan.jpg/1280px-Karak_Castle_and_al-Karak%2C_Jordan.jpg",
+     "author": "Daniel Case",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Karak_Castle_and_al-Karak,_Jordan.jpg",
+     "placeName": "قلعة الكرك"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "عباءة الكرك",
+     "text": "تشتهر الكرك بالعباءة الرجالية والشماغ، وبثوب نسائي مطرز بخيوط حمراء على قماش أسود."
+    },
+    "food": {
+     "title": "منسف الكرك بالجميد",
+     "text": "الكرك موطن الجميد الكركي الشهير، أساس المنسف الأردني بلحم الضأن وخبز الشراك والسمن البلدي."
+    }
+   }
+  },
+  {
+   "name": "إربد وأم قيس",
+   "nameEn": "Irbid and Umm Qais",
+   "capital": "إربد",
+   "capitalEn": "Irbid",
+   "about": "شمال الأردن الزراعي وسهل حوران، يضم أم قيس جدارا القديمة وطبقة فحل في غور الأردن وحقول القمح والزيتون.",
+   "lat": 32.55,
+   "lng": 35.8,
+   "tagline": "سهل حوران ومدن الديكابوليس",
+   "taglineEn": "Hauran plain and Decapolis cities",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Gadara%2C_Jordan_%2833708136694%29.jpg/1280px-Gadara%2C_Jordan_%2833708136694%29.jpg",
+     "author": "Carole Raddato from FRANKFURT, Germany",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gadara,_Jordan_(33708136694).jpg",
+     "placeName": "أم قيس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Gadara%2C_Jordan_%2833708140274%29.jpg/1280px-Gadara%2C_Jordan_%2833708140274%29.jpg",
+     "author": "Carole Raddato from FRANKFURT, Germany",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gadara,_Jordan_(33708140274).jpg",
+     "placeName": "أم قيس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Gadara%2C_Jordan_%2833708143564%29.jpg/1280px-Gadara%2C_Jordan_%2833708143564%29.jpg",
+     "author": "Carole Raddato from FRANKFURT, Germany",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gadara,_Jordan_(33708143564).jpg",
+     "placeName": "أم قيس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Gadara_01.jpg/1280px-Gadara_01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gadara_01.jpg",
+     "placeName": "أم قيس"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ثوب حوران",
+     "text": "يتميز لباس إربد وحوران بالثوب المطرز للنساء والشماغ والعباءة للرجال في الأعراس والمناسبات."
+    },
+    "food": {
+     "title": "مكمورة إربد",
+     "text": "تشتهر إربد بالمكمورة بطبقات العجين والدجاج والبصل وزيت الزيتون، وبأطباق سهل حوران الزراعية."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "jo-amman-citadel",
+   "type": "landmark",
+   "name": "جبل القلعة في عمّان",
+   "nameEn": "Amman Citadel",
+   "region": "عمّان",
+   "regionEn": "Amman",
+   "city": "عمّان",
+   "cityEn": "Amman",
+   "category": "أثري",
+   "lat": 31.954,
+   "lng": 35.934,
+   "summary": "تل أثري يطل على عمّان يضم معبد هرقل وقصراً أموياً.",
+   "summaryEn": "Archaeological hill over Amman with the Temple of Hercules and Umayyad palace.",
+   "description": "يطل جبل القلعة على وسط عمّان وجبالها، وهو موقع مدينة ربة عمون القديمة التي تعاقبت عليها حضارات منذ العصر البرونزي. تتصدره أعمدة معبد هرقل الروماني وقبة القصر الأموي المرممة، وبينهما كنيسة بيزنطية ومتحف الآثار الأردني. ومن حافته تنكشف المدينة القديمة والمدرج الروماني في الأسفل.",
+   "history": "سكنه الإنسان منذ العصر الحجري الحديث، وبني المعبد الروماني في القرن الثاني الميلادي والقصر الأموي في القرن الثامن.",
+   "importance": "أهم مواقع عمّان الأثرية وذاكرتها التاريخية.",
+   "facts": [
+    "يضم معبد هرقل الروماني",
+    "يضم قصراً أموياً",
+    "يطل على وسط عمّان"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/20100923_amman04.JPG/1280px-20100923_amman04.JPG",
+     "author": "Jean Housen",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20100923_amman04.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Amman_BW_18.JPG/1280px-Amman_BW_18.JPG",
+     "author": "Berthold Werner",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Amman_BW_18.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Amman_BW_22.JPG/1280px-Amman_BW_22.JPG",
+     "author": "Berthold Werner",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Amman_BW_22.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Amman_Citadel.jpg/1280px-Amman_Citadel.jpg",
+     "author": "David Bjorgen",
+     "license": "CC BY 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Amman_Citadel.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Amman_Citadel"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-roman-theatre-amman",
+   "type": "landmark",
+   "name": "المدرج الروماني في عمّان",
+   "nameEn": "Roman Theatre, Amman",
+   "region": "عمّان",
+   "regionEn": "Amman",
+   "city": "عمّان",
+   "cityEn": "Amman",
+   "category": "أثري",
+   "lat": 31.952,
+   "lng": 35.939,
+   "summary": "مدرج روماني ضخم في قلب عمّان يتسع لستة آلاف متفرج.",
+   "summaryEn": "Vast Roman theatre in central Amman seating six thousand.",
+   "description": "ينحدر المدرج الروماني على سفح جبل الجوفة في قلب عمّان القديمة، بمقاعد حجرية شديدة الانحدار تتسع لستة آلاف متفرج. بني حين كانت المدينة تعرف باسم فيلادلفيا إحدى مدن الديكابوليس الرومانية. وما زال يستضيف حفلات ومهرجانات، ويضم متحفين صغيرين للحياة الشعبية والتقاليد.",
+   "history": "بُني في القرن الثاني الميلادي في عهد الإمبراطور أنطونينوس بيوس.",
+   "importance": "أبرز معالم فيلادلفيا الرومانية الباقية في عمّان.",
+   "facts": [
+    "يتسع لستة آلاف متفرج",
+    "بُني في القرن الثاني الميلادي",
+    "يستضيف حفلات حتى اليوم"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Amman_-_Roman_Theatre_seen_from_the_Citadel.jpg/1280px-Amman_-_Roman_Theatre_seen_from_the_Citadel.jpg",
+     "author": "Alena Belova for Exhibo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Amman_-_Roman_Theatre_seen_from_the_Citadel.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Roman_theater_of_Amman_01.jpg/1280px-Roman_theater_of_Amman_01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Roman_theater_of_Amman_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Roman_Theatre_(Amman)"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-petra-treasury",
+   "type": "landmark",
+   "name": "الخزنة في البتراء",
+   "nameEn": "Al-Khazneh (The Treasury), Petra",
+   "region": "البتراء",
+   "regionEn": "Petra",
+   "city": "البتراء",
+   "cityEn": "Petra",
+   "category": "أثري",
+   "lat": 30.322,
+   "lng": 35.452,
+   "summary": "واجهة نبطية منحوتة في الصخر الوردي أشهر معالم البتراء.",
+   "summaryEn": "Nabataean rock-cut facade, Petra's most famous monument.",
+   "description": "تنفتح الخزنة فجأة في نهاية ممر السيق الضيق، واجهة وردية منحوتة في جرف صخري بارتفاع يقارب أربعين متراً. زخرف الأنباط واجهتها بالأعمدة والتيجان والتماثيل، وكانت على الأرجح ضريحاً ملكياً لا خزنة كنوز كما تقول الحكاية الشعبية. وهي الصورة الأشهر للبتراء، إحدى عجائب الدنيا السبع الجديدة.",
+   "history": "نُحتت في القرن الأول قبل الميلاد في عهد الملك الحارث الرابع على الأرجح.",
+   "importance": "أيقونة البتراء والتراث العالمي الأردني.",
+   "facts": [
+    "ارتفاعها نحو 40 متراً",
+    "نُحتت في القرن الأول ق.م",
+    "تقع في نهاية السيق"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Al_Khazneh_02.jpg/1280px-Al_Khazneh_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Khazneh_02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Al_khazneh.jpg/1280px-Al_khazneh.jpg",
+     "author": "Susanahajer",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_khazneh.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Capital_at_Al-Khazneh.jpg/1280px-Capital_at_Al-Khazneh.jpg",
+     "author": "Daniel Case",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Capital_at_Al-Khazneh.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/First_vision_of_Khazneh.JPG/1280px-First_vision_of_Khazneh.JPG",
+     "author": "Azurfrog",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:First_vision_of_Khazneh.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Al-Khazneh"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-petra-monastery",
+   "type": "landmark",
+   "name": "الدير في البتراء",
+   "nameEn": "Ad Deir (The Monastery), Petra",
+   "region": "البتراء",
+   "regionEn": "Petra",
+   "city": "البتراء",
+   "cityEn": "Petra",
+   "category": "أثري",
+   "lat": 30.338,
+   "lng": 35.431,
+   "summary": "أكبر واجهات البتراء المنحوتة في أعالي الجبال الغربية.",
+   "summaryEn": "Petra's largest rock-cut facade high in the western hills.",
+   "description": "يصل الزائر إلى الدير بعد صعود مئات الدرجات الحجرية شمال غرب البتراء، فيجد واجهة أضخم من الخزنة منحوتة في جرف معزول. كانت القاعة الداخلية الواسعة مكاناً للتجمعات والولائم الدينية النبطية، ثم سكنها رهبان في عصور لاحقة فحملت اسم الدير. ومن جواره تطل قمم جبال الشراة على وادي عربة.",
+   "history": "نُحت في منتصف القرن الأول الميلادي على الأرجح.",
+   "importance": "أضخم معالم البتراء المنحوتة ومكافأة صعودها الشهير.",
+   "facts": [
+    "أكبر واجهات البتراء",
+    "يُصعد إليه بمئات الدرجات",
+    "يطل على وادي عربة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Al_Deir_Petra.JPG/1280px-Al_Deir_Petra.JPG",
+     "author": "Azurfrog",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Petra_-_Approach_to_Ad_Deir.jpg/1280px-Petra_-_Approach_to_Ad_Deir.jpg",
+     "author": "Alena Belova for Exhibo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Petra_-_Approach_to_Ad_Deir.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/The_Monastery%2C_Petra%2C_Jordan8.jpg/1280px-The_Monastery%2C_Petra%2C_Jordan8.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Monastery,_Petra,_Jordan8.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ad_Deir"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-jerash",
+   "type": "landmark",
+   "name": "آثار جرش",
+   "nameEn": "Jerash Ruins",
+   "region": "جرش وعجلون",
+   "regionEn": "Jerash and Ajloun",
+   "city": "جرش",
+   "cityEn": "Jerash",
+   "category": "أثري",
+   "lat": 32.273,
+   "lng": 35.891,
+   "summary": "مدينة رومانية محفوظة بشوارع معمدة ومسارح وساحة بيضاوية.",
+   "summaryEn": "Preserved Roman city with colonnaded streets, theatres and an oval plaza.",
+   "description": "تحفظ جرش، جراسا القديمة، واحدة من أكمل المدن الرومانية في الشرق بشارعها الرئيس المعمد وساحتها البيضاوية الفريدة. تتوزع فيها المسارح والمعابد والحمامات وبوابة هادريان على ضفة وادي جرش الأخضر. وتقام فيها عروض فرق رومانية بالعربات، ويستضيف مسرحها الجنوبي مهرجان جرش للثقافة والفنون.",
+   "history": "ازدهرت في القرنين الأول والثاني الميلاديين ضمن مدن الديكابوليس.",
+   "importance": "من أفضل المدن الرومانية حفظاً في العالم.",
+   "facts": [
+    "ساحة بيضاوية فريدة",
+    "شارع رئيس معمد",
+    "من مدن الديكابوليس"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ancient_and_Modern_jerash.jpg/1280px-Ancient_and_Modern_jerash.jpg",
+     "author": "ZaBanker",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ancient_and_Modern_jerash.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Arch_of_Hadrian_%28Gerasa%2C_Jerash%3B_Jordan%29_-_%D9%82%D9%88%D8%B3_%D9%87%D8%A7%D8%AF%D8%B1%D9%8A%D8%A7%D9%86_%28%D8%AC%D8%B1%D8%B4%29.jpg/1280px-Arch_of_Hadrian_%28Gerasa%2C_Jerash%3B_Jordan%29_-_%D9%82%D9%88%D8%B3_%D9%87%D8%A7%D8%AF%D8%B1%D9%8A%D8%A7%D9%86_%28%D8%AC%D8%B1%D8%B4%29.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Arch_of_Hadrian_(Gerasa,_Jerash;_Jordan)_-_%D9%82%D9%88%D8%B3_%D9%87%D8%A7%D8%AF%D8%B1%D9%8A%D8%A7%D9%86_(%D8%AC%D8%B1%D8%B4).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Cardo_maximus%2C_Jerash%2C_Jordan5.jpg/1280px-Cardo_maximus%2C_Jerash%2C_Jordan5.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cardo_maximus,_Jerash,_Jordan5.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Inside-Jerash.jpg/1280px-Inside-Jerash.jpg",
+     "author": "Steven C. Price",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Inside-Jerash.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jerash"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-ajloun-castle",
+   "type": "landmark",
+   "name": "قلعة عجلون",
+   "nameEn": "Ajloun Castle",
+   "region": "جرش وعجلون",
+   "regionEn": "Jerash and Ajloun",
+   "city": "عجلون",
+   "cityEn": "Ajloun",
+   "category": "مدن تاريخية",
+   "lat": 32.325,
+   "lng": 35.723,
+   "summary": "قلعة أيوبية على قمة جبل تحرس غابات عجلون ووادي الأردن.",
+   "summaryEn": "Ayyubid hilltop castle guarding Ajloun's forests and the Jordan Valley.",
+   "description": "ترتفع قلعة عجلون على قمة جبل فوق غابات البلوط والصنوبر، بأبراجها المربعة وخندقها العميق وإطلالتها على وادي الأردن وجبال فلسطين. بناها القائد الأيوبي عز الدين أسامة لمراقبة تحركات الصليبيين وحماية مناجم الحديد القريبة. وتضم قاعاتها متحفاً صغيراً يعرض أسلحة وفخاراً من عصورها المتعاقبة.",
+   "history": "بُنيت عام 1184 في عهد صلاح الدين الأيوبي.",
+   "importance": "حصن أيوبي رئيس في شمال الأردن.",
+   "facts": [
+    "بُنيت عام 1184",
+    "تطل على وادي الأردن",
+    "فوق غابات عجلون"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Ajloun_Castle.jpg/1280px-Ajloun_Castle.jpg",
+     "author": "Hiking in Jordan website and guidebook",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ajloun_Castle.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Ajloun_Castle_%28Bridge%29.jpg/1280px-Ajloun_Castle_%28Bridge%29.jpg",
+     "author": "Bashar Tabbah",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ajloun_Castle_(Bridge).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Ajloun_Castle_%28Entrance%29.jpg/1280px-Ajloun_Castle_%28Entrance%29.jpg",
+     "author": "Bashar Tabbah",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ajloun_Castle_(Entrance).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ajloun_Castle_%28Interior%29.jpg/1280px-Ajloun_Castle_%28Interior%29.jpg",
+     "author": "Bashar Tabbah",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ajloun_Castle_(Interior).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ajloun_Castle"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-mount-nebo",
+   "type": "landmark",
+   "name": "جبل نيبو",
+   "nameEn": "Mount Nebo",
+   "region": "مادبا والبحر الميت",
+   "regionEn": "Madaba and the Dead Sea",
+   "city": "مادبا",
+   "cityEn": "Madaba",
+   "category": "ديني",
+   "lat": 31.768,
+   "lng": 35.725,
+   "summary": "قمة تطل على البحر الميت ووادي الأردن وكنيسة فسيفساء بيزنطية.",
+   "summaryEn": "Summit overlooking the Dead Sea and Jordan Valley with a Byzantine mosaic church.",
+   "description": "يقف جبل نيبو على حافة هضبة مادبا مطلاً على البحر الميت ووادي الأردن وأريحا والقدس في الأيام الصافية. يرتبط الجبل في التقاليد الدينية بموسى عليه السلام الذي أطل منه على الأرض الموعودة. وتضم كنيسته البيزنطية المرممة فسيفساء أرضية ملونة تصور الصيد والرعي في القرن السادس.",
+   "history": "بنيت الكنيسة الأولى في القرن الرابع ووسعت في العصر البيزنطي.",
+   "importance": "موقع ديني وإطلالة طبيعية من الأشهر في الأردن.",
+   "facts": [
+    "يطل على البحر الميت والقدس",
+    "كنيسة بفسيفساء بيزنطية",
+    "يرتبط بموسى عليه السلام"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Mosaic_at_MountNebo.jpg",
+     "author": "DuiMDog",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mosaic_at_MountNebo.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Mount_Nebo-Siyagha%2C_Jordan_%282009%29.jpg/1280px-Mount_Nebo-Siyagha%2C_Jordan_%282009%29.jpg",
+     "author": "Lars Curfs ( Grashoofd )",
+     "license": "CC BY-SA 3.0 nl",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Nebo-Siyagha,_Jordan_(2009).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mount_Nebo_%282007-05-826%29_%281330156315%29.jpg/1280px-Mount_Nebo_%282007-05-826%29_%281330156315%29.jpg",
+     "author": "Vyacheslav Argenberg from Seattle, WA, USA",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Nebo_(2007-05-826)_(1330156315).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Mount_Nebo_BW_6.JPG/1280px-Mount_Nebo_BW_6.JPG",
+     "author": "Berthold Werner",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Nebo_BW_6.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mount_Nebo"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-madaba-mosaic",
+   "type": "landmark",
+   "name": "خريطة مادبا الفسيفسائية",
+   "nameEn": "Madaba Mosaic Map",
+   "region": "مادبا والبحر الميت",
+   "regionEn": "Madaba and the Dead Sea",
+   "city": "مادبا",
+   "cityEn": "Madaba",
+   "category": "ثقافي",
+   "lat": 31.718,
+   "lng": 35.794,
+   "summary": "أقدم خريطة فسيفسائية للأراضي المقدسة في كنيسة القديس جاورجيوس.",
+   "summaryEn": "Oldest mosaic map of the Holy Land in St George's Church.",
+   "description": "تغطي أرضية كنيسة القديس جاورجيوس في مادبا خريطة فسيفسائية من القرن السادس تصور القدس والبحر الميت ونهر الأردن ومدن المنطقة بملايين القطع الملونة. تعد الخريطة أقدم تمثيل خرائطي باقٍ للأراضي المقدسة ومرجعاً لعلماء الآثار. وتشتهر مادبا حولها بورش الفسيفساء التي تحيي حرفة بيزنطية عمرها قرون.",
+   "history": "صُنعت الخريطة نحو عام 560 ميلادية واكتُشفت أثناء بناء الكنيسة الحديثة في القرن التاسع عشر.",
+   "importance": "أشهر فسيفساء في الأردن ووثيقة جغرافية بيزنطية نادرة.",
+   "facts": [
+    "صُنعت نحو 560م",
+    "تصور القدس والبحر الميت",
+    "ملايين القطع الفسيفسائية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Byzantine_floor_mosaic_map_at_St._George_Church_Madaba_P1090113.JPG/1280px-Byzantine_floor_mosaic_map_at_St._George_Church_Madaba_P1090113.JPG",
+     "author": "Deror Avi",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Byzantine_floor_mosaic_map_at_St._George_Church_Madaba_P1090113.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Madaba_Mosaic_Map_depicting_Jerusalem_and_the_Dead_Sea_Church_of_St_George.jpg/1280px-Madaba_Mosaic_Map_depicting_Jerusalem_and_the_Dead_Sea_Church_of_St_George.jpg",
+     "author": "Ywpark2003 Prof. Yong Woo Park",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Madaba_Mosaic_Map_depicting_Jerusalem_and_the_Dead_Sea_Church_of_St_George.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Madaba_Map"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-dead-sea",
+   "type": "landmark",
+   "name": "البحر الميت",
+   "nameEn": "Dead Sea",
+   "region": "مادبا والبحر الميت",
+   "regionEn": "Madaba and the Dead Sea",
+   "city": "البحر الميت",
+   "cityEn": "Dead Sea",
+   "category": "ساحلي",
+   "lat": 31.5,
+   "lng": 35.56,
+   "summary": "أخفض نقطة على سطح الأرض ومياه شديدة الملوحة للطفو والاستشفاء.",
+   "summaryEn": "Lowest point on Earth with hypersaline waters for floating and therapy.",
+   "description": "ينخفض سطح البحر الميت أكثر من أربعمائة متر تحت مستوى البحر، وهو أخفض بقعة مكشوفة على وجه الأرض. تمنح ملوحته الشديدة السابح طفواً لا يحتاج جهداً، ويستخدم طينه الأسود الغني بالمعادن في منتجعات الشاطئ الشرقي الأردني. وتتلون جبال مؤاب خلفه عند الغروب بينما تلمع بلورات الملح على ضفافه.",
+   "history": "يتغذى أساساً من نهر الأردن ويتراجع مستواه باستمرار منذ عقود.",
+   "importance": "أخفض نقطة على الأرض ووجهة استشفاء عالمية.",
+   "facts": [
+    "أكثر من 400م تحت سطح البحر",
+    "ملوحة شديدة تمنح الطفو",
+    "طين غني بالمعادن"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Dead_Sea%2C_Jordanian_Shore.jpg/1280px-Dead_Sea%2C_Jordanian_Shore.jpg",
+     "author": "Alexandermcnabb",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dead_Sea,_Jordanian_Shore.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dead_Sea_Coastal_Erosion_March_2012.JPG/1280px-Dead_Sea_Coastal_Erosion_March_2012.JPG",
+     "author": "Wilson44691",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dead_Sea_Coastal_Erosion_March_2012.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Dead_Sea_Halite_View_031712.jpg/1280px-Dead_Sea_Halite_View_031712.jpg",
+     "author": "Wilson44691",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dead_Sea_Halite_View_031712.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Dead_Sea_Sunrise.jpg/1280px-Dead_Sea_Sunrise.jpg",
+     "author": "Grauesel",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dead_Sea_Sunrise.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dead_Sea"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-baptism-site",
+   "type": "landmark",
+   "name": "موقع المغطس",
+   "nameEn": "Bethany Beyond the Jordan (Baptism Site)",
+   "region": "مادبا والبحر الميت",
+   "regionEn": "Madaba and the Dead Sea",
+   "city": "المغطس",
+   "cityEn": "Bethany Beyond the Jordan",
+   "category": "ديني",
+   "lat": 31.837,
+   "lng": 35.55,
+   "summary": "موقع معمودية السيد المسيح على ضفة نهر الأردن الشرقية.",
+   "summaryEn": "Site of Jesus's baptism on the east bank of the Jordan River.",
+   "description": "يقع موقع المغطس على الضفة الشرقية لنهر الأردن قرب البحر الميت، حيث دلت الحفريات على كنائس وبرك معمودية بيزنطية متعاقبة. يعد الموقع في التقاليد المسيحية مكان معمودية السيد المسيح على يد يوحنا المعمدان، وقد أدرجته اليونسكو في التراث العالمي. تحيط به أحراش الطرفاء في وادٍ هادئ يقصده الحجاج من العالم.",
+   "history": "أُدرج في التراث العالمي عام 2015 وآثاره البيزنطية تعود للقرنين الخامس والسادس.",
+   "importance": "موقع حج مسيحي عالمي على نهر الأردن.",
+   "facts": [
+    "تراث عالمي منذ 2015",
+    "كنائس وبرك بيزنطية",
+    "على ضفة نهر الأردن"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Al-Maghtas_-_Steps_to_the_baptism_pool.jpg/1280px-Al-Maghtas_-_Steps_to_the_baptism_pool.jpg",
+     "author": "Alena Belova for Exhibo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Maghtas_-_Steps_to_the_baptism_pool.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bethany_%285%29.JPG/1280px-Bethany_%285%29.JPG",
+     "author": "Producer ( talk )",
+     "license": "CC BY 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bethany_(5).JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Jesus_baptism_site_-_River_Jordan_015.jpg/1280px-Jesus_baptism_site_-_River_Jordan_015.jpg",
+     "author": "Bob McCaffrey",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jesus_baptism_site_-_River_Jordan_015.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/The_Baptism_Site_of_Jesus_Christ_8.JPG/1280px-The_Baptism_Site_of_Jesus_Christ_8.JPG",
+     "author": "Freedom's Falcon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Baptism_Site_of_Jesus_Christ_8.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bethany_Beyond_the_Jordan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-wadi-rum",
+   "type": "landmark",
+   "name": "وادي رم",
+   "nameEn": "Wadi Rum",
+   "region": "وادي رم والعقبة",
+   "regionEn": "Wadi Rum and Aqaba",
+   "city": "وادي رم",
+   "cityEn": "Wadi Rum",
+   "category": "طبيعي",
+   "lat": 29.576,
+   "lng": 35.421,
+   "summary": "صحراء جبال رملية حمراء وأقواس صخرية في جنوب الأردن.",
+   "summaryEn": "Red sandstone desert of mountains and rock arches in southern Jordan.",
+   "description": "يمتد وادي رم في جنوب الأردن صحراء من الجبال الرملية الحمراء والأقواس الصخرية والكثبان الذهبية، يسكنها البدو منذ قرون. نقش الأنباط والثموديون على صخوره رسوماً وكتابات، وارتبط اسمه بلورنس العرب في الثورة العربية الكبرى. يقضي الزوار ليلهم في مخيمات بدوية تحت سماء من أصفى سماوات المنطقة نجوماً.",
+   "history": "أُدرج في التراث العالمي عام 2011 موقعاً طبيعياً وثقافياً مختلطاً.",
+   "importance": "أشهر صحاري الأردن ومحميته الطبيعية الكبرى.",
+   "facts": [
+    "تراث عالمي منذ 2011",
+    "جبال رملية حمراء",
+    "مخيمات بدوية وسماء صافية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Flight_of_Fancy%2C_Jebel_Rum.jpg/1280px-Flight_of_Fancy%2C_Jebel_Rum.jpg",
+     "author": "Limelightangel",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Flight_of_Fancy,_Jebel_Rum.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Jordan%2C_Wadi_Rum_Desert%2C_Jebel_Khazali.jpg/1280px-Jordan%2C_Wadi_Rum_Desert%2C_Jebel_Khazali.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jordan,_Wadi_Rum_Desert,_Jebel_Khazali.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Jordan%2C_Wadi_Rum_Desert%2C_Khor_al_Ajram.jpg/1280px-Jordan%2C_Wadi_Rum_Desert%2C_Khor_al_Ajram.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jordan,_Wadi_Rum_Desert,_Khor_al_Ajram.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2019_Israel_Jordanien_0744_Wadi_Rum_-_Red_Sand_Dune.JPG/1280px-2019_Israel_Jordanien_0744_Wadi_Rum_-_Red_Sand_Dune.JPG",
+     "author": "Steffen 962",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:2019_Israel_Jordanien_0744_Wadi_Rum_-_Red_Sand_Dune.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Wadi_Rum"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-aqaba-fort",
+   "type": "landmark",
+   "name": "قلعة العقبة",
+   "nameEn": "Aqaba Fort",
+   "region": "وادي رم والعقبة",
+   "regionEn": "Wadi Rum and Aqaba",
+   "city": "العقبة",
+   "cityEn": "Aqaba",
+   "category": "مدن تاريخية",
+   "lat": 29.522,
+   "lng": 35.001,
+   "summary": "قلعة مملوكية عثمانية على شاطئ العقبة قرب سارية الثورة العربية.",
+   "summaryEn": "Mamluk-Ottoman fort on Aqaba's shore near the Arab Revolt flagpole.",
+   "description": "تقف قلعة العقبة على شاطئ المدينة قرب الميناء القديم وسارية علم الثورة العربية الكبرى الأعلى في المنطقة. بنيت في العهد المملوكي وجددها العثمانيون لحماية طريق الحج الشامي وميناء أيلة. وتضم ساحتها متحفاً صغيراً وشاهداً على معركة العقبة عام 1917.",
+   "history": "بُنيت في القرن السادس عشر في أواخر العهد المملوكي وبداية العثماني.",
+   "importance": "شاهد العقبة التاريخي على طريق الحج والثورة العربية.",
+   "facts": [
+    "بُنيت في القرن السادس عشر",
+    "على شاطئ العقبة",
+    "قرب سارية الثورة العربية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Aqaba-fort-flickr01.jpg/1280px-Aqaba-fort-flickr01.jpg",
+     "author": "watchsmart",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aqaba-fort-flickr01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Aqaba_Fortress_Interior.jpg/1280px-Aqaba_Fortress_Interior.jpg",
+     "author": "Bashar Tabbah",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aqaba_Fortress_Interior.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Aqaba_Fortress_Entrance.jpg/1280px-Aqaba_Fortress_Entrance.jpg",
+     "author": "Bashar Tabbah",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aqaba_Fortress_Entrance.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Aqaba_Fort_74.jpg/1280px-Aqaba_Fort_74.jpg",
+     "author": "self",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aqaba_Fort_74.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Aqaba_Fort"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-karak-castle",
+   "type": "landmark",
+   "name": "قلعة الكرك",
+   "nameEn": "Karak Castle",
+   "region": "الكرك والشوبك",
+   "regionEn": "Karak and Shobak",
+   "city": "الكرك",
+   "cityEn": "Karak",
+   "category": "مدن تاريخية",
+   "lat": 31.181,
+   "lng": 35.701,
+   "summary": "قلعة صليبية ضخمة على هضبة تطل على البحر الميت ووادي الأردن.",
+   "summaryEn": "Massive Crusader castle on a plateau over the Dead Sea and Jordan Valley.",
+   "description": "تتربع قلعة الكرك على هضبة صخرية في مدينة الكرك، حصناً صليبياً ضخماً بقاعات مقببة وممرات تحت الأرض تصلح ملاذاً في الحصار. سيطرت القلعة على طريق الملوك وقوافل التجارة والحج بين الشام والحجاز، وحاصرها صلاح الدين مراراً حتى سقطت بعد معركة حطين. ومن أسوارها تظهر جبال مؤاب والبحر الميت في الأفق.",
+   "history": "بدأ بناؤها عام 1142 على يد الصليبيين واستولى عليها الأيوبيون عام 1188.",
+   "importance": "من أكبر قلاع الصليبيين في بلاد الشام.",
+   "facts": [
+    "بدأ بناؤها عام 1142",
+    "قاعات وممرات تحت الأرض",
+    "على طريق الملوك القديم"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Karak_Castle_01.jpg/1280px-Karak_Castle_01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Karak_Castle_01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Karak_Castle_02.jpg/1280px-Karak_Castle_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Karak_Castle_02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Karak_Castle_03.jpg/1280px-Karak_Castle_03.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Karak_Castle_03.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Karak_Castle_and_al-Karak%2C_Jordan.jpg/1280px-Karak_Castle_and_al-Karak%2C_Jordan.jpg",
+     "author": "Daniel Case",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Karak_Castle_and_al-Karak,_Jordan.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Karak_Castle"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-shobak-castle",
+   "type": "landmark",
+   "name": "قلعة الشوبك",
+   "nameEn": "Shobak Castle",
+   "region": "الكرك والشوبك",
+   "regionEn": "Karak and Shobak",
+   "city": "الشوبك",
+   "cityEn": "Shobak",
+   "category": "مدن تاريخية",
+   "lat": 30.532,
+   "lng": 35.561,
+   "summary": "قلعة صليبية دائرية على تلة قرب البتراء بطريق الملوك.",
+   "summaryEn": "Round Crusader castle on a hill near Petra on the King's Highway.",
+   "description": "ترتفع قلعة الشوبك على تلة مخروطية قرب طريق الملوك بين الكرك والبتراء، بأسوار دائرية وأبراج تطل على بساتين التفاح في الوادي أسفلها. بناها الملك بلدوين الأول لتأمين الطريق إلى البحر الأحمر، وصمدت أمام حصار صلاح الدين نحو عامين. وما زال درجها السري المنحوت في الصخر ينزل إلى نبع ماء تحت التلة.",
+   "history": "بُنيت عام 1115 وكانت تسمى مونتريال.",
+   "importance": "أولى قلاع الصليبيين الكبرى شرق الأردن.",
+   "facts": [
+    "بُنيت عام 1115",
+    "درج سري إلى نبع ماء",
+    "قرب طريق الملوك"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Shobak.JPG/1280px-Shobak.JPG",
+     "author": "The original uploader was Jstplace at English Wikipedia .",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shobak.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Shobak_Castle%2C_Jordan%2C_4.05.2010_-_panoramio.jpg/1280px-Shobak_Castle%2C_Jordan%2C_4.05.2010_-_panoramio.jpg",
+     "author": "anagh",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shobak_Castle,_Jordan,_4.05.2010_-_panoramio.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Shobak_Castle%2C_Jordan%2C_4.05.2010_-_panoramio_%281%29.jpg/1280px-Shobak_Castle%2C_Jordan%2C_4.05.2010_-_panoramio_%281%29.jpg",
+     "author": "anagh",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shobak_Castle,_Jordan,_4.05.2010_-_panoramio_(1).jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Shobak_Castle_Jordan.jpg",
+     "author": "bknittle",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shobak_Castle_Jordan.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Shobak_Castle"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-umm-qais",
+   "type": "landmark",
+   "name": "أم قيس",
+   "nameEn": "Umm Qais",
+   "region": "إربد وأم قيس",
+   "regionEn": "Irbid and Umm Qais",
+   "city": "أم قيس",
+   "cityEn": "Umm Qais",
+   "category": "أثري",
+   "lat": 32.655,
+   "lng": 35.678,
+   "summary": "مدينة جدارا القديمة تطل على بحيرة طبريا وجبال الجولان.",
+   "summaryEn": "Ancient Gadara overlooking the Sea of Galilee and Golan Heights.",
+   "description": "تقع أم قيس، جدارا القديمة إحدى مدن الديكابوليس، على هضبة تطل على بحيرة طبريا وجبال الجولان ووادي اليرموك. تصطف أعمدة بازلتية سوداء على شارعها الرئيس، وبجوارها مسرح روماني وكنيسة بيزنطية وبيوت عثمانية حجرية. وهي من أجمل إطلالات شمال الأردن خاصة في ربيع أخضر مزهر.",
+   "history": "ازدهرت في العصور الهلنستية والرومانية وكانت مركزاً للفلاسفة والشعراء.",
+   "importance": "مدينة ديكابوليس بإطلالة فريدة على طبريا.",
+   "facts": [
+    "من مدن الديكابوليس",
+    "تطل على بحيرة طبريا",
+    "أعمدة بازلتية سوداء"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Gadara%2C_Jordan_%2833708136694%29.jpg/1280px-Gadara%2C_Jordan_%2833708136694%29.jpg",
+     "author": "Carole Raddato from FRANKFURT, Germany",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gadara,_Jordan_(33708136694).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Gadara%2C_Jordan_%2833708140274%29.jpg/1280px-Gadara%2C_Jordan_%2833708140274%29.jpg",
+     "author": "Carole Raddato from FRANKFURT, Germany",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gadara,_Jordan_(33708140274).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Gadara%2C_Jordan_%2833708143564%29.jpg/1280px-Gadara%2C_Jordan_%2833708143564%29.jpg",
+     "author": "Carole Raddato from FRANKFURT, Germany",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gadara,_Jordan_(33708143564).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Gadara_01.jpg/1280px-Gadara_01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gadara_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Umm_Qais"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-pella",
+   "type": "landmark",
+   "name": "طبقة فحل (بيلا)",
+   "nameEn": "Pella (Tabaqat Fahl)",
+   "region": "إربد وأم قيس",
+   "regionEn": "Irbid and Umm Qais",
+   "city": "طبقة فحل",
+   "cityEn": "Tabaqat Fahl",
+   "category": "أثري",
+   "lat": 32.449,
+   "lng": 35.615,
+   "summary": "مدينة أثرية في غور الأردن تعاقبت عليها حضارات منذ العصر البرونزي.",
+   "summaryEn": "Ancient city in the Jordan Valley settled since the Bronze Age.",
+   "description": "تنحدر طبقة فحل، بيلا القديمة، على سفوح غور الأردن الشمالي حيث تعاقبت مدن منذ العصر البرونزي بفضل ينابيعها الدائمة. تكشف حفرياتها معابد وكنائس بيزنطية وبيوتاً إسلامية مبكرة حفظها زلزال القرن الثامن. وتحيط بها حقول خضراء تجعلها من أخصب مواقع الآثار الأردنية وأقلها ازدحاماً.",
+   "history": "سكنها الإنسان منذ العصر الحجري، وازدهرت بيزنطياً حتى زلزال عام 749.",
+   "importance": "موقع أثري متعدد الطبقات في غور الأردن.",
+   "facts": [
+    "سكن منذ العصر البرونزي",
+    "كنائس بيزنطية",
+    "قرب ينابيع دائمة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Pella_Migdol_Temple_2001.jpg/1280px-Pella_Migdol_Temple_2001.jpg",
+     "author": "Ben Churcher. Pella Project, University of Sydney, Australia.",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pella_Migdol_Temple_2001.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Archaeological_Ruins_of_Tabaqat_Fahl_%28Pella%29_01.jpg/1280px-Archaeological_Ruins_of_Tabaqat_Fahl_%28Pella%29_01.jpg",
+     "author": "Mohammad hajeer",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Archaeological_Ruins_of_Tabaqat_Fahl_(Pella)_01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Abbasid_domestic_houses%2C_Pella%2C_Jordan_%2833351476814%29.jpg/1280px-Abbasid_domestic_houses%2C_Pella%2C_Jordan_%2833351476814%29.jpg",
+     "author": "Carole Raddato from FRANKFURT, Germany",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Abbasid_domestic_houses,_Pella,_Jordan_(33351476814).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pella,_Jordan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "jo-movenpick-petra",
+   "type": "hotel",
+   "name": "فندق موفنبيك البتراء",
+   "nameEn": "Mövenpick Resort Petra",
+   "region": "البتراء",
+   "regionEn": "Petra",
+   "city": "وادي موسى",
+   "cityEn": "Wadi Musa",
+   "category": "فندق",
+   "lat": 30.325,
+   "lng": 35.467,
+   "summary": "فندق خمس نجوم عند مدخل البتراء في وادي موسى.",
+   "summaryEn": "Five-star hotel at Petra's entrance in Wadi Musa.",
+   "description": "يقع فندق موفنبيك مباشرة عند بوابة مركز زوار البتراء في وادي موسى، على بعد خطوات من بداية ممر السيق. يتميز بعمارة حجرية تتناغم مع جبال المنطقة وحدائق داخلية هادئة. وهو قاعدة الإقامة الأشهر لزيارة البتراء عند الشروق قبل ازدحام الزوار.",
+   "history": "يقع عند مدخل موقع البتراء الأثري في وادي موسى.",
+   "importance": "أقرب فنادق البتراء الفاخرة إلى المدخل.",
+   "facts": [
+    "خمس نجوم",
+    "عند بوابة البتراء",
+    "في وادي موسى"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Movenpick-Petra-hr-16.jpg/1280px-Movenpick-Petra-hr-16.jpg",
+     "author": "Mudar Alsamarraie",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Movenpick-Petra-hr-16.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Movenpick_Resort_Petra.png/1280px-Movenpick_Resort_Petra.png",
+     "author": "Mervat Salman",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Movenpick_Resort_Petra.png"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Wadi_Musa"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": "https://www.movenpick.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-petra-marriott",
+   "type": "hotel",
+   "name": "فندق ماريوت البتراء",
+   "nameEn": "Petra Marriott Hotel",
+   "region": "البتراء",
+   "regionEn": "Petra",
+   "city": "وادي موسى",
+   "cityEn": "Wadi Musa",
+   "category": "فندق",
+   "lat": 30.318,
+   "lng": 35.48,
+   "summary": "فندق خمس نجوم على تلة تطل على جبال البتراء.",
+   "summaryEn": "Five-star hotel on a hill overlooking Petra's mountains.",
+   "description": "يتربع ماريوت البتراء على تلة في وادي موسى بإطلالات واسعة على جبال البتراء ووادي عربة عند الغروب. يوفر أجواء هادئة بعيداً عن ازدحام بوابة الموقع مع خدمة نقل إلى المدخل. وهو من أقدم فنادق المنطقة الفاخرة.",
+   "history": "يقع على مرتفع في وادي موسى قرب البتراء.",
+   "importance": "إطلالة جبلية على البتراء من وادي موسى.",
+   "facts": [
+    "خمس نجوم",
+    "إطلالة على جبال البتراء",
+    "في وادي موسى"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Wadi_Musa"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": "https://www.marriott.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-kempinski-ishtar",
+   "type": "hotel",
+   "name": "فندق كمبينسكي عشتار البحر الميت",
+   "nameEn": "Kempinski Hotel Ishtar Dead Sea",
+   "region": "مادبا والبحر الميت",
+   "regionEn": "Madaba and the Dead Sea",
+   "city": "البحر الميت",
+   "cityEn": "Dead Sea",
+   "category": "فندق",
+   "lat": 31.717,
+   "lng": 35.586,
+   "summary": "منتجع خمس نجوم على الشاطئ الشرقي للبحر الميت.",
+   "summaryEn": "Five-star resort on the Dead Sea's eastern shore.",
+   "description": "يمتد منتجع كمبينسكي عشتار على الشاطئ الشرقي للبحر الميت بحدائق نخيل ومسابح متدرجة نحو شاطئ خاص على المياه المالحة. سمي باسم إلهة الخصب القديمة، ويشتهر بمركزه الصحي وعلاجات طين البحر الميت. وهو من أبرز منتجعات الاستشفاء في الأردن.",
+   "history": "يقع في منطقة فنادق البحر الميت على الشاطئ الشرقي.",
+   "importance": "منتجع استشفاء فاخر على البحر الميت.",
+   "facts": [
+    "خمس نجوم",
+    "شاطئ خاص",
+    "مركز صحي بطين البحر الميت"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Kempinski_Hotel_Ishtar_-_Dead_Sea_-_Jordan.jpg/1280px-Kempinski_Hotel_Ishtar_-_Dead_Sea_-_Jordan.jpg",
+     "author": "High Contrast",
+     "license": "CC BY 3.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kempinski_Hotel_Ishtar_-_Dead_Sea_-_Jordan.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Dead_Sea_-_Kempinski_Hotel_%284%29.JPG/1280px-Dead_Sea_-_Kempinski_Hotel_%284%29.JPG",
+     "author": "Producer ( talk )",
+     "license": "CC BY 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dead_Sea_-_Kempinski_Hotel_(4).JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dead_Sea"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": "https://www.kempinski.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-four-seasons-amman",
+   "type": "hotel",
+   "name": "فندق فورسيزونز عمّان",
+   "nameEn": "Four Seasons Hotel Amman",
+   "region": "عمّان",
+   "regionEn": "Amman",
+   "city": "عمّان",
+   "cityEn": "Amman",
+   "category": "فندق",
+   "lat": 31.963,
+   "lng": 35.886,
+   "summary": "فندق خمس نجوم على تلة في حي عبدون بعمّان.",
+   "summaryEn": "Five-star hotel on a hill in Amman's Abdoun district.",
+   "description": "يقع فورسيزونز عمّان على تلة في حي عبدون الراقي غرب العاصمة، بإطلالات على جبال المدينة السبع. يجاور الدوار الخامس وأحياء الأعمال والسفارات، ويعد من أبرز عناوين الإقامة الفاخرة والمناسبات في الأردن. تحيط به حدائق ومسابح داخلية وخارجية.",
+   "history": "يقع في حي عبدون غرب عمّان قرب الدوار الخامس.",
+   "importance": "من أبرز فنادق عمّان الفاخرة.",
+   "facts": [
+    "خمس نجوم",
+    "في حي عبدون",
+    "إطلالة على جبال عمّان"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Abdoun"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": "https://www.fourseasons.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-intercontinental-aqaba",
+   "type": "hotel",
+   "name": "فندق إنتركونتيننتال العقبة",
+   "nameEn": "InterContinental Aqaba Resort",
+   "region": "وادي رم والعقبة",
+   "regionEn": "Wadi Rum and Aqaba",
+   "city": "العقبة",
+   "cityEn": "Aqaba",
+   "category": "فندق",
+   "lat": 29.528,
+   "lng": 34.993,
+   "summary": "منتجع خمس نجوم بشاطئ خاص على خليج العقبة.",
+   "summaryEn": "Five-star resort with a private beach on the Gulf of Aqaba.",
+   "description": "يقع منتجع إنتركونتيننتال على الشاطئ الشمالي لخليج العقبة بشاطئ رملي خاص ومياه صافية تصلح للسباحة والغطس بين الشعاب المرجانية. يجاور مرسى المدينة وأسواقها، ويوفر قاعدة مريحة لرحلات وادي رم والبتراء. تعد العقبة منفذ الأردن البحري الوحيد على البحر الأحمر.",
+   "history": "يقع على شاطئ خليج العقبة قرب وسط المدينة.",
+   "importance": "منتجع بحري رئيس في العقبة.",
+   "facts": [
+    "خمس نجوم",
+    "شاطئ خاص",
+    "قرب شعاب مرجانية"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Intercontinental_Hotel_in_Aqaba_Jordan.jpg",
+     "author": "Mervat Salman",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Intercontinental_Hotel_in_Aqaba_Jordan.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Aqaba"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": "https://www.ihg.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jo-grand-hyatt-amman",
+   "type": "hotel",
+   "name": "فندق جراند حياة عمّان",
+   "nameEn": "Grand Hyatt Amman",
+   "region": "عمّان",
+   "regionEn": "Amman",
+   "city": "عمّان",
+   "cityEn": "Amman",
+   "category": "فندق",
+   "lat": 31.957,
+   "lng": 35.906,
+   "summary": "فندق خمس نجوم في جبل عمّان قرب الدوار الثالث.",
+   "summaryEn": "Five-star hotel in Jabal Amman near the Third Circle.",
+   "description": "يقع جراند حياة في جبل عمّان قرب الدوار الثالث وشارع الرينبو الحيوي بمقاهيه وبيوته التراثية. يجمع بين موقع مركزي قريب من وسط البلد والقلعة وخدمات فندق عالمي كبير. وهو عنوان معروف لرجال الأعمال والمؤتمرات في العاصمة.",
+   "history": "يقع في جبل عمّان قرب الدوار الثالث.",
+   "importance": "فندق مركزي فاخر في عمّان.",
+   "facts": [
+    "خمس نجوم",
+    "قرب شارع الرينبو",
+    "في جبل عمّان"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Grand_Hyatt_Amman.jpg",
+     "author": "Mervat Salman",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Amman.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jabal_Amman"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": "https://www.hyatt.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ]
+}

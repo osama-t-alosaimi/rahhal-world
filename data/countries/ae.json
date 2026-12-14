@@ -1,0 +1,2057 @@
+{
+ "code": "ae",
+ "name": "الإمارات العربية المتحدة",
+ "nameEn": "United Arab Emirates",
+ "capital": "أبوظبي",
+ "capitalEn": "Abu Dhabi",
+ "currency": "الدرهم الإماراتي (AED)",
+ "language": "العربية",
+ "tagline": "سبع إمارات بين الخليج وخليج عُمان",
+ "taglineEn": "Seven emirates between the Gulf and the Gulf of Oman",
+ "about": "الإمارات العربية المتحدة اتحاد من سبع إمارات عاصمته أبوظبي، وعملته الدرهم الإماراتي، ولغته الرسمية العربية. يجمع تراثه بين الغوص على اللؤلؤ وبناء السفن والواحات والحصون الطينية وعمارة البراجيل، وبين مدن عالمية حديثة كدبي وأبوظبي. من جبل جيس في رأس الخيمة إلى مسجد البدية في الفجيرة وحي الفهيدي في دبي، تتنوع طبيعته بين الجبال والصحراء والسواحل على الخليج وخليج عُمان.",
+ "aboutEn": "The United Arab Emirates is a federation of seven emirates with Abu Dhabi as capital, the UAE dirham (AED) as currency and Arabic as official language. Its heritage spans pearl diving, dhow building, oases, mud-brick forts and wind-tower architecture alongside global cities such as Dubai and Abu Dhabi.",
+ "heritage": [
+  {
+   "title": "الغوص على اللؤلؤ",
+   "text": "كان الغوص على اللؤلؤ عماد اقتصاد الساحل قبل النفط، وخرجت سفن الغوص من دبي والشارقة ورأس الخيمة لشهور في الخليج."
+  },
+  {
+   "title": "البراجيل",
+   "text": "أبراج الهواء في بيوت الخليج القديمة تلتقط النسيم وتبرده، وتظهر بوضوح في حي الفهيدي وأحياء الشارقة وأم القيوين."
+  },
+  {
+   "title": "الحصون والقلاع",
+   "text": "حصون طينية كالجاهلي وضاية والفجيرة حمت الواحات والمدن الساحلية، وما زالت شاهدة على تاريخ الإمارات الدفاعي."
+  },
+  {
+   "title": "الواحات والفلج",
+   "text": "واحات العين وليوا ونظم الأفلاج لري النخيل جزء من تراث زراعي أدرجت مواقع العين الثقافية بسببه في قائمة اليونسكو."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Visit Abu Dhabi",
+   "url": "https://visitabudhabi.ae"
+  },
+  {
+   "name": "Visit Dubai",
+   "url": "https://www.visitdubai.com"
+  },
+  {
+   "name": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/statesparties/ae"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/United_Arab_Emirates"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sheikh%20Zayed%20Mosque%20Silhouette.jpg?width=1200",
+   "author": "PotatoWitch",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_Mosque_Silhouette.jpg",
+   "placeName": "مسجد الشيخ زايد الكبير"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burj%20Dubai%20001.jpg?width=1200",
+   "author": "Nepenthes",
+   "license": "CC BY-SA 2.5",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Burj_Dubai_001.jpg",
+   "placeName": "برج خليفة"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharjah%20Museum%20of%20Islamic%20Civilisation%20north-west%20facade%20%2822025908913%29.jpg?width=1200",
+   "author": "SHAHID SIDDIQI from Dubai, United Arab Emirates",
+   "license": "CC0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Sharjah_Museum_of_Islamic_Civilisation_north-west_facade_(22025908913).jpg",
+   "placeName": "متحف الشارقة للحضارة الإسلامية"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ajman%20Museum%2C%202007%20%2803%29.jpg?width=1200",
+   "author": "Bahnfrend",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Ajman_Museum,_2007_(03).jpg",
+   "placeName": "متحف عجمان"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Umm%20al%20quwain%20fort%20-umm%20al%20quwain%20museum.jpg?width=1200",
+   "author": "Josephineagnes.j",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Umm_al_quwain_fort_-umm_al_quwain_museum.jpg",
+   "placeName": "حصن أم القيوين"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ground%20area%20of%20the%20fort%20of%20Dhayah.jpg?width=1200",
+   "author": "Alexandermcnabb",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Ground_area_of_the_fort_of_Dhayah.jpg",
+   "placeName": "قلعة ضاية"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-0209-Al%20Badiyah%20Mosque.jpg?width=1200",
+   "author": "Bobak Ha'Eri",
+   "license": "CC BY 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:2011-0209-Al_Badiyah_Mosque.jpg",
+   "placeName": "مسجد البدية"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qasr%20Al%20Watan%2C%20Abu%20Dhabi%20%28P1100928%29.jpg?width=1200",
+   "author": "Matti Blume",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Qasr_Al_Watan,_Abu_Dhabi_(P1100928).jpg",
+   "placeName": "قصر الوطن"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louvre%20Abu%20Dhabi%2001.jpg?width=1200",
+   "author": "Davide Mauro",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Louvre_Abu_Dhabi_01.jpg",
+   "placeName": "اللوفر أبوظبي"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Jahili%20Fort%20by%20night.jpg?width=1200",
+   "author": "Okhtyartist",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Jahili_Fort_by_night.jpg",
+   "placeName": "قلعة الجاهلي"
+  }
+ ],
+ "regions": [
+  {
+   "name": "أبوظبي",
+   "nameEn": "Abu Dhabi",
+   "capital": "أبوظبي",
+   "capitalEn": "Abu Dhabi",
+   "about": "عاصمة الإمارات وأكبر إماراتها، تجمع بين الجزر والواحات وصحراء ليوا والمؤسسات الثقافية الكبرى.",
+   "lat": 24.4539,
+   "lng": 54.3773,
+   "tagline": "العاصمة والواحات",
+   "taglineEn": "The capital, oases and culture",
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sheikh%20Zayed%20Mosque%20Silhouette.jpg?width=1200",
+     "author": "PotatoWitch",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_Mosque_Silhouette.jpg",
+     "placeName": "مسجد الشيخ زايد الكبير"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qasr%20Al%20Watan%2C%20Abu%20Dhabi%20%28P1100928%29.jpg?width=1200",
+     "author": "Matti Blume",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Qasr_Al_Watan,_Abu_Dhabi_(P1100928).jpg",
+     "placeName": "قصر الوطن"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louvre%20Abu%20Dhabi%2001.jpg?width=1200",
+     "author": "Davide Mauro",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Louvre_Abu_Dhabi_01.jpg",
+     "placeName": "اللوفر أبوظبي"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Jahili%20Fort%20by%20night.jpg?width=1200",
+     "author": "Okhtyartist",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Jahili_Fort_by_night.jpg",
+     "placeName": "قلعة الجاهلي"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emirates%20Palace.jpg?width=1200",
+     "author": "Chris Down",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Emirates_Palace.jpg",
+     "placeName": "قصر الإمارات ماندارين أورينتال"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qasr%20al%20sarab.jpg?width=1200",
+     "author": "Darthjipsu",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Qasr_al_sarab.jpg",
+     "placeName": "قصر السراب أنانتارا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الكندورة والعباءة",
+     "text": "يلبس الرجال الكندورة البيضاء مع الغترة والعقال، وتلبس النساء العباءة والشيلة، مع حضور واضح للبرقع في التراث القديم لبعض المناطق."
+    },
+    "food": {
+     "title": "المجبوس والهريس",
+     "text": "من أطباق أبوظبي المجبوس باللحم أو السمك، والهريس والثريد واللقيمات، ويقدم التمر والقهوة العربية في المجالس."
+    }
+   }
+  },
+  {
+   "name": "دبي",
+   "nameEn": "Dubai",
+   "capital": "دبي",
+   "capitalEn": "Dubai",
+   "about": "مدينة عالمية على الخور والساحل، تجمع الأحياء التاريخية والأبراج والجزر الاصطناعية والأسواق.",
+   "lat": 25.276987,
+   "lng": 55.296249,
+   "tagline": "مدينة الخور والأبراج",
+   "taglineEn": "City of the Creek and towers",
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burj%20Dubai%20001.jpg?width=1200",
+     "author": "Nepenthes",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Burj_Dubai_001.jpg",
+     "placeName": "برج خليفة"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palm%20Jumeirah%20Beach.jpg?width=1200",
+     "author": "Uttpal Krushna",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palm_Jumeirah_Beach.jpg",
+     "placeName": "نخلة جميرا"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Bastakiya%20of%20Dubai.jpg?width=1200",
+     "author": "Phil6007",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Bastakiya_of_Dubai.jpg",
+     "placeName": "حي الفهيدي التاريخي"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Mahara%20Burj%20al%20Araba%20Dubai%20March%202008c.JPG?width=1200",
+     "author": "Gryffindor",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Mahara_Burj_al_Araba_Dubai_March_2008c.JPG",
+     "placeName": "برج العرب جميرا"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vereinigte%20Arabische%20Emirate%20-%20Dubai%20-%20Palm%20Jumeirah%20und%20Dubai%20Marina%20-%20im%20Vordergrund%20das%20Hotel%20Atlantis%20-%20panoramio.jpg?width=1200",
+     "author": "giggel",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Vereinigte_Arabische_Emirate_-_Dubai_-_Palm_Jumeirah_und_Dubai_Marina_-_im_Vordergrund_das_Hotel_Atlantis_-_panoramio.jpg",
+     "placeName": "أتلانتس النخلة"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jumeirah%20beach%20hotel%20pool%20-%20panoramio.jpg?width=1200",
+     "author": "Simon Costello",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jumeirah_beach_hotel_pool_-_panoramio.jpg",
+     "placeName": "فندق جميرا بيتش"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "لباس الخليج التجاري",
+     "text": "الكندورة والغترة للرجال والعباءة للنساء، وتأثرت أسواق دبي القديمة بملابس التجار القادمين من فارس والهند وشرق أفريقيا."
+    },
+    "food": {
+     "title": "المجبوس والمأكولات البحرية",
+     "text": "يشتهر المجبوس والسمك المشوي والهريس والبلاليط على الفطور، مع أسواق توابل تعكس تاريخ دبي التجاري."
+    }
+   }
+  },
+  {
+   "name": "الشارقة",
+   "nameEn": "Sharjah",
+   "capital": "الشارقة",
+   "capitalEn": "Sharjah",
+   "about": "عاصمة ثقافية للإمارات، معروفة بمتاحفها ومساجدها وواجهاتها على البحيرات والخليج وخليج عُمان.",
+   "lat": 25.3463,
+   "lng": 55.4209,
+   "tagline": "عاصمة الثقافة والمتاحف",
+   "taglineEn": "Capital of culture and museums",
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharjah%20Museum%20of%20Islamic%20Civilisation%20north-west%20facade%20%2822025908913%29.jpg?width=1200",
+     "author": "SHAHID SIDDIQI from Dubai, United Arab Emirates",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sharjah_Museum_of_Islamic_Civilisation_north-west_facade_(22025908913).jpg",
+     "placeName": "متحف الشارقة للحضارة الإسلامية"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AL%20NOOR%20MOSQUE%20AND%20ISLAND.jpg?width=1200",
+     "author": "SHARON VISHAKHAM",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:AL_NOOR_MOSQUE_AND_ISLAND.jpg",
+     "placeName": "مسجد النور"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Islamic%20ceramics%20in%20the%20Sharjah%20Museum%20of%20Islamic%20Civilization%2C%20UAE%20%282%29.jpg?width=1200",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Islamic_ceramics_in_the_Sharjah_Museum_of_Islamic_Civilization,_UAE_(2).jpg",
+     "placeName": "متحف الشارقة للحضارة الإسلامية"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Noor%20Mosque%20%2810%29.jpg?width=1200",
+     "author": "Mohcinali",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Noor_Mosque_(10).jpg",
+     "placeName": "مسجد النور"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharjah%20Museum%20of%20Islamic%20Civilization%2010.jpg?width=1200",
+     "author": "EditQ",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sharjah_Museum_of_Islamic_Civilization_10.jpg",
+     "placeName": "متحف الشارقة للحضارة الإسلامية"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AL%20NOORISLAND%20AND%20SHARJAH%20AL%20MAJAZ.jpg?width=1200",
+     "author": "SHARON VISHAKHAM",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:AL_NOORISLAND_AND_SHARJAH_AL_MAJAZ.jpg",
+     "placeName": "مسجد النور"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الزي التقليدي المحافظ",
+     "text": "تسود الكندورة والغترة والعباءة والشيلة، وتحافظ الشارقة على حضور قوي للتراث والخط العربي والمتاحف."
+    },
+    "food": {
+     "title": "الهريس والثريد",
+     "text": "الهريس والثريد والمجبوس واللقيمات أطباق حاضرة في المناسبات، إلى جانب السمك من ساحلي الخليج وخليج عُمان."
+    }
+   }
+  },
+  {
+   "name": "عجمان",
+   "nameEn": "Ajman",
+   "capital": "عجمان",
+   "capitalEn": "Ajman",
+   "about": "أصغر الإمارات مساحة، مدينة ساحلية هادئة يحتفظ قلبها القديم بحصنها ومتحفها وأسواقها.",
+   "lat": 25.4052,
+   "lng": 55.5136,
+   "tagline": "إمارة ساحلية هادئة",
+   "taglineEn": "A quiet coastal emirate",
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ajman%20Museum%2C%202007%20%2803%29.jpg?width=1200",
+     "author": "Bahnfrend",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ajman_Museum,_2007_(03).jpg",
+     "placeName": "متحف عجمان"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ship%20at%20ajman%20museum%20by%20ahmed%20fouad.jpg?width=1200",
+     "author": "Ahmed1251985",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ship_at_ajman_museum_by_ahmed_fouad.jpg",
+     "placeName": "متحف عجمان"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barjeel%20or%20air%20tower%20at%20ajman%20museum%20by%20ahmed%20fouad.jpg?width=1200",
+     "author": "Ahmed1251985",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Barjeel_or_air_tower_at_ajman_museum_by_ahmed_fouad.jpg",
+     "placeName": "متحف عجمان"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Main%20Entrance%20of%20Ajman%20Museum%201.jpg?width=1200",
+     "author": "ZI Jony",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Main_Entrance_of_Ajman_Museum_1.jpg",
+     "placeName": "متحف عجمان"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "لباس أهل الساحل",
+     "text": "الكندورة البيضاء والغترة للرجال والعباءة للنساء، وكان لباس الغواصين والصيادين عملياً وبسيطاً يناسب البحر."
+    },
+    "food": {
+     "title": "السمك والمجبوس",
+     "text": "يعتمد المطبخ على السمك الطازج والمجبوس والهريس، مع التمر والقهوة في الضيافة."
+    }
+   }
+  },
+  {
+   "name": "أم القيوين",
+   "nameEn": "Umm Al Quwain",
+   "capital": "أم القيوين",
+   "capitalEn": "Umm Al Quwain",
+   "about": "إمارة ساحلية ذات خور وأحياء قديمة وحصن تاريخي، ارتبطت بصيد السمك والغوص على اللؤلؤ.",
+   "lat": 25.5647,
+   "lng": 55.5534,
+   "tagline": "خور وحصن وتراث بحري",
+   "taglineEn": "Creek, fort and maritime heritage",
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Umm%20al%20quwain%20fort%20-umm%20al%20quwain%20museum.jpg?width=1200",
+     "author": "Josephineagnes.j",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Umm_al_quwain_fort_-umm_al_quwain_museum.jpg",
+     "placeName": "حصن أم القيوين"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Umm%20Al%20Quwain%20Fort.jpg?width=1200",
+     "author": "Marko",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Umm_Al_Quwain_Fort.jpg",
+     "placeName": "حصن أم القيوين"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Umm%20Al%20Quwain%20Fort%20today.jpg?width=1200",
+     "author": "Alexandermcnabb",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Umm_Al_Quwain_Fort_today.jpg",
+     "placeName": "حصن أم القيوين"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Umm%20al-Quwain%20Fort%2C%20UAE%2001.jpg?width=1200",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Umm_al-Quwain_Fort,_UAE_01.jpg",
+     "placeName": "حصن أم القيوين"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي الصيادين والغواصين",
+     "text": "اللباس التقليدي بسيط وعملي لأهل البحر، مع الكندورة والغترة والعباءة في الحياة اليومية والمناسبات."
+    },
+    "food": {
+     "title": "صيد الخور",
+     "text": "المأكولات البحرية من الخور والخليج أساس المائدة، مع المجبوس والهريس واللقيمات."
+    }
+   }
+  },
+  {
+   "name": "رأس الخيمة",
+   "nameEn": "Ras Al Khaimah",
+   "capital": "رأس الخيمة",
+   "capitalEn": "Ras Al Khaimah",
+   "about": "إمارة الشمال الجبلية والساحلية، فيها جبل جيس وحصون قديمة ومواقع أثرية على الخليج.",
+   "lat": 25.7895,
+   "lng": 55.9432,
+   "tagline": "جبال وحصون وساحل",
+   "taglineEn": "Mountains, forts and coast",
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ground%20area%20of%20the%20fort%20of%20Dhayah.jpg?width=1200",
+     "author": "Alexandermcnabb",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ground_area_of_the_fort_of_Dhayah.jpg",
+     "placeName": "قلعة ضاية"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jabal%20Al%20Jais.jpg?width=1200",
+     "author": "Sumiya Anjum",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jabal_Al_Jais.jpg",
+     "placeName": "جبل جيس"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dhayah%20Fort%2C%20Ras%20Al%20Khaimah.jpg?width=1200",
+     "author": "Balaji Rai",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dhayah_Fort,_Ras_Al_Khaimah.jpg",
+     "placeName": "قلعة ضاية"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jais%20Mountain%20%28Jebel%20Jais%29.jpg?width=1200",
+     "author": "Carole Marxer",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jais_Mountain_(Jebel_Jais).jpg",
+     "placeName": "جبل جيس"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dhayah%20Fort%205.jpg?width=1200",
+     "author": "User:Vinodkumar Leelabhaiamma",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dhayah_Fort_5.jpg",
+     "placeName": "قلعة ضاية"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jebel%20Jais%20Hairpins.jpg?width=1200",
+     "author": "Jaguar MENA",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jebel_Jais_Hairpins.jpg",
+     "placeName": "جبل جيس"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "لباس الجبل والساحل",
+     "text": "يجمع الزي بين الكندورة والغترة في المدن وملابس أهل الجبال العملية في القرى الجبلية، والعباءة للنساء."
+    },
+    "food": {
+     "title": "المجبوس ومنتجات الجبل",
+     "text": "المجبوس والهريس والعسل الجبلي والتمر من مكونات المائدة، مع السمك على الساحل."
+    }
+   }
+  },
+  {
+   "name": "الفجيرة",
+   "nameEn": "Fujairah",
+   "capital": "الفجيرة",
+   "capitalEn": "Fujairah",
+   "about": "الإمارة المطلة على خليج عُمان، تجمع الجبال والشواطئ والقلاع والمساجد القديمة والوديان.",
+   "lat": 25.1288,
+   "lng": 56.3265,
+   "tagline": "بوابة خليج عُمان",
+   "taglineEn": "Gateway to the Gulf of Oman",
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-0209-Al%20Badiyah%20Mosque.jpg?width=1200",
+     "author": "Bobak Ha'Eri",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:2011-0209-Al_Badiyah_Mosque.jpg",
+     "placeName": "مسجد البدية"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fujairah%20Fort%20Rampart.jpg?width=1200",
+     "author": "Clémence Jacqueri",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fujairah_Fort_Rampart.jpg",
+     "placeName": "قلعة الفجيرة"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Bidya%20Mosque.jpg?width=1200",
+     "author": "Dashauvarkina8",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Bidya_Mosque.jpg",
+     "placeName": "مسجد البدية"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fujairah%20Fort%20Side%20View%2C%20Fujairah%2C%20UAE.jpg?width=1200",
+     "author": "Mike Che",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fujairah_Fort_Side_View,_Fujairah,_UAE.jpg",
+     "placeName": "قلعة الفجيرة"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Bidya-mosque.jpg?width=1200",
+     "author": "Stzeman",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Bidya-mosque.jpg",
+     "placeName": "مسجد البدية"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fujairah%20Fort%20a%20view%20from%20inside.jpg?width=1200",
+     "author": "Aman Ullah Khan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fujairah_Fort_a_view_from_inside.jpg",
+     "placeName": "قلعة الفجيرة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي الساحل الشرقي",
+     "text": "الكندورة والغترة والعباءة، مع تأثيرات من ثقافة خليج عُمان والجبال المحيطة بالقرى الساحلية."
+    },
+    "food": {
+     "title": "سمك خليج عُمان",
+     "text": "يشتهر السمك الطازج والمجبوس والهريس، وتنتج الوديان التمور والحمضيات والعسل."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "ae-sheikh-zayed-mosque",
+   "type": "landmark",
+   "name": "مسجد الشيخ زايد الكبير",
+   "nameEn": "Sheikh Zayed Grand Mosque",
+   "region": "أبوظبي",
+   "regionEn": "Abu Dhabi",
+   "city": "أبوظبي",
+   "cityEn": "Abu Dhabi",
+   "category": "ديني",
+   "lat": 24.412,
+   "lng": 54.474,
+   "summary": "أحد أكبر مساجد العالم، قباب بيضاء ومآذن شاهقة في قلب أبوظبي.",
+   "summaryEn": "One of the world's largest mosques, with white domes and towering minarets in Abu Dhabi.",
+   "description": "يرتفع مسجد الشيخ زايد الكبير بقبابه البيضاء ومآذنه الأربع فوق مدخل أبوظبي، ويستقبل الزوار في صحن واسع تحيط به الأعمدة المطعمة بالصدف والأحجار شبه الكريمة. تتجلى في قاعاته الثريات الضخمة والسجادة اليدوية الشهيرة والخط العربي الذي يزين الجدران. يجمع المبنى بين طرز إسلامية متعددة من المغرب والأندلس والمشرق في تكوين معماري متناسق. وتزداد صورته بهاء عند الغروب حين تنعكس أضواؤه على برك الماء المحيطة.",
+   "history": "افتتح المسجد عام 2007 بعد سنوات من البناء، وحمل اسم الشيخ زايد بن سلطان آل نهيان مؤسس دولة الإمارات.",
+   "importance": "رمز ديني ومعماري للإمارات ومركز للتعارف الثقافي يستقبل زواراً من مختلف الأديان والجنسيات.",
+   "facts": [
+    "افتتح عام 2007",
+    "تعلوه 82 قبة وأربع مآذن",
+    "يضم سجادة يدوية من أكبر سجاد العالم"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sheikh%20Zayed%20Mosque%20Silhouette.jpg?width=1200",
+     "author": "PotatoWitch",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_Mosque_Silhouette.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abu%20dhabi%2C%20Moschea%20dello%20Sceicco%20Zayed%2C%20loggiati%2C%202.jpg?width=1200",
+     "author": "Francesco Bini",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Abu_dhabi,_Moschea_dello_Sceicco_Zayed,_loggiati,_2.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abu%20Dhabi%20Masque%20inside.jpg?width=1200",
+     "author": "Dubaideena",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Masque_inside.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sheikh_Zayed_Grand_Mosque"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://www.szgmc.gov.ae",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-qasr-al-watan",
+   "type": "landmark",
+   "name": "قصر الوطن",
+   "nameEn": "Qasr Al Watan",
+   "region": "أبوظبي",
+   "regionEn": "Abu Dhabi",
+   "city": "أبوظبي",
+   "cityEn": "Abu Dhabi",
+   "category": "ثقافي",
+   "lat": 24.4623,
+   "lng": 54.3055,
+   "summary": "القصر الرئاسي المفتوح للزوار، قاعات مذهبة ومكتبة ومجلس يروي قصة الحكم والثقافة.",
+   "summaryEn": "The presidential palace open to visitors, with gilded halls, a library and a majlis.",
+   "description": "يقف قصر الوطن على رأس الأخضر بواجهة حجرية فاتحة وقبة مركزية ضخمة تطل على الخليج. في الداخل تتوزع القاعة الكبرى والمجلس الرئاسي والمكتبة وقاعات تعرض هدايا الدول ومخطوطات وخرائط قديمة. تشرح المعروضات منظومة الحكم في الإمارات وقيم الشورى والمعرفة التي يقوم عليها المجلس. وفي المساء يقدم عرض ضوئي على الواجهة يلخص رحلة الدولة.",
+   "history": "افتتح القصر أمام الجمهور عام 2019 وهو جزء من مجمع القصر الرئاسي في أبوظبي.",
+   "importance": "يقدم للزوار نافذة رسمية على مؤسسات الدولة وتراثها الثقافي والمعرفي.",
+   "facts": [
+    "افتتح للزوار عام 2019",
+    "يقع في مجمع القصر الرئاسي",
+    "يضم مكتبة ومجلساً رئاسياً"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qasr%20Al%20Watan%2C%20Abu%20Dhabi%20%28P1100928%29.jpg?width=1200",
+     "author": "Matti Blume",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Qasr_Al_Watan,_Abu_Dhabi_(P1100928).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qasr%20Al%20Watan%2C%20Abu%20Dhabi%20%28P1100931%29.jpg?width=1200",
+     "author": "Matti Blume",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Qasr_Al_Watan,_Abu_Dhabi_(P1100931).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qasr%20Al%20Watan%2C%20Abu%20Dhabi%20%28P1100959%29.jpg?width=1200",
+     "author": "Matti Blume",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Qasr_Al_Watan,_Abu_Dhabi_(P1100959).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qasr%20Al%20Watan%2C%20Abu%20Dhabi%20%28P1100960%29.jpg?width=1200",
+     "author": "Matti Blume",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Qasr_Al_Watan,_Abu_Dhabi_(P1100960).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Qasr_Al_Watan"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://www.qasralwatan.ae",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-louvre-abu-dhabi",
+   "type": "landmark",
+   "name": "اللوفر أبوظبي",
+   "nameEn": "Louvre Abu Dhabi",
+   "region": "أبوظبي",
+   "regionEn": "Abu Dhabi",
+   "city": "جزيرة السعديات",
+   "cityEn": "Saadiyat Island",
+   "category": "متحف",
+   "lat": 24.533,
+   "lng": 54.4,
+   "summary": "متحف عالمي تحت قبة مخرمة يتسرب منها ضوء يشبه مطر النور على جزيرة السعديات.",
+   "summaryEn": "A universal museum under a latticed dome casting a rain of light on Saadiyat Island.",
+   "description": "تطفو قبة اللوفر أبوظبي المعدنية المخرمة فوق مبان بيضاء تشبه مدينة صغيرة على ماء الخليج. صمم جان نوفيل القبة لتسمح للشمس بالمرور في بقع ضوئية متحركة أطلق عليها مطر النور. تعرض القاعات أعمالاً من حضارات العالم جنباً إلى جنب، من الآثار القديمة إلى الفن الحديث، في سرد يبرز التواصل الإنساني. وتحيط بالمتحف أرصفة ومقاه تطل على البحر وسماء أبوظبي.",
+   "history": "افتتح المتحف عام 2017 ضمن المنطقة الثقافية في جزيرة السعديات وبشراكة مع متحف اللوفر في باريس.",
+   "importance": "أول متحف عالمي بهذا الحجم في المنطقة العربية وجسر ثقافي بين الحضارات.",
+   "facts": [
+    "افتتح عام 2017",
+    "صممه المعماري جان نوفيل",
+    "قبة مخرمة تصنع مطر النور"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louvre%20Abu%20Dhabi%2001.jpg?width=1200",
+     "author": "Davide Mauro",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Louvre_Abu_Dhabi_01.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LouvreAD%20water.jpg?width=1200",
+     "author": "Boubloub",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:LouvreAD_water.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louvre%20abu%20dhabi%2C%20interno%2C%20cortile%20coperto%2001.jpg?width=1200",
+     "author": "Francesco Bini",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Louvre_abu_dhabi,_interno,_cortile_coperto_01.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LouvreAD%20tree.jpg?width=1200",
+     "author": "Boubloub",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:LouvreAD_tree.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Louvre_Abu_Dhabi"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://www.louvreabudhabi.ae",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-al-jahili-fort",
+   "type": "landmark",
+   "name": "قلعة الجاهلي",
+   "nameEn": "Al Jahili Fort",
+   "region": "أبوظبي",
+   "regionEn": "Abu Dhabi",
+   "city": "العين",
+   "cityEn": "Al Ain",
+   "category": "أثري",
+   "lat": 24.2161,
+   "lng": 55.7525,
+   "summary": "قلعة طينية مهيبة في العين تحرس واحاتها وتروي تاريخ آل نهيان.",
+   "summaryEn": "A mighty mud-brick fort in Al Ain guarding its oases and telling Al Nahyan history.",
+   "description": "تنتصب قلعة الجاهلي بأسوارها الطينية وأبراجها المستديرة عند طرف واحة العين، في مشهد يجمع النخيل والجبال والمبنى التاريخي. بنيت لتكون مقراً ومخزناً وحصناً دفاعياً، وتضم اليوم معرضاً عن الرحالة والمستكشفين الذين عبروا الربع الخالي. تمنح أبراجها إطلالة على المدينة الخضراء وجبل حفيت في الأفق. ويبرز ترميمها تقنيات البناء بالطين والجص التقليدية.",
+   "history": "بنيت القلعة عام 1891 في عهد الشيخ زايد بن خليفة، وهي ضمن المواقع الثقافية في العين المدرجة في التراث العالمي منذ 2011.",
+   "importance": "شاهد على تاريخ العين ودفاعاتها وعلاقتها بالواحات وطرق القوافل.",
+   "facts": [
+    "بنيت عام 1891",
+    "ضمن تراث العين العالمي لليونسكو",
+    "تضم معرضاً عن مستكشفي الربع الخالي"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Jahili%20Fort%20by%20night.jpg?width=1200",
+     "author": "Okhtyartist",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Jahili_Fort_by_night.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Jahili%20Fort%20Al%20Ain.jpg?width=1200",
+     "author": "Glenn2477",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Jahili_Fort_Al_Ain.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Jahili%20Fort%20in%20Al%20Ain.jpg?width=1200",
+     "author": "Glenn2477",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Jahili_Fort_in_Al_Ain.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Jahili%20Fort%2010.jpg?width=1200",
+     "author": "Hanna Orlowski (HSOart)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Jahili_Fort_10.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1343"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Al_Jahili_Fort"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://visitabudhabi.ae",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-burj-khalifa",
+   "type": "landmark",
+   "name": "برج خليفة",
+   "nameEn": "Burj Khalifa",
+   "region": "دبي",
+   "regionEn": "Dubai",
+   "city": "وسط مدينة دبي",
+   "cityEn": "Downtown Dubai",
+   "category": "ثقافي",
+   "lat": 25.1972,
+   "lng": 55.2742,
+   "summary": "أطول مبنى في العالم، إبرة زجاجية تعلو وسط دبي ونافورتها وبحيرتها.",
+   "summaryEn": "The world's tallest building, a glass spire above Downtown Dubai and its fountain lake.",
+   "description": "يرتفع برج خليفة 828 متراً فوق وسط مدينة دبي في تدرج حلزوني مستوحى من زهرة الزنبق الصحراوية. تحيط به بحيرة برج خليفة ونافورة دبي الراقصة ودبي مول، فتتشكل ساحة حضرية نابضة ليلاً ونهاراً. تصعد المصاعد السريعة بالزوار إلى منصات مشاهدة تكشف المدينة والساحل والصحراء في مشهد واحد. ويعكس البرج طموح دبي العمراني وقدرتها الهندسية في القرن الحادي والعشرين.",
+   "history": "افتتح البرج عام 2010 وحمل اسم الشيخ خليفة بن زايد آل نهيان.",
+   "importance": "أيقونة عالمية لدبي وأطول مبنى شيده الإنسان حتى اليوم.",
+   "facts": [
+    "ارتفاعه 828 متراً",
+    "افتتح عام 2010",
+    "يضم منصات مشاهدة في طوابق عليا"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burj%20Dubai%20001.jpg?width=1200",
+     "author": "Nepenthes",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Burj_Dubai_001.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burj%20Khalifa%20%28worlds%20tallest%20building%29%20and%20the%20Dubai%20skyline%20%2825781049892%29.jpg?width=1200",
+     "author": "imran shahabuddin",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dubai%20Fountain%20from%20At%20The%20Top%20of%20Burj%20Khalifa.JPG?width=1200",
+     "author": "Nealt",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dubai_Fountain_from_At_The_Top_of_Burj_Khalifa.JPG"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View%20from%20burj%20khalifa6934713247%20db12c311cb%20o.jpg?width=1200",
+     "author": "David Jones",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_from_burj_khalifa6934713247_db12c311cb_o.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Burj_Khalifa"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://www.burjkhalifa.ae",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-palm-jumeirah",
+   "type": "landmark",
+   "name": "نخلة جميرا",
+   "nameEn": "Palm Jumeirah",
+   "region": "دبي",
+   "regionEn": "Dubai",
+   "city": "دبي",
+   "cityEn": "Dubai",
+   "category": "ساحلي",
+   "lat": 25.1181,
+   "lng": 55.1333,
+   "summary": "جزيرة اصطناعية على هيئة نخلة، سعفها فلل وشواطئ وهلالها فنادق تطل على الخليج.",
+   "summaryEn": "An artificial island shaped as a palm, with villa fronds, beaches and a hotel crescent.",
+   "description": "تمتد نخلة جميرا في مياه الخليج على شكل نخلة عملاقة ترى بوضوح من الجو. يتكون جذعها وسعفها من أحياء سكنية وشواطئ خاصة، بينما يحتضن الهلال الخارجي فنادق ومنتجعات كبرى. يصلها بالبر جسر وقطار أحادي، وتربط مماشيها البحرية المطاعم والشواطئ العامة. أصبحت النخلة رمزاً لقدرة دبي على توسيع ساحلها وتحويل البحر إلى مدينة.",
+   "history": "بدأ إنشاء الجزيرة مطلع الألفية وافتتحت مراحلها السكنية والفندقية تباعاً منذ 2006.",
+   "importance": "من أشهر الجزر الاصطناعية في العالم وعلامة على عمران دبي الساحلي.",
+   "facts": [
+    "على هيئة نخلة ترى من الجو",
+    "هلالها يضم فنادق ومنتجعات",
+    "يربطها قطار أحادي بالبر"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palm%20Jumeirah%20Beach.jpg?width=1200",
+     "author": "Uttpal Krushna",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palm_Jumeirah_Beach.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Artificial%20Archipelagos%2C%20Dubai%2C%20United%20Arab%20Emirates%20ISS022-E-024940%20lrg%20%28cropped%29.jpg?width=1200",
+     "author": "Member of the Expedition 22 crew.",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Artificial_Archipelagos,_Dubai,_United_Arab_Emirates_ISS022-E-024940_lrg_(cropped).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palm%20Jumeirah%27s%20Fronds%20on%201%20May%202007%20Pict%201.jpg?width=1200",
+     "author": "Imre Solt",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palm_Jumeirah%27s_Fronds_on_1_May_2007_Pict_1.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villas%20on%20the%20Palm%20Jumeirah%20on%201%20May%202007%20Pict%201.jpg?width=1200",
+     "author": "Imre Solt",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Villas_on_the_Palm_Jumeirah_on_1_May_2007_Pict_1.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Palm_Jumeirah"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://www.visitdubai.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-al-bastakiya",
+   "type": "landmark",
+   "name": "حي الفهيدي التاريخي",
+   "nameEn": "Al Fahidi Historical Neighbourhood",
+   "region": "دبي",
+   "regionEn": "Dubai",
+   "city": "بر دبي",
+   "cityEn": "Bur Dubai",
+   "category": "مدن تاريخية",
+   "lat": 25.2639,
+   "lng": 55.3,
+   "summary": "أزقة ضيقة وبراجيل هواء وبيوت مرجانية على خور دبي تحفظ ذاكرة المدينة القديمة.",
+   "summaryEn": "Narrow lanes, wind towers and coral houses by Dubai Creek preserving the old city.",
+   "description": "يقع حي الفهيدي، المعروف بالبستكية، على الضفة الجنوبية لخور دبي حيث استقر التجار القادمون من بستك في فارس. تصطف البيوت المبنية بالحجر المرجاني والجص، وتعلوها البراجيل التي تلتقط الهواء وتبرد الغرف قبل عصر التكييف. تحولت كثير من البيوت إلى متاحف ومعارض ومقاه، وبقيت الأزقة الضيقة شاهدة على دبي ما قبل النفط. وعلى بعد خطوات ترسو العبرات التقليدية وتعبر الخور إلى ديرة.",
+   "history": "نشأ الحي في أواخر القرن التاسع عشر وازدهر مع تجارة اللؤلؤ والبضائع عبر الخور.",
+   "importance": "أهم شاهد عمراني باق على دبي التاريخية وعمارة البراجيل.",
+   "facts": [
+    "بيوت من الحجر المرجاني",
+    "براجيل لتبريد الهواء طبيعياً",
+    "على ضفة خور دبي"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Bastakiya%20of%20Dubai.jpg?width=1200",
+     "author": "Phil6007",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Bastakiya_of_Dubai.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Fahidi%203.jpg?width=1200",
+     "author": "NAVEEN SHARAF A",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Fahidi_3.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wall%20of%20Old%20Dubai-Dubai%20UAE-Andres%20Larin.jpg?width=1200",
+     "author": "Saaremees",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wall_of_Old_Dubai-Dubai_UAE-Andres_Larin.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arabian%20Tea%20House-Dubai%20UAE-Andres%20Larin.jpg?width=1200",
+     "author": "Saaremees",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Arabian_Tea_House-Dubai_UAE-Andres_Larin.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Al_Bastakiya"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://www.visitdubai.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-sharjah-islamic-museum",
+   "type": "landmark",
+   "name": "متحف الشارقة للحضارة الإسلامية",
+   "nameEn": "Sharjah Museum of Islamic Civilization",
+   "region": "الشارقة",
+   "regionEn": "Sharjah",
+   "city": "الشارقة",
+   "cityEn": "Sharjah",
+   "category": "متحف",
+   "lat": 25.363,
+   "lng": 55.39,
+   "summary": "متحف في سوق المجرة القديم يعرض خمسة آلاف قطعة من فنون وعلوم الحضارة الإسلامية.",
+   "summaryEn": "A museum in the old Al Majarrah Souq displaying thousands of Islamic art and science artefacts.",
+   "description": "يستقر متحف الشارقة للحضارة الإسلامية في مبنى سوق المجرة على كورنيش الشارقة، بقبة ذهبية ترى من بعيد. تعرض قاعاته مخطوطات وخزفاً ومعادن وأدوات فلكية وطبية من أقاليم العالم الإسلامي عبر القرون. ويرتب السرد الزمني تطور العلوم والفنون وانتقالها بين المشرق والمغرب. يعد المتحف قلب مشروع الشارقة الثقافي الذي جعلها عاصمة للمتاحف في الإمارات.",
+   "history": "افتتح المتحف عام 2008 في مبنى سوق المجرة الذي بني عام 1987.",
+   "importance": "من أبرز متاحف الحضارة الإسلامية في الخليج وركيزة لهوية الشارقة الثقافية.",
+   "facts": [
+    "افتتح عام 2008",
+    "يعرض نحو خمسة آلاف قطعة",
+    "قبة ذهبية على الكورنيش"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharjah%20Museum%20of%20Islamic%20Civilisation%20north-west%20facade%20%2822025908913%29.jpg?width=1200",
+     "author": "SHAHID SIDDIQI from Dubai, United Arab Emirates",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sharjah_Museum_of_Islamic_Civilisation_north-west_facade_(22025908913).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Islamic%20ceramics%20in%20the%20Sharjah%20Museum%20of%20Islamic%20Civilization%2C%20UAE%20%282%29.jpg?width=1200",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Islamic_ceramics_in_the_Sharjah_Museum_of_Islamic_Civilization,_UAE_(2).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharjah%20Museum%20of%20Islamic%20Civilization%2010.jpg?width=1200",
+     "author": "EditQ",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sharjah_Museum_of_Islamic_Civilization_10.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharjah%20Museum%20of%20Islamic%20Civilization%2013.jpg?width=1200",
+     "author": "EditQ",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sharjah_Museum_of_Islamic_Civilization_13.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sharjah_Museum_of_Islamic_Civilization"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://www.sharjahmuseums.ae",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-al-noor-mosque",
+   "type": "landmark",
+   "name": "مسجد النور",
+   "nameEn": "Al Noor Mosque",
+   "region": "الشارقة",
+   "regionEn": "Sharjah",
+   "city": "الشارقة",
+   "cityEn": "Sharjah",
+   "category": "ديني",
+   "lat": 25.335,
+   "lng": 55.3872,
+   "summary": "مسجد على بحيرة خالد بطراز عثماني، قباب ومآذن تنعكس على ماء البحيرة.",
+   "summaryEn": "An Ottoman-style mosque on Khalid Lagoon, its domes and minarets reflected in the water.",
+   "description": "يطل مسجد النور على بحيرة خالد في الشارقة بواجهة حجرية فاتحة وقباب متدرجة ومئذنتين رشيقتين على الطراز العثماني. تحيط به حدائق وممرات على الكورنيش تجعله محطة هادئة وسط المدينة. يستقبل المسجد جولات تعريفية للزوار من غير المسلمين في أوقات محددة لشرح العمارة والقيم الإسلامية. وعند الغروب ينعكس ضوؤه الذهبي على صفحة البحيرة في مشهد شهير.",
+   "history": "افتتح المسجد عام 2005 ويتسع لنحو 2200 مصل.",
+   "importance": "معلم ديني ومعماري بارز في الشارقة وجسر للتعريف بالإسلام.",
+   "facts": [
+    "افتتح عام 2005",
+    "على ضفة بحيرة خالد",
+    "طراز عثماني بمئذنتين"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AL%20NOOR%20MOSQUE%20AND%20ISLAND.jpg?width=1200",
+     "author": "SHARON VISHAKHAM",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:AL_NOOR_MOSQUE_AND_ISLAND.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Noor%20Mosque%20%2810%29.jpg?width=1200",
+     "author": "Mohcinali",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Noor_Mosque_(10).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AL%20NOORISLAND%20AND%20SHARJAH%20AL%20MAJAZ.jpg?width=1200",
+     "author": "SHARON VISHAKHAM",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:AL_NOORISLAND_AND_SHARJAH_AL_MAJAZ.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Al_Noor_Mosque_%28Sharjah%29"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://www.visitsharjah.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-ajman-museum",
+   "type": "landmark",
+   "name": "متحف عجمان",
+   "nameEn": "Ajman Museum",
+   "region": "عجمان",
+   "regionEn": "Ajman",
+   "city": "عجمان",
+   "cityEn": "Ajman",
+   "category": "متحف",
+   "lat": 25.4136,
+   "lng": 55.4457,
+   "summary": "حصن عجمان القديم تحول إلى متحف يروي تاريخ الإمارة والغوص والزراعة.",
+   "summaryEn": "Ajman's old fort turned museum telling the emirate's history of diving and farming.",
+   "description": "يقوم متحف عجمان داخل حصن الإمارة القديم في قلب المدينة، بأسوار حجرية وبرجين دائريين وفناء واسع. تعرض قاعاته أدوات الغوص على اللؤلؤ وبناء السفن والزراعة والأسلحة والمخطوطات، مع مجسمات لحياة السوق والبيت التقليدي. وترسو في الفناء سفينة شراعية تذكر بزمن البحر. يحفظ المتحف ذاكرة أصغر إمارات الدولة ويقدمها ببساطة قريبة من الزائر.",
+   "history": "بني الحصن في القرن الثامن عشر وكان مقراً للحكم، وتحول إلى متحف افتتح عام 1981.",
+   "importance": "الذاكرة التاريخية الرئيسة لعجمان وشاهد على عمارة الحصون الساحلية.",
+   "facts": [
+    "داخل حصن من القرن الثامن عشر",
+    "افتتح متحفاً عام 1981",
+    "يعرض تراث الغوص وبناء السفن"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ajman%20Museum%2C%202007%20%2803%29.jpg?width=1200",
+     "author": "Bahnfrend",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ajman_Museum,_2007_(03).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ship%20at%20ajman%20museum%20by%20ahmed%20fouad.jpg?width=1200",
+     "author": "Ahmed1251985",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ship_at_ajman_museum_by_ahmed_fouad.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barjeel%20or%20air%20tower%20at%20ajman%20museum%20by%20ahmed%20fouad.jpg?width=1200",
+     "author": "Ahmed1251985",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Barjeel_or_air_tower_at_ajman_museum_by_ahmed_fouad.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Main%20Entrance%20of%20Ajman%20Museum%201.jpg?width=1200",
+     "author": "ZI Jony",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Main_Entrance_of_Ajman_Museum_1.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ajman_Museum"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://www.ajman.travel",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-umm-al-quwain-fort",
+   "type": "landmark",
+   "name": "حصن أم القيوين",
+   "nameEn": "Umm Al Quwain Fort",
+   "region": "أم القيوين",
+   "regionEn": "Umm Al Quwain",
+   "city": "أم القيوين",
+   "cityEn": "Umm Al Quwain",
+   "category": "أثري",
+   "lat": 25.5647,
+   "lng": 55.5534,
+   "summary": "حصن قديم قرب الخور يضم متحف أم القيوين وآثار تل الأبرق والدور.",
+   "summaryEn": "An old fort near the creek housing Umm Al Quwain Museum and antiquities from Tell Abraq and Ed-Dur.",
+   "description": "يرتفع حصن أم القيوين ببرجه الدائري الكبير قرب خور الإمارة وأحيائها القديمة ذات البراجيل. كان مقراً للحكم والدفاع، ويضم اليوم متحفاً يعرض قطعاً من مواقع الدور وتل الأبرق التي تعود لآلاف السنين. تروي المعروضات صلات المنطقة بتجارة الخليج القديمة وحياة الغوص والصيد. وتمنح أسواره إطلالة على البلدة القديمة والخور الهادئ.",
+   "history": "يعود الحصن إلى القرن الثامن عشر، ورمم ليكون متحفاً للإمارة.",
+   "importance": "يربط تاريخ أم القيوين الحديث بجذور أثرية تعود للعصور القديمة.",
+   "facts": [
+    "حصن من القرن الثامن عشر",
+    "يضم آثار الدور وتل الأبرق",
+    "قرب خور أم القيوين"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Umm%20al%20quwain%20fort%20-umm%20al%20quwain%20museum.jpg?width=1200",
+     "author": "Josephineagnes.j",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Umm_al_quwain_fort_-umm_al_quwain_museum.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Umm%20Al%20Quwain%20Fort.jpg?width=1200",
+     "author": "Marko",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Umm_Al_Quwain_Fort.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Umm%20Al%20Quwain%20Fort%20today.jpg?width=1200",
+     "author": "Alexandermcnabb",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Umm_Al_Quwain_Fort_today.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Umm%20al-Quwain%20Fort%2C%20UAE%2001.jpg?width=1200",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Umm_al-Quwain_Fort,_UAE_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Umm_Al_Quwain_Fort"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://uaq.ae",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-dhayah-fort",
+   "type": "landmark",
+   "name": "قلعة ضاية",
+   "nameEn": "Dhayah Fort",
+   "region": "رأس الخيمة",
+   "regionEn": "Ras Al Khaimah",
+   "city": "الرمس",
+   "cityEn": "Al Rams",
+   "category": "أثري",
+   "lat": 25.8844,
+   "lng": 56.0605,
+   "summary": "قلعة طينية على قمة تل تطل على واحات النخيل والساحل شمال رأس الخيمة.",
+   "summaryEn": "A mud-brick hilltop fort overlooking palm oases and the coast north of Ras Al Khaimah.",
+   "description": "تتوج قلعة ضاية تلاً صخرياً قرب الرمس، وتصعد إليها درجات حجرية تكشف تدريجياً واحات النخيل والقرى والساحل. بنيت القلعة من الطين والحجر ببرجين دائريين، وكانت ملاذاً أخيراً لأهالي المنطقة في أوقات الخطر. ارتبط اسمها بمعركة 1819 حين صمد فيها المدافعون أمام الحملة البريطانية. واليوم تعد من أجمل نقاط المشاهدة التراثية في شمال الإمارات.",
+   "history": "بنيت القلعة في القرن التاسع عشر ورممت ضمن مواقع رأس الخيمة التراثية.",
+   "importance": "رمز لصمود أهالي رأس الخيمة وشاهد على عمارة الحصون الجبلية الساحلية.",
+   "facts": [
+    "على قمة تل قرب الرمس",
+    "ارتبطت بمعركة عام 1819",
+    "تطل على النخيل والساحل"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ground%20area%20of%20the%20fort%20of%20Dhayah.jpg?width=1200",
+     "author": "Alexandermcnabb",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ground_area_of_the_fort_of_Dhayah.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dhayah%20Fort%2C%20Ras%20Al%20Khaimah.jpg?width=1200",
+     "author": "Balaji Rai",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dhayah_Fort,_Ras_Al_Khaimah.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dhayah%20Fort%205.jpg?width=1200",
+     "author": "User:Vinodkumar Leelabhaiamma",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dhayah_Fort_5.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dhayah%20Fort%20Ras%20al%20Khaimah.jpg?width=1200",
+     "author": "Mathewkurianp",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dhayah_Fort_Ras_al_Khaimah.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dhayah_Fort"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://visitrasalkhaimah.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-jebel-jais",
+   "type": "landmark",
+   "name": "جبل جيس",
+   "nameEn": "Jebel Jais",
+   "region": "رأس الخيمة",
+   "regionEn": "Ras Al Khaimah",
+   "city": "رأس الخيمة",
+   "cityEn": "Ras Al Khaimah",
+   "category": "طبيعي",
+   "lat": 25.9531,
+   "lng": 56.1842,
+   "summary": "أعلى قمم الإمارات، طريق جبلي متعرج ومنصات إطلالة وأطول مسار انزلاقي في العالم.",
+   "summaryEn": "The UAE's highest peak, with a winding mountain road, viewing decks and a record zipline.",
+   "description": "ترتفع سلسلة جبل جيس في جبال الحجر شمال رأس الخيمة، ويصعد طريق متعرج حديث إلى منصات إطلالة فوق أودية عميقة وقمم صخرية رمادية. تنخفض الحرارة في الأعلى عن الساحل، فتصبح القمة ملاذاً صيفياً ومقصداً للمشي والتخييم. يضم الجبل مسار جيس فلايت الانزلاقي الشهير ومطاعم ومخيمات جبلية. وتكشف الإطلالات في الأيام الصافية امتداد الجبال حتى البحر.",
+   "history": "طورت رأس الخيمة الطريق والمنصات السياحية في الجبل خلال العقد الثاني من القرن الحادي والعشرين.",
+   "importance": "أعلى نقطة في الإمارات ووجهة المغامرات الجبلية الأولى في الدولة.",
+   "facts": [
+    "أعلى قمة في الإمارات",
+    "طريق جبلي ومنصات إطلالة",
+    "يضم مسار جيس فلايت الانزلاقي"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jabal%20Al%20Jais.jpg?width=1200",
+     "author": "Sumiya Anjum",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jabal_Al_Jais.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jais%20Mountain%20%28Jebel%20Jais%29.jpg?width=1200",
+     "author": "Carole Marxer",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jais_Mountain_(Jebel_Jais).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jebel%20Jais%20Hairpins.jpg?width=1200",
+     "author": "Jaguar MENA",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jebel_Jais_Hairpins.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jebel%20Jais%20Mountain%20Ranges%20as%20viewed%20from%20Ras%20Al%20Khaimah%2C%20United%20Arab%20Emirates.jpg?width=1200",
+     "author": "Ginevrajocosa88",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jebel_Jais_Mountain_Ranges_as_viewed_from_Ras_Al_Khaimah,_United_Arab_Emirates.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jebel_Jais"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://visitrasalkhaimah.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-al-bidyah-mosque",
+   "type": "landmark",
+   "name": "مسجد البدية",
+   "nameEn": "Al Bidya Mosque",
+   "region": "الفجيرة",
+   "regionEn": "Fujairah",
+   "city": "البدية",
+   "cityEn": "Al Bidya",
+   "category": "ديني",
+   "lat": 25.4391,
+   "lng": 56.3539,
+   "summary": "أقدم مساجد الإمارات، بناء طيني بأربع قباب بين الجبال وساحل خليج عُمان.",
+   "summaryEn": "The UAE's oldest mosque, a mud-brick building with four domes between mountains and the Gulf of Oman.",
+   "description": "يقف مسجد البدية الصغير بجدرانه الطينية وقبابه الأربع على تل قرب ساحل الفجيرة الشمالي، تحيط به الجبال وبساتين النخيل. لا مئذنة له، ويعتمد بناؤه على الطين والحجر وخشب الأشجار المحلية، مع محراب بسيط وفتحات تهوية مدروسة. ما زال المسجد يستخدم للصلاة، ويجاوره برجان مراقبة قديمان على التل. بساطته تجعله شاهداً نادراً على عمارة المساجد المبكرة في المنطقة.",
+   "history": "يعتقد أن بناءه يعود إلى القرن الخامس عشر، وهو أقدم مسجد قائم في الإمارات.",
+   "importance": "قيمة دينية وتاريخية استثنائية بوصفه أقدم مساجد الدولة.",
+   "facts": [
+    "أقدم مسجد في الإمارات",
+    "أربع قباب طينية",
+    "بين الجبل وساحل خليج عُمان"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-0209-Al%20Badiyah%20Mosque.jpg?width=1200",
+     "author": "Bobak Ha'Eri",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:2011-0209-Al_Badiyah_Mosque.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Bidya%20Mosque.jpg?width=1200",
+     "author": "Dashauvarkina8",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Bidya_Mosque.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Bidya-mosque.jpg?width=1200",
+     "author": "Stzeman",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Bidya-mosque.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Bidya%20Mosque.jpg?width=1200",
+     "author": "FaTah",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Bidya_Mosque.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Al_Bidya_Mosque"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://fujairahtourism.ae",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-fujairah-fort",
+   "type": "landmark",
+   "name": "قلعة الفجيرة",
+   "nameEn": "Fujairah Fort",
+   "region": "الفجيرة",
+   "regionEn": "Fujairah",
+   "city": "الفجيرة",
+   "cityEn": "Fujairah",
+   "category": "أثري",
+   "lat": 25.1387,
+   "lng": 56.3369,
+   "summary": "أقدم قلاع الفجيرة وأكبرها، أسوار طينية تطل على المدينة القديمة والجبال.",
+   "summaryEn": "Fujairah's oldest and largest fort, mud-brick walls overlooking the old town and mountains.",
+   "description": "ترتفع قلعة الفجيرة على تل صخري فوق المدينة القديمة، بأسوار وأبراج من الطين والحجر رممت بمواد تقليدية. كانت مقراً للحكم وملاذاً للأهالي، وتضم غرفاً وقاعات حول فناء داخلي. تحيط بها بيوت تراثية مرممة وبساتين نخيل، ويجاورها متحف الفجيرة. ومن أبراجها ترى المدينة الحديثة تمتد نحو ساحل خليج عُمان خلف الجبال.",
+   "history": "بنيت القلعة في القرن السادس عشر تقريباً ورممت على مراحل حتى عادت معلماً مفتوحاً للزوار.",
+   "importance": "أهم معالم الفجيرة التاريخية ومركز ذاكرتها الدفاعية والحضرية.",
+   "facts": [
+    "من أقدم قلاع الإمارات",
+    "بنيت في القرن السادس عشر تقريباً",
+    "تطل على المدينة القديمة"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fujairah%20Fort%20Rampart.jpg?width=1200",
+     "author": "Clémence Jacqueri",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fujairah_Fort_Rampart.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fujairah%20Fort%20Side%20View%2C%20Fujairah%2C%20UAE.jpg?width=1200",
+     "author": "Mike Che",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fujairah_Fort_Side_View,_Fujairah,_UAE.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fujairah%20Fort%20a%20view%20from%20inside.jpg?width=1200",
+     "author": "Aman Ullah Khan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fujairah_Fort_a_view_from_inside.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fujairah%20Fort%20Detail.jpg?width=1200",
+     "author": "Clémence Jacqueri",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fujairah_Fort_Detail.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Fujairah_Fort"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://fujairahtourism.ae",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "ae-emirates-palace",
+   "type": "hotel",
+   "name": "قصر الإمارات ماندارين أورينتال",
+   "nameEn": "Emirates Palace Mandarin Oriental",
+   "region": "أبوظبي",
+   "regionEn": "Abu Dhabi",
+   "city": "أبوظبي",
+   "cityEn": "Abu Dhabi",
+   "category": "فندق",
+   "lat": 24.4619,
+   "lng": 54.3167,
+   "summary": "فندق قصري فاخر على شاطئ أبوظبي، قباب وحدائق ونافورات على الكورنيش.",
+   "summaryEn": "A palatial luxury hotel on Abu Dhabi's shore with domes, gardens and fountains.",
+   "description": "يمتد قصر الإمارات على شاطئ خاص قرب كورنيش أبوظبي بواجهة قصرية تعلوها قبة مركزية ضخمة. تحيط به حدائق ونافورات وممرات رخامية، ويضم أجنحة ومطاعم وسبا وشاطئاً رملياً. يستضيف الفندق مناسبات رسمية وثقافية كبرى، ويعد من أشهر معالم الضيافة الفاخرة في الخليج.",
+   "history": "افتتح الفندق عام 2005 وتديره اليوم مجموعة ماندارين أورينتال.",
+   "importance": "واجهة للضيافة الفاخرة في العاصمة الإماراتية.",
+   "facts": [
+    "افتتح عام 2005",
+    "شاطئ خاص على الكورنيش",
+    "تديره ماندارين أورينتال"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emirates%20Palace.jpg?width=1200",
+     "author": "Chris Down",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Emirates_Palace.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emirates%20Palace%20%40%20Abu%20Dhabi%20%2815421786344%29.jpg?width=1200",
+     "author": "Guilhem Vellut from Annecy, France",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Emirates_Palace_@_Abu_Dhabi_(15421786344).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emirates%20Palace%20%40%20Abu%20Dhabi%20%2815424379093%29.jpg?width=1200",
+     "author": "Guilhem Vellut from Annecy, France",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Emirates_Palace_@_Abu_Dhabi_(15424379093).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Emirates_Palace"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": 5,
+   "amenities": [
+    "شاطئ خاص",
+    "مسبح",
+    "سبا",
+    "مطاعم"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://www.mandarinoriental.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-qasr-al-sarab",
+   "type": "hotel",
+   "name": "قصر السراب أنانتارا",
+   "nameEn": "Qasr Al Sarab Desert Resort by Anantara",
+   "region": "أبوظبي",
+   "regionEn": "Abu Dhabi",
+   "city": "ليوا",
+   "cityEn": "Liwa",
+   "category": "فندق",
+   "lat": 22.834,
+   "lng": 54.329,
+   "summary": "منتجع صحراوي بين كثبان الربع الخالي في ليوا، قلعة رملية وفلل بمسبح خاص.",
+   "summaryEn": "A desert resort among the Empty Quarter dunes in Liwa, a sand fortress with pool villas.",
+   "description": "يظهر قصر السراب كقلعة رملية وسط كثبان ليوا الذهبية عند حافة الربع الخالي. تتوزع غرفه وفلله حول أفنية وممرات مقوسة، وتطل كثير منها على بحر من الرمال لا نهاية له. يقدم المنتجع رحلات جمال وسيارات دفع رباعي وتأمل نجوم في سماء صافية بعيداً عن أضواء المدن.",
+   "history": "افتتح المنتجع عام 2009 وتديره مجموعة أنانتارا.",
+   "importance": "من أشهر منتجعات الصحراء الفاخرة في العالم العربي.",
+   "facts": [
+    "في صحراء ليوا",
+    "على حافة الربع الخالي",
+    "فلل بمسابح خاصة"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qasr%20al%20sarab.jpg?width=1200",
+     "author": "Darthjipsu",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Qasr_al_sarab.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qasr%20Al%20Sarab%20-%20Hotel%20in%20the%20area.jpg?width=1200",
+     "author": "Florian Kriechbaumer",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Qasr_Al_Sarab_-_Hotel_in_the_area.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Swimming%20Pool%20of%20Qasr%20Al-Sarab%2020240607.jpg?width=1200",
+     "author": "Steven Sun",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Swimming_Pool_of_Qasr_Al-Sarab_20240607.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Qasr_Al_Sarab"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": 5,
+   "amenities": [
+    "مسبح",
+    "سبا",
+    "رحلات صحراوية",
+    "مطاعم"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://www.anantara.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-burj-al-arab",
+   "type": "hotel",
+   "name": "برج العرب جميرا",
+   "nameEn": "Burj Al Arab Jumeirah",
+   "region": "دبي",
+   "regionEn": "Dubai",
+   "city": "دبي",
+   "cityEn": "Dubai",
+   "category": "فندق",
+   "lat": 25.1414,
+   "lng": 55.1853,
+   "summary": "فندق شراعي على جزيرة اصطناعية، أيقونة دبي الفاخرة على ساحل جميرا.",
+   "summaryEn": "A sail-shaped hotel on an artificial island, Dubai's luxury icon on the Jumeirah coast.",
+   "description": "يرتفع برج العرب على جزيرة اصطناعية قرب شاطئ جميرا بهيئة شراع سفينة عربية عملاقة. يضم أجنحة دوبلكس ومطاعم تحت الماء وفي الأعلى ومهبط مروحيات أصبح منصة مشهورة عالمياً. تتلون واجهته ليلاً بأضواء متغيرة تنعكس على البحر. ومنذ افتتاحه صار البرج الصورة الأشهر لدبي في العالم.",
+   "history": "افتتح الفندق عام 1999 وتديره مجموعة جميرا.",
+   "importance": "أيقونة الضيافة الفاخرة في دبي ورمزها البصري الأول.",
+   "facts": [
+    "افتتح عام 1999",
+    "على جزيرة اصطناعية",
+    "بهيئة شراع سفينة"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Mahara%20Burj%20al%20Araba%20Dubai%20March%202008c.JPG?width=1200",
+     "author": "Gryffindor",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Mahara_Burj_al_Araba_Dubai_March_2008c.JPG"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Muntaha%20restaurant%20-%20Burj%20Al%20Arab.jpg?width=1200",
+     "author": "timsdad",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Muntaha_restaurant_-_Burj_Al_Arab.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burj%20Al%20Arab%20Hotel%2C%20Dubai%2C%20UAE%20%28Ank%20Kumar%2C%20Infosys%29%2007.jpg?width=1200",
+     "author": "Ank Kumar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Burj_Al_Arab_Hotel,_Dubai,_UAE_(Ank_Kumar,_Infosys)_07.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Burj_Al_Arab"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": 5,
+   "amenities": [
+    "شاطئ خاص",
+    "سبا",
+    "مطاعم",
+    "خدمة خادم شخصي"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://www.jumeirah.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-atlantis-the-palm",
+   "type": "hotel",
+   "name": "أتلانتس النخلة",
+   "nameEn": "Atlantis The Palm",
+   "region": "دبي",
+   "regionEn": "Dubai",
+   "city": "نخلة جميرا",
+   "cityEn": "Palm Jumeirah",
+   "category": "فندق",
+   "lat": 25.1304,
+   "lng": 55.1171,
+   "summary": "منتجع على هلال النخلة، أحواض مائية وحديقة أكوافنتشر وشاطئ على الخليج.",
+   "summaryEn": "A resort on the Palm crescent with aquariums, Aquaventure waterpark and a Gulf beach.",
+   "description": "يقع أتلانتس النخلة في قلب هلال نخلة جميرا بواجهة وردية تعلوها بوابة مقوسة شهيرة. يضم حوض ذا لوست تشامبرز المائي وحديقة أكوافنتشر المائية وشاطئاً رملياً ومطاعم عالمية. يستقبل المنتجع العائلات والمناسبات الكبرى، وتطل غرفه على الخليج أو أفق دبي. وهو من أكبر منتجعات المنطقة وأكثرها شهرة.",
+   "history": "افتتح المنتجع عام 2008 وكان أول فندق يفتح على نخلة جميرا.",
+   "importance": "وجهة عائلية عالمية على نخلة جميرا.",
+   "facts": [
+    "افتتح عام 2008",
+    "حديقة أكوافنتشر المائية",
+    "حوض أسماك ضخم"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vereinigte%20Arabische%20Emirate%20-%20Dubai%20-%20Palm%20Jumeirah%20und%20Dubai%20Marina%20-%20im%20Vordergrund%20das%20Hotel%20Atlantis%20-%20panoramio.jpg?width=1200",
+     "author": "giggel",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Vereinigte_Arabische_Emirate_-_Dubai_-_Palm_Jumeirah_und_Dubai_Marina_-_im_Vordergrund_das_Hotel_Atlantis_-_panoramio.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlantis%2C%20The%20Palm%20aquarium.jpg?width=1200",
+     "author": "Shamil Khakirov",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Atlantis,_The_Palm_aquarium.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlantis%2C%20The%20Palm%20from%20Le%20Royal%20M%C3%A9ridien%20Beach%20Resort%20and%20Spa%20in%20Dubai%202.jpg?width=1200",
+     "author": "CT Cooper",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Atlantis,_The_Palm_from_Le_Royal_M%C3%A9ridien_Beach_Resort_and_Spa_in_Dubai_2.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Atlantis_The_Palm"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": 5,
+   "amenities": [
+    "شاطئ خاص",
+    "حديقة مائية",
+    "حوض أسماك",
+    "مطاعم"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://www.atlantis.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-jumeirah-beach-hotel",
+   "type": "hotel",
+   "name": "فندق جميرا بيتش",
+   "nameEn": "Jumeirah Beach Hotel",
+   "region": "دبي",
+   "regionEn": "Dubai",
+   "city": "دبي",
+   "cityEn": "Dubai",
+   "category": "فندق",
+   "lat": 25.1416,
+   "lng": 55.1905,
+   "summary": "فندق على هيئة موجة على شاطئ جميرا، يقابل برج العرب ويطل على الخليج.",
+   "summaryEn": "A wave-shaped hotel on Jumeirah Beach facing Burj Al Arab across the Gulf.",
+   "description": "ينحني فندق جميرا بيتش كالموجة على ساحل جميرا، وتطل جميع غرفه تقريباً على الخليج وبرج العرب المجاور. يضم شاطئاً خاصاً ومسابح وحديقة وايلد وادي المائية القريبة ومطاعم متنوعة. يعد من أوائل فنادق الشاطئ الفاخرة في دبي الحديثة، وما زال مقصداً عائلياً معروفاً.",
+   "history": "افتتح الفندق عام 1997 وتديره مجموعة جميرا.",
+   "importance": "من علامات ساحل جميرا الأولى في الضيافة الفاخرة.",
+   "facts": [
+    "افتتح عام 1997",
+    "بهيئة موجة بحرية",
+    "شاطئ خاص على جميرا"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jumeirah%20beach%20hotel%20pool%20-%20panoramio.jpg?width=1200",
+     "author": "Simon Costello",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jumeirah_beach_hotel_pool_-_panoramio.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Ramadan%20tent%20at%20the%20Jumeirah%20Beach%20Hotel%20%2815992680384%29.jpg?width=1200",
+     "author": "traveljunction",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Ramadan_tent_at_the_Jumeirah_Beach_Hotel_(15992680384).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jumeirah%20beach%20hotel%20-%20panoramio%20%281%29.jpg?width=1200",
+     "author": "Simon Costello",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jumeirah_beach_hotel_-_panoramio_(1).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Hotel"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": 5,
+   "amenities": [
+    "شاطئ خاص",
+    "مسابح",
+    "مطاعم",
+    "نادي أطفال"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://www.jumeirah.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-address-downtown",
+   "type": "hotel",
+   "name": "العنوان وسط المدينة",
+   "nameEn": "Address Downtown",
+   "region": "دبي",
+   "regionEn": "Dubai",
+   "city": "وسط مدينة دبي",
+   "cityEn": "Downtown Dubai",
+   "category": "فندق",
+   "lat": 25.1936,
+   "lng": 55.2768,
+   "summary": "فندق فاخر بجوار دبي مول وبرج خليفة، إطلالات على النافورة ووسط المدينة.",
+   "summaryEn": "A luxury hotel beside Dubai Mall and Burj Khalifa overlooking the fountain.",
+   "description": "يقع فندق العنوان وسط المدينة على حافة بحيرة برج خليفة، متصلاً عملياً بدبي مول وممشى النافورة. تطل غرفه وأجنحته على برج خليفة ونافورة دبي، ويضم مسابح ومطاعم وسبا. موقعه يجعله قاعدة مثالية لاستكشاف وسط دبي سيراً على الأقدام.",
+   "history": "افتتح الفندق عام 2008 ضمن مجموعة العنوان للفنادق والمنتجعات.",
+   "importance": "من أفضل مواقع الإقامة بجوار برج خليفة ودبي مول.",
+   "facts": [
+    "بجوار دبي مول",
+    "إطلالة على برج خليفة",
+    "على بحيرة النافورة"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dubai%20Downtown%20-%20Dubai%20Mall%20-%20The%20Address%20-%20%D8%AF%D8%A8%D9%8A%20%D8%AF%D8%A7%D9%88%D9%86%20%D8%AA%D8%A7%D9%88%D9%86%20-%20%D8%AF%D8%A8%D9%8A%20%D9%85%D9%88%D9%84%20-%20%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86%20-%20panoramio.jpg?width=1200",
+     "author": "giggel",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dubai_Downtown_-_Dubai_Mall_-_The_Address_-_%D8%AF%D8%A8%D9%8A_%D8%AF%D8%A7%D9%88%D9%86_%D8%AA%D8%A7%D9%88%D9%86_-_%D8%AF%D8%A8%D9%8A_%D9%85%D9%88%D9%84_-_%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86_-_panoramio.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lobby%20Hotel%20Adress%20Hotel.jpg?width=1200",
+     "author": "Ahsan Younas",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lobby_Hotel_Adress_Hotel.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dubai%2C%20view%20from%20The%20Hotel%20Address%20-%20panoramio%20-%207777777kz%20%281%29.jpg?width=1200",
+     "author": "7777777kz",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dubai,_view_from_The_Hotel_Address_-_panoramio_-_7777777kz_(1).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Address_Downtown"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": 5,
+   "amenities": [
+    "مسبح",
+    "سبا",
+    "مطاعم",
+    "مركز أعمال"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://www.addresshotels.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ae-fairmont-the-palm",
+   "type": "hotel",
+   "name": "فيرمونت النخلة",
+   "nameEn": "Fairmont The Palm",
+   "region": "دبي",
+   "regionEn": "Dubai",
+   "city": "نخلة جميرا",
+   "cityEn": "Palm Jumeirah",
+   "category": "فندق",
+   "lat": 25.1836,
+   "lng": 55.2361,
+   "summary": "منتجع شاطئي على جذع النخلة بإطلالات على مارينا دبي وأفق المدينة.",
+   "summaryEn": "A beach resort on the Palm trunk with views of Dubai Marina and the skyline.",
+   "description": "يقع فيرمونت النخلة على جذع نخلة جميرا بشاطئ خاص ومسابح تحيط بها النخيل. تطل غرفه على مارينا دبي وعين دبي من جهة، وعلى الخليج من جهة أخرى. يضم مطاعم وسبا ونادياً للأطفال، ويجمع بين أجواء المنتجع وقرب المدينة.",
+   "history": "افتتح الفندق عام 2012 وتديره مجموعة فيرمونت.",
+   "importance": "منتجع عائلي فاخر على نخلة جميرا.",
+   "facts": [
+    "افتتح عام 2012",
+    "شاطئ خاص على النخلة",
+    "إطلالة على مارينا دبي"
+   ],
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fairmont%20The%20Palm%20%2811535797434%29.jpg?width=1200",
+     "author": "Marc Gerard Del Rosario",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fairmont_The_Palm_(11535797434).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fairmont%20The%20Palm%20%2811535898363%29.jpg?width=1200",
+     "author": "Marc Gerard Del Rosario",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fairmont_The_Palm_(11535898363).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fairmont%20The%20Palm%20%2811535911673%29.jpg?width=1200",
+     "author": "Marc Gerard Del Rosario",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fairmont_The_Palm_(11535911673).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Fairmont_The_Palm"
+    },
+    {
+     "name": "Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ],
+   "stars": 5,
+   "amenities": [
+    "شاطئ خاص",
+    "مسابح",
+    "سبا",
+    "مطاعم"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": "https://www.fairmont.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ]
+}

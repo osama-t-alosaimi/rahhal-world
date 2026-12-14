@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "updatedAt": "2026-12-14",
  "countries": [
   {
@@ -197,6 +197,1182 @@
     "gallery": 10,
     "regionPhotos": 131
    }
+  },
+  {
+   "code": "eg",
+   "name": "مصر",
+   "nameEn": "Egypt",
+   "flag": "flags/eg.svg",
+   "capital": "القاهرة",
+   "capitalEn": "Cairo",
+   "tagline": "حضارة النيل من الأهرامات إلى البحر الأحمر",
+   "taglineEn": "Nile civilisation from the pyramids to the Red Sea",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Cairo_Citadel_004.JPG/1280px-Cairo_Citadel_004.JPG",
+    "author": "لا روسا",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Cairo_Citadel_004.JPG"
+   },
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Cairo_Citadel_004.JPG/1280px-Cairo_Citadel_004.JPG",
+     "author": "لا روسا",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cairo_Citadel_004.JPG",
+     "placeName": "قلعة صلاح الدين الأيوبي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Al-Azhar_%28inside%29_2006.jpg/1280px-Al-Azhar_%28inside%29_2006.jpg",
+     "author": "Tentoila",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Azhar_(inside)_2006.jpg",
+     "placeName": "الجامع الأزهر"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/1280px-All_Gizah_Pyramids.jpg",
+     "author": "Ricardo Liberato",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg",
+     "placeName": "أهرامات الجيزة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Great_Sphinx_%28%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84%29.jpg/1280px-Great_Sphinx_%28%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84%29.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_(%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84).jpg",
+     "placeName": "تمثال أبو الهول"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/CW_CitadelQaitbay_Hall.jpg",
+     "author": "CarstenW",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:CW_CitadelQaitbay_Hall.jpg",
+     "placeName": "قلعة قايتباي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Alexandrina_Library_in_Alexandria%2C_Egypt._03.jpg/1280px-Alexandrina_Library_in_Alexandria%2C_Egypt._03.jpg",
+     "author": "Azniv Stepanian",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Alexandrina_Library_in_Alexandria,_Egypt._03.jpg",
+     "placeName": "مكتبة الإسكندرية"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Egypt%2C_Luxor%2C_Karnak_temple_complex_-_panoramio_-_Alx_R_%284%29_%28lintel%29.jpg",
+     "author": "Alx R",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Egypt,_Luxor,_Karnak_temple_complex_-_panoramio_-_Alx_R_(4)_(lintel).jpg",
+     "placeName": "معابد الكرنك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Thebes%2C_Luxor%2C_Egypt%2C_Panoramic_view_of_the_Valley_of_the_Kings.jpg/1280px-Thebes%2C_Luxor%2C_Egypt%2C_Panoramic_view_of_the_Valley_of_the_Kings.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Thebes,_Luxor,_Egypt,_Panoramic_view_of_the_Valley_of_the_Kings.jpg",
+     "placeName": "وادي الملوك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Philae_Temple_R05.jpg/1280px-Philae_Temple_R05.jpg",
+     "author": "Marc Ryckaert",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Philae_Temple_R05.jpg",
+     "placeName": "معبد فيلة"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/High_Dam_Burg%2C_Aswan%2C_Egypt%2C_Oct_2004.jpg",
+     "author": "Photo: Przemyslaw \" Blueshade \" Idzkiewicz",
+     "license": "CC BY-SA 1.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:High_Dam_Burg,_Aswan,_Egypt,_Oct_2004.jpg",
+     "placeName": "السد العالي"
+    }
+   ],
+   "pack": "data/countries/eg.json",
+   "available": true,
+   "counts": {
+    "landmarks": 16,
+    "hotels": 8,
+    "regions": 8,
+    "photos": 37,
+    "gallery": 10,
+    "regionPhotos": 32
+   }
+  },
+  {
+   "code": "ae",
+   "name": "الإمارات العربية المتحدة",
+   "nameEn": "United Arab Emirates",
+   "flag": "flags/ae.svg",
+   "capital": "أبوظبي",
+   "capitalEn": "Abu Dhabi",
+   "tagline": "سبع إمارات بين الخليج وخليج عُمان",
+   "taglineEn": "Seven emirates between the Gulf and the Gulf of Oman",
+   "hero": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sheikh%20Zayed%20Mosque%20Silhouette.jpg?width=1200",
+    "author": "PotatoWitch",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_Mosque_Silhouette.jpg"
+   },
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sheikh%20Zayed%20Mosque%20Silhouette.jpg?width=1200",
+     "author": "PotatoWitch",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_Mosque_Silhouette.jpg",
+     "placeName": "مسجد الشيخ زايد الكبير"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burj%20Dubai%20001.jpg?width=1200",
+     "author": "Nepenthes",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Burj_Dubai_001.jpg",
+     "placeName": "برج خليفة"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharjah%20Museum%20of%20Islamic%20Civilisation%20north-west%20facade%20%2822025908913%29.jpg?width=1200",
+     "author": "SHAHID SIDDIQI from Dubai, United Arab Emirates",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sharjah_Museum_of_Islamic_Civilisation_north-west_facade_(22025908913).jpg",
+     "placeName": "متحف الشارقة للحضارة الإسلامية"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ajman%20Museum%2C%202007%20%2803%29.jpg?width=1200",
+     "author": "Bahnfrend",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ajman_Museum,_2007_(03).jpg",
+     "placeName": "متحف عجمان"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Umm%20al%20quwain%20fort%20-umm%20al%20quwain%20museum.jpg?width=1200",
+     "author": "Josephineagnes.j",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Umm_al_quwain_fort_-umm_al_quwain_museum.jpg",
+     "placeName": "حصن أم القيوين"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ground%20area%20of%20the%20fort%20of%20Dhayah.jpg?width=1200",
+     "author": "Alexandermcnabb",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ground_area_of_the_fort_of_Dhayah.jpg",
+     "placeName": "قلعة ضاية"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-0209-Al%20Badiyah%20Mosque.jpg?width=1200",
+     "author": "Bobak Ha'Eri",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:2011-0209-Al_Badiyah_Mosque.jpg",
+     "placeName": "مسجد البدية"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qasr%20Al%20Watan%2C%20Abu%20Dhabi%20%28P1100928%29.jpg?width=1200",
+     "author": "Matti Blume",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Qasr_Al_Watan,_Abu_Dhabi_(P1100928).jpg",
+     "placeName": "قصر الوطن"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louvre%20Abu%20Dhabi%2001.jpg?width=1200",
+     "author": "Davide Mauro",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Louvre_Abu_Dhabi_01.jpg",
+     "placeName": "اللوفر أبوظبي"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Jahili%20Fort%20by%20night.jpg?width=1200",
+     "author": "Okhtyartist",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Jahili_Fort_by_night.jpg",
+     "placeName": "قلعة الجاهلي"
+    }
+   ],
+   "pack": "data/countries/ae.json",
+   "available": true,
+   "counts": {
+    "landmarks": 15,
+    "hotels": 7,
+    "regions": 7,
+    "photos": 79,
+    "gallery": 10,
+    "regionPhotos": 38
+   }
+  },
+  {
+   "code": "qa",
+   "name": "قطر",
+   "nameEn": "Qatar",
+   "flag": "flags/qa.svg",
+   "capital": "الدوحة",
+   "capitalEn": "Doha",
+   "tagline": "شبه جزيرة اللؤلؤ والمتاحف على الخليج",
+   "taglineEn": "Pearl and museum peninsula on the Gulf",
+   "hero": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Doha%2C%20Museo%20de%20Arte%20Isl%C3%A1mico%2002.jpg?width=1200",
+    "author": "LBM1948",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Doha,_Museo_de_Arte_Isl%C3%A1mico_02.jpg"
+   },
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Doha%2C%20Museo%20de%20Arte%20Isl%C3%A1mico%2002.jpg?width=1200",
+     "author": "LBM1948",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Doha,_Museo_de_Arte_Isl%C3%A1mico_02.jpg",
+     "placeName": "متحف الفن الإسلامي"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanson%20K%20Joseph%20Khalifa%20Stadium.jpg?width=1200",
+     "author": "Hanson K Joseph",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hanson_K_Joseph_Khalifa_Stadium.jpg",
+     "placeName": "استاد خليفة الدولي ومنطقة أسباير"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Wakrah%20Old%20Souq%2003.jpg?width=1200",
+     "author": "Zairon",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Wakrah_Old_Souq_03.jpg",
+     "placeName": "سوق الوكرة القديم"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Khor%20Al%20Khor%20Island%2012.jpg?width=1200",
+     "author": "Zairon",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Khor_Al_Khor_Island_12.jpg",
+     "placeName": "جزيرة الخور (البنفسجية)"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Archaelogical%20site%20of%20Al%20Zubarah%2001.jpg?width=1200",
+     "author": "Davide Mauro",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Archaelogical_site_of_Al_Zubarah_01.jpg",
+     "placeName": "الزبارة"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barzan%20Tower%20Side%20View.jpg?width=1200",
+     "author": "takwing.kwong",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Barzan_Tower_Side_View.jpg",
+     "placeName": "برجا برزان"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Far%20view%20of%20Film%20City%20in%20Zekreet.jpg?width=1200",
+     "author": "Isabell Schulz @ Flickr",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Far_view_of_Film_City_in_Zekreet.jpg",
+     "placeName": "زكريت"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20Lusail%20Stadium%20during%20the%20daytime.png?width=1200",
+     "author": "Djawed_vlog",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Lusail_Stadium_during_the_daytime.png",
+     "placeName": "مدينة لوسيل"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Museum%20of%20Qatar%2009.jpg?width=1200",
+     "author": "Davide Mauro",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Qatar_09.jpg",
+     "placeName": "متحف قطر الوطني"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Souq%20Waqif%2C%20Doha%2C%20Catar%2C%202013-08-05%2C%20DD%2080.JPG?width=1200",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Souq_Waqif,_Doha,_Catar,_2013-08-05,_DD_80.JPG",
+     "placeName": "سوق واقف"
+    }
+   ],
+   "pack": "data/countries/qa.json",
+   "available": true,
+   "counts": {
+    "landmarks": 14,
+    "hotels": 7,
+    "regions": 8,
+    "photos": 75,
+    "gallery": 10,
+    "regionPhotos": 38
+   }
+  },
+  {
+   "code": "om",
+   "name": "عُمان",
+   "nameEn": "Oman",
+   "flag": "flags/om.svg",
+   "capital": "مسقط",
+   "capitalEn": "Muscat",
+   "tagline": "حيث يلتقي الجبل بالبحر",
+   "taglineEn": "Where mountains meet the sea",
+   "hero": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Sultan_Qaboos_Grand_Mosque_-_Outside.jpg",
+    "author": "Sherenk1",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sultan_Qaboos_Grand_Mosque_-_Outside.jpg"
+   },
+   "gallery": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Sultan_Qaboos_Grand_Mosque_-_Outside.jpg",
+     "author": "Sherenk1",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sultan_Qaboos_Grand_Mosque_-_Outside.jpg",
+     "placeName": "جامع السلطان قابوس الأكبر"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Fuerte_de_Mutrah%2C_Om%C3%A1n%2C_2024-08-14%2C_DD_06.jpg/1280px-Fuerte_de_Mutrah%2C_Om%C3%A1n%2C_2024-08-14%2C_DD_06.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fuerte_de_Mutrah,_Om%C3%A1n,_2024-08-14,_DD_06.jpg",
+     "placeName": "قلعة مطرح وكورنيشها"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Royal_Opera_House_Muscat_2.jpg/1280px-Royal_Opera_House_Muscat_2.jpg",
+     "author": "Juozas Šalna",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Royal_Opera_House_Muscat_2.jpg",
+     "placeName": "دار الأوبرا السلطانية مسقط"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Al_Baleed_Archaeological_Park.jpg/1280px-Al_Baleed_Archaeological_Park.jpg",
+     "author": "Juozas Šalna",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Baleed_Archaeological_Park.jpg",
+     "placeName": "متنزه البليد الأثري"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mughsail_beach_salalah_oman.jpg/1280px-Mughsail_beach_salalah_oman.jpg",
+     "author": "Syed99975",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mughsail_beach_salalah_oman.jpg",
+     "placeName": "شاطئ المغسيل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Wadi_darbat_%282%29.jpg/1280px-Wadi_darbat_%282%29.jpg",
+     "author": "Muiad123",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wadi_darbat_(2).jpg",
+     "placeName": "وادي دربات"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Nizwa_Fort%2C_Oman_2024_14.jpg/1280px-Nizwa_Fort%2C_Oman_2024_14.jpg",
+     "author": "dconvertini",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nizwa_Fort,_Oman_2024_14.jpg",
+     "placeName": "قلعة نزوى"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Jabrin_Castle_Oman_004.jpg/1280px-Jabrin_Castle_Oman_004.jpg",
+     "author": "Sakralamn",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jabrin_Castle_Oman_004.jpg",
+     "placeName": "حصن جبرين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bahla_fort_and_mountais.jpg/1280px-Bahla_fort_and_mountais.jpg",
+     "author": "Albinfo",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahla_fort_and_mountais.jpg",
+     "placeName": "قلعة بهلاء"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Khasab_Castle_Musandam_Oman.jpg/1280px-Khasab_Castle_Musandam_Oman.jpg",
+     "author": "StellarD",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Khasab_Castle_Musandam_Oman.jpg",
+     "placeName": "قلعة خصب"
+    }
+   ],
+   "pack": "data/countries/om.json",
+   "available": true,
+   "counts": {
+    "landmarks": 18,
+    "hotels": 6,
+    "regions": 6,
+    "photos": 66,
+    "gallery": 10,
+    "regionPhotos": 24
+   }
+  },
+  {
+   "code": "kw",
+   "name": "الكويت",
+   "nameEn": "Kuwait",
+   "flag": "flags/kw.svg",
+   "capital": "مدينة الكويت",
+   "capitalEn": "Kuwait City",
+   "tagline": "لؤلؤة الخليج",
+   "taglineEn": "Pearl of the Gulf",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Kuwait_Towers2025.jpg/1280px-Kuwait_Towers2025.jpg",
+    "author": "Gladiator2030",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Kuwait_Towers2025.jpg"
+   },
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Kuwait_Towers2025.jpg/1280px-Kuwait_Towers2025.jpg",
+     "author": "Gladiator2030",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kuwait_Towers2025.jpg",
+     "placeName": "أبراج الكويت"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Kuwait_City_Grand_Mosque_Exterior_South_Facade_5.jpg/1280px-Kuwait_City_Grand_Mosque_Exterior_South_Facade_5.jpg",
+     "author": "Zairon",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kuwait_City_Grand_Mosque_Exterior_South_Facade_5.jpg",
+     "placeName": "المسجد الكبير"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Souk_Al-Mubarakiya%2C_ciudad_de_Kuwait%2C_Kuwait%2C_2024-08-12%2C_DD_47.jpg/1280px-Souk_Al-Mubarakiya%2C_ciudad_de_Kuwait%2C_Kuwait%2C_2024-08-12%2C_DD_47.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Souk_Al-Mubarakiya,_ciudad_de_Kuwait,_Kuwait,_2024-08-12,_DD_47.jpg",
+     "placeName": "سوق المباركية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Az_Zaur_%28town%29_on_Failaka_Island%2C_Kuwait.jpg/1280px-Az_Zaur_%28town%29_on_Failaka_Island%2C_Kuwait.jpg",
+     "author": "Mosbatho",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Az_Zaur_(town)_on_Failaka_Island,_Kuwait.jpg",
+     "placeName": "جزيرة فيلكا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Kuwait_Scientific_Centre%2C_Salmiya%2C_Kuwait_01.jpg/1280px-Kuwait_Scientific_Centre%2C_Salmiya%2C_Kuwait_01.jpg",
+     "author": "Salwa Farwaneh",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kuwait_Scientific_Centre,_Salmiya,_Kuwait_01.jpg",
+     "placeName": "المركز العلمي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Jabriya_Tareq_Rajab_Museum_of_Calligraphy_3.jpg/1280px-Jabriya_Tareq_Rajab_Museum_of_Calligraphy_3.jpg",
+     "author": "Zairon",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jabriya_Tareq_Rajab_Museum_of_Calligraphy_3.jpg",
+     "placeName": "متحف طارق رجب"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/360_Mall_in_Kuwait_City.jpg/1280px-360_Mall_in_Kuwait_City.jpg",
+     "author": "EnGxBaDeR",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:360_Mall_in_Kuwait_City.jpg",
+     "placeName": "مجمع 360"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/The_Avenues_Kuwait.jpg/1280px-The_Avenues_Kuwait.jpg",
+     "author": "Steve & Jem Copley",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Avenues_Kuwait.jpg",
+     "placeName": "مجمع الأفنيوز"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Al-Ardiya_Walkway.jpg/1280px-Al-Ardiya_Walkway.jpg",
+     "author": "EnGxBaDeR",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Ardiya_Walkway.jpg",
+     "placeName": "ممشى العارضية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Jahra_Nature_Reserve_in_Kuwait_-_Aerial_photography.jpg/1280px-Jahra_Nature_Reserve_in_Kuwait_-_Aerial_photography.jpg",
+     "author": "Di7ane",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jahra_Nature_Reserve_in_Kuwait_-_Aerial_photography.jpg",
+     "placeName": "محمية الجهراء الطبيعية"
+    }
+   ],
+   "pack": "data/countries/kw.json",
+   "available": true,
+   "counts": {
+    "landmarks": 16,
+    "hotels": 6,
+    "regions": 6,
+    "photos": 44,
+    "gallery": 10,
+    "regionPhotos": 24
+   }
+  },
+  {
+   "code": "bh",
+   "name": "البحرين",
+   "nameEn": "Bahrain",
+   "flag": "flags/bh.svg",
+   "capital": "المنامة",
+   "capitalEn": "Manama",
+   "tagline": "جزيرة دلمون وطريق اللؤلؤ",
+   "taglineEn": "Island of Dilmun and the Pearling Path",
+   "hero": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/BabAlBahrain1.jpg",
+    "author": "Mike odin",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:BabAlBahrain1.jpg"
+   },
+   "gallery": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/BabAlBahrain1.jpg",
+     "author": "Mike odin",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:BabAlBahrain1.jpg",
+     "placeName": "باب البحرين"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Bahrain_National_Museum_Exterior.jpg",
+     "author": "Anthony DeCosta",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_National_Museum_Exterior.jpg",
+     "placeName": "متحف البحرين الوطني"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/AlFatehMosque.jpg/1280px-AlFatehMosque.jpg",
+     "author": "XIDME",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:AlFatehMosque.jpg",
+     "placeName": "مسجد الفاتح"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Museum-Beit-Al-Quran_%28318%29.jpg/1280px-Museum-Beit-Al-Quran_%28318%29.jpg",
+     "author": "Ibrahim.ID",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Museum-Beit-Al-Quran_(318).jpg",
+     "placeName": "بيت القرآن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Arad_Fort_at_Noon.jpg/1280px-Arad_Fort_at_Noon.jpg",
+     "author": "WikiLover3000",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Arad_Fort_at_Noon.jpg",
+     "placeName": "قلعة عراد"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Muharraq_Bayt_Shaikh_Isa_bin_Ali_1.jpg/1280px-Muharraq_Bayt_Shaikh_Isa_bin_Ali_1.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Muharraq_Bayt_Shaikh_Isa_bin_Ali_1.jpg",
+     "placeName": "بيت الشيخ عيسى بن علي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Mosque_and_Bait_Siyadi%2C_Muharraq%2C_Bahrain.jpg/1280px-Mosque_and_Bait_Siyadi%2C_Muharraq%2C_Bahrain.jpg",
+     "author": "Graeme",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mosque_and_Bait_Siyadi,_Muharraq,_Bahrain.jpg",
+     "placeName": "بيت سيادي"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bahrain_Fort.jpg",
+     "author": "Joel from Manama, Bahrain",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort.jpg",
+     "placeName": "قلعة البحرين"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Barbar_Temple.jpg",
+     "author": "Graeme",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Barbar_Temple.jpg",
+     "placeName": "معبد باربار"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/A%27ali_Burial_Mounds.jpg",
+     "author": "Step",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:A%27ali_Burial_Mounds.jpg",
+     "placeName": "مقابر عالي"
+    }
+   ],
+   "pack": "data/countries/bh.json",
+   "available": true,
+   "counts": {
+    "landmarks": 16,
+    "hotels": 6,
+    "regions": 6,
+    "photos": 56,
+    "gallery": 10,
+    "regionPhotos": 24
+   }
+  },
+  {
+   "code": "jo",
+   "name": "الأردن",
+   "nameEn": "Jordan",
+   "flag": "flags/jo.svg",
+   "capital": "عمّان",
+   "capitalEn": "Amman",
+   "tagline": "البتراء ووادي رم والبحر الميت",
+   "taglineEn": "Petra, Wadi Rum and the Dead Sea",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/20100923_amman04.JPG/1280px-20100923_amman04.JPG",
+    "author": "Jean Housen",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:20100923_amman04.JPG"
+   },
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/20100923_amman04.JPG/1280px-20100923_amman04.JPG",
+     "author": "Jean Housen",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20100923_amman04.JPG",
+     "placeName": "جبل القلعة في عمّان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Amman_-_Roman_Theatre_seen_from_the_Citadel.jpg/1280px-Amman_-_Roman_Theatre_seen_from_the_Citadel.jpg",
+     "author": "Alena Belova for Exhibo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Amman_-_Roman_Theatre_seen_from_the_Citadel.jpg",
+     "placeName": "المدرج الروماني في عمّان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Al_Khazneh_02.jpg/1280px-Al_Khazneh_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Khazneh_02.jpg",
+     "placeName": "الخزنة في البتراء"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Al_Deir_Petra.JPG/1280px-Al_Deir_Petra.JPG",
+     "author": "Azurfrog",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG",
+     "placeName": "الدير في البتراء"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ancient_and_Modern_jerash.jpg/1280px-Ancient_and_Modern_jerash.jpg",
+     "author": "ZaBanker",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ancient_and_Modern_jerash.jpg",
+     "placeName": "آثار جرش"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Ajloun_Castle.jpg/1280px-Ajloun_Castle.jpg",
+     "author": "Hiking in Jordan website and guidebook",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ajloun_Castle.jpg",
+     "placeName": "قلعة عجلون"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Mosaic_at_MountNebo.jpg",
+     "author": "DuiMDog",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mosaic_at_MountNebo.jpg",
+     "placeName": "جبل نيبو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Byzantine_floor_mosaic_map_at_St._George_Church_Madaba_P1090113.JPG/1280px-Byzantine_floor_mosaic_map_at_St._George_Church_Madaba_P1090113.JPG",
+     "author": "Deror Avi",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Byzantine_floor_mosaic_map_at_St._George_Church_Madaba_P1090113.JPG",
+     "placeName": "خريطة مادبا الفسيفسائية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Dead_Sea%2C_Jordanian_Shore.jpg/1280px-Dead_Sea%2C_Jordanian_Shore.jpg",
+     "author": "Alexandermcnabb",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dead_Sea,_Jordanian_Shore.jpg",
+     "placeName": "البحر الميت"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Al-Maghtas_-_Steps_to_the_baptism_pool.jpg/1280px-Al-Maghtas_-_Steps_to_the_baptism_pool.jpg",
+     "author": "Alena Belova for Exhibo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Maghtas_-_Steps_to_the_baptism_pool.jpg",
+     "placeName": "موقع المغطس"
+    }
+   ],
+   "pack": "data/countries/jo.json",
+   "available": true,
+   "counts": {
+    "landmarks": 16,
+    "hotels": 6,
+    "regions": 7,
+    "photos": 64,
+    "gallery": 10,
+    "regionPhotos": 28
+   }
+  },
+  {
+   "code": "lb",
+   "name": "لبنان",
+   "nameEn": "Lebanon",
+   "flag": "flags/lb.svg",
+   "capital": "بيروت",
+   "capitalEn": "Beirut",
+   "tagline": "جبال الأرز وساحل الفينيقيين",
+   "taglineEn": "Cedars mountains and Phoenician coast",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/A_sunset_on_the_Mediterranean_sea%2C_Pigeon_Rocks%2C_Beirut%2C_Lebanon.jpg/1280px-A_sunset_on_the_Mediterranean_sea%2C_Pigeon_Rocks%2C_Beirut%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A_sunset_on_the_Mediterranean_sea,_Pigeon_Rocks,_Beirut,_Lebanon.jpg"
+   },
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/A_sunset_on_the_Mediterranean_sea%2C_Pigeon_Rocks%2C_Beirut%2C_Lebanon.jpg/1280px-A_sunset_on_the_Mediterranean_sea%2C_Pigeon_Rocks%2C_Beirut%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:A_sunset_on_the_Mediterranean_sea,_Pigeon_Rocks,_Beirut,_Lebanon.jpg",
+     "placeName": "صخرة الروشة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_03.jpg/1280px-Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Marsupium",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_03.jpg",
+     "placeName": "المتحف الوطني في بيروت"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Byblos_Castle_2009.jpg/1280px-Byblos_Castle_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Peripitus",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Byblos_Castle_2009.jpg",
+     "placeName": "جبيل القديمة"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Upper_Jeita_Grotto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "kcakduman",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Upper_Jeita_Grotto.jpg",
+     "placeName": "مغارة جعيتا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Courtyard_at_Beiteddine_Palace_-_2009.jpg/1280px-Courtyard_at_Beiteddine_Palace_-_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Peripitus",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Courtyard_at_Beiteddine_Palace_-_2009.jpg",
+     "placeName": "قصر بيت الدين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Our_Lady_of_Lebanon_church%2C_Harissa%2C_Jounieh%2C_Lebanon.jpg/1280px-Our_Lady_of_Lebanon_church%2C_Harissa%2C_Jounieh%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "MikhaelBitar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Lebanon_church,_Harissa,_Jounieh,_Lebanon.jpg",
+     "placeName": "سيدة لبنان في حريصا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Citadel_of_Raymond_de_Saint-Gilles%2C_skyline_of_Tripoli%2C_Lebanon.jpg/1280px-The_Citadel_of_Raymond_de_Saint-Gilles%2C_skyline_of_Tripoli%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Citadel_of_Raymond_de_Saint-Gilles,_skyline_of_Tripoli,_Lebanon.jpg",
+     "placeName": "قلعة طرابلس"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Forest_of_The_cedars_of_God.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "BlingBling10",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Forest_of_The_cedars_of_God.jpg",
+     "placeName": "أرز الرب في بشري"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/A_mystical_canyon_of_Qadisha_%28Holy%29_Valley_in_northern_Lebanon.jpg/1280px-A_mystical_canyon_of_Qadisha_%28Holy%29_Valley_in_northern_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:A_mystical_canyon_of_Qadisha_(Holy)_Valley_in_northern_Lebanon.jpg",
+     "placeName": "وادي قاديشا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Pano_Baalbek_1.jpg/1280px-Pano_Baalbek_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Eusebius",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pano_Baalbek_1.jpg",
+     "placeName": "معابد بعلبك"
+    }
+   ],
+   "pack": "data/countries/lb.json",
+   "available": true,
+   "counts": {
+    "landmarks": 14,
+    "hotels": 6,
+    "regions": 6,
+    "photos": 47,
+    "gallery": 10,
+    "regionPhotos": 24
+   }
+  },
+  {
+   "code": "sy",
+   "name": "سوريا",
+   "nameEn": "Syria",
+   "flag": "flags/sy.svg",
+   "capital": "دمشق",
+   "capitalEn": "Damascus",
+   "tagline": "مدن عريقة وآثار حضارات المشرق",
+   "taglineEn": "Ancient cities and Levantine heritage",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Umayyad_Mosque%2C_Damascus.jpg/1280px-Umayyad_Mosque%2C_Damascus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Umayyad_Mosque,_Damascus.jpg"
+   },
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Umayyad_Mosque%2C_Damascus.jpg/1280px-Umayyad_Mosque%2C_Damascus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Umayyad_Mosque,_Damascus.jpg",
+     "placeName": "الجامع الأموي في دمشق"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Azem_Palace_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "krebsmaus07",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Azem_Palace_02.jpg",
+     "placeName": "قصر العظم في دمشق"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Damascus_Citadel_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Mots Kharbeet",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Damascus_Citadel_10.jpg",
+     "placeName": "قلعة دمشق"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Saint_Sergius_and_Bachus_monastery_Maaloula_Syria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Majd Mohabek",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Saint_Sergius_and_Bachus_monastery_Maaloula_Syria.jpg",
+     "placeName": "معلولا وأديرتها"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Convent_of_Our_Lady_of_Saidnaya_01.jpg/1280px-Convent_of_Our_Lady_of_Saidnaya_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Convent_of_Our_Lady_of_Saidnaya_01.jpg",
+     "placeName": "دير سيدة صيدنايا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Citadel_of_Aleppo.jpg/1280px-Citadel_of_Aleppo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Memorino",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Citadel_of_Aleppo.jpg",
+     "placeName": "قلعة حلب"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Great_Mosque_of_Aleppo_01.jpg/1280px-Great_Mosque_of_Aleppo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Aleppo_01.jpg",
+     "placeName": "الجامع الأموي في حلب"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Church_of_Saint_Simeon_Stylites_17.jpg/1280px-Church_of_Saint_Simeon_Stylites_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Simeon_Stylites_17.jpg",
+     "placeName": "كنيسة القديس سمعان العمودي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Temple_of_Bel%2C_Palmyra_02.jpg/1280px-Temple_of_Bel%2C_Palmyra_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Temple_of_Bel,_Palmyra_02.jpg",
+     "placeName": "تدمر الأثرية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Krak_des_Chevaliers_01.jpg/1280px-Krak_des_Chevaliers_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Krak_des_Chevaliers_01.jpg",
+     "placeName": "قلعة الحصن"
+    }
+   ],
+   "pack": "data/countries/sy.json",
+   "available": true,
+   "counts": {
+    "landmarks": 16,
+    "hotels": 6,
+    "regions": 7,
+    "photos": 59,
+    "gallery": 10,
+    "regionPhotos": 28
+   }
+  },
+  {
+   "code": "iq",
+   "name": "العراق",
+   "nameEn": "Iraq",
+   "flag": "flags/iq.svg",
+   "capital": "بغداد",
+   "capitalEn": "Baghdad",
+   "tagline": "بلاد ما بين النهرين ومهد الحضارات",
+   "taglineEn": "Mesopotamia, cradle of civilisations",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Courtyard_of_the_Iraq_Museum_in_Baghdad%2C_Iraq.jpg/1280px-Courtyard_of_the_Iraq_Museum_in_Baghdad%2C_Iraq.jpg",
+    "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Courtyard_of_the_Iraq_Museum_in_Baghdad,_Iraq.jpg"
+   },
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Courtyard_of_the_Iraq_Museum_in_Baghdad%2C_Iraq.jpg/1280px-Courtyard_of_the_Iraq_Museum_in_Baghdad%2C_Iraq.jpg",
+     "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Courtyard_of_the_Iraq_Museum_in_Baghdad,_Iraq.jpg",
+     "placeName": "المتحف العراقي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%86%D8%B5%D8%B1%D9%8A%D8%A9_%D9%81%D9%8A_%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF_%283%29.jpg/1280px-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%86%D8%B5%D8%B1%D9%8A%D8%A9_%D9%81%D9%8A_%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF_%283%29.jpg",
+     "author": "Taisir Mahdi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%86%D8%B5%D8%B1%D9%8A%D8%A9_%D9%81%D9%8A_%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF_(3).jpg",
+     "placeName": "المدرسة المستنصرية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ruins_of_the_ancient_city_of_Babylon%2C_Iraq%2C_6th_century_BC.jpg/1280px-Ruins_of_the_ancient_city_of_Babylon%2C_Iraq%2C_6th_century_BC.jpg",
+     "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_ancient_city_of_Babylon,_Iraq,_6th_century_BC.jpg",
+     "placeName": "بابل الأثرية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Birs_Nimrud_the_Tower_of_Babell.jpg/1280px-Birs_Nimrud_the_Tower_of_Babell.jpg",
+     "author": "John Punnett Peters (1852-1921)",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Birs_Nimrud_the_Tower_of_Babell.jpg",
+     "placeName": "بورسيبا (برس نمرود)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Hatra-Ruins-2008-3.jpg/1280px-Hatra-Ruins-2008-3.jpg",
+     "author": "Staff Sgt. JoAnn Makinano",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hatra-Ruins-2008-3.jpg",
+     "placeName": "الحضر"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Al-Hadba_Minaret_Mosul.jpg/1280px-Al-Hadba_Minaret_Mosul.jpg",
+     "author": "الدبوني",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Hadba_Minaret_Mosul.jpg",
+     "placeName": "منارة الحدباء والجامع النوري"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Archaeological_Erbil_Citadel_wall_archaeological.jpg/1280px-Archaeological_Erbil_Citadel_wall_archaeological.jpg",
+     "author": "JEHAN SHERKO",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Archaeological_Erbil_Citadel_wall_archaeological.jpg",
+     "placeName": "قلعة أربيل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mudhafaria_Minaret_at_night.jpg/1280px-Mudhafaria_Minaret_at_night.jpg",
+     "author": "DiyarKamaran",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mudhafaria_Minaret_at_night.jpg",
+     "placeName": "منارة المظفرية (جولي)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Shatt_Al_Arab.jpg/1280px-Shatt_Al_Arab.jpg",
+     "author": "Mohammed Abdul Hussein",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shatt_Al_Arab.jpg",
+     "placeName": "كورنيش شط العرب"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Shanasheel_house_at_Basra%27s_Al-Ashar_canal.jpg",
+     "author": "Clemens Schmillen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shanasheel_house_at_Basra%27s_Al-Ashar_canal.jpg",
+     "placeName": "شناشيل البصرة القديمة"
+    }
+   ],
+   "pack": "data/countries/iq.json",
+   "available": true,
+   "counts": {
+    "landmarks": 14,
+    "hotels": 6,
+    "regions": 7,
+    "photos": 41,
+    "gallery": 10,
+    "regionPhotos": 28
+   }
+  },
+  {
+   "code": "ps",
+   "name": "فلسطين",
+   "nameEn": "Palestine",
+   "flag": "flags/ps.svg",
+   "capital": "القدس",
+   "capitalEn": "Jerusalem",
+   "tagline": "أرض الزيتون والمدن العريقة",
+   "taglineEn": "Land of olives and ancient cities",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg/1280px-Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg",
+    "author": "Godot13",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg"
+   },
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg/1280px-Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg",
+     "placeName": "قبة الصخرة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/ISR-2013-Jerusalem-Holy_Sepulchre-dome.jpg/1280px-ISR-2013-Jerusalem-Holy_Sepulchre-dome.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:ISR-2013-Jerusalem-Holy_Sepulchre-dome.jpg",
+     "placeName": "كنيسة القيامة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Church_of_the_Nativity_%287703592746%29.jpg/1280px-Church_of_the_Nativity_%287703592746%29.jpg",
+     "author": "Neil Ward",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_(7703592746).jpg",
+     "placeName": "كنيسة المهد"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Palestine-2013-Aerial-Mar_Saba_Monastery.jpg/1280px-Palestine-2013-Aerial-Mar_Saba_Monastery.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palestine-2013-Aerial-Mar_Saba_Monastery.jpg",
+     "placeName": "دير مار سابا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Hebron_Cave_of_the_Patriarchs.jpg/1280px-Hebron_Cave_of_the_Patriarchs.jpg",
+     "author": "Utilisateur:Djampa - User:Djampa",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg",
+     "placeName": "المسجد الإبراهيمي"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Old_city_of_Hebron.jpg",
+     "author": "Lelyan Abu Snenah",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_city_of_Hebron.jpg",
+     "placeName": "الخليل القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Old_city_nablus%2C_old_houses.jpg/1280px-Old_city_nablus%2C_old_houses.jpg",
+     "author": "Razein99",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_city_nablus,_old_houses.jpg",
+     "placeName": "نابلس القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Jacob%27s_Well_in_2013.jpg/1280px-Jacob%27s_Well_in_2013.jpg",
+     "author": "Jeremiah K Garrett",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jacob%27s_Well_in_2013.jpg",
+     "placeName": "بئر يعقوب"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Jericho-5959-hisham-palace.jpg/1280px-Jericho-5959-hisham-palace.jpg",
+     "author": "Bukvoed",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jericho-5959-hisham-palace.jpg",
+     "placeName": "قصر هشام"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Tell_es-Sultan%2C_Jericho%2C_Palestine2.jpg/1280px-Tell_es-Sultan%2C_Jericho%2C_Palestine2.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tell_es-Sultan,_Jericho,_Palestine2.jpg",
+     "placeName": "تل السلطان (أريحا القديمة)"
+    }
+   ],
+   "pack": "data/countries/ps.json",
+   "available": true,
+   "counts": {
+    "landmarks": 14,
+    "hotels": 7,
+    "regions": 7,
+    "photos": 41,
+    "gallery": 10,
+    "regionPhotos": 28
+   }
+  },
+  {
+   "code": "ma",
+   "name": "المغرب",
+   "nameEn": "Morocco",
+   "flag": "flags/ma.svg",
+   "capital": "الرباط",
+   "capitalEn": "Rabat",
+   "tagline": "من المدن العتيقة إلى الأطلس والصحراء",
+   "taglineEn": "From ancient medinas to the Atlas and the desert",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Hassan_Tower%2C_Rabat%2C_Marocco_%28%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_%29.jpg/1280px-Hassan_Tower%2C_Rabat%2C_Marocco_%28%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_%29.jpg",
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Hassan_Tower,_Rabat,_Marocco_(%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_).jpg"
+   },
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Hassan_Tower%2C_Rabat%2C_Marocco_%28%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_%29.jpg/1280px-Hassan_Tower%2C_Rabat%2C_Marocco_%28%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_%29.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hassan_Tower,_Rabat,_Marocco_(%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_).jpg",
+     "placeName": "صومعة حسان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Fortifications_of_Rabat%2C_Kasbah_Udayas_%28%D8%A3%D8%B3%D9%88%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7%29.jpg/1280px-Fortifications_of_Rabat%2C_Kasbah_Udayas_%28%D8%A3%D8%B3%D9%88%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7%29.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fortifications_of_Rabat,_Kasbah_Udayas_(%D8%A3%D8%B3%D9%88%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7).jpg",
+     "placeName": "قصبة الوداية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sunshine_on_mosque_Hassan_II_in_Casablanca%2C_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg/1280px-Sunshine_on_mosque_Hassan_II_in_Casablanca%2C_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg",
+     "author": "Milamber's portfolio",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunshine_on_mosque_Hassan_II_in_Casablanca,_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg",
+     "placeName": "مسجد الحسن الثاني"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/El_Jadida_cistern.jpg/1280px-El_Jadida_cistern.jpg",
+     "author": "Axel Rouvin from Bordeaux, France",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:El_Jadida_cistern.jpg",
+     "placeName": "المدينة البرتغالية بالجديدة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Djemaa_el_Fna.jpg/1280px-Djemaa_el_Fna.jpg",
+     "author": "Boris Macek",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna.jpg",
+     "placeName": "ساحة جامع الفنا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._04.jpg/1280px-%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._04.jpg",
+     "author": "Holger Uwe Schmitt",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%22Die_Atmosph%C3%A4re_im_Bahia_Palast_ist_einzigartig%22._04.jpg",
+     "placeName": "قصر الباهية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/29610-Fez_%2828134041211%29_%28qarawiyyin_crop%29.jpg/1280px-29610-Fez_%2828134041211%29_%28qarawiyyin_crop%29.jpg",
+     "author": "xiquinhosilva from Cacau (cropped by Robert Prazeres",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:29610-Fez_(28134041211)_(qarawiyyin_crop).jpg",
+     "placeName": "جامعة القرويين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Triumphal_Arch_in_Volubilis_03.jpg/1280px-Triumphal_Arch_in_Volubilis_03.jpg",
+     "author": "Dorieo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Triumphal_Arch_in_Volubilis_03.jpg",
+     "placeName": "آثار وليلي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Chefchaouen_26.10.2024.jpg/1280px-Chefchaouen_26.10.2024.jpg",
+     "author": "August Dominus",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chefchaouen_26.10.2024.jpg",
+     "placeName": "مدينة شفشاون الزرقاء"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Cuevas_de_H%C3%A9rcules%2C_Cabo_Espartel%2C_Marruecos%2C_2015-12-11%2C_DD_07-09_HDR.JPG/1280px-Cuevas_de_H%C3%A9rcules%2C_Cabo_Espartel%2C_Marruecos%2C_2015-12-11%2C_DD_07-09_HDR.JPG",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cuevas_de_H%C3%A9rcules,_Cabo_Espartel,_Marruecos,_2015-12-11,_DD_07-09_HDR.JPG",
+     "placeName": "مغارة هرقل"
+    }
+   ],
+   "pack": "data/countries/ma.json",
+   "available": true,
+   "counts": {
+    "landmarks": 16,
+    "hotels": 8,
+    "regions": 8,
+    "photos": 36,
+    "gallery": 10,
+    "regionPhotos": 32
+   }
   }
  ],
  "comingSoon": [
@@ -271,36 +1447,6 @@
    "continentEn": "Asia"
   },
   {
-   "code": "jo",
-   "name": "الأردن",
-   "nameEn": "Jordan",
-   "flag": "flags/jo.svg",
-   "region": "المشرق العربي",
-   "regionEn": "Levant",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
-   "code": "ae",
-   "name": "الإمارات",
-   "nameEn": "UAE",
-   "flag": "flags/ae.svg",
-   "region": "الخليج العربي",
-   "regionEn": "Arabian Gulf",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
-   "code": "bh",
-   "name": "البحرين",
-   "nameEn": "Bahrain",
-   "flag": "flags/bh.svg",
-   "region": "الخليج العربي",
-   "regionEn": "Arabian Gulf",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
    "code": "cn",
    "name": "الصين",
    "nameEn": "China",
@@ -311,32 +1457,12 @@
    "continentEn": "Asia"
   },
   {
-   "code": "iq",
-   "name": "العراق",
-   "nameEn": "Iraq",
-   "flag": "flags/iq.svg",
-   "region": "المشرق العربي",
-   "regionEn": "Levant",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
    "code": "ph",
    "name": "الفلبين",
    "nameEn": "Philippines",
    "flag": "flags/ph.svg",
    "region": "جنوب شرق آسيا",
    "regionEn": "South-Eastern Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
-   "code": "kw",
-   "name": "الكويت",
-   "nameEn": "Kuwait",
-   "flag": "flags/kw.svg",
-   "region": "الخليج العربي",
-   "regionEn": "Arabian Gulf",
    "continent": "آسيا",
    "continentEn": "Asia"
   },
@@ -481,16 +1607,6 @@
    "continentEn": "Asia"
   },
   {
-   "code": "sy",
-   "name": "سوريا",
-   "nameEn": "Syria",
-   "flag": "flags/sy.svg",
-   "region": "المشرق العربي",
-   "regionEn": "Levant",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
    "code": "tj",
    "name": "طاجيكستان",
    "nameEn": "Tajikistan",
@@ -501,42 +1617,12 @@
    "continentEn": "Asia"
   },
   {
-   "code": "om",
-   "name": "عُمان",
-   "nameEn": "Oman",
-   "flag": "flags/om.svg",
-   "region": "الخليج العربي",
-   "regionEn": "Arabian Gulf",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
-   "code": "ps",
-   "name": "فلسطين",
-   "nameEn": "Palestine",
-   "flag": "flags/ps.svg",
-   "region": "المشرق العربي",
-   "regionEn": "Levant",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
    "code": "vn",
    "name": "فيتنام",
    "nameEn": "Vietnam",
    "flag": "flags/vn.svg",
    "region": "جنوب شرق آسيا",
    "regionEn": "South-Eastern Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
-   "code": "qa",
-   "name": "قطر",
-   "nameEn": "Qatar",
-   "flag": "flags/qa.svg",
-   "region": "الخليج العربي",
-   "regionEn": "Arabian Gulf",
    "continent": "آسيا",
    "continentEn": "Asia"
   },
@@ -597,16 +1683,6 @@
    "flag": "flags/la.svg",
    "region": "جنوب شرق آسيا",
    "regionEn": "South-Eastern Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
-   "code": "lb",
-   "name": "لبنان",
-   "nameEn": "Lebanon",
-   "flag": "flags/lb.svg",
-   "region": "المشرق العربي",
-   "regionEn": "Levant",
    "continent": "آسيا",
    "continentEn": "Asia"
   },
@@ -757,16 +1833,6 @@
    "flag": "flags/cd.svg",
    "region": "وسط أفريقيا",
    "regionEn": "Middle Africa",
-   "continent": "أفريقيا",
-   "continentEn": "Africa"
-  },
-  {
-   "code": "ma",
-   "name": "المغرب",
-   "nameEn": "Morocco",
-   "flag": "flags/ma.svg",
-   "region": "شمال أفريقيا",
-   "regionEn": "North Africa",
    "continent": "أفريقيا",
    "continentEn": "Africa"
   },
@@ -1127,16 +2193,6 @@
    "flag": "flags/mg.svg",
    "region": "شرق أفريقيا",
    "regionEn": "Eastern Africa",
-   "continent": "أفريقيا",
-   "continentEn": "Africa"
-  },
-  {
-   "code": "eg",
-   "name": "مصر",
-   "nameEn": "Egypt",
-   "flag": "flags/eg.svg",
-   "region": "شمال أفريقيا",
-   "regionEn": "North Africa",
    "continent": "أفريقيا",
    "continentEn": "Africa"
   },
@@ -1502,7 +2558,7 @@
   },
   {
    "code": "rs",
-   "name": "صيربيا",
+   "name": "صربيا",
    "nameEn": "Serbia",
    "flag": "flags/rs.svg",
    "region": "جنوب شرق أوروبا",
@@ -1612,7 +2668,7 @@
   },
   {
    "code": "md",
-   "name": "مولدوڤا",
+   "name": "مولدوفا",
    "nameEn": "Moldova",
    "flag": "flags/md.svg",
    "region": "شرق أوروبا",
@@ -1722,7 +2778,7 @@
   },
   {
    "code": "mx",
-   "name": "المسكيك",
+   "name": "المكسيك",
    "nameEn": "Mexico",
    "flag": "flags/mx.svg",
    "region": "أمريكا الشمالية",

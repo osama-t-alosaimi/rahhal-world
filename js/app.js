@@ -129,7 +129,7 @@ var state = {
   theme: store.get("theme", "light") === "dark" ? "dark" : "light", /* فاتح افتراضياً دائماً */
   index: null, packs: {}, country: store.get("country", null),
   tab: "landmarks", query: "", region: "", category: "", sort: "featured",
-  pos: null, heroTimer: null, speaking: false
+  pos: null, geoCountry: null, locDenied: false, heroTimer: null, speaking: false
 };
 function t(k) { return (T[state.lang] && T[state.lang][k]) || T.ar[k] || k; }
 function nameOf(o) { return state.lang !== "ar" && o && o.nameEn ? o.nameEn : (o && o.name) || ""; }
@@ -486,6 +486,7 @@ function renderDrawer() {
       (cur ? flagHTML(cur, "flag-drawer") : "") + "</div>" +
     drawerItem(ICON.user, AUTH_ON && RahhalAuth.user() ? RahhalAuth.displayName() : t("login"), AUTH_ON ? (RahhalAuth.user() ? RahhalAuth.user().email : t("loginSub")) : t("loginSub"), "login") +
     drawerItem(ICON.globe, t("changeCountry"), cur ? t("currentCountry") + ": " + nameOf(cur) : "", "country", cur ? flagHTML(cur, "flag-mini") : "") +
+    drawerItem(ICON.target, t("locate"), state.geoCountry ? t("youAreIn") + " " + nameOf(countryAny(state.geoCountry) || {}) : "", "locate") +
     '<div class="drawer-item">' + ICON.bell + '<span class="grow">' + t("notifications") + "<small>" + t("notifSub") + '</small></span>' +
       '<label class="switch"><input type="checkbox" id="notifToggle"' + (notif ? " checked" : "") + '><i></i></label></div>' +
     '<div class="drawer-sep"></div>' +
@@ -505,6 +506,7 @@ function renderDrawer() {
   $("#notifToggle").addEventListener("change", function (e) { setNotifications(e.target.checked, e.target); });
 }
 function drawerAction(a) {
+  if (a === "locate") { closeDrawer(); locate(false); return; }
   if (a === "country" || a === "language") { closeDrawer(); openSheet(); return; }
   if (a === "theme") {
     state.theme = state.theme === "dark" ? "light" : "dark";
@@ -765,6 +767,95 @@ function filteredPlaces(pack) {
   }
   return list;
 }
+
+/* ---------- قريب منك ---------- */
+function locBannerHTML() {
+  if (state.pos) return "";
+  if (state.locDenied) {
+    return '<section class="loc-banner"><div class="grow"><b>' + esc(t("locate")) + "</b><p>" + esc(t("locDenied")) +
+      '</p></div><div class="loc-actions"><button class="btn" id="locAskBtn">' + ICON.target + esc(t("locate")) +
+      '</button><button class="btn secondary" id="locManualBtn">' + esc(t("chooseManually")) + "</button></div></section>";
+  }
+  if (store.get("locAsked", false)) return "";
+  return '<section class="loc-banner"><div class="grow"><b>' + esc(t("locAskTitle")) + "</b><p>" + esc(t("locAskText")) +
+    '</p></div><div class="loc-actions"><button class="btn" id="locAskBtn">' + ICON.target + esc(t("locate")) +
+    '</button><button class="btn secondary" id="locLaterBtn">' + esc(t("locLater")) + "</button></div></section>";
+}
+function nearSorted(list) {
+  return (list || []).filter(function (p) { return p.lat != null && p.lng != null; })
+    .map(function (p) { return { p: p, km: haversine(state.pos.lat, state.pos.lng, +p.lat, +p.lng) }; })
+    .sort(function (a, b) { return a.km - b.km; });
+}
+function nearRowHTML(item, code) {
+  var p = item.p, im = placeImages(p)[0];
+  return '<div class="near-row">' +
+    (im ? '<img src="' + esc(im.url) + '" alt="" loading="lazy" onerror="this.remove()">' : '<span class="near-ph">' + esc(nameOf(p).slice(0, 1)) + "</span>") +
+    '<button class="grow near-main" data-near-place="' + esc(p.id) + '" data-near-code="' + esc(code) + '"><b>' + esc(nameOf(p)) +
+    '</b><small>' + esc(whereOf(p, state.packs[code])) + " · " + esc(distLabel(p)) + "</small></button>" +
+    '<a class="near-dir" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=' +
+    encodeURIComponent(p.lat + "," + p.lng) + '">' + esc(t("directions")) + "</a></div>";
+}
+function nearGroupHTML(title, items, code) {
+  if (!items.length) return "";
+  return "<h3 class=\"near-title\">" + esc(title) + '</h3><div class="near-rows">' +
+    items.map(function (it) { return nearRowHTML(it, code); }).join("") + "</div>";
+}
+function nearSectionHTML(pack) {
+  if (!state.pos) return "";
+  var geoMeta = state.geoCountry && countryAny(state.geoCountry);
+  var head = '<section class="section near-you"><h2>' + ICON.target + " " + esc(t("nearYou")) +
+    (geoMeta ? ' <span class="muted">· ' + esc(t("youAreIn")) + " " + esc(nameOf(geoMeta)) + "</span>" : "") + "</h2>";
+  if (state.geoCountry && !countryMeta(state.geoCountry)) {
+    return head + '<p class="muted">' + esc(t("locComing")) + '</p><div id="nearComing"><p class="muted">' +
+      esc(t("loading")) + "</p></div></section>";
+  }
+  var hotels = nearSorted(pack.hotels).slice(0, 4);
+  var landmarks = nearSorted(pack.landmarks).slice(0, 4);
+  var regions = nearSorted(pack.regions).slice(0, 3);
+  return head +
+    nearGroupHTML(t("nearHotels"), hotels, pack.code) +
+    nearGroupHTML(t("nearLandmarks"), landmarks, pack.code) +
+    (regions.length ? "<h3 class=\"near-title\">" + esc(t("nearRegions")) + '</h3><div class="near-rows">' +
+      regions.map(function (it) {
+        return '<div class="near-row"><button class="grow near-main" data-near-region="' + esc(it.p.name) +
+          '" data-near-code="' + esc(pack.code) + '"><b>' + esc(nameOf(it.p)) + '</b><small>' +
+          esc(regionTaglineOf(it.p) || capitalOf(it.p)) + " · " + esc(distLabel(it.p)) + "</small></button>" +
+          '<a class="near-dir" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=' +
+          encodeURIComponent(it.p.lat + "," + it.p.lng) + '">' + esc(t("directions")) + "</a></div>";
+      }).join("") + "</div>" : "") + "</section>";
+}
+function wireNear(root) {
+  root.querySelectorAll("[data-near-place]").forEach(function (b) {
+    b.addEventListener("click", function () { nav({ view: "place", code: b.dataset.nearCode, id: b.dataset.nearPlace }); });
+  });
+  root.querySelectorAll("[data-near-region]").forEach(function (b) {
+    b.addEventListener("click", function () { nav({ view: "region", code: b.dataset.nearCode, region: b.dataset.nearRegion }); });
+  });
+}
+function fillNearComing(app) {
+  var countries = ((state.index && state.index.countries) || []).filter(function (c) { return c.available !== false; });
+  Promise.all(countries.map(function (c) {
+    return loadPack(c.code).then(function (pack) { return pack; }).catch(function () { return null; });
+  })).then(function (packs) {
+    var box = $("#nearComing", app);
+    if (!box || current().view !== "home" || !state.pos) return;
+    var hotels = [], landmarks = [];
+    packs.filter(Boolean).forEach(function (pack) {
+      nearSorted(pack.hotels).slice(0, 3).forEach(function (it) { hotels.push({ p: it.p, km: it.km, code: pack.code }); });
+      nearSorted(pack.landmarks).slice(0, 3).forEach(function (it) { landmarks.push({ p: it.p, km: it.km, code: pack.code }); });
+    });
+    hotels.sort(function (a, b) { return a.km - b.km; });
+    landmarks.sort(function (a, b) { return a.km - b.km; });
+    function group(title, items) {
+      if (!items.length) return "";
+      return "<h3 class=\"near-title\">" + esc(title) + '</h3><div class="near-rows">' +
+        items.slice(0, 4).map(function (it) { return nearRowHTML(it, it.code); }).join("") + "</div>";
+    }
+    box.innerHTML = group(t("nearHotels"), hotels) + group(t("nearLandmarks"), landmarks);
+    wireNear(box);
+  });
+}
+
 function renderHome(app) {
   var countries = (state.index && state.index.countries) || [];
   if (!state.country || !countryMeta(state.country)) {
@@ -787,6 +878,7 @@ function renderHome(app) {
         '<section class="hero"><div class="hero-media">' +
         slides.map(function (s, i) { return '<img src="' + esc(s.url) + '" alt="" class="' + (i ? "" : "show") + '" onerror="this.remove()">'; }).join("") +
         '<div class="hero-caption">' + esc(slides[0].title) + (slides[0].sub ? "<small>" + esc(slides[0].sub) + "</small>" : "") + "</div></div></section>" : "") +
+      locBannerHTML() + nearSectionHTML(pack) +
       '<section class="section"><h2>' + t("countries") + '</h2><div class="countries">' +
       countries.map(function (c) {
         var n = c.counts || {};
@@ -851,6 +943,14 @@ function renderHome(app) {
       if (state.sort === "nearest" && !state.pos) locate(true); else render();
     });
     $("#locateBtn", app).addEventListener("click", function () { locate(false); });
+    var locAskBtn = $("#locAskBtn", app);
+    if (locAskBtn) locAskBtn.addEventListener("click", function () { locate(false); });
+    var locLaterBtn = $("#locLaterBtn", app);
+    if (locLaterBtn) locLaterBtn.addEventListener("click", function () { store.set("locAsked", true); render(); });
+    var locManualBtn = $("#locManualBtn", app);
+    if (locManualBtn) locManualBtn.addEventListener("click", function () { openSheet(); });
+    wireNear(app);
+    if (state.pos && state.geoCountry && !countryMeta(state.geoCountry)) fillNearComing(app);
     app.querySelectorAll("[data-search-other]").forEach(function (b) {
       b.addEventListener("click", function () {
         state.country = b.dataset.searchOther; store.set("country", state.country);
@@ -952,12 +1052,83 @@ function renderHomeKeepFocus(pos) {
     if (si) { si.focus(); try { si.setSelectionRange(pos, pos); } catch (e) {} }
   }, 220);
 }
+/* ---------- موقع الزائر: تحديد الدولة على الجهاز فقط ----------
+   المضلعات المبسطة في data/country-geo.json (Natural Earth) تُحمّل كسولاً
+   عند أول تحديد موقع؛ الإحداثيات لا تغادر الجهاز ولا تُرسل لأي خادم. */
+var geoDataPromise = null;
+function loadGeo() {
+  if (!geoDataPromise) {
+    geoDataPromise = fetch("data/country-geo.json").then(function (r) {
+      if (!r.ok) throw new Error("geo " + r.status);
+      return r.json();
+    }).catch(function () { geoDataPromise = null; return { polys: {}, points: {} }; });
+  }
+  return geoDataPromise;
+}
+function countryAny(code) {
+  var all = ((state.index && state.index.countries) || []).concat((state.index && state.index.comingSoon) || []);
+  return all.filter(function (c) { return c.code === code; })[0] || null;
+}
+function pointInRing(lat, lng, ring) {
+  var inside = false;
+  for (var i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    var xi = ring[i][0], yi = ring[i][1], xj = ring[j][0], yj = ring[j][1];
+    if (((yi > lat) !== (yj > lat)) && (lng < (xj - xi) * (lat - yi) / (yj - yi) + xi)) inside = !inside;
+  }
+  return inside;
+}
+function detectCountry(lat, lng, geo) {
+  var polys = (geo && geo.polys) || {}, points = (geo && geo.points) || {};
+  /* فلسطين أولاً بمضلعها/نقطتها حتى لا تبتلعها حدود مبسطة مجاورة */
+  var order = Object.keys(polys).sort(function (a, b) { return (a === "ps" ? -1 : b === "ps" ? 1 : 0); });
+  for (var i = 0; i < order.length; i++) {
+    var rings = polys[order[i]];
+    for (var k = 0; k < rings.length; k++) if (pointInRing(lat, lng, rings[k])) return order[i];
+  }
+  var best = null, bestKm = 1e9;
+  Object.keys(points).forEach(function (code) {
+    var p = points[code], km = haversine(lat, lng, p[0], p[1]);
+    if (km <= p[2] && km < bestKm) { best = code; bestKm = km; }
+  });
+  return best;
+}
+function applyPosition(lat, lng) {
+  state.pos = { lat: lat, lng: lng };
+  state.locDenied = false;
+  store.set("locAsked", true);
+  return loadGeo().then(function (geo) {
+    var code = detectCountry(lat, lng, geo);
+    state.geoCountry = code;
+    var meta = code && countryAny(code);
+    if (code && countryMeta(code)) {
+      if (state.country !== code) {
+        state.country = code; store.set("country", code);
+        state.region = ""; state.category = ""; state.query = "";
+      }
+      toast(t("youAreIn") + " " + nameOf(meta));
+    } else if (code) {
+      toast(t("youAreIn") + " " + nameOf(meta) + " — " + t("comingSoon"));
+    } else {
+      toast(t("locUnknown"));
+    }
+    applyChrome();
+    if (current().view !== "home") stack = [{ view: "home" }];
+    render();
+    return code;
+  });
+}
+window.__rahhalSetPos = applyPosition; /* خطاف اختبار بمحاكاة المواقع */
 function locate(thenRender) {
-  if (!navigator.geolocation) { toast(t("locateFail")); return; }
+  if (!navigator.geolocation) {
+    state.locDenied = true; store.set("locAsked", true);
+    toast(t("locDenied")); render(); return;
+  }
   navigator.geolocation.getCurrentPosition(function (pos) {
-    state.pos = { lat: pos.coords.latitude, lng: pos.coords.longitude };
-    toast(t("located")); render();
-  }, function () { toast(t("locateFail")); if (thenRender) render(); }, { timeout: 10000 });
+    applyPosition(pos.coords.latitude, pos.coords.longitude);
+  }, function () {
+    state.locDenied = true; store.set("locAsked", true);
+    toast(t("locDenied")); render();
+  }, { timeout: 10000 });
 }
 
 /* ---------- صفحة دولة ---------- */

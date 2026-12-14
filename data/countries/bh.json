@@ -1,0 +1,1664 @@
+{
+ "code": "bh",
+ "name": "البحرين",
+ "nameEn": "Bahrain",
+ "capital": "المنامة",
+ "capitalEn": "Manama",
+ "currency": "BHD",
+ "language": "العربية",
+ "tagline": "جزيرة دلمون وطريق اللؤلؤ",
+ "taglineEn": "Island of Dilmun and the Pearling Path",
+ "about": "مملكة البحرين أرخبيل في الخليج العربي عاصمته المنامة، عملته الدينار البحريني ولغته الرسمية العربية. قامت على أرضه حضارة دلمون قبل آلاف السنين، واشتهر بالغوص على اللؤلؤ حتى أدرجت اليونسكو قلعة البحرين وطريق اللؤلؤ ومقابر دلمون في التراث العالمي. تجمع جزرها بين مدن حديثة وبيوت تجار لؤلؤ وشواطئ ومحميات صحراوية وبحرية.",
+ "aboutEn": "The Kingdom of Bahrain is a Gulf archipelago whose capital is Manama; its currency is the Bahraini dinar and its official language is Arabic. Ancient Dilmun flourished here, and pearl diving later made its fortune; UNESCO lists Qal'at al-Bahrain, the Pearling Path and the Dilmun burial mounds as World Heritage.",
+ "heritage": [
+  {
+   "title": "حضارة دلمون",
+   "text": "كانت البحرين قلب حضارة دلمون التجارية بين بلاد الرافدين والسند، وآثارها في قلعة البحرين وباربار ومقابر عالي."
+  },
+  {
+   "title": "طريق اللؤلؤ",
+   "text": "يروي طريق اللؤلؤ في المحرق قصة الغوص وتجارة اللؤلؤ التي صنعت اقتصاد البحرين قبل النفط، وهو موقع تراث عالمي."
+  },
+  {
+   "title": "عمارة البيوت التراثية",
+   "text": "تتميز بيوت المحرق والمنامة القديمة بملاقف الهواء والأبواب الخشبية المنقوشة والزخارف الجصية الدقيقة."
+  },
+  {
+   "title": "البحر والصيد",
+   "text": "يرتبط تراث البحرين بالسفن الشراعية وأغاني الغوص وموسم صيد الروبيان والسمك في مياه الخليج الضحلة."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO World Heritage — Bahrain",
+   "url": "https://whc.unesco.org/en/statesparties/bh"
+  },
+  {
+   "name": "Visit Bahrain",
+   "url": "https://www.visitbahrain.bh"
+  },
+  {
+   "name": "Wikipedia — Bahrain",
+   "url": "https://en.wikipedia.org/wiki/Bahrain"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/BabAlBahrain1.jpg",
+   "author": "Mike odin",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:BabAlBahrain1.jpg",
+   "placeName": "باب البحرين"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Bahrain_National_Museum_Exterior.jpg",
+   "author": "Anthony DeCosta",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_National_Museum_Exterior.jpg",
+   "placeName": "متحف البحرين الوطني"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/AlFatehMosque.jpg/1280px-AlFatehMosque.jpg",
+   "author": "XIDME",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:AlFatehMosque.jpg",
+   "placeName": "مسجد الفاتح"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Museum-Beit-Al-Quran_%28318%29.jpg/1280px-Museum-Beit-Al-Quran_%28318%29.jpg",
+   "author": "Ibrahim.ID",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Museum-Beit-Al-Quran_(318).jpg",
+   "placeName": "بيت القرآن"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Arad_Fort_at_Noon.jpg/1280px-Arad_Fort_at_Noon.jpg",
+   "author": "WikiLover3000",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Arad_Fort_at_Noon.jpg",
+   "placeName": "قلعة عراد"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Muharraq_Bayt_Shaikh_Isa_bin_Ali_1.jpg/1280px-Muharraq_Bayt_Shaikh_Isa_bin_Ali_1.jpg",
+   "author": "Zairon",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Muharraq_Bayt_Shaikh_Isa_bin_Ali_1.jpg",
+   "placeName": "بيت الشيخ عيسى بن علي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Mosque_and_Bait_Siyadi%2C_Muharraq%2C_Bahrain.jpg/1280px-Mosque_and_Bait_Siyadi%2C_Muharraq%2C_Bahrain.jpg",
+   "author": "Graeme",
+   "license": "CC BY-SA 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Mosque_and_Bait_Siyadi,_Muharraq,_Bahrain.jpg",
+   "placeName": "بيت سيادي"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bahrain_Fort.jpg",
+   "author": "Joel from Manama, Bahrain",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort.jpg",
+   "placeName": "قلعة البحرين"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Barbar_Temple.jpg",
+   "author": "Graeme",
+   "license": "CC BY-SA 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Barbar_Temple.jpg",
+   "placeName": "معبد باربار"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/A%27ali_Burial_Mounds.jpg",
+   "author": "Step",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:A%27ali_Burial_Mounds.jpg",
+   "placeName": "مقابر عالي"
+  }
+ ],
+ "regions": [
+  {
+   "name": "المنامة",
+   "nameEn": "Manama",
+   "capital": "المنامة",
+   "capitalEn": "Manama",
+   "about": "عاصمة البحرين ومركزها التجاري والمالي على الساحل الشمالي الشرقي، تضم السوق القديم وباب البحرين ومتحف البحرين الوطني ومسجد الفاتح.",
+   "lat": 26.228,
+   "lng": 50.586,
+   "tagline": "عاصمة البحر واللؤلؤ والتجارة",
+   "taglineEn": "Capital of sea, pearls and trade",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/BabAlBahrain1.jpg",
+     "author": "Mike odin",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:BabAlBahrain1.jpg",
+     "placeName": "باب البحرين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bab_Al_Bahrain%2C_Manama%2C_Bar%C3%A9in%2C_2024-08-18%2C_DD_72.jpg/1280px-Bab_Al_Bahrain%2C_Manama%2C_Bar%C3%A9in%2C_2024-08-18%2C_DD_72.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bab_Al_Bahrain,_Manama,_Bar%C3%A9in,_2024-08-18,_DD_72.jpg",
+     "placeName": "باب البحرين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bab_al_Bahrain_alley.jpg/1280px-Bab_al_Bahrain_alley.jpg",
+     "author": "Jan Michael Pfeiffer",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bab_al_Bahrain_alley.jpg",
+     "placeName": "باب البحرين"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bab_al_bahrain.JPG",
+     "author": "The original uploader was Salman al.msjen at Arabic Wikipedia .",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bab_al_bahrain.JPG",
+     "placeName": "باب البحرين"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الثوب والعباية",
+     "text": "يرتدي الرجال الثوب الأبيض مع الغترة والعقال، وتلبس النساء العباية، ويظهر البشت المطرز في المناسبات الرسمية والأعراس."
+    },
+    "food": {
+     "title": "المجبوس والمحمر",
+     "text": "يتصدر المجبوس بالسمك أو اللحم مع الأرز المتبل موائد المنامة، إلى جانب المحمر الحلو والهريس والحلويات البحرينية كالحلوى والزلابية."
+    }
+   }
+  },
+  {
+   "name": "المحرق",
+   "nameEn": "Muharraq",
+   "capital": "المحرق",
+   "capitalEn": "Muharraq",
+   "about": "جزيرة ومدينة تاريخية شمال شرق المنامة، كانت عاصمة البحرين ومركز تجارة اللؤلؤ، وتضم طريق اللؤلؤ وبيوت التجار وقلعة عراد.",
+   "lat": 26.257,
+   "lng": 50.612,
+   "tagline": "مدينة اللؤلؤ والبيوت التراثية",
+   "taglineEn": "City of pearls and heritage houses",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Arad_Fort_at_Noon.jpg/1280px-Arad_Fort_at_Noon.jpg",
+     "author": "WikiLover3000",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Arad_Fort_at_Noon.jpg",
+     "placeName": "قلعة عراد"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Arad_Qalat_Arad_Exterior_05.jpg/1280px-Arad_Qalat_Arad_Exterior_05.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Arad_Qalat_Arad_Exterior_05.jpg",
+     "placeName": "قلعة عراد"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Muharraq_Bayt_Shaikh_Isa_bin_Ali_1.jpg/1280px-Muharraq_Bayt_Shaikh_Isa_bin_Ali_1.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Muharraq_Bayt_Shaikh_Isa_bin_Ali_1.jpg",
+     "placeName": "بيت الشيخ عيسى بن علي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Muharraq_Bayt_Shaikh_Isa_bin_Ali_2.jpg/1280px-Muharraq_Bayt_Shaikh_Isa_bin_Ali_2.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Muharraq_Bayt_Shaikh_Isa_bin_Ali_2.jpg",
+     "placeName": "بيت الشيخ عيسى بن علي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "لباس أهل الغوص",
+     "text": "ارتبط لباس المحرق بحياة البحر؛ الثوب والوزار للرجال في الماضي، والثوب المطرز والبخنق للفتيات في المناسبات التراثية."
+    },
+    "food": {
+     "title": "سمك المحرق وحلوياتها",
+     "text": "تشتهر المحرق بالسمك المشوي والمقلي مع الأرز، وبحلويات شعبية مثل الخنفروش واللقيمات التي تقدم في المقاهي القديمة."
+    }
+   }
+  },
+  {
+   "name": "المحافظة الشمالية",
+   "nameEn": "Northern Governorate",
+   "capital": "جدحفص",
+   "capitalEn": "Jidhafs",
+   "about": "محافظة الساحل الشمالي والقرى الزراعية وبساتين النخيل، تضم قلعة البحرين ومعبد باربار ومقابر عالي الدلمونية.",
+   "lat": 26.208,
+   "lng": 50.502,
+   "tagline": "أرض دلمون والبساتين",
+   "taglineEn": "Land of Dilmun and palm groves",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bahrain_Fort.jpg",
+     "author": "Joel from Manama, Bahrain",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort.jpg",
+     "placeName": "قلعة البحرين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Bahrain_Fort_%28Panorama_View%29.jpg/1280px-Bahrain_Fort_%28Panorama_View%29.jpg",
+     "author": "Jacobs - Creative Bees",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_(Panorama_View).jpg",
+     "placeName": "قلعة البحرين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Bahrain_Fort_06.jpg/1280px-Bahrain_Fort_06.jpg",
+     "author": "Dobroš",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_06.jpg",
+     "placeName": "قلعة البحرين"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Bahrain_Fort_3.jpg",
+     "author": "Created by Joel from Manama, Bahrain Uploaded by Kurpfalzbilder.de",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_3.jpg",
+     "placeName": "قلعة البحرين"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "لباس القرى",
+     "text": "يسود الثوب والغترة للرجال والعباية للنساء، مع حضور الثوب البحريني المطرز بالزري في أعراس القرى."
+    },
+    "food": {
+     "title": "رطب البساتين",
+     "text": "تشتهر قرى الشمالية بتمور النخيل والرطب الموسمي، وبأطباق السمك الطازج من سواحل باربار والبديع."
+    }
+   }
+  },
+  {
+   "name": "الرفاع والمحافظة الجنوبية",
+   "nameEn": "Riffa and Southern Governorate",
+   "capital": "الرفاع",
+   "capitalEn": "Riffa",
+   "about": "قلب البحرين السكني والتاريخي في الرفاع ومدينة عيسى، يمتد جنوباً إلى صحراء جبل الدخان وشجرة الحياة وحقول النفط الأولى.",
+   "lat": 26.12,
+   "lng": 50.55,
+   "tagline": "مدينة القلاع والصحراء",
+   "taglineEn": "City of forts and desert",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/RiffaFort.jpg",
+     "author": "See above",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:RiffaFort.jpg",
+     "placeName": "قلعة الرفاع"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Riffa_Fort%2C_Bahrain%2C_1812_%281%29.jpg/1280px-Riffa_Fort%2C_Bahrain%2C_1812_%281%29.jpg",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Riffa_Fort,_Bahrain,_1812_(1).jpg",
+     "placeName": "قلعة الرفاع"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Riffa_Fort%2C_Bahrain%2C_1812_%282%29.jpg/1280px-Riffa_Fort%2C_Bahrain%2C_1812_%282%29.jpg",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Riffa_Fort,_Bahrain,_1812_(2).jpg",
+     "placeName": "قلعة الرفاع"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Bahrain_Tree_of_Life_20.jpg/1280px-Bahrain_Tree_of_Life_20.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_Tree_of_Life_20.jpg",
+     "placeName": "شجرة الحياة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "البشت والثوب",
+     "text": "يبرز البشت المطرز في مناسبات الرفاع الرسمية باعتبارها مقراً تاريخياً لأسرة الحكم، مع الثوب الأبيض اليومي."
+    },
+    "food": {
+     "title": "مجبوس اللحم",
+     "text": "يميل مطبخ الرفاع والجنوب إلى مجبوس اللحم والهريس والمضروبة، أطباق برية تناسب مجالس الضيافة."
+    }
+   }
+  },
+  {
+   "name": "الزلاق والساحل الغربي",
+   "nameEn": "Zallaq and West Coast",
+   "capital": "الزلاق",
+   "capitalEn": "Zallaq",
+   "about": "ساحل البحرين الغربي الهادئ، يضم منتجعات الزلاق ومحمية العرين وحلبة البحرين الدولية في صحراء الصخير.",
+   "lat": 26.04,
+   "lng": 50.49,
+   "tagline": "شواطئ الغروب وسباقات الصحراء",
+   "taglineEn": "Sunset beaches and desert racing",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Al_Areen_Wildlide_Park_Directions.jpg/1280px-Al_Areen_Wildlide_Park_Directions.jpg",
+     "author": "> ange <",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Areen_Wildlide_Park_Directions.jpg",
+     "placeName": "محمية العرين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Al_Areen_Wildlife_Park_Artificial_Pond.jpg/1280px-Al_Areen_Wildlife_Park_Artificial_Pond.jpg",
+     "author": "> ange <",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Areen_Wildlife_Park_Artificial_Pond.jpg",
+     "placeName": "محمية العرين"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Al_Areen_Wildlife_Park_10.jpg",
+     "author": "AhmadElq",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Areen_Wildlife_Park_10.jpg",
+     "placeName": "محمية العرين"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Al_Areen_Wildlife_Park_11.jpg",
+     "author": "AhmadElq",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Areen_Wildlife_Park_11.jpg",
+     "placeName": "محمية العرين"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "لباس البحر والمنتجعات",
+     "text": "يجمع الساحل الغربي بين اللباس البحريني التقليدي في القرى وملابس المنتجعات والرياضات البحرية للزوار."
+    },
+    "food": {
+     "title": "مأكولات بحرية غربية",
+     "text": "تقدم مطاعم الزلاق السمك والروبيان الطازج من مياه الساحل الغربي مع الأرز المحمر والسلطات البحرية."
+    }
+   }
+  },
+  {
+   "name": "سترة وجزر حوار",
+   "nameEn": "Sitra and Hawar Islands",
+   "capital": "سترة",
+   "capitalEn": "Sitra",
+   "about": "جزيرة سترة شرق البحرين بقراها الساحلية، وجزر حوار المحمية الطبيعية جنوب شرق البلاد الغنية بالطيور والسلاحف.",
+   "lat": 25.9,
+   "lng": 50.65,
+   "tagline": "جزر الصيادين والمحميات",
+   "taglineEn": "Islands of fishermen and reserves",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Hawar_Islands.jpg",
+     "author": "© Rudolph Jouber, uploaded by (WT-en) TVerBeek at English Wikivoyage",
+     "license": "CC BY-SA 1.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hawar_Islands.jpg",
+     "placeName": "جزر حوار"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/V%C3%BDlet_na_Hawar.jpg",
+     "author": "Petr Kadlec",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:V%C3%BDlet_na_Hawar.jpg",
+     "placeName": "جزر حوار"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Hawar_Island_aerial_view.jpg",
+     "author": "Royal Air Force",
+     "license": "OGL v1.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hawar_Island_aerial_view.jpg",
+     "placeName": "جزر حوار"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Sitra_Dhow_Harbour_01.jpg/1280px-Sitra_Dhow_Harbour_01.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sitra_Dhow_Harbour_01.jpg",
+     "placeName": "ميناء سفن سترة الشراعية"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "لباس الصيادين",
+     "text": "ارتبط لباس سترة وحوار بحياة الصيد؛ الوزار والثوب الخفيف للبحارة، والعباية والثوب المطرز في المناسبات."
+    },
+    "food": {
+     "title": "صيد اليوم",
+     "text": "يعتمد مطبخ الجزر على صيد اليوم من الهامور والصافي والروبيان، يقدم مشوياً أو في مجبوس السمك."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "bh-bab-al-bahrain",
+   "type": "landmark",
+   "name": "باب البحرين",
+   "nameEn": "Bab Al Bahrain",
+   "region": "المنامة",
+   "regionEn": "Manama",
+   "city": "المنامة",
+   "cityEn": "Manama",
+   "category": "مدن تاريخية",
+   "lat": 26.235,
+   "lng": 50.573,
+   "summary": "بوابة تاريخية عند مدخل سوق المنامة القديم.",
+   "summaryEn": "Historic gateway at the entrance to Manama's old souq.",
+   "description": "يقف باب البحرين عند مدخل سوق المنامة بوصفه علامة على مرحلة كانت فيها المدينة ميناءً تجارياً يستقبل السفن والبضائع. يفتح المبنى على أزقة السوق القديم حيث تختلط محال التوابل والعطور والحلويات الشعبية. ومن ساحته تبدأ جولة مشي طبيعية نحو بيوت المنامة التراثية ومقاهيها القديمة.",
+   "history": "بُني عام 1945 في عهد الشيخ حمد بن عيسى آل خليفة، وكان يطل مباشرة على البحر قبل ردم أجزاء من الساحل.",
+   "importance": "رمز بصري للمنامة القديمة وبوابة سوقها التاريخي.",
+   "facts": [
+    "بُني عام 1945",
+    "كان يطل على البحر مباشرة",
+    "يقع عند مدخل سوق المنامة"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/BabAlBahrain1.jpg",
+     "author": "Mike odin",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:BabAlBahrain1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bab_Al_Bahrain%2C_Manama%2C_Bar%C3%A9in%2C_2024-08-18%2C_DD_72.jpg/1280px-Bab_Al_Bahrain%2C_Manama%2C_Bar%C3%A9in%2C_2024-08-18%2C_DD_72.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bab_Al_Bahrain,_Manama,_Bar%C3%A9in,_2024-08-18,_DD_72.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bab_al_Bahrain_alley.jpg/1280px-Bab_al_Bahrain_alley.jpg",
+     "author": "Jan Michael Pfeiffer",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bab_al_Bahrain_alley.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bab_al_bahrain.JPG",
+     "author": "The original uploader was Salman al.msjen at Arabic Wikipedia .",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bab_al_bahrain.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bab_Al_Bahrain"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-national-museum",
+   "type": "landmark",
+   "name": "متحف البحرين الوطني",
+   "nameEn": "Bahrain National Museum",
+   "region": "المنامة",
+   "regionEn": "Manama",
+   "city": "المنامة",
+   "cityEn": "Manama",
+   "category": "متحف",
+   "lat": 26.241,
+   "lng": 50.597,
+   "summary": "أكبر متاحف البحرين ويروي تاريخ الجزر منذ حضارة دلمون.",
+   "summaryEn": "Bahrain's largest museum, telling the islands' story since Dilmun.",
+   "description": "يطل المتحف على خليج المنامة ويعرض قصة البحرين من حضارة دلمون إلى العصر الحديث عبر قاعات متتابعة. تضم معروضاته أختاماً دلمونية وقطعاً من مقابر العصر البرونزي ومشاهد مجسمة للحياة البحرية والغوص على اللؤلؤ. ويمنح الزائر مدخلاً منظماً لفهم مواقع التراث قبل زيارتها ميدانياً.",
+   "history": "افتُتح عام 1988 ويعد من أقدم المتاحف الكبيرة في منطقة الخليج.",
+   "importance": "المرجع المتحفي الرئيس لتاريخ البحرين وحضارة دلمون.",
+   "facts": [
+    "افتُتح عام 1988",
+    "يعرض آثار حضارة دلمون",
+    "يطل على خليج المنامة"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Bahrain_National_Museum_Exterior.jpg",
+     "author": "Anthony DeCosta",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_National_Museum_Exterior.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Bahrain_National_Museum_Plaque.jpeg/1280px-Bahrain_National_Museum_Plaque.jpeg",
+     "author": "Rain Ramli",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_National_Museum_Plaque.jpeg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Bahrain_museum_panorama.jpg/1280px-Bahrain_museum_panorama.jpg",
+     "author": "Droodkin",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_museum_panorama.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Bahrainnationalmuseum.JPG/1280px-Bahrainnationalmuseum.JPG",
+     "author": "No machine-readable author provided. Soman assumed (based on copyright claims).",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrainnationalmuseum.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bahrain_National_Museum"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-al-fateh-mosque",
+   "type": "landmark",
+   "name": "مسجد الفاتح",
+   "nameEn": "Al Fateh Grand Mosque",
+   "region": "المنامة",
+   "regionEn": "Manama",
+   "city": "الجفير",
+   "cityEn": "Juffair",
+   "category": "ديني",
+   "lat": 26.218,
+   "lng": 50.597,
+   "summary": "أكبر مساجد البحرين بقبة ضخمة من الألياف الزجاجية.",
+   "summaryEn": "Bahrain's largest mosque, crowned by a vast fibreglass dome.",
+   "description": "يرتفع مسجد الفاتح في الجفير بقبته الكبيرة ومئذنتيه بوصفه معلماً دينياً ومعمارياً بارزاً في المنامة. يتسع صحنه وقاعته لآلاف المصلين، وتزدان داخليته بالرخام والزخارف الهادئة والثريات الكبيرة. ويستقبل المركز الإسلامي الملحق به زواراً للتعريف بالعمارة الإسلامية.",
+   "history": "افتُتح عام 1988 وسُمي باسم أحمد الفاتح، مؤسس حكم آل خليفة في البحرين.",
+   "importance": "أكبر مساجد البلاد وأحد أبرز معالمها الدينية المعاصرة.",
+   "facts": [
+    "افتُتح عام 1988",
+    "قبته من الألياف الزجاجية",
+    "يقع في منطقة الجفير"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/AlFatehMosque.jpg/1280px-AlFatehMosque.jpg",
+     "author": "XIDME",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:AlFatehMosque.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/MainEntrance_GateAlFatehMosque-sadoonsphotography.jpg/1280px-MainEntrance_GateAlFatehMosque-sadoonsphotography.jpg",
+     "author": "Ahmed Sadoon (SadoonsPhotography)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:MainEntrance_GateAlFatehMosque-sadoonsphotography.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/MainPrayerHallAlFatehMosque-sadoonsphotography.jpg/1280px-MainPrayerHallAlFatehMosque-sadoonsphotography.jpg",
+     "author": "Ahmed Sadoon (SadoonsPhotography)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:MainPrayerHallAlFatehMosque-sadoonsphotography.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/MainPrayerHallFromMehrabofAlFatehMosque.jpg/1280px-MainPrayerHallFromMehrabofAlFatehMosque.jpg",
+     "author": "Ahmed Sadoon",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:MainPrayerHallFromMehrabofAlFatehMosque.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Al_Fateh_Grand_Mosque"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-beit-al-quran",
+   "type": "landmark",
+   "name": "بيت القرآن",
+   "nameEn": "Beit Al Quran",
+   "region": "المنامة",
+   "regionEn": "Manama",
+   "city": "المنامة",
+   "cityEn": "Manama",
+   "category": "متحف",
+   "lat": 26.237,
+   "lng": 50.59,
+   "summary": "متحف ومكتبة يضمان مخطوطات قرآنية نادرة من عصور مختلفة.",
+   "summaryEn": "Museum and library holding rare Qur'anic manuscripts.",
+   "description": "يجمع بيت القرآن في المنامة بين متحف للمخطوطات القرآنية ومكتبة ومسجد وقاعات محاضرات في مبنى واحد. تعرض قاعاته مصاحف مكتوبة على الرق والورق من مناطق وعصور إسلامية متعددة، بينها نسخ مصغرة وأخرى مزخرفة بعناية. وتمنح زيارته صورة عن تطور الخط العربي وفنون تذهيب المصاحف.",
+   "history": "افتُتح عام 1990 ويضم مجموعة واسعة من المخطوطات القرآنية.",
+   "importance": "من أهم مؤسسات البحرين الثقافية المتخصصة بالمخطوطات القرآنية.",
+   "facts": [
+    "افتُتح عام 1990",
+    "يضم مخطوطات على الرق والورق",
+    "يضم مكتبة ومسجداً وقاعات محاضرات"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Museum-Beit-Al-Quran_%28318%29.jpg/1280px-Museum-Beit-Al-Quran_%28318%29.jpg",
+     "author": "Ibrahim.ID",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Museum-Beit-Al-Quran_(318).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Muhammad_jaffarm%2C_il_pi%C3%B9_piccolo_corano_completo%2C_persia%2C_xviii_secolo_%28manama%2C_beit_al_quran%29.jpg/1280px-Muhammad_jaffarm%2C_il_pi%C3%B9_piccolo_corano_completo%2C_persia%2C_xviii_secolo_%28manama%2C_beit_al_quran%29.jpg",
+     "author": "Francesco Bini",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Muhammad_jaffarm,_il_pi%C3%B9_piccolo_corano_completo,_persia,_xviii_secolo_(manama,_beit_al_quran).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Beit_Al_Quran"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-arad-fort",
+   "type": "landmark",
+   "name": "قلعة عراد",
+   "nameEn": "Arad Fort",
+   "region": "المحرق",
+   "regionEn": "Muharraq",
+   "city": "عراد",
+   "cityEn": "Arad",
+   "category": "أثري",
+   "lat": 26.257,
+   "lng": 50.624,
+   "summary": "قلعة ساحلية في المحرق تحرس مدخل الممرات البحرية القديمة.",
+   "summaryEn": "Coastal fort in Muharraq guarding old sea passages.",
+   "description": "تقع قلعة عراد على ساحل جزيرة المحرق بمخطط مربع وأبراج ركنية تطل على المياه الضحلة المحيطة. كانت القلعة نقطة مراقبة للممرات البحرية المؤدية إلى البحرين، وتضاء ليلاً فتظهر انعكاساتها على الماء. ويجاورها متنزه ساحلي يجعلها محطة مسائية محببة لأهالي المحرق.",
+   "history": "يعود بناؤها إلى القرن الخامس عشر أو السادس عشر، ورُممت في عصور لاحقة منها عهد الإمام سلطان بن سيف اليعربي.",
+   "importance": "شاهد على الدفاعات الساحلية البحرينية قبل العصر الحديث.",
+   "facts": [
+    "مخططها مربع بأبراج ركنية",
+    "تقع على ساحل المحرق",
+    "تضاء ليلاً وتنعكس على الماء"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Arad_Fort_at_Noon.jpg/1280px-Arad_Fort_at_Noon.jpg",
+     "author": "WikiLover3000",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Arad_Fort_at_Noon.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Arad_Qalat_Arad_Exterior_05.jpg/1280px-Arad_Qalat_Arad_Exterior_05.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Arad_Qalat_Arad_Exterior_05.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Arad_Fort"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-sheikh-isa-house",
+   "type": "landmark",
+   "name": "بيت الشيخ عيسى بن علي",
+   "nameEn": "Sheikh Isa Bin Ali House",
+   "region": "المحرق",
+   "regionEn": "Muharraq",
+   "city": "المحرق",
+   "cityEn": "Muharraq",
+   "category": "ثقافي",
+   "lat": 26.254,
+   "lng": 50.612,
+   "summary": "بيت تراثي في المحرق يمثل عمارة أسر الحكم وتجار اللؤلؤ.",
+   "summaryEn": "Heritage house in Muharraq reflecting ruling-family and pearl-merchant architecture.",
+   "description": "يمثل بيت الشيخ عيسى بن علي في قلب المحرق القديمة نموذجاً رفيعاً للبيت البحريني التقليدي بأفنيته المتعددة وأبوابه الخشبية المنقوشة. تتوزع غرفه حول مجالس الاستقبال ومساكن الأسرة، وتعلوها ملاقف هواء لتلطيف الحرارة قبل عصر التكييف. ويقع ضمن نسيج طريق اللؤلؤ المدرج في التراث العالمي.",
+   "history": "بُني في أواخر القرن التاسع عشر وكان مقر حكم الشيخ عيسى بن علي آل خليفة.",
+   "importance": "من أبرز بيوت المحرق التراثية وجزء من مشهد طريق اللؤلؤ.",
+   "facts": [
+    "بُني في أواخر القرن التاسع عشر",
+    "يضم ملاقف هواء تقليدية",
+    "ضمن موقع طريق اللؤلؤ العالمي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Muharraq_Bayt_Shaikh_Isa_bin_Ali_1.jpg/1280px-Muharraq_Bayt_Shaikh_Isa_bin_Ali_1.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Muharraq_Bayt_Shaikh_Isa_bin_Ali_1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Muharraq_Bayt_Shaikh_Isa_bin_Ali_2.jpg/1280px-Muharraq_Bayt_Shaikh_Isa_bin_Ali_2.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Muharraq_Bayt_Shaikh_Isa_bin_Ali_2.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Muharraq_Bayt_Shaikh_Isa_bin_Ali_3.jpg/1280px-Muharraq_Bayt_Shaikh_Isa_bin_Ali_3.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Muharraq_Bayt_Shaikh_Isa_bin_Ali_3.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Beit_Sheikh_Isa_Bin_Ali.jpg/1280px-Beit_Sheikh_Isa_Bin_Ali.jpg",
+     "author": "Stefan Krasowski",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Beit_Sheikh_Isa_Bin_Ali.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sheikh_Isa_bin_Ali_House"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-siyadi-house",
+   "type": "landmark",
+   "name": "بيت سيادي",
+   "nameEn": "Siyadi House",
+   "region": "المحرق",
+   "regionEn": "Muharraq",
+   "city": "المحرق",
+   "cityEn": "Muharraq",
+   "category": "ثقافي",
+   "lat": 26.253,
+   "lng": 50.614,
+   "summary": "بيت تاجر لؤلؤ في المحرق ضمن طريق اللؤلؤ التراثي العالمي.",
+   "summaryEn": "Pearl merchant's house in Muharraq on the Pearling Path.",
+   "description": "يعد بيت سيادي من أجمل بيوت تجار اللؤلؤ في المحرق، بزخارفه الجصية الدقيقة ونوافذه الملونة وإطلالته على أزقة المدينة القديمة. يعرض البيت اليوم جانباً من حياة أسر اللؤلؤ التي صنعت ثروة البحرين قبل النفط. وهو محطة أساسية على مسار طريق اللؤلؤ الذي يربط بيوتاً ومخازن ومحلات غوص تاريخية.",
+   "history": "بُني في أواخر القرن التاسع عشر لأسرة سيادي من كبار تجار اللؤلؤ.",
+   "importance": "يمثل ازدهار تجارة اللؤلؤ وعمارتها في المحرق.",
+   "facts": [
+    "بيت تاجر لؤلؤ",
+    "زخارف جصية دقيقة",
+    "ضمن طريق اللؤلؤ المدرج عالمياً"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Mosque_and_Bait_Siyadi%2C_Muharraq%2C_Bahrain.jpg/1280px-Mosque_and_Bait_Siyadi%2C_Muharraq%2C_Bahrain.jpg",
+     "author": "Graeme",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mosque_and_Bait_Siyadi,_Muharraq,_Bahrain.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Muharraq_Bayt_Siyadi_4.jpg/1280px-Muharraq_Bayt_Siyadi_4.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Muharraq_Bayt_Siyadi_4.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Muharraq_Bayt_Siyadi_2.jpg/1280px-Muharraq_Bayt_Siyadi_2.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Muharraq_Bayt_Siyadi_2.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Muharraq_Bayt_Siyadi_Minarett.jpg/1280px-Muharraq_Bayt_Siyadi_Minarett.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Muharraq_Bayt_Siyadi_Minarett.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Siyadi_House"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-qalat-al-bahrain",
+   "type": "landmark",
+   "name": "قلعة البحرين",
+   "nameEn": "Qal'at al-Bahrain",
+   "region": "المحافظة الشمالية",
+   "regionEn": "Northern Governorate",
+   "city": "القلعة",
+   "cityEn": "Al Qalah",
+   "category": "أثري",
+   "lat": 26.234,
+   "lng": 50.52,
+   "summary": "تل أثري وقلعة برتغالية فوق عاصمة حضارة دلمون القديمة.",
+   "summaryEn": "Archaeological mound and Portuguese fort above ancient Dilmun's capital.",
+   "description": "ترتفع قلعة البحرين على تل أثري يطل على الساحل الشمالي، حيث تراكمت طبقات سكنية منذ حضارة دلمون قبل آلاف السنين. تعلو التل قلعة حجرية من العهد البرتغالي بأبراج وخندق، وتحيط بها حفريات تكشف شوارع وبيوتاً قديمة. ويشرح المتحف المجاور قصة الميناء الذي ربط البحرين ببلاد الرافدين والسند.",
+   "history": "أُدرج الموقع في قائمة التراث العالمي لليونسكو عام 2005، وطبقاته تعود إلى نحو 2300 قبل الميلاد.",
+   "importance": "أهم مواقع البحرين الأثرية وعاصمة دلمون القديمة.",
+   "facts": [
+    "تراث عالمي منذ 2005",
+    "طبقات تعود لنحو 2300 ق.م",
+    "قلعة من العهد البرتغالي"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bahrain_Fort.jpg",
+     "author": "Joel from Manama, Bahrain",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Bahrain_Fort_%28Panorama_View%29.jpg/1280px-Bahrain_Fort_%28Panorama_View%29.jpg",
+     "author": "Jacobs - Creative Bees",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_(Panorama_View).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Bahrain_Fort_06.jpg/1280px-Bahrain_Fort_06.jpg",
+     "author": "Dobroš",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_06.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Bahrain_Fort_3.jpg",
+     "author": "Created by Joel from Manama, Bahrain Uploaded by Kurpfalzbilder.de",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_3.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Qal%27at_al-Bahrain"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-barbar-temple",
+   "type": "landmark",
+   "name": "معبد باربار",
+   "nameEn": "Barbar Temple",
+   "region": "المحافظة الشمالية",
+   "regionEn": "Northern Governorate",
+   "city": "باربار",
+   "cityEn": "Barbar",
+   "category": "أثري",
+   "lat": 26.223,
+   "lng": 50.483,
+   "summary": "معبد دلموني قديم ببئر مقدسة في قرية باربار.",
+   "summaryEn": "Ancient Dilmun temple with a sacred well in Barbar village.",
+   "description": "يقع معبد باربار في قرية باربار على الساحل الشمالي الغربي، وهو من أهم الشواهد على ديانة حضارة دلمون. تتدرج منصاته الحجرية نحو بئر ماء جوفية كانت محور طقوس التطهير، وعُثر فيه على رأس ثور برونزي شهير. ويمنح الموقع الزائر صورة مباشرة عن عمق البحرين الحضاري قبل أكثر من أربعة آلاف عام.",
+   "history": "بُنيت مراحله الأولى نحو 3000 قبل الميلاد وأعيد بناؤه مرات في عصر دلمون.",
+   "importance": "أبرز المعابد الدلمونية الباقية في البحرين.",
+   "facts": [
+    "يعود لنحو 3000 ق.م",
+    "يضم بئراً مقدسة",
+    "عُثر فيه على رأس ثور برونزي"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Barbar_Temple.jpg",
+     "author": "Graeme",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Barbar_Temple.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Barbar_Temple_Sign.jpeg",
+     "author": "stepnout from San Francisco, USA",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Barbar_Temple_Sign.jpeg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Barbar_temple%2C_Dilmun_culture%2C_ca._3000-2000_BCE%3B_Bahrain_%281%29.jpg/1280px-Barbar_temple%2C_Dilmun_culture%2C_ca._3000-2000_BCE%3B_Bahrain_%281%29.jpg",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Barbar_temple,_Dilmun_culture,_ca._3000-2000_BCE;_Bahrain_(1).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Barbar_temple%2C_Dilmun_culture%2C_ca._3000-2000_BCE%3B_Bahrain_%2814%29.jpg/1280px-Barbar_temple%2C_Dilmun_culture%2C_ca._3000-2000_BCE%3B_Bahrain_%2814%29.jpg",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Barbar_temple,_Dilmun_culture,_ca._3000-2000_BCE;_Bahrain_(14).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Barbar_Temple"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-aali-mounds",
+   "type": "landmark",
+   "name": "مقابر عالي",
+   "nameEn": "A'ali Burial Mounds",
+   "region": "المحافظة الشمالية",
+   "regionEn": "Northern Governorate",
+   "city": "عالي",
+   "cityEn": "A'ali",
+   "category": "أثري",
+   "lat": 26.151,
+   "lng": 50.512,
+   "summary": "تلال مقابر دلمونية ملكية ضمن أكبر حقول الدفن القديمة في العالم.",
+   "summaryEn": "Dilmun royal burial mounds in one of the world's largest ancient cemeteries.",
+   "description": "تنتشر تلال مقابر عالي على مساحة واسعة في وسط الجزيرة، وهي قبور دلمونية من العصر البرونزي بأحجام تتفاوت حتى التلال الملكية الضخمة. أدرجت اليونسكو حقول مقابر دلمون في التراث العالمي لما تحفظه من دليل على مجتمع مزدهر قبل أربعة آلاف عام. ويطل من الموقع مشهد نادر لتلال رملية تتوسط مدينة حديثة.",
+   "history": "أُدرجت مقابر دلمون في التراث العالمي عام 2019، وتعود المقابر الملكية إلى نحو 2050-1750 قبل الميلاد.",
+   "importance": "شاهد عالمي على مجتمع دلمون في العصر البرونزي.",
+   "facts": [
+    "تراث عالمي منذ 2019",
+    "مقابر ملكية دلمونية",
+    "من أكبر حقول الدفن القديمة"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/A%27ali_Burial_Mounds.jpg",
+     "author": "Step",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:A%27ali_Burial_Mounds.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Burial_Mounds_in_Bahrain_1918.jpg/1280px-Burial_Mounds_in_Bahrain_1918.jpg",
+     "author": "Storrs-Fox, Edwin Aubrey",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Burial_Mounds_in_Bahrain_1918.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dilmun_Burial_Mounds"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-riffa-fort",
+   "type": "landmark",
+   "name": "قلعة الرفاع",
+   "nameEn": "Riffa Fort",
+   "region": "الرفاع والمحافظة الجنوبية",
+   "regionEn": "Riffa and Southern Governorate",
+   "city": "الرفاع الشرقي",
+   "cityEn": "East Riffa",
+   "category": "أثري",
+   "lat": 26.129,
+   "lng": 50.555,
+   "summary": "قلعة آل خليفة التاريخية المطلة على وادي الحنينية.",
+   "summaryEn": "Historic Al Khalifa fort overlooking Hunainiyah Valley.",
+   "description": "تقف قلعة الرفاع على مرتفع يطل على وادي الحنينية وبيوت الرفاع الشرقي القديمة، وكانت مقراً لحكام آل خليفة في القرن التاسع عشر. تضم داخل أسوارها غرفاً ومجالس جُددت لتعرض حياة الأسرة الحاكمة وعمارة القصور البحرينية. وتوفر شرفاتها إطلالة واسعة على الوادي الأخضر بعد الأمطار.",
+   "history": "بُنيت عام 1812 في عهد الشيخ سلمان بن أحمد الفاتح وجُددت لاحقاً.",
+   "importance": "من أهم قلاع البحرين المرتبطة بتاريخ أسرة الحكم.",
+   "facts": [
+    "بُنيت عام 1812",
+    "تطل على وادي الحنينية",
+    "كانت مقراً لحكام آل خليفة"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/RiffaFort.jpg",
+     "author": "See above",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:RiffaFort.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Riffa_Fort%2C_Bahrain%2C_1812_%281%29.jpg/1280px-Riffa_Fort%2C_Bahrain%2C_1812_%281%29.jpg",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Riffa_Fort,_Bahrain,_1812_(1).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Riffa_Fort%2C_Bahrain%2C_1812_%282%29.jpg/1280px-Riffa_Fort%2C_Bahrain%2C_1812_%282%29.jpg",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Riffa_Fort,_Bahrain,_1812_(2).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Riffa_Fort"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-tree-of-life",
+   "type": "landmark",
+   "name": "شجرة الحياة",
+   "nameEn": "Tree of Life",
+   "region": "الرفاع والمحافظة الجنوبية",
+   "regionEn": "Riffa and Southern Governorate",
+   "city": "جبل الدخان",
+   "cityEn": "Jebel Dukhan",
+   "category": "طبيعي",
+   "lat": 25.994,
+   "lng": 50.583,
+   "summary": "شجرة غاف وحيدة خضراء وسط صحراء البحرين منذ قرون.",
+   "summaryEn": "A lone green ghaf tree in Bahrain's desert for centuries.",
+   "description": "تقف شجرة الحياة وحيدة في صحراء قرب جبل الدخان، خضراء رغم غياب أي مصدر ماء ظاهر حولها. يبلغ عمر شجرة الغاف هذه نحو أربعة قرون، وقد نسجت حولها حكايات شعبية عن ينابيع خفية وجنة دلمون. ويقصدها الزوار عند الغروب حين يتلون الرمل حولها وتبرز ظلال أغصانها الواسعة.",
+   "history": "يُقدر عمرها بنحو 400 عام، وهي شجرة غاف صحراوية معمرة.",
+   "importance": "أشهر رمز طبيعي في البحرين وحكاية من حكايات دلمون الشعبية.",
+   "facts": [
+    "عمرها نحو 400 عام",
+    "شجرة غاف صحراوية",
+    "قرب جبل الدخان"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Bahrain_Tree_of_Life_20.jpg/1280px-Bahrain_Tree_of_Life_20.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_Tree_of_Life_20.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Tree_of_Life%2C_Bahrain_-_%E0%B4%9C%E0%B5%80%E0%B4%B5%E0%B4%A8%E0%B5%8D%E0%B4%B1%E0%B5%86_%E0%B4%AE%E0%B4%B0%E0%B4%82%2C_%E0%B4%AC%E0%B4%B9%E0%B5%8D%E0%B4%B1%E0%B5%88%E0%B5%BB_01.JPG/1280px-Tree_of_Life%2C_Bahrain_-_%E0%B4%9C%E0%B5%80%E0%B4%B5%E0%B4%A8%E0%B5%8D%E0%B4%B1%E0%B5%86_%E0%B4%AE%E0%B4%B0%E0%B4%82%2C_%E0%B4%AC%E0%B4%B9%E0%B5%8D%E0%B4%B1%E0%B5%88%E0%B5%BB_01.JPG",
+     "author": "കാക്കര",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tree_of_Life,_Bahrain_-_%E0%B4%9C%E0%B5%80%E0%B4%B5%E0%B4%A8%E0%B5%8D%E0%B4%B1%E0%B5%86_%E0%B4%AE%E0%B4%B0%E0%B4%82,_%E0%B4%AC%E0%B4%B9%E0%B5%8D%E0%B4%B1%E0%B5%88%E0%B5%BB_01.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tree_of_Life_in_Bahrain.JPG/1280px-Tree_of_Life_in_Bahrain.JPG",
+     "author": "CIA World Factbook",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tree_of_Life_in_Bahrain.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Tree_of_life_at_night.jpg/1280px-Tree_of_life_at_night.jpg",
+     "author": "Desmondgomez",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tree_of_life_at_night.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tree_of_Life,_Bahrain"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-al-areen",
+   "type": "landmark",
+   "name": "محمية العرين",
+   "nameEn": "Al Areen Wildlife Park",
+   "region": "الزلاق والساحل الغربي",
+   "regionEn": "Zallaq and West Coast",
+   "city": "الزلاق",
+   "cityEn": "Zallaq",
+   "category": "طبيعي",
+   "lat": 26.026,
+   "lng": 50.498,
+   "summary": "محمية صحراوية تضم المها العربي وحيوانات الجزيرة العربية.",
+   "summaryEn": "Desert reserve home to Arabian oryx and Arabian wildlife.",
+   "description": "تمتد محمية العرين على أرض صحراوية قرب الزلاق لحماية حيوانات الجزيرة العربية المهددة، وفي مقدمتها المها العربي. تعيش في حظائرها الواسعة غزلان الريم والنعام العربي وطيور الفلامنغو في بحيرات صناعية. وتقدم المحمية جولات بالحافلة وبرامج تعليمية عن بيئة البحرين البرية.",
+   "history": "افتُتحت عام 1976 وهي المحمية البرية الرئيسة في البحرين.",
+   "importance": "مركز البحرين الرئيس لحماية الحياة الفطرية الصحراوية.",
+   "facts": [
+    "افتُتحت عام 1976",
+    "تضم المها العربي",
+    "قرب ساحل الزلاق"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Al_Areen_Wildlide_Park_Directions.jpg/1280px-Al_Areen_Wildlide_Park_Directions.jpg",
+     "author": "> ange <",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Areen_Wildlide_Park_Directions.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Al_Areen_Wildlife_Park_Artificial_Pond.jpg/1280px-Al_Areen_Wildlife_Park_Artificial_Pond.jpg",
+     "author": "> ange <",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Areen_Wildlife_Park_Artificial_Pond.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Al_Areen_Wildlife_Park_10.jpg",
+     "author": "AhmadElq",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Areen_Wildlife_Park_10.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Al_Areen_Wildlife_Park_11.jpg",
+     "author": "AhmadElq",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Areen_Wildlife_Park_11.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Al_Areen_Wildlife_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-international-circuit",
+   "type": "landmark",
+   "name": "حلبة البحرين الدولية",
+   "nameEn": "Bahrain International Circuit",
+   "region": "الزلاق والساحل الغربي",
+   "regionEn": "Zallaq and West Coast",
+   "city": "الصخير",
+   "cityEn": "Sakhir",
+   "category": "ثقافي",
+   "lat": 26.032,
+   "lng": 50.51,
+   "summary": "حلبة سباقات عالمية في صحراء الصخير تستضيف جائزة البحرين الكبرى.",
+   "summaryEn": "World-class racing circuit in the Sakhir desert hosting the Bahrain Grand Prix.",
+   "description": "تقع حلبة البحرين الدولية في صحراء الصخير جنوب الجزيرة، وقد وضعت البحرين على خريطة سباقات الفورمولا واحد العالمية. تتميز مبانيها بخيام قماشية مستوحاة من بيوت الشعر العربية تظلل المدرجات ومناطق الفرق. وتستضيف الحلبة سباقات ليلية تحت الأضواء وفعاليات قيادة على مدار العام.",
+   "history": "افتُتحت عام 2004 واستضافت أول سباق فورمولا واحد في الشرق الأوسط.",
+   "importance": "أبرز منشأة رياضية عالمية في البحرين.",
+   "facts": [
+    "افتُتحت عام 2004",
+    "أول سباق فورمولا واحد بالشرق الأوسط",
+    "سباقات ليلية تحت الأضواء"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Bahrain_International_Circuit_back_straight.jpg/1280px-Bahrain_International_Circuit_back_straight.jpg",
+     "author": "Derek Morrison from Kuwait, Kuwait",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_International_Circuit_back_straight.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Sakhir_view.jpg/1280px-Sakhir_view.jpg",
+     "author": "ange Embuldeniya from Somewhere...",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sakhir_view.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bahrain_International_Circuit"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-hawar-islands",
+   "type": "landmark",
+   "name": "جزر حوار",
+   "nameEn": "Hawar Islands",
+   "region": "سترة وجزر حوار",
+   "regionEn": "Sitra and Hawar Islands",
+   "city": "جزر حوار",
+   "cityEn": "Hawar Islands",
+   "category": "ساحلي",
+   "lat": 25.65,
+   "lng": 50.78,
+   "summary": "أرخبيل صحراوي جنوب شرق البحرين غني بالطيور والسلاحف البحرية.",
+   "summaryEn": "Desert archipelago southeast of Bahrain rich in birds and sea turtles.",
+   "description": "يمتد أرخبيل حوار جنوب شرق البحرين قرب ساحل قطر، بجزر رملية منخفضة تحيط بها مياه ضحلة غنية بالأعشاب البحرية. تعد الجزر ملاذاً لطيور الغاق السقطري بأعداد ضخمة ولمواقع تعشيش السلاحف، وهي محمية طبيعية ذات أهمية عالمية. يصلها الزوار بالقوارب من مرسى الدور في رحلة بحرية عبر الخليج.",
+   "history": "أُعلنت محمية طبيعية وتضم من أكبر مستعمرات الغاق السقطري في العالم.",
+   "importance": "أهم محميات البحرين البحرية والبرية في آن واحد.",
+   "facts": [
+    "محمية طبيعية",
+    "مستعمرات غاق سقطري ضخمة",
+    "مواقع تعشيش سلاحف بحرية"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Hawar_Islands.jpg",
+     "author": "© Rudolph Jouber, uploaded by (WT-en) TVerBeek at English Wikivoyage",
+     "license": "CC BY-SA 1.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hawar_Islands.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/V%C3%BDlet_na_Hawar.jpg",
+     "author": "Petr Kadlec",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:V%C3%BDlet_na_Hawar.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Hawar_Island_aerial_view.jpg",
+     "author": "Royal Air Force",
+     "license": "OGL v1.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hawar_Island_aerial_view.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hawar_Islands"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-sitra-dhow-harbour",
+   "type": "landmark",
+   "name": "ميناء سفن سترة الشراعية",
+   "nameEn": "Sitra Dhow Harbour",
+   "region": "سترة وجزر حوار",
+   "regionEn": "Sitra and Hawar Islands",
+   "city": "سترة",
+   "cityEn": "Sitra",
+   "category": "ساحلي",
+   "lat": 26.155,
+   "lng": 50.625,
+   "summary": "مرسى سفن صيد تقليدية على ساحل جزيرة سترة الشرقي.",
+   "summaryEn": "Traditional fishing dhow harbour on Sitra Island's east coast.",
+   "description": "يرسو في ميناء سترة أسطول من سفن الصيد الخشبية التقليدية على ساحل الجزيرة الشرقي، شاهداً على مهنة البحر التي عاشت عليها قرى سترة قروناً. تتصدر المشهد صواري السفن وحبالها وانعكاسها على مياه الخليج الضحلة عند الشروق والغروب. ويجاور الميناء قرى صيادين وبساتين نخيل ترويها عيون ماء قديمة اشتهرت بها سترة.",
+   "history": "اشتهرت سترة تاريخياً بعيون الماء العذب وبساتين النخيل وصيد السمك واللؤلؤ في مياهها الشرقية.",
+   "importance": "يمثل استمرار حرفة الصيد بالسفن التقليدية في البحرين.",
+   "facts": [
+    "على ساحل سترة الشرقي",
+    "سفن صيد خشبية تقليدية",
+    "اشتهرت سترة بعيون الماء والبساتين"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Sitra_Dhow_Harbour_01.jpg/1280px-Sitra_Dhow_Harbour_01.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sitra_Dhow_Harbour_01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Sitra_Dhow_Harbour_02.jpg/1280px-Sitra_Dhow_Harbour_02.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sitra_Dhow_Harbour_02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sitra_Dhow_Harbour_03.jpg/1280px-Sitra_Dhow_Harbour_03.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sitra_Dhow_Harbour_03.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sitra"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "bh-four-seasons-bahrain-bay",
+   "type": "hotel",
+   "name": "فندق فورسيزونز خليج البحرين",
+   "nameEn": "Four Seasons Hotel Bahrain Bay",
+   "region": "المنامة",
+   "regionEn": "Manama",
+   "city": "خليج البحرين",
+   "cityEn": "Bahrain Bay",
+   "category": "فندق",
+   "lat": 26.246,
+   "lng": 50.57,
+   "summary": "فندق خمس نجوم على جزيرة خاصة في خليج البحرين.",
+   "summaryEn": "Five-star hotel on a private island in Bahrain Bay.",
+   "description": "يقع الفندق على جزيرة خاصة في خليج البحرين قرب الحي المالي بالمنامة، برجاً زجاجياً يطل على مياه الخليج وأفق المدينة. تحيط به شواطئ ومسابح وحدائق، ويعد من أبرز عناوين الإقامة الفاخرة ورجال الأعمال في العاصمة. يتصل بمركز المنامة بجسر قصير.",
+   "history": "افتُتح عام 2015 على جزيرة في خليج البحرين.",
+   "importance": "من أبرز فنادق المنامة الفاخرة.",
+   "facts": [
+    "خمس نجوم",
+    "جزيرة خاصة",
+    "قرب الحي المالي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Manama_United_Tower_%26_Hotel_Four_Seasons_1.jpg/1280px-Manama_United_Tower_%26_Hotel_Four_Seasons_1.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Manama_United_Tower_%26_Hotel_Four_Seasons_1.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bahrain_Bay"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": "https://www.fourseasons.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-ritz-carlton-bahrain",
+   "type": "hotel",
+   "name": "فندق الريتز كارلتون البحرين",
+   "nameEn": "The Ritz-Carlton, Bahrain",
+   "region": "المنامة",
+   "regionEn": "Manama",
+   "city": "السيف",
+   "cityEn": "Seef",
+   "category": "فندق",
+   "lat": 26.231,
+   "lng": 50.54,
+   "summary": "منتجع خمس نجوم على ساحل السيف بشاطئ خاص.",
+   "summaryEn": "Five-star resort on the Seef coast with a private beach.",
+   "description": "يمتد منتجع الريتز كارلتون على ساحل منطقة السيف غرب المنامة بشاطئ رملي وبحيرة وحدائق واسعة. يجمع بين إقامة المدينة وأجواء المنتجع البحري، ويجاور مجمعات التسوق الكبرى في السيف. يعد من أقدم عناوين الضيافة الفاخرة في البحرين.",
+   "history": "يقع في منطقة السيف على الساحل الشمالي الغربي للمنامة.",
+   "importance": "منتجع ساحلي فاخر داخل العاصمة.",
+   "facts": [
+    "خمس نجوم",
+    "شاطئ خاص",
+    "في منطقة السيف"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Ritz-Carlton-Bahrain.jpg/1280px-Ritz-Carlton-Bahrain.jpg",
+     "author": "Stefan Hagengruber",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ritz-Carlton-Bahrain.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seef_district"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": "https://www.ritzcarlton.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-gulf-hotel",
+   "type": "hotel",
+   "name": "فندق الخليج البحرين",
+   "nameEn": "The Gulf Hotel Bahrain",
+   "region": "المنامة",
+   "regionEn": "Manama",
+   "city": "العدلية",
+   "cityEn": "Adliya",
+   "category": "فندق",
+   "lat": 26.214,
+   "lng": 50.59,
+   "summary": "فندق تاريخي خمس نجوم في العدلية منذ عام 1969.",
+   "summaryEn": "Historic five-star hotel in Adliya since 1969.",
+   "description": "يعد فندق الخليج في العدلية من أعرق فنادق البحرين، وقد استقبل ضيوف الدولة ورجال الأعمال منذ افتتاحه قبل عصر النفط الحديث. تحيط به حدائق ومطاعم متعددة، ويقع قرب حي العدلية الفني ومطاعمه. يمثل الفندق ذاكرة الضيافة البحرينية الحديثة.",
+   "history": "افتُتح عام 1969 وهو من أقدم فنادق البحرين الكبيرة.",
+   "importance": "علامة تاريخية في ضيافة المنامة.",
+   "facts": [
+    "خمس نجوم",
+    "افتُتح عام 1969",
+    "في حي العدلية"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Another_view_of_the_Gulf_Hotel.jpg",
+     "author": "Rick's Images",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Another_view_of_the_Gulf_Hotel.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Adliya"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": "https://www.gulfhotelbahrain.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-sofitel-zallaq",
+   "type": "hotel",
+   "name": "فندق سوفيتيل البحرين الزلاق",
+   "nameEn": "Sofitel Bahrain Zallaq Thalassa Sea & Spa",
+   "region": "الزلاق والساحل الغربي",
+   "regionEn": "Zallaq and West Coast",
+   "city": "الزلاق",
+   "cityEn": "Zallaq",
+   "category": "فندق",
+   "lat": 26.038,
+   "lng": 50.478,
+   "summary": "منتجع خمس نجوم على شاطئ الزلاق الغربي.",
+   "summaryEn": "Five-star resort on Zallaq's west-coast beach.",
+   "description": "يقع منتجع سوفيتيل على شاطئ الزلاق على الساحل الغربي للبحرين، بعيداً عن صخب العاصمة وقريباً من حلبة الصخير ومحمية العرين. يتميز بمركز علاج بمياه البحر ومسابح تطل على الغروب فوق الخليج. وهو خيار الإقامة الشاطئية الأبرز في جنوب الجزيرة.",
+   "history": "يقع على ساحل الزلاق الغربي قرب الصخير.",
+   "importance": "أبرز منتجعات الساحل الغربي البحريني.",
+   "facts": [
+    "خمس نجوم",
+    "شاطئ على الساحل الغربي",
+    "قرب حلبة الصخير"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Zallaq"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": "https://www.sofitel.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-movenpick-bahrain",
+   "type": "hotel",
+   "name": "فندق موفنبيك البحرين",
+   "nameEn": "Mövenpick Hotel Bahrain",
+   "region": "المحرق",
+   "regionEn": "Muharraq",
+   "city": "المحرق",
+   "cityEn": "Muharraq",
+   "category": "فندق",
+   "lat": 26.27,
+   "lng": 50.625,
+   "summary": "فندق خمس نجوم في المحرق قرب المطار وعراد.",
+   "summaryEn": "Five-star hotel in Muharraq near the airport and Arad.",
+   "description": "يقع فندق موفنبيك في المحرق على مقربة من مطار البحرين الدولي وقلعة عراد وساحل خليج عراد. يوفر إقامة هادئة بإطلالات على البحر ومدينة المحرق القديمة عبر الخليج. وهو قاعدة مناسبة لاستكشاف طريق اللؤلؤ وبيوت المحرق التراثية.",
+   "history": "يقع في المحرق قرب المطار الدولي.",
+   "importance": "قاعدة إقامة لاستكشاف المحرق التراثية.",
+   "facts": [
+    "خمس نجوم",
+    "قرب مطار البحرين",
+    "قرب قلعة عراد"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Muharraq"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": "https://www.movenpick.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "bh-art-rotana-amwaj",
+   "type": "hotel",
+   "name": "فندق آرت روتانا جزر أمواج",
+   "nameEn": "ART Rotana Amwaj Islands",
+   "region": "المحرق",
+   "regionEn": "Muharraq",
+   "city": "جزر أمواج",
+   "cityEn": "Amwaj Islands",
+   "category": "فندق",
+   "lat": 26.292,
+   "lng": 50.667,
+   "summary": "منتجع خمس نجوم على جزر أمواج شمال شرق المحرق.",
+   "summaryEn": "Five-star resort on Amwaj Islands northeast of Muharraq.",
+   "description": "يقع آرت روتانا على جزر أمواج الاصطناعية شمال شرق البحرين، بشاطئ خاص وإطلالات على مياه الخليج المفتوحة. تحيط به مراسٍ ومطاعم وممشى بحري في مجتمع جزر أمواج السكني والسياحي. يمنح الزائر أجواء منتجع جزيري على بعد دقائق من المطار.",
+   "history": "يقع على جزر أمواج شمال شرق جزيرة المحرق.",
+   "importance": "منتجع جزيري حديث في البحرين.",
+   "facts": [
+    "خمس نجوم",
+    "شاطئ خاص",
+    "على جزر أمواج"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Amwaj_Islands"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": "https://www.rotana.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ]
+}

@@ -369,3 +369,24 @@ html[dir="rtl"] .gal-btn,html[dir="rtl"] .lb-btn.lb-prev,html[dir="rtl"] .lb-btn
 .audio-player input[type=range]{flex:1;min-width:0}
 .video-embed iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px}
 .video-embed{margin-bottom:14px}
+
+/* موقع الزائر وقريب منك */
+.loc-banner{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:14px 0;padding:14px 16px;border:1px solid var(--border);border-radius:16px;background:linear-gradient(135deg,var(--surface2),var(--gold-soft))}
+.loc-banner b{font-size:1.02rem;color:var(--teal-dark)}
+.loc-banner p{margin:4px 0 0;color:var(--muted);font-size:.9rem;max-width:56ch}
+.loc-actions{display:flex;gap:8px;flex-wrap:wrap}
+.loc-actions .btn{display:inline-flex;align-items:center;gap:6px}
+.loc-actions .btn svg{width:17px;height:17px}
+.near-you h2{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.near-you h2 svg{width:20px;height:20px;color:var(--teal)}
+.near-you h2 .muted{font-size:.86rem;font-weight:600}
+.near-title{margin:14px 0 8px;font-size:.98rem;color:var(--teal-dark)}
+.near-rows{display:grid;gap:8px}
+.near-row{display:flex;align-items:center;gap:10px;border:1px solid var(--border);border-radius:14px;padding:8px 10px;background:var(--bg);min-width:0}
+.near-row img{width:56px;height:44px;object-fit:cover;border-radius:9px;flex:0 0 auto}
+.near-ph{width:56px;height:44px;border-radius:9px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;background:var(--surface2);color:var(--teal-dark);font-weight:800}
+.near-main{background:none;border:0;text-align:start;cursor:pointer;min-width:0;padding:2px 0;color:inherit;font:inherit}
+.near-main b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.near-main small{color:var(--muted);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.near-dir{flex:0 0 auto;font-size:.84rem;font-weight:700;color:var(--teal);text-decoration:none;border:1px solid var(--border);border-radius:999px;padding:6px 11px}
+@media (max-width:480px){.loc-banner{flex-direction:column;align-items:stretch}.loc-actions .btn{flex:1;justify-content:center}}

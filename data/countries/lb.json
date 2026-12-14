@@ -1,0 +1,1527 @@
+{
+ "code": "lb",
+ "name": "لبنان",
+ "nameEn": "Lebanon",
+ "capital": "بيروت",
+ "capitalEn": "Beirut",
+ "currency": "LBP",
+ "language": "العربية",
+ "tagline": "جبال الأرز وساحل الفينيقيين",
+ "taglineEn": "Cedars mountains and Phoenician coast",
+ "about": "لبنان بلد عربي على الساحل الشرقي للبحر المتوسط، عاصمته بيروت وعملته الليرة اللبنانية ولغته الرسمية العربية. يجمع في مساحة صغيرة بين ساحل فينيقي عريق وجبال مكللة بالأرز وسهل البقاع الخصب، ويضم خمسة مواقع على قائمة التراث العالمي لليونسكو منها بعلبك وجبيل وصور ووادي قاديشا. تتنوع وجهاته بين مدن تاريخية كطرابلس وصيدا، وطبيعة جبلية كأرز بشري ومغارة جعيتا، ومائدة مشهورة عالمياً بالمازة والمأكولات البحرية.",
+ "aboutEn": "Lebanon is an Arab country on the eastern Mediterranean coast, with Beirut as its capital, the Lebanese pound as its currency and Arabic as its official language. In a small area it combines an ancient Phoenician coast, cedar-clad mountains and the fertile Bekaa Valley, with five UNESCO World Heritage sites including Baalbek, Byblos, Tyre and the Qadisha Valley.",
+ "heritage": [
+  {
+   "title": "المدن الفينيقية",
+   "text": "أسس الفينيقيون من جبيل وصور وصيدا شبكة تجارية بحرية عبر المتوسط، ونشروا الأبجدية وصباغ الأرجوان وخشب الأرز."
+  },
+  {
+   "title": "بعلبك وعنجر",
+   "text": "تجمع البقاع بين ضخامة المعابد الرومانية في بعلبك ومخطط المدينة الأموية في عنجر، شاهدين على تعاقب الحضارات في السهل."
+  },
+  {
+   "title": "وادي قاديشا والأرز",
+   "text": "يحفظ وادي قاديشا أديرة منحوتة في الصخر وغابات أرز معمرة، ويربط الطبيعة الجبلية بالتراث الديني الحي."
+  },
+  {
+   "title": "طرابلس المملوكية",
+   "text": "تحتفظ طرابلس بقلعة وأسواق وخانات وحمامات من العهد المملوكي تشكل نسيجاً مدينياً تاريخياً متكاملاً."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO World Heritage Centre – Lebanon",
+   "url": "https://whc.unesco.org/en/statesparties/lb"
+  },
+  {
+   "name": "Encyclopaedia Britannica – Lebanon",
+   "url": "https://www.britannica.com/place/Lebanon"
+  },
+  {
+   "name": "Wikipedia – Lebanon",
+   "url": "https://en.wikipedia.org/wiki/Lebanon"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/A_sunset_on_the_Mediterranean_sea%2C_Pigeon_Rocks%2C_Beirut%2C_Lebanon.jpg/1280px-A_sunset_on_the_Mediterranean_sea%2C_Pigeon_Rocks%2C_Beirut%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:A_sunset_on_the_Mediterranean_sea,_Pigeon_Rocks,_Beirut,_Lebanon.jpg",
+   "placeName": "صخرة الروشة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_03.jpg/1280px-Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Marsupium",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_03.jpg",
+   "placeName": "المتحف الوطني في بيروت"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Byblos_Castle_2009.jpg/1280px-Byblos_Castle_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Peripitus",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Byblos_Castle_2009.jpg",
+   "placeName": "جبيل القديمة"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Upper_Jeita_Grotto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "kcakduman",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Upper_Jeita_Grotto.jpg",
+   "placeName": "مغارة جعيتا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Courtyard_at_Beiteddine_Palace_-_2009.jpg/1280px-Courtyard_at_Beiteddine_Palace_-_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Peripitus",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Courtyard_at_Beiteddine_Palace_-_2009.jpg",
+   "placeName": "قصر بيت الدين"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Our_Lady_of_Lebanon_church%2C_Harissa%2C_Jounieh%2C_Lebanon.jpg/1280px-Our_Lady_of_Lebanon_church%2C_Harissa%2C_Jounieh%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "MikhaelBitar",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Lebanon_church,_Harissa,_Jounieh,_Lebanon.jpg",
+   "placeName": "سيدة لبنان في حريصا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Citadel_of_Raymond_de_Saint-Gilles%2C_skyline_of_Tripoli%2C_Lebanon.jpg/1280px-The_Citadel_of_Raymond_de_Saint-Gilles%2C_skyline_of_Tripoli%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Citadel_of_Raymond_de_Saint-Gilles,_skyline_of_Tripoli,_Lebanon.jpg",
+   "placeName": "قلعة طرابلس"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Forest_of_The_cedars_of_God.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "BlingBling10",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Forest_of_The_cedars_of_God.jpg",
+   "placeName": "أرز الرب في بشري"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/A_mystical_canyon_of_Qadisha_%28Holy%29_Valley_in_northern_Lebanon.jpg/1280px-A_mystical_canyon_of_Qadisha_%28Holy%29_Valley_in_northern_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:A_mystical_canyon_of_Qadisha_(Holy)_Valley_in_northern_Lebanon.jpg",
+   "placeName": "وادي قاديشا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Pano_Baalbek_1.jpg/1280px-Pano_Baalbek_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Eusebius",
+   "license": "CC BY 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Pano_Baalbek_1.jpg",
+   "placeName": "معابد بعلبك"
+  }
+ ],
+ "regions": [
+  {
+   "name": "بيروت",
+   "nameEn": "Beirut",
+   "capital": "بيروت",
+   "capitalEn": "Beirut",
+   "about": "بيروت عاصمة لبنان وميناؤه الرئيسي، تجمع كورنيشاً بحرياً طويلاً وأحياء تاريخية ومتاحف وأسواقاً ومطاعم متنوعة. من صخرة الروشة إلى المتحف الوطني ووسط المدينة، تقدم العاصمة صورة مكثفة عن تاريخ لبنان وحياته المعاصرة.",
+   "lat": 33.8938,
+   "lng": 35.5018,
+   "tagline": "عاصمة البحر والكورنيش والمتاحف",
+   "taglineEn": "Capital of sea, corniche and museums",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/A_sunset_on_the_Mediterranean_sea%2C_Pigeon_Rocks%2C_Beirut%2C_Lebanon.jpg/1280px-A_sunset_on_the_Mediterranean_sea%2C_Pigeon_Rocks%2C_Beirut%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:A_sunset_on_the_Mediterranean_sea,_Pigeon_Rocks,_Beirut,_Lebanon.jpg",
+     "placeName": "صخرة الروشة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Pigeon_Rocks_of_Beirut%2C_Rock_of_Raouche%2C_Beirut%2C_Lebanon.jpg/1280px-Pigeon_Rocks_of_Beirut%2C_Rock_of_Raouche%2C_Beirut%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pigeon_Rocks_of_Beirut,_Rock_of_Raouche,_Beirut,_Lebanon.jpg",
+     "placeName": "صخرة الروشة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Raouch%C3%A9_Rocks_08.jpg/1280px-Raouch%C3%A9_Rocks_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "باسم",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Raouch%C3%A9_Rocks_08.jpg",
+     "placeName": "صخرة الروشة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_03.jpg/1280px-Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Marsupium",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_03.jpg",
+     "placeName": "المتحف الوطني في بيروت"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "اللباس في بيروت",
+     "text": "يمتزج في بيروت اللباس العصري اليومي بالعباءة والثوب التقليدي في المناسبات، ويبقى الطربوش جزءاً من الذاكرة البصرية للمدينة القديمة."
+    },
+    "food": {
+     "title": "مائدة بيروت",
+     "text": "تشتهر بيروت بالمازة اللبنانية كالتبولة والحمص والفتوش، وبالمأكولات البحرية على الكورنيش وحلويات مثل الكنافة والبقلاوة."
+    }
+   }
+  },
+  {
+   "name": "جبل لبنان",
+   "nameEn": "Mount Lebanon",
+   "capital": "بعبدا",
+   "capitalEn": "Baabda",
+   "about": "يمتد جبل لبنان من ساحل جبيل وجونيه إلى قمم الشوف وكسروان والمتن، ويضم مغارة جعيتا وقصر بيت الدين ومزار حريصا وبلدات حجرية عريقة. المنطقة قلب السياحة الجبلية والساحلية القريبة من العاصمة.",
+   "lat": 33.833,
+   "lng": 35.544,
+   "tagline": "جبال خضراء وبلدات تاريخية وساحل جبيل",
+   "taglineEn": "Green mountains, historic towns and Byblos coast",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Byblos_Castle_2009.jpg/1280px-Byblos_Castle_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Peripitus",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Byblos_Castle_2009.jpg",
+     "placeName": "جبيل القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Byblos_Castle%2C_Byblos%2C_Lebanon.jpg/1280px-Byblos_Castle%2C_Byblos%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Byblos_Castle,_Byblos,_Lebanon.jpg",
+     "placeName": "جبيل القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Byblos_castle_%28Lebanon%292.jpg/1280px-Byblos_castle_%28Lebanon%292.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Leon petrosyan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Byblos_castle_(Lebanon)2.jpg",
+     "placeName": "جبيل القديمة"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Upper_Jeita_Grotto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "kcakduman",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Upper_Jeita_Grotto.jpg",
+     "placeName": "مغارة جعيتا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "اللباس الجبلي",
+     "text": "عُرف في قرى الجبل الشروال الواسع والعباءة الصوفية شتاءً، وما تزال الأثواب المطرزة حاضرة في المناسبات التراثية."
+    },
+    "food": {
+     "title": "مائدة الجبل",
+     "text": "تقدم قرى جبل لبنان الكبة والمناقيش على الصاج واللبنة البلدية، مع زيت الزيتون الجبلي والمونة الريفية."
+    }
+   }
+  },
+  {
+   "name": "الشمال",
+   "nameEn": "North Lebanon",
+   "capital": "طرابلس",
+   "capitalEn": "Tripoli",
+   "about": "يضم الشمال مدينة طرابلس بقلعتها وأسواقها المملوكية، وجبال بشري بأرزها المعمر ووادي قاديشا وأديرته. يجمع الإقليم بين تراث مديني إسلامي وطبيعة جبلية شاهقة.",
+   "lat": 34.437,
+   "lng": 35.849,
+   "tagline": "طرابلس المملوكية وأرز بشري ووادي قاديشا",
+   "taglineEn": "Mamluk Tripoli, Bsharri cedars and Qadisha Valley",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Citadel_of_Raymond_de_Saint-Gilles%2C_skyline_of_Tripoli%2C_Lebanon.jpg/1280px-The_Citadel_of_Raymond_de_Saint-Gilles%2C_skyline_of_Tripoli%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Citadel_of_Raymond_de_Saint-Gilles,_skyline_of_Tripoli,_Lebanon.jpg",
+     "placeName": "قلعة طرابلس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/The_Citadel_of_Tripoli_%28Citadel_of_Raymond_de_Saint-Gilles%29%2C_Tripoli%2C_Lebanon.jpg/1280px-The_Citadel_of_Tripoli_%28Citadel_of_Raymond_de_Saint-Gilles%29%2C_Tripoli%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Citadel_of_Tripoli_(Citadel_of_Raymond_de_Saint-Gilles),_Tripoli,_Lebanon.jpg",
+     "placeName": "قلعة طرابلس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Tripoli_Citadel_%28Qala%27at_Sanji%29%2C_Tripoli%2C_Lebanon.jpg/1280px-Tripoli_Citadel_%28Qala%27at_Sanji%29%2C_Tripoli%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tripoli_Citadel_(Qala%27at_Sanji),_Tripoli,_Lebanon.jpg",
+     "placeName": "قلعة طرابلس"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Forest_of_The_cedars_of_God.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "BlingBling10",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Forest_of_The_cedars_of_God.jpg",
+     "placeName": "أرز الرب في بشري"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "اللباس في الشمال",
+     "text": "يحضر في طرابلس وقرى الشمال اللباس التقليدي كالعباءة والشروال في المناسبات، إلى جانب اللباس اليومي العصري."
+    },
+    "food": {
+     "title": "مائدة الشمال",
+     "text": "تشتهر طرابلس بحلاوة الجبن والحلويات العربية والكبة، وتقدم قرى بشري أطباقاً جبلية كالكبة النية واللبنة."
+    }
+   }
+  },
+  {
+   "name": "البقاع",
+   "nameEn": "Bekaa",
+   "capital": "زحلة",
+   "capitalEn": "Zahle",
+   "about": "يمتد سهل البقاع بين سلسلتي جبال لبنان، ويضم معابد بعلبك الرومانية ومدينة عنجر الأموية وكروم زحلة ومطاعمها على نهر البردوني. الإقليم سلة لبنان الزراعية وذاكرته الأثرية الكبرى.",
+   "lat": 33.846,
+   "lng": 35.902,
+   "tagline": "سهل الكروم ومعابد بعلبك ومدينة عنجر",
+   "taglineEn": "Valley of vineyards, Baalbek temples and Anjar",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Pano_Baalbek_1.jpg/1280px-Pano_Baalbek_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Eusebius",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pano_Baalbek_1.jpg",
+     "placeName": "معابد بعلبك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Baalbek_-_temple_of_Jupiter.jpg/1280px-Baalbek_-_temple_of_Jupiter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Eusebius",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Baalbek_-_temple_of_Jupiter.jpg",
+     "placeName": "معابد بعلبك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Lebanon%2C_Baalbek%2C_Temple_of_Jupiter_in_Baalbek.jpg/1280px-Lebanon%2C_Baalbek%2C_Temple_of_Jupiter_in_Baalbek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lebanon,_Baalbek,_Temple_of_Jupiter_in_Baalbek.jpg",
+     "placeName": "معابد بعلبك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Anjar%2C_Lebanon%2C_Ancient_ruins_of_the_city_of_Anjar.jpg/1280px-Anjar%2C_Lebanon%2C_Ancient_ruins_of_the_city_of_Anjar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Anjar,_Lebanon,_Ancient_ruins_of_the_city_of_Anjar.jpg",
+     "placeName": "مدينة عنجر الأثرية"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "اللباس في البقاع",
+     "text": "عُرف في البقاع الشروال والعباءة في القرى الزراعية، مع أثواب مطرزة للمناسبات في البلدات التاريخية."
+    },
+    "food": {
+     "title": "مائدة البقاع",
+     "text": "يشتهر البقاع بالكبة البعلبكية والصفيحة، وبمنتجات الكروم والألبان، ومطاعم زحلة على ضفاف البردوني."
+    }
+   }
+  },
+  {
+   "name": "الجنوب",
+   "nameEn": "South Lebanon",
+   "capital": "صيدا",
+   "capitalEn": "Sidon",
+   "about": "يضم الجنوب مدينتي صيدا وصور الفينيقيتين بقلاعهما ومواقعهما الأثرية وشواطئهما الرملية وبساتين الحمضيات. المنطقة بوابة لبنان البحرية الجنوبية وذاكرة التجارة الفينيقية.",
+   "lat": 33.557,
+   "lng": 35.372,
+   "tagline": "صيدا وصور وشواطئ فينيقية",
+   "taglineEn": "Sidon, Tyre and Phoenician shores",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Tyre-Ruins_RomanDeckert02112018.jpg/1280px-Tyre-Ruins_RomanDeckert02112018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "RomanDeckert",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tyre-Ruins_RomanDeckert02112018.jpg",
+     "placeName": "صور الأثرية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Tyre_Ruins-Roman_Tomb.jpg/1280px-Tyre_Ruins-Roman_Tomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Oussama Tahmaz",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tyre_Ruins-Roman_Tomb.jpg",
+     "placeName": "صور الأثرية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Tyre_Ruins-Roman_Tomb-1.jpg/1280px-Tyre_Ruins-Roman_Tomb-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Oussama Tahmaz",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tyre_Ruins-Roman_Tomb-1.jpg",
+     "placeName": "صور الأثرية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sidon_Sea_Castle%2C_Mediterranean_Sea%2C_Sidon%2C_Lebanon.jpg/1280px-Sidon_Sea_Castle%2C_Mediterranean_Sea%2C_Sidon%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sidon_Sea_Castle,_Mediterranean_Sea,_Sidon,_Lebanon.jpg",
+     "placeName": "قلعة صيدا البحرية"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "اللباس في الجنوب",
+     "text": "تحضر العباءة والثوب التقليدي في قرى الجنوب ومناسباته، مع أزياء يومية عصرية في المدن الساحلية."
+    },
+    "food": {
+     "title": "مائدة الجنوب",
+     "text": "تشتهر صيدا وصور بالصيادية والمأكولات البحرية، وبالحلويات الصيداوية وحمضيات البساتين الساحلية."
+    }
+   }
+  },
+  {
+   "name": "النبطية",
+   "nameEn": "Nabatieh",
+   "capital": "النبطية",
+   "capitalEn": "Nabatieh",
+   "about": "تقع النبطية في تلال الجنوب الداخلي، وتضم قلعة الشقيف المشرفة على الليطاني وقرى حجرية وأسواقاً شعبية. المنطقة وجهة للطبيعة الريفية والتراث المعماري الجنوبي.",
+   "lat": 33.377,
+   "lng": 35.484,
+   "tagline": "تلال الجنوب وقلعة الشقيف ووادي الليطاني",
+   "taglineEn": "Southern hills, Beaufort Castle and the Litani valley",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Beaufort1982.jpg/1280px-Beaufort1982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "david55king",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Beaufort1982.jpg",
+     "placeName": "قلعة الشقيف"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Belfort-Pano-1.jpg/1280px-Belfort-Pano-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Thomas Bresson",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Belfort-Pano-1.jpg",
+     "placeName": "قلعة الشقيف"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/View_from_Beaufort_Castle%2C_Lebanon%2C_2006.jpg/1280px-View_from_Beaufort_Castle%2C_Lebanon%2C_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Julien Harneis from Conakry, Guinea",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_from_Beaufort_Castle,_Lebanon,_2006.jpg",
+     "placeName": "قلعة الشقيف"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/View_from_Beaufort_Castle%2C_Lebanon%2C_2006_%28cropped%29.jpg/1280px-View_from_Beaufort_Castle%2C_Lebanon%2C_2006_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Julien Harneis from Conakry, Guinea",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_from_Beaufort_Castle,_Lebanon,_2006_(cropped).jpg",
+     "placeName": "قلعة الشقيف"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "اللباس في النبطية",
+     "text": "يبقى الثوب المطرز والعباءة حاضرين في مناسبات قرى النبطية، إلى جانب اللباس اليومي المعتاد."
+    },
+    "food": {
+     "title": "مائدة النبطية",
+     "text": "تقدم المنطقة أطباقاً ريفية كالكبة والمناقيش وزيت الزيتون الجنوبي، مع حلويات محلية في أسواق النبطية."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "lb-raouche-rocks",
+   "type": "landmark",
+   "name": "صخرة الروشة",
+   "nameEn": "Raouche Rocks",
+   "region": "بيروت",
+   "regionEn": "Beirut",
+   "city": "بيروت",
+   "cityEn": "Beirut",
+   "category": "ساحلي",
+   "lat": 33.887,
+   "lng": 35.47,
+   "summary": "تكوينان صخريان شهيران قبالة كورنيش بيروت الغربي.",
+   "summaryEn": "Two famous rock formations off Beirut western corniche.",
+   "description": "تقف صخرتا الروشة في البحر قبالة الكورنيش الغربي لبيروت وتشكلان أحد أشهر معالم العاصمة البصرية. يتجمع الزوار على الكورنيش لمشاهدة الغروب فوق المتوسط والتقاط الصور، وتنطلق قوارب صغيرة أحياناً حول الصخرتين. تحيط بالمكان مقاهٍ ومطاعم تطل على البحر، فيجمع بين النزهة البحرية ومشهد المدينة.",
+   "history": "تشكلت الصخرتان بفعل التعرية البحرية عبر زمن طويل، وارتبط اسمهما بمنطقة الروشة الساحلية في بيروت.",
+   "importance": "رمز بصري لبيروت ومحطة أساسية في أي جولة على كورنيش العاصمة.",
+   "facts": [
+    "تقع قبالة الكورنيش الغربي لبيروت",
+    "تُعرف أيضاً بصخرتي الحمام",
+    "من أفضل نقاط مشاهدة الغروب في العاصمة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/A_sunset_on_the_Mediterranean_sea%2C_Pigeon_Rocks%2C_Beirut%2C_Lebanon.jpg/1280px-A_sunset_on_the_Mediterranean_sea%2C_Pigeon_Rocks%2C_Beirut%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:A_sunset_on_the_Mediterranean_sea,_Pigeon_Rocks,_Beirut,_Lebanon.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Pigeon_Rocks_of_Beirut%2C_Rock_of_Raouche%2C_Beirut%2C_Lebanon.jpg/1280px-Pigeon_Rocks_of_Beirut%2C_Rock_of_Raouche%2C_Beirut%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pigeon_Rocks_of_Beirut,_Rock_of_Raouche,_Beirut,_Lebanon.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Raouch%C3%A9_Rocks_08.jpg/1280px-Raouch%C3%A9_Rocks_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "باسم",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Raouch%C3%A9_Rocks_08.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "https://en.wikipedia.org/wiki/Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Raouch%C3%A9"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-national-museum-beirut",
+   "type": "landmark",
+   "name": "المتحف الوطني في بيروت",
+   "nameEn": "National Museum of Beirut",
+   "region": "بيروت",
+   "regionEn": "Beirut",
+   "city": "بيروت",
+   "cityEn": "Beirut",
+   "category": "متحف",
+   "lat": 33.878,
+   "lng": 35.515,
+   "summary": "المتحف الرئيسي لآثار لبنان من عصور ما قبل التاريخ إلى العهد العثماني.",
+   "summaryEn": "Lebanon main museum of archaeology from prehistory to the Ottoman era.",
+   "description": "يضم المتحف الوطني في بيروت مجموعات أثرية تغطي تاريخ لبنان منذ عصور ما قبل التاريخ مروراً بالعصور الفينيقية والرومانية والبيزنطية وصولاً إلى العهد العثماني. تعرض قاعاته توابيت حجرية منحوتة وتماثيل ومجوهرات وفخاراً من مواقع لبنانية متعددة. يقع المبنى الحجري في منطقة المتحف قرب ميدان سباق الخيل، ويشكل مدخلاً منظماً لفهم حضارات الساحل اللبناني.",
+   "history": "افتُتح المتحف عام 1942، وحُفظت مجموعاته خلال سنوات الحرب ثم أعيد تأهيله وافتتاحه تدريجياً في التسعينيات.",
+   "importance": "أهم مؤسسة متحفية في لبنان ومرجع لدراسة آثار البلاد.",
+   "facts": [
+    "افتُتح عام 1942",
+    "يضم توابيت فينيقية ورومانية منحوتة",
+    "تغطي مجموعاته آلاف السنين من تاريخ لبنان"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_03.jpg/1280px-Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Marsupium",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_03.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_06.jpg/1280px-Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Marsupium",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_06.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_04.jpg/1280px-Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Marsupium",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sarcophagus_with_floral_pattern_-_2nd_century_CE_-_National_Museum_of_Beirut_-_DGA_16482_-_04.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/National_Museum_of_Beirut"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-byblos",
+   "type": "landmark",
+   "name": "جبيل القديمة",
+   "nameEn": "Ancient Byblos",
+   "region": "جبل لبنان",
+   "regionEn": "Mount Lebanon",
+   "city": "جبيل",
+   "cityEn": "Byblos",
+   "category": "مدن تاريخية",
+   "lat": 34.121,
+   "lng": 35.651,
+   "summary": "مدينة فينيقية عريقة بميناء قديم وقلعة صليبية وأسواق حجرية.",
+   "summaryEn": "An ancient Phoenician city with an old harbour, Crusader castle and stone souks.",
+   "description": "تعد جبيل من أقدم المدن المأهولة باستمرار في العالم، وتجمع بين ميناء صيد قديم وأزقة حجرية وأسواق تقليدية. تطل القلعة الصليبية على الموقع الأثري الذي يضم معابد وبقايا من العصور الفينيقية والرومانية. يقصدها الزوار للتجول في السوق القديم وتناول المأكولات البحرية قرب الميناء ومشاهدة الغروب فوق المتوسط.",
+   "history": "ارتبطت جبيل بتجارة خشب الأرز وتصدير ورق البردي، ومن اسمها اليوناني اشتُقت كلمة «بيبلوس» المرتبطة بالكتاب.",
+   "importance": "موقع تراث عالمي وشاهد على بدايات التجارة البحرية الفينيقية والأبجدية.",
+   "facts": [
+    "مدرجة على قائمة التراث العالمي لليونسكو",
+    "من أقدم المدن المأهولة باستمرار",
+    "يضم موقعها قلعة صليبية وميناءً قديماً"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Byblos_Castle_2009.jpg/1280px-Byblos_Castle_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Peripitus",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Byblos_Castle_2009.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Byblos_Castle%2C_Byblos%2C_Lebanon.jpg/1280px-Byblos_Castle%2C_Byblos%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Byblos_Castle,_Byblos,_Lebanon.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Byblos_castle_%28Lebanon%292.jpg/1280px-Byblos_castle_%28Lebanon%292.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Leon petrosyan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Byblos_castle_(Lebanon)2.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/295/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-jeita-grotto",
+   "type": "landmark",
+   "name": "مغارة جعيتا",
+   "nameEn": "Jeita Grotto",
+   "region": "جبل لبنان",
+   "regionEn": "Mount Lebanon",
+   "city": "جعيتا",
+   "cityEn": "Jeita",
+   "category": "طبيعي",
+   "lat": 33.945,
+   "lng": 35.641,
+   "summary": "مغارة كلسية واسعة بصواعد ونوازل وتشكيلات صخرية مذهلة.",
+   "summaryEn": "A vast limestone cave system with stalactites and stalagmites.",
+   "description": "تتكون مغارة جعيتا من مستويين: مغارة عليا تُزار سيراً على ممرات آمنة، ومغارة سفلى يجري فيها نهر جوفي وتُزار بالقوارب عادة. تتشكل داخلها صواعد ونوازل كلسية بأحجام وألوان متنوعة نحتتها المياه عبر آلاف السنين. تحيط بالموقع تلال خضراء في وادي نهر الكلب شمال بيروت، فيجمع بين الطبيعة الجوفية والمنظر الجبلي.",
+   "history": "اكتُشفت المغارة السفلى في القرن التاسع عشر، ثم فُتحت المغارة العليا للزوار في القرن العشرين بعد تجهيز ممراتها.",
+   "importance": "من أبرز المعالم الطبيعية في لبنان ومرشح سابق ضمن عجائب الطبيعة العالمية.",
+   "facts": [
+    "تتألف من مغارتين عليا وسفلى",
+    "يجري في مستواها السفلي نهر جوفي",
+    "تقع في وادي نهر الكلب شمال بيروت"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Upper_Jeita_Grotto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "kcakduman",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Upper_Jeita_Grotto.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Jeita_Grotto_ITH041.jpg/1280px-Jeita_Grotto_ITH041.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Dennis Chanter",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jeita_Grotto_ITH041.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Jeita_20.JPG/1280px-Jeita_20.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Freedom's Falcon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jeita_20.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jeita_Grotto"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-beiteddine-palace",
+   "type": "landmark",
+   "name": "قصر بيت الدين",
+   "nameEn": "Beiteddine Palace",
+   "region": "جبل لبنان",
+   "regionEn": "Mount Lebanon",
+   "city": "بيت الدين",
+   "cityEn": "Beiteddine",
+   "category": "ثقافي",
+   "lat": 33.695,
+   "lng": 35.579,
+   "summary": "قصر أميري من القرن التاسع عشر بباحات وأروقة وزخارف شرقية.",
+   "summaryEn": "A 19th-century princely palace with courtyards, arcades and oriental ornament.",
+   "description": "يتربع قصر بيت الدين على تلة في الشوف ويعد نموذجاً بارزاً للعمارة اللبنانية في القرن التاسع عشر. تتوزع حول باحاته الواسعة أروقة مقنطرة وقاعات مزخرفة بالخشب الملون والرخام والفسيفساء. يضم القصر أيضاً متحفاً للفسيفساء البيزنطية وحدائق تطل على وديان الشوف، ويستضيف مهرجاناً صيفياً معروفاً.",
+   "history": "بُني القصر في عهد الأمير بشير الشهابي الثاني مطلع القرن التاسع عشر ليكون مقراً لحكمه وإقامته.",
+   "importance": "شاهد معماري على مرحلة الإمارة الشهابية ومركز ثقافي صيفي في الشوف.",
+   "facts": [
+    "بُني في عهد الأمير بشير الشهابي الثاني",
+    "يضم فسيفساء بيزنطية منقولة إليه",
+    "يستضيف مهرجان بيت الدين الصيفي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Courtyard_at_Beiteddine_Palace_-_2009.jpg/1280px-Courtyard_at_Beiteddine_Palace_-_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Peripitus",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Courtyard_at_Beiteddine_Palace_-_2009.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Beiteddine_Fountain_with_Tourists.jpg/1280px-Beiteddine_Fountain_with_Tourists.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Peripitus",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Beiteddine_Fountain_with_Tourists.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Beiteddine_-_canard.jpg/1280px-Beiteddine_-_canard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Eusebius",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Beiteddine_-_canard.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Beiteddine_Palace"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-harissa",
+   "type": "landmark",
+   "name": "سيدة لبنان في حريصا",
+   "nameEn": "Our Lady of Lebanon, Harissa",
+   "region": "جبل لبنان",
+   "regionEn": "Mount Lebanon",
+   "city": "حريصا",
+   "cityEn": "Harissa",
+   "category": "ديني",
+   "lat": 33.98,
+   "lng": 35.651,
+   "summary": "مزار جبلي يطل على خليج جونيه ويُصعد إليه بالتلفريك.",
+   "summaryEn": "A hilltop shrine overlooking the Bay of Jounieh, reached by cable car.",
+   "description": "يقع مزار سيدة لبنان على تلة حريصا فوق خليج جونيه، ويتوسطه تمثال برونزي كبير للعذراء يطل على الساحل. يصعد الزوار عادة بالتلفريك من جونيه مستمتعين بمشهد الخليج والجبال، ثم يتجولون في الساحات والكنائس المحيطة. المكان مقصد ديني وسياحي في آن، خاصة عند الغروب حين تضاء المدينة الساحلية أسفله.",
+   "history": "أُقيم التمثال مطلع القرن العشرين وأصبح المزار من أبرز المقاصد الدينية في لبنان، وأضيفت إليه بازيليك حديثة لاحقاً.",
+   "importance": "رمز ديني وسياحي يربط بين إطلالة جونيه البحرية وجبال كسروان.",
+   "facts": [
+    "يُصعد إليه بالتلفريك من جونيه",
+    "يطل على خليج جونيه والساحل",
+    "يضم تمثالاً برونزياً كبيراً للعذراء"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Our_Lady_of_Lebanon_church%2C_Harissa%2C_Jounieh%2C_Lebanon.jpg/1280px-Our_Lady_of_Lebanon_church%2C_Harissa%2C_Jounieh%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "MikhaelBitar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Lebanon_church,_Harissa,_Jounieh,_Lebanon.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Our_Lady_Of_Lebanon_Harissa.jpg/1280px-Our_Lady_Of_Lebanon_Harissa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Paul Saad",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Our_Lady_Of_Lebanon_Harissa.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Our_Lady_of_Lebanon_-_Harissa_%282%29.JPG/1280px-Our_Lady_of_Lebanon_-_Harissa_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Swmehanna",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Lebanon_-_Harissa_(2).JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Our_Lady_of_Lebanon"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-tripoli-citadel",
+   "type": "landmark",
+   "name": "قلعة طرابلس",
+   "nameEn": "Citadel of Tripoli",
+   "region": "الشمال",
+   "regionEn": "North Lebanon",
+   "city": "طرابلس",
+   "cityEn": "Tripoli",
+   "category": "أثري",
+   "lat": 34.433,
+   "lng": 35.844,
+   "summary": "قلعة صليبية ومملوكية تشرف على المدينة القديمة ونهر أبو علي.",
+   "summaryEn": "A Crusader and Mamluk citadel overlooking the old city and Abu Ali River.",
+   "description": "تشرف قلعة طرابلس، المعروفة بقلعة ريمون دي سان جيل، على المدينة القديمة وضفاف نهر أبو علي. تتألف من أسوار وأبراج وباحات داخلية تعاقبت عليها إضافات صليبية ومملوكية وعثمانية. من أعلى أسوارها يرى الزائر أسطح الأسواق القديمة والمآذن المملوكية، ثم ينزل للتجول في خانات طرابلس وحماماتها التاريخية.",
+   "history": "بدأ بناؤها في العهد الصليبي مطلع القرن الثاني عشر، ثم وسعها المماليك بعد استعادتهم المدينة في القرن الثالث عشر.",
+   "importance": "أكبر قلاع لبنان القائمة ومدخل لفهم تاريخ طرابلس المملوكية.",
+   "facts": [
+    "تُعرف بقلعة ريمون دي سان جيل",
+    "تطل على نهر أبو علي والمدينة القديمة",
+    "تعاقبت عليها عمارة صليبية ومملوكية وعثمانية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Citadel_of_Raymond_de_Saint-Gilles%2C_skyline_of_Tripoli%2C_Lebanon.jpg/1280px-The_Citadel_of_Raymond_de_Saint-Gilles%2C_skyline_of_Tripoli%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Citadel_of_Raymond_de_Saint-Gilles,_skyline_of_Tripoli,_Lebanon.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/The_Citadel_of_Tripoli_%28Citadel_of_Raymond_de_Saint-Gilles%29%2C_Tripoli%2C_Lebanon.jpg/1280px-The_Citadel_of_Tripoli_%28Citadel_of_Raymond_de_Saint-Gilles%29%2C_Tripoli%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Citadel_of_Tripoli_(Citadel_of_Raymond_de_Saint-Gilles),_Tripoli,_Lebanon.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Tripoli_Citadel_%28Qala%27at_Sanji%29%2C_Tripoli%2C_Lebanon.jpg/1280px-Tripoli_Citadel_%28Qala%27at_Sanji%29%2C_Tripoli%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tripoli_Citadel_(Qala%27at_Sanji),_Tripoli,_Lebanon.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Citadel_of_Raymond_de_Saint-Gilles"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-cedars-of-god",
+   "type": "landmark",
+   "name": "أرز الرب في بشري",
+   "nameEn": "Cedars of God, Bsharri",
+   "region": "الشمال",
+   "regionEn": "North Lebanon",
+   "city": "بشري",
+   "cityEn": "Bsharri",
+   "category": "طبيعي",
+   "lat": 34.244,
+   "lng": 36.048,
+   "summary": "غابة أرز معمرة على سفوح جبل المكمل قرب بشري.",
+   "summaryEn": "An ancient cedar grove on the slopes of Mount Makmel near Bsharri.",
+   "description": "تضم غابة أرز الرب قرب بشري أشجار أرز لبنان معمرة يقدر عمر بعضها بمئات السنين، وتنمو على ارتفاع شاهق في جبل المكمل. تتخلل الغابة ممرات للمشي وكنيسة صغيرة، وتحيط بها قمم مكللة بالثلوج شتاءً ووديان عميقة. المكان رمز وطني يظهر على علم لبنان، ويقترن بزيارة متحف جبران خليل جبران في بشري المجاورة.",
+   "history": "كان خشب الأرز سلعة ثمينة في العالم القديم استخدمه الفينيقيون والمصريون في البناء والسفن، وتقلصت الغابات عبر القرون حتى حُميت البقايا المعمرة.",
+   "importance": "موقع تراث عالمي ورمز وطني لبناني وذاكرة بيئية لجبال لبنان.",
+   "facts": [
+    "مدرجة ضمن تراث وادي قاديشا العالمي",
+    "يظهر الأرز على علم لبنان",
+    "تقع قرب بلدة بشري مسقط رأس جبران خليل جبران"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Forest_of_The_cedars_of_God.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "BlingBling10",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Forest_of_The_cedars_of_God.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Christian_chapel_on_the_slopes_of_Mount_Lebanon%2C_Cedars_of_God%2C_Lebanon.jpg/1280px-Christian_chapel_on_the_slopes_of_Mount_Lebanon%2C_Cedars_of_God%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Christian_chapel_on_the_slopes_of_Mount_Lebanon,_Cedars_of_God,_Lebanon.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Lamartine_Cedar_by_Rudy_Rahme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Fadidib",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lamartine_Cedar_by_Rudy_Rahme.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/850/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-qadisha-valley",
+   "type": "landmark",
+   "name": "وادي قاديشا",
+   "nameEn": "Qadisha Valley",
+   "region": "الشمال",
+   "regionEn": "North Lebanon",
+   "city": "بشري",
+   "cityEn": "Bsharri",
+   "category": "طبيعي",
+   "lat": 34.25,
+   "lng": 35.95,
+   "summary": "وادٍ جبلي عميق يضم أديرة وكنائس منحوتة في الصخر.",
+   "summaryEn": "A deep mountain valley with rock-cut monasteries and churches.",
+   "description": "يمتد وادي قاديشا بين منحدرات صخرية شديدة في شمال لبنان، ويجري في قاعه نهر قاديشا بين أشجار وبساتين. تنتشر على سفوحه أديرة وكنائس قديمة بعضها منحوت في الصخر، لجأ إليها النساك والرهبان عبر قرون. تجمع زيارته بين المشي الجبلي واكتشاف العمارة الدينية والمناظر الطبيعية المتغيرة مع الفصول.",
+   "history": "ارتبط الوادي بالحياة النسكية والرهبانية المارونية منذ قرون مبكرة، وحفظت أدياره مخطوطات ولوحات جدارية مهمة.",
+   "importance": "موقع تراث عالمي يجمع الطبيعة الجبلية والتراث الديني الحي.",
+   "facts": [
+    "مدرج على قائمة التراث العالمي لليونسكو",
+    "يضم أديرة منحوتة في الصخر",
+    "يجري في قاعه نهر قاديشا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/A_mystical_canyon_of_Qadisha_%28Holy%29_Valley_in_northern_Lebanon.jpg/1280px-A_mystical_canyon_of_Qadisha_%28Holy%29_Valley_in_northern_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:A_mystical_canyon_of_Qadisha_(Holy)_Valley_in_northern_Lebanon.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Road_to_the_Monastery_of_Qozhaya%2C_Kadisha-Qadisha_Holy_Valley%2C_Lebanon.jpg/1280px-Road_to_the_Monastery_of_Qozhaya%2C_Kadisha-Qadisha_Holy_Valley%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Road_to_the_Monastery_of_Qozhaya,_Kadisha-Qadisha_Holy_Valley,_Lebanon.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Qadisha_Valley%2C_Aerial_View_From_Qannoubine_Monastery.jpg/1280px-Qadisha_Valley%2C_Aerial_View_From_Qannoubine_Monastery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Evan Williams",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Qadisha_Valley,_Aerial_View_From_Qannoubine_Monastery.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/850/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-baalbek",
+   "type": "landmark",
+   "name": "معابد بعلبك",
+   "nameEn": "Baalbek Temples",
+   "region": "البقاع",
+   "regionEn": "Bekaa",
+   "city": "بعلبك",
+   "cityEn": "Baalbek",
+   "category": "أثري",
+   "lat": 34.007,
+   "lng": 36.204,
+   "summary": "مجمع معابد رومانية ضخمة في سهل البقاع بأعمدة شاهقة.",
+   "summaryEn": "A monumental Roman temple complex in the Bekaa Valley.",
+   "description": "تضم بعلبك في سهل البقاع واحداً من أضخم المجمعات الدينية الرومانية الباقية، بأعمدة شاهقة وساحات واسعة وحجارة عملاقة. يبرز فيها معبدا باخوس وجوبيتر وبقايا معبد فينوس، وتظهر الزخارف المنحوتة دقة العمارة الرومانية في الشرق. تحيط بالموقع بساتين البقاع وجبال لبنان الشرقية والغربية، وتقام في محيطه فعاليات ثقافية صيفية.",
+   "history": "عُرفت المدينة في العهد الروماني باسم هليوبوليس وازدهرت معابدها في القرنين الأول والثاني الميلاديين، ثم تعاقبت عليها عهود بيزنطية وإسلامية.",
+   "importance": "موقع تراث عالمي وشاهد استثنائي على العمارة الرومانية الضخمة.",
+   "facts": [
+    "مدرجة على قائمة التراث العالمي لليونسكو",
+    "عُرفت رومانياً باسم هليوبوليس",
+    "يضم معبد باخوس بحالة حفظ لافتة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Pano_Baalbek_1.jpg/1280px-Pano_Baalbek_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Eusebius",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pano_Baalbek_1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Baalbek_-_temple_of_Jupiter.jpg/1280px-Baalbek_-_temple_of_Jupiter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Eusebius",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Baalbek_-_temple_of_Jupiter.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Lebanon%2C_Baalbek%2C_Temple_of_Jupiter_in_Baalbek.jpg/1280px-Lebanon%2C_Baalbek%2C_Temple_of_Jupiter_in_Baalbek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lebanon,_Baalbek,_Temple_of_Jupiter_in_Baalbek.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/294/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-anjar",
+   "type": "landmark",
+   "name": "مدينة عنجر الأثرية",
+   "nameEn": "Ancient Anjar",
+   "region": "البقاع",
+   "regionEn": "Bekaa",
+   "city": "عنجر",
+   "cityEn": "Anjar",
+   "category": "أثري",
+   "lat": 33.725,
+   "lng": 35.929,
+   "summary": "مدينة أموية مخططة بشوارع متقاطعة وأروقة وقصور.",
+   "summaryEn": "A planned Umayyad city with intersecting streets, arcades and palaces.",
+   "description": "تحفظ عنجر في البقاع مخطط مدينة أموية متكاملة بشارعين رئيسيين متقاطعين تحفهما أروقة تجارية. تنتشر في الموقع بقايا قصور وجامع وحمامات وبيوت، فتقرأ فيه ملامح التخطيط العمراني في صدر الإسلام. تحيط بالمدينة الأثرية سهول زراعية وينابيع، ما يجعل الزيارة هادئة ومفتوحة على منظر البقاع.",
+   "history": "أُسست عنجر في العهد الأموي مطلع القرن الثامن الميلادي محطة تجارية وإدارية، ثم هُجرت وبقي مخططها واضحاً.",
+   "importance": "موقع تراث عالمي ونموذج نادر لمدينة أموية مخططة.",
+   "facts": [
+    "مدرجة على قائمة التراث العالمي لليونسكو",
+    "تعود إلى العهد الأموي",
+    "يقوم مخططها على شارعين رئيسيين متقاطعين"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Anjar%2C_Lebanon%2C_Ancient_ruins_of_the_city_of_Anjar.jpg/1280px-Anjar%2C_Lebanon%2C_Ancient_ruins_of_the_city_of_Anjar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Anjar,_Lebanon,_Ancient_ruins_of_the_city_of_Anjar.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Umayyad_city_of_Anjar%2C_March_2017_05.jpg/1280px-Umayyad_city_of_Anjar%2C_March_2017_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Bdx",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Umayyad_city_of_Anjar,_March_2017_05.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Umayyad_city_of_Anjar%2C_March_2017_07.jpg/1280px-Umayyad_city_of_Anjar%2C_March_2017_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Bdx",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Umayyad_city_of_Anjar,_March_2017_07.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/293/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-tyre",
+   "type": "landmark",
+   "name": "صور الأثرية",
+   "nameEn": "Ancient Tyre",
+   "region": "الجنوب",
+   "regionEn": "South Lebanon",
+   "city": "صور",
+   "cityEn": "Tyre",
+   "category": "أثري",
+   "lat": 33.27,
+   "lng": 35.193,
+   "summary": "مدينة فينيقية ورومانية بشوارع معمدة وميدان سباق خيل.",
+   "summaryEn": "A Phoenician and Roman city with colonnaded streets and a hippodrome.",
+   "description": "تجمع صور بين مدينة ساحلية حية وموقع أثري واسع يضم شوارع رومانية معمدة وحمامات وميداناً كبيراً لسباق الخيل. كانت المدينة الفينيقية قاعدة بحرية وتجارية أسست مستعمرات في المتوسط، وما تزال شواطئها الرملية من أجمل شواطئ لبنان. يتجول الزائر بين الآثار ثم ينتقل إلى ميناء الصيادين والأسواق القديمة القريبة.",
+   "history": "اشتهرت صور الفينيقية بصناعة الصباغ الأرجواني وتجارة البحر، ثم أصبحت مدينة رومانية مهمة بمنشآت عامة ضخمة.",
+   "importance": "موقع تراث عالمي يلخص دور الفينيقيين البحري والحضاري.",
+   "facts": [
+    "مدرجة على قائمة التراث العالمي لليونسكو",
+    "اشتهرت بالصباغ الأرجواني الفينيقي",
+    "يضم موقعها ميدان سباق خيل رومانياً واسعاً"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Tyre-Ruins_RomanDeckert02112018.jpg/1280px-Tyre-Ruins_RomanDeckert02112018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "RomanDeckert",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tyre-Ruins_RomanDeckert02112018.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Tyre_Ruins-Roman_Tomb.jpg/1280px-Tyre_Ruins-Roman_Tomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Oussama Tahmaz",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tyre_Ruins-Roman_Tomb.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Tyre_Ruins-Roman_Tomb-1.jpg/1280px-Tyre_Ruins-Roman_Tomb-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Oussama Tahmaz",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tyre_Ruins-Roman_Tomb-1.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/299/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-sidon-sea-castle",
+   "type": "landmark",
+   "name": "قلعة صيدا البحرية",
+   "nameEn": "Sidon Sea Castle",
+   "region": "الجنوب",
+   "regionEn": "South Lebanon",
+   "city": "صيدا",
+   "cityEn": "Sidon",
+   "category": "أثري",
+   "lat": 33.563,
+   "lng": 35.368,
+   "summary": "قلعة صليبية على جزيرة صغيرة تصلها بالمدينة قنطرة حجرية.",
+   "summaryEn": "A Crusader castle on a small island linked to the city by a stone causeway.",
+   "description": "تقوم قلعة صيدا البحرية على جزيرة صغيرة قبالة ميناء المدينة القديم، وتصلها بالبر قنطرة حجرية ضيقة. تتألف من برجين وأسوار تطل على قوارب الصيادين وأسواق صيدا القديمة وخان الإفرنج القريب. الزيارة قصيرة لكنها تجمع بين مشهد البحر وعمارة القلاع الصليبية وحياة الميناء اليومية.",
+   "history": "بُنيت القلعة في القرن الثالث عشر في العهد الصليبي على موقع أقدم، ثم رممها المماليك والعثمانيون في عهود لاحقة.",
+   "importance": "معلم ساحلي بارز ومدخل لاكتشاف صيدا الفينيقية والتاريخية.",
+   "facts": [
+    "بُنيت في العهد الصليبي في القرن الثالث عشر",
+    "تقع على جزيرة صغيرة قبالة الميناء",
+    "قريبة من خان الإفرنج والأسواق القديمة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sidon_Sea_Castle%2C_Mediterranean_Sea%2C_Sidon%2C_Lebanon.jpg/1280px-Sidon_Sea_Castle%2C_Mediterranean_Sea%2C_Sidon%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sidon_Sea_Castle,_Mediterranean_Sea,_Sidon,_Lebanon.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Sidon_Sea_Castle%2C_Sidon%2C_Lebanon.jpg/1280px-Sidon_Sea_Castle%2C_Sidon%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sidon_Sea_Castle,_Sidon,_Lebanon.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Sidon%27s_Sea_Castle%2C_Sidon%2C_Lebanon.jpg/1280px-Sidon%27s_Sea_Castle%2C_Sidon%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sidon%27s_Sea_Castle,_Sidon,_Lebanon.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sidon_Sea_Castle"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-beaufort-castle",
+   "type": "landmark",
+   "name": "قلعة الشقيف",
+   "nameEn": "Beaufort Castle",
+   "region": "النبطية",
+   "regionEn": "Nabatieh",
+   "city": "أرنون",
+   "cityEn": "Arnoun",
+   "category": "أثري",
+   "lat": 33.324,
+   "lng": 35.534,
+   "summary": "قلعة جبلية تشرف على وادي الليطاني وتلال الجنوب.",
+   "summaryEn": "A mountain castle overlooking the Litani valley and southern hills.",
+   "description": "تتربع قلعة الشقيف، المعروفة بقلعة بوفور، على مرتفع صخري قرب أرنون مشرفة على مجرى الليطاني وتلال الجنوب اللبناني. تتألف من أسوار وأبراج وبقايا قاعات من عهود صليبية وأيوبية ومملوكية. من أسوارها تتسع الإطلالة على القرى والوديان، وترتبط زيارتها عادة بجولة في منطقة النبطية وجسر الخردلي القريب.",
+   "history": "بدأت القلعة حصناً في العهد الصليبي في القرن الثاني عشر، ثم تناوبت عليها قوى أيوبية ومملوكية وعثمانية أضافت إلى تحصيناتها.",
+   "importance": "شاهد على عمارة القلاع في بلاد الشام وإطلالة طبيعية واسعة على الجنوب.",
+   "facts": [
+    "تُعرف أيضاً بقلعة بوفور",
+    "تطل على وادي الليطاني",
+    "تعود بداياتها إلى العهد الصليبي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Beaufort1982.jpg/1280px-Beaufort1982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "david55king",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Beaufort1982.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Belfort-Pano-1.jpg/1280px-Belfort-Pano-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Thomas Bresson",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Belfort-Pano-1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/View_from_Beaufort_Castle%2C_Lebanon%2C_2006.jpg/1280px-View_from_Beaufort_Castle%2C_Lebanon%2C_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Julien Harneis from Conakry, Guinea",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_from_Beaufort_Castle,_Lebanon,_2006.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/View_from_Beaufort_Castle%2C_Lebanon%2C_2006_%28cropped%29.jpg/1280px-View_from_Beaufort_Castle%2C_Lebanon%2C_2006_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Julien Harneis from Conakry, Guinea",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_from_Beaufort_Castle,_Lebanon,_2006_(cropped).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Beaufort_Castle,_Lebanon"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "lb-phoenicia-hotel-beirut",
+   "type": "hotel",
+   "name": "فندق فينيسيا بيروت",
+   "nameEn": "Phoenicia Hotel Beirut",
+   "region": "بيروت",
+   "regionEn": "Beirut",
+   "city": "بيروت",
+   "cityEn": "Beirut",
+   "category": "فندق",
+   "lat": 33.901,
+   "lng": 35.495,
+   "summary": "فندق فاخر على واجهة بيروت البحرية قرب الميناء والزيتونة باي.",
+   "summaryEn": "A luxury hotel on Beirut waterfront near the marina.",
+   "description": "يقع فندق فينيسيا على الواجهة البحرية لبيروت قرب خليج الزيتونة ووسط المدينة، ويعد من أشهر فنادق العاصمة الفاخرة. يوفر غرفاً تطل على البحر أو المدينة ومرافق للاجتماعات والمناسبات، ويشكل قاعدة مناسبة لزيارة الكورنيش والأسواق والمتاحف القريبة.",
+   "history": "فندق معروف في وجهته يقصده زوار المدينة ورجال الأعمال والسياح.",
+   "importance": "خيار إقامة موثق ضمن فنادق الوجهة المعروفة.",
+   "facts": [
+    "يقع في بيروت",
+    "فندق فاخر على واجهة بيروت البحرية قرب الميناء والزيتونة باي.",
+    "يقع ضمن منطقة بيروت في لبنان"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Phoenicia_Hotel_Beirut"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": "https://en.wikipedia.org/wiki/Phoenicia_Hotel_Beirut",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-four-seasons-beirut",
+   "type": "hotel",
+   "name": "فندق فور سيزونز بيروت",
+   "nameEn": "Four Seasons Hotel Beirut",
+   "region": "بيروت",
+   "regionEn": "Beirut",
+   "city": "بيروت",
+   "cityEn": "Beirut",
+   "category": "فندق",
+   "lat": 33.902,
+   "lng": 35.497,
+   "summary": "فندق فاخر في وسط بيروت بإطلالات على البحر والميناء.",
+   "summaryEn": "A luxury hotel in central Beirut overlooking the sea and marina.",
+   "description": "يقع فور سيزونز بيروت في منطقة وسط المدينة قرب المرفأ والزيتونة باي، ويقدم إقامة فاخرة بإطلالات بحرية ومدينية. قربه من الكورنيش وشارع الحمراء والأسواق يجعله مناسباً لزوار العاصمة من السياح ورجال الأعمال.",
+   "history": "فندق معروف في وجهته يقصده زوار المدينة ورجال الأعمال والسياح.",
+   "importance": "خيار إقامة موثق ضمن فنادق الوجهة المعروفة.",
+   "facts": [
+    "يقع في بيروت",
+    "فندق فاخر في وسط بيروت بإطلالات على البحر والميناء.",
+    "يقع ضمن منطقة بيروت في لبنان"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Four_Seasons_Hotel_Beirut"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": "https://en.wikipedia.org/wiki/Four_Seasons_Hotel_Beirut",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-le-gray-beirut",
+   "type": "hotel",
+   "name": "فندق لو غراي بيروت",
+   "nameEn": "Le Gray Beirut",
+   "region": "بيروت",
+   "regionEn": "Beirut",
+   "city": "بيروت",
+   "cityEn": "Beirut",
+   "category": "فندق",
+   "lat": 33.897,
+   "lng": 35.503,
+   "summary": "فندق بوتيك أنيق في وسط بيروت قرب ساحة الشهداء.",
+   "summaryEn": "An elegant boutique hotel in downtown Beirut.",
+   "description": "يقع لو غراي في وسط بيروت التجاري قرب ساحة الشهداء وجامع محمد الأمين، ويتميز بطابع بوتيك معاصر وخدمة شخصية. تحيط به مطاعم ومقاهٍ وأسواق وسط المدينة، فيناسب من يريد الإقامة في قلب العاصمة التاريخي والتجاري.",
+   "history": "فندق معروف في وجهته يقصده زوار المدينة ورجال الأعمال والسياح.",
+   "importance": "خيار إقامة موثق ضمن فنادق الوجهة المعروفة.",
+   "facts": [
+    "يقع في بيروت",
+    "فندق بوتيك أنيق في وسط بيروت قرب ساحة الشهداء.",
+    "يقع ضمن منطقة بيروت في لبنان"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Beirut",
+     "url": "https://en.wikipedia.org/wiki/Beirut"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-movenpick-beirut",
+   "type": "hotel",
+   "name": "فندق موفنبيك بيروت",
+   "nameEn": "Movenpick Hotel Beirut",
+   "region": "بيروت",
+   "regionEn": "Beirut",
+   "city": "بيروت",
+   "cityEn": "Beirut",
+   "category": "فندق",
+   "lat": 33.889,
+   "lng": 35.472,
+   "summary": "منتجع مديني على شاطئ الروشة بإطلالات على صخرة الروشة.",
+   "summaryEn": "A city resort on the Raouche seafront.",
+   "description": "يقع موفنبيك بيروت على الواجهة البحرية في منطقة الروشة، ويجمع بين إقامة مدينية ومرافق منتجع شاطئي. إطلالاته على البحر وصخرة الروشة وقربه من الكورنيش يجعلانه خياراً معروفاً للعائلات وزوار العاصمة.",
+   "history": "فندق معروف في وجهته يقصده زوار المدينة ورجال الأعمال والسياح.",
+   "importance": "خيار إقامة موثق ضمن فنادق الوجهة المعروفة.",
+   "facts": [
+    "يقع في بيروت",
+    "منتجع مديني على شاطئ الروشة بإطلالات على صخرة الروشة.",
+    "يقع ضمن منطقة بيروت في لبنان"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Beirut",
+     "url": "https://en.wikipedia.org/wiki/Beirut"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-le-bristol-beirut",
+   "type": "hotel",
+   "name": "فندق لو بريستول بيروت",
+   "nameEn": "Le Bristol Beirut",
+   "region": "بيروت",
+   "regionEn": "Beirut",
+   "city": "بيروت",
+   "cityEn": "Beirut",
+   "category": "فندق",
+   "lat": 33.888,
+   "lng": 35.495,
+   "summary": "فندق تاريخي فاخر في حي فردان ببيروت.",
+   "summaryEn": "A historic luxury hotel in Beirut Verdun district.",
+   "description": "يعد لو بريستول من فنادق بيروت التاريخية الفاخرة، ويقع في حي فردان قرب شارع الحمراء ومراكز التسوق. يعرف بأجوائه الكلاسيكية وقاعاته للمناسبات، ويستقبل منذ عقود زوار العاصمة من الشخصيات ورجال الأعمال والسياح.",
+   "history": "فندق معروف في وجهته يقصده زوار المدينة ورجال الأعمال والسياح.",
+   "importance": "خيار إقامة موثق ضمن فنادق الوجهة المعروفة.",
+   "facts": [
+    "يقع في بيروت",
+    "فندق تاريخي فاخر في حي فردان ببيروت.",
+    "يقع ضمن منطقة بيروت في لبنان"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Le_Bristol_Golden_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Epaket77",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Le_Bristol_Golden_Room.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Oriental_lounge_at_Le_Bristol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Epaket77",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Oriental_lounge_at_Le_Bristol.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Le_Bristol_Beirut"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": "https://en.wikipedia.org/wiki/Le_Bristol_Beirut",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "lb-palmyra-hotel-baalbek",
+   "type": "hotel",
+   "name": "فندق بالميرا بعلبك",
+   "nameEn": "Palmyra Hotel Baalbek",
+   "region": "البقاع",
+   "regionEn": "Bekaa",
+   "city": "بعلبك",
+   "cityEn": "Baalbek",
+   "category": "فندق",
+   "lat": 34.006,
+   "lng": 36.202,
+   "summary": "فندق تاريخي يقابل معابد بعلبك الرومانية مباشرة.",
+   "summaryEn": "A historic hotel directly facing the Baalbek temples.",
+   "description": "يقع فندق بالميرا قبالة معابد بعلبك مباشرة، ويعد من أقدم فنادق لبنان وأكثرها ارتباطاً بتاريخ السياحة الثقافية في البقاع. أجواؤه التراثية وإطلالته على الأعمدة الرومانية تجعلانه محطة محببة لزوار الموقع الأثري ومهرجانات بعلبك.",
+   "history": "فندق معروف في وجهته يقصده زوار المدينة ورجال الأعمال والسياح.",
+   "importance": "خيار إقامة موثق ضمن فنادق الوجهة المعروفة.",
+   "facts": [
+    "يقع في بعلبك",
+    "فندق تاريخي يقابل معابد بعلبك الرومانية مباشرة.",
+    "يقع ضمن منطقة البقاع في لبنان"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Hotel_Palmyra%2C_Baalbek_-_Lebanon%2C_March_2001.jpg/1280px-Hotel_Palmyra%2C_Baalbek_-_Lebanon%2C_March_2001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "DIMSFIKAS",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Palmyra,_Baalbek_-_Lebanon,_March_2001.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Hotel_Palmyra_%28Baalbek%29_-_dining_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Clemens Schmillen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Palmyra_(Baalbek)_-_dining_room.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Baalbek",
+     "url": "https://en.wikipedia.org/wiki/Baalbek"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ]
+}
