@@ -304,9 +304,16 @@ if os.path.isdir(os.path.join(ROOT, ".git")):
 # ------------------------------------------------------------------ android
 if exists("android/AndroidManifest.xml"):
     man = read("android/AndroidManifest.xml")
+    cfg = read("js/config.js") if exists("js/config.js") else ""
+    ver_m = re.search(r'version:\s*"([0-9]+\.[0-9]+\.[0-9]+)"', cfg)
+    code_m = re.search(r'android:versionCode="([0-9]+)"', man)
+    if not ver_m:
+        err("js/config.js: لا رقم إصدار بصيغة MAJOR.MINOR.PATCH")
+    elif f'android:versionName="{ver_m.group(1)}"' not in man:
+        err(f"AndroidManifest.xml: versionName لا يطابق config.js ({ver_m.group(1)})")
+    if not code_m or int(code_m.group(1)) < 100:
+        err("AndroidManifest.xml: versionCode مفقود أو أقل من 100")
     for needle, label in (('package="com.osama.rahhalworld"', "الحزمة com.osama.rahhalworld"),
-                          ('android:versionCode="100"', "versionCode 100"),
-                          ('android:versionName="1.0.0"', "versionName 1.0.0"),
                           ('android:minSdkVersion="24"', "minSdk 24"),
                           ('android:targetSdkVersion="36"', "targetSdk 36"),
                           ("android.permission.INTERNET", "إذن الإنترنت"),

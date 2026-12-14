@@ -6,7 +6,7 @@
 window.RAHHAL_CONFIG = {
   appName: "رحّال العالم",
   appNameEn: "Rahhal World",
-  version: "1.0.0",
+  version: "1.0.1",
   supabase: {
     url: "",
     anonKey: ""

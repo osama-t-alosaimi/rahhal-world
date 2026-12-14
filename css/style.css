@@ -93,6 +93,7 @@ html[dir="ltr"] .switch input:checked + i::after{transform:translateX(20px)}
 .country-row.selected{border-color:var(--teal);background:color-mix(in srgb,var(--teal) 8%,var(--surface))}
 .country-row:disabled{opacity:.5;cursor:default}
 .country-row .grow{flex:1;min-width:0}
+.country-row>svg{width:24px;height:24px;flex:0 0 auto;color:var(--teal)}
 .country-row small{display:block;color:var(--muted)}
 .flag{width:46px;height:32px;object-fit:cover;border-radius:7px;border:1px solid var(--border);flex:0 0 auto;background:var(--surface2)}
 .flag-fallback{display:inline-flex;align-items:center;justify-content:center;font-weight:800;color:var(--teal-dark);font-size:.8rem}
@@ -112,6 +113,7 @@ html[dir="ltr"] .switch input:checked + i::after{transform:translateX(20px)}
 .hero-caption{
   position:absolute;inset-inline:0;bottom:0;padding:34px 18px 14px;color:#fff;font-weight:800;font-size:1.22rem;
   background:linear-gradient(transparent,rgba(10,35,40,.68));text-shadow:0 1px 8px rgba(0,0,0,.4);
+  unicode-bidi:plaintext;
 }
 .hero-caption small{display:block;font-weight:600;font-size:.86rem;opacity:.92}
 .section{margin-top:24px}
