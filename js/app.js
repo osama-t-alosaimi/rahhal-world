@@ -57,7 +57,9 @@ var T = {
     retry: "إعادة المحاولة", km: "كم", m: "م", googleRating: "تقييم Google",
     countryGallery: "من صور الدولة", regionGallery: "من صور المنطقة",
     viewCountry: "صفحة الدولة", placesInRegion: "أماكن المنطقة",
-    choosePlan: "اختر خطة", orNew: "أو أنشئ خطة جديدة"
+    choosePlan: "اختر خطة", orNew: "أو أنشئ خطة جديدة",
+    prevPhoto: "الصورة السابقة", nextPhoto: "الصورة التالية", close: "إغلاق",
+    searchInOther: "ابحث في", tapPhoto: "اضغط الصورة لتكبيرها"
   },
   en: {
     app: "Rahhal World", loading: "Loading…", countries: "Choose your country", comingSoon: "Coming soon",
@@ -99,7 +101,9 @@ var T = {
     retry: "Retry", km: "km", m: "m", googleRating: "Google rating",
     countryGallery: "Country gallery", regionGallery: "Region gallery",
     viewCountry: "Country page", placesInRegion: "Places in this region",
-    choosePlan: "Choose a plan", orNew: "or create a new plan"
+    choosePlan: "Choose a plan", orNew: "or create a new plan",
+    prevPhoto: "Previous photo", nextPhoto: "Next photo", close: "Close",
+    searchInOther: "Search in", tapPhoto: "Tap photo to enlarge"
   }
 };
 
@@ -112,6 +116,28 @@ var state = {
 };
 function t(k) { return (T[state.lang] && T[state.lang][k]) || T.ar[k] || k; }
 function nameOf(o) { return state.lang === "en" && o && o.nameEn ? o.nameEn : (o && o.name) || ""; }
+var CAT_EN = { "أثري": "Archaeological", "ثقافي": "Cultural", "ديني": "Religious",
+  "ساحلي": "Coastal", "سواحل وشواطئ": "Coasts & beaches", "طبيعة": "Nature",
+  "طبيعي": "Natural", "فندق": "Hotel", "مدن تاريخية": "Historic cities",
+  "معالم أثرية": "Archaeological sites", "منتزهات وحدائق": "Parks & gardens" };
+function catOf(c) { return state.lang === "en" && CAT_EN[c] ? CAT_EN[c] : (c || ""); }
+var TAGLINE_EN = { sa: "From the Two Holy Mosques to AlUla and the Edge of the World",
+  ye: "Old Sanaa, green Ibb and Socotra" };
+function taglineOf(c) {
+  if (state.lang === "en") return c.taglineEn || TAGLINE_EN[c.code] || c.tagline || "";
+  return c.tagline || "";
+}
+function regionNameOf(pack, regionName) {
+  if (state.lang !== "en" || !pack) return regionName || "";
+  var r = (pack.regions || []).filter(function (x) { return x.name === regionName; })[0];
+  return (r && r.nameEn) || regionName || "";
+}
+function whereOf(p, pack) {
+  var parts = [];
+  if (p.city) parts.push(regionNameOf(pack, p.city)); /* المدينة باسم منطقتها تُترجم معها */
+  if (p.region && p.region !== p.city) parts.push(regionNameOf(pack, p.region));
+  return parts.join(" · ");
+}
 function toast(msg) {
   var el = $("#toast"); el.textContent = msg; el.hidden = false;
   clearTimeout(toast._t); toast._t = setTimeout(function () { el.hidden = true; }, 2600);
@@ -211,23 +237,96 @@ function creditHTML(img) {
 function galleryHTML(images, label) {
   if (!images.length) return "";
   var figs = images.map(function (im, i) {
-    return '<figure><img src="' + esc(im.url) + '" alt="' + esc(im.caption || label || "") + '" loading="' + (i ? "lazy" : "eager") + '" onerror="this.closest(\'figure\').style.display=\'none\'">' +
+    return '<figure><img src="' + esc(im.url) + '" alt="' + esc(im.caption || label || "") + '" loading="' + (i ? "lazy" : "eager") + '" onerror="this.remove()">' +
       (creditHTML(im) ? "<figcaption>" + creditHTML(im) + "</figcaption>" : "") + "</figure>";
   }).join("");
   var dots = images.length > 1 && images.length <= 10 ? '<div class="dots">' + images.map(function (_, i) { return '<i class="' + (i ? "" : "on") + '"></i>'; }).join("") + "</div>" : "";
-  return '<div class="gallery" data-gallery>' + figs + "</div>" + dots +
-    (images.length > 1 ? '<p class="credit" style="text-align:center">' + images.length + " " + t("photos") + "</p>" : "");
+  var nav = images.length > 1 ?
+    '<button type="button" class="gal-btn gal-prev" data-gal-prev aria-label="' + esc(t("prevPhoto")) + '">‹</button>' +
+    '<button type="button" class="gal-btn gal-next" data-gal-next aria-label="' + esc(t("nextPhoto")) + '">›</button>' +
+    '<span class="gal-count" data-gal-count>1 / ' + images.length + "</span>" : "";
+  return '<div class="gallery-wrap"><div class="gallery" data-gallery>' + figs + "</div>" + nav + "</div>" + dots +
+    (images.length > 1 ? '<p class="credit" style="text-align:center">' + images.length + " " + t("photos") + " · " + t("tapPhoto") + "</p>" : "");
+}
+function galleryIndex(g) {
+  var figs = g.querySelectorAll("figure");
+  var best = 0, bestDist = 1e18, gr = g.getBoundingClientRect();
+  figs.forEach(function (f, i) {
+    var d = Math.abs(f.getBoundingClientRect().left - gr.left);
+    if (d < bestDist) { bestDist = d; best = i; }
+  });
+  return best;
+}
+function galleryGoTo(g, i) {
+  var figs = g.querySelectorAll("figure");
+  i = Math.max(0, Math.min(figs.length - 1, i));
+  var f = figs[i]; if (!f) return;
+  g.scrollBy({ left: f.getBoundingClientRect().left - g.getBoundingClientRect().left, behavior: "smooth" });
 }
 function wireGalleries(root) {
   root.querySelectorAll("[data-gallery]").forEach(function (g) {
-    var dots = g.nextElementSibling;
-    if (!dots || !dots.classList.contains("dots")) return;
-    g.addEventListener("scroll", function () {
-      var i = Math.round(Math.abs(g.scrollLeft) / Math.max(1, g.clientWidth));
-      dots.querySelectorAll("i").forEach(function (d, j) { d.classList.toggle("on", i === j); });
-    }, { passive: true });
+    var wrap = g.parentElement;
+    var dots = wrap.nextElementSibling;
+    if (!dots || !dots.classList.contains("dots")) dots = null;
+    var count = wrap.querySelector("[data-gal-count]");
+    var total = g.querySelectorAll("figure").length;
+    function sync() {
+      var i = galleryIndex(g);
+      if (dots) dots.querySelectorAll("i").forEach(function (d, j) { d.classList.toggle("on", i === j); });
+      if (count) count.textContent = (i + 1) + " / " + total;
+    }
+    g.addEventListener("scroll", sync, { passive: true });
+    var prev = wrap.querySelector("[data-gal-prev]"), next = wrap.querySelector("[data-gal-next]");
+    if (prev) prev.addEventListener("click", function () { galleryGoTo(g, galleryIndex(g) - 1); });
+    if (next) next.addEventListener("click", function () { galleryGoTo(g, galleryIndex(g) + 1); });
+    g.querySelectorAll("figure img").forEach(function (img, i) {
+      img.style.cursor = "zoom-in";
+      img.addEventListener("click", function () { openLightbox(g, img); });
+    });
   });
 }
+
+/* ---------- Lightbox ---------- */
+var lightbox = null;
+function openLightbox(gallery, startImg) {
+  closeLightbox();
+  var figs = Array.prototype.slice.call(gallery.querySelectorAll("figure"));
+  var items = figs.map(function (f) {
+    var img = f.querySelector("img"), cap = f.querySelector("figcaption");
+    return { fig: f, src: img ? img.src : "", alt: img ? img.alt : "", credit: cap ? cap.innerHTML : "" };
+  }).filter(function (x) { return x.src; });
+  if (!items.length) return;
+  var idx = 0;
+  items.forEach(function (x, i) { if (startImg && x.fig === startImg.closest("figure")) idx = i; });
+  var el = document.createElement("div");
+  el.className = "lightbox"; el.setAttribute("role", "dialog"); el.setAttribute("aria-modal", "true");
+  el.innerHTML =
+    '<button type="button" class="lb-btn lb-close" aria-label="' + esc(t("close")) + '">✕</button>' +
+    (items.length > 1 ? '<button type="button" class="lb-btn lb-prev" aria-label="' + esc(t("prevPhoto")) + '">‹</button>' +
+      '<button type="button" class="lb-btn lb-next" aria-label="' + esc(t("nextPhoto")) + '">›</button>' : "") +
+    '<figure class="lb-fig"><img alt=""><figcaption></figcaption></figure>' +
+    (items.length > 1 ? '<span class="lb-count"></span>' : "");
+  document.body.appendChild(el);
+  lightbox = el;
+  function show(i) {
+    idx = (i + items.length) % items.length;
+    var img = el.querySelector("img"), cap = el.querySelector("figcaption"), cnt = el.querySelector(".lb-count");
+    img.src = items[idx].src; img.alt = items[idx].alt;
+    cap.innerHTML = items[idx].credit; cap.hidden = !items[idx].credit;
+    if (cnt) cnt.textContent = (idx + 1) + " / " + items.length;
+  }
+  show(idx);
+  el.querySelector(".lb-close").addEventListener("click", closeLightbox);
+  var pv = el.querySelector(".lb-prev"), nx = el.querySelector(".lb-next");
+  if (pv) pv.addEventListener("click", function () { show(idx - 1); });
+  if (nx) nx.addEventListener("click", function () { show(idx + 1); });
+  el.addEventListener("click", function (e) { if (e.target === el) closeLightbox(); });
+  try { history.pushState({ depth: stack.length, lightbox: true }, "", location.pathname + location.search); } catch (e) {}
+}
+function closeLightbox() {
+  if (lightbox) { lightbox.remove(); lightbox = null; }
+}
+function isLightboxOpen() { return !!lightbox; }
 
 /* ---------- تنقّل خطوة بخطوة ---------- */
 var stack = [{ view: "home" }];
@@ -243,11 +342,17 @@ function goBack() {
 }
 /* عقد أندرويد: true إن استهلكت الواجهة زر رجوع الهاتف، false من الرئيسية فقط */
 window.__rahhalBack = function () {
+  if (isLightboxOpen()) { closeLightbox(); return true; }
   if (isDrawerOpen() || !$("#sheetWrap").hidden) { closeDrawer(); closeSheet(); return true; }
   if (stack.length > 1) { stack.pop(); render(); return true; }
   return false;
 };
 window.addEventListener("popstate", function () {
+  if (isLightboxOpen()) {
+    closeLightbox();
+    try { history.pushState({ depth: stack.length }, "", location.pathname + location.search); } catch (e) {}
+    return;
+  }
   if (isDrawerOpen() || !$("#sheetWrap").hidden) {
     closeDrawer(); closeSheet();
     try { history.pushState({ depth: stack.length }, "", location.pathname + location.search); } catch (e) {}
@@ -402,10 +507,10 @@ function cardHTML(p, code) {
   return '<button class="card" data-place="' + esc(p.id) + '" data-code="' + esc(code) + '">' +
     '<span class="card-media">' +
     (im ? '<img src="' + esc(im.url) + '" alt="" loading="lazy" onerror="this.remove()">' : '<span class="ph">' + esc(nameOf(p)) + "</span>") +
-    (p.category ? '<span class="badge">' + esc(p.category) + "</span>" : "") +
+    (p.category ? '<span class="badge">' + esc(catOf(p.category)) + "</span>" : "") +
     (dist ? '<span class="dist">' + esc(dist) + "</span>" : "") + "</span>" +
     '<span class="card-body"><b>' + esc(nameOf(p)) + "</b>" +
-    '<span class="where">' + esc([p.city, p.region].filter(Boolean).join(" · ")) + "</span>" +
+    '<span class="where">' + esc(whereOf(p, state.packs[code])) + "</span>" +
     (p.summary ? '<span class="sum">' + esc(p.summary) + "</span>" : "") +
     '<span class="card-foot">' + starsHTML(p.stars || p.googleRating) +
     (p.type === "hotel" ? priceHTML(p) : "") +
@@ -425,7 +530,7 @@ function heroSlides(pack) {
   var slides = [];
   (pack.landmarks || []).forEach(function (p) {
     var im = placeImages(p)[0];
-    if (im && slides.length < 8) slides.push({ url: im.url, title: nameOf(p), sub: [p.city, p.region].filter(Boolean).join(" · ") });
+    if (im && slides.length < 8) slides.push({ url: im.url, title: nameOf(p), sub: whereOf(p, pack) });
   });
   if (!slides.length) {
     countryGallery(pack).slice(0, 8).forEach(function (im) {
@@ -497,7 +602,7 @@ function renderHome(app) {
         var n = c.counts || {};
         return '<button class="country-card' + (state.country === c.code ? " selected" : "") + '" data-country-card="' + esc(c.code) + '">' +
           flagHTML(c) + "<b>" + esc(nameOf(c)) + "</b>" +
-          '<span class="tag">' + esc(c.tagline || "") + "</span>" +
+          '<span class="tag">' + esc(taglineOf(c)) + "</span>" +
           '<span class="counts">' +
           (n.landmarks != null ? "<span>" + n.landmarks + " " + t("landmarks") + "</span>" : "") +
           (n.hotels != null ? "<span>" + n.hotels + " " + t("hotels") + "</span>" : "") +
@@ -513,16 +618,20 @@ function renderHome(app) {
       '<button id="locateBtn" class="locate-btn' + (state.pos ? " on" : "") + '">' + ICON.target + t("locate") + "</button></div>" +
       '<div class="filter-row">' +
       '<select id="regionSel"><option value="">' + t("allRegions") + "</option>" +
-      regions.map(function (r) { return '<option' + (state.region === r ? " selected" : "") + ' value="' + esc(r) + '">' + esc(r) + "</option>"; }).join("") + "</select>" +
+      (pack.regions || []).map(function (r) { return '<option' + (state.region === r.name ? " selected" : "") + ' value="' + esc(r.name) + '">' + esc(nameOf(r)) + "</option>"; }).join("") + "</select>" +
       '<select id="catSel"><option value="">' + t("allCats") + "</option>" +
-      cats.map(function (c) { return '<option' + (state.category === c ? " selected" : "") + ' value="' + esc(c) + '">' + esc(c) + "</option>"; }).join("") + "</select>" +
+      cats.map(function (c) { return '<option' + (state.category === c ? " selected" : "") + ' value="' + esc(c) + '">' + esc(catOf(c)) + "</option>"; }).join("") + "</select>" +
       '<select id="sortSel">' +
       '<option value="featured"' + (state.sort === "featured" ? " selected" : "") + ">" + t("sortFeatured") + "</option>" +
       '<option value="nearest"' + (state.sort === "nearest" ? " selected" : "") + ">" + t("sortNearest") + "</option>" +
       '<option value="name"' + (state.sort === "name" ? " selected" : "") + ">" + t("sortName") + "</option></select></div>" +
       '<p class="result-line">' + list.length + " " + t("results") + " · " + esc(nameOf(pack)) + "</p></section>" +
       (list.length ? '<div class="grid">' + list.map(function (p) { return cardHTML(p, pack.code); }).join("") + "</div>"
-                   : '<div class="empty">' + t("noResults") + "</div>") +
+                   : '<div class="empty"><p>' + t("noResults") + "</p>" +
+                     (state.query.trim() ? countries.filter(function (c) { return c.available !== false && c.code !== state.country; }).map(function (c) {
+                       return '<p style="margin-top:12px"><button class="btn" data-search-other="' + esc(c.code) + '">' +
+                         ICON.search + " " + t("searchInOther") + " " + esc(nameOf(c)) + ": «" + esc(state.query.trim()) + "»</button></p>";
+                     }).join("") : "") + "</div>") +
       '<p class="footer-note">' + t("app") + " · " + t("version") + " " + esc(CFG.version || "1.0.0") +
       ' · <a href="privacy.html">' + t("privacy") + "</a></p>";
     startHero(slides);
@@ -549,6 +658,13 @@ function renderHome(app) {
       if (state.sort === "nearest" && !state.pos) locate(true); else render();
     });
     $("#locateBtn", app).addEventListener("click", function () { locate(false); });
+    app.querySelectorAll("[data-search-other]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        state.country = b.dataset.searchOther; store.set("country", state.country);
+        state.region = ""; state.category = ""; /* الكلمة والتبويب يبقيان */
+        applyChrome(); render();
+      });
+    });
     wireCards(app);
   }).catch(function () {
     app.innerHTML = '<div class="empty"><p>' + t("loadError") + '</p><p style="margin-top:12px"><button class="btn" id="retryBtn">' + t("retry") + "</button></p></div>";
@@ -680,7 +796,7 @@ function renderPlace(app, code, id) {
     app.innerHTML =
       galleryHTML(images, nameOf(p)) +
       '<div class="page-head"><h1>' + esc(nameOf(p)) + "</h1>" +
-      '<p class="muted">' + esc([p.city, p.region, nameOf(pack)].filter(Boolean).join(" · ")) + "</p>" +
+      '<p class="muted">' + esc([whereOf(p, pack), nameOf(pack)].filter(Boolean).join(" · ")) + "</p>" +
       '<div class="chips">' +
       (p.category ? "<span>" + esc(p.category) + "</span>" : "") +
       (distLabel(p) ? "<span>" + esc(distLabel(p)) + "</span>" : "") +
@@ -926,7 +1042,7 @@ function init() {
   $("#scrim").addEventListener("click", closeDrawer);
   document.querySelector("[data-close-sheet]").addEventListener("click", closeSheet);
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") { closeDrawer(); closeSheet(); }
+    if (e.key === "Escape") { if (isLightboxOpen()) closeLightbox(); else { closeDrawer(); closeSheet(); } }
   });
   try { history.replaceState({ depth: 1 }, "", location.pathname + location.search); } catch (e) {}
   loadIndex().then(function () { render(); }).catch(function () {
