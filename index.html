@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>رحّال العالم | Rahhal World</title>
+<meta name="description" content="رحّال العالم: معالم وتراث وفنادق دول العالم، دولة بعد دولة.">
+<meta name="theme-color" content="#0e7c86">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="btnMenu" class="icon-btn" aria-label="القائمة" aria-haspopup="true">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+  <button id="btnBack" class="icon-btn back-btn" aria-label="رجوع" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button id="brand" class="brand" aria-label="رحّال العالم — الرئيسية">
+    <img src="icons/icon.svg" alt="" width="34" height="34">
+    <span id="brandName">رحّال العالم</span>
+  </button>
+  <span class="spacer"></span>
+  <button id="btnGlobe" class="icon-btn globe-btn" aria-label="اختيار الدولة واللغة" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><ellipse cx="12" cy="12" rx="4.2" ry="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3.2 9h17.6M3.2 15h17.6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    <span id="globeLabel" class="globe-label"></span>
+  </button>
+</header>
+
+<div id="scrim" class="scrim" hidden></div>
+
+<nav id="drawer" class="drawer" aria-label="القائمة الجانبية" aria-hidden="true"></nav>
+
+<div id="sheetWrap" class="sheet-wrap" hidden>
+  <div class="sheet-scrim" data-close-sheet></div>
+  <section id="sheet" class="sheet" role="dialog" aria-modal="true" aria-label="اختيار الدولة واللغة"></section>
+</div>
+
+<main id="app" class="app" tabindex="-1">
+  <div class="loading"><img src="icons/icon.svg" alt="" width="72" height="72"><p id="loadingText">جارٍ التحميل…</p></div>
+</main>
+
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

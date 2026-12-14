@@ -1,0 +1,91 @@
+{
+  "app": "rahhal-world",
+  "version": 1,
+  "files": [
+    {
+      "path": "css/style.css",
+      "sha256": "f28ed7eecb116748013883eb7bb518802f261cad07703ef2622b87faf5548c2c",
+      "bytes": 16179
+    },
+    {
+      "path": "data/countries/sa.json",
+      "sha256": "5125c8ee3a6fa2739cfa02dbb69ecbe804021a7339dcfe404ad95d8111649412",
+      "bytes": 357076
+    },
+    {
+      "path": "data/countries/ye.json",
+      "sha256": "ebc7595259616cb23532dda7a7f6f93fc98442645eed3accceb0999cd2ecdd14",
+      "bytes": 831466
+    },
+    {
+      "path": "data/index.json",
+      "sha256": "4eff13bd1bf826c1e1d2081169858b989d043212039b33ad88dd3d6c2c4a9bcb",
+      "bytes": 11040
+    },
+    {
+      "path": "flags/sa.svg",
+      "sha256": "09321de13050fd8fe1b1fe39d2c4bfd7b2aa758287c2f8884e50577438e4870e",
+      "bytes": 839
+    },
+    {
+      "path": "flags/ye.svg",
+      "sha256": "69ff6f00d7ec2cba2e3a364dc9f72a4f80afc15948555179eb60e7f26282d1db",
+      "bytes": 354
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "sha256": "4e92d96f3d120815a1ba1a996c66e5186e526c19ff7128643130da9a3a9851a6",
+      "bytes": 24478
+    },
+    {
+      "path": "icons/icon-192.png",
+      "sha256": "514cf001bd7b31bbc8c937f38f4da775929fa04580e82bbb7528e7cc683ccb41",
+      "bytes": 26499
+    },
+    {
+      "path": "icons/icon-512.png",
+      "sha256": "940ec6c49c7f23ad4523a511d6b6e5634fcbffce603f1e13709646a7d6ee2252",
+      "bytes": 90192
+    },
+    {
+      "path": "icons/icon-maskable-512.png",
+      "sha256": "4909603e1702d6baee833dc66d5b791513226a8b3228a5383ba6bb1ff4295bfd",
+      "bytes": 70379
+    },
+    {
+      "path": "icons/icon.svg",
+      "sha256": "dbb7fadc0718aa14905a5053ceb22606ca971abe2daaaecbe87940fd2a2d2320",
+      "bytes": 2673
+    },
+    {
+      "path": "index.html",
+      "sha256": "e7156ada849b52a803b6c1bba839f1ebb27e9d16ab7df1df2ee44a18e09f4540",
+      "bytes": 2916
+    },
+    {
+      "path": "js/app.js",
+      "sha256": "d490b82c13935fd032855d31ed6309148796c70ba3e557e415a261f7312b4f96",
+      "bytes": 61770
+    },
+    {
+      "path": "js/config.js",
+      "sha256": "4fc774bffba517b9fee9acac9c40811b5f89a077894bfe66f64d0c1d4cd7515f",
+      "bytes": 678
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "5e1a24aa08c64cbc6889d0a0b016f0931372a815b2f99b1f1cb0e86bcbb58bc3",
+      "bytes": 789
+    },
+    {
+      "path": "privacy.html",
+      "sha256": "1d978d5b7afba08d194ea9fce6f902206e58a60aba7e0d61e2c26304c3042652",
+      "bytes": 3049
+    },
+    {
+      "path": "sw.js",
+      "sha256": "b108f47576569eb58974af6e149b48403f7da31711ad91e87427b670cc4301d5",
+      "bytes": 1986
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-14",
+ "countries": [
+  {
+   "code": "sa",
+   "name": "السعودية",
+   "nameEn": "Saudi Arabia",
+   "flag": "flags/sa.svg",
+   "capital": "الرياض",
+   "capitalEn": "Riyadh",
+   "tagline": "من الحرمين إلى العلا وحافة العالم",
+   "hero": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Madain_Saleh_1.jpg?width=1200",
+    "author": "KHAWAJA UMER FAROOQ",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Madain_Saleh_1.jpg"
+   },
+   "pack": "data/countries/sa.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Madain_Saleh_1.jpg?width=1200",
+     "author": "KHAWAJA UMER FAROOQ",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Madain_Saleh_1.jpg",
+     "placeName": "الحجر (مدائن صالح)"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Edge_of_the_World.jpg",
+     "author": "S0lL0 TRAVELER",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Edge_of_the_World.jpg",
+     "placeName": "حافة العالم (جبل فهرين)"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/At-Turaif_District_in_ad-Dir%27iyah_%2812%29.jpg",
+     "author": "Radosław Botev",
+     "license": "CC BY 3.0 pl",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:At-Turaif_District_in_ad-Dir%27iyah_(12).jpg",
+     "placeName": "حي الطريف التاريخي"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bait_Al_Balad%2C_Jeddah_4.jpg?width=1200",
+     "author": "Tahir mq",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bait_Al_Balad,_Jeddah_4.jpg",
+     "placeName": "جدة التاريخية (البلد)"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rijal_Almaa_village_2021.jpg",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Rijal_Almaa_village_2021.jpg",
+     "placeName": "قرية رجال ألمع التراثية"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elephant_rock%2C_Al-%27Ula_%282024%29.jpg?width=1200",
+     "author": "وكالة الأنباء السعودية (SPA)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Elephant_rock,_Al-'Ula_(2024).jpg",
+     "placeName": "جبل الفيل"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D8%A7%D8%AD%D8%B3%D8%A7%D8%A1W5207.jpg?width=1200",
+     "author": "Yafa.naif",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%A7%D8%AD%D8%B3%D8%A7%D8%A1W5207.jpg",
+     "placeName": "واحة الأحساء"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ottoman_fort_on_Farasan_Islands.jpg",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ottoman_fort_on_Farasan_Islands.jpg",
+     "placeName": "القلعة العثمانية بفرسان"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Petroglyphs%2C_Jubbah_rock_art_site%2C_Saudi_Arabia_%282%29.jpg",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Petroglyphs,_Jubbah_rock_art_site,_Saudi_Arabia_(2).jpg",
+     "placeName": "النقوش الصخرية في جبة (جبل أم سنمان)"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Masmak_Fortress_%286329473680%29.jpg",
+     "author": "Sammy Six",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Masmak_Fortress_(6329473680).jpg",
+     "placeName": "قصر المصمك"
+    }
+   ],
+   "counts": {
+    "landmarks": 84,
+    "hotels": 32,
+    "regions": 13,
+    "photos": 178,
+    "gallery": 10,
+    "regionPhotos": 76
+   }
+  },
+  {
+   "code": "ye",
+   "name": "اليمن",
+   "nameEn": "Yemen",
+   "flag": "flags/ye.svg",
+   "capital": "صنعاء",
+   "capitalEn": "Sanaa",
+   "tagline": "صنعاء القديمة وإب الخضراء وسقطرى",
+   "hero": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20City%20Sana%27a%20skyline.jpg?width=900",
+    "author": "Matt May",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_City_Sana%27a_skyline.jpg"
+   },
+   "pack": "data/countries/ye.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20City%20Sana%27a%20skyline.jpg?width=900",
+     "author": "Matt May",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_City_Sana%27a_skyline.jpg",
+     "placeName": "صنعاء القديمة"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dar%20al-Hajar%20rock%20house-Yemen.jpg?width=900",
+     "author": "aiace telamonio",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dar_al-Hajar_rock_house-Yemen.jpg",
+     "placeName": "دار الحجر"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam%20Wadi%20Hadhramaut%20Yemen.jpg?width=900",
+     "author": "Jialiang Gao",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shibam_Wadi_Hadhramaut_Yemen.jpg",
+     "placeName": "شبام حضرموت"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragonblood%20tree%20in%20Socotra%201.jpg?width=900",
+     "author": "Alex38",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dragonblood_tree_in_Socotra_1.jpg",
+     "placeName": "جزيرة سقطرى"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jibla%2004.jpg?width=900",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jibla_04.jpg",
+     "placeName": "مدينة جبلة التاريخية"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bab%20Al%20Yemen%20in%20Sana%27a.JPG?width=900",
+     "author": "User: (WT-shared) Shoestring at wts wikivoyage",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bab_Al_Yemen_in_Sana%27a.JPG",
+     "placeName": "باب اليمن"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zabid%2C%20Yemen.jpg?width=900",
+     "author": "Ahron de Leeuw from Amsterdam, Netherlands",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Zabid,_Yemen.jpg",
+     "placeName": "مدينة زبيد التاريخية"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Ibb%20city%2C%20Ibb%2C%20Yemen.jpg?width=900",
+     "author": "Fuad Al-Qrize from Yemen",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_Ibb_city,_Ibb,_Yemen.jpg",
+     "placeName": "مدينة إب القديمة"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shehara%2002.jpg?width=900",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shehara_02.jpg",
+     "placeName": "جسر شهارة"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Mashnah%20Waterfal%20-%20Ibb.jpg?width=900",
+     "author": "Fuad Al-Qrize",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Mashnah_Waterfal_-_Ibb.jpg",
+     "placeName": "شلال المشنة"
+    }
+   ],
+   "counts": {
+    "landmarks": 150,
+    "hotels": 11,
+    "regions": 22,
+    "photos": 766,
+    "gallery": 10,
+    "regionPhotos": 131
+   }
+  }
+ ],
+ "comingSoon": [
+  {
+   "code": "ae",
+   "name": "الإمارات",
+   "region": "الخليج العربي"
+  },
+  {
+   "code": "kw",
+   "name": "الكويت",
+   "region": "الخليج العربي"
+  },
+  {
+   "code": "qa",
+   "name": "قطر",
+   "region": "الخليج العربي"
+  },
+  {
+   "code": "bh",
+   "name": "البحرين",
+   "region": "الخليج العربي"
+  },
+  {
+   "code": "om",
+   "name": "عُمان",
+   "region": "الخليج العربي"
+  },
+  {
+   "code": "iq",
+   "name": "العراق",
+   "region": "المشرق العربي"
+  },
+  {
+   "code": "jo",
+   "name": "الأردن",
+   "region": "المشرق العربي"
+  },
+  {
+   "code": "lb",
+   "name": "لبنان",
+   "region": "المشرق العربي"
+  },
+  {
+   "code": "sy",
+   "name": "سوريا",
+   "region": "المشرق العربي"
+  },
+  {
+   "code": "ps",
+   "name": "فلسطين",
+   "region": "المشرق العربي"
+  },
+  {
+   "code": "eg",
+   "name": "مصر",
+   "region": "شمال أفريقيا"
+  },
+  {
+   "code": "ly",
+   "name": "ليبيا",
+   "region": "شمال أفريقيا"
+  },
+  {
+   "code": "tn",
+   "name": "تونس",
+   "region": "شمال أفريقيا"
+  },
+  {
+   "code": "dz",
+   "name": "الجزائر",
+   "region": "شمال أفريقيا"
+  },
+  {
+   "code": "ma",
+   "name": "المغرب",
+   "region": "شمال أفريقيا"
+  },
+  {
+   "code": "mr",
+   "name": "موريتانيا",
+   "region": "شمال أفريقيا"
+  },
+  {
+   "code": "sd",
+   "name": "السودان",
+   "region": "شرق أفريقيا"
+  },
+  {
+   "code": "so",
+   "name": "الصومال",
+   "region": "شرق أفريقيا"
+  },
+  {
+   "code": "dj",
+   "name": "جيبوتي",
+   "region": "شرق أفريقيا"
+  },
+  {
+   "code": "km",
+   "name": "جزر القمر",
+   "region": "شرق أفريقيا"
+  },
+  {
+   "code": "tr",
+   "name": "تركيا",
+   "region": "آسيا"
+  },
+  {
+   "code": "id",
+   "name": "إندونيسيا",
+   "region": "آسيا"
+  },
+  {
+   "code": "my",
+   "name": "ماليزيا",
+   "region": "آسيا"
+  },
+  {
+   "code": "th",
+   "name": "تايلاند",
+   "region": "آسيا"
+  },
+  {
+   "code": "jp",
+   "name": "اليابان",
+   "region": "آسيا"
+  },
+  {
+   "code": "cn",
+   "name": "الصين",
+   "region": "آسيا"
+  },
+  {
+   "code": "in",
+   "name": "الهند",
+   "region": "آسيا"
+  },
+  {
+   "code": "es",
+   "name": "إسبانيا",
+   "region": "أوروبا"
+  },
+  {
+   "code": "it",
+   "name": "إيطاليا",
+   "region": "أوروبا"
+  },
+  {
+   "code": "fr",
+   "name": "فرنسا",
+   "region": "أوروبا"
+  },
+  {
+   "code": "gb",
+   "name": "بريطانيا",
+   "region": "أوروبا"
+  },
+  {
+   "code": "us",
+   "name": "أمريكا",
+   "region": "أمريكا الشمالية"
+  }
+ ]
+}
