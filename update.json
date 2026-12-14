@@ -1,21 +1,31 @@
 {
   "app": "rahhal-world",
-  "version": 4,
+  "version": 5,
   "files": [
     {
+      "path": "admin.html",
+      "sha256": "5a37af81295e774ff8d44af060d287bdbe8bc3e1ef652b49c2c2a242b686d93b",
+      "bytes": 6101
+    },
+    {
+      "path": "admin.webmanifest",
+      "sha256": "3206d021b39cd752df710731145ec1fdd75e83339360d42cd183be5b937a1621",
+      "bytes": 846
+    },
+    {
       "path": "css/style.css",
-      "sha256": "ae39131f797c8bc3f66227bf0b5fe26fed6f0e567a2711aea01960386417ff1c",
-      "bytes": 18736
+      "sha256": "583491fdfc72093fd167f2dd306649fbbbc7d5d0875805d42fb93a0721440d70",
+      "bytes": 21441
     },
     {
       "path": "data/countries/sa.json",
-      "sha256": "f29c4a730dc593386faab4296ebdb0402252128a89536e8fdfd40926fbd1385d",
-      "bytes": 358231
+      "sha256": "ba492d9603ed2cf635ef6027be34a57dbf692723284caf584f885c83590200be",
+      "bytes": 483447
     },
     {
       "path": "data/countries/ye.json",
-      "sha256": "6e39043d7f1a7eec9321221e3b9542022e36804e64e5a4d7129f2b0e89841c7b",
-      "bytes": 837129
+      "sha256": "654c65dd663a715eef4784049873433fa905b9534f191c0013a92b0faf0cdcfe",
+      "bytes": 1237947
     },
     {
       "path": "data/index.json",
@@ -59,18 +69,38 @@
     },
     {
       "path": "index.html",
-      "sha256": "e7156ada849b52a803b6c1bba839f1ebb27e9d16ab7df1df2ee44a18e09f4540",
-      "bytes": 2916
+      "sha256": "f7d0203f62ae489456c85fcaa73510c50ebf935f3249ef1d4456976591ffd6fa",
+      "bytes": 3019
+    },
+    {
+      "path": "js/admin.js",
+      "sha256": "edffb0bbf40d9d2acb507488f1f9b53aab8c4b0fabdf6b9b148e76c1540b991f",
+      "bytes": 25527
     },
     {
       "path": "js/app.js",
-      "sha256": "f57bcc7218df3e3a6b2d17a95ce3e3d76873fcad99e9718100d0ecad256f39c6",
-      "bytes": 71588
+      "sha256": "7af4acf21b925d4cddc054e936067e70fec45a1d01697ddf2da8b854cec9574c",
+      "bytes": 109565
+    },
+    {
+      "path": "js/auth.js",
+      "sha256": "2edb908d3bc0d6b0216830465c82b96c0fb7af6559099a71f535b2d087838406",
+      "bytes": 14016
     },
     {
       "path": "js/config.js",
-      "sha256": "349ca716efa1d7ead1cbf90ee5d27af72a3c64bbb92b6487b5924e9311965143",
-      "bytes": 678
+      "sha256": "42a6d3062ad0384c2c0906710bd370c9aed4a91cbec7b27d53fde03c343631bf",
+      "bytes": 1065
+    },
+    {
+      "path": "js/i18n.js",
+      "sha256": "e62d7c06f4afb731576f5e2dcf8866a821bd61a2fec2b85b9ceb08ad2c261f6c",
+      "bytes": 32050
+    },
+    {
+      "path": "js/qr.js",
+      "sha256": "0c795e71c47541d238bf9c00d4ce7401d06e2d3e96737e3e273092e8ec892d20",
+      "bytes": 8102
     },
     {
       "path": "manifest.webmanifest",
@@ -79,13 +109,13 @@
     },
     {
       "path": "privacy.html",
-      "sha256": "1d978d5b7afba08d194ea9fce6f902206e58a60aba7e0d61e2c26304c3042652",
-      "bytes": 3049
+      "sha256": "ce111c0c013d29a100e0f4e96bde41a3ca0f89a2d303fba00e3844708c219181",
+      "bytes": 3115
     },
     {
       "path": "sw.js",
-      "sha256": "b108f47576569eb58974af6e149b48403f7da31711ad91e87427b670cc4301d5",
-      "bytes": 1986
+      "sha256": "d6af2627b1b976c5c805ac8eae773ff1c109d7b9bc68c34786cc128b47471cf9",
+      "bytes": 2068
     }
   ]
 }

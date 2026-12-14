@@ -20,7 +20,7 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ROOT_FILES = ["index.html", "privacy.html", "manifest.webmanifest", "sw.js"]
+ROOT_FILES = ["index.html", "privacy.html", "manifest.webmanifest", "sw.js", "admin.html", "admin.webmanifest"]
 WEB_DIRS = ["css", "js", "data", "icons", "flags"]
 ALLOWED_EXT = {".html", ".css", ".js", ".json", ".webmanifest", ".svg",
                ".png", ".jpg", ".jpeg", ".webp", ".ico", ".txt"}

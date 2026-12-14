@@ -44,7 +44,7 @@ rm -rf assets build/classes build/dex
 mkdir -p assets build/classes build/dex
 
 # --- Web assets only (docs/tools/tests/android stay out of the APK) ---
-for f in index.html privacy.html manifest.webmanifest sw.js update.json; do
+for f in index.html privacy.html manifest.webmanifest sw.js update.json admin.html admin.webmanifest; do
   if [ -f "$APP_DIR/$f" ]; then cp "$APP_DIR/$f" assets/;
   else echo "WARN: $f missing, skipped" >&2; fi
 done
@@ -54,6 +54,11 @@ for d in css js data icons flags; do
     cp -R "$APP_DIR/$d/." "assets/$d/"
   else echo "WARN: $d/ missing, skipped" >&2; fi
 done
+if [ -d "$AND_DIR/audio-src" ]; then
+  mkdir -p assets/audio
+  cp -R "$AND_DIR/audio-src/." assets/audio/
+  echo "audio: $(find assets/audio -type f | wc -l) files, $(du -sh assets/audio | cut -f1)"
+fi
 find assets -name '.*' -delete
 
 # Asset sizes let MainActivity answer media Range requests.

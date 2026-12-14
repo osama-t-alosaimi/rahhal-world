@@ -16,3 +16,6 @@ android/assets/
 .env.*
 
 tools/commons-cache.json
+
+# Embedded narration audio (large binaries, copied into APK assets at build)
+android/audio-src/

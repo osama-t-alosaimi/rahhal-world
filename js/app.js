@@ -1,8 +1,8 @@
 /* رحّال العالم | Rahhal World — واجهة مستقلة، تحميل كسول لحزم الدول */
 (function () {
 "use strict";
-var CFG = window.RAHHAL_CONFIG || { supabase: {} };
-var SUPABASE_ON = !!(CFG.supabase && CFG.supabase.url && CFG.supabase.anonKey);
+var CFG = window.RAHHAL_CONFIG || {};
+var AUTH_ON = !!(window.RahhalAuth && window.RahhalAuth.enabled);
 var $ = function (s, r) { return (r || document).querySelector(s); };
 var esc = function (v) {
   return String(v == null ? "" : v).replace(/[&<>"']/g, function (c) {
@@ -32,9 +32,9 @@ var T = {
     location: "الموقع", rooms: "الغرف والأجنحة", amenities: "المرافق", contact: "التواصل",
     officialSite: "الموقع الرسمي", bookWhats: "طلب حجز عبر واتساب", capacity: "ضيوف",
     rate: "قيّم تجربتك", comments: "التعليقات", yourName: "اسمك", yourComment: "اكتب تعليقك…",
-    publish: "نشر", localNote: "التقييمات والتعليقات محلية على جهازك حالياً، وتُفعّل للمشاركة بعد ربط Supabase.",
+    publish: "نشر", localNote: "التقييمات والتعليقات محلية على جهازك حالياً، وتُفعّل للمشاركة بعد ربط Appwrite.",
     sources: "المصادر", photoBy: "تصوير", license: "الترخيص",
-    menu: "القائمة", login: "تسجيل الدخول", loginSub: "يُفعّل بعد ربط Supabase",
+    menu: "القائمة", login: "تسجيل الدخول", loginSub: "يُفعّل بعد ربط حسابات رحّال العالم", videos: "فيديوهات", culture: "الزي الشعبي والأكلات", clothing: "الزي الشعبي", food: "الأكلات الشعبية", founded: "التأسيس/النشأة", narration: "التعليق الصوتي", play: "تشغيل", pause: "إيقاف مؤقت", visits: "زيارة", heartsShared: "قلب", report: "إبلاغ", deleteMine: "حذف تعليقي", logout: "تسجيل الخروج", deleteAccount: "حذف حسابي ومحتواي نهائياً", yourDisplayName: "اسمك الظاهر", save: "حفظ", codeSent: "أُرسل رمز من 6 أرقام إلى بريدك، صالح 15 دقيقة. تحقق من Spam إن لم يصلك.", needLogin: "سجّل دخولك أولاً للمشاركة", sharedNote: "التعليقات والتقييمات مشتركة بين الزوار", avgRating: "متوسط التقييم", profile: "عن المنطقة", social: "منشورات وفيديوهات المصورين",
     changeCountry: "تغيير الدولة", notifications: "الإشعارات", notifSub: "تنبيهات محلية على هذا الجهاز",
     myFavorites: "المفضلة", myVisited: "زرتها", myPlans: "خطط رحلاتي", language: "اللغة",
     appearance: "المظهر", light: "فاتح", dark: "داكن", settings: "الإعدادات", support: "الدعم",
@@ -46,7 +46,7 @@ var T = {
     addedVisited: "عُلّم كـ«زرتها»", removedVisited: "أُزيل من «زرتها»",
     addedPlan: "أُضيف إلى الخطة", linkCopied: "نُسخ الرابط",
     email: "البريد الإلكتروني", code: "رمز الدخول", sendCode: "إرسال الرمز", confirm: "تأكيد الدخول",
-    loginOff: "تسجيل الدخول غير مفعّل بعد — يُفعّل بعد ربط Supabase بهذا التطبيق. يمكنك التصفح والمفضلة والخطط محلياً دون حساب.",
+    loginOff: "تسجيل الدخول غير مفعّل بعد — يُفعّل بعد ربط Appwrite بهذا التطبيق. يمكنك التصفح والمفضلة والخطط محلياً دون حساب.",
     clearData: "مسح البيانات المحلية", cleared: "مُسحت البيانات المحلية",
     version: "الإصدار", privacy: "سياسة الخصوصية",
     supportText: "رحّال العالم تطبيق مستقل لاستكشاف معالم وتراث وفنادق الدول. للملاحظات أو تصحيح معلومة أو صورة، تواصل مع مطوّر التطبيق عبر قنواته الرسمية عند إتاحتها.",
@@ -76,9 +76,9 @@ var T = {
     location: "Location", rooms: "Rooms & suites", amenities: "Amenities", contact: "Contact",
     officialSite: "Official site", bookWhats: "Booking request via WhatsApp", capacity: "guests",
     rate: "Rate your visit", comments: "Comments", yourName: "Your name", yourComment: "Write a comment…",
-    publish: "Post", localNote: "Ratings and comments are local to this device for now; shared ones activate after Supabase is connected.",
+    publish: "Post", localNote: "Ratings and comments are local to this device for now; shared ones activate after Appwrite is connected.",
     sources: "Sources", photoBy: "Photo", license: "License",
-    menu: "Menu", login: "Sign in", loginSub: "Activates after Supabase is connected",
+    menu: "Menu", login: "Sign in", loginSub: "Activates after Rahhal World accounts are connected", videos: "Videos", culture: "Traditional dress & food", clothing: "Traditional dress", food: "Local food", founded: "Founded", narration: "Narration", play: "Play", pause: "Pause", visits: "visits", heartsShared: "hearts", report: "Report", deleteMine: "Delete my comment", logout: "Sign out", deleteAccount: "Delete my account and content", yourDisplayName: "Your display name", save: "Save", codeSent: "A 6-digit code was sent to your email, valid for 15 minutes. Check Spam if it does not arrive.", needLogin: "Sign in first to join in", sharedNote: "Comments and ratings are shared with all visitors", avgRating: "Average rating", profile: "About the region", social: "Photographers' posts & videos",
     changeCountry: "Change country", notifications: "Notifications", notifSub: "Local alerts on this device",
     myFavorites: "Favorites", myVisited: "Visited", myPlans: "My trip plans", language: "Language",
     appearance: "Appearance", light: "Light", dark: "Dark", settings: "Settings", support: "Support",
@@ -90,7 +90,7 @@ var T = {
     addedVisited: "Marked as visited", removedVisited: "Removed from visited",
     addedPlan: "Added to plan", linkCopied: "Link copied",
     email: "Email", code: "Sign-in code", sendCode: "Send code", confirm: "Confirm sign-in",
-    loginOff: "Sign-in is not active yet — it activates after Supabase is connected to this app. Browsing, favorites and plans work locally without an account.",
+    loginOff: "Sign-in is not active yet — it activates after Appwrite is connected to this app. Browsing, favorites and plans work locally without an account.",
     clearData: "Clear local data", cleared: "Local data cleared",
     version: "Version", privacy: "Privacy policy",
     supportText: "Rahhal World is an independent app for exploring countries' landmarks, heritage and hotels. For corrections or feedback, contact the developer through official channels once available.",
@@ -107,24 +107,43 @@ var T = {
   }
 };
 
+/* دمج ترجمات js/i18n.js (fr/es/ur/zh + مفاتيح الميزات) */
+var LANGS = (window.RAHHAL_I18N && window.RAHHAL_I18N.langs) || [
+  { code: "ar", label: "العربية", dir: "rtl", locale: "ar-SA", voice: "ar-SA" },
+  { code: "en", label: "English", dir: "ltr", locale: "en-US", voice: "en-US" }];
+if (window.RAHHAL_I18N && window.RAHHAL_I18N.extra) {
+  Object.keys(window.RAHHAL_I18N.extra).forEach(function (code) {
+    T[code] = Object.assign(T[code] || {}, window.RAHHAL_I18N.extra[code]);
+  });
+}
+function langMeta(code) {
+  return LANGS.filter(function (l) { return l.code === (code || state.lang); })[0] || LANGS[0];
+}
+function isRTL() { return langMeta().dir === "rtl"; }
 var state = {
-  lang: store.get("lang", "ar") === "en" ? "en" : "ar",
+  lang: LANGS.some(function (l) { return l.code === store.get("lang", "ar"); }) ? store.get("lang", "ar") : "ar",
   theme: store.get("theme", "light") === "dark" ? "dark" : "light", /* فاتح افتراضياً دائماً */
   index: null, packs: {}, country: store.get("country", null),
   tab: "landmarks", query: "", region: "", category: "", sort: "featured",
   pos: null, heroTimer: null, speaking: false
 };
 function t(k) { return (T[state.lang] && T[state.lang][k]) || T.ar[k] || k; }
-function nameOf(o) { return state.lang === "en" && o && o.nameEn ? o.nameEn : (o && o.name) || ""; }
+function nameOf(o) { return state.lang !== "ar" && o && o.nameEn ? o.nameEn : (o && o.name) || ""; }
+function capitalOf(o) { return state.lang !== "ar" && o && o.capitalEn ? o.capitalEn : (o && o.capital) || ""; }
 var CAT_EN = { "أثري": "Archaeological", "ثقافي": "Cultural", "ديني": "Religious",
   "ساحلي": "Coastal", "سواحل وشواطئ": "Coasts & beaches", "طبيعة": "Nature",
   "طبيعي": "Natural", "فندق": "Hotel", "مدن تاريخية": "Historic cities",
   "معالم أثرية": "Archaeological sites", "منتزهات وحدائق": "Parks & gardens" };
-function catOf(c) { return state.lang === "en" && CAT_EN[c] ? CAT_EN[c] : (c || ""); }
+function catOf(c) {
+  if (state.lang === "ar" || !c) return c || "";
+  var cats = window.RAHHAL_I18N && window.RAHHAL_I18N.categories;
+  if (cats && cats[c] && cats[c][state.lang]) return cats[c][state.lang];
+  return CAT_EN[c] || c;
+}
 var TAGLINE_EN = { sa: "From the Two Holy Mosques to AlUla and the Edge of the World",
   ye: "Old Sanaa, green Ibb and Socotra" };
 function taglineOf(c) {
-  if (state.lang === "en") return c.taglineEn || TAGLINE_EN[c.code] || c.tagline || "";
+  if (state.lang !== "ar") return c.taglineEn || TAGLINE_EN[c.code] || c.tagline || "";
   return c.tagline || "";
 }
 var AMEN_EN = { "إطلالة على جبل بعدان": "View of Mount Ba'dan", "استقبال 24 ساعة": "24-hour reception",
@@ -148,24 +167,28 @@ var AMEN_EN = { "إطلالة على جبل بعدان": "View of Mount Ba'dan",
   "ملاعب تنس": "Tennis courts", "مواقف تحت الأرض": "Underground parking", "مواقف خاصة": "Private parking",
   "مواقف سيارات": "Parking", "مواقف مجانية": "Free parking", "نادي صحي": "Health club",
   "واي فاي": "Wi-Fi", "واي فاي ألياف ضوئية": "Fiber Wi-Fi", "واي فاي مجاني": "Free Wi-Fi" };
-function amenOf(a) { return state.lang === "en" && AMEN_EN[a] ? AMEN_EN[a] : (a || ""); }
+function amenOf(a) { return state.lang !== "ar" && AMEN_EN[a] ? AMEN_EN[a] : (a || ""); }
 function regionTaglineOf(r) {
-  if (state.lang === "en") return (r && r.taglineEn) || "";
+  if (state.lang !== "ar") return (r && r.taglineEn) || "";
   return (r && r.tagline) || "";
 }
 function resultsLabel(n) {
+  if (state.lang === "ar") return n + " نتيجة";
   if (state.lang === "en") return n + (n === 1 ? " result" : " results");
-  return n + " نتيجة";
+  if (state.lang === "zh") return n + " " + t("results");
+  return n + " " + t("results");
 }
 function regionNameOf(pack, regionName) {
-  if (state.lang !== "en" || !pack) return regionName || "";
+  if (state.lang === "ar" || !pack) return regionName || "";
   var r = (pack.regions || []).filter(function (x) { return x.name === regionName; })[0];
   return (r && r.nameEn) || regionName || "";
 }
 function whereOf(p, pack) {
   var parts = [];
-  if (p.city) parts.push(regionNameOf(pack, p.city)); /* المدينة باسم منطقتها تُترجم معها */
+  /* المدينة باسم منطقتها تُترجم معها؛ مدينة عربية بلا ترجمة تُحذف في غير العربية بدل الحشو */
+  if (p.city && (state.lang === "ar" || p.city === p.region)) parts.push(regionNameOf(pack, p.city));
   if (p.region && p.region !== p.city) parts.push(regionNameOf(pack, p.region));
+  else if (p.region && !parts.length) parts.push(regionNameOf(pack, p.region));
   return parts.join(" · ");
 }
 function toast(msg) {
@@ -189,6 +212,9 @@ var ICON = {
   gear: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h9M17.5 7H20M4 12h3.5M12 12h8M4 17h11M19.5 17H20"/><circle cx="15.2" cy="7" r="2.3"/><circle cx="9.7" cy="12" r="2.3"/><circle cx="17.2" cy="17" r="2.3"/></svg>',
   help: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4A2.6 2.6 0 1 1 12 12.4V14"/><circle cx="12" cy="17.4" r=".6" fill="currentColor"/></svg>',
   search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>',
+  bookmark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3.5h12V21l-6-4.2L6 21z"/></svg>',
+  qr: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><path d="M13.5 13.5h3v3h-3zM20.5 13.5v.01M13.5 20.5v.01M17.5 17.5h3v3h-3z" stroke-linecap="round"/></svg>',
+  plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>',
   target: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3" stroke-linecap="round"/></svg>'
 };
 
@@ -200,6 +226,8 @@ function fetchJSON(url) {
   });
 }
 function loadIndex() {
+  var adminIndex = store.get("admin:index", null);
+  if (adminIndex && adminIndex.countries) { state.index = adminIndex; return Promise.resolve(adminIndex); }
   return fetchJSON("data/index.json").then(function (idx) {
     state.index = idx; store.set("cache:index", idx); return idx;
   }).catch(function (e) {
@@ -210,6 +238,8 @@ function loadIndex() {
 }
 function loadPack(code) {
   if (state.packs[code]) return Promise.resolve(state.packs[code]);
+  var adminPack = store.get("admin:pack:" + code, null);
+  if (adminPack && adminPack.code === code) { state.packs[code] = adminPack; return Promise.resolve(adminPack); }
   var meta = (state.index.countries || []).filter(function (c) { return c.code === code; })[0];
   var url = (meta && meta.pack) || ("data/countries/" + code + ".json");
   return fetchJSON(url).then(function (pack) {
@@ -393,10 +423,10 @@ window.addEventListener("popstate", function () {
 });
 function applyChrome() {
   document.documentElement.lang = state.lang;
-  document.documentElement.dir = state.lang === "en" ? "ltr" : "rtl";
+  document.documentElement.dir = langMeta().dir;
   document.documentElement.dataset.theme = state.theme;
   $("#brandName").textContent = t("app");
-  document.title = t("app") + (state.lang === "ar" ? " | Rahhal World" : "");
+  document.title = state.lang === "ar" ? t("app") + " | Rahhal World" : "Rahhal World";
   $("#btnBack").hidden = stack.length <= 1;
   var meta = state.country && countryMeta(state.country);
   $("#globeLabel").textContent = meta ? nameOf(meta) : "";
@@ -423,16 +453,18 @@ function renderDrawer() {
   $("#drawer").innerHTML =
     '<div class="drawer-head"><img src="icons/icon.svg" alt="" width="46" height="46"><span><b>' + t("app") + "</b><small>" +
       esc(state.country && countryMeta(state.country) ? nameOf(countryMeta(state.country)) : "") + "</small></span></div>" +
-    drawerItem(ICON.user, t("login"), SUPABASE_ON ? "" : t("loginSub"), "login") +
+    drawerItem(ICON.user, AUTH_ON && window.RahhalAuth.user ? RahhalAuth.displayName() : t("login"), AUTH_ON ? (window.RahhalAuth.user ? RahhalAuth.user.email : "") : t("loginSub"), "login") +
     drawerItem(ICON.globe, t("changeCountry"), "", "country") +
     '<div class="drawer-item">' + ICON.bell + '<span class="grow">' + t("notifications") + "<small>" + t("notifSub") + '</small></span>' +
       '<label class="switch"><input type="checkbox" id="notifToggle"' + (notif ? " checked" : "") + '><i></i></label></div>' +
     '<div class="drawer-sep"></div>' +
-    drawerItem(ICON.heart, t("myFavorites"), String(store.get("favorites", []).length), "favorites") +
+    drawerItem(ICON.bookmark, t("myFavorites"), String(store.get("favorites", []).length), "favorites") +
+    drawerItem(ICON.heart, t("myLikes"), String(store.get("likes", []).length), "likes") +
+    drawerItem(ICON.plus, t("mySuggestions"), String(store.get("suggestions", []).length), "suggestions") +
     drawerItem(ICON.check, t("myVisited"), String(store.get("visited", []).length), "visited") +
     drawerItem(ICON.plan, t("myPlans"), String(store.get("plans", []).length), "plans") +
     '<div class="drawer-sep"></div>' +
-    drawerItem(ICON.lang, t("language"), state.lang === "ar" ? "العربية" : "English", "language") +
+    drawerItem(ICON.lang, t("language"), langMeta().label, "language") +
     drawerItem(ICON.sun, t("appearance"), state.theme === "dark" ? t("dark") : t("light"), "theme") +
     drawerItem(ICON.gear, t("settings"), "", "settings") +
     drawerItem(ICON.help, t("support"), "", "support");
@@ -476,18 +508,19 @@ function openSheet() {
       var counts = c.counts || {};
       return '<button class="country-row' + (state.country === c.code ? " selected" : "") + '" data-country="' + esc(c.code) + '"' + (c.available === false ? " disabled" : "") + ">" +
         flagHTML(c) + '<span class="grow"><b>' + esc(nameOf(c)) + "</b><small>" +
-        esc(taglineOf(c) || (c.capital ? t("capital") + ": " + (state.lang === "en" && c.capitalEn ? c.capitalEn : c.capital) : "")) +
+        esc(taglineOf(c) || (c.capital ? t("capital") + ": " + capitalOf(c) : "")) +
         (counts.landmarks != null ? " · " + counts.landmarks + " " + t("landmarks") : "") + "</small></span>" +
         (state.country === c.code ? ICON.check : "") + "</button>";
     }).join("") +
     soon.map(function (c) {
       return '<button class="country-row" disabled>' + flagHTML(c) +
-        '<span class="grow"><b>' + esc(nameOf(c)) + "</b>" + (c.region ? "<small>" + esc(state.lang === "en" && c.regionEn ? c.regionEn : c.region) + "</small>" : "") +
+        '<span class="grow"><b>' + esc(nameOf(c)) + "</b>" + (c.region ? "<small>" + esc(state.lang !== "ar" && c.regionEn ? c.regionEn : c.region) + "</small>" : "") +
         '</span><span class="soon">' + t("comingSoon") + "</span></button>";
     }).join("") +
-    '<h2 style="margin-top:18px">' + t("language") + '</h2><div class="lang-row">' +
-    '<button data-lang="ar" class="' + (state.lang === "ar" ? "selected" : "") + '">العربية</button>' +
-    '<button data-lang="en" class="' + (state.lang === "en" ? "selected" : "") + '">English</button></div>';
+    '<h2 style="margin-top:18px">' + t("language") + '</h2><div class="lang-row lang-grid">' +
+    LANGS.map(function (l) {
+      return '<button data-lang="' + l.code + '" class="' + (state.lang === l.code ? "selected" : "") + '">' + esc(l.label) + "</button>";
+    }).join("") + "</div>";
   $("#sheetWrap").hidden = false;
   $("#sheet").querySelectorAll("[data-country]").forEach(function (b) {
     b.addEventListener("click", function () { selectCountry(b.dataset.country); closeSheet(); });
@@ -498,7 +531,7 @@ function openSheet() {
 }
 function closeSheet() { $("#sheetWrap").hidden = true; }
 function setLang(lang) {
-  state.lang = lang === "en" ? "en" : "ar";
+  state.lang = LANGS.some(function (l) { return l.code === lang; }) ? lang : "ar";
   store.set("lang", state.lang); applyChrome(); render();
 }
 function selectCountry(code) {
@@ -541,7 +574,7 @@ function cardHTML(p, code) {
     (dist ? '<span class="dist">' + esc(dist) + "</span>" : "") + "</span>" +
     '<span class="card-body"><b>' + esc(nameOf(p)) + "</b>" +
     '<span class="where">' + esc(whereOf(p, state.packs[code])) + "</span>" +
-    (p.summary ? '<span class="sum">' + esc(p.summary) + "</span>" : "") +
+    (p.summary && state.lang === "ar" ? '<span class="sum">' + esc(p.summary) + "</span>" : "") +
     '<span class="card-foot">' + starsHTML(p.stars || p.googleRating) +
     (p.type === "hotel" ? priceHTML(p) : "") +
     (placeImages(p).length > 1 ? '<span class="muted">' + placeImages(p).length + " " + t("photos") + "</span>" : "") +
@@ -583,17 +616,66 @@ function startHero(slides) {
     cap.innerHTML = esc(slides[i].title) + (slides[i].sub ? "<small>" + esc(slides[i].sub) + "</small>" : "");
   }, 6000);
 }
+/* ---------- بحث ذكي: تطبيع عربي + مرادفات متعددة اللغات ---------- */
+function normSearch(str) {
+  return String(str || "").toLowerCase()
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/[ً-ٰٟ]/g, "").replace(/ـ/g, "")
+    .replace(/[إأآا]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي").replace(/ؤ/g, "و").replace(/ئ/g, "ي")
+    .replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+var SEARCH_SYNONYMS = {
+  "بحر": "ساحل شاطئ كورنيش جزيره beach coast sea", "شاطئ": "ساحل بحر beach", "جبل": "جبال قمه mountain",
+  "قلعه": "حصن تراث castle fort", "حصن": "قلعه castle fort", "قصر": "تراث palace", "مسجد": "جامع ديني mosque",
+  "جامع": "مسجد mosque", "جزيره": "ساحل بحر island", "شلال": "وادي طبيعه waterfall", "وادي": "طبيعه valley wadi",
+  "صحراء": "كثبان رمال desert dunes", "واحه": "نخيل عيون oasis palm", "فندق": "فنادق اقامه hotel",
+  "منتجع": "فندق resort hotel", "متحف": "تراث museum", "تراث": "اثري تاريخ قلعه قصر heritage",
+  "طبيعه": "طبيعي وادي جبل شلال nature", "مدينه": "حي سوق تاريخيه city", "سوق": "مدينه market",
+  "beach": "ساحل شاطئ بحر كورنيش جزيره coast", "plage": "ساحل شاطئ بحر beach coast",
+  "playa": "ساحل شاطئ بحر beach coast", "coast": "ساحل شاطئ بحر", "sea": "بحر ساحل شاطئ",
+  "island": "جزيره island", "desert": "صحراء كثبان رمال dunes", "mountain": "جبل جبال قمه",
+  "mountains": "جبل جبال", "montagne": "جبل جبال mountain", "montana": "جبل جبال mountain",
+  "oasis": "واحه نخيل palm", "heritage": "تراث اثري تاريخ قلعه قصر",
+  "patrimoine": "تراث اثري heritage", "patrimonio": "تراث اثري heritage",
+  "hotel": "فندق فنادق اقامه", "hotels": "فندق فنادق", "resort": "منتجع فندق",
+  "mosque": "مسجد جامع ديني", "mosquee": "مسجد mosque", "mezquita": "مسجد mosque",
+  "castle": "قلعه حصن fort", "fort": "قلعه حصن castle", "palace": "قصر palace",
+  "palais": "قصر palace", "palacio": "قصر palace", "waterfall": "شلال waterfall",
+  "valley": "وادي valley", "vallee": "وادي valley", "valle": "وادي valley",
+  "park": "منتزه حديقه", "garden": "حديقه منتزه", "museum": "متحف museum",
+  "musee": "متحف museum", "museo": "متحف museum", "history": "تاريخ تراث اثري",
+  "histoire": "تاريخ history", "historia": "تاريخ history", "old": "قديمه تاريخيه مدن",
+  "海滩": "ساحل شاطئ بحر beach", "沙漠": "صحراء كثبان desert", "山": "جبل جبال mountain",
+  "绿洲": "واحه نخيل oasis", "遗产": "تراث اثري heritage", "酒店": "فندق hotel",
+  "清真寺": "مسجد mosque", "城堡": "قلعه castle", "宫殿": "قصر palace", "瀑布": "شلال waterfall",
+  "ساحل": "ساحل شاطئ بحر beach", "پہاڑ": "جبل جبال mountain", "صحرا": "صحراء كثبان desert",
+  "ورثہ": "تراث heritage", "ہوٹل": "فندق hotel", "قلعہ": "قلعه حصن castle"
+};
+function placeHaystack(p, pack) {
+  var region = pack && (pack.regions || []).filter(function (r) { return r.name === p.region; })[0];
+  return normSearch([p.name, p.nameEn, p.city, p.region, region && region.nameEn, p.category,
+    catOf(p.category), p.summary, p.type === "hotel" ? "فندق hotel hôtel" : "معلم landmark site",
+    (p.amenities || []).join(" ")].filter(Boolean).join(" "));
+}
+function matchesQuery(p, pack, query) {
+  var terms = normSearch(query).split(" ").filter(Boolean);
+  if (!terms.length) return true;
+  var hay = placeHaystack(p, pack);
+  return terms.every(function (term) {
+    if (hay.indexOf(term) !== -1) return true;
+    var syn = SEARCH_SYNONYMS[term];
+    return !!syn && normSearch(syn).split(" ").some(function (w) { return w && hay.indexOf(w) !== -1; });
+  });
+}
+function searchPack(pack, query, limit) {
+  return allPlaces(pack).filter(function (p) { return matchesQuery(p, pack, query); }).slice(0, limit || 12);
+}
 function filteredPlaces(pack) {
   var list = (state.tab === "hotels" ? pack.hotels : pack.landmarks) || [];
-  var q = state.query.trim().toLowerCase();
   list = list.filter(function (p) {
     if (state.region && p.region !== state.region) return false;
     if (state.category && p.category !== state.category) return false;
-    if (q) {
-      var hay = [p.name, p.nameEn, p.city, p.region, p.category, p.summary].filter(Boolean).join(" ").toLowerCase();
-      if (hay.indexOf(q) === -1) return false;
-    }
-    return true;
+    return matchesQuery(p, pack, state.query);
   });
   if (state.sort === "name") list = list.slice().sort(function (a, b) { return nameOf(a).localeCompare(nameOf(b), state.lang); });
   else if (state.sort === "nearest" && state.pos) {
@@ -655,13 +737,16 @@ function renderHome(app) {
       '<option value="featured"' + (state.sort === "featured" ? " selected" : "") + ">" + t("sortFeatured") + "</option>" +
       '<option value="nearest"' + (state.sort === "nearest" ? " selected" : "") + ">" + t("sortNearest") + "</option>" +
       '<option value="name"' + (state.sort === "name" ? " selected" : "") + ">" + t("sortName") + "</option></select></div>" +
-      '<p class="result-line">' + resultsLabel(list.length) + " · " + esc(nameOf(pack)) + "</p></section>" +
+      '<p class="result-line">' + resultsLabel(list.length) + " · " + esc(nameOf(pack)) +
+      ' <span class="muted">· ' + esc(t("searchHint")) + "</span></p></section>" +
       (list.length ? '<div class="grid">' + list.map(function (p) { return cardHTML(p, pack.code); }).join("") + "</div>"
                    : '<div class="empty"><p>' + t("noResults") + "</p>" +
                      (state.query.trim() ? countries.filter(function (c) { return c.available !== false && c.code !== state.country; }).map(function (c) {
                        return '<p style="margin-top:12px"><button class="btn" data-search-other="' + esc(c.code) + '">' +
                          ICON.search + " " + t("searchInOther") + " " + esc(nameOf(c)) + ": «" + esc(state.query.trim()) + "»</button></p>";
                      }).join("") : "") + "</div>") +
+      (state.query.trim() ? '<div id="crossResults"></div>' +
+        '<p style="margin-top:14px;text-align:center"><button class="action-btn" id="suggestBtn">' + ICON.plus + t("suggestPlace") + "</button></p>" : "") +
       '<p class="footer-note">' + t("app") + " · " + t("version") + " " + esc(CFG.version || "1.0.0") +
       ' · <a href="privacy.html">' + t("privacy") + "</a></p>";
     startHero(slides);
@@ -696,9 +781,88 @@ function renderHome(app) {
       });
     });
     wireCards(app);
+    var suggestBtn = $("#suggestBtn", app);
+    if (suggestBtn) suggestBtn.addEventListener("click", function () { openSuggestSheet(); });
+    if (state.query.trim()) fillCrossResults(app, state.query.trim());
   }).catch(function () {
     app.innerHTML = '<div class="empty"><p>' + t("loadError") + '</p><p style="margin-top:12px"><button class="btn" id="retryBtn">' + t("retry") + "</button></p></div>";
     $("#retryBtn").addEventListener("click", render);
+  });
+}
+function fillCrossResults(app, query) {
+  var others = ((state.index && state.index.countries) || []).filter(function (c) {
+    return c.available !== false && c.code !== state.country;
+  });
+  if (!others.length) return;
+  Promise.all(others.map(function (c) {
+    return loadPack(c.code).then(function (pack) { return { meta: c, pack: pack, hits: searchPack(pack, query, 12) }; })
+      .catch(function () { return null; });
+  })).then(function (groups) {
+    var box = $("#crossResults", app);
+    if (!box || current().view !== "home" || state.query.trim() !== query) return;
+    groups = groups.filter(function (g) { return g && g.hits.length; });
+    if (!groups.length) { box.innerHTML = ""; return; }
+    box.innerHTML = groups.map(function (g) {
+      return '<section class="section"><h2>' + t("resultsInOther") + ": " + esc(nameOf(g.meta)) +
+        " (" + g.hits.length + ')</h2><div class="grid">' +
+        g.hits.map(function (p) { return cardHTML(p, g.pack.code); }).join("") + "</div></section>";
+    }).join("");
+    wireCards(box);
+  });
+}
+function openSuggestSheet() {
+  var countries = ((state.index && state.index.countries) || []).filter(function (c) { return c.available !== false; });
+  $("#sheet").innerHTML = '<div class="grab"></div><h2>' + t("suggestTitle") + "</h2>" +
+    '<form id="suggestForm" class="comment-form">' +
+    '<input name="name" placeholder="' + esc(t("suggestName")) + '" maxlength="80" required value="' + esc(state.query.trim()) + '">' +
+    '<input name="city" placeholder="' + esc(t("suggestCity")) + '" maxlength="80">' +
+    '<select name="country" class="sheet-select">' + countries.map(function (c) {
+      return '<option value="' + esc(c.code) + '"' + (state.country === c.code ? " selected" : "") + ">" + esc(nameOf(c)) + "</option>";
+    }).join("") + "</select>" +
+    '<textarea name="note" rows="3" placeholder="' + esc(t("suggestNote")) + '" maxlength="500"></textarea>' +
+    '<button class="btn" type="submit">' + t("suggestSend") + "</button>" +
+    '<p class="notice">' + t("pendingReview") + " — " + t("localNote") + "</p></form>";
+  $("#sheetWrap").hidden = false;
+  $("#suggestForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var fd = new FormData(e.target);
+    var all = store.get("suggestions", []);
+    all.unshift({
+      name: String(fd.get("name") || "").trim(), city: String(fd.get("city") || "").trim(),
+      country: String(fd.get("country") || state.country || ""), note: String(fd.get("note") || "").trim(),
+      status: "pending", date: new Date().toISOString().slice(0, 10)
+    });
+    store.set("suggestions", all); closeSheet(); toast(t("suggestSaved"));
+  });
+}
+function downloadJSON(filename, data) {
+  var blob = new Blob([JSON.stringify(data, null, 1)], { type: "application/json" });
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = filename;
+  document.body.appendChild(a); a.click();
+  setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 400);
+}
+function renderSuggestions(app) {
+  var all = store.get("suggestions", []);
+  app.innerHTML = '<div class="page-head"><h1>' + t("mySuggestions") + "</h1></div>" +
+    (all.length ? '<div class="list-rows">' + all.map(function (sg, i) {
+      var meta = countryMeta(sg.country);
+      return '<div class="plan-card"><b>' + esc(sg.name) + '</b> <span class="soon">' + t("pendingReview") + "</span>" +
+        '<p class="muted small">' + esc([sg.city, meta ? nameOf(meta) : sg.country, sg.date].filter(Boolean).join(" · ")) + "</p>" +
+        (sg.note ? "<p>" + esc(sg.note) + "</p>" : "") +
+        '<button class="mini-btn" data-del-suggest="' + i + '">' + t("remove") + "</button></div>";
+    }).join("") + "</div>" : '<div class="empty">' + t("emptySuggest") + "</div>") +
+    '<p style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap">' +
+    '<button class="btn" id="suggestNewBtn">' + ICON.plus + t("suggestPlace") + "</button>" +
+    (all.length ? '<button class="btn secondary" id="suggestExportBtn">' + t("exportJson") + "</button>" : "") + "</p>";
+  $("#suggestNewBtn").addEventListener("click", openSuggestSheet);
+  var ex = $("#suggestExportBtn");
+  if (ex) ex.addEventListener("click", function () { downloadJSON("rahhal-suggestions.json", store.get("suggestions", [])); });
+  app.querySelectorAll("[data-del-suggest]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var list = store.get("suggestions", []); list.splice(+b.dataset.delSuggest, 1);
+      store.set("suggestions", list); render();
+    });
   });
 }
 var searchTimer = null;
@@ -727,7 +891,7 @@ function renderCountry(app, code) {
     var counts = meta.counts || {};
     app.innerHTML =
       '<div class="page-head"><h1>' + esc(nameOf(pack)) + "</h1>" +
-      (pack.capital ? '<p class="muted">' + t("capital") + ": " + esc(state.lang === "en" && pack.capitalEn ? pack.capitalEn : pack.capital) + "</p>" : "") +
+      (pack.capital ? '<p class="muted">' + t("capital") + ": " + esc(capitalOf(pack)) + "</p>" : "") +
       '<div class="chips">' +
       "<span>" + (counts.landmarks != null ? counts.landmarks : (pack.landmarks || []).length) + " " + t("landmarks") + "</span>" +
       "<span>" + (counts.hotels != null ? counts.hotels : (pack.hotels || []).length) + " " + t("hotels") + "</span>" +
@@ -744,7 +908,7 @@ function renderCountry(app, code) {
         var n = allPlaces(pack).filter(function (p) { return p.region === r.name; }).length;
         return '<button class="region-card" data-region="' + esc(r.name) + '">' +
           (imgs[0] ? '<img src="' + esc(imgs[0].url) + '" alt="" loading="lazy" style="width:100%;height:86px;object-fit:cover;border-radius:10px;margin-bottom:8px" onerror="this.remove()">' : "") +
-          "<b>" + esc(nameOf(r)) + "</b><small>" + esc(regionTaglineOf(r) || (state.lang === "en" ? (r.capitalEn || "") : (r.capital || ""))) +
+          "<b>" + esc(nameOf(r)) + "</b><small>" + esc(regionTaglineOf(r) || capitalOf(r)) +
           (n ? " · " + resultsLabel(n) : "") +
           (imgs.length > 1 ? " · " + imgs.length + " " + t("photos") : "") + "</small></button>";
       }).join("") + "</div></section>" +
@@ -770,9 +934,25 @@ function renderRegion(app, code, regionName) {
     app.innerHTML =
       '<div class="page-head"><h1>' + esc(nameOf(region)) + "</h1>" +
       (regionTaglineOf(region) ? '<p class="muted">' + esc(regionTaglineOf(region)) + "</p>" : "") +
-      (region.capital ? '<p class="muted">' + t("capital") + ": " + esc(state.lang === "en" && region.capitalEn ? region.capitalEn : region.capital) + "</p>" : "") + "</div>" +
+      (region.capital ? '<p class="muted">' + t("capital") + ": " + esc(capitalOf(region)) + "</p>" : "") + "</div>" +
       (gallery.length ? '<section class="section"><h2>' + t("regionGallery") + "</h2>" + galleryHTML(gallery, nameOf(region)) + "</section>" : "") +
       (region.about ? '<section class="panel"><p>' + esc(region.about) + "</p></section>" : "") +
+      (region.profile ? '<section class="panel"><h2>' + t("profile") + "</h2>" +
+        (region.profile.summary ? "<p><b>" + esc(region.profile.summary) + "</b></p>" : "") +
+        ["location","climate","terrain","history","economy","aboutEn"].map(function (k) {
+          return region.profile[k] && !(k === "aboutEn" && state.lang === "ar") ? "<p>" + esc(region.profile[k]) + "</p>" : "";
+        }).join("") +
+        ((region.profile.facts || []).length ? '<ul class="facts">' + region.profile.facts.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>" : "") +
+        ((region.profile.highlights || []).length ? '<div class="chips">' + region.profile.highlights.map(function (h) { return "<span>" + esc(h) + "</span>"; }).join("") + "</div>" : "") +
+        "</section>" : "") +
+      (region.culture ? '<section class="panel"><h2>' + t("culture") + "</h2>" +
+        ["clothing","food"].map(function (k) {
+          var c = region.culture[k]; if (!c) return "";
+          return "<h3 style=\"margin-top:10px\">" + t(k) + (c.title ? " — " + esc(c.title) : "") + "</h3>" +
+            (c.text ? "<p>" + esc(c.text) + "</p>" : "") +
+            (c.photo && c.photo.url ? '<img src="' + esc(c.photo.url) + '" alt="" loading="lazy" style="width:100%;max-height:280px;object-fit:cover;border-radius:12px;margin-top:8px" onerror="this.remove()">' +
+              (c.photo.author ? '<p class="muted small">' + t("photoBy") + ": " + esc(c.photo.author) + (c.photo.license ? " · " + esc(c.photo.license) : "") + "</p>" : "") : "");
+        }).join("") + "</section>" : "") +
       '<section class="section"><h2>' + t("placesInRegion") + " (" + places.length + ")</h2>" +
       (places.length ? '<div class="grid">' + places.map(function (p) { return cardHTML(p, code); }).join("") + "</div>"
                      : '<div class="empty">' + t("noResults") + "</div>") + "</section>" +
@@ -798,12 +978,94 @@ function speak(text) {
   if (!("speechSynthesis" in window)) return;
   if (state.speaking) { speechSynthesis.cancel(); state.speaking = false; render(); return; }
   var u = new SpeechSynthesisUtterance(text);
-  u.lang = state.lang === "en" ? "en-US" : "ar-SA";
+  u.lang = langMeta().voice;
   u.rate = 0.95;
   u.onend = u.onerror = function () { state.speaking = false; var b = $("#listenBtn"); if (b) b.innerHTML = ICON.sound + t("listen"); };
   speechSynthesis.cancel(); speechSynthesis.speak(u);
   state.speaking = true;
   var b = $("#listenBtn"); if (b) b.innerHTML = ICON.sound + t("stop");
+}
+function nearestHTML(pack, p, code) {
+  if (p.lat == null || p.lng == null) return "";
+  var near = allPlaces(pack).filter(function (x) { return x.id !== p.id && x.lat != null && x.lng != null; })
+    .map(function (x) { return { p: x, km: haversine(+p.lat, +p.lng, +x.lat, +x.lng) }; })
+    .sort(function (a, b) { return a.km - b.km; }).slice(0, 3);
+  if (!near.length) return "";
+  return '<h2 style="margin-top:16px">' + t("nearestPlaces") + '</h2><div class="near-list">' +
+    near.map(function (n) {
+      var d = n.km < 1 ? Math.round(n.km * 1000) + " " + t("m") : (n.km < 10 ? n.km.toFixed(1) : Math.round(n.km)) + " " + t("km");
+      return '<button data-place="' + esc(n.p.id) + '" data-code="' + esc(code) + '"><span>' + esc(nameOf(n.p)) +
+        '</span><b>' + esc(d) + "</b></button>";
+    }).join("") + "</div>";
+}
+function placeUrl(code, id) {
+  return location.origin + location.pathname + "?c=" + encodeURIComponent(code) + "&p=" + encodeURIComponent(id);
+}
+function openShareSheet(code, p) {
+  var url = placeUrl(code, p.id);
+  var qr = window.RahhalQR ? window.RahhalQR.toSVG(url, 220) : "";
+  $("#sheet").innerHTML = '<div class="grab"></div><h2>' + t("share") + ": " + esc(nameOf(p)) + "</h2>" +
+    (qr ? '<div class="qr-box">' + qr + '<p class="muted small">' + t("scanQr") + "</p></div>" : "") +
+    '<p class="share-url" dir="ltr">' + esc(url) + "</p>" +
+    '<div class="actions" style="justify-content:center">' +
+    (navigator.share ? '<button class="btn" id="shareNativeBtn">' + ICON.share + t("share") + "</button>" : "") +
+    '<button class="btn secondary" id="shareCopyBtn">' + t("copyLink") + "</button></div>";
+  $("#sheetWrap").hidden = false;
+  var nb = $("#shareNativeBtn");
+  if (nb) nb.addEventListener("click", function () {
+    navigator.share({ title: nameOf(p), text: nameOf(p) + " — " + t("app"), url: url }).catch(function () {});
+  });
+  $("#shareCopyBtn").addEventListener("click", function () {
+    if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { toast(t("linkCopied")); });
+    else toast(url);
+  });
+}
+
+var currentAudio = null;
+function fmtTime(sec) { sec = Math.max(0, Math.floor(sec || 0)); return Math.floor(sec / 60) + ":" + ("0" + (sec % 60)).slice(-2); }
+function stopAudio() { if (currentAudio) { try { currentAudio.pause(); } catch (e) {} currentAudio = null; } }
+function wireAudio(p) {
+  var btn = $("#audioBtn"); if (!btn || !p.audio) return;
+  var seek = $("#audioSeek"), timeEl = $("#audioTime");
+  var lang = state.lang === "en" && p.audio.en ? "en" : "ar";
+  var a = p.audio[lang] || p.audio.ar; if (!a) return;
+  var offset = 0, dur = a.duration || 0;
+  var audio = new Audio(); audio.preload = "metadata"; currentAudio = audio;
+  var triedSprite = false;
+  function setSrc() { audio.src = a.file; }
+  audio.addEventListener("error", function () {
+    var web = a.web || {};
+    if (!triedSprite && web.spriteUrl && web.spritePublishedInRepo) {
+      triedSprite = true; offset = web.spriteStartSec || 0;
+      audio.src = web.spriteUrl;
+      audio.addEventListener("loadedmetadata", function once() {
+        audio.removeEventListener("loadedmetadata", once);
+        try { audio.currentTime = offset; } catch (e) {}
+        audio.play().catch(function () {});
+      });
+    } else {
+      btn.innerHTML = ICON.sound + t("listen");
+      speak([nameOf(p), p.summary, p.description].filter(Boolean).join(". "));
+    }
+  });
+  audio.addEventListener("timeupdate", function () {
+    var cur = Math.max(0, audio.currentTime - offset);
+    if (dur && cur >= dur) { audio.pause(); btn.innerHTML = ICON.sound + t("play"); }
+    if (seek && dur) seek.value = Math.min(100, cur / dur * 100);
+    if (timeEl) timeEl.textContent = fmtTime(cur) + (dur ? " / " + fmtTime(dur) : "");
+  });
+  audio.addEventListener("ended", function () { btn.innerHTML = ICON.sound + t("play"); });
+  if (seek) seek.addEventListener("input", function () {
+    if (dur) { try { audio.currentTime = offset + dur * seek.value / 100; } catch (e) {} }
+  });
+  btn.addEventListener("click", function () {
+    if (!audio.src) setSrc();
+    if (audio.paused) {
+      if (offset && audio.currentTime < offset) { try { audio.currentTime = offset; } catch (e) {} }
+      audio.play().then(function () { btn.innerHTML = ICON.sound + t("pause"); }).catch(function () {});
+    } else { audio.pause(); btn.innerHTML = ICON.sound + t("play"); }
+  });
+  if (timeEl && dur) timeEl.textContent = "0:00 / " + fmtTime(dur);
 }
 function renderPlace(app, code, id) {
   app.innerHTML = '<div class="loading"><p>' + t("loading") + "</p></div>";
@@ -812,13 +1074,16 @@ function renderPlace(app, code, id) {
     if (!p) { app.innerHTML = '<div class="empty">' + t("noResults") + "</div>"; return; }
     var key = keyOf(code, id);
     var fav = store.get("favorites", []).indexOf(key) !== -1;
+    var liked = store.get("likes", []).indexOf(key) !== -1;
     var vis = store.get("visited", []).indexOf(key) !== -1;
     var images = placeImages(p);
     var isHotel = p.type === "hotel";
     var mapUrl = p.mapUrl || (p.lat != null && p.lng != null ? "https://www.google.com/maps/search/?api=1&query=" + p.lat + "," + p.lng : "");
     var dirUrl = p.lat != null && p.lng != null ? "https://www.google.com/maps/dir/?api=1&destination=" + p.lat + "," + p.lng : mapUrl;
     var phone = String(p.contact || "").replace(/[^\d+]/g, "");
-    var wa = phone.replace(/\D/g, "").length >= 9 ? "https://wa.me/" + phone.replace(/\D/g, "") + "?text=" + encodeURIComponent((state.lang === "en" ? "Hello, I would like to book at " : "مرحباً، أرغب بالحجز في ") + p.name) : "";
+    var waNum = phone.replace(/\D/g, "");
+    var waOk = p.whatsappUrl || /^(9677|9665)\d{8}$/.test(waNum);
+    var wa = waOk ? "https://wa.me/" + waNum + "?text=" + encodeURIComponent((state.lang === "ar" ? "مرحباً، أرغب بالحجز في " : "Hello, I would like to book at ") + p.name) : "";
     var ratings = store.get("ratings", {}); var myRate = ratings[key] || 0;
     var comments = (store.get("comments", {})[key]) || [];
     var osm = p.lat != null && p.lng != null
@@ -836,7 +1101,8 @@ function renderPlace(app, code, id) {
         (p.googleRating ? ' <span class="muted small">' + t("googleRating") + ": " + esc(p.googleRating) + "</span>" : "") + "</p>" : "") +
       "</div>" +
       '<div class="actions">' +
-      '<button class="action-btn' + (fav ? " on" : "") + '" id="favBtn">' + ICON.heart + t("favorite") + "</button>" +
+      '<button class="action-btn' + (fav ? " on" : "") + '" id="favBtn">' + ICON.bookmark + t("favorite") + "</button>" +
+      '<button class="action-btn like-btn' + (liked ? " on" : "") + '" id="likeBtn">' + ICON.heart + t("like") + "</button>" +
       '<button class="action-btn' + (vis ? " on" : "") + '" id="visBtn">' + ICON.check + t("visited") + "</button>" +
       '<button class="action-btn" id="planBtn">' + ICON.plan + t("addPlan") + "</button>" +
       '<button class="action-btn" id="shareBtn">' + ICON.share + t("share") + "</button>" +
@@ -844,9 +1110,25 @@ function renderPlace(app, code, id) {
       (dirUrl ? '<a class="action-btn primary" href="' + esc(dirUrl) + '" target="_blank" rel="noopener">' + ICON.pin + t("directions") + "</a>" : "") +
       (isHotel && wa ? '<a class="action-btn gold" href="' + esc(wa) + '" target="_blank" rel="noopener">' + t("bookWhats") + "</a>" : "") +
       "</div>" +
+      (state.lang !== "ar" && t("contentArabicNote") ? '<p class="notice">' + esc(t("contentArabicNote")) + "</p>" : "") +
       (p.summary || p.description ? '<section class="panel"><h2>' + t("description") + "</h2>" +
-        (p.summary ? "<p><b>" + esc(p.summary) + "</b></p>" : "") +
+        (state.lang !== "ar" && p.summaryEn ? "<p><b>" + esc(p.summaryEn) + "</b></p>" : (p.summary ? "<p><b>" + esc(p.summary) + "</b></p>" : "")) +
+        (p.founded ? "<p><b>" + t("founded") + ":</b> " + esc(p.founded) + "</p>" : "") +
         (p.description ? "<p>" + esc(p.description) + "</p>" : "") + "</section>" : "") +
+      (p.audio ? '<section class="panel"><h2>' + t("narration") + '</h2><div class="audio-player">' +
+        '<button class="btn" id="audioBtn">' + ICON.sound + t("play") + '</button>' +
+        '<input type="range" id="audioSeek" min="0" max="100" value="0" aria-label="seek">' +
+        '<span class="muted small" id="audioTime" dir="ltr">0:00</span></div></section>' : "") +
+      ((p.videos || []).length ? '<section class="panel"><h2>' + t("videos") + '</h2><div class="video-list">' +
+        p.videos.map(function (v) {
+          var m = String(v.url || "").match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]+)/);
+          return m ? '<div class="video-embed"><iframe loading="lazy" allowfullscreen title="' + esc(v.title || "") + '" src="https://www.youtube-nocookie.com/embed/' + m[1] + '"></iframe><p class="muted small">' + esc(v.title || "") + (v.source ? " · " + esc(v.source) : "") + "</p></div>"
+                   : '<p><a class="action-btn" href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(v.title || v.url) + (v.source ? " · " + esc(v.source) : "") + "</a></p>";
+        }).join("") + "</div></section>" : "") +
+      ((p.socialLinks || []).length ? '<section class="panel"><h2>' + t("social") + '</h2><div class="actions">' +
+        p.socialLinks.slice(0, 12).map(function (l) {
+          return '<a class="action-btn" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc((l.platform || "") + (l.author ? " · " + l.author : "")) + "</a>";
+        }).join("") + "</div></section>" : "") +
       (p.history ? '<section class="panel"><h2>' + t("history") + "</h2><p>" + esc(p.history) + "</p></section>" : "") +
       (p.importance ? '<section class="panel"><h2>' + t("importance") + "</h2><p>" + esc(p.importance) + "</p></section>" : "") +
       ((p.facts || []).length ? '<section class="panel"><h2>' + t("facts") + '</h2><ul class="facts">' +
@@ -860,13 +1142,37 @@ function renderPlace(app, code, id) {
             (r.price == null ? '<span class="price">' + t("priceOnContact") + "</span>"
                              : '<span class="price">' + esc(r.price) + " " + esc(p.currency || "") + "</span>") + "</div>";
         }).join("") + "</div></section>" : "") +
-      (isHotel && (p.contact || p.officialUrl) ? '<section class="panel"><h2>' + t("contact") + "</h2>" +
-        (p.contact ? "<p>" + esc(p.contact) + "</p>" : "") +
-        (p.officialUrl ? '<p style="margin-top:8px"><a class="action-btn" href="' + esc(p.officialUrl) + '" target="_blank" rel="noopener">' + t("officialSite") + "</a></p>" : "") +
+      (isHotel ? '<section class="panel"><h2>' + t("bookTitle") + "</h2>" +
+        (wa ? '<form id="bookForm" class="book-form">' +
+          '<label>' + t("guestName") + '<input name="gname" required maxlength="60" autocomplete="name"></label>' +
+          '<label>' + t("phone") + '<input name="gphone" required maxlength="20" inputmode="tel" autocomplete="tel"></label>' +
+          '<label>' + t("arrival") + '<input name="arrival" type="date"></label>' +
+          '<label>' + t("nights") + '<input name="nights" type="number" min="1" max="60" value="1"></label>' +
+          '<label>' + t("guests") + '<input name="guests" type="number" min="1" max="20" value="2"></label>' +
+          '<button class="btn gold-btn" type="submit">' + t("bookSend") + "</button></form>" +
+          '<p class="notice">' + t("bookNote") + "</p>"
+        : '<p class="notice">' + t("bookNoWhats") + "</p>" +
+          '<div class="actions">' +
+          (p.officialUrl ? '<a class="action-btn primary" href="' + esc(p.officialUrl) + '" target="_blank" rel="noopener">' + t("contactHotel") + " · " + t("officialSite") + "</a>" : "") +
+          (mapUrl ? '<a class="action-btn" href="' + esc(mapUrl) + '" target="_blank" rel="noopener">' + ICON.pin + t("contactHotel") + " · " + t("openMap") + "</a>" : "") +
+          "</div>") +
+        ((p.contact || p.officialUrl) ? '<h2 style="margin-top:16px">' + t("contact") + "</h2>" +
+          (p.contact ? '<p dir="ltr" style="text-align:start">' + esc(p.contact) + "</p>" : "") +
+          (p.officialUrl ? '<p style="margin-top:8px"><a class="action-btn" href="' + esc(p.officialUrl) + '" target="_blank" rel="noopener">' + t("officialSite") + "</a></p>" : "") : "") +
         "</section>" : "") +
       (osm || mapUrl ? '<section class="panel"><h2>' + t("location") + "</h2>" +
-        (osm ? '<iframe class="map-frame" loading="lazy" title="' + esc(t("location")) + '" src="' + esc(osm) + '"></iframe>' : "") +
-        (mapUrl ? '<p style="margin-top:10px"><a class="action-btn" href="' + esc(mapUrl) + '" target="_blank" rel="noopener">' + ICON.pin + t("openMap") + "</a></p>" : "") +
+        (state.pos && distLabel(p) ? '<p class="muted">' + esc(distLabel(p)) + " " + t("awayFromYou") + "</p>"
+          : '<p style="margin-bottom:10px"><button class="action-btn" id="placeLocateBtn">' + ICON.target + t("locateMe") + "</button></p>") +
+        (osm ? '<iframe class="map-frame" id="osmFrame" loading="lazy" title="' + esc(t("location")) + '" src="' + esc(osm) + '"></iframe>' +
+          '<div class="map-fallback" id="mapFallback" hidden><p>' + t("mapFail") + "</p></div>" : "") +
+        (p.lat != null && p.lng != null ? '<p class="coords" dir="ltr">' + t("coords") + ": " + (+p.lat).toFixed(5) + ", " + (+p.lng).toFixed(5) + "</p>" : "") +
+        '<div class="actions">' +
+        (mapUrl ? '<a class="action-btn primary" href="' + esc(mapUrl) + '" target="_blank" rel="noopener">' + ICON.pin + t("openMap") + "</a>" : "") +
+        (dirUrl ? '<a class="action-btn" href="' + esc(dirUrl) + '" target="_blank" rel="noopener">' + t("directions") + "</a>" : "") +
+        (p.lat != null ? '<button class="action-btn" id="copyCoordsBtn">' + t("copyCoords") + "</button>" : "") +
+        (osm ? '<button class="action-btn" id="mapFailBtn">' + t("mapFailBtn") + "</button>" : "") +
+        "</div>" +
+        (nearestHTML(pack, p, code)) +
         "</section>" : "") +
       '<section class="panel"><h2>' + t("rate") + '</h2><div class="rate-row" id="rateRow">' +
       [1, 2, 3, 4, 5].map(function (n) { return '<button data-rate="' + n + '" class="' + (n <= myRate ? "on" : "") + '" aria-label="' + n + '">★</button>'; }).join("") +
@@ -885,27 +1191,98 @@ function renderPlace(app, code, id) {
         }).join("") + "</div>" : "");
     wireGalleries(app);
     $("#favBtn").addEventListener("click", function () { toast(toggleList("favorites", key) ? t("addedFav") : t("removedFav")); render(); });
+    $("#likeBtn").addEventListener("click", function () { toast(toggleList("likes", key) ? t("addedLike") : t("removedLike")); render(); });
+    wireCards(app);
+    var bookForm = $("#bookForm");
+    if (bookForm) bookForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var fd = new FormData(bookForm);
+      var lines = [
+        (state.lang === "ar" ? "مرحباً، أرغب بطلب حجز في " : "Hello, I would like to book at ") + p.name,
+        t("guestName").replace(" *", "") + ": " + String(fd.get("gname") || "").trim(),
+        t("phone").replace(" *", "") + ": " + String(fd.get("gphone") || "").trim()
+      ];
+      if (fd.get("arrival")) lines.push(t("arrival") + ": " + fd.get("arrival"));
+      lines.push(t("nights") + ": " + (fd.get("nights") || 1));
+      lines.push(t("guests") + ": " + (fd.get("guests") || 2));
+      window.open("https://wa.me/" + phone.replace(/\D/g, "") + "?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
+    });
+    var mapFailBtn = $("#mapFailBtn");
+    if (mapFailBtn) mapFailBtn.addEventListener("click", function () {
+      var frame = $("#osmFrame"), fb = $("#mapFallback");
+      if (frame) frame.hidden = true;
+      if (fb) fb.hidden = false;
+      mapFailBtn.hidden = true;
+    });
+    var copyCoordsBtn = $("#copyCoordsBtn");
+    if (copyCoordsBtn) copyCoordsBtn.addEventListener("click", function () {
+      var txt = (+p.lat).toFixed(5) + ", " + (+p.lng).toFixed(5);
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function () { toast(t("linkCopied")); });
+      else toast(txt);
+    });
+    var placeLocateBtn = $("#placeLocateBtn");
+    if (placeLocateBtn) placeLocateBtn.addEventListener("click", function () { locate(false); });
     $("#visBtn").addEventListener("click", function () { toast(toggleList("visited", key) ? t("addedVisited") : t("removedVisited")); render(); });
     $("#planBtn").addEventListener("click", function () { openPlanSheet(code, p); });
-    $("#shareBtn").addEventListener("click", function () {
-      var data = { title: nameOf(p), text: nameOf(p) + " — " + t("app"), url: location.href };
-      if (navigator.share) navigator.share(data).catch(function () {});
-      else if (navigator.clipboard) navigator.clipboard.writeText(data.url).then(function () { toast(t("linkCopied")); });
-    });
+    $("#shareBtn").addEventListener("click", function () { openShareSheet(code, p); });
     $("#listenBtn").addEventListener("click", function () {
-      speak([nameOf(p), p.summary, p.description, p.history].filter(Boolean).join(". "));
+      var ab = $("#audioBtn");
+      if (ab) { ab.click(); ab.scrollIntoView({ behavior: "smooth", block: "center" }); }
+      else speak([nameOf(p), p.summary, p.description, p.history].filter(Boolean).join(". "));
     });
+    wireAudio(p);
+    if (AUTH_ON) {
+      RahhalAuth.recordVisit(key).catch(function () {});
+      RahhalAuth.getPlaceSocial(key).then(function (soc) {
+        var sec = document.createElement("section"); sec.className = "panel";
+        sec.innerHTML = "<h2>" + t("sharedNote") + "</h2>" +
+          '<p class="muted">' + t("avgRating") + ": " + (soc.ratingCount ? soc.ratingAverage + " (" + soc.ratingCount + ")" : "—") +
+          " · " + soc.hearts + " " + t("heartsShared") + " · " + soc.visits + " " + t("visits") + "</p>" +
+          '<div class="actions"><button class="action-btn' + (soc.myHeart ? " on" : "") + '" id="sharedHeartBtn">' + ICON.heart + t("like") + "</button></div>" +
+          soc.comments.map(function (c) {
+            return '<div class="comment"><b>' + esc(c.name || "") + "</b> <small>" + esc(String(c.date || "").slice(0, 10)) + "</small><p>" + esc(c.text || "") + "</p>" +
+              (c.mine ? '<button class="action-btn" data-del-comment="' + esc(c.id) + '">' + t("deleteMine") + "</button>"
+                      : '<button class="action-btn" data-report-comment="' + esc(c.id) + '">' + t("report") + "</button>") + "</div>";
+          }).join("");
+        var ratePanel = $("#rateRow"); if (ratePanel) ratePanel.closest("section").after(sec);
+        var hb = $("#sharedHeartBtn", sec);
+        if (hb) hb.addEventListener("click", function () {
+          if (!RahhalAuth.user) { toast(t("needLogin")); nav({ view: "login" }); return; }
+          RahhalAuth.toggleHeart(key).then(render).catch(function (e) { toast(String(e.message || e)); });
+        });
+        sec.querySelectorAll("[data-del-comment]").forEach(function (b) {
+          b.addEventListener("click", function () { RahhalAuth.deleteComment(b.dataset.delComment).then(render).catch(function (e) { toast(String(e.message || e)); }); });
+        });
+        sec.querySelectorAll("[data-report-comment]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            if (!RahhalAuth.user) { toast(t("needLogin")); nav({ view: "login" }); return; }
+            RahhalAuth.reportComment(key, b.dataset.reportComment, "").then(function () { toast(t("report")); }).catch(function (e) { toast(String(e.message || e)); });
+          });
+        });
+      }).catch(function () {});
+    }
+
     app.querySelectorAll("[data-rate]").forEach(function (b) {
       b.addEventListener("click", function () {
+        if (AUTH_ON) {
+          if (!RahhalAuth.user) { toast(t("needLogin")); nav({ view: "login" }); return; }
+          RahhalAuth.setRating(key, +b.dataset.rate).then(render).catch(function (e) { toast(String(e.message || e)); });
+          return;
+        }
         var r = store.get("ratings", {}); r[key] = +b.dataset.rate; store.set("ratings", r); render();
       });
     });
     $("#commentForm").addEventListener("submit", function (e) {
       e.preventDefault();
       var fd = new FormData(e.target);
+      if (AUTH_ON) {
+        if (!RahhalAuth.user) { toast(t("needLogin")); nav({ view: "login" }); return; }
+        RahhalAuth.postComment(key, String(fd.get("text") || "")).then(render).catch(function (err) { toast(String(err.message || err)); });
+        return;
+      }
       var all = store.get("comments", {});
       all[key] = all[key] || [];
-      all[key].unshift({ name: String(fd.get("name") || "").trim() || "—", text: String(fd.get("text") || "").trim(), date: new Date().toLocaleDateString(state.lang === "en" ? "en" : "ar") });
+      all[key].unshift({ name: String(fd.get("name") || "").trim() || "—", text: String(fd.get("text") || "").trim(), date: new Date().toLocaleDateString(langMeta().locale) });
       store.set("comments", all); render();
     });
   }).catch(function () { app.innerHTML = '<div class="empty">' + t("loadError") + "</div>"; });
@@ -960,6 +1337,21 @@ function renderListPage(app, listName, title, emptyText) {
     wireCards(app);
   });
 }
+function planDayItems(pl, day) {
+  pl.assign = pl.assign || {};
+  return (pl.items || []).filter(function (k) { return (pl.assign[k] || 1) === day; });
+}
+function dayDistanceKm(items, byKey) {
+  var total = 0, prev = null;
+  items.forEach(function (k) {
+    var it = byKey[k];
+    if (it && it.p.lat != null && it.p.lng != null) {
+      if (prev) total += haversine(prev.lat, prev.lng, +it.p.lat, +it.p.lng);
+      prev = { lat: +it.p.lat, lng: +it.p.lng };
+    }
+  });
+  return total;
+}
 function renderPlans(app) {
   var plans = store.get("plans", []);
   var keys = [];
@@ -967,54 +1359,205 @@ function renderPlans(app) {
   resolveKeys(keys).then(function (items) {
     var byKey = {};
     items.forEach(function (it) { byKey[keyOf(it.code, it.p.id)] = it; });
+    function savePlans(all) { store.set("plans", all); render(); }
     app.innerHTML = '<div class="page-head"><h1>' + t("myPlans") + "</h1></div>" +
+      '<p class="muted small">' + t("plannerNote") + "</p>" +
+      (store.get("favorites", []).length ?
+        '<p style="margin-top:12px"><button class="btn secondary" id="planFromFav">' + ICON.bookmark + t("fromFavorites") + "</button></p>" : "") +
       (plans.length ? '<div class="list-rows">' + plans.map(function (pl, i) {
-        return '<div class="plan-card"><b>' + esc(pl.name) + '</b> <button class="mini-btn" data-del-plan="' + i + '">' + t("remove") + "</button><ul>" +
-          (pl.items || []).map(function (k, j) {
-            var it = byKey[k];
-            return "<li>" + (it ? '<button data-place="' + esc(it.p.id) + '" data-code="' + esc(it.code) + '" style="font-weight:700;color:var(--teal-dark)">' + esc(nameOf(it.p)) + "</button>" : esc(k)) +
-              ' <button class="mini-btn" data-del-item="' + i + ":" + j + '">' + t("remove") + "</button></li>";
-          }).join("") + "</ul></div>";
+        var days = Math.max(1, Math.min(14, pl.days || 1));
+        var dayBlocks = "";
+        for (var d = 1; d <= days; d++) {
+          var dayItems = planDayItems(pl, d);
+          var dist = dayDistanceKm(dayItems, byKey);
+          dayBlocks += '<div class="plan-day"><h3>' + (state.lang === "zh" ? t("day") + d + "天" : t("day") + " " + d) +
+            (dayItems.length > 1 ? ' <span class="muted small">· ' + t("approxTotal") + ": " +
+              (dist < 10 ? dist.toFixed(1) : Math.round(dist)) + " " + t("km") + "</span>" : "") + "</h3>" +
+            (dayItems.length ? "<ol>" + dayItems.map(function (k, j) {
+              var it = byKey[k];
+              var leg = "";
+              if (j > 0) {
+                var prevIt = byKey[dayItems[j - 1]];
+                if (it && prevIt && it.p.lat != null && prevIt.p.lat != null) {
+                  var km = haversine(+prevIt.p.lat, +prevIt.p.lng, +it.p.lat, +it.p.lng);
+                  leg = ' <span class="muted small">(' + (km < 10 ? km.toFixed(1) : Math.round(km)) + " " + t("km") + ")</span>";
+                }
+              }
+              return "<li>" + (it ? '<button data-place="' + esc(it.p.id) + '" data-code="' + esc(it.code) + '" class="plan-place">' + esc(nameOf(it.p)) + "</button>" : esc(k)) + leg +
+                ' <span class="plan-ops">' +
+                (j > 0 ? '<button class="mini-btn" data-move="' + i + ":" + d + ":" + j + ':-1" aria-label="' + esc(t("moveUp")) + '">↑</button>' : "") +
+                (j < dayItems.length - 1 ? '<button class="mini-btn" data-move="' + i + ":" + d + ":" + j + ':1" aria-label="' + esc(t("moveDown")) + '">↓</button>' : "") +
+                (d < days ? '<button class="mini-btn" data-nextday="' + i + ":" + esc(k) + '">' + t("nextDay") + "</button>" : "") +
+                '<button class="mini-btn" data-del-item="' + i + ":" + esc(k) + '">' + t("remove") + "</button></span></li>";
+            }).join("") + "</ol>" : '<p class="muted small">—</p>') + "</div>";
+        }
+        return '<div class="plan-card"><div class="plan-head"><b>' + esc(pl.name) + "</b>" +
+          '<button class="mini-btn" data-del-plan="' + i + '">' + t("remove") + "</button></div>" +
+          ((pl.items || []).length ? "" : '<p class="muted small">' + t("planEmptyItems") + "</p>") +
+          '<div class="plan-tools"><label>' + t("daysCount") +
+          ' <input type="number" min="1" max="14" value="' + days + '" data-plan-days="' + i + '"></label>' +
+          ((pl.items || []).length > 1 ? '<button class="action-btn" data-auto="' + i + '">' + t("autoDistribute") + "</button>" : "") +
+          "</div>" + dayBlocks + "</div>";
       }).join("") + "</div>" : '<div class="empty">' + t("emptyPlans") + "</div>") +
       '<form id="planForm" class="comment-form" style="margin-top:16px"><input name="name" placeholder="' + esc(t("planName")) + '" maxlength="60" required>' +
       '<button class="btn" type="submit">' + t("newPlan") + "</button></form>";
     wireCards(app);
+    var fromFav = $("#planFromFav");
+    if (fromFav) fromFav.addEventListener("click", function () {
+      var all = store.get("plans", []);
+      var favs = store.get("favorites", []).slice();
+      all.push({ name: t("fromFavorites"), items: favs, days: Math.max(1, Math.ceil(favs.length / 3)), assign: {} });
+      savePlans(all);
+    });
     app.querySelectorAll("[data-del-plan]").forEach(function (b) {
       b.addEventListener("click", function () {
-        var all = store.get("plans", []); all.splice(+b.dataset.delPlan, 1); store.set("plans", all); render();
+        var all = store.get("plans", []); all.splice(+b.dataset.delPlan, 1); savePlans(all);
       });
     });
     app.querySelectorAll("[data-del-item]").forEach(function (b) {
       b.addEventListener("click", function () {
-        var parts = b.dataset.delItem.split(":");
-        var all = store.get("plans", []); all[+parts[0]].items.splice(+parts[1], 1); store.set("plans", all); render();
+        var cut = b.dataset.delItem.indexOf(":");
+        var pi = +b.dataset.delItem.slice(0, cut), key = b.dataset.delItem.slice(cut + 1);
+        var all = store.get("plans", []);
+        all[pi].items = (all[pi].items || []).filter(function (k) { return k !== key; });
+        if (all[pi].assign) delete all[pi].assign[key];
+        savePlans(all);
+      });
+    });
+    app.querySelectorAll("[data-plan-days]").forEach(function (inp) {
+      inp.addEventListener("change", function () {
+        var all = store.get("plans", []);
+        var days = Math.max(1, Math.min(14, +inp.value || 1));
+        all[+inp.dataset.planDays].days = days;
+        var assign = all[+inp.dataset.planDays].assign || {};
+        Object.keys(assign).forEach(function (k) { if (assign[k] > days) assign[k] = days; });
+        all[+inp.dataset.planDays].assign = assign;
+        savePlans(all);
+      });
+    });
+    app.querySelectorAll("[data-auto]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var all = store.get("plans", []), pl = all[+b.dataset.auto];
+        var days = Math.max(1, Math.min(14, pl.days || 1));
+        /* تجميع حسب الدولة أولاً (لا يوم يخلط دولتين إن أمكن)، وداخل كل دولة ترتيب أقرب جار */
+        var groups = {}, groupOrder = [];
+        (pl.items || []).forEach(function (k) {
+          var cc = k.split(":")[0];
+          if (!groups[cc]) { groups[cc] = []; groupOrder.push(cc); }
+          groups[cc].push(k);
+        });
+        var ordered = [];
+        groupOrder.forEach(function (cc) {
+          var remaining = groups[cc].slice();
+          var cur = remaining.shift();
+          if (cur) ordered.push(cur);
+          while (remaining.length) {
+            var curIt = byKey[cur], bestIdx = 0, bestKm = Infinity;
+            remaining.forEach(function (k, idx) {
+              var it = byKey[k];
+              var km = (curIt && it && curIt.p.lat != null && it.p.lat != null)
+                ? haversine(+curIt.p.lat, +curIt.p.lng, +it.p.lat, +it.p.lng) : idx;
+              if (km < bestKm) { bestKm = km; bestIdx = idx; }
+            });
+            cur = remaining.splice(bestIdx, 1)[0];
+            ordered.push(cur);
+          }
+        });
+        pl.items = ordered;
+        pl.assign = {};
+        var perDay = Math.ceil(ordered.length / days);
+        ordered.forEach(function (k, idx) { pl.assign[k] = Math.min(days, Math.floor(idx / perDay) + 1); });
+        savePlans(all);
+      });
+    });
+    app.querySelectorAll("[data-move]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var parts = b.dataset.move.split(":");
+        var all = store.get("plans", []), pl = all[+parts[0]];
+        var dayItems = planDayItems(pl, +parts[1]);
+        var j = +parts[2], dir = +parts[3];
+        var a = dayItems[j], other = dayItems[j + dir];
+        if (!a || !other) return;
+        var ia = pl.items.indexOf(a), ib = pl.items.indexOf(other);
+        pl.items[ia] = other; pl.items[ib] = a;
+        savePlans(all);
+      });
+    });
+    app.querySelectorAll("[data-nextday]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var cut = b.dataset.nextday.indexOf(":");
+        var pi = +b.dataset.nextday.slice(0, cut), key = b.dataset.nextday.slice(cut + 1);
+        var all = store.get("plans", []), pl = all[pi];
+        pl.assign = pl.assign || {};
+        pl.assign[key] = Math.min(pl.days || 1, (pl.assign[key] || 1) + 1);
+        savePlans(all);
       });
     });
     $("#planForm").addEventListener("submit", function (e) {
       e.preventDefault();
       var all = store.get("plans", []);
-      all.push({ name: String(new FormData(e.target).get("name") || "").trim(), items: [] });
-      store.set("plans", all); render();
+      all.push({ name: String(new FormData(e.target).get("name") || "").trim(), items: [], days: 1, assign: {} });
+      savePlans(all);
     });
   });
 }
 function renderLogin(app) {
+  var user = AUTH_ON && window.RahhalAuth ? RahhalAuth.user : null;
+  if (!AUTH_ON) {
+    app.innerHTML = '<div class="page-head"><h1>' + t("login") + "</h1></div>" +
+      '<p class="notice">' + t("loginOff") + "</p>" +
+      '<form class="panel"><div class="field"><label>' + t("email") + '</label><input type="email" disabled placeholder="name@example.com"></div>' +
+      '<p style="margin-top:14px"><button class="btn" disabled>' + t("sendCode") + "</button></p></form>";
+    return;
+  }
+  if (user) {
+    app.innerHTML = '<div class="page-head"><h1>' + esc(RahhalAuth.displayName()) + '</h1><p class="muted" dir="ltr">' + esc(user.email) + "</p></div>" +
+      '<form class="panel" id="nameForm"><div class="field"><label>' + t("yourDisplayName") + '</label>' +
+      '<input name="name" maxlength="60" value="' + esc(user.name || "") + '"></div>' +
+      '<p style="margin-top:14px"><button class="btn" type="submit">' + t("save") + "</button></p></form>" +
+      '<section class="panel"><p><button class="btn secondary" id="logoutBtn">' + t("logout") + "</button></p>" +
+      '<p style="margin-top:18px"><button class="btn secondary" id="deleteAcctBtn">' + t("deleteAccount") + "</button></p></section>";
+    $("#nameForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      RahhalAuth.setName(new FormData(e.target).get("name")).then(function () { toast(t("save")); render(); })
+        .catch(function (err) { toast(String(err.message || err)); });
+    });
+    $("#logoutBtn").addEventListener("click", function () { RahhalAuth.logout().then(render); });
+    $("#deleteAcctBtn").addEventListener("click", function () {
+      if (!confirm(t("deleteAccount") + "?")) return;
+      RahhalAuth.deleteAccount().then(render).catch(function (err) { toast(String(err.message || err)); });
+    });
+    return;
+  }
   app.innerHTML = '<div class="page-head"><h1>' + t("login") + "</h1></div>" +
-    (SUPABASE_ON ? "" : '<p class="notice">' + t("loginOff") + "</p>") +
     '<form class="panel" id="loginForm"><div class="field"><label for="loginEmail">' + t("email") + '</label>' +
-    '<input id="loginEmail" type="email" autocomplete="email" placeholder="name@example.com" ' + (SUPABASE_ON ? "" : "disabled") + "></div>" +
-    '<p style="margin-top:14px"><button class="btn" type="submit" ' + (SUPABASE_ON ? "" : "disabled") + ">" + t("sendCode") + "</button></p>" +
+    '<input id="loginEmail" type="email" autocomplete="email" placeholder="name@example.com" required></div>' +
+    '<p style="margin-top:14px"><button class="btn" type="submit" id="sendCodeBtn">' + t("sendCode") + "</button></p>" +
+    '<p class="notice" id="codeSentNote" hidden>' + t("codeSent") + "</p>" +
     '<div class="field"><label for="loginCode">' + t("code") + '</label>' +
-    '<input id="loginCode" inputmode="numeric" autocomplete="one-time-code" ' + (SUPABASE_ON ? "" : "disabled") + "></div>" +
-    '<p style="margin-top:14px"><button class="btn secondary" type="button" id="confirmBtn" ' + (SUPABASE_ON ? "" : "disabled") + ">" + t("confirm") + "</button></p></form>";
-  /* عند ربط Supabase لاحقاً تُستكمل هنا مكالمات auth.signInWithOtp / verifyOtp دون تغيير الواجهة */
+    '<input id="loginCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6"></div>' +
+    '<p style="margin-top:14px"><button class="btn secondary" type="button" id="confirmBtn">' + t("confirm") + "</button></p></form>";
+  $("#loginForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var btn = $("#sendCodeBtn"); btn.disabled = true;
+    RahhalAuth.sendCode($("#loginEmail").value).then(function () {
+      $("#codeSentNote").hidden = false; $("#loginCode").focus();
+      setTimeout(function () { btn.disabled = false; }, 60000);
+    }).catch(function (err) { btn.disabled = false; toast(String(err.message || err)); });
+  });
+  $("#confirmBtn").addEventListener("click", function () {
+    RahhalAuth.verifyCode($("#loginCode").value).then(function () { toast(t("login")); render(); })
+      .catch(function (err) { toast(String(err.message || err)); });
+  });
 }
 function renderSettings(app) {
   app.innerHTML = '<div class="page-head"><h1>' + t("settings") + "</h1></div>" +
     '<section class="panel"><p>' + t("settingsText") + "</p>" +
-    '<div class="field"><label>' + t("language") + '</label><div class="lang-row">' +
-    '<button data-set-lang="ar" class="' + (state.lang === "ar" ? "selected" : "") + '">العربية</button>' +
-    '<button data-set-lang="en" class="' + (state.lang === "en" ? "selected" : "") + '">English</button></div></div>' +
+    '<div class="field"><label>' + t("language") + '</label><div class="lang-row lang-grid">' +
+    LANGS.map(function (l) {
+      return '<button data-set-lang="' + l.code + '" class="' + (state.lang === l.code ? "selected" : "") + '">' + esc(l.label) + "</button>";
+    }).join("") + "</div></div>" +
+    '<p style="margin-top:14px"><a class="action-btn" href="admin.html">' + ICON.gear + t("adminPanel") + "</a></p>" +
     '<div class="field"><label>' + t("appearance") + '</label><div class="lang-row">' +
     '<button data-set-theme="light" class="' + (state.theme === "light" ? "selected" : "") + '">' + t("light") + "</button>" +
     '<button data-set-theme="dark" class="' + (state.theme === "dark" ? "selected" : "") + '">' + t("dark") + "</button></div></div>" +
@@ -1030,7 +1573,8 @@ function renderSettings(app) {
     });
   });
   $("#clearBtn").addEventListener("click", function () {
-    ["favorites", "visited", "plans", "ratings", "comments", "notifications"].forEach(function (k) { store.del(k); });
+    ["favorites", "likes", "visited", "plans", "ratings", "comments", "notifications", "suggestions", "admin:index"].forEach(function (k) { store.del(k); });
+    ((state.index && state.index.countries) || []).forEach(function (c) { store.del("admin:pack:" + c.code); }); state.packs = {};
     toast(t("cleared")); render();
   });
 }
@@ -1041,7 +1585,7 @@ function renderSupport(app) {
 }
 
 /* ---------- الموجّه ---------- */
-function render() {
+function render() { stopAudio();
   clearInterval(state.heroTimer);
   if (state.speaking && "speechSynthesis" in window) { speechSynthesis.cancel(); state.speaking = false; }
   applyChrome();
@@ -1054,6 +1598,8 @@ function render() {
   else if (r.view === "region") renderRegion(app, r.code, r.region);
   else if (r.view === "place") renderPlace(app, r.code, r.id);
   else if (r.view === "favorites") renderListPage(app, "favorites", t("myFavorites"), t("emptyFav"));
+  else if (r.view === "likes") renderListPage(app, "likes", t("myLikes"), t("emptyLikes"));
+  else if (r.view === "suggestions") renderSuggestions(app);
   else if (r.view === "visited") renderListPage(app, "visited", t("myVisited"), t("emptyVisited"));
   else if (r.view === "plans") renderPlans(app);
   else if (r.view === "login") renderLogin(app);
@@ -1075,7 +1621,18 @@ function init() {
     if (e.key === "Escape") { if (isLightboxOpen()) closeLightbox(); else { closeDrawer(); closeSheet(); } }
   });
   try { history.replaceState({ depth: 1 }, "", location.pathname + location.search); } catch (e) {}
-  loadIndex().then(function () { render(); }).catch(function () {
+  if (AUTH_ON) { RahhalAuth.onChange(function () { renderDrawer(); }); RahhalAuth.refreshUser().catch(function () {}); }
+  loadIndex().then(function () {
+    try {
+      var q = new URLSearchParams(location.search);
+      var dc = q.get("c"), dp = q.get("p");
+      if (dc && countryMeta(dc)) {
+        state.country = dc; store.set("country", dc);
+        if (dp) stack = [{ view: "home" }, { view: "place", code: dc, id: dp }];
+      }
+    } catch (e) {}
+    render();
+  }).catch(function () {
     $("#app").innerHTML = '<div class="empty"><p>' + t("loadError") + '</p><p style="margin-top:12px"><button class="btn" onclick="location.reload()">' + t("retry") + "</button></p></div>";
   });
   if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) {
