@@ -1,6 +1,6 @@
 {
   "app": "rahhal-world",
-  "version": 10,
+  "version": 11,
   "files": [
     {
       "path": "admin.html",
@@ -14,8 +14,8 @@
     },
     {
       "path": "css/style.css",
-      "sha256": "68a10c6ace5f8d8e30361706648a308c475610d6ff12e18b857032758d9295fd",
-      "bytes": 26141
+      "sha256": "1e7161c9c0d3ef518148038ff6e4c44bb3b9cbdbaee9aa5bf89d0dac3c4fc83b",
+      "bytes": 26574
     },
     {
       "path": "data/countries/ae.json",
@@ -24,38 +24,38 @@
     },
     {
       "path": "data/countries/bh.json",
-      "sha256": "5182dcca89f82482c1c42b75ec28d4987c7b7c92aed57e2cf6f86c71e8a20a63",
-      "bytes": 77253
+      "sha256": "0f9fad4304eb827fed2a3c18604f60463132858935fa6e271ba04821e43e62c7",
+      "bytes": 77287
     },
     {
       "path": "data/countries/eg.json",
-      "sha256": "c19a9fcba354997ed55705924ca46acb3d94cd09461caeb1c3c156bd9484aba4",
-      "bytes": 80308
+      "sha256": "f1c406d96fddf26558e90ee5f89d9cd4f5536aa287553dc960183e953ed4d791",
+      "bytes": 80310
     },
     {
       "path": "data/countries/iq.json",
-      "sha256": "bd2084bb08d1f3e41b7a2b4ffbeffe7fbc8704a5f204447f03900d4c61ee9a01",
-      "bytes": 77077
+      "sha256": "6b4c6b3282a6bfb79feeb6bcfb7aa75a85f8e4d48e8af52340c3b52640beee93",
+      "bytes": 77083
     },
     {
       "path": "data/countries/jo.json",
-      "sha256": "005d1e35c384d3d94bbea8b343d925ab161b53a725dd8fc4452d462d44ca5c9a",
-      "bytes": 82348
+      "sha256": "4e2d8983831b481ebe83dc33b326415214bf17ca662f318c9d0b1da55c7f97b7",
+      "bytes": 82380
     },
     {
       "path": "data/countries/kw.json",
-      "sha256": "6cf3538e51b94033502cc3bb134045ef298f3d26e9518d863a73edcf7df63c82",
-      "bytes": 76981
+      "sha256": "e2e3b877da7b3aa7e28241c5e348c5491e1c7c655838c044ab572df83477e569",
+      "bytes": 76979
     },
     {
       "path": "data/countries/lb.json",
-      "sha256": "0d7f4a4acffa5a5b984a94762acffdd4a1aa76f3a41bad5779af30d713e2eb80",
-      "bytes": 85044
+      "sha256": "5b9610a8f794b0e4547a228c7b2a931d7df121e1d39de9b78033809600743cc5",
+      "bytes": 85087
     },
     {
       "path": "data/countries/ma.json",
-      "sha256": "40410d2a11273753916213945ca7e7d4dc1dcbd860dedadc92368638120afbf7",
-      "bytes": 83137
+      "sha256": "f71edf8ad648543f45b50a441c5a1455879c21698a1b543f947aa3294c316c07",
+      "bytes": 83121
     },
     {
       "path": "data/countries/om.json",
@@ -64,13 +64,13 @@
     },
     {
       "path": "data/countries/ps.json",
-      "sha256": "5de312f5f4147a0cbf1317e77211529cc9083766ec3a35b1d26a18138bdfbef5",
-      "bytes": 73111
+      "sha256": "b82dd093c4107bb57b25b7bfcb20fe1c2509fab6156aacdf7816cfd5c60a2b47",
+      "bytes": 73136
     },
     {
       "path": "data/countries/qa.json",
-      "sha256": "9e1b22e5a4fc713e636a47942c3856af5373e3a991843998444b89610bfd206f",
-      "bytes": 93813
+      "sha256": "8a1d883e02fcf52cd24ed7ab02e478ed6405c7aa56cd8d777bd5ceb1ad2ad9ac",
+      "bytes": 93807
     },
     {
       "path": "data/countries/sa.json",
@@ -79,8 +79,8 @@
     },
     {
       "path": "data/countries/sy.json",
-      "sha256": "5b9981bb4010d225feaa47663fed520ca61bc8897eb82789de945fb371df4309",
-      "bytes": 92999
+      "sha256": "38d6168a2395f21041a82a8920ca079785e20300cca0edd478eb146e04d834d8",
+      "bytes": 93031
     },
     {
       "path": "data/countries/td.json",
@@ -1124,8 +1124,8 @@
     },
     {
       "path": "js/app.js",
-      "sha256": "5aa5c2c805bcc3891330f7c7df8a69c5a8e98198ff812993211ec82754a85c8e",
-      "bytes": 130878
+      "sha256": "539e61d20dafb692f3040d4c70919515da4a1f8c65b2ec3fe878028906d0978f",
+      "bytes": 135370
     },
     {
       "path": "js/auth.js",
@@ -1139,8 +1139,8 @@
     },
     {
       "path": "js/i18n.js",
-      "sha256": "2b517892d2611ffe6bb5e85bfd137a338fca91832460e296527b196d636cab81",
-      "bytes": 36334
+      "sha256": "8c96a402ba1af12c844ab17cda8e1a5c13cf4ee9585c01671efad914f2d97dbc",
+      "bytes": 36332
     },
     {
       "path": "js/qr.js",

@@ -288,6 +288,16 @@ function regionImages(pack, region) {
   });
   return g;
 }
+
+/* المصادر آخر شيء دائماً، بخط صغير نحيف غير بارز */
+function sourcesHTML(list) {
+  if (!list || !list.length) return "";
+  return '<div class="sources"><span class="lbl">' + t("sources") + ":</span>" +
+    list.map(function (x) {
+      return x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.name || x.url) + "</a>"
+                   : "<span>" + esc(x.name || "") + "</span>";
+    }).join("") + "</div>";
+}
 function creditHTML(img) {
   if (!img) return "";
   var bits = [];
@@ -1166,7 +1176,8 @@ function renderCountry(app, code) {
           (n ? " · " + resultsLabel(n) : "") +
           (imgs.length > 1 ? " · " + imgs.length + " " + t("photos") : "") + "</small></button>";
       }).join("") + "</div></section>" +
-      '<p style="margin-top:18px"><button class="btn" data-explore>' + t("explore") + " " + esc(nameOf(pack)) + "</button></p>";
+      '<p style="margin-top:18px"><button class="btn" data-explore>' + t("explore") + " " + esc(nameOf(pack)) + "</button></p>" +
+      sourcesHTML(pack.sources);
     wireGalleries(app);
     app.querySelectorAll("[data-region]").forEach(function (b) {
       b.addEventListener("click", function () { nav({ view: "region", code: code, region: b.dataset.region }); });
@@ -1210,7 +1221,8 @@ function renderRegion(app, code, regionName) {
       '<section class="section"><h2>' + t("placesInRegion") + " (" + places.length + ")</h2>" +
       (places.length ? '<div class="grid">' + places.map(function (p) { return cardHTML(p, code); }).join("") + "</div>"
                      : '<div class="empty">' + t("noResults") + "</div>") + "</section>" +
-      '<p style="margin-top:16px"><button class="action-btn" data-filter-home>' + t("explore") + "</button></p>";
+      '<p style="margin-top:16px"><button class="action-btn" data-filter-home>' + t("explore") + "</button></p>" +
+      sourcesHTML(pack.sources);
     wireGalleries(app); wireCards(app);
     $("[data-filter-home]", app).addEventListener("click", function () {
       state.country = code; store.set("country", code); state.region = regionName;
@@ -1252,8 +1264,44 @@ function toggleLike(key) {
   toast(toggleList("likes", key) ? t("addedLike") : t("removedLike"));
   render();
 }
+/* تشكيل أسماء صعبة لنطق TTS فقط، دون تشويه النص المعروض */
+var PRONOUNCE = [
+  ["جبلة", "جَبَلَة"], ["بعدان", "بَعْدان"], ["التعكر", "التَّعَكُّر"], ["سقطرى", "سُقُطْرى"],
+  ["حضرموت", "حَضْرَمَوْت"], ["مأرب", "مَأْرِب"], ["شبوة", "شَبْوَة"], ["أبين", "أَبْيَن"],
+  ["ذمار", "ذَمار"], ["المحويت", "المَحْوِيت"], ["زبيد", "زَبِيد"], ["المخا", "المُخا"],
+  ["الحديدة", "الحُدَيْدَة"], ["المكلا", "المُكَلَّا"], ["سيئون", "سَيْئُون"], ["تريم", "تَرِيم"],
+  ["الغيظة", "الغَيْضَة"], ["رداع", "رَداع"], ["يافع", "يافِع"], ["صنعاء", "صَنْعاء"],
+  ["العلا", "العُلا"], ["الدرعية", "الدِّرْعِيَّة"], ["عسير", "عَسِير"], ["أبها", "أَبْها"],
+  ["رجال ألمع", "رِجال أَلْمَع"], ["الأحساء", "الأَحْساء"], ["ينبع", "يَنْبُع"], ["خيبر", "خَيْبَر"],
+  ["تيماء", "تَيْماء"], ["سكاكا", "سَكاكا"], ["نجران", "نَجْران"], ["جازان", "جازان"],
+  ["الباحة", "الباحَة"], ["الطائف", "الطّائِف"], ["فرسان", "فَرَسان"], ["تاروت", "تارُوت"],
+  ["نجامينا", "نْجامِينا"], ["إنيدي", "إِنِيدِي"], ["تيبستي", "تِيبِسْتِي"], ["أونيانغا", "أُونْيانْغا"],
+  ["إيمي كوسي", "إِيمِي كُوسِي"], ["زاكوما", "زاكُوما"], ["واداي", "واداي"], ["أبيشي", "أَبِيشِي"],
+  ["موسورو", "مُوسُورُو"], ["الجيزة", "الجِيزَة"], ["الأقصر", "الأُقْصُر"], ["أسوان", "أَسْوان"],
+  ["شرم الشيخ", "شَرْم الشَّيْخ"], ["الغردقة", "الغَرْدَقَة"], ["سيوة", "سِيوَة"],
+  ["أبوظبي", "أَبُوظَبِي"], ["الشارقة", "الشّارِقَة"], ["عجمان", "عَجْمان"], ["الفجيرة", "الفُجَيْرَة"],
+  ["الزبارة", "الزُّبارَة"], ["الوكرة", "الوَكْرَة"], ["الخور", "الخَوْر"], ["لوسيل", "لُوسِيل"],
+  ["مسقط", "مَسْقَط"], ["صلالة", "صَلالَة"], ["نزوى", "نَزْوى"], ["بهلاء", "بَهْلاء"],
+  ["مسندم", "مُسَنْدَم"], ["ظفار", "ظُفار"], ["صور", "صُور"], ["الجهراء", "الجَهْراء"],
+  ["فيلكا", "فَيْلَكا"], ["المحرق", "المُحَرَّق"], ["الرفاع", "الرِّفاع"], ["سترة", "سِتْرَة"],
+  ["البتراء", "البَتْراء"], ["جرش", "جَرَش"], ["عجلون", "عَجْلُون"], ["مادبا", "مادَبا"],
+  ["العقبة", "العَقَبَة"], ["الكرك", "الكَرَك"], ["الشوبك", "الشَّوْبَك"], ["أم قيس", "أُمّ قَيْس"],
+  ["بعلبك", "بَعْلَبَك"], ["جبيل", "جُبَيْل"], ["صيدا", "صَيْدا"], ["صور", "صُور"],
+  ["تدمر", "تَدْمُر"], ["أفاميا", "أَفامِيا"], ["أوغاريت", "أُوغارِيت"], ["بصرى", "بُصْرى"],
+  ["معلولا", "مَعْلُولا"], ["صيدنايا", "صَيْدْنايا"], ["بابل", "بابِل"], ["الحضر", "الحَضَر"],
+  ["أربيل", "أَرْبِيل"], ["البصرة", "البَصْرَة"], ["كربلاء", "كَرْبَلاء"], ["النجف", "النَّجَف"],
+  ["الخليل", "الخَلِيل"], ["نابلس", "نابُلُس"], ["أريحا", "أَرِيحا"], ["رام الله", "رام الله"],
+  ["مراكش", "مَرّاكُش"], ["فاس", "فاس"], ["مكناس", "مِكْناس"], ["أكادير", "أَكادِير"],
+  ["طنجة", "طَنْجَة"], ["شفشاون", "شَفْشاوُن"], ["ورزازات", "وَرْزازات"], ["الصويرة", "الصُّوَيْرَة"]
+];
+function pronounce(text) {
+  var out = String(text || "");
+  PRONOUNCE.forEach(function (pair) { out = out.split(pair[0]).join(pair[1]); });
+  return out;
+}
 function speak(text) {
   if (!("speechSynthesis" in window)) return;
+  if (state.lang === "ar") text = pronounce(text);
   if (state.speaking) { speechSynthesis.cancel(); state.speaking = false; render(); return; }
   var u = new SpeechSynthesisUtterance(text);
   u.lang = langMeta().voice;
@@ -1531,11 +1579,7 @@ function renderPlace(app, code, id) {
       '<textarea name="text" rows="3" placeholder="' + esc(t("yourComment")) + '" maxlength="600" required></textarea>' +
       '<button class="btn" type="submit">' + t("publish") + "</button></form>" +
       '<p class="notice">' + t("localNote") + "</p></section>" +
-      ((p.sources || []).length ? '<div class="sources"><span class="lbl">' + t("sources") + ":</span>" +
-        p.sources.map(function (s) {
-          return s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name || s.url) + "</a>"
-                       : "<span>" + esc(s.name || "") + "</span>";
-        }).join("") + "</div>" : "");
+      sourcesHTML(p.sources);
     wireGalleries(app);
     $("#favBtn").addEventListener("click", function () { toast(toggleList("favorites", key) ? t("addedFav") : t("removedFav")); render(); });
     $("#likeBtn").addEventListener("click", function () { toggleLike(key); });

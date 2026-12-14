@@ -392,3 +392,9 @@ html[dir="rtl"] .gal-btn,html[dir="rtl"] .lb-btn.lb-prev,html[dir="rtl"] .lb-btn
 @media (max-width:480px){.loc-banner{flex-direction:column;align-items:stretch}.loc-actions .btn{flex:1;justify-content:center}}
 .country-letters{width:100%;aspect-ratio:8/5;object-fit:cover;border-radius:10px;margin-bottom:8px;display:block}
 .letters-art{width:100%;border-radius:16px;display:block;box-shadow:0 6px 22px rgba(10,40,50,.18)}
+/* المصادر آخراً بخط صغير نحيف، وائتمان الصور صغير غير بارز */
+.sources{font-size:.68rem;font-weight:300;opacity:.75}
+.sources .lbl{font-size:.68rem}
+.sources a{font-size:.68rem;font-weight:300;background:none;padding:2px 4px;text-decoration:underline;text-underline-offset:2px}
+.gallery figcaption{font-size:.68rem;font-weight:300;opacity:.8}
+.credit{font-size:.68rem;font-weight:300}

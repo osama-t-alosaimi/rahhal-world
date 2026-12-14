@@ -14,7 +14,7 @@ window.RAHHAL_I18N = {
   ],
   extra: {
     ar: {
-      like: "إعجاب", myLikes: "أعجبني", addedLike: "أُعجبك هذا المكان", removedLike: "أُزيل الإعجاب",
+      like: "إعجاب", myLikes: "أعجبني", addedLike: "أعجبك هذا المكان", removedLike: "أُزيل الإعجاب",
       emptyLikes: "لا إعجابات بعد — اضغط القلب في صفحة أي مكان.",
       emptyFav: "لا أماكن في المفضلة بعد — اضغط علامة الحفظ في صفحة أي مكان.",
       copyLink: "نسخ الرابط", qrCode: "رمز QR", scanQr: "امسح الرمز لفتح هذا المكان على جوال آخر",
