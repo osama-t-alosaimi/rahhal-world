@@ -994,16 +994,45 @@ function toggleList(listName, key) {
   store.set(listName, list);
   return i === -1;
 }
+/* قلب واحد موحّد: زر «إعجاب» العلوي وزر القلب في لوحة التفاعل المشتركة
+   يبدّلان الحالة نفسها (قائمة «أعجبني» المحلية)، وتُزامَن مع القلب المشترك
+   عند تسجيل الدخول؛ فلا يبقى عدّاد القلوب صفراً والقائمة تقول 1. */
+function setLike(key, on) {
+  var list = store.get("likes", []);
+  var i = list.indexOf(key);
+  if (on && i === -1) list.push(key);
+  if (!on && i !== -1) list.splice(i, 1);
+  store.set("likes", list);
+}
+function toggleLike(key) {
+  if (AUTH_ON && RahhalAuth.user()) {
+    var localOn = store.get("likes", []).indexOf(key) !== -1;
+    RahhalAuth.getPlaceSocial(key).then(function (soc) {
+      var target = !(localOn || soc.myHeart);
+      setLike(key, target);
+      toast(target ? t("addedLike") : t("removedLike"));
+      if (!!soc.myHeart !== target) return RahhalAuth.toggleHeart(key);
+    }).then(render).catch(function (e) { toast(authErr(e)); render(); });
+    return;
+  }
+  toast(toggleList("likes", key) ? t("addedLike") : t("removedLike"));
+  render();
+}
 function speak(text) {
   if (!("speechSynthesis" in window)) return;
   if (state.speaking) { speechSynthesis.cancel(); state.speaking = false; render(); return; }
   var u = new SpeechSynthesisUtterance(text);
   u.lang = langMeta().voice;
   u.rate = 0.95;
-  u.onend = u.onerror = function () { state.speaking = false; var b = $("#listenBtn"); if (b) b.innerHTML = ICON.sound + t("listen"); };
+  u.onend = u.onerror = function () {
+    state.speaking = false;
+    var b = $("#listenBtn"); if (b) b.innerHTML = ICON.sound + t("listen");
+    var al = $("#audioBtnLabel"); if (al) al.textContent = t("listen");
+  };
   speechSynthesis.cancel(); speechSynthesis.speak(u);
   state.speaking = true;
   var b = $("#listenBtn"); if (b) b.innerHTML = ICON.sound + t("stop");
+  var al = $("#audioBtnLabel"); if (al) al.textContent = t("stop");
 }
 function nearestHTML(pack, p, code) {
   if (p.lat == null || p.lng == null) return "";
@@ -1044,48 +1073,112 @@ function openShareSheet(code, p) {
 var currentAudio = null;
 function fmtTime(sec) { sec = Math.max(0, Math.floor(sec || 0)); return Math.floor(sec / 60) + ":" + ("0" + (sec % 60)).slice(-2); }
 function stopAudio() { if (currentAudio) { try { currentAudio.pause(); } catch (e) {} currentAudio = null; } }
-function wireAudio(p) {
+function wireAudio(p, pack) {
   var btn = $("#audioBtn"); if (!btn || !p.audio) return;
+  var label = $("#audioBtnLabel", btn);
   var seek = $("#audioSeek"), timeEl = $("#audioTime");
   var lang = state.lang === "en" && p.audio.en ? "en" : "ar";
   var a = p.audio[lang] || p.audio.ar; if (!a) return;
-  var offset = 0, dur = a.duration || 0;
   var audio = new Audio(); audio.preload = "metadata"; currentAudio = audio;
-  var triedSprite = false;
-  function setSrc() { audio.src = a.file; }
+  /* مصادر بالترتيب: داخل التطبيق المثبّت الملف المحلي أولاً؛ على الويب
+     الـsprite المنشور مباشرة (الملف المحلي غير منشور هناك، فلا ضغطة أولى
+     تضيع في 404 ثم تشغيل صامت بتسمية «تشغيل»). */
+  var web = a.web || {};
+  var inApp = location.protocol === "file:" || location.hostname === "appassets.androidplatform.net";
+  /* duration فارغة (null) في بيانات الدول لكل المقاطع، فتُشتق المدة دون
+     اختراعها: للـsprite من نهاية المقطع ناقص بدايته — النهاية صريحة إن
+     وُجدت (spriteEndSec)، وإلا بداية المقطع التالي في الـsprite نفسه
+     (المقاطع متجاورة بلا فجوات)، والمقطع الأخير تُكمل مدته من metadata
+     ملف الـsprite (طول الملف ناقص البداية). وللملف المحلي من metadata
+     عنصر الصوت عند تحميلها. */
+  function spriteDuration() {
+    var start = web.spriteStartSec || 0;
+    if (web.spriteEndSec != null) return Math.max(0, web.spriteEndSec - start);
+    if (web.spriteDurationSec) return web.spriteDurationSec;
+    if (!pack || !web.spriteUrl) return 0;
+    var next = null;
+    allPlaces(pack).forEach(function (x) {
+      var xa = x.audio && (x.audio[lang] || x.audio.ar);
+      var xw = xa && xa.web;
+      if (xw && xw.spriteUrl === web.spriteUrl && xw.spriteStartSec != null &&
+          xw.spriteStartSec > start && (next === null || xw.spriteStartSec < next)) next = xw.spriteStartSec;
+    });
+    return next === null ? 0 : next - start;
+  }
+  var sources = [];
+  if (inApp || !(web.spriteUrl && web.spritePublishedInRepo)) sources.push({ src: a.file, offset: 0, dur: a.duration || 0 });
+  if (web.spriteUrl && web.spritePublishedInRepo) sources.push({ src: web.spriteUrl, offset: web.spriteStartSec || 0, dur: a.duration || spriteDuration() });
+  var srcIdx = -1, offset = 0, dur = sources.length ? sources[0].dur : 0, wantPlay = false, ttsMode = false;
+  function showTime(cur) {
+    if (seek && dur) seek.value = Math.min(100, Math.max(0, cur / dur * 100));
+    if (timeEl) timeEl.textContent = fmtTime(cur) + (dur ? " / " + fmtTime(dur) : "");
+  }
+  /* التسمية من حالة الصوت الفعلية (أحداث play/pause) لا من وعد play() وحده */
+  function setLabel(key, pressed) {
+    if (label) label.textContent = t(key);
+    btn.setAttribute("aria-pressed", pressed ? "true" : "false");
+  }
+  function loadSource(i) {
+    srcIdx = i; offset = sources[i].offset || 0; dur = sources[i].dur || 0;
+    if (seek) seek.value = 0;
+    showTime(0);
+    audio.src = sources[i].src;
+  }
+  function tryPlay() {
+    if (offset && audio.currentTime < offset) { try { audio.currentTime = offset; } catch (e) {} }
+    audio.play().catch(function () { /* حدث error/المصدر التالي يتولى الباقي */ });
+  }
+  function onMetadata() {
+    /* مدة الملف المحلي، أو المقطع الأخير في الـsprite: طول الملف ناقص البداية */
+    if (!dur && isFinite(audio.duration) && audio.duration > offset) {
+      dur = audio.duration - offset;
+      showTime(Math.max(0, audio.currentTime - offset));
+    }
+    if (offset && audio.currentTime < offset) { try { audio.currentTime = offset; } catch (e) {} }
+    if (wantPlay && audio.paused) tryPlay();
+  }
+  audio.addEventListener("loadedmetadata", onMetadata);
+  audio.addEventListener("durationchange", onMetadata);
   audio.addEventListener("error", function () {
-    var web = a.web || {};
-    if (!triedSprite && web.spriteUrl && web.spritePublishedInRepo) {
-      triedSprite = true; offset = web.spriteStartSec || 0;
-      audio.src = web.spriteUrl;
-      audio.addEventListener("loadedmetadata", function once() {
-        audio.removeEventListener("loadedmetadata", once);
-        try { audio.currentTime = offset; } catch (e) {}
-        audio.play().catch(function () {});
-      });
-    } else {
-      btn.innerHTML = ICON.sound + t("listen");
+    if (srcIdx + 1 < sources.length) {
+      loadSource(srcIdx + 1);
+      if (wantPlay) tryPlay();
+    } else if (wantPlay) {
+      wantPlay = false; ttsMode = true;
+      setLabel("listen", false);
       speak([nameOf(p), p.summary, p.description].filter(Boolean).join(". "));
     }
   });
+  audio.addEventListener("play", function () { setLabel("pause", true); });
+  audio.addEventListener("pause", function () { if (!ttsMode) setLabel("play", false); });
   audio.addEventListener("timeupdate", function () {
     var cur = Math.max(0, audio.currentTime - offset);
-    if (dur && cur >= dur) { audio.pause(); btn.innerHTML = ICON.sound + t("play"); }
-    if (seek && dur) seek.value = Math.min(100, cur / dur * 100);
-    if (timeEl) timeEl.textContent = fmtTime(cur) + (dur ? " / " + fmtTime(dur) : "");
+    if (dur && cur >= dur) {
+      /* نهاية مقطع الـsprite: إيقاف عند حده لا الاستمرار في المقطع التالي */
+      wantPlay = false; audio.pause();
+      showTime(dur); setLabel("play", false);
+      return;
+    }
+    showTime(cur);
   });
-  audio.addEventListener("ended", function () { btn.innerHTML = ICON.sound + t("play"); });
+  audio.addEventListener("ended", function () { wantPlay = false; if (dur) showTime(dur); setLabel("play", false); });
   if (seek) seek.addEventListener("input", function () {
     if (dur) { try { audio.currentTime = offset + dur * seek.value / 100; } catch (e) {} }
   });
   btn.addEventListener("click", function () {
-    if (!audio.src) setSrc();
+    if (ttsMode) { speak([nameOf(p), p.summary, p.description].filter(Boolean).join(". ")); return; }
     if (audio.paused) {
-      if (offset && audio.currentTime < offset) { try { audio.currentTime = offset; } catch (e) {} }
-      audio.play().then(function () { btn.innerHTML = ICON.sound + t("pause"); }).catch(function () {});
-    } else { audio.pause(); btn.innerHTML = ICON.sound + t("play"); }
+      wantPlay = true;
+      if (srcIdx === -1) loadSource(0);
+      else if (audio.ended || (dur && audio.currentTime - offset >= dur)) {
+        /* إعادة من بداية المقطع بعد بلوغ نهايته */
+        try { audio.currentTime = offset; } catch (e) {}
+        showTime(0);
+      }
+      tryPlay();
+    } else { wantPlay = false; audio.pause(); }
   });
-  if (timeEl && dur) timeEl.textContent = "0:00 / " + fmtTime(dur);
+  showTime(0);
 }
 function renderPlace(app, code, id) {
   app.innerHTML = '<div class="loading"><p>' + t("loading") + "</p></div>";
@@ -1136,8 +1229,8 @@ function renderPlace(app, code, id) {
         (p.founded ? "<p><b>" + t("founded") + ":</b> " + esc(p.founded) + "</p>" : "") +
         (p.description ? "<p>" + esc(p.description) + "</p>" : "") + "</section>" : "") +
       (p.audio ? '<section class="panel"><h2>' + t("narration") + '</h2><div class="audio-player">' +
-        '<button class="btn" id="audioBtn">' + ICON.sound + t("play") + '</button>' +
-        '<input type="range" id="audioSeek" min="0" max="100" value="0" aria-label="seek">' +
+        '<button class="btn" id="audioBtn" aria-pressed="false">' + ICON.sound + '<span id="audioBtnLabel">' + t("play") + "</span></button>" +
+        '<input type="range" id="audioSeek" min="0" max="100" step="0.1" value="0" aria-label="seek">' +
         '<span class="muted small" id="audioTime" dir="ltr">0:00</span></div></section>' : "") +
       ((p.videos || []).length ? '<section class="panel"><h2>' + t("videos") + '</h2><div class="video-list">' +
         p.videos.map(function (v) {
@@ -1211,7 +1304,7 @@ function renderPlace(app, code, id) {
         }).join("") + "</div>" : "");
     wireGalleries(app);
     $("#favBtn").addEventListener("click", function () { toast(toggleList("favorites", key) ? t("addedFav") : t("removedFav")); render(); });
-    $("#likeBtn").addEventListener("click", function () { toast(toggleList("likes", key) ? t("addedLike") : t("removedLike")); render(); });
+    $("#likeBtn").addEventListener("click", function () { toggleLike(key); });
     wireCards(app);
     var bookForm = $("#bookForm");
     if (bookForm) bookForm.addEventListener("submit", function (e) {
@@ -1250,15 +1343,18 @@ function renderPlace(app, code, id) {
       if (ab) { ab.click(); ab.scrollIntoView({ behavior: "smooth", block: "center" }); }
       else speak([nameOf(p), p.summary, p.description, p.history].filter(Boolean).join(". "));
     });
-    wireAudio(p);
+    wireAudio(p, pack);
     if (AUTH_ON) {
       RahhalAuth.recordVisit(key).catch(function () {});
       RahhalAuth.getPlaceSocial(key).then(function (soc) {
+        /* قلب هذا الجهاز يُحسب في العدّاد حتى قبل مزامنته مشتركاً (دخول/شبكة) */
+        var likedNow = store.get("likes", []).indexOf(key) !== -1;
+        var heartsShown = soc.hearts + (likedNow && !soc.myHeart ? 1 : 0);
         var sec = document.createElement("section"); sec.className = "panel";
         sec.innerHTML = "<h2>" + t("sharedNote") + "</h2>" +
           '<p class="muted">' + t("avgRating") + ": " + (soc.ratingCount ? soc.ratingAverage + " (" + soc.ratingCount + ")" : "—") +
-          " · " + soc.hearts + " " + t("heartsShared") + " · " + soc.visits + " " + t("visits") + "</p>" +
-          '<div class="actions"><button class="action-btn' + (soc.myHeart ? " on" : "") + '" id="sharedHeartBtn">' + ICON.heart + t("like") + "</button></div>" +
+          " · " + heartsShown + " " + t("heartsShared") + " · " + soc.visits + " " + t("visits") + "</p>" +
+          '<div class="actions"><button class="action-btn' + (soc.myHeart || likedNow ? " on" : "") + '" id="sharedHeartBtn">' + ICON.heart + t("like") + "</button></div>" +
           soc.comments.map(function (c) {
             return '<div class="comment"><b>' + esc(c.name || "") + "</b> <small>" + esc(String(c.date || "").slice(0, 10)) + "</small><p>" + esc(c.text || "") + "</p>" +
               (c.mine ? '<button class="action-btn" data-del-comment="' + esc(c.id) + '">' + t("deleteMine") + "</button>"
@@ -1266,10 +1362,7 @@ function renderPlace(app, code, id) {
           }).join("");
         var ratePanel = $("#rateRow"); if (ratePanel) ratePanel.closest("section").after(sec);
         var hb = $("#sharedHeartBtn", sec);
-        if (hb) hb.addEventListener("click", function () {
-          if (!RahhalAuth.user()) { toast(t("needLogin")); nav({ view: "login" }); return; }
-          RahhalAuth.toggleHeart(key).then(render).catch(function (e) { toast(authErr(e)); });
-        });
+        if (hb) hb.addEventListener("click", function () { toggleLike(key); });
         sec.querySelectorAll("[data-del-comment]").forEach(function (b) {
           b.addEventListener("click", function () { RahhalAuth.deleteComment(b.dataset.delComment).then(render).catch(function (e) { toast(authErr(e)); }); });
         });

@@ -131,7 +131,9 @@ function wirePhotoInputs(root) {
 /* ---------- نماذج ---------- */
 function countryFormHTML() {
   var m = meta() || {};
-  return field("code", "رمز الدولة (حرفان، مثال eg) — لدولة جديدة غيّره ثم احفظ", code, "text", false, 'maxlength="2" required') +
+  /* رمز الدولة بعرض كامل: فيقترن الاسم/الاسم بالإنجليزية في صف،
+     والعاصمة/العاصمة بالإنجليزية في الصف التالي معاً ظاهرتين */
+  return field("code", "رمز الدولة (حرفان، مثال eg) — لدولة جديدة غيّره ثم احفظ", code, "text", true, 'maxlength="2" required') +
     field("name", "اسم الدولة بالعربية *", pack.name, "text", false, "required") +
     field("nameEn", "الاسم بالإنجليزية", pack.nameEn) +
     field("capital", "العاصمة", pack.capital) +

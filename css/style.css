@@ -50,10 +50,12 @@ html[dir="rtl"] .back-btn svg{transform:scaleX(-1)}
 .drawer{
   position:fixed;top:0;bottom:0;inset-inline-start:0;width:min(320px,86vw);z-index:60;
   background:var(--surface);box-shadow:var(--shadow);overflow-y:auto;overscroll-behavior:contain;
-  transform:translateX(105%);transition:transform .28s ease;padding:16px 14px calc(20px + env(safe-area-inset-bottom));
+  transform:translateX(105%);padding:16px 14px calc(20px + env(safe-area-inset-bottom));
+  /* مغلقة: مخفية تماماً بعد انزلاق الإغلاق، فلا يبقى ظلّها شريطاً عند الحافة */
+  visibility:hidden;transition:transform .28s ease,visibility 0s linear .28s;
 }
 html[dir="ltr"] .drawer{transform:translateX(-105%)}
-.drawer.open{transform:translateX(0)!important}
+.drawer.open{transform:translateX(0)!important;visibility:visible;transition:transform .28s ease}
 .drawer-head{display:flex;align-items:center;gap:11px;padding:6px 4px 14px;border-bottom:1px solid var(--border);margin-bottom:10px}
 .drawer-head img{border-radius:12px}
 .drawer-head b{font-size:1.08rem;display:block}
@@ -336,6 +338,8 @@ html[dir="rtl"] .gal-btn,html[dir="rtl"] .lb-btn.lb-prev,html[dir="rtl"] .lb-btn
 .plan-ops{display:inline-flex;gap:2px;flex-wrap:wrap;vertical-align:middle}
 
 .audio-player{display:flex;align-items:center;gap:12px}
+/* زر الصوت لا ينكمش ولا يلتف نصّه (تشغيل/إيقاف مؤقت) فوق بعضه عند تغيّر التسمية */
+.audio-player .btn{flex:0 0 auto;white-space:nowrap}
 .audio-player input[type=range]{flex:1;min-width:0}
 .video-embed iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px}
 .video-embed{margin-bottom:14px}

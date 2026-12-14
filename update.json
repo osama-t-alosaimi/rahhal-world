@@ -1,6 +1,6 @@
 {
   "app": "rahhal-world",
-  "version": 6,
+  "version": 7,
   "files": [
     {
       "path": "admin.html",
@@ -14,8 +14,8 @@
     },
     {
       "path": "css/style.css",
-      "sha256": "583491fdfc72093fd167f2dd306649fbbbc7d5d0875805d42fb93a0721440d70",
-      "bytes": 21441
+      "sha256": "4e338ae3defa28d9eba3e667109b473a5145eb464ff38e04bb4ee351804aca5d",
+      "bytes": 21877
     },
     {
       "path": "data/countries/sa.json",
@@ -74,13 +74,13 @@
     },
     {
       "path": "js/admin.js",
-      "sha256": "edffb0bbf40d9d2acb507488f1f9b53aab8c4b0fabdf6b9b148e76c1540b991f",
-      "bytes": 25527
+      "sha256": "84a53847dedff72ef65da59772fdd9f0ef388ce83092fab171660a28ce264a54",
+      "bytes": 25754
     },
     {
       "path": "js/app.js",
-      "sha256": "1528ab3ebf2306be606007e96ddef5eb8ff65079624db233db848329aa454e44",
-      "bytes": 111721
+      "sha256": "9d2b4ff1c003d10ae75c15838659cb6169547426b8e98bae7f72d2862ec9b436",
+      "bytes": 116773
     },
     {
       "path": "js/auth.js",
@@ -89,7 +89,7 @@
     },
     {
       "path": "js/config.js",
-      "sha256": "746ee24f911b2e248d5c92e0300a3734c3d3f914644df393e18d7eaf50995fe3",
+      "sha256": "ae4197b5988e7b3fd671a401ddc4e6898507ee7f6db68908fb2ab1c959db9231",
       "bytes": 732
     },
     {
@@ -114,7 +114,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "39ffd909ed4253a3e8dd867e2ade71c196f7d7b5f9eaf008d02ff5df45b7717b",
+      "sha256": "77fdae9a546f80cfefb21515f8ad3313ee029f174c00e26103099c71f2a55e13",
       "bytes": 2068
     }
   ]
