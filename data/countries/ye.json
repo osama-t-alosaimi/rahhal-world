@@ -3,6 +3,7 @@
  "name": "اليمن",
  "nameEn": "Yemen",
  "capital": "صنعاء",
+ "capitalEn": "Sanaa",
  "about": "اليمن في جنوب غرب شبه الجزيرة العربية، بلد حضارات قديمة قامت على تجارة البخور وطرق القوافل، من ممالك سبأ وحمير ومعين إلى مدن تاريخية ما تزال مسكونة كصنعاء القديمة وشبام حضرموت وزبيد، وهي من مواقع التراث العالمي لليونسكو. تتنوع طبيعته بين مرتفعات خضراء في إب والمحويت بمدرجاتها وشلالاتها، وسواحل على البحر الأحمر وخليج عدن، وأرخبيل سقطرى بطبيعته الفريدة، ويغطي هذا الدليل محافظاته الاثنتين والعشرين بمعالمها وفنادقها.",
  "heritage": [
   {
@@ -41,11 +42,13 @@
    "name": "إب",
    "nameEn": "Ibb",
    "capital": "مدينة إب",
+   "capitalEn": "Ibb City",
    "about": "اللواء الأخضر في المرتفعات الوسطى جنوب صنعاء، عاصمة اليمن الخضراء بمدرجاتها ووديانها ومدنها التاريخية، ومنها بعدان وجبلة وحصن حب.",
    "lat": 13.98752,
    "lng": 44.20998,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "اللواء الأخضر في المرتفعات الوسطى جنوب صنعاء",
+   "taglineEn": "The green province in the central highlands south of Sanaa",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Ibb%20city%2C%20Ibb%2C%20Yemen.jpg?width=900",
@@ -95,11 +98,13 @@
    "name": "صنعاء",
    "nameEn": "Sanaa",
    "capital": "صنعاء",
+   "capitalEn": "Sanaa",
    "about": "العاصمة السياسية والتاريخية لليمن في الهضبة الشمالية، تحتضن صنعاء القديمة المدرجة في التراث العالمي؛ وهي أمانة العاصمة، غير محافظة صنعاء المحيطة بها.",
    "lat": 15.36717,
    "lng": 44.20438,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "العاصمة السياسية والتاريخية لليمن في الهضبة الشمالية",
+   "taglineEn": "Yemen's political and historic capital on the northern plateau",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20City%20Sana%27a%20skyline.jpg?width=900",
@@ -149,11 +154,13 @@
    "name": "حضرموت",
    "nameEn": "Hadhramaut",
    "capital": "المكلا",
+   "capitalEn": "Al Mukalla",
    "about": "أكبر محافظات اليمن شرقاً على ساحل بحر العرب، أرض شبام ووادي دوعن ومدن الطين والبخور عبر التاريخ.",
    "lat": 15.33386,
    "lng": 48.90807,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "أكبر محافظات اليمن شرقاً على ساحل بحر العرب",
+   "taglineEn": "Yemen's largest governorate, east on the Arabian Sea coast",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shibam%20Wadi%20Hadhramaut%20Yemen.jpg?width=900",
@@ -203,11 +210,13 @@
    "name": "سقطرى",
    "nameEn": "Socotra",
    "capital": "حديبو",
+   "capitalEn": "Hadibu",
    "about": "أرخبيل في بحر العرب قرب خليج عدن، من أغنى جزر العالم بالتنوع الحيوي الفريد وأشجار دم الأخوين.",
    "lat": 12.55153,
    "lng": 53.89371,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "أرخبيل في بحر العرب قرب خليج عدن",
+   "taglineEn": "An archipelago in the Arabian Sea near the Gulf of Aden",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragonblood%20tree%20in%20Socotra%201.jpg?width=900",
@@ -257,11 +266,13 @@
    "name": "عمران",
    "nameEn": "Amran",
    "capital": "عمران",
+   "capitalEn": "Amran",
    "about": "شمال صنعاء في المرتفعات الشمالية، أرض ثلاء وشهارة وحصون الجبال ووديانها.",
    "lat": 15.85596,
    "lng": 43.84793,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "شمال صنعاء في المرتفعات الشمالية",
+   "taglineEn": "North of Sanaa in the northern highlands",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shehara%2002.jpg?width=900",
@@ -311,11 +322,13 @@
    "name": "الحديدة",
    "nameEn": "Al Hudaydah",
    "capital": "الحديدة",
+   "capitalEn": "Al Hudaydah",
    "about": "بوابة اليمن على البحر الأحمر في سهل تهامة غرباً، وفيها زبيد التاريخية مدينة العلم.",
    "lat": 14.60504,
    "lng": 43.10755,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "بوابة اليمن على البحر الأحمر في سهل تهامة غرباً",
+   "taglineEn": "Yemen's gateway on the Red Sea in the western Tihama plain",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zabid%2C%20Yemen.jpg?width=900",
@@ -365,11 +378,13 @@
    "name": "تعز",
    "nameEn": "Taiz",
    "capital": "تعز",
+   "capitalEn": "Taiz",
    "about": "جنوب غرب اليمن عند سفح جبل صبر، مدينة الثقافة وقلعة القاهرة، وتطل على باب المندب.",
    "lat": 13.41027,
    "lng": 43.84706,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "جنوب غرب اليمن عند سفح جبل صبر",
+   "taglineEn": "Southwest Yemen at the foot of Mount Saber",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taiz%20city%20from%20AlQahirah%20Castle.jpg?width=900",
@@ -419,11 +434,13 @@
    "name": "عدن",
    "nameEn": "Aden",
    "capital": "عدن",
+   "capitalEn": "Aden",
    "about": "ميناء اليمن التاريخي على خليج عدن قرب باب المندب، مدينة الصهاريج والقلاع البحرية.",
    "lat": 12.80184,
    "lng": 45.01106,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "ميناء اليمن التاريخي على خليج عدن قرب باب المندب",
+   "taglineEn": "Yemen's historic port on the Gulf of Aden near Bab el-Mandeb",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cisterns%20of%20Tawila.jpg?width=900",
@@ -473,11 +490,13 @@
    "name": "المحويت",
    "nameEn": "Al Mahwit",
    "capital": "المحويت",
+   "capitalEn": "Al Mahwit",
    "about": "في المرتفعات الغربية شمال غرب صنعاء، قرى معلقة على القمم ومنها شبام كوكبان.",
    "lat": 15.4262,
    "lng": 43.68148,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "في المرتفعات الغربية شمال غرب صنعاء",
+   "taglineEn": "In the western highlands northwest of Sanaa",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kawkaban%20-73%20%28353669022%29.jpg?width=900",
@@ -527,11 +546,13 @@
    "name": "مأرب",
    "nameEn": "Marib",
    "capital": "مأرب",
+   "capitalEn": "Marib",
    "about": "شمال شرق صنعاء على حافة الصحراء، قلب مملكة سبأ: عرش بلقيس ومعبد أوام وسد مأرب.",
    "lat": 15.38809,
    "lng": 45.41022,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "شمال شرق صنعاء على حافة الصحراء",
+   "taglineEn": "Northeast of Sanaa on the edge of the desert",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barran_Temple.jpg?width=900",
@@ -581,11 +602,13 @@
    "name": "ريمة",
    "nameEn": "Raymah",
    "capital": "الجبين",
+   "capitalEn": "Al Jabin",
    "about": "في سلسلة الجبال الغربية بين صنعاء والحديدة، مدرجات خضراء وقرى جبلية وتراث عريق.",
    "lat": 14.64089,
    "lng": 43.63462,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "في سلسلة الجبال الغربية بين صنعاء والحديدة",
+   "taglineEn": "In the western mountain range between Sanaa and Al Hudaydah",
    "images": [
     {
      "url": "https://raimhpost.com/wp-content/uploads/2021/08/منطقة-شاحط-الجبين-696x382.jpg",
@@ -635,11 +658,13 @@
    "name": "لحج",
    "nameEn": "Lahj",
    "capital": "الحوطة",
+   "capitalEn": "Al Hawtah",
    "about": "محافظة جنوبية خضراء في دلتا وادي تبن شمال عدن، عاصمتها الحوطة، اشتهرت بالفل والبساتين وقصور السلاطين العبدليين، وتمتد من ساحل خليج عدن عند رأس العارة إلى جبال ردفان ويافع.",
    "lat": 12.96667,
    "lng": 44.53767,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "محافظة جنوبية خضراء في دلتا وادي تبن شمال عدن",
+   "taglineEn": "A green southern governorate in the Wadi Tuban delta north of Aden",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hawtah_Lahj.jpg?width=900",
@@ -689,11 +714,13 @@
    "name": "أبين",
    "nameEn": "Abyan",
    "capital": "زنجبار",
+   "capitalEn": "Zinjibar",
    "about": "محافظة جنوبية ساحلية على خليج عدن، عاصمتها زنجبار، تضم دلتا أبين الخصبة بين واديي بنا وحسان، وموانئ صيد تاريخية كشقرة وأحور، وجبال يافع ولودر شمالاً.",
    "lat": 13.30647,
    "lng": 45.77132,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "محافظة جنوبية ساحلية على خليج عدن",
+   "taglineEn": "A southern coastal governorate on the Gulf of Aden",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zinjibar%20market%2C%20Oct%202011.png?width=1600",
@@ -736,11 +763,13 @@
    "name": "الجوف",
    "nameEn": "Al Jawf",
    "capital": "الحزم",
+   "capitalEn": "Al Hazm",
    "about": "شمال شرق صنعاء، موطن مملكة معين ومدن براقش وقرناو على طريق البخور وحافة الربع الخالي.",
    "lat": 16.13113,
    "lng": 44.76895,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "شمال شرق صنعاء",
+   "taglineEn": "Northeast of Sanaa",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barakisk%20flickr01.jpg?width=900",
@@ -790,11 +819,13 @@
    "name": "البيضاء",
    "nameEn": "Al Bayda",
    "capital": "مدينة البيضاء",
+   "capitalEn": "Al Bayda City",
    "about": "وسط اليمن، رداع والعامرية الطاهرية وقلعتا رداع والبيضاء ووادي شرجان الأخضر.",
    "lat": 14.25224,
    "lng": 45.17606,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "وسط اليمن",
+   "taglineEn": "Central Yemen",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amiriya%20Madrasa.jpg?width=900",
@@ -844,11 +875,13 @@
    "name": "شبوة",
    "nameEn": "Shabwa",
    "capital": "عتق",
+   "capitalEn": "Ataq",
    "about": "جنوب شرق اليمن بساحل على بحر العرب، عواصم حضرموت وقتبان القديمة وميناء قنا وبحيرة شعران البركانية.",
    "lat": 14.46,
    "lng": 47.56198,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "جنوب شرق اليمن بساحل على بحر العرب",
+   "taglineEn": "Southeast Yemen with a coast on the Arabian Sea",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shabwa%2C%20vue%20du%20site%20antique%20vers%20le%20Sud.jpg?width=900",
@@ -898,11 +931,13 @@
    "name": "المهرة",
    "nameEn": "Al Mahrah",
    "capital": "الغيضة",
+   "capitalEn": "Al Ghaydah",
    "about": "بوابة اليمن الشرقية على بحر العرب وحدود عُمان، أرض اللغة المهرية واللبان وغابات حوف الخضراء وسلطنة قشن التاريخية.",
    "lat": 16.12801,
    "lng": 52.174,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "بوابة اليمن الشرقية على بحر العرب وحدود عُمان",
+   "taglineEn": "Yemen's eastern gateway on the Arabian Sea and the Oman border",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%AD%D8%B3%D9%86%D9%8A%20%28%D8%A7%D9%84%D8%BA%D9%8A%D8%B6%D8%A9%29.jpg?width=900",
@@ -952,11 +987,13 @@
    "name": "ذمار",
    "nameEn": "Dhamar",
    "capital": "مدينة ذمار",
+   "capitalEn": "Dhamar City",
    "about": "مرتفعات وسطى جنوب صنعاء، بينون الحميرية ومحمية عتمة وحمامات طبيعية ومدينة قديمة بمدرسة شمسية.",
    "lat": 14.59803,
    "lng": 44.29744,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "مرتفعات وسطى جنوب صنعاء",
+   "taglineEn": "Central highlands south of Sanaa",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/010%20Bazaar%20at%20Dhamar.jpg?width=900",
@@ -1006,11 +1043,13 @@
    "name": "الضالع",
    "nameEn": "Al Dhalea",
    "capital": "مدينة الضالع",
+   "capitalEn": "Al Dhale City",
    "about": "هضبة جبلية على طريق صنعاء عدن، حمامات دمت المعدنية وجبن الطاهرية وجبل جحاف.",
    "lat": 13.92468,
    "lng": 44.73455,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "هضبة جبلية على طريق صنعاء عدن",
+   "taglineEn": "A mountain plateau on the Sanaa–Aden road",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Hardha%20volcano%20in%20the%20center%20of%20Damt%20city.jpg?width=1600",
@@ -1060,11 +1099,13 @@
    "name": "محافظة صنعاء",
    "nameEn": "Sanaa Governorate",
    "capital": "الروضة",
+   "capitalEn": "Al Rawdah",
    "about": "المحافظة الريفية الجبلية المحيطة بأمانة العاصمة، حراز ومناخة وأعلى قمة في الجزيرة العربية؛ ليست أمانة العاصمة.",
    "lat": 15.15973,
    "lng": 43.90987,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "المحافظة الريفية الجبلية المحيطة بأمانة العاصمة",
+   "taglineEn": "The rural mountain governorate surrounding the capital",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manakhah%2C%20Haraz%20Mountains%2C%20Yemen%20%284325549968%29.jpg?width=900",
@@ -1114,11 +1155,13 @@
    "name": "حجة",
    "nameEn": "Hajjah",
    "capital": "مدينة حجة",
+   "capitalEn": "Hajjah City",
    "about": "شمال غرب اليمن بين قمم الشرفين وكحلان وساحل ميدي على البحر الأحمر، أرض الحصون والمدرجات والبن.",
    "lat": 15.94822,
    "lng": 43.27911,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "شمال غرب اليمن بين قمم الشرفين وكحلان وساحل ميدي على البحر الأحمر",
+   "taglineEn": "Northwest Yemen between the Sharafayn and Kahlan peaks and the Midi coast on the Red Sea",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hajjah_fortress.jpg?width=900",
@@ -1168,11 +1211,13 @@
    "name": "صعدة",
    "nameEn": "Saada",
    "capital": "مدينة صعدة",
+   "capitalEn": "Saada City",
    "about": "أقصى شمال اليمن، مدينة تاريخية مسوّرة من القرن التاسع ومرتفعات رازح الخضراء وحصون خولان بن عامر.",
    "lat": 16.92263,
    "lng": 43.5365,
    "coordNote": "مركز تقريبي محسوب من أماكن المحافظة الموثقة",
    "tagline": "أقصى شمال اليمن",
+   "taglineEn": "The far north of Yemen",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sa'ada.jpg?width=900",

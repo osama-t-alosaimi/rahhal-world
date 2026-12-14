@@ -3,6 +3,7 @@
  "name": "السعودية",
  "nameEn": "Saudi Arabia",
  "capital": "الرياض",
+ "capitalEn": "Riyadh",
  "about": "المملكة العربية السعودية أكبر دول شبه الجزيرة العربية، وتضم الحرمين الشريفين في مكة المكرمة والمدينة المنورة، وتمتد من سواحل البحر الأحمر والخليج العربي إلى جبال عسير الخضراء وصحاري الربع الخالي والنفود. تتنوع معالمها بين مواقع أثرية عالمية كالحجر في العلا وحي الطريف في الدرعية وجدة التاريخية، وطبيعة جبلية وساحلية وصحراوية، وتتوزع على ثلاث عشرة منطقة إدارية يغطيها هذا الدليل بمعالمها وفنادقها.",
  "heritage": [
   {
@@ -41,10 +42,12 @@
    "name": "مكة المكرمة",
    "nameEn": "Makkah",
    "capital": "مكة المكرمة",
+   "capitalEn": "Makkah",
    "about": "أقدس بقاع الأرض بوجود المسجد الحرام والكعبة المشرفة، وتمتد من ساحل جدة التاريخية على البحر الأحمر إلى جبال الطائف الخضراء ومزارع الورد.",
    "lat": 21.4225,
    "lng": 39.8262,
    "tagline": "الحرم وجدة التاريخية والطائف",
+   "taglineEn": "The Holy Mosque, historic Jeddah and Taif",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Kaaba_during_Hajj.jpg?width=1200",
@@ -94,10 +97,12 @@
    "name": "المدينة المنورة",
    "nameEn": "Madinah",
    "capital": "المدينة المنورة",
+   "capitalEn": "Madinah",
    "about": "مدينة الرسول ﷺ والمسجد النبوي، وتمتد شمالاً إلى العلا وحجر مدائن صالح الأثرية، وغرباً إلى ينبع وساحل البحر الأحمر وشعابه المرجانية.",
    "lat": 24.5247,
    "lng": 39.5692,
    "tagline": "المسجد النبوي والعلا وينبع",
+   "taglineEn": "The Prophet's Mosque, AlUla and Yanbu",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Madain_Saleh_1.jpg?width=1200",
@@ -147,10 +152,12 @@
    "name": "الرياض",
    "nameEn": "Riyadh",
    "capital": "الرياض",
+   "capitalEn": "Riyadh",
    "about": "مقر العاصمة وأكبر مناطق المملكة سكاناً، تجمع بين الدرعية التاريخية وحي الطريف المسجل في اليونسكو، وأحياء حديثة وأودية وكثبان تحيط بها من كل جهة.",
    "lat": 24.7136,
    "lng": 46.6753,
    "tagline": "العاصمة والدرعية وقلب نجد",
+   "taglineEn": "The capital, Diriyah and the heart of Najd",
    "images": [
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Edge_of_the_World.jpg",
@@ -200,10 +207,12 @@
    "name": "القصيم",
    "nameEn": "Qassim",
    "capital": "بريدة",
+   "capitalEn": "Buraidah",
    "about": "قلب نجد الزراعي، تشتهر بتمورها ومزارعها وبريدة وعنيزة والرس والمذنب، وبأسواق التمور والمهرجانات الزراعية وبيوت الطين التراثية.",
    "lat": 26.326,
    "lng": 43.975,
    "tagline": "سلة غذاء المملكة ومدن الملح والتمور",
+   "taglineEn": "The Kingdom's food basket, salt towns and dates",
    "images": [
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Shinana_Tower%2C_near_al-Rass%2C_Qasim%2C_ca._1700_%282%29_%2849316029283%29.jpg",
@@ -253,10 +262,12 @@
    "name": "عسير",
    "nameEn": "Asir",
    "capital": "أبها",
+   "capitalEn": "Abha",
    "about": "جبال خضراء شاهقة في الجنوب الغربي، أبها والسودة ورجال ألمع وقرى حجرية معلقة على القمم، ومناخ معتدل صيفاً يجذب المصطافين.",
    "lat": 18.2164,
    "lng": 42.5053,
    "tagline": "جبال السروات والضباب والقرى المعلقة",
+   "taglineEn": "Sarawat mountains, fog and hanging villages",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Green_Mountain_-_Abha%2C_Saudi_Arabia_%286702611457%29.jpg",
@@ -306,10 +317,12 @@
    "name": "تبوك",
    "nameEn": "Tabuk",
    "capital": "تبوك",
+   "capitalEn": "Tabuk",
    "about": "شمال غرب المملكة، من قلعة تبوك التاريخية إلى وادي الديسة الصخري وساحل حقل وضباء على البحر الأحمر وخليج العقبة.",
    "lat": 28.3838,
    "lng": 36.5662,
    "tagline": "بوابة الشمال ووادي الديسة وحقل",
+   "taglineEn": "Gateway to the north, Wadi Disah and Haql",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_town_of_Tayma_2020.jpg?width=1200",
@@ -359,10 +372,12 @@
    "name": "الشرقية",
    "nameEn": "Eastern Province",
    "capital": "الدمام",
+   "capitalEn": "Dammam",
    "about": "أكبر مناطق المملكة مساحة، على ساحل الخليج العربي، وفيها الأحساء أكبر واحة نخيل في العالم المسجلة في اليونسكو، والخبر والدمام والجبيل.",
    "lat": 26.4207,
    "lng": 50.0888,
    "tagline": "الخليج والأحساء أكبر واحة نخيل",
+   "taglineEn": "The Gulf and Al-Ahsa, the largest palm oasis",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jabal_Qara%2C_al-Ahsa_%285%29_%2850619817793%29.jpg",
@@ -412,10 +427,12 @@
    "name": "حائل",
    "nameEn": "Hail",
    "capital": "حائل",
+   "capitalEn": "Hail",
    "about": "بين جبلي أجا وسلمى، عاصمة الكرم العربي وموطن حاتم الطائي، وفيها نقوش جبة والشويمس الصخرية المسجلة في اليونسكو وقصر القشلة.",
    "lat": 27.5114,
    "lng": 41.7208,
    "tagline": "عاصمة الكرم وجبلا أجا وسلمى",
+   "taglineEn": "Capital of generosity and the Aja and Salma mountains",
    "images": [
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Petroglyphs%2C_Jubbah_rock_art_site%2C_Saudi_Arabia_%282%29.jpg",
@@ -465,10 +482,12 @@
    "name": "الباحة",
    "nameEn": "Al-Baha",
    "capital": "الباحة",
+   "capitalEn": "Al Baha",
    "about": "أصغر مناطق المملكة مساحة وأكثرها خضرة، غابات رغدان والزرائب وقرية ذي عين الرخامية وعقبة الباحة المطلة على تهامة.",
    "lat": 20.0129,
    "lng": 41.4677,
    "tagline": "غابات رغدان وقرية ذي عين",
+   "taglineEn": "Raghadan forests and Thee Ain village",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thyain.jpg",
@@ -518,10 +537,12 @@
    "name": "جازان",
    "nameEn": "Jazan",
    "capital": "جازان",
+   "capitalEn": "Jazan",
    "about": "أقصى الجنوب الغربي على البحر الأحمر، جزر فرسان وشواطئها، وجبال فيفا الخضراء المدرجة، ووادي لجب الصخري.",
    "lat": 16.8892,
    "lng": 42.5511,
    "tagline": "جزر فرسان وفيفا الخضراء",
+   "taglineEn": "Farasan Islands and green Fifa",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ottoman_fort_on_Farasan_Islands.jpg",
@@ -571,10 +592,12 @@
    "name": "نجران",
    "nameEn": "Najran",
    "capital": "نجران",
+   "capitalEn": "Najran",
    "about": "جنوب المملكة على حدود اليمن، مدينة الأخدود الأثرية وقصر الإمارة التاريخي وبيوت الطين المزخرفة وواحات النخيل على وادي نجران.",
    "lat": 17.5656,
    "lng": 44.2289,
    "tagline": "الأخدود وقصر الإمارة وبيوت الطين",
+   "taglineEn": "Al-Ukhdud, the Emirate Palace and mud houses",
    "images": [
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petroglyph_at_Bir_Hima_in_Saudi_Arabia.jpg",
@@ -624,10 +647,12 @@
    "name": "الجوف",
    "nameEn": "Al-Jouf",
    "capital": "سكاكا",
+   "capitalEn": "Sakaka",
    "about": "شمال المملكة، سكاكا ودومة الجندل التاريخية وقلعة مارد وأعمدة الرجاجيل، ومزارع الزيتون والنخيل وبحيرة دومة الجندل.",
    "lat": 29.9697,
    "lng": 40.2064,
    "tagline": "سكاكا ودومة الجندل وزيتون الشمال",
+   "taglineEn": "Sakaka, Dumat al-Jandal and northern olives",
    "images": [
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Rajajil_standing_columns%2C_al-Jouf%2C_6th_-_5th_millenia_BCE_%286%29.jpg",
@@ -670,10 +695,12 @@
    "name": "الحدود الشمالية",
    "nameEn": "Northern Borders",
    "capital": "عرعر",
+   "capitalEn": "Arar",
    "about": "بوابة المملكة الشمالية على حدود العراق والأردن، عرعر ورفحاء وطريف، وبادية واسعة ومحميات طبيعية ومراعي ربيعية.",
    "lat": 30.9753,
    "lng": 41.0381,
    "tagline": "عرعر ورفحاء وبادية الشمال",
+   "taglineEn": "Arar, Rafha and the northern desert",
    "images": [
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85_%D9%81%D9%8A_%D8%B9%D8%B1%D8%B9%D8%B1.png",

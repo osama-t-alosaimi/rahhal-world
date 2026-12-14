@@ -127,6 +127,36 @@ function taglineOf(c) {
   if (state.lang === "en") return c.taglineEn || TAGLINE_EN[c.code] || c.tagline || "";
   return c.tagline || "";
 }
+var AMEN_EN = { "إطلالة على جبل بعدان": "View of Mount Ba'dan", "استقبال 24 ساعة": "24-hour reception",
+  "بوفيه إفطار": "Breakfast buffet", "تجهيزات عرسان": "Honeymoon setup", "توصيل مطار": "Airport shuttle",
+  "جاكوزي": "Jacuzzi", "جاكوزي خاص": "Private jacuzzi", "جاكوزي وساونا": "Jacuzzi & sauna",
+  "حدائق": "Gardens", "حدائق وشلالات": "Gardens & waterfalls", "خدمات توصيل": "Delivery services",
+  "خدمة 24 ساعة": "24-hour service", "خدمة غرف": "Room service", "خيم مقيل": "Maqyal tents",
+  "ساونا": "Sauna", "سبا": "Spa", "سوبر ماركت": "Supermarket", "صالة أعراس": "Wedding hall",
+  "صالة رياضية": "Gym", "صالة مناسبات": "Events hall", "طيرمانات": "Tayraman terraces",
+  "طيرمانات بحرية": "Seaside tayraman terraces", "طيرمانات وخيم": "Tayraman terraces & tents",
+  "غرف صلاة خاصة": "Private prayer rooms", "فطور": "Breakfast", "فلل سكنية": "Residential villas",
+  "قاعات اجتماعات": "Meeting rooms", "قاعات اجتماعات ومناسبات": "Meeting & event halls",
+  "قاعات احتفالات": "Celebration halls", "قاعات فعاليات": "Event halls", "قاعات مؤتمرات": "Conference halls",
+  "قاعة مؤتمرات": "Conference hall", "قاعة مناسبات": "Events hall", "كافيه": "Café", "كوفي شوب": "Coffee shop",
+  "مجالس مقيل": "Maqyal sitting rooms", "مرافق اجتماعات": "Meeting facilities", "مرافق عافية": "Wellness facilities",
+  "مركز أعمال": "Business center", "مركز لياقة": "Fitness center", "مسابح": "Swimming pools",
+  "مسبح": "Swimming pool", "مسبح خارجي": "Outdoor pool", "مسبح داخلي": "Indoor pool",
+  "مسبح علاجي": "Therapy pool", "مسبحان خارجيان": "Two outdoor pools", "مصعد": "Elevator",
+  "مصليات خاصة": "Private prayer rooms", "مطاعم": "Restaurants", "مطعم": "Restaurant",
+  "مطعم وكافيه": "Restaurant & café", "مطعمان": "Two restaurants", "مغسلة": "Laundry",
+  "ملاعب تنس": "Tennis courts", "مواقف تحت الأرض": "Underground parking", "مواقف خاصة": "Private parking",
+  "مواقف سيارات": "Parking", "مواقف مجانية": "Free parking", "نادي صحي": "Health club",
+  "واي فاي": "Wi-Fi", "واي فاي ألياف ضوئية": "Fiber Wi-Fi", "واي فاي مجاني": "Free Wi-Fi" };
+function amenOf(a) { return state.lang === "en" && AMEN_EN[a] ? AMEN_EN[a] : (a || ""); }
+function regionTaglineOf(r) {
+  if (state.lang === "en") return (r && r.taglineEn) || "";
+  return (r && r.tagline) || "";
+}
+function resultsLabel(n) {
+  if (state.lang === "en") return n + (n === 1 ? " result" : " results");
+  return n + " نتيجة";
+}
 function regionNameOf(pack, regionName) {
   if (state.lang !== "en" || !pack) return regionName || "";
   var r = (pack.regions || []).filter(function (x) { return x.name === regionName; })[0];
@@ -446,13 +476,13 @@ function openSheet() {
       var counts = c.counts || {};
       return '<button class="country-row' + (state.country === c.code ? " selected" : "") + '" data-country="' + esc(c.code) + '"' + (c.available === false ? " disabled" : "") + ">" +
         flagHTML(c) + '<span class="grow"><b>' + esc(nameOf(c)) + "</b><small>" +
-        esc(c.tagline || (c.capital ? t("capital") + ": " + (state.lang === "en" && c.capitalEn ? c.capitalEn : c.capital) : "")) +
+        esc(taglineOf(c) || (c.capital ? t("capital") + ": " + (state.lang === "en" && c.capitalEn ? c.capitalEn : c.capital) : "")) +
         (counts.landmarks != null ? " · " + counts.landmarks + " " + t("landmarks") : "") + "</small></span>" +
         (state.country === c.code ? ICON.check : "") + "</button>";
     }).join("") +
     soon.map(function (c) {
       return '<button class="country-row" disabled>' + flagHTML(c) +
-        '<span class="grow"><b>' + esc(nameOf(c)) + "</b>" + (c.region ? "<small>" + esc(c.region) + "</small>" : "") +
+        '<span class="grow"><b>' + esc(nameOf(c)) + "</b>" + (c.region ? "<small>" + esc(state.lang === "en" && c.regionEn ? c.regionEn : c.region) + "</small>" : "") +
         '</span><span class="soon">' + t("comingSoon") + "</span></button>";
     }).join("") +
     '<h2 style="margin-top:18px">' + t("language") + '</h2><div class="lang-row">' +
@@ -625,7 +655,7 @@ function renderHome(app) {
       '<option value="featured"' + (state.sort === "featured" ? " selected" : "") + ">" + t("sortFeatured") + "</option>" +
       '<option value="nearest"' + (state.sort === "nearest" ? " selected" : "") + ">" + t("sortNearest") + "</option>" +
       '<option value="name"' + (state.sort === "name" ? " selected" : "") + ">" + t("sortName") + "</option></select></div>" +
-      '<p class="result-line">' + list.length + " " + t("results") + " · " + esc(nameOf(pack)) + "</p></section>" +
+      '<p class="result-line">' + resultsLabel(list.length) + " · " + esc(nameOf(pack)) + "</p></section>" +
       (list.length ? '<div class="grid">' + list.map(function (p) { return cardHTML(p, pack.code); }).join("") + "</div>"
                    : '<div class="empty"><p>' + t("noResults") + "</p>" +
                      (state.query.trim() ? countries.filter(function (c) { return c.available !== false && c.code !== state.country; }).map(function (c) {
@@ -714,8 +744,8 @@ function renderCountry(app, code) {
         var n = allPlaces(pack).filter(function (p) { return p.region === r.name; }).length;
         return '<button class="region-card" data-region="' + esc(r.name) + '">' +
           (imgs[0] ? '<img src="' + esc(imgs[0].url) + '" alt="" loading="lazy" style="width:100%;height:86px;object-fit:cover;border-radius:10px;margin-bottom:8px" onerror="this.remove()">' : "") +
-          "<b>" + esc(nameOf(r)) + "</b><small>" + esc(r.tagline || r.capital || "") +
-          (n ? " · " + n + " " + t("results") : "") +
+          "<b>" + esc(nameOf(r)) + "</b><small>" + esc(regionTaglineOf(r) || (state.lang === "en" ? (r.capitalEn || "") : (r.capital || ""))) +
+          (n ? " · " + resultsLabel(n) : "") +
           (imgs.length > 1 ? " · " + imgs.length + " " + t("photos") : "") + "</small></button>";
       }).join("") + "</div></section>" +
       '<p style="margin-top:18px"><button class="btn" data-explore>' + t("explore") + " " + esc(nameOf(pack)) + "</button></p>";
@@ -739,8 +769,8 @@ function renderRegion(app, code, regionName) {
     var places = allPlaces(pack).filter(function (p) { return p.region === regionName; });
     app.innerHTML =
       '<div class="page-head"><h1>' + esc(nameOf(region)) + "</h1>" +
-      (region.tagline ? '<p class="muted">' + esc(region.tagline) + "</p>" : "") +
-      (region.capital ? '<p class="muted">' + t("capital") + ": " + esc(region.capital) + "</p>" : "") + "</div>" +
+      (regionTaglineOf(region) ? '<p class="muted">' + esc(regionTaglineOf(region)) + "</p>" : "") +
+      (region.capital ? '<p class="muted">' + t("capital") + ": " + esc(state.lang === "en" && region.capitalEn ? region.capitalEn : region.capital) + "</p>" : "") + "</div>" +
       (gallery.length ? '<section class="section"><h2>' + t("regionGallery") + "</h2>" + galleryHTML(gallery, nameOf(region)) + "</section>" : "") +
       (region.about ? '<section class="panel"><p>' + esc(region.about) + "</p></section>" : "") +
       '<section class="section"><h2>' + t("placesInRegion") + " (" + places.length + ")</h2>" +
@@ -798,7 +828,7 @@ function renderPlace(app, code, id) {
       '<div class="page-head"><h1>' + esc(nameOf(p)) + "</h1>" +
       '<p class="muted">' + esc([whereOf(p, pack), nameOf(pack)].filter(Boolean).join(" · ")) + "</p>" +
       '<div class="chips">' +
-      (p.category ? "<span>" + esc(p.category) + "</span>" : "") +
+      (p.category ? "<span>" + esc(catOf(p.category)) + "</span>" : "") +
       (distLabel(p) ? "<span>" + esc(distLabel(p)) + "</span>" : "") +
       (isHotel ? "<span>" + (p.pricePerNight == null ? t("priceOnContact") : esc(p.pricePerNight) + " " + esc(p.currency || "") + " " + t("perNight")) + "</span>" : "") +
       "</div>" +
@@ -822,7 +852,7 @@ function renderPlace(app, code, id) {
       ((p.facts || []).length ? '<section class="panel"><h2>' + t("facts") + '</h2><ul class="facts">' +
         p.facts.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul></section>" : "") +
       (isHotel && (p.amenities || []).length ? '<section class="panel"><h2>' + t("amenities") + '</h2><div class="amenities">' +
-        p.amenities.map(function (a) { return "<span>" + esc(a) + "</span>"; }).join("") + "</div></section>" : "") +
+        p.amenities.map(function (a) { return "<span>" + esc(amenOf(a)) + "</span>"; }).join("") + "</div></section>" : "") +
       (isHotel && (p.rooms || []).length ? '<section class="panel"><h2>' + t("rooms") + '</h2><div class="rooms">' +
         p.rooms.map(function (r) {
           return '<div class="room"><span><b>' + esc(r.name || "") + "</b>" +
@@ -884,7 +914,7 @@ function openPlanSheet(code, p) {
   var plans = store.get("plans", []);
   $("#sheet").innerHTML = '<div class="grab"></div><h2>' + t("addPlan") + ": " + esc(nameOf(p)) + "</h2>" +
     (plans.length ? "<p class=\"muted small\">" + t("choosePlan") + "</p>" + plans.map(function (pl, i) {
-      return '<button class="country-row" data-plan="' + i + '"><span class="grow"><b>' + esc(pl.name) + "</b><small>" + (pl.items || []).length + " " + t("results") + "</small></span></button>";
+      return '<button class="country-row" data-plan="' + i + '"><span class="grow"><b>' + esc(pl.name) + "</b><small>" + resultsLabel((pl.items || []).length) + "</small></span></button>";
     }).join("") : "") +
     '<p class="muted small" style="margin-top:10px">' + t("orNew") + '</p><form id="newPlanForm" class="comment-form">' +
     '<input name="name" placeholder="' + esc(t("planName")) + '" maxlength="60" required>' +

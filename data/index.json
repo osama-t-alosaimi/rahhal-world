@@ -10,6 +10,7 @@
    "capital": "الرياض",
    "capitalEn": "Riyadh",
    "tagline": "من الحرمين إلى العلا وحافة العالم",
+   "taglineEn": "From the Two Holy Mosques to AlUla and the Edge of the World",
    "hero": {
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Madain_Saleh_1.jpg?width=1200",
     "author": "KHAWAJA UMER FAROOQ",
@@ -107,6 +108,7 @@
    "capital": "صنعاء",
    "capitalEn": "Sanaa",
    "tagline": "صنعاء القديمة وإب الخضراء وسقطرى",
+   "taglineEn": "Old Sanaa, green Ibb and Socotra",
    "hero": {
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20City%20Sana%27a%20skyline.jpg?width=900",
     "author": "Matt May",
@@ -201,162 +203,226 @@
   {
    "code": "ae",
    "name": "الإمارات",
-   "region": "الخليج العربي"
+   "nameEn": "UAE",
+   "region": "الخليج العربي",
+   "regionEn": "Arabian Gulf"
   },
   {
    "code": "kw",
    "name": "الكويت",
-   "region": "الخليج العربي"
+   "nameEn": "Kuwait",
+   "region": "الخليج العربي",
+   "regionEn": "Arabian Gulf"
   },
   {
    "code": "qa",
    "name": "قطر",
-   "region": "الخليج العربي"
+   "nameEn": "Qatar",
+   "region": "الخليج العربي",
+   "regionEn": "Arabian Gulf"
   },
   {
    "code": "bh",
    "name": "البحرين",
-   "region": "الخليج العربي"
+   "nameEn": "Bahrain",
+   "region": "الخليج العربي",
+   "regionEn": "Arabian Gulf"
   },
   {
    "code": "om",
    "name": "عُمان",
-   "region": "الخليج العربي"
+   "nameEn": "Oman",
+   "region": "الخليج العربي",
+   "regionEn": "Arabian Gulf"
   },
   {
    "code": "iq",
    "name": "العراق",
-   "region": "المشرق العربي"
+   "nameEn": "Iraq",
+   "region": "المشرق العربي",
+   "regionEn": "Levant"
   },
   {
    "code": "jo",
    "name": "الأردن",
-   "region": "المشرق العربي"
+   "nameEn": "Jordan",
+   "region": "المشرق العربي",
+   "regionEn": "Levant"
   },
   {
    "code": "lb",
    "name": "لبنان",
-   "region": "المشرق العربي"
+   "nameEn": "Lebanon",
+   "region": "المشرق العربي",
+   "regionEn": "Levant"
   },
   {
    "code": "sy",
    "name": "سوريا",
-   "region": "المشرق العربي"
+   "nameEn": "Syria",
+   "region": "المشرق العربي",
+   "regionEn": "Levant"
   },
   {
    "code": "ps",
    "name": "فلسطين",
-   "region": "المشرق العربي"
+   "nameEn": "Palestine",
+   "region": "المشرق العربي",
+   "regionEn": "Levant"
   },
   {
    "code": "eg",
    "name": "مصر",
-   "region": "شمال أفريقيا"
+   "nameEn": "Egypt",
+   "region": "شمال أفريقيا",
+   "regionEn": "North Africa"
   },
   {
    "code": "ly",
    "name": "ليبيا",
-   "region": "شمال أفريقيا"
+   "nameEn": "Libya",
+   "region": "شمال أفريقيا",
+   "regionEn": "North Africa"
   },
   {
    "code": "tn",
    "name": "تونس",
-   "region": "شمال أفريقيا"
+   "nameEn": "Tunisia",
+   "region": "شمال أفريقيا",
+   "regionEn": "North Africa"
   },
   {
    "code": "dz",
    "name": "الجزائر",
-   "region": "شمال أفريقيا"
+   "nameEn": "Algeria",
+   "region": "شمال أفريقيا",
+   "regionEn": "North Africa"
   },
   {
    "code": "ma",
    "name": "المغرب",
-   "region": "شمال أفريقيا"
+   "nameEn": "Morocco",
+   "region": "شمال أفريقيا",
+   "regionEn": "North Africa"
   },
   {
    "code": "mr",
    "name": "موريتانيا",
-   "region": "شمال أفريقيا"
+   "nameEn": "Mauritania",
+   "region": "شمال أفريقيا",
+   "regionEn": "North Africa"
   },
   {
    "code": "sd",
    "name": "السودان",
-   "region": "شرق أفريقيا"
+   "nameEn": "Sudan",
+   "region": "شرق أفريقيا",
+   "regionEn": "East Africa"
   },
   {
    "code": "so",
    "name": "الصومال",
-   "region": "شرق أفريقيا"
+   "nameEn": "Somalia",
+   "region": "شرق أفريقيا",
+   "regionEn": "East Africa"
   },
   {
    "code": "dj",
    "name": "جيبوتي",
-   "region": "شرق أفريقيا"
+   "nameEn": "Djibouti",
+   "region": "شرق أفريقيا",
+   "regionEn": "East Africa"
   },
   {
    "code": "km",
    "name": "جزر القمر",
-   "region": "شرق أفريقيا"
+   "nameEn": "Comoros",
+   "region": "شرق أفريقيا",
+   "regionEn": "East Africa"
   },
   {
    "code": "tr",
    "name": "تركيا",
-   "region": "آسيا"
+   "nameEn": "Türkiye",
+   "region": "آسيا",
+   "regionEn": "Asia"
   },
   {
    "code": "id",
    "name": "إندونيسيا",
-   "region": "آسيا"
+   "nameEn": "Indonesia",
+   "region": "آسيا",
+   "regionEn": "Asia"
   },
   {
    "code": "my",
    "name": "ماليزيا",
-   "region": "آسيا"
+   "nameEn": "Malaysia",
+   "region": "آسيا",
+   "regionEn": "Asia"
   },
   {
    "code": "th",
    "name": "تايلاند",
-   "region": "آسيا"
+   "nameEn": "Thailand",
+   "region": "آسيا",
+   "regionEn": "Asia"
   },
   {
    "code": "jp",
    "name": "اليابان",
-   "region": "آسيا"
+   "nameEn": "Japan",
+   "region": "آسيا",
+   "regionEn": "Asia"
   },
   {
    "code": "cn",
    "name": "الصين",
-   "region": "آسيا"
+   "nameEn": "China",
+   "region": "آسيا",
+   "regionEn": "Asia"
   },
   {
    "code": "in",
    "name": "الهند",
-   "region": "آسيا"
+   "nameEn": "India",
+   "region": "آسيا",
+   "regionEn": "Asia"
   },
   {
    "code": "es",
    "name": "إسبانيا",
-   "region": "أوروبا"
+   "nameEn": "Spain",
+   "region": "أوروبا",
+   "regionEn": "Europe"
   },
   {
    "code": "it",
    "name": "إيطاليا",
-   "region": "أوروبا"
+   "nameEn": "Italy",
+   "region": "أوروبا",
+   "regionEn": "Europe"
   },
   {
    "code": "fr",
    "name": "فرنسا",
-   "region": "أوروبا"
+   "nameEn": "France",
+   "region": "أوروبا",
+   "regionEn": "Europe"
   },
   {
    "code": "gb",
    "name": "بريطانيا",
-   "region": "أوروبا"
+   "nameEn": "United Kingdom",
+   "region": "أوروبا",
+   "regionEn": "Europe"
   },
   {
    "code": "us",
    "name": "أمريكا",
-   "region": "أمريكا الشمالية"
+   "nameEn": "United States",
+   "region": "أمريكا الشمالية",
+   "regionEn": "North America"
   }
  ]
 }
