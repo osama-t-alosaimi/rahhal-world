@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="تشاد Tchad Chad">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0a2d5f"/><stop offset=".55" stop-color="#2e7fa8"/><stop offset="1" stop-color="#e8a85c"/>
+</linearGradient>
+<linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1d7fb8"/><stop offset="1" stop-color="#35b6d9"/>
+</linearGradient>
+</defs>
+<rect width="1600" height="1000" fill="url(#sky)"/>
+<circle cx="1290" cy="220" r="140" fill="none" stroke="#ffdc8c" stroke-opacity=".45" stroke-width="26"/>
+<circle cx="1290" cy="220" r="110" fill="#ffcd5a"/>
+<g><rect x="70" y="64" width="40" height="86" fill="#00205b"/><rect x="116" y="64" width="40" height="86" fill="#fecb00"/><rect x="162" y="64" width="40" height="86" fill="#c60c30"/></g>
+<path d="M0 560 L220 430 L420 540 L640 400 L880 545 L1120 450 L1360 550 L1600 470 L1600 720 L0 720 Z" fill="#463c50" fill-opacity=".65"/>
+<path d="M0 640 Q400 560 800 640 T1600 620 L1600 1000 L0 1000 Z" fill="#c4843e"/>
+<path d="M0 730 Q450 640 900 730 T1600 710 L1600 1000 L0 1000 Z" fill="#dea44e"/>
+<path d="M0 825 Q500 750 1000 825 T1600 805 L1600 1000 L0 1000 Z" fill="#eeba66"/>
+<rect y="905" width="1600" height="95" fill="url(#lake)"/>
+<g stroke="#dcf5ff" stroke-opacity=".65" stroke-width="3" stroke-linecap="round">
+<path d="M80 935h90M300 958h120M560 932h80M820 960h130M1120 938h90M1360 962h110"/>
+</g>
+<g fill="#3c261c">
+<path d="M120 830 l18-28 34-6 20-22 44-12 30-30 44-8 30 16 34-4 34 16 42 8 24-18 14-34 24-14 14 10-8 22-30 16-18 42-4 62 6 50h-24l-8-58-18-34-92 4-14 42 6 46h-24l-12-52-26-34-42-4-24 10z"/>
+<circle cx="272" cy="742" r="13"/><path d="M252 776l40 0-8-30h-24z"/>
+<path d="M520 858l14-22 26-4 16-17 34-9 23-23 34-6 23 12 26-3 26 12 32 6 18-14 11-26 18-11 11 8-6 17-23 12-14 32-3 48 5 38h-18l-6-44-14-26-71 3-11 32 5 35h-18l-9-40-20-26-32-3-18 8z" fill-opacity=".92"/>
+<circle cx="638" cy="790" r="10"/><path d="M622 816l32 0-6-23h-20z"/>
+</g>
+<text x="800" y="400" text-anchor="middle" font-family="'Noto Kufi Arabic','Segoe UI',Tahoma,sans-serif" font-weight="800" font-size="270" fill="#fffaf0">تشاد</text>
+<text x="800" y="512" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="84" letter-spacing="26" fill="#ffe096">TCHAD</text>
+<text x="800" y="600" text-anchor="middle" font-family="'Noto Naskh Arabic',Tahoma,sans-serif" font-weight="700" font-size="52" fill="#ffffff">جمهورية تشاد</text>
+<text x="800" y="655" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="38" fill="#ffffff">République du Tchad | Republic of Chad</text>
+<text x="800" y="725" text-anchor="middle" font-family="'Noto Kufi Arabic',Tahoma,sans-serif" font-weight="700" font-size="52" fill="#fff0d2">صحاري&#160;&#160;&#160;بحيرات&#160;&#160;&#160;جمال</text>
+</svg>

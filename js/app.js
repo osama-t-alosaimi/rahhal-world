@@ -883,6 +883,7 @@ function renderHome(app) {
       countries.map(function (c) {
         var n = c.counts || {};
         return '<button class="country-card' + (state.country === c.code ? " selected" : "") + '" data-country-card="' + esc(c.code) + '">' +
+          (c.letters ? '<img class="country-letters" src="' + esc(c.letters) + '" alt="" loading="lazy" onerror="this.remove()">' : "") +
           flagHTML(c, "flag-card") + countryNamesHTML(c) +
           '<span class="tag">' + esc(taglineOf(c)) + "</span>" +
           '<span class="counts">' +
@@ -1149,6 +1150,7 @@ function renderCountry(app, code) {
       "<span>" + (counts.hotels != null ? counts.hotels : (pack.hotels || []).length) + " " + t("hotels") + "</span>" +
       "<span>" + (counts.regions != null ? counts.regions : (pack.regions || []).length) + " " + t("regions") + "</span>" +
       (counts.photos != null ? "<span>" + counts.photos + " " + t("photos") + "</span>" : "") + "</div></div>" +
+      (pack.lettersImage ? '<section class="section"><img class="letters-art" src="' + esc(pack.lettersImage) + '" alt="' + esc(nameOf(pack)) + '" loading="lazy" onerror="this.remove()"></section>' : "") +
       (gallery.length ? '<section class="section"><h2>' + t("countryGallery") + "</h2>" + galleryHTML(gallery, nameOf(pack)) + "</section>" : "") +
       (pack.about ? '<section class="panel"><h2>' + t("aboutCountry") + "</h2><p>" + esc(pack.about) + "</p></section>" : "") +
       ((pack.heritage || []).length ?

@@ -1,6 +1,6 @@
 {
   "app": "rahhal-world",
-  "version": 9,
+  "version": 10,
   "files": [
     {
       "path": "admin.html",
@@ -14,8 +14,8 @@
     },
     {
       "path": "css/style.css",
-      "sha256": "9668a141b08503748d79a2ff522659e6373154b82a314e23405dc8ee287fe404",
-      "bytes": 25928
+      "sha256": "68a10c6ace5f8d8e30361706648a308c475610d6ff12e18b857032758d9295fd",
+      "bytes": 26141
     },
     {
       "path": "data/countries/ae.json",
@@ -83,6 +83,11 @@
       "bytes": 92999
     },
     {
+      "path": "data/countries/td.json",
+      "sha256": "6739267c9b82ed15e8249b0ae50ac52f892cfc6125797876cb4dcd994a71c8c6",
+      "bytes": 108828
+    },
+    {
       "path": "data/countries/ye.json",
       "sha256": "654c65dd663a715eef4784049873433fa905b9534f191c0013a92b0faf0cdcfe",
       "bytes": 1237947
@@ -94,8 +99,8 @@
     },
     {
       "path": "data/index.json",
-      "sha256": "86a5bd6e78d9f84fb5f6fde9f1a280675df85a24bffa83f260cd7f752085fdc8",
-      "bytes": 108826
+      "sha256": "dea5dba942cbcf617c05728eca28347fdaac00862f798b5b2ea71a27b5bf11b3",
+      "bytes": 115201
     },
     {
       "path": "flags/LICENSE-flag-icons.txt",
@@ -1083,6 +1088,11 @@
       "bytes": 24478
     },
     {
+      "path": "icons/chad-letters.svg",
+      "sha256": "d666783fdd396665bf3b42b432d1a8fb4cfcb3eee26b4b61c6acaf7eb0f93400",
+      "bytes": 2939
+    },
+    {
       "path": "icons/icon-192.png",
       "sha256": "514cf001bd7b31bbc8c937f38f4da775929fa04580e82bbb7528e7cc683ccb41",
       "bytes": 26499
@@ -1114,8 +1124,8 @@
     },
     {
       "path": "js/app.js",
-      "sha256": "bbd928d8a85f828dfb6974f165676b17d51116b1136a9a79efcdc3a56175626b",
-      "bytes": 130534
+      "sha256": "5aa5c2c805bcc3891330f7c7df8a69c5a8e98198ff812993211ec82754a85c8e",
+      "bytes": 130878
     },
     {
       "path": "js/auth.js",
