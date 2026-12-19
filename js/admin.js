@@ -658,7 +658,7 @@ function openInvoice(i){
 }
 
 function adsAll(){return store.get("admin:ads",[]);}
-function adStats(id){return store.get("adStats:"+id,{imp:0,click:0});}
+function adStats(id){var st=store.get("adStats:"+id,{imp:0,click:0,dir:0});st.dir=st.dir||0;return st;}
 function renderAds(){
  var form=$("#adForm"); if(!form)return; var ads=adsAll();
  $("#badgeAds").textContent=fmt(ads.length);
@@ -690,10 +690,17 @@ function renderAds(){
   if(ad.price)upsertInvoice("ad",{id:ad.id,name:ad.company+" — إعلان",branchUrl:ad.url,placement:"normal"},
    {ownerName:ad.manager,ownerPhone:ad.whatsapp,ownerEmail:ad.email,iban:ad.iban,annualAmount:ad.price,currency:ad.currency,payStatus:ad.payStatus,subStart:ad.starts,subEnd:ad.ends});
   renderAds();renderCommerce();toast("حُفظ الإعلان محلياً — لا يظهر إلا معتمداً ومدفوعاً وبعد تصدير ads.json ونشره.");};
- $("#adList").innerHTML=ads.map(function(ad,i){var st=adStats(ad.id);var ctr=st.imp?Math.round(st.click/st.imp*1000)/10:0;
+ var tot=ads.reduce(function(t,ad){var st=adStats(ad.id);t.imp+=st.imp;t.click+=st.click;t.dir+=st.dir;return t;},{imp:0,click:0,dir:0});
+ $("#adList").innerHTML='<div class="stat-grid ad-totals">'+
+  statCard("i-eye",tot.imp,"مشاهدات الإعلانات","كل الحملات","hero-stat")+
+  statCard("i-offer",tot.click,"نقرات الإعلانات","كل الحملات","gold hero-stat")+
+  statCard("i-map",tot.dir,"توجهات","فتح رابط/واتساب/اتجاهات","hero-stat")+'</div>'+
+  ads.map(function(ad,i){var st=adStats(ad.id);var ctr=st.imp?Math.round(st.click/st.imp*1000)/10:0;
   var live=ad.status==="approved"&&ad.payStatus==="paid";
-  return '<div class="list-row invoice-row"><span class="who"><b>'+esc(ad.company)+' · '+esc(ad.title)+'</b><small>'+
-  esc(ad.country+" · "+ad.slot+" · "+ad.status+" · "+ad.payStatus+" · ظهور "+st.imp+" · نقرات "+st.click+" · CTR "+ctr+"٪")+'</small></span>'+
+  return '<div class="ad-stat-card"><div class="who"><b>'+esc(ad.company)+' · '+esc(ad.title)+'</b><small>'+
+  esc(ad.country+" · "+ad.slot+" · "+(live?"حملة فعالة":ad.status+" · "+ad.payStatus)+" · "+(ad.starts||"—")+" ← "+(ad.ends||"—"))+'</small></div>'+
+  '<div class="ad-metrics"><span><b>'+fmt(st.imp)+'</b><small>مشاهدات</small></span><span><b>'+fmt(st.click)+'</b><small>نقرات</small></span>'+
+  '<span><b>'+fmt(st.dir)+'</b><small>توجهات</small></span><span><b>'+ctr+'٪</b><small>نسبة النقر</small></span></div><span class="ops">'
   '<span class="ops"><button class="mini-btn" type="button" data-ad-approve="'+i+'">اعتماد</button>'+
   '<button class="mini-btn" type="button" data-ad-pay="'+i+'">تأكيد الدفع</button>'+
   '<button class="mini-btn del" type="button" data-ad-stop="'+i+'">إيقاف</button>'+

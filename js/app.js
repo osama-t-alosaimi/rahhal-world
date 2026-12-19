@@ -954,8 +954,8 @@ function wireAds(root,ads){
   if(window.RahhalAuth&&RahhalAuth.recordVisit)RahhalAuth.recordVisit("__ad_imp__:"+id).catch(function(){});
  });
  root.querySelectorAll("[data-ad-click]").forEach(function(a){a.addEventListener("click",function(){
-  var id=a.dataset.adClick;var st=store.get("adStats:"+id,{imp:0,click:0});st.click++;store.set("adStats:"+id,st);
-  if(window.RahhalAuth&&RahhalAuth.recordVisit)RahhalAuth.recordVisit("__ad_click__:"+id).catch(function(){});
+  var id=a.dataset.adClick;var st=store.get("adStats:"+id,{imp:0,click:0,dir:0});st.click++;st.dir=(st.dir||0)+1;store.set("adStats:"+id,st);
+  if(window.RahhalAuth&&RahhalAuth.recordVisit)RahhalAuth.recordVisit("__ad_dir__:"+id).catch(function(){});
  });});
 }
 function renderAdvertise(app){

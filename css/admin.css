@@ -508,3 +508,9 @@ details.sec{animation:rise .4s both}
 .invoice-row{border-inline-start:5px solid #c99a2e}
 @media(max-width:640px){.stat-grid{grid-template-columns:1fr 1fr 1fr;gap:8px}.stat-card.hero-stat{min-height:118px;padding:12px 6px}.stat-card.hero-stat .lbl{font-size:14px}.stat-card.hero-stat .hint{display:none}}
 @media(prefers-reduced-motion:reduce){.hero,.stat-card.hero-stat,.stat-card.hero-stat::after,details.sec{animation:none}}
+.ad-totals{margin:14px 0}
+.ad-stat-card{display:flex;flex-direction:column;gap:12px;padding:18px;border-radius:20px;background:linear-gradient(145deg,#fff,#eefaf8);border:1px solid rgba(18,181,165,.35);box-shadow:0 12px 30px rgba(10,90,104,.12);animation:rise .45s both}
+.ad-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}
+.ad-metrics span{padding:12px 4px;border-radius:16px;background:rgba(255,255,255,.85);border:1px solid #d9efec}
+.ad-metrics b{display:block;font-size:24px;color:#0a5a68}.ad-metrics small{color:#52707a;font-weight:800}
+@media(max-width:640px){.ad-metrics{grid-template-columns:1fr 1fr}}
