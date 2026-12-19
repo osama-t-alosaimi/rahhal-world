@@ -165,6 +165,12 @@
      "title": "شنيتسل وساخرتورته",
      "text": "شنيتسل العجل المقلي وكعكة ساخرتورته وقهوة ميلانج في المقاهي التاريخية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/at/region-vienna.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -208,6 +214,12 @@
     "food": {
      "title": "مشمش واخاو",
      "text": "مشمش واخاو الشهير مربىً وحلويات، وأسماك الدانوب وكروم الريسلينغ."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/at/region-lower-austria.opus",
+     "webFile": true
     }
    }
   },
@@ -253,6 +265,12 @@
      "title": "سمك البحيرة",
      "text": "أسماك بحيرة نويزيدل وخضار السهول المشمسة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/at/region-burgenland.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -296,6 +314,12 @@
     "food": {
      "title": "زيت بذور اليقطين",
      "text": "زيت بذور اليقطين الشتايري الداكن على السلطات، ولحوم وأجبان جبلية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/at/region-styria.opus",
+     "webFile": true
     }
    }
   },
@@ -341,6 +365,12 @@
      "title": "كاسنودل كارينثيا",
      "text": "فطائر كاسنودل المحشوة بالجبن والأعشاب، وأسماك البحيرات."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/at/region-carinthia.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -384,6 +414,12 @@
     "food": {
      "title": "سمك البحيرات",
      "text": "سمك التراوت من بحيرات سالتسكامرغوت وملح هالشتات التاريخي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/at/region-upper-austria.opus",
+     "webFile": true
     }
    }
   },
@@ -429,6 +465,12 @@
      "title": "سالزبورغر نوكرل",
      "text": "حلوى سالزبورغر نوكرل المنتفخة، وجبن ألبي وبريتزل."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/at/region-salzburg.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -473,6 +515,12 @@
      "title": "كنودل تيرول",
      "text": "فطائر الكنودل باللحم أو الجبن، وسبيتسله وجبن الألب."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/at/region-tyrol.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -516,6 +564,12 @@
     "food": {
      "title": "جبن بريغنزر",
      "text": "جبن بريغنزر فالد الجبلي وأسماك بحيرة كونستانس."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/at/region-vorarlberg.opus",
+     "webFile": true
     }
    }
   }
@@ -572,7 +626,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-st-stephens-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-st-stephens-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-schonbrunn-palace",
@@ -625,7 +688,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-schonbrunn-palace.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-schonbrunn-palace.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-hofburg-vienna",
@@ -678,7 +750,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-hofburg-vienna.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-hofburg-vienna.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-hohensalzburg-fortress",
@@ -731,7 +812,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-hohensalzburg-fortress.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-hohensalzburg-fortress.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-hallstatt",
@@ -784,7 +874,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-hallstatt.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-hallstatt.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-melk-abbey",
@@ -837,7 +936,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-melk-abbey.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-melk-abbey.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-durnstein-wachau",
@@ -890,7 +998,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-durnstein-wachau.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-durnstein-wachau.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-graz-clock-tower",
@@ -943,7 +1060,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-graz-clock-tower.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-graz-clock-tower.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-golden-roof-innsbruck",
@@ -996,7 +1122,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-golden-roof-innsbruck.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-golden-roof-innsbruck.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-grossglockner",
@@ -1049,7 +1184,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-grossglockner.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-grossglockner.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-lake-neusiedl",
@@ -1102,7 +1246,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-lake-neusiedl.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-lake-neusiedl.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-worthersee",
@@ -1155,7 +1308,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-worthersee.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-worthersee.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-krimml-waterfalls",
@@ -1208,7 +1370,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-krimml-waterfalls.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-krimml-waterfalls.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-bregenz-lake-constance",
@@ -1261,7 +1432,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-bregenz-lake-constance.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-bregenz-lake-constance.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-dachstein",
@@ -1314,7 +1494,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-dachstein.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-dachstein.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1363,7 +1552,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-hotel-sacher-vienna.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-hotel-sacher-vienna.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-hotel-imperial-vienna",
@@ -1410,7 +1608,16 @@
    "officialUrl": "https://www.marriott.com/en-us/hotels/vieil-hotel-imperial-a-luxury-collection-hotel-vienna/overview/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-hotel-imperial-vienna.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-hotel-imperial-vienna.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-palais-coburg-vienna",
@@ -1457,7 +1664,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-palais-coburg-vienna.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-palais-coburg-vienna.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-hotel-goldener-hirsch-salzburg",
@@ -1504,7 +1720,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-hotel-goldener-hirsch-salzburg.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-hotel-goldener-hirsch-salzburg.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-schloss-monchstein-salzburg",
@@ -1551,7 +1776,16 @@
    "officialUrl": "https://monchstein.at/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-schloss-monchstein-salzburg.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-schloss-monchstein-salzburg.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-adlers-hotel-innsbruck",
@@ -1598,7 +1832,16 @@
    "officialUrl": "https://www.adlers-innsbruck.com/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-adlers-hotel-innsbruck.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-adlers-hotel-innsbruck.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-hotel-weitzer-graz",
@@ -1645,7 +1888,16 @@
    "officialUrl": "https://hotelweitzer.com/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-hotel-weitzer-graz.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-hotel-weitzer-graz.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1698,7 +1950,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-steirereck-vienna.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-steirereck-vienna.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-amador-vienna",
@@ -1742,7 +2003,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-amador-vienna.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-amador-vienna.opus"
+     }
+    }
+   }
   },
   {
    "id": "at-obauer-werfen",
@@ -1786,7 +2056,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/at/at-obauer-werfen.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/at/at-obauer-werfen.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/at/country.opus",
+   "webFile": true
+  }
+ }
 }

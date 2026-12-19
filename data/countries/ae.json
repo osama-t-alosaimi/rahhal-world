@@ -182,6 +182,12 @@
      "title": "المجبوس والهريس",
      "text": "من أطباق أبوظبي المجبوس باللحم أو السمك، والهريس والثريد واللقيمات، ويقدم التمر والقهوة العربية في المجالس."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ae/region-abu-dhabi.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -246,6 +252,12 @@
     "food": {
      "title": "المجبوس والمأكولات البحرية",
      "text": "يشتهر المجبوس والسمك المشوي والهريس والبلاليط على الفطور، مع أسواق توابل تعكس تاريخ دبي التجاري."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ae/region-dubai.opus",
+     "webFile": true
     }
    }
   },
@@ -312,6 +324,12 @@
      "title": "الهريس والثريد",
      "text": "الهريس والثريد والمجبوس واللقيمات أطباق حاضرة في المناسبات، إلى جانب السمك من ساحلي الخليج وخليج عُمان."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ae/region-sharjah.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -363,6 +381,12 @@
      "title": "السمك والمجبوس",
      "text": "يعتمد المطبخ على السمك الطازج والمجبوس والهريس، مع التمر والقهوة في الضيافة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ae/region-ajman.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -413,6 +437,12 @@
     "food": {
      "title": "صيد الخور",
      "text": "المأكولات البحرية من الخور والخليج أساس المائدة، مع المجبوس والهريس واللقيمات."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ae/region-umm-al-quwain.opus",
+     "webFile": true
     }
    }
   },
@@ -479,6 +509,12 @@
      "title": "المجبوس ومنتجات الجبل",
      "text": "المجبوس والهريس والعسل الجبلي والتمر من مكونات المائدة، مع السمك على الساحل."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ae/region-ras-al-khaimah.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -543,6 +579,12 @@
     "food": {
      "title": "سمك خليج عُمان",
      "text": "يشتهر السمك الطازج والمجبوس والهريس، وتنتج الوديان التمور والحمضيات والعسل."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ae/region-fujairah.opus",
+     "webFile": true
     }
    }
   }
@@ -609,7 +651,16 @@
    "officialUrl": "https://www.szgmc.gov.ae",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-sheikh-zayed-mosque.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-sheikh-zayed-mosque.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-qasr-al-watan",
@@ -678,7 +729,16 @@
    "officialUrl": "https://www.qasralwatan.ae",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-qasr-al-watan.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-qasr-al-watan.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-louvre-abu-dhabi",
@@ -747,7 +807,16 @@
    "officialUrl": "https://www.louvreabudhabi.ae",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-louvre-abu-dhabi.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-louvre-abu-dhabi.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-al-jahili-fort",
@@ -820,7 +889,16 @@
    "officialUrl": "https://visitabudhabi.ae",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-al-jahili-fort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-al-jahili-fort.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-burj-khalifa",
@@ -889,7 +967,16 @@
    "officialUrl": "https://www.burjkhalifa.ae",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-burj-khalifa.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-burj-khalifa.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-palm-jumeirah",
@@ -958,7 +1045,16 @@
    "officialUrl": "https://www.visitdubai.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-palm-jumeirah.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-palm-jumeirah.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-al-bastakiya",
@@ -1027,7 +1123,16 @@
    "officialUrl": "https://www.visitdubai.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-al-bastakiya.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-al-bastakiya.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-sharjah-islamic-museum",
@@ -1096,7 +1201,16 @@
    "officialUrl": "https://www.sharjahmuseums.ae",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-sharjah-islamic-museum.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-sharjah-islamic-museum.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-al-noor-mosque",
@@ -1159,7 +1273,16 @@
    "officialUrl": "https://www.visitsharjah.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-al-noor-mosque.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-al-noor-mosque.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-ajman-museum",
@@ -1228,7 +1351,16 @@
    "officialUrl": "https://www.ajman.travel",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-ajman-museum.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-ajman-museum.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-umm-al-quwain-fort",
@@ -1297,7 +1429,16 @@
    "officialUrl": "https://uaq.ae",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-umm-al-quwain-fort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-umm-al-quwain-fort.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-dhayah-fort",
@@ -1366,7 +1507,16 @@
    "officialUrl": "https://visitrasalkhaimah.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-dhayah-fort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-dhayah-fort.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-jebel-jais",
@@ -1435,7 +1585,16 @@
    "officialUrl": "https://visitrasalkhaimah.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-jebel-jais.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-jebel-jais.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-al-bidyah-mosque",
@@ -1504,7 +1663,16 @@
    "officialUrl": "https://fujairahtourism.ae",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-al-bidyah-mosque.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-al-bidyah-mosque.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-fujairah-fort",
@@ -1573,7 +1741,16 @@
    "officialUrl": "https://fujairahtourism.ae",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-fujairah-fort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-fujairah-fort.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1643,7 +1820,16 @@
    "officialUrl": "https://www.mandarinoriental.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-emirates-palace.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-emirates-palace.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-qasr-al-sarab",
@@ -1711,7 +1897,16 @@
    "officialUrl": "https://www.anantara.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-qasr-al-sarab.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-qasr-al-sarab.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-burj-al-arab",
@@ -1779,7 +1974,16 @@
    "officialUrl": "https://www.jumeirah.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-burj-al-arab.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-burj-al-arab.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-atlantis-the-palm",
@@ -1847,7 +2051,16 @@
    "officialUrl": "https://www.atlantis.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-atlantis-the-palm.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-atlantis-the-palm.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-jumeirah-beach-hotel",
@@ -1915,7 +2128,16 @@
    "officialUrl": "https://www.jumeirah.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-jumeirah-beach-hotel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-jumeirah-beach-hotel.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-address-downtown",
@@ -1983,7 +2205,16 @@
    "officialUrl": "https://www.addresshotels.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-address-downtown.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-address-downtown.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-fairmont-the-palm",
@@ -2051,7 +2282,16 @@
    "officialUrl": "https://www.fairmont.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-fairmont-the-palm.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-fairmont-the-palm.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -2101,7 +2341,16 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-orfali-bros.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-orfali-bros.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-tresind-studio",
@@ -2149,7 +2398,16 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-tresind-studio.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-tresind-studio.opus"
+     }
+    }
+   }
   },
   {
    "id": "ae-kinoya",
@@ -2197,7 +2455,22 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ae/ae-kinoya.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ae/ae-kinoya.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/ae/country.opus",
+   "webFile": true
+  }
+ }
 }

@@ -1,0 +1,1827 @@
+{
+ "code": "az",
+ "name": "أذربيجان",
+ "nameEn": "Azerbaijan",
+ "capital": "باكو",
+ "capitalEn": "Baku",
+ "currency": "المانات الأذربيجاني (AZN)",
+ "language": "الأذربيجانية",
+ "tagline": "باكو وأبراج اللهب ومدينة قديمة وجبال القوقاز",
+ "taglineEn": "Baku, Flame Towers, an old walled city and the Caucasus",
+ "about": "أذربيجان دولة في جنوب القوقاز عاصمتها باكو، عملتها المانات ولغتها الرسمية الأذربيجانية. تطل على بحر قزوين بمدينة باكو القديمة المسورة وأبراج اللهب الحديثة، وتمتد إلى جبال القوقاز الكبرى وقرى شيكي وخيناليق الجبلية وغابات لنكران شبه المدارية وسهوب غوبوستان بنقوشها الصخرية وبراكينها الطينية. عُرفت تاريخياً بأرض النار لينابيعها الغازية المشتعلة.",
+ "aboutEn": "Azerbaijan is a South Caucasus country whose capital is Baku, currency the manat and official language Azerbaijani. It faces the Caspian Sea with Baku's walled old city and modern Flame Towers, rising to the Greater Caucasus, Sheki and Khinalug mountain villages, Lankaran subtropical forests and Gobustan rock art and mud volcanoes.",
+ "heritage": [
+  {
+   "title": "باكو القديمة إيتشيري شهر",
+   "text": "المدينة المسورة ببرج العذراء وقصر الشروانشاهيين، موقع تراث عالمي لليونسكو على ساحل قزوين."
+  },
+  {
+   "title": "غوبوستان ونقوش الصخر",
+   "text": "نقوش صخرية ما قبل التاريخ وبراكين طينية في سهوب غوبوستان، وهي موقع تراث عالمي."
+  },
+  {
+   "title": "شيكي وقصر الخان",
+   "text": "قصر خانات شيكي بزجاجه الملون الشبكي، ومدينة شيكي التاريخية على طريق الحرير، تراث عالمي."
+  },
+  {
+   "title": "أرض النار",
+   "text": "معبد أتيشغاه وينار داغ الجبل المشتعل من الغاز الطبيعي، شاهدا عبادة النار القديمة في أبشيرون."
+  },
+  {
+   "title": "الزي التقليدي",
+   "text": "الأرخاليق المطرز والقبعة الباباخ من صوف الحمل للرجال، وفساتين نسائية ملونة بأحزمة ذهبية ومناديل كيلاغايي الحريرية."
+  },
+  {
+   "title": "الأكلات: البلوف والدولما",
+   "text": "بلوف الزعفران بأنواعه، ودولما ورق العنب، وقوتاب الفطائر المحشوة، وكباب الشاشليك، وشاي أسود مع مربى التين والجوز."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Azerbaijan",
+   "url": "https://whc.unesco.org/en/statesparties/az"
+  },
+  {
+   "name": "Azerbaijan Tourism Board",
+   "url": "https://azerbaijan.travel/"
+  },
+  {
+   "name": "Wikipedia – Azerbaijan",
+   "url": "https://en.wikipedia.org/wiki/Azerbaijan"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Baku_Maiden_Tower.jpg",
+   "author": "Jacobolus",
+   "license": "CC BY-SA 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg",
+   "placeName": "برج العذراء"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Flame_towers_from_Baku_boulevard.JPG/1280px-Flame_towers_from_Baku_boulevard.JPG",
+   "author": "Xoncha",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Flame_towers_from_Baku_boulevard.JPG",
+   "placeName": "أبراج اللهب"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Shaki_KhanPalace_004_3718.jpg/1280px-Shaki_KhanPalace_004_3718.jpg",
+   "author": "Ludvig14",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Shaki_KhanPalace_004_3718.jpg",
+   "placeName": "قصر خانات شيكي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Rock_art_in_Gobustan.jpg/1280px-Rock_art_in_Gobustan.jpg",
+   "author": "Interfase",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Rock_art_in_Gobustan.jpg",
+   "placeName": "غوبوستان ونقوشها الصخرية"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Az%C9%99rbaycan%2C_X%C4%B1nal%C4%B1q._Azerbaijan%2C_Khinalug.jpg",
+   "author": "Musa Abdulragimli",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Az%C9%99rbaycan,_X%C4%B1nal%C4%B1q._Azerbaijan,_Khinalug.jpg",
+   "placeName": "قرية خيناليق"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Heydar_Aliyev_International_Conference_Center_Museum_Baku_Azerbaijan_5.jpg/1280px-Heydar_Aliyev_International_Conference_Center_Museum_Baku_Azerbaijan_5.jpg",
+   "author": "Fanti Salms",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Heydar_Aliyev_International_Conference_Center_Museum_Baku_Azerbaijan_5.jpg",
+   "placeName": "مركز حيدر علييف"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Ateshgyakh_Wall.jpg/1280px-Ateshgyakh_Wall.jpg",
+   "author": "Ymblanter",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Ateshgyakh_Wall.jpg",
+   "placeName": "معبد أتيشغاه الناري"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Shusha_fortress_in_September_2021.jpg/1280px-Shusha_fortress_in_September_2021.jpg",
+   "author": "Toghrul R",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Shusha_fortress_in_September_2021.jpg",
+   "placeName": "قلعة شوشا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Lake_G%C3%B6yg%C3%B6l.jpg/1280px-Lake_G%C3%B6yg%C3%B6l.jpg",
+   "author": "Golden",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_G%C3%B6yg%C3%B6l.jpg",
+   "placeName": "بحيرة غويغول"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Far_view_of_the_Yanar_Dagh_or_fire_mountain_%2836450231443%29.jpg/1280px-Far_view_of_the_Yanar_Dagh_or_fire_mountain_%2836450231443%29.jpg",
+   "author": "shankar s.",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Far_view_of_the_Yanar_Dagh_or_fire_mountain_(36450231443).jpg",
+   "placeName": "ينار داغ الجبل المشتعل"
+  }
+ ],
+ "regions": [
+  {
+   "name": "باكو",
+   "nameEn": "Baku",
+   "capital": "باكو",
+   "capitalEn": "Baku",
+   "about": "العاصمة على خليج باكو بقزوين، فيها المدينة القديمة المسورة وبرج العذراء وأبراج اللهب وكورنيش البولفار.",
+   "lat": 40.41,
+   "lng": 49.87,
+   "tagline": "باكو مدينة الرياح والنار",
+   "taglineEn": "Baku, city of winds and fire",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Baku_Maiden_Tower.jpg",
+     "author": "Jacobolus",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg",
+     "placeName": "برج العذراء"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Shirvanshahs_Palace_Mosque_01.jpg/1280px-Shirvanshahs_Palace_Mosque_01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shirvanshahs_Palace_Mosque_01.jpg",
+     "placeName": "قصر الشروانشاهيين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Flame_towers_from_Baku_boulevard.JPG/1280px-Flame_towers_from_Baku_boulevard.JPG",
+     "author": "Xoncha",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Flame_towers_from_Baku_boulevard.JPG",
+     "placeName": "أبراج اللهب"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Heydar_Aliyev_International_Conference_Center_Museum_Baku_Azerbaijan_5.jpg/1280px-Heydar_Aliyev_International_Conference_Center_Museum_Baku_Azerbaijan_5.jpg",
+     "author": "Fanti Salms",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Heydar_Aliyev_International_Conference_Center_Museum_Baku_Azerbaijan_5.jpg",
+     "placeName": "مركز حيدر علييف"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "كيلاغايي حريرية",
+     "text": "مناديل كيلاغايي الحريرية المزخرفة للنساء، وملابس مدينية أنيقة على كورنيش قزوين."
+    },
+    "food": {
+     "title": "بلوف باكو",
+     "text": "بلوف الزعفران بالكستناء والفواكه المجففة، وكباب سمك قزوين."
+    }
+   }
+  },
+  {
+   "name": "أبشيرون-خيزي",
+   "nameEn": "Absheron-Khizi",
+   "capital": "خيردالان",
+   "capitalEn": "Khirdalan",
+   "about": "شبه جزيرة أبشيرون حول باكو بمعبد النار أتيشغاه وينار داغ وشواطئ قزوين الرملية.",
+   "lat": 40.53,
+   "lng": 49.94,
+   "tagline": "أرض النار على قزوين",
+   "taglineEn": "Land of fire on the Caspian",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Ateshgyakh_Wall.jpg/1280px-Ateshgyakh_Wall.jpg",
+     "author": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ateshgyakh_Wall.jpg",
+     "placeName": "معبد أتيشغاه الناري"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Far_view_of_the_Yanar_Dagh_or_fire_mountain_%2836450231443%29.jpg/1280px-Far_view_of_the_Yanar_Dagh_or_fire_mountain_%2836450231443%29.jpg",
+     "author": "shankar s.",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Far_view_of_the_Yanar_Dagh_or_fire_mountain_(36450231443).jpg",
+     "placeName": "ينار داغ الجبل المشتعل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ateshgyakh_interior_1.jpg/1280px-Ateshgyakh_interior_1.jpg",
+     "author": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ateshgyakh_interior_1.jpg",
+     "placeName": "معبد أتيشغاه الناري"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Yanar_Dagh.JPG/1280px-Yanar_Dagh.JPG",
+     "author": "Frokor",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Yanar_Dagh.JPG",
+     "placeName": "ينار داغ الجبل المشتعل"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس ساحلية",
+     "text": "ملابس خفيفة لشواطئ أبشيرون ورياح قزوين القوية."
+    },
+    "food": {
+     "title": "سمك قزوين",
+     "text": "سمك الحفش والكباب البحري على شواطئ أبشيرون."
+    }
+   }
+  },
+  {
+   "name": "شيكي-زاغاتالا",
+   "nameEn": "Shaki-Zaqatala",
+   "capital": "شيكي",
+   "capitalEn": "Shaki",
+   "about": "إقليم شمالي غربي جبلي بمدينة شيكي التاريخية وقصر الخان وغابات القوقاز وقرى جبلية.",
+   "lat": 41.2,
+   "lng": 47.17,
+   "tagline": "شيكي على طريق الحرير",
+   "taglineEn": "Shaki on the Silk Road",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Shaki_KhanPalace_004_3718.jpg/1280px-Shaki_KhanPalace_004_3718.jpg",
+     "author": "Ludvig14",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shaki_KhanPalace_004_3718.jpg",
+     "placeName": "قصر خانات شيكي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Church_of_Kish_in_Sheki.jpg/1280px-Church_of_Kish_in_Sheki.jpg",
+     "author": "Asif Masimov",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Church_of_Kish_in_Sheki.jpg",
+     "placeName": "كنيسة كيش"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Shaki_khan_palace_1.jpg/1280px-Shaki_khan_palace_1.jpg",
+     "author": "Urek Meniashvili",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shaki_khan_palace_1.jpg",
+     "placeName": "قصر خانات شيكي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Church_of_Kish-_one_of_the_oldest_in_the_Caucasians_%2837278302982%29.jpg/1280px-Church_of_Kish-_one_of_the_oldest_in_the_Caucasians_%2837278302982%29.jpg",
+     "author": "shankar s.",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Church_of_Kish-_one_of_the_oldest_in_the_Caucasians_(37278302982).jpg",
+     "placeName": "كنيسة كيش"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أرخاليق مطرز",
+     "text": "الأرخاليق المطرز التقليدي في شيكي، ومناديل حريرية ملونة."
+    },
+    "food": {
+     "title": "بيتي شيكي",
+     "text": "بيتي شيكي لحم الضأن بالحمص في قدر فخاري، وحلوى الحلوة الشبكية."
+    }
+   }
+  },
+  {
+   "name": "قوبا-خاتشماز",
+   "nameEn": "Quba-Khachmaz",
+   "capital": "قوبا",
+   "capitalEn": "Quba",
+   "about": "إقليم شمالي شرقي بجبال القوقاز وقرية خيناليق العالية وبساتين التفاح في قوبا.",
+   "lat": 41.36,
+   "lng": 48.51,
+   "tagline": "خيناليق وبساتين قوبا",
+   "taglineEn": "Khinalug and Quba orchards",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Az%C9%99rbaycan%2C_X%C4%B1nal%C4%B1q._Azerbaijan%2C_Khinalug.jpg",
+     "author": "Musa Abdulragimli",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Az%C9%99rbaycan,_X%C4%B1nal%C4%B1q._Azerbaijan,_Khinalug.jpg",
+     "placeName": "قرية خيناليق"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Khinalug_village_in_winter.jpg/1280px-Khinalug_village_in_winter.jpg",
+     "author": "Ambigram0",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Khinalug_village_in_winter.jpg",
+     "placeName": "قرية خيناليق"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Quba_%C5%9F%C9%99h%C9%99ri_kollaj.jpg/1280px-Quba_%C5%9F%C9%99h%C9%99ri_kollaj.jpg",
+     "author": "Rəcəb Həsənbəyov",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Quba_%C5%9F%C9%99h%C9%99ri_kollaj.jpg",
+     "placeName": "قوبا-خاتشماز"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Renovations_-_Quba_-_Azerbaijan_%2818005071021%29.jpg/1280px-Renovations_-_Quba_-_Azerbaijan_%2818005071021%29.jpg",
+     "author": "Adam Jones",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Renovations_-_Quba_-_Azerbaijan_(18005071021).jpg",
+     "placeName": "قوبا-خاتشماز"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "صوف الجبال",
+     "text": "ملابس صوفية دافئة لقرى القوقاز العالية مثل خيناليق."
+    },
+    "food": {
+     "title": "تفاح قوبا",
+     "text": "تفاح قوبا الشهير، وكباب الجبال وخبز التنور."
+    }
+   }
+  },
+  {
+   "name": "غنجة-داشكاسان",
+   "nameEn": "Ganja-Dashkasan",
+   "capital": "غنجة",
+   "capitalEn": "Ganja",
+   "about": "إقليم غربي بمدينة غنجة التاريخية وبحيرة غويغول الجبلية وغابات القوقاز الصغرى.",
+   "lat": 40.68,
+   "lng": 46.36,
+   "tagline": "غنجة وبحيرة غويغول",
+   "taglineEn": "Ganja and Lake Goygol",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Lake_G%C3%B6yg%C3%B6l.jpg/1280px-Lake_G%C3%B6yg%C3%B6l.jpg",
+     "author": "Golden",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_G%C3%B6yg%C3%B6l.jpg",
+     "placeName": "بحيرة غويغول"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/G%C3%B6yg%C3%B6l_%28The_Blue_Lake%29.jpg/1280px-G%C3%B6yg%C3%B6l_%28The_Blue_Lake%29.jpg",
+     "author": "Cavad Qurbanov",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6yg%C3%B6l_(The_Blue_Lake).jpg",
+     "placeName": "بحيرة غويغول"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Ganja-Dashkasan_Economic_Region.png/1280px-Ganja-Dashkasan_Economic_Region.png",
+     "author": "Golden",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ganja-Dashkasan_Economic_Region.png",
+     "placeName": "غنجة-داشكاسان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Arcades_in_Imamzadeh_Complex_%28Ganja%2C_Azerbaijan%29.jpg/1280px-Arcades_in_Imamzadeh_Complex_%28Ganja%2C_Azerbaijan%29.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Arcades_in_Imamzadeh_Complex_(Ganja,_Azerbaijan).jpg",
+     "placeName": "غنجة-داشكاسان"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء غنجة",
+     "text": "أزياء تقليدية ملونة في غنجة، وملابس جبلية لبحيرات داشكاسان."
+    },
+    "food": {
+     "title": "دوفغا غنجة",
+     "text": "حساء الدوفغا باللبن والأعشاب، وكباب غنجة المشهور."
+    }
+   }
+  },
+  {
+   "name": "لنقران-أستارا",
+   "nameEn": "Lankaran-Astara",
+   "capital": "لنقران",
+   "capitalEn": "Lankaran",
+   "about": "إقليم جنوبي شبه مداري على قزوين بغابات هيركانيا ومزارع الشاي والحمضيات في لنقران.",
+   "lat": 38.75,
+   "lng": 48.85,
+   "tagline": "شاي لنقران وغابات هيركانيا",
+   "taglineEn": "Lankaran tea and Hyrcanian forests",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Lankaran-Astara_Economic_Region.png/1280px-Lankaran-Astara_Economic_Region.png",
+     "author": "Golden",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lankaran-Astara_Economic_Region.png",
+     "placeName": "لنقران-أستارا"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Lankaran_Khanbulan_lake.png",
+     "author": "By.faridd",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lankaran_Khanbulan_lake.png",
+     "placeName": "لنقران-أستارا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/MG_0176_WikiCamp_Lankaran%2C_Azerbaijan_2023.jpg/1280px-MG_0176_WikiCamp_Lankaran%2C_Azerbaijan_2023.jpg",
+     "author": "A.Aida88",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:MG_0176_WikiCamp_Lankaran,_Azerbaijan_2023.jpg",
+     "placeName": "لنقران-أستارا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Big_Bazaar_Lankaran%2C_Azerbaijan.jpg/1280px-Big_Bazaar_Lankaran%2C_Azerbaijan.jpg",
+     "author": "User: (WT-shared) Lankaran at wts wikivoyage",
+     "license": "CC BY-SA 1.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Bazaar_Lankaran,_Azerbaijan.jpg",
+     "placeName": "لنقران-أستارا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس شبه مدارية",
+     "text": "ملابس خفيفة لرطوبة لنقران شبه المدارية على قزوين."
+    },
+    "food": {
+     "title": "شاي وسمك الجنوب",
+     "text": "شاي لنقران الشهير، وسمك قزوين الجنوبي مع الأرز."
+    }
+   }
+  },
+  {
+   "name": "قره باغ",
+   "nameEn": "Karabakh",
+   "capital": "خانكندي",
+   "capitalEn": "Khankendi",
+   "about": "إقليم جبلي غربي بمدينة شوشا التاريخية وقلعتها ووديان قره باغ الخضراء.",
+   "lat": 39.76,
+   "lng": 46.75,
+   "tagline": "شوشا وجبال قره باغ",
+   "taglineEn": "Shusha and Karabakh mountains",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Shusha_fortress_in_September_2021.jpg/1280px-Shusha_fortress_in_September_2021.jpg",
+     "author": "Toghrul R",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shusha_fortress_in_September_2021.jpg",
+     "placeName": "قلعة شوشا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Shusha_fortress%2C_September_2021.jpg/1280px-Shusha_fortress%2C_September_2021.jpg",
+     "author": "Toghrul R",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shusha_fortress,_September_2021.jpg",
+     "placeName": "قلعة شوشا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Shusha_Karabakh_Azerbaijan_19th_century.png/1280px-Shusha_Karabakh_Azerbaijan_19th_century.png",
+     "author": "Abu Zarr",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shusha_Karabakh_Azerbaijan_19th_century.png",
+     "placeName": "قره باغ"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Azerbaijan%2C_Turkey%2C_Pakistan_flags%2C_Karabakh_is_Azerbaijan_text.jpg",
+     "author": "Aykhan Zayedzadeh",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Azerbaijan,_Turkey,_Pakistan_flags,_Karabakh_is_Azerbaijan_text.jpg",
+     "placeName": "قره باغ"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء قره باغ",
+     "text": "أزياء تقليدية مطرزة في شوشا، وملابس جبلية دافئة."
+    },
+    "food": {
+     "title": "كباب قره باغ",
+     "text": "كباب وخاش قره باغ، وخبز التنور الجبلي."
+    }
+   }
+  },
+  {
+   "name": "ناختشيفان",
+   "nameEn": "Nakhchivan",
+   "capital": "ناختشيفان",
+   "capitalEn": "Nakhchivan",
+   "about": "جيب أذربيجاني غربي بضريح مؤمنة خاتون وقلعة ألينجا وجبال صخرية على نهر أراز.",
+   "lat": 39.21,
+   "lng": 45.41,
+   "tagline": "ضريح مؤمنة خاتون وألينجا",
+   "taglineEn": "Momine Khatun and Alinja",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Details_of_exterior_of_Momine_Khatun_mausoleum_%284%29.jpg/1280px-Details_of_exterior_of_Momine_Khatun_mausoleum_%284%29.jpg",
+     "author": "Самый древний",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Details_of_exterior_of_Momine_Khatun_mausoleum_(4).jpg",
+     "placeName": "ضريح مؤمنة خاتون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/%C6%8Flinc%C9%99_qalas%C4%B1.jpg/1280px-%C6%8Flinc%C9%99_qalas%C4%B1.jpg",
+     "author": "Azerbaijaniboy",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%C6%8Flinc%C9%99_qalas%C4%B1.jpg",
+     "placeName": "قلعة ألينجا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Momine_Khatun_Mausoleum_in_Nakhchivan_City%2C_Nakhchivan_Autonomous_Republic%2C_Azerbaijan.jpg/1280px-Momine_Khatun_Mausoleum_in_Nakhchivan_City%2C_Nakhchivan_Autonomous_Republic%2C_Azerbaijan.jpg",
+     "author": "Cavad",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Momine_Khatun_Mausoleum_in_Nakhchivan_City,_Nakhchivan_Autonomous_Republic,_Azerbaijan.jpg",
+     "placeName": "ضريح مؤمنة خاتون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%C6%8Flinc%C9%99_qalas%C4%B1n%C4%B1n_giri%C5%9F_hiss%C9%99si.jpg/1280px-%C6%8Flinc%C9%99_qalas%C4%B1n%C4%B1n_giri%C5%9F_hiss%C9%99si.jpg",
+     "author": "Azerbaijaniboy",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%C6%8Flinc%C9%99_qalas%C4%B1n%C4%B1n_giri%C5%9F_hiss%C9%99si.jpg",
+     "placeName": "قلعة ألينجا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء ناختشيفان",
+     "text": "أزياء تقليدية في ناختشيفان، وملابس جافة المناخ القاري."
+    },
+    "food": {
+     "title": "بلوف ناختشيفان",
+     "text": "بلوف ودولما ناختشيفان، ومشمش وادي أراز."
+    }
+   }
+  },
+  {
+   "name": "شيرفان الجبلية",
+   "nameEn": "Mountainous Shirvan",
+   "capital": "شماخي",
+   "capitalEn": "Shamakhi",
+   "about": "إقليم أوسط بقرية لاهيج النحاسية ومدينة شماخي التاريخية وسفوح القوقاز الكبرى.",
+   "lat": 40.63,
+   "lng": 48.64,
+   "tagline": "لاهيج النحاسية وشماخي",
+   "taglineEn": "Copper Lahij and Shamakhi",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Landscape_near_Lahij_21.jpg/1280px-Landscape_near_Lahij_21.jpg",
+     "author": "Interfase",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Landscape_near_Lahij_21.jpg",
+     "placeName": "قرية لاهيج"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Landscape_near_Lahij_17.jpg/1280px-Landscape_near_Lahij_17.jpg",
+     "author": "Interfase",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Landscape_near_Lahij_17.jpg",
+     "placeName": "قرية لاهيج"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Mountainous_Shirvan_Economic_Region.png/1280px-Mountainous_Shirvan_Economic_Region.png",
+     "author": "Golden",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mountainous_Shirvan_Economic_Region.png",
+     "placeName": "شيرفان الجبلية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Mezquita_del_Viernes%2C_Shamakhi%2C_Azerbaiy%C3%A1n%2C_2016-09-27%2C_DD_13-15_HDR.jpg/1280px-Mezquita_del_Viernes%2C_Shamakhi%2C_Azerbaiy%C3%A1n%2C_2016-09-27%2C_DD_13-15_HDR.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mezquita_del_Viernes,_Shamakhi,_Azerbaiy%C3%A1n,_2016-09-27,_DD_13-15_HDR.jpg",
+     "placeName": "شيرفان الجبلية"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء لاهيج",
+     "text": "أزياء حرفيي لاهيج التقليدية في القرية الجبلية المرصوفة."
+    },
+    "food": {
+     "title": "قوتاب شماخي",
+     "text": "فطائر القوتاب المحشوة بالأعشاب، وكباب سفوح القوقاز."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "az-maiden-tower",
+   "type": "landmark",
+   "name": "برج العذراء",
+   "nameEn": "Maiden Tower",
+   "region": "باكو",
+   "regionEn": "Baku",
+   "city": "باكو",
+   "cityEn": "Baku",
+   "category": "تاريخي",
+   "lat": 40.3661,
+   "lng": 49.8372,
+   "summary": "برج حجري غامض في مدينة باكو القديمة المسورة.",
+   "summaryEn": "Enigmatic stone tower in Baku's walled old city.",
+   "description": "برج أسطواني حجري ضخم يطل على خليج باكو من قلب المدينة القديمة، تحيط به أساطير العذراء وتفسيرات فلكية ودفاعية، وهو رمز باكو الأول.",
+   "history": "يعود بصورته الحالية إلى القرن الثاني عشر على أساس أقدم.",
+   "importance": "رمز باكو وموقع تراث عالمي ضمن المدينة القديمة.",
+   "facts": [
+    "في إيتشيري شهر",
+    "رمز باكو",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Baku_Maiden_Tower.jpg",
+     "author": "Jacobolus",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Maiden_Tower_in_Baku_2015.jpg/1280px-Maiden_Tower_in_Baku_2015.jpg",
+     "author": "AlixSaz",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Maiden_Tower_in_Baku_2015.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Maiden_Tower_%28Baku%29"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-palace-shirvanshahs",
+   "type": "landmark",
+   "name": "قصر الشروانشاهيين",
+   "nameEn": "Palace of the Shirvanshahs",
+   "region": "باكو",
+   "regionEn": "Baku",
+   "city": "باكو",
+   "cityEn": "Baku",
+   "category": "قصر",
+   "lat": 40.36615,
+   "lng": 49.83344,
+   "summary": "مجمع قصور حجرية لملوك شيروان في باكو القديمة.",
+   "summaryEn": "Stone palace complex of the Shirvan kings in Old Baku.",
+   "description": "مجمع قصور ومساجد وأضرحة حجرية على تلة في المدينة القديمة، بناه شروانشاهات شيروان بزخارف منحوتة وبوابات مقوسة أنيقة.",
+   "history": "بُني في القرن الخامس عشر في عهد خليل الله الأول.",
+   "importance": "قمة عمارة أذربيجان الوسيطة وتراث عالمي.",
+   "facts": [
+    "من القرن الخامس عشر",
+    "في المدينة القديمة",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Shirvanshahs_Palace_Mosque_01.jpg/1280px-Shirvanshahs_Palace_Mosque_01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shirvanshahs_Palace_Mosque_01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Shirvanshahs_Palace_Mosque_02.jpg/1280px-Shirvanshahs_Palace_Mosque_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shirvanshahs_Palace_Mosque_02.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Palace_of_the_Shirvanshahs"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-flame-towers",
+   "type": "landmark",
+   "name": "أبراج اللهب",
+   "nameEn": "Flame Towers",
+   "region": "باكو",
+   "regionEn": "Baku",
+   "city": "باكو",
+   "cityEn": "Baku",
+   "category": "حديث",
+   "lat": 40.35944,
+   "lng": 49.82667,
+   "summary": "ثلاثة أبراج زجاجية على هيئة ألسنة لهب فوق باكو.",
+   "summaryEn": "Three glass towers shaped as flames above Baku.",
+   "description": "ثلاثة أبراج زجاجية منحنية على هيئة ألسنة لهب تطل على خليج باكو، تضيء ليلاً بعروض ضوئية نارية ترمز إلى لقب أذربيجان أرض النار.",
+   "history": "اكتمل بناؤها عام 2012.",
+   "importance": "أيقونة باكو الحديثة على قزوين.",
+   "facts": [
+    "اكتملت عام 2012",
+    "ثلاثة أبراج لهبية",
+    "إضاءة ليلية نارية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Flame_towers_from_Baku_boulevard.JPG/1280px-Flame_towers_from_Baku_boulevard.JPG",
+     "author": "Xoncha",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Flame_towers_from_Baku_boulevard.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Flame_Towers.jpg/1280px-Flame_Towers.jpg",
+     "author": "Saidaa444",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Flame_Towers.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Flame_Towers"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-heydar-aliyev-center",
+   "type": "landmark",
+   "name": "مركز حيدر علييف",
+   "nameEn": "Heydar Aliyev Center",
+   "region": "باكو",
+   "regionEn": "Baku",
+   "city": "باكو",
+   "cityEn": "Baku",
+   "category": "حديث",
+   "lat": 40.39528,
+   "lng": 49.86694,
+   "summary": "مبنى انسيابي أبيض من تصميم زها حديد في باكو.",
+   "summaryEn": "Flowing white building by Zaha Hadid in Baku.",
+   "description": "مبنى ثقافي أبيض بموجات انسيابية بلا زوايا حادة، صممته زها حديد ويضم متاحف وقاعات عرض وسط حدائق واسعة في باكو.",
+   "history": "افتُتح عام 2012 ونال جائزة تصميم عالمية.",
+   "importance": "تحفة عمارة معاصرة في القوقاز.",
+   "facts": [
+    "صممته زها حديد",
+    "افتُتح عام 2012",
+    "بلا زوايا حادة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Heydar_Aliyev_International_Conference_Center_Museum_Baku_Azerbaijan_5.jpg/1280px-Heydar_Aliyev_International_Conference_Center_Museum_Baku_Azerbaijan_5.jpg",
+     "author": "Fanti Salms",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Heydar_Aliyev_International_Conference_Center_Museum_Baku_Azerbaijan_5.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Heydar_Aliyev_International_Conference_Center_Museum_Baku_Azerbaijan_2.jpg/1280px-Heydar_Aliyev_International_Conference_Center_Museum_Baku_Azerbaijan_2.jpg",
+     "author": "Fanti Salms",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Heydar_Aliyev_International_Conference_Center_Museum_Baku_Azerbaijan_2.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Heydar_Aliyev_Center"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-ateshgah",
+   "type": "landmark",
+   "name": "معبد أتيشغاه الناري",
+   "nameEn": "Ateshgah of Baku",
+   "region": "أبشيرون-خيزي",
+   "regionEn": "Absheron-Khizi",
+   "city": "سوراخاني",
+   "cityEn": "Surakhani",
+   "category": "ديني",
+   "lat": 40.41544,
+   "lng": 50.00861,
+   "summary": "معبد نار زرادشتي وهندوسي في سوراخاني قرب باكو.",
+   "summaryEn": "Zoroastrian and Hindu fire temple at Surakhani near Baku.",
+   "description": "مجمع حجري خماسي حول مذبح نار مشتعلة بالغاز الطبيعي في سوراخاني، حج إليه الزرادشتيون والهندوس من الهند وفارس عبر قرون.",
+   "history": "بُني بصورته الحالية في القرنين السابع عشر والثامن عشر.",
+   "importance": "شاهد أرض النار وعبادتها القديمة.",
+   "facts": [
+    "نار غاز طبيعية",
+    "في سوراخاني",
+    "حجاج من الهند وفارس"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Ateshgyakh_Wall.jpg/1280px-Ateshgyakh_Wall.jpg",
+     "author": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ateshgyakh_Wall.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ateshgyakh_interior_1.jpg/1280px-Ateshgyakh_interior_1.jpg",
+     "author": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ateshgyakh_interior_1.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ateshgah_of_Baku"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-yanar-dag",
+   "type": "landmark",
+   "name": "ينار داغ الجبل المشتعل",
+   "nameEn": "Yanar Dag",
+   "region": "أبشيرون-خيزي",
+   "regionEn": "Absheron-Khizi",
+   "city": "محمدي",
+   "cityEn": "Mammadli",
+   "category": "طبيعي",
+   "lat": 40.50183,
+   "lng": 49.89125,
+   "summary": "سفح جبل تشتعل فيه النار من الغاز الطبيعي بلا انقطاع.",
+   "summaryEn": "Hillside where natural gas fire burns without pause.",
+   "description": "سفح تل صخري تتسرب منه غازات طبيعية مشتعلة على امتداد أمتار، يشتعل ليلاً ونهاراً قرب قرية محمدي شمال باكو.",
+   "history": "اشتعلت نيرانه منذ عقود بعد تسرب غاز من الطبقات الصخرية.",
+   "importance": "أشهر تجليات لقب أرض النار.",
+   "facts": [
+    "نار لا تنطفئ",
+    "غاز طبيعي",
+    "شمال باكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Far_view_of_the_Yanar_Dagh_or_fire_mountain_%2836450231443%29.jpg/1280px-Far_view_of_the_Yanar_Dagh_or_fire_mountain_%2836450231443%29.jpg",
+     "author": "shankar s.",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Far_view_of_the_Yanar_Dagh_or_fire_mountain_(36450231443).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Yanar_Dagh.JPG/1280px-Yanar_Dagh.JPG",
+     "author": "Frokor",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Yanar_Dagh.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Yanar_Dagh"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-gobustan",
+   "type": "landmark",
+   "name": "غوبوستان ونقوشها الصخرية",
+   "nameEn": "Gobustan Rock Art",
+   "region": "باكو",
+   "regionEn": "Baku",
+   "city": "غوبوستان",
+   "cityEn": "Gobustan",
+   "category": "أثري",
+   "lat": 40.124,
+   "lng": 49.395,
+   "summary": "نقوش صخرية ما قبل التاريخ في سهوب جنوب باكو.",
+   "summaryEn": "Prehistoric rock carvings in steppe south of Baku.",
+   "description": "آلاف النقوش الصخرية لصيادين وقوارب وراقصين على صخور سهوب غوبوستان، قرب براكين طينية صغيرة تثور بالفقاعات الباردة.",
+   "history": "تعود أقدم نقوشها إلى نحو 40 ألف عام.",
+   "importance": "موقع تراث عالمي لفن ما قبل التاريخ.",
+   "facts": [
+    "نقوش عمرها آلاف السنين",
+    "براكين طينية قريبة",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Rock_art_in_Gobustan.jpg/1280px-Rock_art_in_Gobustan.jpg",
+     "author": "Interfase",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Rock_art_in_Gobustan.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Rock_paintings_of_Gobustan.jpg/1280px-Rock_paintings_of_Gobustan.jpg",
+     "author": "Faik Nagiyev",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Rock_paintings_of_Gobustan.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gobustan_Rock_Art_Cultural_Landscape"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-sheki-khan-palace",
+   "type": "landmark",
+   "name": "قصر خانات شيكي",
+   "nameEn": "Palace of Shaki Khans",
+   "region": "شيكي-زاغاتالا",
+   "regionEn": "Shaki-Zaqatala",
+   "city": "شيكي",
+   "cityEn": "Shaki",
+   "category": "قصر",
+   "lat": 41.20444,
+   "lng": 47.19756,
+   "summary": "قصر صيفي بزجاج شبكي ملون في شيكي الجبلية.",
+   "summaryEn": "Summer palace with coloured lattice glass in mountain Shaki.",
+   "description": "قصر صيفي أنيق تكسو واجهته نوافذ شبكية زجاجية ملونة (شبكة) وجداريات نباتية وملحمية، في مدينة شيكي على سفوح القوقاز.",
+   "history": "بُني عام 1762 في عهد حسين خان مشتاق.",
+   "importance": "جوهرة شيكي وموقع تراث عالمي.",
+   "facts": [
+    "بُني عام 1762",
+    "زجاج شبكي ملون",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Shaki_KhanPalace_004_3718.jpg/1280px-Shaki_KhanPalace_004_3718.jpg",
+     "author": "Ludvig14",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shaki_KhanPalace_004_3718.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Shaki_khan_palace_1.jpg/1280px-Shaki_khan_palace_1.jpg",
+     "author": "Urek Meniashvili",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shaki_khan_palace_1.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Palace_of_Shaki_Khans"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-khinalug",
+   "type": "landmark",
+   "name": "قرية خيناليق",
+   "nameEn": "Khinalug",
+   "region": "قوبا-خاتشماز",
+   "regionEn": "Quba-Khachmaz",
+   "city": "خيناليق",
+   "cityEn": "Khinalug",
+   "category": "قرية",
+   "lat": 41.17806,
+   "lng": 48.12667,
+   "summary": "قرية حجرية عالية في القوقاز تتكلم لغة خاصة بها.",
+   "summaryEn": "High stone village in the Caucasus with its own language.",
+   "description": "قرية حجرية مدرجة على سفح جبلي شاهق في القوقاز الكبرى، يسكنها شعب يتكلم لغة خيناليق الفريدة ويحفظ تقاليد رعوية قديمة.",
+   "history": "من أقدم قرى القوقاز وأعلاها سكناً.",
+   "importance": "موقع تراث عالمي ضمن منظر خيناليق الثقافي.",
+   "facts": [
+    "من أعلى قرى القوقاز",
+    "لغة خاصة بأهلها",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Az%C9%99rbaycan%2C_X%C4%B1nal%C4%B1q._Azerbaijan%2C_Khinalug.jpg",
+     "author": "Musa Abdulragimli",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Az%C9%99rbaycan,_X%C4%B1nal%C4%B1q._Azerbaijan,_Khinalug.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Khinalug_village_in_winter.jpg/1280px-Khinalug_village_in_winter.jpg",
+     "author": "Ambigram0",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Khinalug_village_in_winter.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Khinalug"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-lahij",
+   "type": "landmark",
+   "name": "قرية لاهيج",
+   "nameEn": "Lahij",
+   "region": "شيرفان الجبلية",
+   "regionEn": "Mountainous Shirvan",
+   "city": "لاهيج",
+   "cityEn": "Lahij",
+   "category": "قرية",
+   "lat": 40.851,
+   "lng": 48.388,
+   "summary": "قرية حرفيي النحاس المرصوفة في جبال شماخي.",
+   "summaryEn": "Cobbled copper-craft village in the Shamakhi mountains.",
+   "description": "قرية جبلية مرصوفة بالحجارة تشتهر بورش النحاس المطروق والسجاد، بيوتها حجرية بشرفات خشبية على وادٍ ضيق في سفوح القوقاز.",
+   "history": "حرفة النحاس فيها تعود إلى قرون ومسجلة في تراث اليونسكو غير المادي.",
+   "importance": "عاصمة الحرف التقليدية في أذربيجان.",
+   "facts": [
+    "ورش نحاس تقليدية",
+    "أزقة مرصوفة",
+    "تراث غير مادي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Landscape_near_Lahij_21.jpg/1280px-Landscape_near_Lahij_21.jpg",
+     "author": "Interfase",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Landscape_near_Lahij_21.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Landscape_near_Lahij_17.jpg/1280px-Landscape_near_Lahij_17.jpg",
+     "author": "Interfase",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Landscape_near_Lahij_17.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lah%C4%B1c"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-shusha-fortress",
+   "type": "landmark",
+   "name": "قلعة شوشا",
+   "nameEn": "Shusha Fortress",
+   "region": "قره باغ",
+   "regionEn": "Karabakh",
+   "city": "شوشا",
+   "cityEn": "Shusha",
+   "category": "تاريخي",
+   "lat": 39.76,
+   "lng": 46.748,
+   "summary": "أسوار مدينة شوشا الجبلية في قره باغ.",
+   "summaryEn": "Walls of the mountain city of Shusha in Karabakh.",
+   "description": "أسوار وأبراج حجرية تحيط بمدينة شوشا على هضبة جبلية في قره باغ، عاصمة خانية قره باغ التاريخية ومركز الموسيقى المقامية الأذربيجانية.",
+   "history": "أُسست المدينة في القرن الثامن عشر في عهد باناه علي خان.",
+   "importance": "العاصمة الثقافية لأذربيجان تاريخياً.",
+   "facts": [
+    "من القرن الثامن عشر",
+    "مركز موسيقى المقام",
+    "في قره باغ"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Shusha_fortress_in_September_2021.jpg/1280px-Shusha_fortress_in_September_2021.jpg",
+     "author": "Toghrul R",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shusha_fortress_in_September_2021.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Shusha_fortress%2C_September_2021.jpg/1280px-Shusha_fortress%2C_September_2021.jpg",
+     "author": "Toghrul R",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shusha_fortress,_September_2021.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Shusha_fortress"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-momine-khatun",
+   "type": "landmark",
+   "name": "ضريح مؤمنة خاتون",
+   "nameEn": "Momine Khatun Mausoleum",
+   "region": "ناختشيفان",
+   "regionEn": "Nakhchivan",
+   "city": "ناختشيفان",
+   "cityEn": "Nakhchivan",
+   "category": "تاريخي",
+   "lat": 39.21,
+   "lng": 45.405,
+   "summary": "برج ضريح قرميدي مزخرف في ناختشيفان.",
+   "summaryEn": "Ornamented brick mausoleum tower in Nakhchivan.",
+   "description": "برج ضريح عشاري من القرميد المزخرف بأنماط هندسية وكتابات كوفية في ناختشيفان، من أعمال المعماري عجمي النخجواني.",
+   "history": "بُني عام 1186 بأمر الأتابك محمد جهان بهلوان.",
+   "importance": "قمة عمارة أذربيجان في العصور الوسطى.",
+   "facts": [
+    "بُني عام 1186",
+    "المعماري عجمي النخجواني",
+    "زخارف قرميدية هندسية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Details_of_exterior_of_Momine_Khatun_mausoleum_%284%29.jpg/1280px-Details_of_exterior_of_Momine_Khatun_mausoleum_%284%29.jpg",
+     "author": "Самый древний",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Details_of_exterior_of_Momine_Khatun_mausoleum_(4).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Momine_Khatun_Mausoleum_in_Nakhchivan_City%2C_Nakhchivan_Autonomous_Republic%2C_Azerbaijan.jpg/1280px-Momine_Khatun_Mausoleum_in_Nakhchivan_City%2C_Nakhchivan_Autonomous_Republic%2C_Azerbaijan.jpg",
+     "author": "Cavad",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Momine_Khatun_Mausoleum_in_Nakhchivan_City,_Nakhchivan_Autonomous_Republic,_Azerbaijan.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Momine_Khatun_Mausoleum"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-alinja-castle",
+   "type": "landmark",
+   "name": "قلعة ألينجا",
+   "nameEn": "Alinja Castle",
+   "region": "ناختشيفان",
+   "regionEn": "Nakhchivan",
+   "city": "جلفا",
+   "cityEn": "Julfa",
+   "category": "تاريخي",
+   "lat": 39.189,
+   "lng": 45.701,
+   "summary": "قلعة جبلية حصينة فوق وادي أراز في ناختشيفان.",
+   "summaryEn": "Mountain stronghold above the Aras valley in Nakhchivan.",
+   "description": "قلعة على قمة جبل وعر قرب جلفا تطل على وادي أراز وجبال الحدود، صمدت حصاراً طويلاً في عهد تيمورلنك وكانت خزانة الأتابكة.",
+   "history": "اشتهرت بحصارها الذي دام أربعة عشر عاماً في القرن الرابع عشر.",
+   "importance": "رمز الصمود في تاريخ ناختشيفان.",
+   "facts": [
+    "حصار دام 14 عاماً",
+    "فوق وادي أراز",
+    "قرب جلفا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/%C6%8Flinc%C9%99_qalas%C4%B1.jpg/1280px-%C6%8Flinc%C9%99_qalas%C4%B1.jpg",
+     "author": "Azerbaijaniboy",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%C6%8Flinc%C9%99_qalas%C4%B1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%C6%8Flinc%C9%99_qalas%C4%B1n%C4%B1n_giri%C5%9F_hiss%C9%99si.jpg/1280px-%C6%8Flinc%C9%99_qalas%C4%B1n%C4%B1n_giri%C5%9F_hiss%C9%99si.jpg",
+     "author": "Azerbaijaniboy",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%C6%8Flinc%C9%99_qalas%C4%B1n%C4%B1n_giri%C5%9F_hiss%C9%99si.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Alinja_Tower"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-lake-goygol",
+   "type": "landmark",
+   "name": "بحيرة غويغول",
+   "nameEn": "Lake Goygol",
+   "region": "غنجة-داشكاسان",
+   "regionEn": "Ganja-Dashkasan",
+   "city": "غويغول",
+   "cityEn": "Goygol",
+   "category": "طبيعي",
+   "lat": 40.40911,
+   "lng": 46.32411,
+   "summary": "بحيرة جبلية زرقاء في غابات القوقاز الصغرى.",
+   "summaryEn": "Blue mountain lake in Lesser Caucasus forests.",
+   "description": "بحيرة جبلية صافية زرقاء تحيط بها غابات كثيفة وقمة كاباز، تشكلت بزلزال قديم سد مجرى نهر، وهي قلب متنزه غويغول الوطني.",
+   "history": "تشكلت بزلزال عام 1139 الذي هدم مدينة غنجة القديمة.",
+   "importance": "أجمل بحيرات أذربيجان الجبلية.",
+   "facts": [
+    "تشكلت بزلزال 1139",
+    "متنزه وطني",
+    "قرب غنجة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Lake_G%C3%B6yg%C3%B6l.jpg/1280px-Lake_G%C3%B6yg%C3%B6l.jpg",
+     "author": "Golden",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_G%C3%B6yg%C3%B6l.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/G%C3%B6yg%C3%B6l_%28The_Blue_Lake%29.jpg/1280px-G%C3%B6yg%C3%B6l_%28The_Blue_Lake%29.jpg",
+     "author": "Cavad Qurbanov",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6yg%C3%B6l_(The_Blue_Lake).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/G%C3%B6yg%C3%B6l_%28lake%29"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-kish-church",
+   "type": "landmark",
+   "name": "كنيسة كيش",
+   "nameEn": "Church of Kish",
+   "region": "شيكي-زاغاتالا",
+   "regionEn": "Shaki-Zaqatala",
+   "city": "كيش",
+   "cityEn": "Kish",
+   "category": "ديني",
+   "lat": 41.24893,
+   "lng": 47.19307,
+   "summary": "كنيسة ألبانية قوقازية قديمة قرب شيكي.",
+   "summaryEn": "Ancient Caucasian Albanian church near Shaki.",
+   "description": "كنيسة حجرية بقبة مستديرة في قرية كيش قرب شيكي، تنسب إلى ألبانيا القوقازية المسيحية القديمة وتعمل اليوم متحفاً.",
+   "history": "يعود بناؤها الحالي إلى القرنين الثاني عشر والثالث عشر على أصل أقدم.",
+   "importance": "شاهد مسيحية القوقاز القديمة في أذربيجان.",
+   "facts": [
+    "قرب شيكي",
+    "ألبانيا القوقازية",
+    "متحف اليوم"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Church_of_Kish_in_Sheki.jpg/1280px-Church_of_Kish_in_Sheki.jpg",
+     "author": "Asif Masimov",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Church_of_Kish_in_Sheki.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Church_of_Kish-_one_of_the_oldest_in_the_Caucasians_%2837278302982%29.jpg/1280px-Church_of_Kish-_one_of_the_oldest_in_the_Caucasians_%2837278302982%29.jpg",
+     "author": "shankar s.",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Church_of_Kish-_one_of_the_oldest_in_the_Caucasians_(37278302982).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Church_of_Kish"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "az-fairmont-baku",
+   "type": "hotel",
+   "name": "فيرمونت باكو أبراج اللهب",
+   "nameEn": "Fairmont Baku, Flame Towers",
+   "region": "باكو",
+   "regionEn": "Baku",
+   "city": "باكو",
+   "cityEn": "Baku",
+   "category": "فندق",
+   "lat": 40.359,
+   "lng": 49.824,
+   "summary": "فندق داخل أبراج اللهب يطل على خليج باكو.",
+   "summaryEn": "Hotel inside Flame Towers over Baku Bay.",
+   "description": "يقع فيرمونت باكو أبراج اللهب في باكو ضمن منطقة باكو، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في باكو يستقبل زوار منطقة باكو.",
+   "importance": "خيار إقامة لزوار باكو ومعالم باكو.",
+   "facts": [
+    "يقع في باكو",
+    "ضمن منطقة باكو",
+    "السعر عند التواصل"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://www.fairmont.com/baku/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-four-seasons-baku",
+   "type": "hotel",
+   "name": "فورسيزونز باكو",
+   "nameEn": "Four Seasons Hotel Baku",
+   "region": "باكو",
+   "regionEn": "Baku",
+   "city": "باكو",
+   "cityEn": "Baku",
+   "category": "فندق",
+   "lat": 40.363,
+   "lng": 49.837,
+   "summary": "فندق على كورنيش باكو قرب المدينة القديمة.",
+   "summaryEn": "Hotel on Baku boulevard by the old city.",
+   "description": "يقع فورسيزونز باكو في باكو ضمن منطقة باكو، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في باكو يستقبل زوار منطقة باكو.",
+   "importance": "خيار إقامة لزوار باكو ومعالم باكو.",
+   "facts": [
+    "يقع في باكو",
+    "ضمن منطقة باكو",
+    "السعر عند التواصل"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Four_Seasons_Hotel_Baku.jpg/1280px-Four_Seasons_Hotel_Baku.jpg",
+     "author": "Antoloji",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_Baku.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://www.fourseasons.com/baku/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-jw-marriott-absheron",
+   "type": "hotel",
+   "name": "جي دبليو ماريوت أبشيرون",
+   "nameEn": "JW Marriott Absheron Baku",
+   "region": "باكو",
+   "regionEn": "Baku",
+   "city": "باكو",
+   "cityEn": "Baku",
+   "category": "فندق",
+   "lat": 40.377,
+   "lng": 49.846,
+   "summary": "برج فندقي في ساحة آزادلق بباكو.",
+   "summaryEn": "Hotel tower on Azadliq Square, Baku.",
+   "description": "يقع جي دبليو ماريوت أبشيرون في باكو ضمن منطقة باكو، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في باكو يستقبل زوار منطقة باكو.",
+   "importance": "خيار إقامة لزوار باكو ومعالم باكو.",
+   "facts": [
+    "يقع في باكو",
+    "ضمن منطقة باكو",
+    "السعر عند التواصل"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://www.marriott.com/en-us/hotels/gydjw-jw-marriott-absheron-baku/overview/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-hilton-baku",
+   "type": "hotel",
+   "name": "هيلتون باكو",
+   "nameEn": "Hilton Baku",
+   "region": "باكو",
+   "regionEn": "Baku",
+   "city": "باكو",
+   "cityEn": "Baku",
+   "category": "فندق",
+   "lat": 40.376,
+   "lng": 49.848,
+   "summary": "فندق يطل على بولفار باكو وخليج قزوين.",
+   "summaryEn": "Hotel overlooking Baku Boulevard and the Caspian.",
+   "description": "يقع هيلتون باكو في باكو ضمن منطقة باكو، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في باكو يستقبل زوار منطقة باكو.",
+   "importance": "خيار إقامة لزوار باكو ومعالم باكو.",
+   "facts": [
+    "يقع في باكو",
+    "ضمن منطقة باكو",
+    "السعر عند التواصل"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Hilton_Hotel_and_Government_House%2C_Baku.jpg/1280px-Hilton_Hotel_and_Government_House%2C_Baku.jpg",
+     "author": "Nemoralis",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hilton_Hotel_and_Government_House,_Baku.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://www.hilton.com/en/hotels/gydhihi-hilton-baku/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-boulevard-hotel-baku",
+   "type": "hotel",
+   "name": "بولفار هوتيل باكو",
+   "nameEn": "Boulevard Hotel Baku",
+   "region": "باكو",
+   "regionEn": "Baku",
+   "city": "باكو",
+   "cityEn": "Baku",
+   "category": "فندق",
+   "lat": 40.363,
+   "lng": 49.862,
+   "summary": "فندق في باكو البيضاء قرب الكورنيش الجديد.",
+   "summaryEn": "Hotel in White City near the new boulevard.",
+   "description": "يقع بولفار هوتيل باكو في باكو ضمن منطقة باكو، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في باكو يستقبل زوار منطقة باكو.",
+   "importance": "خيار إقامة لزوار باكو ومعالم باكو.",
+   "facts": [
+    "يقع في باكو",
+    "ضمن منطقة باكو",
+    "السعر عند التواصل"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Boulevard_Hotel_Baku.jpg/1280px-Boulevard_Hotel_Baku.jpg",
+     "author": "Bahaddin Mustafayev",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_Baku.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://www.boulevardhotelbaku.com/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-marxal-sheki",
+   "type": "hotel",
+   "name": "ماركسالي ريزورت شيكي",
+   "nameEn": "Marxal Resort & Spa",
+   "region": "شيكي-زاغاتالا",
+   "regionEn": "Shaki-Zaqatala",
+   "city": "شيكي",
+   "cityEn": "Shaki",
+   "category": "فندق",
+   "lat": 41.24,
+   "lng": 47.19,
+   "summary": "منتجع جبلي في كيش قرب شيكي التاريخية.",
+   "summaryEn": "Mountain resort at Kish near historic Shaki.",
+   "description": "يقع ماركسالي ريزورت شيكي في شيكي ضمن منطقة شيكي-زاغاتالا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في شيكي يستقبل زوار منطقة شيكي-زاغاتالا.",
+   "importance": "خيار إقامة لزوار شيكي ومعالم شيكي-زاغاتالا.",
+   "facts": [
+    "يقع في شيكي",
+    "ضمن منطقة شيكي-زاغاتالا",
+    "السعر عند التواصل"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Marxal%2C_Kish_%28P1090376%29.jpg/1280px-Marxal%2C_Kish_%28P1090376%29.jpg",
+     "author": "Matti Blume",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Marxal,_Kish_(P1090376).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://marxal.az/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "az-pik-palace-shahdag",
+   "type": "hotel",
+   "name": "بيك بالاس شاهداغ",
+   "nameEn": "Pik Palace, Shahdag",
+   "region": "قوبا-خاتشماز",
+   "regionEn": "Quba-Khachmaz",
+   "city": "شاهداغ",
+   "cityEn": "Shahdag",
+   "category": "فندق",
+   "lat": 41.31,
+   "lng": 48.14,
+   "summary": "منتجع جبلي في منتجع شاهداغ للتزلج.",
+   "summaryEn": "Mountain resort at Shahdag ski resort.",
+   "description": "يقع بيك بالاس شاهداغ في شاهداغ ضمن منطقة قوبا-خاتشماز، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في شاهداغ يستقبل زوار منطقة قوبا-خاتشماز.",
+   "importance": "خيار إقامة لزوار شاهداغ ومعالم قوبا-خاتشماز.",
+   "facts": [
+    "يقع في شاهداغ",
+    "ضمن منطقة قوبا-خاتشماز",
+    "السعر عند التواصل"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://www.pikpalaceshahdag.com/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "az-shirvanshah-museum",
+   "type": "restaurant",
+   "name": "مطعم شروانشاه المتحفي",
+   "nameEn": "Shirvanshah Museum Restaurant",
+   "region": "باكو",
+   "regionEn": "Baku",
+   "city": "باكو",
+   "cityEn": "Baku",
+   "category": "مطبخ أذربيجاني تقليدي",
+   "cuisine": "مطبخ أذربيجاني تقليدي",
+   "cuisineEn": "Traditional Azerbaijani",
+   "lat": 40.369,
+   "lng": 49.83,
+   "summary": "مطعم متحفي في حمام تاريخي ضمن قوائم أفضل مطاعم باكو.",
+   "summaryEn": "Museum restaurant in a historic hammam on Baku best lists.",
+   "description": "يقع مطعم شروانشاه المتحفي في باكو ضمن منطقة باكو، ويقدم مطبخ أذربيجاني تقليدي. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، ويُنصح بالتحقق من ساعات العمل والحجز قبل الزيارة.",
+   "history": "مطعم عامل في باكو يستقبل زوار منطقة باكو.",
+   "importance": "خيار طعام موثق لزوار باكو ومعالم باكو.",
+   "facts": [
+    "يقع في باكو",
+    "مطبخ أذربيجاني تقليدي",
+    "يُنصح بالحجز المسبق"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Culture Trip – The 10 Best Restaurants in Baku",
+     "url": "https://theculturetrip.com/asia/azerbaijan/baku/articles/the-best-restaurants-in-baku-azerbaijan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "az-firuze-baku",
+   "type": "restaurant",
+   "name": "مطعم فيروزة",
+   "nameEn": "Firuze Restaurant",
+   "region": "باكو",
+   "regionEn": "Baku",
+   "city": "باكو",
+   "cityEn": "Baku",
+   "category": "مطبخ أذربيجاني",
+   "cuisine": "مطبخ أذربيجاني",
+   "cuisineEn": "Azerbaijani",
+   "lat": 40.37,
+   "lng": 49.836,
+   "summary": "مطعم عريق في ساحة النوافير ضمن قوائم أفضل مطاعم باكو.",
+   "summaryEn": "Long-running Fountain Square restaurant on Baku best lists.",
+   "description": "يقع مطعم فيروزة في باكو ضمن منطقة باكو، ويقدم مطبخ أذربيجاني. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، ويُنصح بالتحقق من ساعات العمل والحجز قبل الزيارة.",
+   "history": "مطعم عامل في باكو يستقبل زوار منطقة باكو.",
+   "importance": "خيار طعام موثق لزوار باكو ومعالم باكو.",
+   "facts": [
+    "يقع في باكو",
+    "مطبخ أذربيجاني",
+    "يُنصح بالحجز المسبق"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Culture Trip – The 10 Best Restaurants in Baku",
+     "url": "https://theculturetrip.com/asia/azerbaijan/baku/articles/the-best-restaurants-in-baku-azerbaijan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "az-sahil-baku",
+   "type": "restaurant",
+   "name": "مطعم ساحل",
+   "nameEn": "SAHiL Bar & Restaurant",
+   "region": "باكو",
+   "regionEn": "Baku",
+   "city": "باكو",
+   "cityEn": "Baku",
+   "category": "مطبخ أذربيجاني وفارسي",
+   "cuisine": "مطبخ أذربيجاني وفارسي",
+   "cuisineEn": "Azerbaijani and Persian",
+   "lat": 40.363,
+   "lng": 49.837,
+   "summary": "مطعم على بولفار باكو يقدم شاه بلوف ضمن مختارات لونلي بلانيت.",
+   "summaryEn": "Baku Boulevard restaurant serving shah plov, a Lonely Planet pick.",
+   "description": "يقع مطعم ساحل في باكو ضمن منطقة باكو، ويقدم مطبخ أذربيجاني وفارسي. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، ويُنصح بالتحقق من ساعات العمل والحجز قبل الزيارة.",
+   "history": "مطعم عامل في باكو يستقبل زوار منطقة باكو.",
+   "importance": "خيار طعام موثق لزوار باكو ومعالم باكو.",
+   "facts": [
+    "يقع في باكو",
+    "مطبخ أذربيجاني وفارسي",
+    "يُنصح بالحجز المسبق"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Lonely Planet – Must-see restaurants in Baku",
+     "url": "https://www.lonelyplanet.com/azerbaijan/baku-baki/restaurants"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "المانات الأذربيجاني (AZN)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
+}
