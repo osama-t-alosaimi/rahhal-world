@@ -1617,5 +1617,139 @@
    "googleRating": null,
    "bookingStatus": null
   }
+ ],
+ "restaurants": [
+  {
+   "id": "pk-kolachi-karachi",
+   "type": "restaurant",
+   "name": "مطعم كولاتشي",
+   "nameEn": "Kolachi Restaurant",
+   "region": "السند",
+   "regionEn": "Sindh",
+   "city": "كراتشي",
+   "cityEn": "Karachi",
+   "category": "مطبخ باكستاني ومأكولات بحرية",
+   "cuisine": "مطبخ باكستاني ومأكولات بحرية",
+   "cuisineEn": "Pakistani and seafood",
+   "lat": 24.805,
+   "lng": 67.058,
+   "summary": "مطعم باكستاني بحري معروف في دو دريا بكراتشي.",
+   "summaryEn": "Well-known Pakistani seaside restaurant at Do Darya, Karachi.",
+   "description": "يقع مطعم كولاتشي في كراتشي ضمن منطقة السند، ويقدم مطبخ باكستاني ومأكولات بحرية. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في كراتشي يستقبل زوار منطقة السند.",
+   "importance": "خيار طعام موثق لزوار كراتشي ومعالم السند.",
+   "facts": [
+    "يقع في كراتشي",
+    "المطبخ: مطبخ باكستاني ومأكولات بحرية",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Business Recorder — famous places to eat in Karachi",
+     "url": "https://www.brecorder.com/news/amp/341085"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الروبية الباكستانية (PKR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "pk-haveli-lahore",
+   "type": "restaurant",
+   "name": "مطعم حويلي",
+   "nameEn": "Haveli Restaurant",
+   "region": "البنجاب",
+   "regionEn": "Punjab",
+   "city": "لاهور",
+   "cityEn": "Lahore",
+   "category": "مطبخ مغولي وباكستاني",
+   "cuisine": "مطبخ مغولي وباكستاني",
+   "cuisineEn": "Mughlai and Pakistani",
+   "lat": 31.588,
+   "lng": 74.31,
+   "summary": "مطعم في حويلي خليل خان بشارع الطعام في لاهور القديمة.",
+   "summaryEn": "Restaurant in Haveli Khalil Khan on Fort Road Food Street, old Lahore.",
+   "description": "يقع مطعم حويلي في لاهور ضمن منطقة البنجاب، ويقدم مطبخ مغولي وباكستاني. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في لاهور يستقبل زوار منطقة البنجاب.",
+   "importance": "خيار طعام موثق لزوار لاهور ومعالم البنجاب.",
+   "facts": [
+    "يقع في لاهور",
+    "المطبخ: مطبخ مغولي وباكستاني",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Haveli Restaurant (official site)",
+     "url": "https://www.haveli.com.pk/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الروبية الباكستانية (PKR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "pk-cafe-aylanto-lahore",
+   "type": "restaurant",
+   "name": "كافيه أيلانتو",
+   "nameEn": "Café Aylanto",
+   "region": "البنجاب",
+   "regionEn": "Punjab",
+   "city": "لاهور",
+   "cityEn": "Lahore",
+   "category": "مطبخ متوسطي وعالمي",
+   "cuisine": "مطبخ متوسطي وعالمي",
+   "cuisineEn": "Mediterranean and continental",
+   "lat": 31.517,
+   "lng": 74.348,
+   "summary": "مطعم متوسطي معروف على طريق إم إم عالم في لاهور.",
+   "summaryEn": "Well-known Mediterranean restaurant on MM Alam Road in Lahore.",
+   "description": "يقع كافيه أيلانتو في لاهور ضمن منطقة البنجاب، ويقدم مطبخ متوسطي وعالمي. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في لاهور يستقبل زوار منطقة البنجاب.",
+   "importance": "خيار طعام موثق لزوار لاهور ومعالم البنجاب.",
+   "facts": [
+    "يقع في لاهور",
+    "المطبخ: مطبخ متوسطي وعالمي",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Lahore Eatery — famous restaurants in Lahore",
+     "url": "https://www.lahoreeatery.com/blogs/lahore-food-guide/famous-restaurants-lahore"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الروبية الباكستانية (PKR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
  ]
 }

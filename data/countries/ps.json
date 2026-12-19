@@ -1589,5 +1589,143 @@
    "googleRating": null,
    "bookingStatus": null
   }
+ ],
+ "restaurants": [
+  {
+   "id": "ps-fawda",
+   "type": "restaurant",
+   "name": "فوضى",
+   "nameEn": "Fawda Restaurant",
+   "region": "بيت لحم",
+   "regionEn": "Bethlehem",
+   "city": "بيت لحم",
+   "cityEn": "Bethlehem",
+   "category": "مطبخ فلسطيني معاصر",
+   "lat": 31.705,
+   "lng": 35.208,
+   "summary": "من أبرز مطاعم بيت لحم موثقاً، مطبخ فلسطيني معاصر للشيف فادي قطان في حوش السريان.",
+   "summaryEn": "A documented Bethlehem standout, contemporary Palestinian cuisine by chef Fadi Kattan at Hosh Al-Syrian.",
+   "description": "يقدم فوضى في نزل حوش السريان ببيت لحم القديمة قائمة من أطباق فلسطينية بمنتجات محلية وتقنيات فرنسية، مثل الفخارة والمسخن بصياغة معاصرة.",
+   "history": "افتتح المطعم مع النزل عام 2015، وحصل عام 2018 على شهادة تميز من TripAdvisor أعلنتها بلدية بيت لحم.",
+   "importance": "يقدم المطبخ الفلسطيني المحلي بصياغة عالمية موثقة.",
+   "facts": [
+    "شهادة تميز TripAdvisor عام 2018",
+    "بقيادة الشيف فادي قطان",
+    "في حوش السريان ببيت لحم القديمة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Bethlehem Municipality — Fawda Certificate of Excellence 2018",
+     "url": "https://bethlehem-city.org/en/fawda-restaurant-earns-2018-tripadvisor-certificate-of-excellence"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "ILS",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "ps-abu-shukri",
+   "type": "restaurant",
+   "name": "أبو شكري",
+   "nameEn": "Abu Shukri",
+   "region": "القدس",
+   "regionEn": "Jerusalem",
+   "city": "القدس",
+   "cityEn": "Jerusalem",
+   "category": "حمص ومطبخ فلسطيني تقليدي",
+   "lat": 31.779,
+   "lng": 35.232,
+   "summary": "من أشهر مطاعم القدس القديمة، حمص عائلي على طريق الآلام منذ أواخر الأربعينيات.",
+   "summaryEn": "One of Old Jerusalem's best-known eateries, family hummus on the Via Dolorosa since the late 1940s.",
+   "description": "يقدم أبو شكري في البلدة القديمة بالقدس حمصاً طازجاً يومياً بزيت الزيتون والبابريكا مع الفلافل والفول والخبز، في محل صغير قرب طريق الآلام.",
+   "history": "أسس أبو شكري المطعم عام 1948 بحسب تاريخ العائلة المنشور، وتديره اليوم أجيال لاحقة من العائلة بالوصفة نفسها.",
+   "importance": "رمز لطعام القدس القديمة اليومي وتقاليده العائلية.",
+   "facts": [
+    "منذ عام 1948",
+    "على طريق الآلام في البلدة القديمة",
+    "حمص طازج يومياً"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Gulf News — The best hummus in Palestine",
+     "url": "https://gulfnews.com/food/the-best-hummus-in-palestine-1.1967691"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "ILS",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "ps-darna",
+   "type": "restaurant",
+   "name": "دارنا",
+   "nameEn": "Darna Restaurant",
+   "region": "رام الله",
+   "regionEn": "Ramallah",
+   "city": "رام الله",
+   "cityEn": "Ramallah",
+   "category": "مطبخ متوسطي وفلسطيني",
+   "lat": 31.9,
+   "lng": 35.2,
+   "summary": "من أبرز مطاعم رام الله، مطبخ متوسطي وفلسطيني في قلب المدينة القديمة.",
+   "summaryEn": "A Ramallah standout serving Mediterranean and Palestinian cuisine in the historic centre.",
+   "description": "يقدم دارنا في رام الله مأكولات بحرية وستيك وسلطات موسمية وخبزاً منزلياً، إضافة إلى أطباق فلسطينية، في أجواء حجرية تقليدية.",
+   "history": "يوصف دارنا في أدلة رام الله بأنه من خيارات الطعام الراقي المعروفة في المدينة إلى جانب مطاعمها الكلاسيكية.",
+   "importance": "يمثل مشهد مطاعم رام الله الراقية.",
+   "facts": [
+    "في قلب رام الله التاريخي",
+    "مطبخ متوسطي وفلسطيني",
+    "مذكور في أدلة مطاعم رام الله"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Darna Restaurant (official)",
+     "url": "https://www.darna.ps/"
+    },
+    {
+     "name": "Wikivoyage — Ramallah",
+     "url": "https://en.wikivoyage.org/w/index.php?oldid=4820180&title=Ramallah&useparsoid=0"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "ILS",
+   "contact": null,
+   "officialUrl": "https://www.darna.ps/",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  }
  ]
 }

@@ -1679,5 +1679,139 @@
       "googleRating": null,
       "bookingStatus": null
     }
-  ]
+  ],
+ "restaurants": [
+  {
+   "id": "sd-assaha-khartoum",
+   "type": "restaurant",
+   "name": "مطعم الساحة",
+   "nameEn": "Assaha Restaurant",
+   "region": "الخرطوم",
+   "regionEn": "Khartoum",
+   "city": "الخرطوم",
+   "cityEn": "Khartoum",
+   "category": "مطبخ لبناني",
+   "cuisine": "مطبخ لبناني",
+   "cuisineEn": "Lebanese",
+   "lat": 15.59567,
+   "lng": 32.536744,
+   "summary": "مطعم لبناني على شارع أفريقيا في الخرطوم.",
+   "summaryEn": "Lebanese restaurant on Africa Road in Khartoum.",
+   "description": "يقع مطعم الساحة في الخرطوم ضمن منطقة الخرطوم، ويقدم مطبخ لبناني. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في الخرطوم يستقبل زوار منطقة الخرطوم.",
+   "importance": "خيار طعام موثق لزوار الخرطوم ومعالم الخرطوم.",
+   "facts": [
+    "يقع في الخرطوم",
+    "المطبخ: مطبخ لبناني",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Assaha Village (official site)",
+     "url": "http://www.assahavillage.com/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الجنيه السوداني (SDG)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "sd-al-nuba-khartoum",
+   "type": "restaurant",
+   "name": "مطعم النوبة",
+   "nameEn": "Al Nuba Restaurant",
+   "region": "الخرطوم",
+   "regionEn": "Khartoum",
+   "city": "الخرطوم",
+   "cityEn": "Khartoum",
+   "category": "مطبخ عالمي وبوفيه",
+   "cuisine": "مطبخ عالمي وبوفيه",
+   "cuisineEn": "International buffet",
+   "lat": 15.59,
+   "lng": 32.54,
+   "summary": "مطعم بوفيه عالمي داخل فندق السلام في الخرطوم.",
+   "summaryEn": "International buffet restaurant at Al Salam Hotel in Khartoum.",
+   "description": "يقع مطعم النوبة في الخرطوم ضمن منطقة الخرطوم، ويقدم مطبخ عالمي وبوفيه. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في الخرطوم يستقبل زوار منطقة الخرطوم.",
+   "importance": "خيار طعام موثق لزوار الخرطوم ومعالم الخرطوم.",
+   "facts": [
+    "يقع في الخرطوم",
+    "المطبخ: مطبخ عالمي وبوفيه",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Tripadvisor — Al Nuba Restaurant",
+     "url": "https://www.tripadvisor.ie/Restaurant_Review-g293835-d4939953-Reviews-Al_Nuba_Restaurant-Khartoum_Khartoum_State.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الجنيه السوداني (SDG)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "sd-ozone-khartoum",
+   "type": "restaurant",
+   "name": "أوزون كافيه ومطعم",
+   "nameEn": "Ozone",
+   "region": "الخرطوم",
+   "regionEn": "Khartoum",
+   "city": "الخرطوم",
+   "cityEn": "Khartoum",
+   "category": "مقهى ومطبخ عالمي",
+   "cuisine": "مقهى ومطبخ عالمي",
+   "cuisineEn": "Café and international",
+   "lat": 15.585026,
+   "lng": 32.537814,
+   "summary": "مقهى ومطعم معروف في شارع أحمد خير بالخرطوم.",
+   "summaryEn": "Well-known café-restaurant on Ahmed Khair Street in Khartoum.",
+   "description": "يقع أوزون كافيه ومطعم في الخرطوم ضمن منطقة الخرطوم، ويقدم مقهى ومطبخ عالمي. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في الخرطوم يستقبل زوار منطقة الخرطوم.",
+   "importance": "خيار طعام موثق لزوار الخرطوم ومعالم الخرطوم.",
+   "facts": [
+    "يقع في الخرطوم",
+    "المطبخ: مقهى ومطبخ عالمي",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Ozone Khartoum (official page)",
+     "url": "https://web.facebook.com/OzoneKhartoum/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الجنيه السوداني (SDG)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
 }

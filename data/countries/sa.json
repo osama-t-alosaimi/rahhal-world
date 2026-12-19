@@ -9185,5 +9185,151 @@
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Masmak_Fortress_(6329473680).jpg",
    "placeName": "قصر المصمك"
   }
+ ],
+ "restaurants": [
+  {
+   "id": "sa-marble",
+   "type": "restaurant",
+   "name": "ماربل",
+   "nameEn": "Marble",
+   "region": "الرياض",
+   "regionEn": "Riyadh",
+   "city": "الرياض",
+   "cityEn": "Riyadh",
+   "category": "مطعم لحوم وستيك",
+   "lat": 24.685,
+   "lng": 46.685,
+   "summary": "من أبرز مطاعم الرياض موثقاً في قوائم المنطقة، متخصص في اللحوم والستيك.",
+   "summaryEn": "A documented standout in Riyadh, specialising in meat and steak.",
+   "description": "يقدم ماربل تجربة لحوم مركزة على القطع الفاخرة والبرغر المميز في أجواء عصرية بالرياض، وهو من الأسماء السعودية الحاضرة باستمرار في قوائم المنطقة الموثقة.",
+   "history": "بدأ ماربل عام 2018 كشكاً خشبياً بسيطاً على طريق الأمير تركي، ثم تطور إلى مطعم كامل، وتقدم في قائمة المنطقة من المركز 30 عام 2022 إلى المركز 16 عام 2025.",
+   "importance": "يمثل صعود المطاعم السعودية المستقلة في قوائم المنطقة.",
+   "facts": [
+    "المركز 16 في قائمة MENA's 50 Best Restaurants 2025",
+    "بدأ عام 2018 على طريق الأمير تركي بالرياض",
+    "مشهور بالبرغر وقطع الستيك"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "SAR",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "sa-kuuru",
+   "type": "restaurant",
+   "name": "كورو",
+   "nameEn": "Kuuru",
+   "region": "مكة المكرمة",
+   "regionEn": "Makkah",
+   "city": "جدة",
+   "cityEn": "Jeddah",
+   "category": "مطبخ ياباني-بيروفي (نيكي)",
+   "lat": 21.57,
+   "lng": 39.15,
+   "summary": "من أبرز مطاعم جدة موثقاً، يقدم مطبخ النيكي الياباني-البيروفي.",
+   "summaryEn": "A documented standout in Jeddah serving Japanese-Peruvian Nikkei cuisine.",
+   "description": "يجمع كورو في جدة بين تقنيات المطبخ الياباني ونكهات بيرو في أطباق بحرية ومشويات، وهو المطعم الجداوي الحاضر في قائمة المنطقة لعام 2025.",
+   "history": "تقدم كورو في قائمة المنطقة من المركز 50 عام 2024 إلى المركز 30 عام 2025، وهو تقدم موثق في إعلانات القائمة.",
+   "importance": "يمثل تنوع المشهد الغذائي في جدة خارج المطبخ المحلي.",
+   "facts": [
+    "المركز 30 في قائمة MENA's 50 Best Restaurants 2025",
+    "مطبخ نيكي ياباني-بيروفي",
+    "في جدة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "SAR",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "sa-aseeb",
+   "type": "restaurant",
+   "name": "عسيب",
+   "nameEn": "Aseeb",
+   "region": "الرياض",
+   "regionEn": "Riyadh",
+   "city": "الرياض",
+   "cityEn": "Riyadh",
+   "category": "مطبخ سعودي تقليدي",
+   "lat": 24.71,
+   "lng": 46.67,
+   "summary": "من أبرز مطاعم الرياض موثقاً في تقديم المطبخ السعودي التقليدي.",
+   "summaryEn": "A documented Riyadh standout for traditional Saudi cuisine.",
+   "description": "يقدم عسيب في الرياض تجربة طعام سعودية تقليدية بأطباق محلية في أجواء تراثية، ودخل قائمة المنطقة الموثقة عام 2025.",
+   "history": "دخل عسيب قائمة MENA's 50 Best Restaurants عام 2025 في المركز 39 كوافد جديد بحسب إعلان القائمة.",
+   "importance": "يقدم المطبخ السعودي المحلي ضمن قوائم المنطقة بدل الاكتفاء بالمطابخ العالمية.",
+   "facts": [
+    "المركز 39 في قائمة MENA's 50 Best Restaurants 2025",
+    "تجربة طعام سعودية تقليدية",
+    "في الرياض"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "Arab News — MENA's 50 Best Restaurants 2025",
+     "url": "https://www.arabnews.com/the-six/menas-50-best-restaurants-2025-6-eateries-to-check-out-2588253"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "SAR",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  }
  ]
 }

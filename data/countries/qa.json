@@ -2007,5 +2007,139 @@
    "googleRating": null,
    "bookingStatus": null
   }
+ ],
+ "restaurants": [
+  {
+   "id": "qa-idam",
+   "type": "restaurant",
+   "name": "إيدام آلان دوكاس",
+   "nameEn": "IDAM by Alain Ducasse",
+   "region": "الدوحة",
+   "regionEn": "Doha",
+   "city": "الدوحة",
+   "cityEn": "Doha",
+   "category": "مطبخ فرنسي معاصر",
+   "lat": 25.295,
+   "lng": 51.539,
+   "summary": "من أبرز مطاعم الدوحة موثقاً في دليل ميشلان، داخل متحف الفن الإسلامي.",
+   "summaryEn": "A documented Doha standout in the MICHELIN Guide, inside the Museum of Islamic Art.",
+   "description": "يقع إيدام في الطابق العلوي من متحف الفن الإسلامي بالدوحة، ويقدم مطبخاً فرنسياً معاصراً بلمسات عربية وإطلالة على أفق المدينة.",
+   "history": "حمل إيدام نجمة ميشلان واحدة في دليل الدوحة منذ إصداره الأول واحتفظ بها في إصدار 2026.",
+   "importance": "يربط تجربة الطعام الفاخر بأحد أهم متاحف قطر.",
+   "facts": [
+    "نجمة ميشلان واحدة في دليل الدوحة 2026",
+    "داخل متحف الفن الإسلامي",
+    "مطبخ فرنسي معاصر"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Doha 2026 (Marhaba)",
+     "url": "https://marhaba.qa/michelin-guide-doha-2026-restaurants-unveiled/"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "QAR",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "qa-jamavar",
+   "type": "restaurant",
+   "name": "جامافار",
+   "nameEn": "Jamavar",
+   "region": "الدوحة",
+   "regionEn": "Doha",
+   "city": "الدوحة",
+   "cityEn": "Doha",
+   "category": "مطبخ هندي",
+   "lat": 25.323,
+   "lng": 51.532,
+   "summary": "من أبرز مطاعم الدوحة موثقاً في دليل ميشلان، مطبخ هندي في شيراتون الدوحة.",
+   "summaryEn": "A documented Doha standout in the MICHELIN Guide, Indian cuisine at Sheraton Grand Doha.",
+   "description": "يقدم جامافار في فندق شيراتون جراند الدوحة بالخليج الغربي أطباقاً هندية شمالية وساحلية من التندور والمطبخ الملكي الهندي.",
+   "history": "حمل جامافار نجمة ميشلان واحدة في دليل الدوحة واحتفظ بها في إصدار 2026.",
+   "importance": "يمثل المطبخ الهندي الفاخر في العاصمة القطرية.",
+   "facts": [
+    "نجمة ميشلان واحدة في دليل الدوحة 2026",
+    "في شيراتون جراند الدوحة",
+    "مطبخ هندي شمالي وساحلي"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Doha 2026 (Marhaba)",
+     "url": "https://marhaba.qa/michelin-guide-doha-2026-restaurants-unveiled/"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "QAR",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "qa-alba",
+   "type": "restaurant",
+   "name": "ألبا",
+   "nameEn": "Alba",
+   "region": "الضعاين",
+   "regionEn": "Al Daayen",
+   "city": "لوسيل",
+   "cityEn": "Lusail",
+   "category": "مطبخ إيطالي فاخر",
+   "lat": 25.4,
+   "lng": 51.52,
+   "summary": "من أبرز مطاعم قطر موثقاً في دليل ميشلان، مطبخ إيطالي في أبراج كتارا بلوسيل.",
+   "summaryEn": "A documented Qatar standout in the MICHELIN Guide, Italian cuisine in Katara Towers, Lusail.",
+   "description": "يقع ألبا داخل فندق رافلز الدوحة في أبراج كتارا بلوسيل، ويقدم مطبخاً إيطالياً فاخراً بقيادة الشيف كريستيان سيراينو.",
+   "history": "رقي ألبا إلى نجمة ميشلان واحدة في دليل الدوحة 2026 بعد أن كان ضمن المطاعم المختارة.",
+   "importance": "يمثل توسع مشهد الطعام الفاخر إلى لوسيل.",
+   "facts": [
+    "نجمة ميشلان واحدة في دليل الدوحة 2026",
+    "في أبراج كتارا بلوسيل",
+    "مطبخ إيطالي فاخر"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Doha 2026 (Marhaba)",
+     "url": "https://marhaba.qa/michelin-guide-doha-2026-restaurants-unveiled/"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "QAR",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  }
  ]
 }
