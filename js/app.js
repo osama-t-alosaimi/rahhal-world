@@ -515,16 +515,13 @@ function renderDrawer() {
     drawerItem(ICON.globe, t("changeCountry"), cur ? t("currentCountry") + ": " + nameOf(cur) : "", "country", cur ? flagHTML(cur, "flag-mini") : "") +
     /* موقع الزائر يبقى، لكن اسم دولة أخرى لا يظهر في القائمة؛ يُسمّى فقط
        إن كان هو الدولة الحالية المعروضة أصلاً */
-    drawerItem(ICON.target, t("locate"), state.geoCountry && state.geoCountry === state.country ? t("youAreIn") + " " + nameOf(cur || {}) : "", "locate") +
     '<div class="drawer-item">' + ICON.bell + '<span class="grow">' + t("notifications") + "<small>" + t("notifSub") + '</small></span>' +
       '<label class="switch"><input type="checkbox" id="notifToggle"' + (notif ? " checked" : "") + '><i></i></label></div>' +
     '<div class="drawer-sep"></div>' +
-    drawerItem(ICON.bell, t("offers"), t("offersSub"), "offers") +
     drawerItem(ICON.bookmark, t("myFavorites"), String(store.get("favorites", []).length), "favorites") +
     drawerItem(ICON.heart, t("myLikes"), String(store.get("likes", []).length), "likes") +
     drawerItem(ICON.plus, t("mySuggestions"), String(store.get("suggestions", []).length), "suggestions") +
     drawerItem(ICON.check, t("myVisited"), String(store.get("visited", []).length), "visited") +
-    drawerItem(ICON.plan, t("myPlans"), String(store.get("plans", []).length), "plans") +
     '<div class="drawer-sep"></div>' +
     drawerItem(ICON.lang, t("language"), langMeta().label, "language") +
     drawerItem(ICON.sun, t("appearance"), state.theme === "dark" ? t("dark") : t("light"), "theme") +
@@ -1720,7 +1717,6 @@ function renderPlace(app, code, id) {
       '<button class="action-btn" id="planBtn">' + ICON.plan + t("addPlan") + "</button>" +
       '<button class="action-btn" id="shareBtn">' + ICON.share + t("share") + "</button>" +
       '<button class="action-btn" id="listenBtn">' + ICON.sound + t("listen") + "</button>" +
-      (dirUrl ? '<a class="action-btn primary" href="' + esc(dirUrl) + '" target="_blank" rel="noopener">' + ICON.pin + t("directions") + "</a>" : "") +
       (isHotel && wa ? '<a class="action-btn gold" href="' + esc(wa) + '" target="_blank" rel="noopener">' + t("bookWhats") + "</a>" : "") +
       "</div>" +
       (state.lang !== "ar" && t("contentArabicNote") ? '<p class="notice">' + esc(t("contentArabicNote")) + "</p>" : "") +
@@ -1767,11 +1763,10 @@ function renderPlace(app, code, id) {
         : '<p class="notice">' + t("bookNoWhats") + "</p>" +
           '<div class="actions">' +
           (p.officialUrl ? '<a class="action-btn primary" href="' + esc(p.officialUrl) + '" target="_blank" rel="noopener">' + t("contactHotel") + " · " + t("officialSite") + "</a>" : "") +
-          (mapUrl ? '<a class="action-btn" href="' + esc(mapUrl) + '" target="_blank" rel="noopener">' + ICON.pin + t("contactHotel") + " · " + t("openMap") + "</a>" : "") +
           "</div>") +
         ((p.contact || p.officialUrl) ? '<h2 style="margin-top:16px">' + t("contact") + "</h2>" +
           (p.contact ? '<p dir="ltr" style="text-align:start">' + esc(p.contact) + "</p>" : "") +
-          (p.officialUrl ? '<p style="margin-top:8px"><a class="action-btn" href="' + esc(p.officialUrl) + '" target="_blank" rel="noopener">' + t("officialSite") + "</a></p>" : "") : "") +
+          "" : "") +
         "</section>" : "") +
       (osm || mapUrl ? '<section class="panel"><h2>' + t("location") + "</h2>" +
         (state.pos && distLabel(p) ? '<p class="muted">' + esc(distLabel(p)) + " " + t("awayFromYou") + "</p>"
@@ -1780,8 +1775,7 @@ function renderPlace(app, code, id) {
           '<div class="map-fallback" id="mapFallback" hidden><p>' + t("mapFail") + "</p></div>" : "") +
         (p.lat != null && p.lng != null ? '<p class="coords" dir="ltr">' + t("coords") + ": " + (+p.lat).toFixed(5) + ", " + (+p.lng).toFixed(5) + "</p>" : "") +
         '<div class="actions">' +
-        (mapUrl ? '<a class="action-btn primary" href="' + esc(mapUrl) + '" target="_blank" rel="noopener">' + ICON.pin + t("openMap") + "</a>" : "") +
-        (dirUrl ? '<a class="action-btn" href="' + esc(dirUrl) + '" target="_blank" rel="noopener">' + t("directions") + "</a>" : "") +
+        ((dirUrl || mapUrl) ? '<a class="action-btn primary" href="' + esc(dirUrl || mapUrl) + '" target="_blank" rel="noopener">' + ICON.pin + t("openMap") + "</a>" : "") +
         (p.lat != null ? '<button class="action-btn" id="copyCoordsBtn">' + t("copyCoords") + "</button>" : "") +
         (osm ? '<button class="action-btn" id="mapFailBtn">' + t("mapFailBtn") + "</button>" : "") +
         "</div>" +
