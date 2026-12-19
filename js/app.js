@@ -19,7 +19,7 @@ var store = {
 var T = {
   ar: {
     app: "رحّال العالم", loading: "جارٍ التحميل…", countries: "اختر دولتك", comingSoon: "قادمة قريباً",
-    landmarks: "المعالم", hotels: "الفنادق", restaurants: "المطاعم", offers: "العروض والخصومات", offersBtn: "العروض", featuredBadge: "مميز", noRestaurants: "لا مطاعم مضافة في هذه الدولة بعد.", noOffers: "لا عروض فعالة في هذه الدولة حالياً.", offerUntil: "حتى", branchLink: "رابط الفرع", offersSub: "عروض وفعاليات داخل دولتك، بتذكير غير مزعج", advertise: "أعلن معنا", adLabel: "إعلان · مموّل", regions: "المناطق", photos: "صورة",
+    landmarks: "المعالم", hotels: "الفنادق", restaurants: "المطاعم", offers: "العروض والخصومات", offersBtn: "العروض", featuredBadge: "مميز", noRestaurants: "لا مطاعم مضافة في هذه الدولة بعد.", noOffers: "لا عروض فعالة في هذه الدولة حالياً.", offerUntil: "حتى", branchLink: "رابط الفرع", offersSub: "عروض الدولة التي أنت فيها فقط، بتذكير غير مزعج", smartDay: "✨ خطة يوم ذكية من موقعي", smartDayNote: "معالم ومطعم وفندق قريبة منك في دولتك الحالية مرتبة بالمسافة والوقت", sharePlan: "مشاركة الخطة", copied: "نُسخت الخطة", advertise: "أعلن معنا", adLabel: "إعلان · مموّل", regions: "المناطق", photos: "صورة",
     search: "ابحث عن معلم…", allRegions: "كل المناطق", allCats: "كل التصنيفات",
     sortFeatured: "الأبرز", sortNearest: "الأقرب إليّ", sortName: "الاسم",
     locate: "حدد موقعي", located: "تم تحديد موقعك — تُعرض المسافات الآن",
@@ -65,7 +65,7 @@ var T = {
   },
   en: {
     app: "Rahhal World", loading: "Loading…", countries: "Choose your country", comingSoon: "Coming soon",
-    landmarks: "Landmarks", hotels: "Hotels", restaurants: "Restaurants", offers: "Offers & discounts", offersBtn: "Offers", featuredBadge: "Featured", noRestaurants: "No restaurants added in this country yet.", noOffers: "No active offers in this country right now.", offerUntil: "until", branchLink: "Branch link", offersSub: "Offers and events in your country, with gentle reminders", advertise: "Advertise with us", adLabel: "Ad · Sponsored", regions: "Regions", photos: "photos",
+    landmarks: "Landmarks", hotels: "Hotels", restaurants: "Restaurants", offers: "Offers & discounts", offersBtn: "Offers", featuredBadge: "Featured", noRestaurants: "No restaurants added in this country yet.", noOffers: "No active offers in this country right now.", offerUntil: "until", branchLink: "Branch link", offersSub: "Offers for the country you are in only, with gentle reminders", smartDay: "✨ Smart day plan from my location", smartDayNote: "Nearby landmarks, a restaurant and a hotel in your current country, ordered by distance and time", sharePlan: "Share plan", copied: "Plan copied", advertise: "Advertise with us", adLabel: "Ad · Sponsored", regions: "Regions", photos: "photos",
     search: "Search a place or city…", allRegions: "All regions", allCats: "All categories",
     sortFeatured: "Featured", sortNearest: "Nearest", sortName: "Name",
     locate: "My location", located: "Location set — distances are shown now",
@@ -898,7 +898,7 @@ function loadOffers(){
 }
 function activeOffers(list,code){
  var today=new Date().toISOString().slice(0,10);
- return (list||[]).filter(function(o){var oc=String(o.country||"").toLowerCase();return o.active!==false&&(oc===String(code||"").toLowerCase()||oc==="global")&&(!o.starts||o.starts<=today)&&(!o.ends||o.ends>=today);});
+ return (list||[]).filter(function(o){var oc=String(o.country||"").toLowerCase();return o.active!==false&&oc===String(code||"").toLowerCase()&&(!o.starts||o.starts<=today)&&(!o.ends||o.ends>=today);});
 }
 function offersHTML(list,code){
  var offers=activeOffers(list,code);
@@ -913,7 +913,7 @@ function offersHTML(list,code){
 /* العروض نافذة مخفية لا تظهر إلا بضغط زر العروض أو من القائمة */
 function openOffers(){
  var wrap=$("#offersWrap"), body=$("#offersBody");
- $("#offersTitle").textContent="🎁 "+t("offers");
+ var meta=countryMeta(state.country); $("#offersTitle").textContent="🎁 "+t("offers")+(meta?" · "+nameOf(meta):"");
  body.innerHTML='<p class="muted">'+esc(t("loading"))+'</p>';
  wrap.hidden=false;
  loadOffers().then(function(all){
@@ -950,7 +950,7 @@ function liveAds(list,code,slot){
  var today=new Date().toISOString().slice(0,10);
  return (list||[]).filter(function(a){
   if(a.status!=="approved"||a.payStatus!=="paid")return false;
-  if(a.country&&a.country!==code)return false;
+  if(!a.country||String(a.country).toLowerCase()!==String(code||"").toLowerCase())return false;
   if(slot&&a.slot!==slot)return false;
   if(a.starts&&a.starts>today)return false;
   if(a.ends&&a.ends<today)return false;
@@ -1055,7 +1055,7 @@ function renderHome(app) {
       "</span></div>" +
       '<div class="current-country-actions">' +
       '<button class="action-btn" data-view-country>' + t("viewCountry") + "</button>" +
-      '<button class="action-btn offers-open-btn" data-open-offers aria-haspopup="dialog">🎁 ' + t("offersBtn") + "</button>" +
+      '<button class="action-btn offers-open-btn" data-open-offers aria-haspopup="dialog">🎁 ' + t("offersBtn") + ' <span class="offers-count" id="offersCount"></span></button>' +
       changeCountryBtnHTML() + "</div></section>" +
       '<section class="tools"><div class="tabs" role="tablist">' +
       '<button data-tab="landmarks" class="' + (state.tab === "landmarks" ? "selected" : "") + '">' + t("landmarks") + "</button>" +
@@ -1089,6 +1089,7 @@ function renderHome(app) {
     });
     wireChangeCountry(app);
     var ob=$("[data-open-offers]", app); if(ob) ob.addEventListener("click", openOffers);
+    loadOffers().then(function(all){var n=activeOffers(all,state.country).length;var el=$("#offersCount",app);if(el)el.textContent=n?("("+n+")"):"";});
     $("[data-view-country]", app).addEventListener("click", function () { nav({ view: "country", code: state.country }); });
     app.querySelectorAll("[data-tab]").forEach(function (b) {
       b.addEventListener("click", function () { state.tab = b.dataset.tab; state.category = ""; render(); });
@@ -1886,6 +1887,34 @@ function dayDistanceKm(items, byKey) {
   });
   return total;
 }
+
+function smartDayPlan(){
+ var code=state.country; if(!code)return;
+ loadPack(code).then(function(pack){
+  var origin=(state.pos&&(!state.geoCountry||state.geoCountry===code))?state.pos:null;
+  function near(list,n){return (list||[]).filter(function(p){return p.lat!=null&&p.lng!=null;})
+   .map(function(p){return {p:p,km:origin?haversine(origin.lat,origin.lng,+p.lat,+p.lng):0};})
+   .sort(function(a,b){return a.km-b.km;}).slice(0,n);}
+  var lm=near(pack.landmarks,3), rs=near(pack.restaurants,1), ht=near(pack.hotels,1);
+  var seq=[]; if(lm[0])seq.push(lm[0]); if(lm[1])seq.push(lm[1]);
+  if(rs[0])seq.push(rs[0]); if(lm[2])seq.push(lm[2]); if(ht[0])seq.push(ht[0]);
+  if(!seq.length){toast(t("noResults"));return;}
+  var times=["09:00","11:00","13:00","15:30","18:00"];
+  var meta=countryMeta(code);
+  var plan={name:t("smartDay")+" · "+(meta?nameOf(meta):code),days:1,assign:{},times:{},
+    items:seq.map(function(x){return keyOf(code,x.p.id);})};
+  seq.forEach(function(x,i){plan.times[keyOf(code,x.p.id)]=times[i]||"";});
+  var all=store.get("plans",[]); all.unshift(plan); store.set("plans",all);
+  toast(t("addedPlan")); render();
+ });
+}
+function sharePlanText(pl,byKey){
+ var lines=[pl.name];
+ (pl.items||[]).forEach(function(k){var it=byKey[k];if(!it)return;
+  lines.push(((pl.times&&pl.times[k])?pl.times[k]+" · ":"")+nameOf(it.p)+(it.p.city?" · "+it.p.city:""));});
+ lines.push(t("app")+" · "+location.origin+location.pathname);
+ return lines.join("\n");
+}
 function renderPlans(app) {
   var plans = store.get("plans", []);
   var keys = [];
@@ -1896,6 +1925,8 @@ function renderPlans(app) {
     function savePlans(all) { store.set("plans", all); render(); }
     app.innerHTML = '<div class="page-head"><h1>' + t("myPlans") + "</h1></div>" +
       '<p class="muted small">' + t("plannerNote") + "</p>" +
+      '<p style="margin-top:12px"><button class="btn" id="smartDayBtn">' + t("smartDay") + "</button>" +
+      '<span class="muted small"> ' + t("smartDayNote") + "</span></p>" +
       (store.get("favorites", []).length ?
         '<p style="margin-top:12px"><button class="btn secondary" id="planFromFav">' + ICON.bookmark + t("fromFavorites") + "</button></p>" : "") +
       (plans.length ? '<div class="list-rows">' + plans.map(function (pl, i) {
@@ -1917,7 +1948,7 @@ function renderPlans(app) {
                   leg = ' <span class="muted small">(' + (km < 10 ? km.toFixed(1) : Math.round(km)) + " " + t("km") + ")</span>";
                 }
               }
-              return "<li>" + (it ? '<button data-place="' + esc(it.p.id) + '" data-code="' + esc(it.code) + '" class="plan-place">' + esc(nameOf(it.p)) + "</button>" : esc(k)) + leg +
+              return "<li>" + ((pl.times&&pl.times[k])?'<b class="plan-time">'+esc(pl.times[k])+'</b> ':"") + (it ? '<button data-place="' + esc(it.p.id) + '" data-code="' + esc(it.code) + '" class="plan-place">' + esc(nameOf(it.p)) + "</button>" : esc(k)) + leg +
                 ' <span class="plan-ops">' +
                 (j > 0 ? '<button class="mini-btn" data-move="' + i + ":" + d + ":" + j + ':-1" aria-label="' + esc(t("moveUp")) + '">↑</button>' : "") +
                 (j < dayItems.length - 1 ? '<button class="mini-btn" data-move="' + i + ":" + d + ":" + j + ':1" aria-label="' + esc(t("moveDown")) + '">↓</button>' : "") +
@@ -1926,7 +1957,8 @@ function renderPlans(app) {
             }).join("") + "</ol>" : '<p class="muted small">—</p>') + "</div>";
         }
         return '<div class="plan-card"><div class="plan-head"><b>' + esc(pl.name) + "</b>" +
-          '<button class="mini-btn" data-del-plan="' + i + '">' + t("remove") + "</button></div>" +
+          '<span><button class="mini-btn" data-share-plan="' + i + '">' + t("sharePlan") + "</button>" +
+          '<button class="mini-btn" data-del-plan="' + i + '">' + t("remove") + "</button></span></div>" +
           ((pl.items || []).length ? "" : '<p class="muted small">' + t("planEmptyItems") + "</p>") +
           '<div class="plan-tools"><label>' + t("daysCount") +
           ' <input type="number" min="1" max="14" value="' + days + '" data-plan-days="' + i + '"></label>' +
@@ -1936,6 +1968,12 @@ function renderPlans(app) {
       '<form id="planForm" class="comment-form" style="margin-top:16px"><input name="name" placeholder="' + esc(t("planName")) + '" maxlength="60" required>' +
       '<button class="btn" type="submit">' + t("newPlan") + "</button></form>";
     wireCards(app);
+    var sd=$("#smartDayBtn"); if(sd)sd.addEventListener("click",smartDayPlan);
+    app.querySelectorAll("[data-share-plan]").forEach(function(b){b.addEventListener("click",function(){
+      var txt=sharePlanText(plans[+b.dataset.sharePlan],byKey);
+      if(navigator.share)navigator.share({title:plans[+b.dataset.sharePlan].name,text:txt}).catch(function(){});
+      else if(navigator.clipboard)navigator.clipboard.writeText(txt).then(function(){toast(t("copied"));});
+    });});
     var fromFav = $("#planFromFav");
     if (fromFav) fromFav.addEventListener("click", function () {
       var all = store.get("plans", []);

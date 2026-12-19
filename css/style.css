@@ -445,3 +445,5 @@ html[dir="rtl"] .gal-btn,html[dir="rtl"] .lb-btn.lb-prev,html[dir="rtl"] .lb-btn
 .sig-bar .sig-name{font-size:11.5px;letter-spacing:.12em;color:#8a6d1f;font-weight:800}
 .sig-bar a{color:var(--teal);text-decoration:none;font-weight:800}
 .app{padding-bottom:64px}
+
+.offers-count{font-weight:700}.plan-time{color:#0e7490;font-variant-numeric:tabular-nums}
