@@ -656,8 +656,64 @@ function openInvoice(i){
  a.href=URL.createObjectURL(blob); a.target="_blank"; a.rel="noopener"; document.body.appendChild(a); a.click();
  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);
 }
+
+function adsAll(){return store.get("admin:ads",[]);}
+function adStats(id){return store.get("adStats:"+id,{imp:0,click:0});}
+function renderAds(){
+ var form=$("#adForm"); if(!form)return; var ads=adsAll();
+ $("#badgeAds").textContent=fmt(ads.length);
+ function sel(name,label,opts){return '<label>'+label+'<select name="'+name+'">'+opts.map(function(o){return '<option value="'+o[0]+'">'+o[1]+'</option>';}).join("")+'</select></label>';}
+ form.innerHTML=step(1,"الشركة والمسؤول",
+  field("company","اسم الشركة *","","text",false,"required")+field("manager","اسم المسؤول")+
+  field("whatsapp","جوال واتساب","","tel")+field("email","البريد","","email")+
+  field("iban","الحساب البنكي/الآيبان — محلي فقط","","text",true,'dir="ltr" autocomplete="off"'))+
+  step(2,"الاستهداف والموضع",
+  field("country","رمز الدولة المستهدفة",code)+field("city","المدينة")+field("category","التصنيف")+
+  sel("slot","الموضع",[["home-banner","بانر رئيسي"],["sponsored-card","بطاقة مموّلة"],["country","صفحة دولة/منطقة"],["offers","قسم العروض"]])+
+  field("starts","البداية","","date")+field("ends","النهاية","","date"))+
+  step(3,"محتوى الإعلان",
+  field("title","عنوان الإعلان *","","text",true,"required")+area("text","نص الإعلان","",2)+
+  field("image","صورة/شعار (رابط)","","url",true)+field("cta","نص الزر","اعرف أكثر")+field("url","رابط الإعلان","","url",true))+
+  step(4,"الباقة والدفع والاعتماد",
+  sel("package","الباقة (أسعار تجريبية)",[["starter","الأساسية — 299 ر.س/30 يوم"],["featured","المميزة — 699 ر.س/30 يوم"],["annual","السنوية — 4999 ر.س/365 يوم"]])+
+  field("price","السعر","","number",false,'min="0" step="any"')+field("currency","العملة","SAR")+
+  sel("payStatus","حالة الدفع",[["pending","بانتظار الدفع"],["paid","مدفوع — مؤكد"]])+
+  sel("status","الاعتماد",[["pending","بانتظار اعتماد اسامه"],["approved","معتمد"],["stopped","موقوف"]])+
+  field("priority","الأولوية (الأعلى أولاً)","1","number")+field("freqCap","حد التكرار لكل زائر يومياً","3","number"))+
+  '<div class="row-btns"><button class="btn" type="submit">حفظ الإعلان محلياً</button></div>';
+ form.onsubmit=function(e){e.preventDefault();var fd=new FormData(form);var g=function(k){return String(fd.get(k)||"").trim();};
+  var ad={id:"ad-"+Date.now(),company:g("company"),manager:g("manager"),whatsapp:g("whatsapp"),email:g("email"),iban:g("iban").replace(/\s+/g,""),
+   country:g("country").toLowerCase(),city:g("city"),category:g("category"),slot:g("slot"),starts:g("starts"),ends:g("ends"),
+   title:g("title"),text:g("text"),image:g("image"),cta:g("cta"),url:g("url"),package:g("package"),price:num(fd.get("price")),
+   currency:g("currency")||"SAR",payStatus:g("payStatus"),status:g("status"),priority:num(fd.get("priority"))||1,freqCap:num(fd.get("freqCap"))||3};
+  ads.unshift(ad);store.set("admin:ads",ads);
+  if(ad.price)upsertInvoice("ad",{id:ad.id,name:ad.company+" — إعلان",branchUrl:ad.url,placement:"normal"},
+   {ownerName:ad.manager,ownerPhone:ad.whatsapp,ownerEmail:ad.email,iban:ad.iban,annualAmount:ad.price,currency:ad.currency,payStatus:ad.payStatus,subStart:ad.starts,subEnd:ad.ends});
+  renderAds();renderCommerce();toast("حُفظ الإعلان محلياً — لا يظهر إلا معتمداً ومدفوعاً وبعد تصدير ads.json ونشره.");};
+ $("#adList").innerHTML=ads.map(function(ad,i){var st=adStats(ad.id);var ctr=st.imp?Math.round(st.click/st.imp*1000)/10:0;
+  var live=ad.status==="approved"&&ad.payStatus==="paid";
+  return '<div class="list-row invoice-row"><span class="who"><b>'+esc(ad.company)+' · '+esc(ad.title)+'</b><small>'+
+  esc(ad.country+" · "+ad.slot+" · "+ad.status+" · "+ad.payStatus+" · ظهور "+st.imp+" · نقرات "+st.click+" · CTR "+ctr+"٪")+'</small></span>'+
+  '<span class="ops"><button class="mini-btn" type="button" data-ad-approve="'+i+'">اعتماد</button>'+
+  '<button class="mini-btn" type="button" data-ad-pay="'+i+'">تأكيد الدفع</button>'+
+  '<button class="mini-btn del" type="button" data-ad-stop="'+i+'">إيقاف</button>'+
+  '<button class="mini-btn" type="button" data-ad-report="'+i+'">تقرير الشركة</button></span></div>';}).join("")||'<p class="muted small">لا إعلانات بعد.</p>';
+ function upd(attr,fn){document.querySelectorAll("["+attr+"]").forEach(function(b){b.onclick=function(){fn(ads[+b.getAttribute(attr)]);store.set("admin:ads",ads);renderAds();};});}
+ upd("data-ad-approve",function(ad){ad.status="approved";toast("اعتُمد الإعلان — يظهر بعد تأكيد الدفع والنشر.");});
+ upd("data-ad-pay",function(ad){ad.payStatus="paid";toast("أُكد الدفع — صدّر ads.json وانشره ليظهر.");});
+ upd("data-ad-stop",function(ad){ad.status="stopped";toast("أُوقف الإعلان.");});
+ document.querySelectorAll("[data-ad-report]").forEach(function(b){b.onclick=function(){var ad=ads[+b.dataset.adReport];var st=adStats(ad.id);
+  var html='<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>تقرير إعلان '+esc(ad.company)+'</title><style>body{font-family:system-ui;background:#eef7f6;color:#07333c;padding:24px}.card{max-width:680px;margin:auto;background:#fff;border-radius:24px;padding:28px;box-shadow:0 18px 50px #0a5a6822}.n{font-size:42px;font-weight:900;color:#0a7c86}</style><div class="card"><small>رحّال العالم</small><h1>تقرير حملة '+esc(ad.company)+'</h1><p>'+esc(ad.title)+'</p><p>الظهور<br><span class="n">'+st.imp+'</span></p><p>النقرات<br><span class="n">'+st.click+'</span></p><p>نسبة النقر CTR: <b>'+(st.imp?Math.round(st.click/st.imp*1000)/10:0)+'٪</b></p><p>الموضع: '+esc(ad.slot)+' · الدولة: '+esc(ad.country)+'</p></div><script>setTimeout(function(){window.print()},350)<\/script>';
+  var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([html],{type:"text/html"}));a.target="_blank";document.body.appendChild(a);a.click();};});
+ var ex=$("#exportAdsBtn");if(ex)ex.onclick=function(){
+  var pub=ads.filter(function(ad){return ad.status==="approved"&&ad.payStatus==="paid";}).map(function(ad){
+   var c=Object.assign({},ad);delete c.iban;delete c.manager;delete c.whatsapp;delete c.email;delete c.payStatus;return c;});
+  download("ads.json",{version:1,updatedAt:new Date().toISOString().slice(0,10),
+   packages:[{id:"starter",name:"الأساسية",price:299,currency:"SAR",days:30,note:"سعر تجريبي قابل للتعديل"},{id:"featured",name:"المميزة",price:699,currency:"SAR",days:30,note:"سعر تجريبي قابل للتعديل"},{id:"annual",name:"السنوية",price:4999,currency:"SAR",days:365,note:"سعر تجريبي قابل للتعديل"}],ads:pub});
+  toast("صُدّرت الإعلانات المعتمدة المدفوعة فقط، بلا بيانات بنكية — ارفعها إلى data/ads.json.");};
+}
 function renderCommerce(){
- var of=$("#offerForm"); if(!of)return;
+ renderAds(); var of=$("#offerForm"); if(!of)return;
  var offers=offersAll(), invs=invoicesAll();
  $("#badgeOffers").textContent=fmt(offers.length); $("#badgeInvoices").textContent=fmt(invs.length);
  of.innerHTML=step(1,"عرض جديد داخل الدولة الحالية",

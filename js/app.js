@@ -19,7 +19,7 @@ var store = {
 var T = {
   ar: {
     app: "رحّال العالم", loading: "جارٍ التحميل…", countries: "اختر دولتك", comingSoon: "قادمة قريباً",
-    landmarks: "المعالم", hotels: "الفنادق", restaurants: "المطاعم", offers: "العروض والخصومات", featuredBadge: "مميز", noRestaurants: "لا مطاعم مضافة في هذه الدولة بعد.", noOffers: "لا عروض فعالة في هذه الدولة حالياً.", offerUntil: "حتى", branchLink: "رابط الفرع", offersSub: "عروض وفعاليات داخل دولتك، بتذكير غير مزعج", regions: "المناطق", photos: "صورة",
+    landmarks: "المعالم", hotels: "الفنادق", restaurants: "المطاعم", offers: "العروض والخصومات", featuredBadge: "مميز", noRestaurants: "لا مطاعم مضافة في هذه الدولة بعد.", noOffers: "لا عروض فعالة في هذه الدولة حالياً.", offerUntil: "حتى", branchLink: "رابط الفرع", offersSub: "عروض وفعاليات داخل دولتك، بتذكير غير مزعج", advertise: "أعلن معنا", adLabel: "إعلان · مموّل", regions: "المناطق", photos: "صورة",
     search: "ابحث عن معلم…", allRegions: "كل المناطق", allCats: "كل التصنيفات",
     sortFeatured: "الأبرز", sortNearest: "الأقرب إليّ", sortName: "الاسم",
     locate: "حدد موقعي", located: "تم تحديد موقعك — تُعرض المسافات الآن",
@@ -65,7 +65,7 @@ var T = {
   },
   en: {
     app: "Rahhal World", loading: "Loading…", countries: "Choose your country", comingSoon: "Coming soon",
-    landmarks: "Landmarks", hotels: "Hotels", restaurants: "Restaurants", offers: "Offers & discounts", featuredBadge: "Featured", noRestaurants: "No restaurants added in this country yet.", noOffers: "No active offers in this country right now.", offerUntil: "until", branchLink: "Branch link", offersSub: "Offers and events in your country, with gentle reminders", regions: "Regions", photos: "photos",
+    landmarks: "Landmarks", hotels: "Hotels", restaurants: "Restaurants", offers: "Offers & discounts", featuredBadge: "Featured", noRestaurants: "No restaurants added in this country yet.", noOffers: "No active offers in this country right now.", offerUntil: "until", branchLink: "Branch link", offersSub: "Offers and events in your country, with gentle reminders", advertise: "Advertise with us", adLabel: "Ad · Sponsored", regions: "Regions", photos: "photos",
     search: "Search a place or city…", allRegions: "All regions", allCats: "All categories",
     sortFeatured: "Featured", sortNearest: "Nearest", sortName: "Name",
     locate: "My location", located: "Location set — distances are shown now",
@@ -523,6 +523,7 @@ function renderDrawer() {
     drawerItem(ICON.lang, t("language"), langMeta().label, "language") +
     drawerItem(ICON.sun, t("appearance"), state.theme === "dark" ? t("dark") : t("light"), "theme") +
     drawerItem(ICON.gear, t("settings"), "", "settings") +
+    drawerItem(ICON.bell, t("advertise"), "", "advertise") +
     drawerItem(ICON.help, t("support"), "", "support");
   $("#drawer").querySelectorAll("[data-action]").forEach(function (b) {
     b.addEventListener("click", function () { drawerAction(b.dataset.action); });
@@ -917,6 +918,66 @@ function maybeOfferReminder(list,code){
    try{new Notification(t("offers"),{body:fresh[0].title,icon:"icons/icon-192.png"});}catch(e){}
  }
 }
+
+var adsCache=null;
+function loadAds(){
+ if(adsCache)return Promise.resolve(adsCache);
+ var local=store.get("admin:ads",[]);
+ return fetchJSON("data/ads.json").then(function(d){
+  var pub=(d&&d.ads)||[];var ids={};pub.forEach(function(a){ids[a.id]=1;});
+  adsCache={packages:(d&&d.packages)||[],ads:pub.concat(local.filter(function(a){return !ids[a.id];}))};return adsCache;
+ }).catch(function(){adsCache={packages:[],ads:local};return adsCache;});
+}
+function liveAds(list,code,slot){
+ var today=new Date().toISOString().slice(0,10);
+ return (list||[]).filter(function(a){
+  if(a.status!=="approved"||a.payStatus!=="paid")return false;
+  if(a.country&&a.country!==code)return false;
+  if(slot&&a.slot!==slot)return false;
+  if(a.starts&&a.starts>today)return false;
+  if(a.ends&&a.ends<today)return false;
+  var key="adFreq:"+a.id+":"+today; if(store.get(key,0)>=(a.freqCap||3))return false;
+  return true;
+ }).sort(function(a,b){return (b.priority||1)-(a.priority||1);});
+}
+function adHTML(ad){
+ return '<article class="ad-card" data-ad="'+esc(ad.id)+'"><span class="ad-label">'+esc(t("adLabel"))+'</span>'+
+ (ad.image?'<img src="'+esc(ad.image)+'" alt="" loading="lazy" onerror="this.remove()">':"")+
+ '<b>'+esc(ad.title)+'</b>'+(ad.text?'<p>'+esc(ad.text)+'</p>':"")+
+ (ad.url?'<a class="action-btn" data-ad-click="'+esc(ad.id)+'" target="_blank" rel="noopener sponsored" href="'+esc(ad.url)+'">'+esc(ad.cta||t("branchLink"))+'</a>':"")+'</article>';
+}
+function wireAds(root,ads){
+ root.querySelectorAll("[data-ad]").forEach(function(el){
+  var id=el.dataset.ad; var key="adFreq:"+id+":"+new Date().toISOString().slice(0,10);
+  store.set(key,store.get(key,0)+1);
+  var st=store.get("adStats:"+id,{imp:0,click:0});st.imp++;store.set("adStats:"+id,st);
+  if(window.RahhalAuth&&RahhalAuth.recordVisit)RahhalAuth.recordVisit("__ad_imp__:"+id).catch(function(){});
+ });
+ root.querySelectorAll("[data-ad-click]").forEach(function(a){a.addEventListener("click",function(){
+  var id=a.dataset.adClick;var st=store.get("adStats:"+id,{imp:0,click:0});st.click++;store.set("adStats:"+id,st);
+  if(window.RahhalAuth&&RahhalAuth.recordVisit)RahhalAuth.recordVisit("__ad_click__:"+id).catch(function(){});
+ });});
+}
+function renderAdvertise(app){
+ app.innerHTML='<div class="page-head"><h1>'+t("advertise")+'</h1></div><section class="panel" id="advPanel"><p class="muted">جارٍ تحميل الباقات…</p></section>';
+ loadAds().then(function(data){
+  var packs=data.packages.length?data.packages:[{name:"الأساسية",price:299,currency:"SAR",days:30,note:"سعر تجريبي قابل للتعديل"}];
+  $("#advPanel").innerHTML='<p>إعلانات مباشرة داخل دولة ومدينة وتصنيف جمهورك، بوسم «إعلان · مموّل» واضح. لا يظهر إعلانك إلا بعد اعتماد الإدارة وتأكيد الدفع. الدفع تحويل يدوي أولاً؛ بوابة دفع لاحقاً بموافقة الإدارة.</p>'+
+  '<div class="offers-row">'+packs.map(function(pk){return '<article class="offer-card"><b>'+esc(pk.name)+'</b><span class="offer-disc">'+esc(pk.price)+' '+esc(pk.currency)+' / '+esc(pk.days)+' يوم</span><small>'+esc(pk.note||"سعر تجريبي قابل للتعديل")+'</small></article>';}).join("")+'</div>'+
+  '<form id="adRequestForm" class="comment-form">'+
+  '<input name="company" placeholder="اسم الشركة *" required><input name="manager" placeholder="اسم المسؤول">'+
+  '<input name="whatsapp" placeholder="جوال واتساب" type="tel"><input name="email" placeholder="البريد" type="email">'+
+  '<input name="country" placeholder="الدولة" value="'+esc(state.country||"")+'"><input name="city" placeholder="المدينة"><input name="category" placeholder="التصنيف">'+
+  '<input name="image" placeholder="رابط صورة/شعار" type="url"><input name="title" placeholder="عنوان الإعلان *" required>'+
+  '<textarea name="text" placeholder="نص الإعلان" rows="3"></textarea><input name="cta" placeholder="نص الزر"><input name="url" placeholder="رابط الإعلان" type="url">'+
+  '<select name="slot"><option value="home-banner">بانر رئيسي</option><option value="sponsored-card">بطاقة مموّلة</option><option value="country">صفحة دولة/منطقة</option><option value="offers">قسم العروض</option></select>'+
+  '<label>المدة بالأيام<input name="days" type="number" value="30" min="1"></label>'+
+  '<button class="btn" type="submit">إرسال طلب الإعلان</button><p class="notice">يُحفظ الطلب على هذا الجهاز للمراجعة؛ تراجع الإدارة الطلب وتتواصل للدفع اليدوي قبل أي ظهور.</p></form>';
+  $("#adRequestForm").addEventListener("submit",function(e){e.preventDefault();var fd=new FormData(e.target);var req={};
+   fd.forEach(function(v,k){req[k]=String(v);});req.id="ad-req-"+Date.now();req.status="pending";req.payStatus="pending";req.date=new Date().toISOString();
+   var all=store.get("admin:ads",[]);all.unshift(req);store.set("admin:ads",all);toast("وصل طلب إعلانك للمراجعة — لا يظهر إلا بعد الاعتماد والدفع.");});
+ });
+}
 function renderHome(app) {
   var countries = (state.index && state.index.countries) || [];
   if (!state.country || !countryMeta(state.country)) {
@@ -941,7 +1002,7 @@ function renderHome(app) {
         '<section class="hero"><div class="hero-media">' +
         slides.map(function (s, i) { return '<img src="' + esc(s.url) + '" alt="" class="' + (i ? "" : "show") + '" onerror="this.remove()">'; }).join("") +
         '<div class="hero-caption">' + esc(slides[0].title) + (slides[0].sub ? "<small>" + esc(slides[0].sub) + "</small>" : "") + "</div></div></section>" : "") +
-      locBannerHTML() + '<div id="offersSlot"></div>' + nearSectionHTML(pack) +
+      locBannerHTML() + '<div id="offersSlot"></div><div id="adSlot"></div>' + nearSectionHTML(pack) +
       /* داخل الدولة: علم/اسم الدولة الحالية فقط، بلا بطاقات دول أخرى؛
          قائمة الدول لا تظهر إلا بضغط «تغيير الدولة» */
       '<section class="current-country" aria-label="' + esc(t("currentCountry") + ": " + nameOf(meta)) + '">' +
@@ -985,6 +1046,11 @@ function renderHome(app) {
       var slot = $("#offersSlot", app);
       if (slot) slot.innerHTML = state.tab === "offers" ? (offersHTML(all, pack.code) || '<div class="empty">' + t("noOffers") + "</div>") : offersHTML(all, pack.code);
       maybeOfferReminder(all, pack.code);
+    });
+    loadAds().then(function (data) {
+      var slot = $("#adSlot", app);
+      var ads = liveAds(data.ads, pack.code, state.tab === "offers" ? "offers" : "home-banner").slice(0, 1);
+      if (slot && ads.length) { slot.innerHTML = '<section class="section">' + ads.map(adHTML).join("") + "</section>"; wireAds(slot, ads); }
     });
     wireChangeCountry(app);
     $("[data-view-country]", app).addEventListener("click", function () { nav({ view: "country", code: state.country }); });
@@ -2072,6 +2138,7 @@ function render() { stopAudio();
   else if (r.view === "plans") renderPlans(app);
   else if (r.view === "login") renderLogin(app);
   else if (r.view === "settings") renderSettings(app);
+  else if (r.view === "advertise") renderAdvertise(app);
   else if (r.view === "support") renderSupport(app);
   else renderHome(app);
 }

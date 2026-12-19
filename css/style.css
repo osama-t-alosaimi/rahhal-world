@@ -412,3 +412,6 @@ html[dir="rtl"] .gal-btn,html[dir="rtl"] .lb-btn.lb-prev,html[dir="rtl"] .lb-btn
 .offer-card{flex:0 0 min(280px,82vw);scroll-snap-align:start;display:flex;flex-direction:column;gap:6px;padding:18px;border-radius:20px;color:#07333c;background:linear-gradient(145deg,#fff8e6,#e0f8f5);border:1px solid #c99a2e66;box-shadow:0 12px 30px rgba(10,90,104,.14)}
 .offer-disc{align-self:flex-start;padding:5px 12px;border-radius:99px;background:linear-gradient(135deg,#0a7c86,#12b5a5);color:#fff;font-weight:900}
 .offer-card .action-btn{margin-top:auto;text-align:center}
+.ad-card{position:relative;display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:22px;background:linear-gradient(145deg,#fff,#fff8e6);border:2px solid #c99a2e88;box-shadow:0 14px 34px rgba(10,90,104,.15)}
+.ad-card img{width:100%;max-height:220px;object-fit:cover;border-radius:16px}
+.ad-label{align-self:flex-start;padding:4px 12px;border-radius:99px;background:#07333c;color:#f2d492;font-size:12px;font-weight:900}

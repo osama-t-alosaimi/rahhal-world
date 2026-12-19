@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-19",
+  "packages": [
+    {"id":"starter","name":"الأساسية","price":299,"currency":"SAR","days":30,"note":"سعر تجريبي قابل للتعديل"},
+    {"id":"featured","name":"المميزة","price":699,"currency":"SAR","days":30,"note":"سعر تجريبي قابل للتعديل"},
+    {"id":"annual","name":"السنوية","price":4999,"currency":"SAR","days":365,"note":"سعر تجريبي قابل للتعديل"}
+  ],
+  "ads": []
+}
