@@ -447,3 +447,12 @@ html[dir="rtl"] .gal-btn,html[dir="rtl"] .lb-btn.lb-prev,html[dir="rtl"] .lb-btn
 .app{padding-bottom:64px}
 
 .offers-count{font-weight:700}.plan-time{color:#0e7490;font-variant-numeric:tabular-nums}
+.sec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.sec-card{display:flex;flex-direction:column;align-items:center;gap:4px;padding:16px 6px;background:var(--surface);border:1px solid var(--border);border-radius:16px;cursor:pointer;font:inherit;color:inherit;transition:transform .15s,box-shadow .15s}
+.sec-card:active{transform:scale(.96)}
+.sec-ico{font-size:26px;line-height:1}
+.sec-card b{font-size:.92rem}
+.sec-card small{color:var(--muted)}
+.section-head{display:flex;align-items:center;gap:10px;margin:10px 0}
+.section-head h2{margin:0;font-size:1.15rem}
+@media(max-width:380px){.sec-grid{grid-template-columns:repeat(2,1fr)}}
