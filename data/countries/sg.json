@@ -168,6 +168,19 @@
      "title": "مراكز الهوكر",
      "text": "أرز دجاج ولاكسا وساتاي في أكشاك هوكر قرب الخليج والأحياء القديمة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sg/region-marina-bay-and-central.opus",
+     "webFile": true,
+     "duration": 10.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 32.9,
+      "spriteEndSec": 43.7,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -218,6 +231,19 @@
     "food": {
      "title": "مطابخ الأحياء",
      "text": "ديم سم صيني وكاري هندي على ورق الموز وناسي ليماك ملايوي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sg/region-heritage-quarters.opus",
+     "webFile": true,
+     "duration": 12.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 43.7,
+      "spriteEndSec": 56.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -270,6 +296,19 @@
      "title": "مطاعم الشاطئ",
      "text": "مأكولات بحرية ومقاهٍ على رمال سيلوسو وبالاوان."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sg/region-sentosa.opus",
+     "webFile": true,
+     "duration": 10.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 56.2,
+      "spriteEndSec": 66.7,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -320,6 +359,19 @@
     "food": {
      "title": "لاكسا كاتونغ",
      "text": "لاكسا كاتونغ الحارة بالحليب جوز الهند، وكعك البراناكان الملون."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sg/region-east.opus",
+     "webFile": true,
+     "duration": 9.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 66.7,
+      "spriteEndSec": 76.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -372,6 +424,19 @@
      "title": "مقاهي الحدائق",
      "text": "وجبات خفيفة وقهوة في مقاهي الحدائق النباتية والمحميات."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sg/region-north-and-nature.opus",
+     "webFile": true,
+     "duration": 10.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 76.6,
+      "spriteEndSec": 87.0,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -422,6 +487,19 @@
     "food": {
      "title": "هوكر جورونغ",
      "text": "أطباق هوكر متنوعة في مراكز طعام جورونغ الشعبية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sg/region-west.opus",
+     "webFile": true,
+     "duration": 9.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 87.0,
+      "spriteEndSec": 96.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -478,7 +556,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-marina-bay-sands.opus",
+     "webFile": true,
+     "duration": 17.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 96.1,
+      "spriteEndSec": 113.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-gardens-by-bay",
@@ -531,7 +622,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-gardens-by-bay.opus",
+     "webFile": true,
+     "duration": 17.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 113.2,
+      "spriteEndSec": 130.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-merlion",
@@ -584,7 +688,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-merlion.opus",
+     "webFile": true,
+     "duration": 14.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 130.6,
+      "spriteEndSec": 145.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-singapore-flyer",
@@ -637,7 +754,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-singapore-flyer.opus",
+     "webFile": true,
+     "duration": 17.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 145.2,
+      "spriteEndSec": 162.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-national-gallery",
@@ -690,7 +820,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-national-gallery.opus",
+     "webFile": true,
+     "duration": 18.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 162.4,
+      "spriteEndSec": 181.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-buddha-tooth",
@@ -743,7 +886,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-buddha-tooth.opus",
+     "webFile": true,
+     "duration": 16.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 16.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-sri-veeramakaliamman",
@@ -796,7 +952,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-sri-veeramakaliamman.opus",
+     "webFile": true,
+     "duration": 15.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 16.0,
+      "spriteEndSec": 31.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-sultan-mosque",
@@ -849,7 +1018,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-sultan-mosque.opus",
+     "webFile": true,
+     "duration": 16.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 31.2,
+      "spriteEndSec": 47.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-siloso-beach",
@@ -902,7 +1084,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-siloso-beach.opus",
+     "webFile": true,
+     "duration": 15.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 47.4,
+      "spriteEndSec": 63.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-universal-studios",
@@ -955,7 +1150,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-universal-studios.opus",
+     "webFile": true,
+     "duration": 15.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 63.3,
+      "spriteEndSec": 79.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-jewel-changi",
@@ -1008,7 +1216,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-jewel-changi.opus",
+     "webFile": true,
+     "duration": 16.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 79.1,
+      "spriteEndSec": 95.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-east-coast-park",
@@ -1061,7 +1282,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-east-coast-park.opus",
+     "webFile": true,
+     "duration": 17.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 95.9,
+      "spriteEndSec": 113.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-botanic-gardens",
@@ -1114,7 +1348,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-botanic-gardens.opus",
+     "webFile": true,
+     "duration": 18.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 113.6,
+      "spriteEndSec": 132.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-zoo",
@@ -1167,7 +1414,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-zoo.opus",
+     "webFile": true,
+     "duration": 16.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 132.2,
+      "spriteEndSec": 148.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-pulau-ubin",
@@ -1220,7 +1480,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-pulau-ubin.opus",
+     "webFile": true,
+     "duration": 17.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 148.4,
+      "spriteEndSec": 166.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-haw-par-villa",
@@ -1273,7 +1546,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-haw-par-villa.opus",
+     "webFile": true,
+     "duration": 14.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 166.0,
+      "spriteEndSec": 180.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1322,7 +1608,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-hotel-raffles.opus",
+     "webFile": true,
+     "duration": 26.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 180.6,
+      "spriteEndSec": 207.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-hotel-marina-bay-sands",
@@ -1369,7 +1668,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-hotel-marina-bay-sands.opus",
+     "webFile": true,
+     "duration": 26.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 26.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-hotel-fullerton",
@@ -1416,7 +1728,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-hotel-fullerton.opus",
+     "webFile": true,
+     "duration": 25.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 26.8,
+      "spriteEndSec": 52.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-hotel-capella",
@@ -1463,7 +1788,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-hotel-capella.opus",
+     "webFile": true,
+     "duration": 28.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 52.7,
+      "spriteEndSec": 80.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-hotel-shangri-la",
@@ -1510,7 +1848,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-hotel-shangri-la.opus",
+     "webFile": true,
+     "duration": 26.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 80.7,
+      "spriteEndSec": 106.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-hotel-ritz-millenia",
@@ -1557,7 +1908,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-hotel-ritz-millenia.opus",
+     "webFile": true,
+     "duration": 27.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 106.7,
+      "spriteEndSec": 134.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-hotel-pan-pacific",
@@ -1604,7 +1968,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-hotel-pan-pacific.opus",
+     "webFile": true,
+     "duration": 28.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 134.3,
+      "spriteEndSec": 162.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1632,7 +2009,14 @@
     "المطبخ: مطبخ فرنسي حديث",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.royist.com/wp-content/uploads/2019/08/odette_restaurant_2.jpg",
+     "author": "www.royist.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.royist.com/archive/odette-a-fine-dining-experience-for-art-lovers-in-singapore/"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide – Singapore",
@@ -1650,7 +2034,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-odette.opus",
+     "webFile": true,
+     "duration": 34.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 162.3,
+      "spriteEndSec": 196.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-les-amis",
@@ -1676,7 +2073,14 @@
     "المطبخ: مطبخ فرنسي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://exquisite-taste-magazine.com/wp-content/uploads/2026/01/les-amis-singapore_imgupscaler.ai_General_4K.jpg",
+     "author": "exquisite-taste-magazine.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://exquisite-taste-magazine.com/winner-exquisite-awards-2025-best-french-fine-dining-restaurant-les-amis/"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide – Singapore",
@@ -1694,7 +2098,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-les-amis.opus",
+     "webFile": true,
+     "duration": 32.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 196.4,
+      "spriteEndSec": 228.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sg-zen",
@@ -1720,7 +2137,14 @@
     "المطبخ: مطبخ نوردي حديث",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.luxurylifestylemag.co.uk/wp-content/uploads/2026/01/Restaurant-Zen-Main-Dining-Room.jpg",
+     "author": "www.luxurylifestylemag.co.uk",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.luxurylifestylemag.co.uk/food-and-drink/meet-the-chef-martin-ofner-executive-chef-at-zen-restaurant-in-singapore/"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide – Singapore",
@@ -1738,7 +2162,33 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/sg/sg-zen.opus",
+     "webFile": true,
+     "duration": 33.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 228.8,
+      "spriteEndSec": 262.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/sg/country.opus",
+   "webFile": true,
+   "duration": 32.9,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 32.9,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

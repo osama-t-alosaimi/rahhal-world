@@ -172,6 +172,19 @@
      "title": "بريس وسمك ليدو",
      "text": "أرز البريس المتبل وسمك شاطئ ليدو المشوي."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/so/region-banaadir.opus",
+     "webFile": true,
+     "duration": 10.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 40.0,
+      "spriteEndSec": 50.4,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -222,6 +235,19 @@
     "food": {
      "title": "لحم وحليب إبل",
      "text": "لحم مشوي وحليب إبل في أسواق هرجيسا."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/so/region-somaliland.opus",
+     "webFile": true,
+     "duration": 14.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 50.4,
+      "spriteEndSec": 65.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -274,6 +300,19 @@
      "title": "سمك خليج عدن",
      "text": "سمك وجمبري من ساحل بوساسو."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/so/region-puntland.opus",
+     "webFile": true,
+     "duration": 10.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 65.2,
+      "spriteEndSec": 76.0,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -324,6 +363,19 @@
     "food": {
      "title": "لحم وأرز",
      "text": "أرز متبل بلحم الضأن في مدن الوسط."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/so/region-galmudug.opus",
+     "webFile": true,
+     "duration": 8.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 76.0,
+      "spriteEndSec": 84.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -376,6 +428,19 @@
      "title": "موز وذرة",
      "text": "موز شبيلي المشهور وذرة وسمسم."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/so/region-hirshabelle.opus",
+     "webFile": true,
+     "duration": 10.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 84.1,
+      "spriteEndSec": 95.0,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -427,6 +492,19 @@
      "title": "ذرة وسمسم",
      "text": "عصيدة ذرة وزيت سمسم وسمك الساحل."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/so/region-south-west.opus",
+     "webFile": true,
+     "duration": 9.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 95.0,
+      "spriteEndSec": 104.4,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -477,6 +555,19 @@
     "food": {
      "title": "سمك جوبا",
      "text": "سمك نهري وبحري وأرز جوبا."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/so/region-jubaland.opus",
+     "webFile": true,
+     "duration": 9.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 104.4,
+      "spriteEndSec": 114.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -533,7 +624,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-lido-beach.opus",
+     "webFile": true,
+     "duration": 22.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 114.0,
+      "spriteEndSec": 136.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-mogadishu-cathedral",
@@ -586,7 +690,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-mogadishu-cathedral.opus",
+     "webFile": true,
+     "duration": 26.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 136.8,
+      "spriteEndSec": 163.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-laas-geel",
@@ -639,7 +756,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-laas-geel.opus",
+     "webFile": true,
+     "duration": 23.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 163.2,
+      "spriteEndSec": 186.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-zeila",
@@ -692,7 +822,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-zeila.opus",
+     "webFile": true,
+     "duration": 26.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 186.7,
+      "spriteEndSec": 213.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-berbera",
@@ -745,7 +888,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-berbera.opus",
+     "webFile": true,
+     "duration": 25.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 25.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-hargeisa-war-memorial",
@@ -798,7 +954,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-hargeisa-war-memorial.opus",
+     "webFile": true,
+     "duration": 25.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 25.3,
+      "spriteEndSec": 50.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-naasa-hablood",
@@ -851,7 +1020,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-naasa-hablood.opus",
+     "webFile": true,
+     "duration": 21.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 50.9,
+      "spriteEndSec": 72.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-taleh",
@@ -904,7 +1086,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-taleh.opus",
+     "webFile": true,
+     "duration": 25.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 72.6,
+      "spriteEndSec": 97.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-las-khorey",
@@ -957,7 +1152,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-las-khorey.opus",
+     "webFile": true,
+     "duration": 21.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 97.6,
+      "spriteEndSec": 118.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-bosaso",
@@ -1010,7 +1218,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-bosaso.opus",
+     "webFile": true,
+     "duration": 21.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 118.7,
+      "spriteEndSec": 140.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-eyl",
@@ -1063,7 +1284,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-eyl.opus",
+     "webFile": true,
+     "duration": 20.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 140.3,
+      "spriteEndSec": 160.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-merca",
@@ -1116,7 +1350,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-merca.opus",
+     "webFile": true,
+     "duration": 24.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 160.9,
+      "spriteEndSec": 185.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-barawa",
@@ -1169,7 +1416,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-barawa.opus",
+     "webFile": true,
+     "duration": 23.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 185.5,
+      "spriteEndSec": 209.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-kismayo",
@@ -1222,7 +1482,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-kismayo.opus",
+     "webFile": true,
+     "duration": 19.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 209.1,
+      "spriteEndSec": 228.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-sheikh-mountains",
@@ -1275,7 +1548,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-sheikh-mountains.opus",
+     "webFile": true,
+     "duration": 22.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 228.8,
+      "spriteEndSec": 250.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1317,7 +1603,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-hotel-decale.opus",
+     "webFile": true,
+     "duration": 27.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 250.8,
+      "spriteEndSec": 278.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-hotel-jazeera",
@@ -1357,7 +1656,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-hotel-jazeera.opus",
+     "webFile": true,
+     "duration": 27.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 27.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-hotel-elite",
@@ -1397,7 +1709,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-hotel-elite.opus",
+     "webFile": true,
+     "duration": 26.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 27.5,
+      "spriteEndSec": 53.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-hotel-syl",
@@ -1421,7 +1746,14 @@
     "ضمن منطقة بنادر",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://i0.wp.com/intelligencebriefs.com/wp-content/uploads/2019/12/S.I.-SITREP-2.jpg?fit=660%2C371&ssl=1",
+     "author": "intelligencebriefs.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://intelligencebriefs.com/security-forces-end-al-shabaab-siege-in-syl-hotel-neutralise-all-militants-and-rescue-dozens/"
+    }
+   ],
    "sources": [
     {
      "name": "Kashifly – Mogadishu Travel Guide: Where to Stay",
@@ -1437,7 +1769,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-hotel-syl.opus",
+     "webFile": true,
+     "duration": 26.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 53.7,
+      "spriteEndSec": 79.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-hotel-sahafi",
@@ -1477,7 +1822,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-hotel-sahafi.opus",
+     "webFile": true,
+     "duration": 29.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 79.7,
+      "spriteEndSec": 109.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-hotel-peace",
@@ -1501,7 +1859,14 @@
     "ضمن منطقة بنادر",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.peacehotelsom.com/assets/images/product/peace1_.jpg",
+     "author": "www.peacehotelsom.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.peacehotelsom.com/peace-hotel2"
+    }
+   ],
    "sources": [
     {
      "name": "Kashifly – Mogadishu Travel Guide: Where to Stay",
@@ -1517,7 +1882,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-hotel-peace.opus",
+     "webFile": true,
+     "duration": 26.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 109.1,
+      "spriteEndSec": 135.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-hotel-ambassador",
@@ -1564,7 +1942,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-hotel-ambassador.opus",
+     "webFile": true,
+     "duration": 28.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 135.4,
+      "spriteEndSec": 164.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1610,7 +2001,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-liido-seafood.opus",
+     "webFile": true,
+     "duration": 36.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 164.1,
+      "spriteEndSec": 200.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-istanbul-restaurant",
@@ -1654,7 +2058,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-istanbul-restaurant.opus",
+     "webFile": true,
+     "duration": 31.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 200.6,
+      "spriteEndSec": 231.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "so-nasa-hablod-restaurant",
@@ -1698,7 +2115,33 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/so/so-nasa-hablod-restaurant.opus",
+     "webFile": true,
+     "duration": 34.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 231.6,
+      "spriteEndSec": 265.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/so/country.opus",
+   "webFile": true,
+   "duration": 40.0,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 40.0,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

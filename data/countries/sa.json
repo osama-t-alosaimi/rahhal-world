@@ -108,6 +108,19 @@
      "Taif",
      "Jeddah Corniche"
     ]
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sa/region-makkah.opus",
+     "webFile": true,
+     "duration": 13.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 39.3,
+      "spriteEndSec": 53.1,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -180,6 +193,19 @@
      "Old AlUla",
      "Yanbu"
     ]
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sa/region-madinah.opus",
+     "webFile": true,
+     "duration": 15.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 53.1,
+      "spriteEndSec": 68.3,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -252,6 +278,19 @@
      "Edge of the World",
      "Al Masmak"
     ]
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sa/region-riyadh.opus",
+     "webFile": true,
+     "duration": 15.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 68.3,
+      "spriteEndSec": 83.7,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -324,6 +363,19 @@
      "Al-Shinanah Tower, Ar Rass",
      "Al-Mudhnab"
     ]
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sa/region-qassim.opus",
+     "webFile": true,
+     "duration": 13.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 83.7,
+      "spriteEndSec": 97.3,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -396,6 +448,19 @@
      "Al-Muftaha Village",
      "Habala"
     ]
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sa/region-asir.opus",
+     "webFile": true,
+     "duration": 12.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 97.3,
+      "spriteEndSec": 109.4,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -468,6 +533,19 @@
      "Haql",
      "Jabal Al-Lawz"
     ]
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sa/region-tabuk.opus",
+     "webFile": true,
+     "duration": 10.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 109.4,
+      "spriteEndSec": 120.3,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -540,6 +618,19 @@
      "Ithra",
      "Tarout Island"
     ]
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sa/region-eastern-province.opus",
+     "webFile": true,
+     "duration": 12.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 120.3,
+      "spriteEndSec": 133.0,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -612,6 +703,19 @@
      "Qishlah Palace",
      "Al-Maghwah Park"
     ]
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sa/region-hail.opus",
+     "webFile": true,
+     "duration": 13.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 133.0,
+      "spriteEndSec": 146.0,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -684,6 +788,19 @@
      "Al-Baha Aqaba",
      "Al-Makhwah"
     ]
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sa/region-al-baha.opus",
+     "webFile": true,
+     "duration": 11.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 146.0,
+      "spriteEndSec": 157.8,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -756,6 +873,19 @@
      "Wadi Lajab",
      "Al-Dawsariyah Castle"
     ]
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sa/region-jazan.opus",
+     "webFile": true,
+     "duration": 10.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 157.8,
+      "spriteEndSec": 168.5,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -828,6 +958,19 @@
      "Wadi Najran Dam",
      "Mud Houses"
     ]
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sa/region-najran.opus",
+     "webFile": true,
+     "duration": 11.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 168.5,
+      "spriteEndSec": 180.2,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -893,6 +1036,19 @@
      "Dumat Al-Jandal Lake",
      "Zaabal Castle"
     ]
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sa/region-al-jouf.opus",
+     "webFile": true,
+     "duration": 12.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 12.0,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -958,6 +1114,19 @@
      "Northern Reserve",
      "Darb Zubaydah"
     ]
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sa/region-northern-borders.opus",
+     "webFile": true,
+     "duration": 13.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 12.0,
+      "spriteEndSec": 25.1,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   }
  ],
@@ -4012,7 +4181,14 @@
     "من منازل درب زبيدة طريق الحج الكوفي",
     "تضم بركاً منها بركة مربعة بنحو 40×45 متراً وبئراً مربعة منحوتة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://saudipedia.com/var/site/storage/images/7/7/4/0/5080477-1-eng-GB/d6ee2e4112f6-100249.jpg",
+     "author": "saudipedia.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://saudipedia.com/en/zubala-archaeological-village"
+    }
+   ],
    "sources": [
     {
      "name": "هيئة تطوير محمية الإمام تركي بن عبدالله الملكية",
@@ -7704,7 +7880,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://digital.ihg.com/is/image/ihg/intercontinental-riyadh-8554692754-2x1",
+     "author": "www.ihg.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.ihg.com/intercontinental/hotels/us/en/riyadh/ruhha/hoteldetail"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي IHG",
@@ -7730,7 +7913,20 @@
    "summaryEn": "A hotel amid lush gardens on King Saud Road, near Kingdom Centre, Diriyah and the National Museum.",
    "cityEn": "Riyadh",
    "regionEn": "Riyadh",
-   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق"
+   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/intercontinental-riyadh.opus",
+     "webFile": true,
+     "duration": 18.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 25.1,
+      "spriteEndSec": 43.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ritz-carlton-riyadh",
@@ -7790,7 +7986,20 @@
    "summaryEn": "A five-star hotel amid wide gardens near the King Abdulaziz International Conference Center.",
    "cityEn": "Riyadh",
    "regionEn": "Riyadh",
-   "coordNote": "من إحداثيات تصنيف Wikimedia Commons للفندق"
+   "coordNote": "من إحداثيات تصنيف Wikimedia Commons للفندق",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/ritz-carlton-riyadh.opus",
+     "webFile": true,
+     "duration": 18.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 43.8,
+      "spriteEndSec": 61.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "hyatt-regency-riyadh-olaya",
@@ -7841,7 +8050,20 @@
    "summaryEn": "A five-star hotel on Olaya Street near Tahlia and King Abdullah Financial District.",
    "cityEn": "Riyadh",
    "regionEn": "Riyadh",
-   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق"
+   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/hyatt-regency-riyadh-olaya.opus",
+     "webFile": true,
+     "duration": 17.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 61.9,
+      "spriteEndSec": 79.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "four-seasons-riyadh-kingdom-centre",
@@ -7889,7 +8111,20 @@
    "summaryEn": "A luxury hotel inside Riyadh's famous Kingdom Centre, blending Saudi heritage with modern luxury.",
    "cityEn": "Riyadh",
    "regionEn": "Riyadh",
-   "coordNote": "تقريبية على مستوى المدينة"
+   "coordNote": "تقريبية على مستوى المدينة",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/four-seasons-riyadh-kingdom-centre.opus",
+     "webFile": true,
+     "duration": 21.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 79.0,
+      "spriteEndSec": 100.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "fairmont-riyadh",
@@ -7943,7 +8178,20 @@
    "summaryEn": "A five-star hotel in the Business Gate near King Khalid International Airport.",
    "cityEn": "Riyadh",
    "regionEn": "Riyadh",
-   "coordNote": "تقريبية على مستوى المدينة"
+   "coordNote": "تقريبية على مستوى المدينة",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/fairmont-riyadh.opus",
+     "webFile": true,
+     "duration": 13.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 100.3,
+      "spriteEndSec": 113.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "intercontinental-taif",
@@ -7960,7 +8208,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://digital.ihg.com/is/image/ihg/intercontinental-taif-10228927062-2x1",
+     "author": "www.ihg.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.ihg.com/intercontinental/hotels/us/en/taif/tifha/hoteldetail/gallery"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي IHG",
@@ -7986,7 +8241,20 @@
    "summaryEn": "A hotel on Airport Road in Taif, known for its mild climate and green nature.",
    "cityEn": "Taif",
    "regionEn": "Makkah",
-   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق"
+   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/intercontinental-taif.opus",
+     "webFile": true,
+     "duration": 24.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 113.5,
+      "spriteEndSec": 138.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "intercontinental-jeddah",
@@ -8030,7 +8298,20 @@
    "summaryEn": "A waterfront hotel with views of King Fahd's Fountain and the Red Sea.",
    "cityEn": "Jeddah",
    "regionEn": "Makkah",
-   "coordNote": "تقريبية على مستوى المدينة"
+   "coordNote": "تقريبية على مستوى المدينة",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/intercontinental-jeddah.opus",
+     "webFile": true,
+     "duration": 16.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 138.2,
+      "spriteEndSec": 155.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "intercontinental-dar-al-tawhid-makkah",
@@ -8084,7 +8365,20 @@
    "summaryEn": "A five-star hotel steps from the Kaaba and King Fahd Gate.",
    "cityEn": "Makkah",
    "regionEn": "Makkah",
-   "coordNote": "تقريبية على مستوى المدينة"
+   "coordNote": "تقريبية على مستوى المدينة",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/intercontinental-dar-al-tawhid-makkah.opus",
+     "webFile": true,
+     "duration": 16.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 155.0,
+      "spriteEndSec": 171.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "rosewood-jeddah",
@@ -8132,7 +8426,20 @@
    "summaryEn": "A hotel on Jeddah Corniche overlooking the Red Sea.",
    "cityEn": "Jeddah",
    "regionEn": "Makkah",
-   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق"
+   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/rosewood-jeddah.opus",
+     "webFile": true,
+     "duration": 12.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 171.6,
+      "spriteEndSec": 184.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "fairmont-makkah-clock-royal-tower",
@@ -8178,7 +8485,20 @@
    "summaryEn": "A five-star hotel in the Clock Towers, steps from Masjid al-Haram with Kaaba views.",
    "cityEn": "Makkah",
    "regionEn": "Makkah",
-   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق"
+   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/fairmont-makkah-clock-royal-tower.opus",
+     "webFile": true,
+     "duration": 18.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 184.1,
+      "spriteEndSec": 202.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "le-meridien-al-hada-taif",
@@ -8195,7 +8515,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://icuae.ma/wp-content/uploads/2023/08/AF1QipPBCjCygF1XkqDYLKp51C-CZ1C_UX8SPC-bpIuGw426-h240-k-no.jpeg",
+     "author": "icuae.ma",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://icuae.ma/annuaire/le-meridien-al-hada-taif-966-12-754-1400/"
+    }
+   ],
    "sources": [
     {
      "name": "مجلة سيدتي",
@@ -8220,7 +8547,20 @@
    "summaryEn": "A hotel atop the Al-Hada mountains in Taif with views over the city and countryside.",
    "cityEn": "Taif",
    "regionEn": "Makkah",
-   "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة البحث"
+   "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة البحث",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/le-meridien-al-hada-taif.opus",
+     "webFile": true,
+     "duration": 22.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 22.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "waldorf-astoria-jeddah-qasr-al-sharq",
@@ -8262,7 +8602,20 @@
    "summaryEn": "A grand hotel on the northern Jeddah Corniche overlooking the Red Sea.",
    "cityEn": "Jeddah",
    "regionEn": "Makkah",
-   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق"
+   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/waldorf-astoria-jeddah-qasr-al-sharq.opus",
+     "webFile": true,
+     "duration": 14.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 22.6,
+      "spriteEndSec": 36.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "anwar-al-madinah-movenpick",
@@ -8279,7 +8632,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://makkah-madinah.accor.com/wp-content/uploads/2024/05/madina_movenpick_gallery_02.jpg",
+     "author": "makkah-madinah.accor.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://makkah-madinah.accor.com/ar/hotels/anwar-al-madinah-movenpick-hotel/"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي موفنبيك",
@@ -8303,7 +8663,20 @@
    "summaryEn": "A five-star hotel in the central area near the Prophet's Mosque, connected to a shopping centre.",
    "cityEn": "Madinah",
    "regionEn": "Madinah",
-   "coordNote": "تقريبية على مستوى المدينة"
+   "coordNote": "تقريبية على مستوى المدينة",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/anwar-al-madinah-movenpick.opus",
+     "webFile": true,
+     "duration": 17.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 36.9,
+      "spriteEndSec": 54.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "intercontinental-dar-al-iman-madinah",
@@ -8320,7 +8693,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://digital.ihg.com/is/image/ihg/intercontinental-madinah-9043992705-2x1",
+     "author": "www.ihg.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.ihg.com/intercontinental/hotels/fr/fr/madinah/medha/hoteldetail"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي IHG",
@@ -8350,7 +8730,20 @@
    "summaryEn": "A five-star hotel on the Prophet's Mosque plaza in the central area.",
    "cityEn": "Madinah",
    "regionEn": "Madinah",
-   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق"
+   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/intercontinental-dar-al-iman-madinah.opus",
+     "webFile": true,
+     "duration": 17.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 54.1,
+      "spriteEndSec": 71.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "madinah-hilton",
@@ -8367,7 +8760,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://alsafar.com/wp-content/plugins/alsafar-pilgrimage/assets/hotels/madinah-hilton-1920.webp",
+     "author": "alsafar.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://alsafar.com/de/place/madinah-hilton/"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي هيلتون",
@@ -8397,7 +8797,20 @@
    "summaryEn": "A hotel facing the Prophet's Mosque on King Fahd Road, a short walk from Gate 25.",
    "cityEn": "Madinah",
    "regionEn": "Madinah",
-   "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة بحث هيلتون"
+   "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة بحث هيلتون",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/madinah-hilton.opus",
+     "webFile": true,
+     "duration": 25.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 71.9,
+      "spriteEndSec": 97.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "golden-tulip-al-waha-unaizah",
@@ -8414,7 +8827,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://imgcy.trivago.com/c_fill,d_dummy.jpeg,e_sharpen:60,f_auto,h_627,q_auto,w_1200/partner-images/54/b3/2321205b581268c76ad4b61594f92c76dc4e59d62d332f2fec0097eb5529.jpeg",
+     "author": "www.trivago.se",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.trivago.se/sv/oar/hotell-golden-tulip-al-waha-hotel-unayzah?search=100-24195592"
+    }
+   ],
    "sources": [
     {
      "name": "موضوع – دليل سفر",
@@ -8439,7 +8859,20 @@
    "summaryEn": "A hotel on King Abdulaziz Road in Al-Salihiyah, Unaizah, also known as Al-Waha Hotel.",
    "cityEn": "Unaizah",
    "regionEn": "Qassim",
-   "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة بحث العنوان"
+   "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة بحث العنوان",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/golden-tulip-al-waha-unaizah.opus",
+     "webFile": true,
+     "duration": 25.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 97.1,
+      "spriteEndSec": 122.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "radisson-blu-buraidah",
@@ -8456,7 +8889,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ik.imgkit.net/3vlqs5axxjf/external/ik-seo/https://media.iceportal.com/116477/photos/74525687_XL/Radisson-Blu-Hotel-Buraidah-Exterior.jpg?tr=w-656%2Ch-390%2Cfo-auto",
+     "author": "www.travelweekly-asia.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.travelweekly-asia.com/Hotels/Buraydah-Saudi-Arabia/Radisson-Blu-Hotel-Buraidah-p51653146"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي راديسون",
@@ -8486,7 +8926,20 @@
    "summaryEn": "A hotel in Al-Rayyan district, Buraydah, near the industrial area and Qassim Chamber.",
    "cityEn": "Buraydah",
    "regionEn": "Qassim",
-   "coordNote": "إحداثيات منصة وجهات القصيم الرسمية"
+   "coordNote": "إحداثيات منصة وجهات القصيم الرسمية",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/radisson-blu-buraidah.opus",
+     "webFile": true,
+     "duration": 22.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 122.6,
+      "spriteEndSec": 145.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "movenpick-qassim-buraidah",
@@ -8535,7 +8988,20 @@
    "summaryEn": "A five-star hotel on King Khalid Road in Buraydah near the commercial districts.",
    "cityEn": "Buraydah",
    "regionEn": "Qassim",
-   "coordNote": "تقريبية على مستوى المدينة"
+   "coordNote": "تقريبية على مستوى المدينة",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/movenpick-qassim-buraidah.opus",
+     "webFile": true,
+     "duration": 14.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 145.2,
+      "spriteEndSec": 159.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "intercontinental-al-ahsa",
@@ -8552,7 +9018,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.prod.website-files.com/5cf16f74881a650c03c2f354/66dd7d019c9f787a52afaba2_5fd7fb28297285208720f360_5eb91c5a03e190a2aa95ca33_InterContinental%252520Al%252520Ahsa%252520general.avif",
+     "author": "www.qxtravel.io",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.qxtravel.io/locations/al-hofuf"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي IHG",
@@ -8578,7 +9051,20 @@
    "summaryEn": "A five-star hotel in Hofuf's business and shopping district, near Ibrahim Palace, Qaisariyah Souq and Al-Qarah Mountain.",
    "cityEn": "Hofuf",
    "regionEn": "Eastern Province",
-   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق"
+   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/intercontinental-al-ahsa.opus",
+     "webFile": true,
+     "duration": 21.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 159.7,
+      "spriteEndSec": 181.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sheraton-dammam",
@@ -8595,7 +9081,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cache.marriott.com/content/dam/marriott-renditions/DMMSI/dmmsi-exterior-6859-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
+     "author": "www.marriott.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.marriott.com/he/hotels/hotel-photos/dmmsi-sheraton-dammam-hotel-and-convention-centre/"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي ماريوت",
@@ -8621,7 +9114,20 @@
    "summaryEn": "A five-star hotel in central Dammam with Gulf views and a large convention centre.",
    "cityEn": "Dammam",
    "regionEn": "Eastern Province",
-   "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة بحث ماريوت"
+   "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة بحث ماريوت",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/sheraton-dammam.opus",
+     "webFile": true,
+     "duration": 18.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 181.6,
+      "spriteEndSec": 199.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kempinski-al-othman-al-khobar",
@@ -8670,7 +9176,20 @@
    "summaryEn": "A five-star hotel on King Saud Road in the heart of Al Khobar's business and shopping district.",
    "cityEn": "Al Khobar",
    "regionEn": "Eastern Province",
-   "coordNote": "تقريبية على مستوى المدينة"
+   "coordNote": "تقريبية على مستوى المدينة",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/kempinski-al-othman-al-khobar.opus",
+     "webFile": true,
+     "duration": 18.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 199.6,
+      "spriteEndSec": 218.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "movenpick-al-khobar",
@@ -8687,7 +9206,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://meetingselectprod.blob.core.windows.net/venue/74009/401949237-638375309255084719.jpg",
+     "author": "www.meetingselect.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.meetingselect.com/en/locatie/movenpick-hotel-al-khobar-9965"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي موفنبيك",
@@ -8711,7 +9237,20 @@
    "summaryEn": "A five-star hotel on Al Khobar Corniche overlooking the Arabian Gulf.",
    "cityEn": "Al Khobar",
    "regionEn": "Eastern Province",
-   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق"
+   "coordNote": "إحداثيات من OpenStreetMap باسم الفندق",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/movenpick-al-khobar.opus",
+     "webFile": true,
+     "duration": 14.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 218.2,
+      "spriteEndSec": 232.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "intercontinental-abha-al-soudah",
@@ -8752,7 +9291,20 @@
    "summaryEn": "A hotel in the mountainous Al-Soudah area near Abha.",
    "cityEn": "Abha",
    "regionEn": "Asir",
-   "coordNote": "تقريبية على مستوى المدينة"
+   "coordNote": "تقريبية على مستوى المدينة",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/intercontinental-abha-al-soudah.opus",
+     "webFile": true,
+     "duration": 22.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 22.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "blue-inn-boutique-abha",
@@ -8769,7 +9321,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.intriqjourney.com/wp-content/uploads/2026/04/Blue-Inn-Boutique-Abha.png",
+     "author": "www.intriqjourney.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.intriqjourney.com/zh-hans/hotels/%e8%93%9d%e8%89%b2%e5%ae%a2%e6%a0%88%e7%b2%be%e5%93%81%e5%ba%97/"
+    }
+   ],
    "sources": [
     {
      "name": "تايم أوت الرياض",
@@ -8795,7 +9354,20 @@
    "summaryEn": "A boutique hotel with contemporary design on King Saud Street in Abha, near Al-Andalus Park.",
    "cityEn": "Abha",
    "regionEn": "Asir",
-   "coordNote": "تقريبية على مستوى المدينة"
+   "coordNote": "تقريبية على مستوى المدينة",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/blue-inn-boutique-abha.opus",
+     "webFile": true,
+     "duration": 23.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 22.6,
+      "spriteEndSec": 46.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "citadines-abha",
@@ -8812,7 +9384,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.discoverasr.com/assets/tal/media/images/properties/saudi-arabia/abha/citadines-abha/apartmenttypes/SR_Cit%20Abha_Saudi%20Arabia_%20Studio%20DLX_Bedroom_2_HR_750x600.jpg.transform/ascott-lowres/image.jpg",
+     "author": "www.discoverasr.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.discoverasr.com/ar/citadines/saudi-arabia/citadines-abha"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي أسكوت",
@@ -8837,7 +9416,20 @@
    "summaryEn": "Hotel apartments on King Fahd Road in Abha, near the airport and Asir mountains.",
    "cityEn": "Abha",
    "regionEn": "Asir",
-   "coordNote": "تقريبية على مستوى المدينة"
+   "coordNote": "تقريبية على مستوى المدينة",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/citadines-abha.opus",
+     "webFile": true,
+     "duration": 15.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 46.5,
+      "spriteEndSec": 61.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "banyan-tree-alula",
@@ -8897,7 +9489,20 @@
    "summaryEn": "A five-star villa resort in Ashar Valley, AlUla, near Hegra.",
    "cityEn": "AlUla",
    "regionEn": "Tabuk",
-   "coordNote": "إحداثيات GPS من صفحة أكور للفندق"
+   "coordNote": "إحداثيات GPS من صفحة أكور للفندق",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/banyan-tree-alula.opus",
+     "webFile": true,
+     "duration": 16.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 61.9,
+      "spriteEndSec": 78.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "habitas-alula",
@@ -8951,7 +9556,20 @@
    "summaryEn": "A sustainable five-star resort in Ashar Valley among palm groves and sandstone cliffs.",
    "cityEn": "AlUla",
    "regionEn": "Tabuk",
-   "coordNote": "تقريبية على مستوى المدينة"
+   "coordNote": "تقريبية على مستوى المدينة",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/habitas-alula.opus",
+     "webFile": true,
+     "duration": 18.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 78.6,
+      "spriteEndSec": 97.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "hilton-garden-inn-tabuk",
@@ -8968,7 +9586,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ik.imgkit.net/3vlqs5axxjf/external/ik-seo/https://media.iceportal.com/61704/photos/74072462_XL/Hilton-Garden-Inn-Tabuk-Exterior.jpg?tr=w-656%2Ch-390%2Cfo-auto",
+     "author": "www.travelweekly.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.travelweekly.com/Hotels/Tabuk-Saudi-Arabia/Hilton-Garden-Inn-Tabuk-p9534748"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي هيلتون",
@@ -8995,7 +9620,20 @@
    "summaryEn": "A hotel on Prince Sultan Road in Tabuk, near the airport and Tabuk Castle.",
    "cityEn": "Tabuk",
    "regionEn": "Tabuk",
-   "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة البحث"
+   "coordNote": "إحداثيات موقع الفندق كما ظهرت في نتيجة البحث",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/hilton-garden-inn-tabuk.opus",
+     "webFile": true,
+     "duration": 15.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 97.0,
+      "spriteEndSec": 112.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "millennium-hail",
@@ -9012,7 +9650,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ik.imgkit.net/3vlqs5axxjf/external/ik-seo/https://www.cfmedia.vfmleonardo.com/imageRepo/5/0/86/782/910/External_O/Millennium-Hail-Hotel-Exterior.jpg?tr=w-780%2Ch-437%2Cfo-auto",
+     "author": "www.travelagewest.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.travelagewest.com/Hotels/Hail-Saudi-Arabia/Millennium-Hail-Hotel-p50963446"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي ميلينيوم",
@@ -9039,7 +9684,20 @@
    "summaryEn": "A business hotel facing Hail Economic City.",
    "cityEn": "Hail",
    "regionEn": "Hail",
-   "coordNote": "تقريبية على مستوى المدينة"
+   "coordNote": "تقريبية على مستوى المدينة",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/millennium-hail.opus",
+     "webFile": true,
+     "duration": 21.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 112.4,
+      "spriteEndSec": 133.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "hala-inn-arar",
@@ -9081,7 +9739,20 @@
    "summaryEn": "A hotel near central Arar, shopping centres and government facilities.",
    "cityEn": "Arar",
    "regionEn": "Northern Borders",
-   "coordNote": "تقريبية على مستوى المدينة"
+   "coordNote": "تقريبية على مستوى المدينة",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/hala-inn-arar.opus",
+     "webFile": true,
+     "duration": 14.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 133.6,
+      "spriteEndSec": 148.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "grand-millennium-jazan",
@@ -9098,7 +9769,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ik.imgkit.net/3vlqs5axxjf/external/https://www.cfmedia.vfmleonardo.com/imageRepo/3/0/180/54/835/Exterior_2_O.jpg?tr=w-940%2Ch-529%2Cfo-auto%2Cdi-ami-fallback.png",
+     "author": "amimagazine.global",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://amimagazine.global/Meeting-Event-Venues/Jazan-Saudi-Arabia/Convention-Hotel/Grand-Millennium-Gizan-p58883033"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي ميلينيوم",
@@ -9125,7 +9803,20 @@
    "summaryEn": "A five-star hotel on the Jazan University campus near Jazan Airport.",
    "cityEn": "Jazan",
    "regionEn": "Jazan",
-   "coordNote": "تقريبية على مستوى المدينة"
+   "coordNote": "تقريبية على مستوى المدينة",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/grand-millennium-jazan.opus",
+     "webFile": true,
+     "duration": 14.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 148.5,
+      "spriteEndSec": 163.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "park-inn-najran",
@@ -9167,7 +9858,20 @@
    "summaryEn": "A hotel in central Najran near Turki Al-Madi Palace, Ra'um Castle and Wadi Najran Dam.",
    "cityEn": "Najran",
    "regionEn": "Najran",
-   "coordNote": "تقريبية على مستوى المدينة"
+   "coordNote": "تقريبية على مستوى المدينة",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/park-inn-najran.opus",
+     "webFile": true,
+     "duration": 18.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 163.1,
+      "spriteEndSec": 181.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "gallery": [
@@ -9265,7 +9969,14 @@
     "بدأ عام 2018 على طريق الأمير تركي بالرياض",
     "مشهور بالبرغر وقطع الستيك"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://marblecuisine.com/story/dining-room.jpg",
+     "author": "marblecuisine.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://marblecuisine.com/en/blog"
+    }
+   ],
    "sources": [
     {
      "name": "Middle East & North Africa's 50 Best Restaurants 2025",
@@ -9289,7 +10000,20 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/sa-marble.opus",
+     "webFile": true,
+     "duration": 20.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 181.2,
+      "spriteEndSec": 201.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sa-kuuru",
@@ -9313,7 +10037,14 @@
     "مطبخ نيكي ياباني-بيروفي",
     "في جدة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.the50.com/restaurants/best-in-middle-east-and-north-africa/filestore/jpg/MENA50BR26-KUURU-FB.jpg",
+     "author": "www.the50.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.the50.com/restaurants/best-in-middle-east-and-north-africa/the-list/Kuuru.html"
+    }
+   ],
    "sources": [
     {
      "name": "Middle East & North Africa's 50 Best Restaurants 2025",
@@ -9337,7 +10068,20 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/sa-kuuru.opus",
+     "webFile": true,
+     "duration": 19.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 201.9,
+      "spriteEndSec": 221.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sa-aseeb",
@@ -9361,7 +10105,14 @@
     "تجربة طعام سعودية تقليدية",
     "في الرياض"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://saudistreets.com/wp-content/uploads/2025/09/received-4580272812202392.jpeg",
+     "author": "saudistreets.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://saudistreets.com/2025/09/18/aseeb-in-riyadh-is-a-love-letter-to-najdi-cuisine/"
+    }
+   ],
    "sources": [
     {
      "name": "Middle East & North Africa's 50 Best Restaurants 2025",
@@ -9385,7 +10136,33 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/sa/sa-aseeb.opus",
+     "webFile": true,
+     "duration": 18.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-5.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 18.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/sa/country.opus",
+   "webFile": true,
+   "duration": 39.3,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 39.3,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

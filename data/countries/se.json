@@ -172,6 +172,19 @@
      "title": "كرات اللحم والسمورغاسبورد",
      "text": "كرات لحم سويدية مع بطاطس مهروسة ومربى التوت البري، وبوفيه سمورغاسبورد، وقهوة مع كعكة القرفة في استراحة الفيكا."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/se/region-stockholm.opus",
+     "webFile": true,
+     "duration": 14.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-1.opus.b64",
+      "spriteStartSec": 30.0,
+      "spriteEndSec": 44.8,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -222,6 +235,19 @@
     "food": {
      "title": "المأكولات البحرية",
      "text": "روبيان وسرطان ومحار من ساحل بوهوسلان، وسندويش الروبيان الشهير في غوتنبرغ."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/se/region-vastra-gotaland.opus",
+     "webFile": true,
+     "duration": 14.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-1.opus.b64",
+      "spriteStartSec": 44.8,
+      "spriteEndSec": 59.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -274,6 +300,19 @@
      "title": "أوز سكونه وحلوى البيض",
      "text": "وليمة الأوز التقليدية في سكونه، وكعكة البيض (سبيتاكا) الاحتفالية، وبطاطس وأسماك الرنجة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/se/region-skane.opus",
+     "webFile": true,
+     "duration": 14.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-1.opus.b64",
+      "spriteStartSec": 59.1,
+      "spriteEndSec": 73.9,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -324,6 +363,19 @@
     "food": {
      "title": "خبز مقرمش وتوت الغابات",
      "text": "خبز كناكه المقرمش، وفطر وتوت الغابات، وسمك البحيرات، وحلوى دالارنا التقليدية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/se/region-dalarna.opus",
+     "webFile": true,
+     "duration": 12.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-1.opus.b64",
+      "spriteStartSec": 73.9,
+      "spriteEndSec": 86.3,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -376,6 +428,19 @@
      "title": "فطيرة الزعفران ولحم الضأن",
      "text": "فطيرة زعفران غوتلاندية بالتوت، ولحم ضأن الجزيرة، وأسماك البلطيق."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/se/region-gotland.opus",
+     "webFile": true,
+     "duration": 13.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-1.opus.b64",
+      "spriteStartSec": 86.3,
+      "spriteEndSec": 99.7,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -426,6 +491,19 @@
     "food": {
      "title": "لحم الرنة والتوت السحابي",
      "text": "لحم رنة مدخن، وسمك السلمون، وتوت سحابي برتقالي، وخبز مسطح شمالي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/se/region-norrbotten.opus",
+     "webFile": true,
+     "duration": 13.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-1.opus.b64",
+      "spriteStartSec": 99.7,
+      "spriteEndSec": 113.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -478,6 +556,19 @@
      "title": "سمك السورسترومينغ",
      "text": "سمك رنجة مخمر (سورسترومينغ) من تقاليد الساحل، وأسماك خليج بوثنيا وبطاطس محلية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/se/region-vasternorrland.opus",
+     "webFile": true,
+     "duration": 13.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-1.opus.b64",
+      "spriteStartSec": 113.5,
+      "spriteEndSec": 126.6,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -528,6 +619,19 @@
     "food": {
      "title": "زلابية أولاند",
      "text": "زلابية بطاطس محشوة بلحم (كروبكاكور) من أولاند، وأسماك مدخنة من موانئ الجزيرة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/se/region-kalmar.opus",
+     "webFile": true,
+     "duration": 12.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-1.opus.b64",
+      "spriteStartSec": 126.6,
+      "spriteEndSec": 139.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -584,7 +688,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-gamla-stan.opus",
+     "webFile": true,
+     "duration": 25.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-1.opus.b64",
+      "spriteStartSec": 139.1,
+      "spriteEndSec": 164.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-vasa-museum",
@@ -637,7 +754,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-vasa-museum.opus",
+     "webFile": true,
+     "duration": 24.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-1.opus.b64",
+      "spriteStartSec": 164.8,
+      "spriteEndSec": 189.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-drottningholm-palace",
@@ -690,7 +820,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-drottningholm-palace.opus",
+     "webFile": true,
+     "duration": 22.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-1.opus.b64",
+      "spriteStartSec": 189.6,
+      "spriteEndSec": 212.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-stockholm-city-hall",
@@ -743,7 +886,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-stockholm-city-hall.opus",
+     "webFile": true,
+     "duration": 24.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 24.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-tanum-rock-carvings",
@@ -796,7 +952,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-tanum-rock-carvings.opus",
+     "webFile": true,
+     "duration": 23.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-2.opus.b64",
+      "spriteStartSec": 24.2,
+      "spriteEndSec": 48.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-liseberg",
@@ -849,7 +1018,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-liseberg.opus",
+     "webFile": true,
+     "duration": 19.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-2.opus.b64",
+      "spriteStartSec": 48.0,
+      "spriteEndSec": 67.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-lund-cathedral",
@@ -902,7 +1084,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-lund-cathedral.opus",
+     "webFile": true,
+     "duration": 24.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-2.opus.b64",
+      "spriteStartSec": 67.7,
+      "spriteEndSec": 92.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-turning-torso",
@@ -955,7 +1150,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-turning-torso.opus",
+     "webFile": true,
+     "duration": 22.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-2.opus.b64",
+      "spriteStartSec": 92.5,
+      "spriteEndSec": 114.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-falun-mine",
@@ -1008,7 +1216,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-falun-mine.opus",
+     "webFile": true,
+     "duration": 24.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-2.opus.b64",
+      "spriteStartSec": 114.9,
+      "spriteEndSec": 139.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-visby",
@@ -1061,7 +1282,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-visby.opus",
+     "webFile": true,
+     "duration": 23.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-2.opus.b64",
+      "spriteStartSec": 139.6,
+      "spriteEndSec": 163.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-gammelstad",
@@ -1114,7 +1348,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-gammelstad.opus",
+     "webFile": true,
+     "duration": 21.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-2.opus.b64",
+      "spriteStartSec": 163.5,
+      "spriteEndSec": 185.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-sarek-national-park",
@@ -1167,7 +1414,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-sarek-national-park.opus",
+     "webFile": true,
+     "duration": 22.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-2.opus.b64",
+      "spriteStartSec": 185.4,
+      "spriteEndSec": 207.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-abisko-national-park",
@@ -1220,7 +1480,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-abisko-national-park.opus",
+     "webFile": true,
+     "duration": 22.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-2.opus.b64",
+      "spriteStartSec": 207.8,
+      "spriteEndSec": 230.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-high-coast",
@@ -1273,7 +1546,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-high-coast.opus",
+     "webFile": true,
+     "duration": 26.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-2.opus.b64",
+      "spriteStartSec": 230.7,
+      "spriteEndSec": 257.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-borgholm-castle",
@@ -1326,7 +1612,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-borgholm-castle.opus",
+     "webFile": true,
+     "duration": 24.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-2.opus.b64",
+      "spriteStartSec": 257.1,
+      "spriteEndSec": 281.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1375,7 +1674,20 @@
    "officialUrl": "https://grandhotel.se/en",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-grand-hotel-stockholm.opus",
+     "webFile": true,
+     "duration": 26.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 26.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-hotel-diplomat-stockholm",
@@ -1422,7 +1734,20 @@
    "officialUrl": "https://www.diplomathotel.com/en/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-hotel-diplomat-stockholm.opus",
+     "webFile": true,
+     "duration": 29.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-3.opus.b64",
+      "spriteStartSec": 26.4,
+      "spriteEndSec": 55.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-hotel-rival-stockholm",
@@ -1469,7 +1794,20 @@
    "officialUrl": "https://en.wikipedia.org/wiki/Hotel_Rival",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-hotel-rival-stockholm.opus",
+     "webFile": true,
+     "duration": 26.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-3.opus.b64",
+      "spriteStartSec": 55.8,
+      "spriteEndSec": 81.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-gothia-towers",
@@ -1516,7 +1854,20 @@
    "officialUrl": "https://en.gothiatowers.com/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-gothia-towers.opus",
+     "webFile": true,
+     "duration": 26.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-3.opus.b64",
+      "spriteStartSec": 81.8,
+      "spriteEndSec": 108.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-clarion-hotel-malmo-live",
@@ -1563,7 +1914,20 @@
    "officialUrl": "https://www.strawberryhotels.com/hotels/sweden/malmo/clarion-hotel-malmo-live/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-clarion-hotel-malmo-live.opus",
+     "webFile": true,
+     "duration": 29.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-3.opus.b64",
+      "spriteStartSec": 108.3,
+      "spriteEndSec": 137.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-clarion-hotel-wisby",
@@ -1610,7 +1974,20 @@
    "officialUrl": "https://www.strawberryhotels.com/hotels/sweden/visby/clarion-hotel-wisby/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-clarion-hotel-wisby.opus",
+     "webFile": true,
+     "duration": 26.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-3.opus.b64",
+      "spriteStartSec": 137.4,
+      "spriteEndSec": 163.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-icehotel-jukkasjarvi",
@@ -1657,7 +2034,20 @@
    "officialUrl": "https://www.icehotel.com/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-icehotel-jukkasjarvi.opus",
+     "webFile": true,
+     "duration": 29.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-3.opus.b64",
+      "spriteStartSec": 163.6,
+      "spriteEndSec": 193.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1685,7 +2075,14 @@
     "المطبخ: مطبخ نوردي معاصر بتأثير ياباني",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Restaurant_Frantzen%2C_Stockholm_%2837548701784%29.jpg/1280px-Restaurant_Frantzen%2C_Stockholm_%2837548701784%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Per-Olof Forsberg",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Restaurant_Frantzen,_Stockholm_(37548701784).jpg"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Nordic Countries 2026 (Standard Abroad — Michelin Stockholm)",
@@ -1703,7 +2100,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-frantzen-stockholm.opus",
+     "webFile": true,
+     "duration": 42.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-3.opus.b64",
+      "spriteStartSec": 193.0,
+      "spriteEndSec": 235.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-aira-stockholm",
@@ -1754,7 +2164,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-aira-stockholm.opus",
+     "webFile": true,
+     "duration": 38.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-3.opus.b64",
+      "spriteStartSec": 235.2,
+      "spriteEndSec": 274.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "se-ekstedt-stockholm",
@@ -1780,7 +2203,14 @@
     "المطبخ: مطبخ نوردي على النار المكشوفة",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.wanderlustchloe.com/wp-content/uploads/2016/05/Ekstedt-Restaurant-Stockholm-33.jpg",
+     "author": "www.wanderlustchloe.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.wanderlustchloe.com/review-ekstedt-restaurant-stockholm-sweden/"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Nordic Countries 2026 (Standard Abroad — Michelin Stockholm)",
@@ -1798,7 +2228,33 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/se/se-ekstedt-stockholm.opus",
+     "webFile": true,
+     "duration": 42.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-3.opus.b64",
+      "spriteStartSec": 274.0,
+      "spriteEndSec": 316.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/se/country.opus",
+   "webFile": true,
+   "duration": 30.0,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/se-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 30.0,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

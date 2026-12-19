@@ -164,6 +164,19 @@
      "title": "المائدة الدمشقية",
      "text": "تشتهر دمشق بالفتة والكبة والمحاشي والحلويات كالبقلاوة والبوظة العربية، وتقدم أسواقها منتجات الشام الغذائية الشهيرة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sy/region-damascus.opus",
+     "webFile": true,
+     "duration": 16.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 43.1,
+      "spriteEndSec": 60.0,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -214,6 +227,19 @@
     "food": {
      "title": "مائدة الريف",
      "text": "يقدم ريف دمشق منتجات الغوطة من فواكه وخضار، وأطباقاً ريفية كالمناقيش واللبنة والمونة المنزلية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sy/region-rif-dimashq.opus",
+     "webFile": true,
+     "duration": 18.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 60.0,
+      "spriteEndSec": 78.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -266,6 +292,19 @@
      "title": "المائدة الحلبية",
      "text": "تشتهر حلب بالكبة بأنواعها والمحاشي والكباب بالكرز والحلويات كالمامونية، ومطبخها مرجع في المطبخ الشامي."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sy/region-aleppo.opus",
+     "webFile": true,
+     "duration": 18.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 78.2,
+      "spriteEndSec": 96.4,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -316,6 +355,19 @@
     "food": {
      "title": "مائدة حمص",
      "text": "تشتهر حمص بحلاوة الجبن الحمصية والكبة والمناقيش، وبمنتجات سهل العاصي الزراعية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sy/region-homs.opus",
+     "webFile": true,
+     "duration": 15.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 96.4,
+      "spriteEndSec": 112.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -368,6 +420,19 @@
      "title": "مائدة حماة",
      "text": "تقدم حماة حلاوة الجبن والكبة وأطباقاً من منتجات العاصي والغاب كالأجبان والخضار الموسمية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sy/region-hama.opus",
+     "webFile": true,
+     "duration": 16.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 112.1,
+      "spriteEndSec": 128.4,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -419,6 +484,19 @@
      "title": "مائدة اللاذقية",
      "text": "تشتهر اللاذقية بالمأكولات البحرية والسمك الطازج، وبزيت الزيتون والحمضيات من بساتين الساحل والجبال."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sy/region-latakia.opus",
+     "webFile": true,
+     "duration": 17.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 128.4,
+      "spriteEndSec": 145.4,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -469,6 +547,19 @@
     "food": {
      "title": "مائدة حوران",
      "text": "تشتهر درعا بالمليحي الحوراني والمنسف والكبة، وبمنتجات القمح والألبان من سهول حوران."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sy/region-daraa.opus",
+     "webFile": true,
+     "duration": 17.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 145.4,
+      "spriteEndSec": 162.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -531,7 +622,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-umayyad-mosque-damascus.opus",
+     "webFile": true,
+     "duration": 38.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 162.9,
+      "spriteEndSec": 201.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-azm-palace",
@@ -590,7 +694,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-azm-palace.opus",
+     "webFile": true,
+     "duration": 37.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 201.1,
+      "spriteEndSec": 238.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-damascus-citadel",
@@ -649,7 +766,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-damascus-citadel.opus",
+     "webFile": true,
+     "duration": 37.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 238.3,
+      "spriteEndSec": 275.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-maaloula",
@@ -708,7 +838,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-maaloula.opus",
+     "webFile": true,
+     "duration": 35.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 275.3,
+      "spriteEndSec": 310.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-saidnaya-convent",
@@ -767,7 +910,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-saidnaya-convent.opus",
+     "webFile": true,
+     "duration": 34.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 34.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-aleppo-citadel",
@@ -826,7 +982,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-aleppo-citadel.opus",
+     "webFile": true,
+     "duration": 32.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 34.8,
+      "spriteEndSec": 67.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-aleppo-great-mosque",
@@ -885,7 +1054,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-aleppo-great-mosque.opus",
+     "webFile": true,
+     "duration": 34.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 67.4,
+      "spriteEndSec": 102.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-saint-simeon",
@@ -944,7 +1126,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-saint-simeon.opus",
+     "webFile": true,
+     "duration": 36.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 102.0,
+      "spriteEndSec": 138.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-palmyra",
@@ -1003,7 +1198,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-palmyra.opus",
+     "webFile": true,
+     "duration": 39.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 138.1,
+      "spriteEndSec": 177.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-krak-des-chevaliers",
@@ -1062,7 +1270,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-krak-des-chevaliers.opus",
+     "webFile": true,
+     "duration": 35.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 177.3,
+      "spriteEndSec": 212.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-hama-norias",
@@ -1121,7 +1342,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-hama-norias.opus",
+     "webFile": true,
+     "duration": 31.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 212.5,
+      "spriteEndSec": 243.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-apamea",
@@ -1180,7 +1414,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-apamea.opus",
+     "webFile": true,
+     "duration": 34.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 243.7,
+      "spriteEndSec": 278.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-ugarit",
@@ -1233,7 +1480,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-ugarit.opus",
+     "webFile": true,
+     "duration": 38.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 278.5,
+      "spriteEndSec": 316.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-saladin-castle",
@@ -1292,7 +1552,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-saladin-castle.opus",
+     "webFile": true,
+     "duration": 35.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 316.8,
+      "spriteEndSec": 352.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-latakia-corniche",
@@ -1351,7 +1624,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-latakia-corniche.opus",
+     "webFile": true,
+     "duration": 33.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 352.0,
+      "spriteEndSec": 385.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-bosra",
@@ -1416,7 +1702,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-bosra.opus",
+     "webFile": true,
+     "duration": 35.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 385.2,
+      "spriteEndSec": 420.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1471,7 +1770,20 @@
    "officialUrl": "https://en.wikipedia.org/wiki/Four_Seasons_Hotel_Damascus",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-four-seasons-damascus.opus",
+     "webFile": true,
+     "duration": 26.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 26.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-sheraton-damascus",
@@ -1524,7 +1836,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-sheraton-damascus.opus",
+     "webFile": true,
+     "duration": 25.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 26.4,
+      "spriteEndSec": 51.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-cham-palace-damascus",
@@ -1577,7 +1902,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-cham-palace-damascus.opus",
+     "webFile": true,
+     "duration": 25.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 51.4,
+      "spriteEndSec": 76.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-baron-hotel-aleppo",
@@ -1630,7 +1968,20 @@
    "officialUrl": "https://en.wikipedia.org/wiki/Baron_Hotel",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-baron-hotel-aleppo.opus",
+     "webFile": true,
+     "duration": 24.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 76.7,
+      "spriteEndSec": 101.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-sheraton-aleppo",
@@ -1683,7 +2034,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-sheraton-aleppo.opus",
+     "webFile": true,
+     "duration": 23.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 101.6,
+      "spriteEndSec": 125.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-zenobia-cham-palace-palmyra",
@@ -1730,7 +2094,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-zenobia-cham-palace-palmyra.opus",
+     "webFile": true,
+     "duration": 25.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 125.4,
+      "spriteEndSec": 150.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1776,7 +2153,20 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-naranj.opus",
+     "webFile": true,
+     "duration": 18.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 150.4,
+      "spriteEndSec": 168.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-beit-jabri",
@@ -1800,7 +2190,14 @@
     "خلف قصر العظم",
     "افتتح في التسعينيات"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ajammc.com/wp-content/uploads/2017/03/beit_jabri_by_smaragd01.jpg",
+     "author": "ajammc.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://ajammc.com/2017/03/09/banned-literature-away-damascus/beit_jabri_by_smaragd01/"
+    }
+   ],
    "sources": [
     {
      "name": "The Irish Times — dining in Damascus",
@@ -1820,7 +2217,20 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-beit-jabri.opus",
+     "webFile": true,
+     "duration": 20.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 168.5,
+      "spriteEndSec": 189.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sy-al-khawali",
@@ -1864,7 +2274,33 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/sy/sy-al-khawali.opus",
+     "webFile": true,
+     "duration": 18.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 189.2,
+      "spriteEndSec": 207.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/sy/country.opus",
+   "webFile": true,
+   "duration": 43.1,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 43.1,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

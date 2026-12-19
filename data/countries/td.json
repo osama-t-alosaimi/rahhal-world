@@ -208,6 +208,19 @@
      "title": "السمك النهري والبولة",
      "text": "سمك الكابتن المشوي من نهر شاري، والبولة عصيدة الدخن أو الذرة مع صلصة الدارابا بالبامية، والكسرة رقائق الدخن."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/td/region-n-djamena.opus",
+     "webFile": true,
+     "duration": 16.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 39.6,
+      "spriteEndSec": 55.7,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -272,6 +285,19 @@
     "food": {
      "title": "سمك البحيرة المدخن",
      "text": "السمك الطازج والمدخن من البحيرة أساس الغذاء والتجارة، مع البولة والكسرة وحليب الإبل والماشية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/td/region-lake-chad-lac.opus",
+     "webFile": true,
+     "duration": 18.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 55.7,
+      "spriteEndSec": 74.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -338,6 +364,19 @@
      "title": "حليب الإبل والتمر",
      "text": "حليب الإبل والتمر والدخن زاد الرحّل وقوافل الملح، ويُشرب الشاي الأخضر في جلسات الصحراء."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/td/region-ennedi.opus",
+     "webFile": true,
+     "duration": 16.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 74.0,
+      "spriteEndSec": 90.8,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -402,6 +441,19 @@
     "food": {
      "title": "التمر وحليب الإبل",
      "text": "تمر الواحات وحليب الإبل ولحم الضأن، وأطعمة دخن بسيطة تناسب حياة الجبال والواحات النائية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/td/region-tibesti.opus",
+     "webFile": true,
+     "duration": 13.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 90.8,
+      "spriteEndSec": 103.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -468,6 +520,19 @@
      "title": "تمر فايا والملح الأحمر",
      "text": "تمر نخيل فايا وأونيانغا، وملح ونطرون البحيرات الذي حملته قوافل الجمال جنوباً مقابل الدخن والذرة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/td/region-borkou-and-ounianga.opus",
+     "webFile": true,
+     "duration": 15.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 103.9,
+      "spriteEndSec": 119.5,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -532,6 +597,19 @@
     "food": {
      "title": "البولة وصلصة البامية",
      "text": "بولة الدخن مع دارابا البامية واللحم، وشاي وحليب إبل يجلبه الرعاة إلى أسواق أبيشي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/td/region-ouadda-ab-ch.opus",
+     "webFile": true,
+     "duration": 13.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 119.5,
+      "spriteEndSec": 132.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -598,6 +676,19 @@
      "title": "سمك شاري والمانجو",
      "text": "سمك النهر والكسرة وبولة الذرة، وفواكه الجنوب كالمانجو في موسمها."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/td/region-moyen-chari-sarh.opus",
+     "webFile": true,
+     "duration": 12.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 132.6,
+      "spriteEndSec": 144.9,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -662,6 +753,19 @@
     "food": {
      "title": "الدخن والسمك الموسمي",
      "text": "بولة الدخن والذرة الرفيعة وصلصات الخضار، وسمك الأنهار الموسمية حول زاكوما."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/td/region-salamat-and-zakouma.opus",
+     "webFile": true,
+     "duration": 13.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 144.9,
+      "spriteEndSec": 158.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -728,6 +832,19 @@
      "title": "حليب الإبل والدخن",
      "text": "حليب الإبل الطازج في السوق، وبولة الدخن والشاي، زاد التجار والرعاة القادمين من البادية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/td/region-barh-el-gazel-moussoro.opus",
+     "webFile": true,
+     "duration": 15.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 158.5,
+      "spriteEndSec": 173.5,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   }
  ],
@@ -793,7 +910,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-lake-chad.opus",
+     "webFile": true,
+     "duration": 37.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 173.5,
+      "spriteEndSec": 210.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-ounianga-lakes",
@@ -852,7 +982,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-ounianga-lakes.opus",
+     "webFile": true,
+     "duration": 32.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 210.7,
+      "spriteEndSec": 243.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-ennedi-plateau",
@@ -911,7 +1054,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-ennedi-plateau.opus",
+     "webFile": true,
+     "duration": 32.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 32.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-guelta-archei",
@@ -970,7 +1126,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-guelta-archei.opus",
+     "webFile": true,
+     "duration": 29.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 32.5,
+      "spriteEndSec": 62.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-ennedi-rock-art",
@@ -1029,7 +1198,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-ennedi-rock-art.opus",
+     "webFile": true,
+     "duration": 29.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 62.1,
+      "spriteEndSec": 91.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-demi-salt-caravan",
@@ -1088,7 +1270,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-demi-salt-caravan.opus",
+     "webFile": true,
+     "duration": 34.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 91.9,
+      "spriteEndSec": 126.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-emi-koussi",
@@ -1147,7 +1342,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-emi-koussi.opus",
+     "webFile": true,
+     "duration": 32.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 126.1,
+      "spriteEndSec": 158.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-zakouma",
@@ -1206,7 +1414,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-zakouma.opus",
+     "webFile": true,
+     "duration": 30.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 158.2,
+      "spriteEndSec": 188.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-grand-marche",
@@ -1265,7 +1486,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-grand-marche.opus",
+     "webFile": true,
+     "duration": 28.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 188.6,
+      "spriteEndSec": 217.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-cathedral-ndjamena",
@@ -1324,7 +1558,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-cathedral-ndjamena.opus",
+     "webFile": true,
+     "duration": 29.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 217.4,
+      "spriteEndSec": 246.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-king-faisal-mosque",
@@ -1383,7 +1630,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-king-faisal-mosque.opus",
+     "webFile": true,
+     "duration": 37.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 246.4,
+      "spriteEndSec": 283.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-national-museum",
@@ -1442,7 +1702,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-national-museum.opus",
+     "webFile": true,
+     "duration": 30.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 283.6,
+      "spriteEndSec": 314.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-gaoui",
@@ -1501,7 +1774,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-gaoui.opus",
+     "webFile": true,
+     "duration": 31.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 314.4,
+      "spriteEndSec": 345.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-ouara-abeche",
@@ -1560,7 +1846,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-ouara-abeche.opus",
+     "webFile": true,
+     "duration": 32.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 345.7,
+      "spriteEndSec": 378.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-moussoro-camel-market",
@@ -1619,7 +1918,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-moussoro-camel-market.opus",
+     "webFile": true,
+     "duration": 31.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 31.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-sarh",
@@ -1678,7 +1990,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-sarh.opus",
+     "webFile": true,
+     "duration": 29.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 31.6,
+      "spriteEndSec": 60.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-chari-river",
@@ -1737,7 +2062,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-chari-river.opus",
+     "webFile": true,
+     "duration": 32.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 60.6,
+      "spriteEndSec": 93.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1779,7 +2117,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-radisson-blu-ndjamena.opus",
+     "webFile": true,
+     "duration": 25.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 93.0,
+      "spriteEndSec": 118.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-hilton-ndjamena",
@@ -1819,7 +2170,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-hilton-ndjamena.opus",
+     "webFile": true,
+     "duration": 19.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 118.0,
+      "spriteEndSec": 137.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-la-residence-ndjamena",
@@ -1859,7 +2223,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-la-residence-ndjamena.opus",
+     "webFile": true,
+     "duration": 21.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 137.8,
+      "spriteEndSec": 159.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-hotel-lamitie-ndjamena",
@@ -1899,7 +2276,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-hotel-lamitie-ndjamena.opus",
+     "webFile": true,
+     "duration": 29.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 159.7,
+      "spriteEndSec": 188.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-mercure-le-chari",
@@ -1946,7 +2336,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-mercure-le-chari.opus",
+     "webFile": true,
+     "duration": 20.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 188.9,
+      "spriteEndSec": 209.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-tinga-camp-zakouma",
@@ -2005,7 +2408,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-tinga-camp-zakouma.opus",
+     "webFile": true,
+     "duration": 25.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 209.5,
+      "spriteEndSec": 234.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-ouara-palace-abeche",
@@ -2045,7 +2461,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-ouara-palace-abeche.opus",
+     "webFile": true,
+     "duration": 26.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 234.5,
+      "spriteEndSec": 260.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "lettersImage": "icons/chad-letters.svg",
@@ -2092,7 +2521,20 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-le-carnivore.opus",
+     "webFile": true,
+     "duration": 21.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 260.7,
+      "spriteEndSec": 281.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-la-promenade",
@@ -2136,7 +2578,20 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-la-promenade.opus",
+     "webFile": true,
+     "duration": 22.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 281.7,
+      "spriteEndSec": 304.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "td-merkato",
@@ -2180,7 +2635,33 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/td/td-merkato.opus",
+     "webFile": true,
+     "duration": 18.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-4.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 18.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/td/country.opus",
+   "webFile": true,
+   "duration": 39.6,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 39.6,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

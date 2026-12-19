@@ -176,6 +176,19 @@
      "title": "الكسرة والملاح",
      "text": "الكسرة والقراصة مع ملاح التقلية أو الويكة، والفول والشاي بالهبهان."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sd/region-khartoum.opus",
+     "webFile": true,
+     "duration": 13.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 42.8,
+      "spriteEndSec": 56.3,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -226,6 +239,19 @@
     "food": {
      "title": "الكسرة والملاح",
      "text": "الكسرة والقراصة مع ملاح التقلية أو الويكة، والفول والشاي بالهبهان."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sd/region-river-nile.opus",
+     "webFile": true,
+     "duration": 12.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 56.3,
+      "spriteEndSec": 69.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -278,6 +304,19 @@
      "title": "التمر والقراصة",
      "text": "تمر الشمالية الشهير وقراصة القمح مع الملاح، والقهوة الجبنة بالزنجبيل."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sd/region-northern-state.opus",
+     "webFile": true,
+     "duration": 13.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 69.1,
+      "spriteEndSec": 82.1,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -329,6 +368,19 @@
      "title": "أسماك البحر الأحمر",
      "text": "السمك المشوي والمقلي من صيد بورتسودان وسواكن مع الأرز والسلطة الحارة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sd/region-red-sea-state.opus",
+     "webFile": true,
+     "duration": 13.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 82.1,
+      "spriteEndSec": 95.1,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -372,6 +424,19 @@
     "food": {
      "title": "الجبنة والفواكه",
      "text": "قهوة الجبنة بالزنجبيل طقس اجتماعي، وفواكه بساتين القاش كالمانجو والجوافة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sd/region-kassala.opus",
+     "webFile": true,
+     "duration": 11.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 95.1,
+      "spriteEndSec": 106.3,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -417,6 +482,19 @@
      "title": "محاصيل الجزيرة",
      "text": "القطن والقمح والفول السوداني والذرة، وأطباق الكسرة والعصيدة في البيوت الريفية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sd/region-gezira.opus",
+     "webFile": true,
+     "duration": 10.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 106.3,
+      "spriteEndSec": 117.1,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -460,6 +538,19 @@
     "food": {
      "title": "الدخن والسمسم",
      "text": "عصيدة الدخن والذرة مع الملاح، وسمسم وفول سوداني من الزراعة المطرية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/sd/region-south-kordofan.opus",
+     "webFile": true,
+     "duration": 11.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 117.1,
+      "spriteEndSec": 129.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -522,7 +613,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-nile-confluence.opus",
+     "webFile": true,
+     "duration": 23.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 129.0,
+      "spriteEndSec": 152.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-national-museum",
@@ -581,7 +685,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-national-museum.opus",
+     "webFile": true,
+     "duration": 31.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 152.7,
+      "spriteEndSec": 184.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-omdurman-souq",
@@ -640,7 +757,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-omdurman-souq.opus",
+     "webFile": true,
+     "duration": 18.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 184.1,
+      "spriteEndSec": 202.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-meroe-pyramids",
@@ -699,7 +829,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-meroe-pyramids.opus",
+     "webFile": true,
+     "duration": 21.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 202.3,
+      "spriteEndSec": 224.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-naqa",
@@ -758,7 +901,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-naqa.opus",
+     "webFile": true,
+     "duration": 21.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 21.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-musawwarat",
@@ -817,7 +973,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-musawwarat.opus",
+     "webFile": true,
+     "duration": 19.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 21.1,
+      "spriteEndSec": 40.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-jebel-barkal",
@@ -876,7 +1045,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-jebel-barkal.opus",
+     "webFile": true,
+     "duration": 20.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 40.9,
+      "spriteEndSec": 61.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-nuri-pyramids",
@@ -935,7 +1117,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-nuri-pyramids.opus",
+     "webFile": true,
+     "duration": 17.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 61.7,
+      "spriteEndSec": 78.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-kerma",
@@ -994,7 +1189,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-kerma.opus",
+     "webFile": true,
+     "duration": 21.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 78.9,
+      "spriteEndSec": 100.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-soleb",
@@ -1053,7 +1261,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-soleb.opus",
+     "webFile": true,
+     "duration": 15.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 100.4,
+      "spriteEndSec": 115.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-suakin",
@@ -1112,7 +1333,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-suakin.opus",
+     "webFile": true,
+     "duration": 18.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 115.9,
+      "spriteEndSec": 134.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-sanganeb",
@@ -1165,7 +1399,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-sanganeb.opus",
+     "webFile": true,
+     "duration": 21.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 134.2,
+      "spriteEndSec": 155.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-taka-kassala",
@@ -1224,7 +1471,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-taka-kassala.opus",
+     "webFile": true,
+     "duration": 20.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 155.5,
+      "spriteEndSec": 175.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-wad-madani",
@@ -1283,7 +1543,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-wad-madani.opus",
+     "webFile": true,
+     "duration": 17.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 175.8,
+      "spriteEndSec": 193.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-nuba-mountains",
@@ -1342,7 +1615,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-nuba-mountains.opus",
+     "webFile": true,
+     "duration": 17.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 193.4,
+      "spriteEndSec": 210.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1397,7 +1683,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-corinthia-khartoum.opus",
+     "webFile": true,
+     "duration": 31.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 210.7,
+      "spriteEndSec": 242.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-al-salam-rotana",
@@ -1437,7 +1736,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-al-salam-rotana.opus",
+     "webFile": true,
+     "duration": 34.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 34.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-grand-holiday-villa",
@@ -1477,7 +1789,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-grand-holiday-villa.opus",
+     "webFile": true,
+     "duration": 30.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 34.0,
+      "spriteEndSec": 64.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-kanon-hotel",
@@ -1501,7 +1826,14 @@
     "أُعلن تأهيله بعد النزاع",
     "يلزم التحقق من التشغيل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://thesudanist.com/wp-content/uploads/2026/01/kanon-hotel.jpg",
+     "author": "thesudanist.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://thesudanist.com/kanon-hotel-suites-reopens-in-khartoum/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Khartoum",
@@ -1517,7 +1849,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-kanon-hotel.opus",
+     "webFile": true,
+     "duration": 29.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 64.2,
+      "spriteEndSec": 94.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-coral-khartoum",
@@ -1557,7 +1902,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-coral-khartoum.opus",
+     "webFile": true,
+     "duration": 28.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 94.0,
+      "spriteEndSec": 122.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-coral-port-sudan",
@@ -1581,7 +1939,14 @@
     "هيلتون سابقاً",
     "يلزم التحقق من التوفر رسمياً"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ik.imgkit.net/3vlqs5axxjf/external/ik-seo/https://www.cfmedia.vfmleonardo.com/imageRepo/6/0/90/49/290/3.2_Lobby_View_at_Coral_Port_O/Coral-Port-Sudan-Hotel-Lobby.jpg?tr=w-780%2Ch-437%2Cfo-auto",
+     "author": "www.travelagewest.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.travelagewest.com/Hotels/Port-Sudan-Sudan/Coral-Port-Sudan-Hotel-p6302519"
+    }
+   ],
    "sources": [
     {
      "name": "Wikivoyage – Port Sudan",
@@ -1597,7 +1962,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-coral-port-sudan.opus",
+     "webFile": true,
+     "duration": 22.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 122.9,
+      "spriteEndSec": 145.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-baasher-palace",
@@ -1637,7 +2015,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-baasher-palace.opus",
+     "webFile": true,
+     "duration": 15.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 145.0,
+      "spriteEndSec": 160.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-sudan-red-sea-resort",
@@ -1677,7 +2068,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-sudan-red-sea-resort.opus",
+     "webFile": true,
+     "duration": 20.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 160.6,
+      "spriteEndSec": 180.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1723,7 +2127,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-assaha-khartoum.opus",
+     "webFile": true,
+     "duration": 29.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 180.7,
+      "spriteEndSec": 210.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-al-nuba-khartoum",
@@ -1749,7 +2166,14 @@
     "المطبخ: مطبخ عالمي وبوفيه",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://jetlygo.com/api/images/restaurants/22640/images/photo-3.jpg?w=480",
+     "author": "jetlygo.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://jetlygo.com/Sudan/Khartoum/things-to-do/restaurants/id/22640"
+    }
+   ],
    "sources": [
     {
      "name": "Tripadvisor — Al Nuba Restaurant",
@@ -1767,7 +2191,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-al-nuba-khartoum.opus",
+     "webFile": true,
+     "duration": 32.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 210.6,
+      "spriteEndSec": 243.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "sd-ozone-khartoum",
@@ -1793,7 +2230,14 @@
     "المطبخ: مقهى ومطبخ عالمي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://jetlygo.com/api/images/restaurants/22632/images/photo-5.jpg?w=480",
+     "author": "jetlygo.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://jetlygo.com/Sudan/Khartoum/things-to-do/restaurants/id/22632"
+    }
+   ],
    "sources": [
     {
      "name": "Ozone Khartoum (official page)",
@@ -1811,7 +2255,33 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/sd/sd-ozone-khartoum.opus",
+     "webFile": true,
+     "duration": 33.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 243.2,
+      "spriteEndSec": 276.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/sd/country.opus",
+   "webFile": true,
+   "duration": 42.8,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 42.8,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

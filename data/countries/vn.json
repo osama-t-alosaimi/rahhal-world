@@ -172,6 +172,19 @@
      "title": "فو هانوي",
      "text": "فو اللحم وبون تشا وقهوة البيض."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/vn/region-hanoi-and-red-river-delta.opus",
+     "webFile": true,
+     "duration": 11.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 37.2,
+      "spriteEndSec": 48.9,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -222,6 +235,19 @@
     "food": {
      "title": "أرز الجبال",
      "text": "أرز مدرجات ولحم مدخن جبلي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/vn/region-northwest-and-sa-pa.opus",
+     "webFile": true,
+     "duration": 9.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 48.9,
+      "spriteEndSec": 58.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -274,6 +300,19 @@
      "title": "مأكولات الخليج البحرية",
      "text": "محار وسمك خليج ها لونغ الطازج."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/vn/region-ha-long-bay-and-quang-ninh.opus",
+     "webFile": true,
+     "duration": 10.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 58.7,
+      "spriteEndSec": 68.7,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -324,6 +363,19 @@
     "food": {
      "title": "لحم ماعز نينه بينه",
      "text": "لحم ماعز جبلي وأرز محروق مقرمش."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/vn/region-ninh-binh.opus",
+     "webFile": true,
+     "duration": 8.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 68.7,
+      "spriteEndSec": 77.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -376,6 +428,19 @@
      "title": "مطبخ هوي الملكي",
      "text": "أطباق صغيرة أنيقة من مطبخ البلاط."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/vn/region-hue-and-north-central.opus",
+     "webFile": true,
+     "duration": 11.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 77.4,
+      "spriteEndSec": 88.5,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -426,6 +491,19 @@
     "food": {
      "title": "كاو لاو ومي كوانغ",
      "text": "نودلز كاو لاو ومي كوانغ الوسطى."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/vn/region-da-nang-and-hoi-an.opus",
+     "webFile": true,
+     "duration": 9.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 88.5,
+      "spriteEndSec": 97.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -478,6 +556,19 @@
      "title": "مأكولات بحرية جنوبية",
      "text": "كركند وسمك نها ترانغ المشوي."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/vn/region-south-central-coast.opus",
+     "webFile": true,
+     "duration": 9.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 97.7,
+      "spriteEndSec": 107.5,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -529,6 +620,19 @@
      "title": "قهوة المرتفعات",
      "text": "قهوة روبوستا وفاكهة مناخ بارد."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/vn/region-central-highlands-and-da-lat.opus",
+     "webFile": true,
+     "duration": 10.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 107.5,
+      "spriteEndSec": 118.2,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -579,6 +683,19 @@
     "food": {
      "title": "فو الجنوب وبان مي",
      "text": "فو حلو المذاق وبان مي سايغون."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/vn/region-ho-chi-minh-city-and-mekong-delta.opus",
+     "webFile": true,
+     "duration": 11.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 118.2,
+      "spriteEndSec": 130.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -635,7 +752,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-ha-long-bay.opus",
+     "webFile": true,
+     "duration": 23.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 130.0,
+      "spriteEndSec": 153.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-hoan-kiem",
@@ -688,7 +818,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-hoan-kiem.opus",
+     "webFile": true,
+     "duration": 23.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 153.4,
+      "spriteEndSec": 177.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-temple-of-literature",
@@ -741,7 +884,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-temple-of-literature.opus",
+     "webFile": true,
+     "duration": 24.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 24.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-sa-pa-terraces",
@@ -794,7 +950,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-sa-pa-terraces.opus",
+     "webFile": true,
+     "duration": 27.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 24.0,
+      "spriteEndSec": 51.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-trang-an",
@@ -847,7 +1016,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-trang-an.opus",
+     "webFile": true,
+     "duration": 22.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 51.4,
+      "spriteEndSec": 73.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-hue-imperial-city",
@@ -900,7 +1082,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-hue-imperial-city.opus",
+     "webFile": true,
+     "duration": 27.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 73.6,
+      "spriteEndSec": 101.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-thien-mu-pagoda",
@@ -953,7 +1148,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-thien-mu-pagoda.opus",
+     "webFile": true,
+     "duration": 22.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 101.0,
+      "spriteEndSec": 123.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-phong-nha",
@@ -1006,7 +1214,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-phong-nha.opus",
+     "webFile": true,
+     "duration": 23.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 123.4,
+      "spriteEndSec": 146.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-hoi-an",
@@ -1059,7 +1280,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-hoi-an.opus",
+     "webFile": true,
+     "duration": 27.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 146.6,
+      "spriteEndSec": 173.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-my-son",
@@ -1112,7 +1346,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-my-son.opus",
+     "webFile": true,
+     "duration": 22.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 173.8,
+      "spriteEndSec": 196.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-golden-bridge",
@@ -1165,7 +1412,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-golden-bridge.opus",
+     "webFile": true,
+     "duration": 26.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 196.3,
+      "spriteEndSec": 222.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-po-nagar",
@@ -1218,7 +1478,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-po-nagar.opus",
+     "webFile": true,
+     "duration": 23.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 222.7,
+      "spriteEndSec": 245.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-mui-ne-dunes",
@@ -1271,7 +1544,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-mui-ne-dunes.opus",
+     "webFile": true,
+     "duration": 20.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 245.7,
+      "spriteEndSec": 266.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-da-lat-crazy-house",
@@ -1324,7 +1610,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-da-lat-crazy-house.opus",
+     "webFile": true,
+     "duration": 26.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 266.1,
+      "spriteEndSec": 292.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-cu-chi-tunnels",
@@ -1377,7 +1676,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-cu-chi-tunnels.opus",
+     "webFile": true,
+     "duration": 22.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 22.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-cai-rang-floating-market",
@@ -1430,7 +1742,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-cai-rang-floating-market.opus",
+     "webFile": true,
+     "duration": 22.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 22.0,
+      "spriteEndSec": 44.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1479,7 +1804,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-hotel-metropole.opus",
+     "webFile": true,
+     "duration": 30.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 44.6,
+      "spriteEndSec": 74.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-hotel-ic-danang",
@@ -1526,7 +1864,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-hotel-ic-danang.opus",
+     "webFile": true,
+     "duration": 30.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 74.8,
+      "spriteEndSec": 104.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-hotel-nam-hai",
@@ -1550,7 +1901,14 @@
     "ضمن منطقة دا نانغ وهوي آن",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://afamilycdn.com/150157425591193600/2023/12/29/photo-1-17038407548321208833231-1703842043392-17038420436411760666541.png",
+     "author": "nguoi-noi-tieng.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://nguoi-noi-tieng.com/doi-song/diem-den-ly-tuong-cho-nam-moi-four-seasons-the-nam-hai-hoi-an-va-bi-quyet-tai-tao-nang-luong-cho-nam-moi-1676441"
+    }
+   ],
    "sources": [
     {
      "name": "Vietnam Tourism – Top 10 Luxurious Hotels in Vietnam",
@@ -1566,7 +1924,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-hotel-nam-hai.opus",
+     "webFile": true,
+     "duration": 27.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 104.9,
+      "spriteEndSec": 132.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-hotel-amanoi",
@@ -1590,7 +1961,14 @@
     "ضمن منطقة الساحل الجنوبي الأوسط",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.aman.com/sites/default/files/styles/central_carousel_small/public/2021-03/Amanoi_Gallery_3.webp?itok=yTccN_fl",
+     "author": "www.aman.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.aman.com/ja-jp/resorts/amanoi?sa=X&ved=2ahUKEwijprD7pdaYAxVDXKsCHbLZDSEQyK4DegUIAxCjAw&y_source=1_MTU3MDc5NjYtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+    }
+   ],
    "sources": [
     {
      "name": "Vietnam Tourism – Top 10 Luxurious Hotels in Vietnam",
@@ -1606,7 +1984,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-hotel-amanoi.opus",
+     "webFile": true,
+     "duration": 28.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 132.1,
+      "spriteEndSec": 160.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-hotel-jw-phu-quoc",
@@ -1653,7 +2044,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-hotel-jw-phu-quoc.opus",
+     "webFile": true,
+     "duration": 31.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 160.9,
+      "spriteEndSec": 192.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-hotel-des-arts",
@@ -1677,7 +2081,14 @@
     "ضمن منطقة مدينة هو تشي منه ودلتا ميكونغ",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://camnangdulich.vn/wp-content/uploads/2020/10/ks-1.jpg",
+     "author": "camnangdulich.vn",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://camnangdulich.vn/hotel-des-arts-saigon-khach-san-sang-trong-nhat-chau-a-o-sai-gon.html"
+    }
+   ],
    "sources": [
     {
      "name": "Vietnam Tourism – Top 10 Luxurious Hotels in Vietnam",
@@ -1693,7 +2104,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-hotel-des-arts.opus",
+     "webFile": true,
+     "duration": 31.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 192.1,
+      "spriteEndSec": 223.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-hotel-azerai-hue",
@@ -1717,7 +2141,14 @@
     "ضمن منطقة هوي والوسط الشمالي",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://nowtravelasiaawards.com/wp-content/uploads/2025/05/Azerai-La-Residence-Hue-1-960x801.jpg",
+     "author": "nowtravelasiaawards.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://nowtravelasiaawards.com/azerai-la-residence-hue-vietnam/"
+    }
+   ],
    "sources": [
     {
      "name": "Vietnam Tourism – Top 10 Luxurious Hotels in Vietnam",
@@ -1733,7 +2164,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-hotel-azerai-hue.opus",
+     "webFile": true,
+     "duration": 27.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 223.2,
+      "spriteEndSec": 250.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1779,7 +2223,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-gia-hanoi.opus",
+     "webFile": true,
+     "duration": 32.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 250.9,
+      "spriteEndSec": 283.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-anan-saigon",
@@ -1805,7 +2262,14 @@
     "المطبخ: فيتنامي حديث",
     "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://assets.thefoodadvocate.com/assets/anan_saigon_featured_188a24c0bf.jpeg",
+     "author": "thefoodadvocate.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://thefoodadvocate.com/restaurants/anan-saigon"
+    }
+   ],
    "sources": [
     {
      "name": "Travel + Leisure Asia – MICHELIN Star Restaurants Vietnam 2026",
@@ -1823,7 +2287,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-anan-saigon.opus",
+     "webFile": true,
+     "duration": 36.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 283.2,
+      "spriteEndSec": 319.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "vn-la-maison-1888",
@@ -1849,7 +2326,14 @@
     "المطبخ: فرنسي",
     "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.aspirantsg.com/wp-content/uploads/2025/07/La-Maison-1888-Main-Dining-Hall-AspirantSG.jpg",
+     "author": "www.aspirantsg.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.aspirantsg.com/la-maison-1888/"
+    }
+   ],
    "sources": [
     {
      "name": "Travel + Leisure Asia – MICHELIN Star Restaurants Vietnam 2026",
@@ -1867,7 +2351,33 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/vn/vn-la-maison-1888.opus",
+     "webFile": true,
+     "duration": 34.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 319.3,
+      "spriteEndSec": 354.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/vn/country.opus",
+   "webFile": true,
+   "duration": 37.2,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 37.2,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

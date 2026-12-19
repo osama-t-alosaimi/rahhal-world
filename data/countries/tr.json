@@ -172,6 +172,19 @@
      "title": "الكباب والبقلاوة",
      "text": "الكباب والإسكندر والمنتي والبوريك، وبقلاوة غازي عنتاب، وشاي وقهوة تركية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/tr/region-istanbul.opus",
+     "webFile": true,
+     "duration": 12.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 34.9,
+      "spriteEndSec": 47.8,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -223,6 +236,19 @@
      "title": "أكلات كابادوكيا",
      "text": "التيستي كباب في الفخار والمنتي، ونبيذ المنطقة التاريخي وعصير العنب."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/tr/region-cappadocia.opus",
+     "webFile": true,
+     "duration": 13.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 47.8,
+      "spriteEndSec": 61.2,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -266,6 +292,19 @@
     "food": {
      "title": "مأكولات المتوسط",
      "text": "أسماك المتوسط وزيت الزيتون والبياز الأنطالي بالطحينة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/tr/region-antalya-and-the-mediterranean.opus",
+     "webFile": true,
+     "duration": 11.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 61.2,
+      "spriteEndSec": 72.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -311,6 +350,19 @@
      "title": "مأكولات إيجه",
      "text": "زيت الزيتون والأعشاب البرية والمأكولات البحرية وبويوز إزمير."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/tr/region-aegean.opus",
+     "webFile": true,
+     "duration": 10.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 72.4,
+      "spriteEndSec": 82.4,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -354,6 +406,19 @@
     "food": {
      "title": "أكلات الوسط",
      "text": "إسكندر وكباب أنقرة، وإتلي إكمك قونيا، وحلوى الجزر."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/tr/region-ankara-and-central-anatolia.opus",
+     "webFile": true,
+     "duration": 12.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 82.4,
+      "spriteEndSec": 94.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -399,6 +464,19 @@
      "title": "مطبخ الجنوب الشرقي",
      "text": "بقلاوة غازي عنتاب بالفستق، والكباب واللحم بعجين، وكنافة أورفا."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/tr/region-southeastern-anatolia.opus",
+     "webFile": true,
+     "duration": 12.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 94.6,
+      "spriteEndSec": 106.9,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -443,6 +521,19 @@
      "title": "أكلات البحر الأسود",
      "text": "الأنشوجة (هامسي) وخبز الذرة وكويماك الجبن وشاي ريزه."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/tr/region-black-sea.opus",
+     "webFile": true,
+     "duration": 10.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 106.9,
+      "spriteEndSec": 117.4,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -486,6 +577,19 @@
     "food": {
      "title": "أكلات الشرق",
      "text": "فطور وان الشهير بالجبن والعسل، وكباب جاغ أرضروم، وعسل قارص."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/tr/region-eastern-anatolia.opus",
+     "webFile": true,
+     "duration": 11.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 117.4,
+      "spriteEndSec": 129.3,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -548,7 +652,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-hagia-sophia.opus",
+     "webFile": true,
+     "duration": 18.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 129.3,
+      "spriteEndSec": 148.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-blue-mosque",
@@ -607,7 +724,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-blue-mosque.opus",
+     "webFile": true,
+     "duration": 19.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 148.1,
+      "spriteEndSec": 167.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-topkapi",
@@ -660,7 +790,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-topkapi.opus",
+     "webFile": true,
+     "duration": 16.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 167.5,
+      "spriteEndSec": 183.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-galata-tower",
@@ -719,7 +862,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-galata-tower.opus",
+     "webFile": true,
+     "duration": 15.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 15.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-ephesus",
@@ -778,7 +934,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-ephesus.opus",
+     "webFile": true,
+     "duration": 18.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 15.8,
+      "spriteEndSec": 34.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-pamukkale",
@@ -837,7 +1006,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-pamukkale.opus",
+     "webFile": true,
+     "duration": 18.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 34.2,
+      "spriteEndSec": 52.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-goreme",
@@ -896,7 +1078,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-goreme.opus",
+     "webFile": true,
+     "duration": 17.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 52.4,
+      "spriteEndSec": 69.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-derinkuyu",
@@ -955,7 +1150,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-derinkuyu.opus",
+     "webFile": true,
+     "duration": 16.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 69.8,
+      "spriteEndSec": 86.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-aspendos",
@@ -1014,7 +1222,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-aspendos.opus",
+     "webFile": true,
+     "duration": 16.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 86.5,
+      "spriteEndSec": 102.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-antalya-kaleici",
@@ -1073,7 +1294,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-antalya-kaleici.opus",
+     "webFile": true,
+     "duration": 19.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 102.5,
+      "spriteEndSec": 122.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-anitkabir",
@@ -1132,7 +1366,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-anitkabir.opus",
+     "webFile": true,
+     "duration": 16.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 122.3,
+      "spriteEndSec": 138.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-mevlana-konya",
@@ -1191,7 +1438,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-mevlana-konya.opus",
+     "webFile": true,
+     "duration": 17.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 138.3,
+      "spriteEndSec": 155.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-gobekli-tepe",
@@ -1250,7 +1510,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-gobekli-tepe.opus",
+     "webFile": true,
+     "duration": 17.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 155.7,
+      "spriteEndSec": 173.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-mount-nemrut",
@@ -1309,7 +1582,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-mount-nemrut.opus",
+     "webFile": true,
+     "duration": 17.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 173.1,
+      "spriteEndSec": 191.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-zeugma-museum",
@@ -1368,7 +1654,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-zeugma-museum.opus",
+     "webFile": true,
+     "duration": 16.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 191.0,
+      "spriteEndSec": 207.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-sumela",
@@ -1427,7 +1726,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-sumela.opus",
+     "webFile": true,
+     "duration": 15.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 15.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-ani",
@@ -1486,7 +1798,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-ani.opus",
+     "webFile": true,
+     "duration": 16.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 15.2,
+      "spriteEndSec": 31.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-ishak-pasha",
@@ -1545,7 +1870,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-ishak-pasha.opus",
+     "webFile": true,
+     "duration": 19.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 31.3,
+      "spriteEndSec": 50.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-akdamar",
@@ -1604,7 +1942,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-akdamar.opus",
+     "webFile": true,
+     "duration": 18.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 50.8,
+      "spriteEndSec": 68.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1659,7 +2010,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-pera-palace.opus",
+     "webFile": true,
+     "duration": 33.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 68.8,
+      "spriteEndSec": 102.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-ciragan-palace",
@@ -1706,7 +2070,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-ciragan-palace.opus",
+     "webFile": true,
+     "duration": 32.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 102.5,
+      "spriteEndSec": 135.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-four-seasons-sultanahmet",
@@ -1753,7 +2130,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-four-seasons-sultanahmet.opus",
+     "webFile": true,
+     "duration": 30.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 135.1,
+      "spriteEndSec": 165.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-museum-hotel-cappadocia",
@@ -1777,7 +2167,14 @@
     "ضمن منطقة كابادوكيا",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.museumhotel.com.tr/application/files/4616/9519/2890/iletisim.webp",
+     "author": "www.museumhotel.com.tr",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.museumhotel.com.tr/en/contact"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Cappadocia",
@@ -1793,7 +2190,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-museum-hotel-cappadocia.opus",
+     "webFile": true,
+     "duration": 31.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 165.7,
+      "spriteEndSec": 197.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-argos-cappadocia",
@@ -1817,7 +2227,14 @@
     "ضمن منطقة كابادوكيا",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.travelplusstyle.com/wp-content/gallery/argos-in-cappadocia/20240416_Argos129187-1.jpg",
+     "author": "www.travelplusstyle.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.travelplusstyle.com/hotels/argos-in-cappadocia"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Cappadocia",
@@ -1833,7 +2250,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-argos-cappadocia.opus",
+     "webFile": true,
+     "duration": 29.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 197.6,
+      "spriteEndSec": 227.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-rixos-antalya",
@@ -1873,7 +2303,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-rixos-antalya.opus",
+     "webFile": true,
+     "duration": 30.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 227.5,
+      "spriteEndSec": 257.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-swissotel-izmir",
@@ -1920,7 +2363,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-swissotel-izmir.opus",
+     "webFile": true,
+     "duration": 30.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 257.6,
+      "spriteEndSec": 287.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-divan-ankara",
@@ -1944,7 +2400,14 @@
     "ضمن منطقة أنقرة والوسط",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://divancdn.azureedge.net/divan/media/divan/otel/divan-ankara/living-area/divan_ankara_exterior_02.jpg",
+     "author": "www.divan.com.tr",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.divan.com.tr/otel/divan-ankara-otel"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Ankara",
@@ -1960,7 +2423,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-divan-ankara.opus",
+     "webFile": true,
+     "duration": 29.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 287.9,
+      "spriteEndSec": 317.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1988,7 +2464,14 @@
     "المطبخ: مطبخ تركي معاصر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.travel4news.at/wp-content/uploads/2022/10/TURK-Interior-c-Ibrahim-Oezbunar-2.jpg",
+     "author": "www.travel4news.at",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.travel4news.at/turk-fatih-tutak-istanbul-hat-sein-erstes-zwei-sterne-restaurant/?amp=1"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Türkiye — starred restaurants list",
@@ -2006,7 +2489,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-turk-fatih-tutak-istanbul.opus",
+     "webFile": true,
+     "duration": 35.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-4.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 35.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-mikla-istanbul",
@@ -2032,7 +2528,14 @@
     "المطبخ: مطبخ أناضولي جديد",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://civilianglobal.com/images/sized/wp-content/uploads/2018/05/Mikla-dining_room2_1400_699_c1.jpg",
+     "author": "civilianglobal.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://civilianglobal.com/food-and-drink/top-city-mikla-istanbul/"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Türkiye — starred restaurants list",
@@ -2050,7 +2553,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-mikla-istanbul.opus",
+     "webFile": true,
+     "duration": 31.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-4.opus.b64",
+      "spriteStartSec": 35.8,
+      "spriteEndSec": 67.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "tr-neolokal-istanbul",
@@ -2076,7 +2592,14 @@
     "المطبخ: مطبخ أناضولي معاصر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.neolokal.com/wp-content/uploads/2026/12/michelin-star.png",
+     "author": "www.neolokal.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.neolokal.com/en/neolokal_en/"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Türkiye — starred restaurants list",
@@ -2094,7 +2617,33 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/tr/tr-neolokal-istanbul.opus",
+     "webFile": true,
+     "duration": 33.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-4.opus.b64",
+      "spriteStartSec": 67.3,
+      "spriteEndSec": 100.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/tr/country.opus",
+   "webFile": true,
+   "duration": 34.9,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 34.9,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

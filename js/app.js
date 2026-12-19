@@ -1403,7 +1403,7 @@ function renderCountry(app, code) {
     wireGalleries(app); wireChangeCountry(app);
     var clb = $("#countryListenBtn", app);
     if (clb) clb.addEventListener("click", function () {
-      if (pack.audio && pack.audio.ar) playFileAudio(pack.audio.ar.file, clb);
+      if (pack.audio && pack.audio.ar) playFileAudio(pack.audio.ar.file, clb, pack.audio.ar);
       else speak(state.lang === "ar" ? [pack.name, pack.about].filter(Boolean).join(". ") : [pack.nameEn || pack.name].join(". "));
     });
     app.querySelectorAll("[data-region]").forEach(function (b) {
@@ -1651,16 +1651,32 @@ function openShareSheet(code, p) {
   });
 }
 
+
+var spriteCache={};
+function resolveAudioSrc(src){
+  if(!/\.b64($|\?)/.test(src)) return Promise.resolve(src);
+  if(spriteCache[src]) return spriteCache[src];
+  spriteCache[src]=fetch(src).then(function(r){if(!r.ok)throw new Error(r.status);return r.text();}).then(function(txt){
+    var bin=atob(txt.trim()),bytes=new Uint8Array(bin.length);
+    for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+    return URL.createObjectURL(new Blob([bytes],{type:"audio/ogg; codecs=opus"}));
+  });
+  return spriteCache[src];
+}
 var fileAudio=null,fileAudioBtn=null;
-function playFileAudio(src,btn){
+function playFileAudio(src,btn,audioObj){
+  var start=0,end=0;
+  if(audioObj&&audioObj.web&&audioObj.web.spriteUrl){src=audioObj.web.spriteUrl;start=audioObj.web.spriteStartSec||0;end=audioObj.web.spriteEndSec||0;}
   if(fileAudio && fileAudioBtn===btn && !fileAudio.paused){fileAudio.pause();btn.innerHTML=ICON.sound+t("listen");return;}
   if(fileAudio && fileAudioBtn===btn && fileAudio.paused && fileAudio.src){fileAudio.play();btn.innerHTML=ICON.sound+t("stop");return;}
   stopAudio(); if(fileAudio)fileAudio.pause();
-  fileAudio=new Audio(src); fileAudio.preload="none"; fileAudioBtn=btn;
+  fileAudio=new Audio(); fileAudio.preload="none"; fileAudioBtn=btn;
+  resolveAudioSrc(src).then(function(u){if(fileAudioBtn===btn){fileAudio.src=u;fileAudio.play().catch(function(){});}}).catch(function(){btn.innerHTML=ICON.sound+t("listen");toast(state.lang==="ar"?"تعذر تحميل الصوت":"Audio failed");});
   btn.innerHTML=ICON.sound+t("stop");
   fileAudio.addEventListener("ended",function(){btn.innerHTML=ICON.sound+t("listen");});
   fileAudio.addEventListener("error",function(){btn.innerHTML=ICON.sound+t("listen");toast(state.lang==="ar"?"تعذر تحميل الصوت، تحقق من الاتصال":"Audio failed to load");});
-  fileAudio.play().catch(function(){btn.innerHTML=ICON.sound+t("listen");});
+  if(start)fileAudio.addEventListener("loadedmetadata",function(){try{fileAudio.currentTime=start;}catch(e){}});
+  if(end)fileAudio.addEventListener("timeupdate",function(){if(fileAudio.currentTime>=end){fileAudio.pause();btn.innerHTML=ICON.sound+t("listen");}});
 }
 var currentAudio = null;
 function fmtTime(sec) { sec = Math.max(0, Math.floor(sec || 0)); return Math.floor(sec / 60) + ":" + ("0" + (sec % 60)).slice(-2); }
@@ -1716,7 +1732,7 @@ function wireAudio(p, pack) {
     srcIdx = i; offset = sources[i].offset || 0; dur = sources[i].dur || 0;
     if (seek) seek.value = 0;
     showTime(0);
-    audio.src = sources[i].src;
+    resolveAudioSrc(sources[i].src).then(function(u){audio.src=u;if(wantPlay)tryPlay();}).catch(function(){audio.dispatchEvent(new Event("error"));});
   }
   function tryPlay() {
     if (offset && audio.currentTime < offset) { try { audio.currentTime = offset; } catch (e) {} }
