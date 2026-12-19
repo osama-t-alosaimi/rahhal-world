@@ -1,0 +1,1744 @@
+{
+ "code": "sg",
+ "name": "سنغافورة",
+ "nameEn": "Singapore",
+ "capital": "سنغافورة",
+ "capitalEn": "Singapore",
+ "currency": "الدولار السنغافوري (SGD)",
+ "language": "الإنجليزية والملايو والماندرين والتاميلية",
+ "tagline": "مدينة حدائق بين الخليج والتراث",
+ "taglineEn": "A garden city between bay and heritage",
+ "about": "سنغافورة دولة مدينة جزيرية في جنوب شرق آسيا عند طرف شبه جزيرة الملايو، عملتها الدولار السنغافوري ولغاتها الرسمية الإنجليزية والملايو والماندرين والتاميلية. تجمع أفق مارينا باي المستقبلي وحدائق عملاقة مع أحياء تراثية صينية وهندية وملايوية، وجزيرة سنتوسا الترفيهية، وغابات مطيرة ومحميات طبيعية رغم صغر مساحتها.",
+ "aboutEn": "Singapore is an island city-state in Southeast Asia at the tip of the Malay Peninsula, currency the Singapore dollar and official languages English, Malay, Mandarin and Tamil. It combines the futuristic Marina Bay skyline and giant gardens with Chinese, Indian and Malay heritage quarters, the resort island of Sentosa, and rainforest reserves despite its small size.",
+ "heritage": [
+  {
+   "title": "الأحياء التراثية",
+   "text": "الحي الصيني والهند الصغيرة وحي كمبونغ غلام الملايوي، بمعابد ومساجد وبيوت محلات ملوّنة من القرن التاسع عشر."
+  },
+  {
+   "title": "مدينة في حديقة",
+   "text": "حدائق الخليج بأشجارها العملاقة، والحدائق النباتية المدرجة تراثاً عالمياً، ومحميات غابات مطيرة في قلب المدينة."
+  },
+  {
+   "title": "الزي التقليدي",
+   "text": "الساري الهندي والتشيونغسام الصيني والباجو ملايو والكبايا، تظهر في الأعياد والأحياء التراثية، واللباس اليومي خفيف للمناخ الاستوائي."
+  },
+  {
+   "title": "الأكلات: مراكز الهوكر",
+   "text": "أكشاك طعام شعبية مدرجة في تراث اليونسكو غير المادي، بأطباق كأرز الدجاج الهايناني واللاكسا والتشيلي كراب والساتاي."
+  },
+  {
+   "title": "ميناء وتجارة عالمية",
+   "text": "من أكبر موانئ العالم ومطار تشانغي الشهير بشلاله الداخلي، ومركز مالي وتجاري عالمي."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Singapore",
+   "url": "https://whc.unesco.org/en/statesparties/sg"
+  },
+  {
+   "name": "Visit Singapore – Official tourism",
+   "url": "https://www.visitsingapore.com/"
+  },
+  {
+   "name": "Wikipedia – Singapore",
+   "url": "https://en.wikipedia.org/wiki/Singapore"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/ArtScience_Museum%2C_Marina_Bay_Sands%2C_Singapore.jpg/1280px-ArtScience_Museum%2C_Marina_Bay_Sands%2C_Singapore.jpg",
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:ArtScience_Museum%2C_Marina_Bay_Sands%2C_Singapore.jpg",
+   "placeName": "مارينا باي ساندز"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore1.jpg/1280px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore1.jpg",
+   "author": "Mustang Joe",
+   "license": "CC0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore1.jpg",
+   "placeName": "حدائق الخليج"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Merlion_Statue_at_Merlion_Park%2C_Singapore_%28Ank_Kumar_%29_01.jpg/1280px-Merlion_Statue_at_Merlion_Park%2C_Singapore_%28Ank_Kumar_%29_01.jpg",
+   "author": "Ank Kumar",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Merlion_Statue_at_Merlion_Park%2C_Singapore_%28Ank_Kumar_%29_01.jpg",
+   "placeName": "تمثال ميرليون"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Singapore_Singapore-Flyer-Ferris-wheel-01.jpg/1280px-Singapore_Singapore-Flyer-Ferris-wheel-01.jpg",
+   "author": "CEphoto, Uwe Aranas",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Singapore_Singapore-Flyer-Ferris-wheel-01.jpg",
+   "placeName": "عجلة سنغافورة فلاير"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/National_Gallery_Singapore_Building.jpg/1280px-National_Gallery_Singapore_Building.jpg",
+   "author": "Avin Teo",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:National_Gallery_Singapore_Building.jpg",
+   "placeName": "المعرض الوطني السنغافوري"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Praying_monks_and_nuns_in_the_Buddha_Tooth_Relic_Temple_of_Singapore.jpg/1280px-Praying_monks_and_nuns_in_the_Buddha_Tooth_Relic_Temple_of_Singapore.jpg",
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Praying_monks_and_nuns_in_the_Buddha_Tooth_Relic_Temple_of_Singapore.jpg",
+   "placeName": "معبد سن بوذا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Singapore_-_Sri_Veeramakaliamman_Temple_%282025%29_-_IMG_03.jpg/1280px-Singapore_-_Sri_Veeramakaliamman_Temple_%282025%29_-_IMG_03.jpg",
+   "author": "Chainwit.",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Singapore_-_Sri_Veeramakaliamman_Temple_%282025%29_-_IMG_03.jpg",
+   "placeName": "معبد سري فيراماكاليامان"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sultan_Mosque%2C_Singapore.jpg/1280px-Sultan_Mosque%2C_Singapore.jpg",
+   "author": "Johan Jönsson (Julle)",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Sultan_Mosque%2C_Singapore.jpg",
+   "placeName": "مسجد السلطان"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Siloso_Beach%2C_Sentosa.JPG/1280px-Siloso_Beach%2C_Sentosa.JPG",
+   "author": "Grayswoodsurrey",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Siloso_Beach%2C_Sentosa.JPG",
+   "placeName": "شاطئ سيلوسو"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Universal_Studios_Singapore_globe_%28125026%29.jpg/1280px-Universal_Studios_Singapore_globe_%28125026%29.jpg",
+   "author": "Moheen Reeyad",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Universal_Studios_Singapore_globe_%28125026%29.jpg",
+   "placeName": "يونيفرسال ستوديوز سنغافورة"
+  }
+ ],
+ "regions": [
+  {
+   "name": "مارينا باي والوسطى",
+   "nameEn": "Marina Bay and Central",
+   "capital": "سنغافورة",
+   "capitalEn": "Singapore",
+   "about": "قلب المدينة حول خليج مارينا، بأبراج مالية وفندق مارينا باي ساندز وحدائق الخليج وتمثال ميرليون.",
+   "lat": 1.2834,
+   "lng": 103.8607,
+   "tagline": "أفق المستقبل على الخليج",
+   "taglineEn": "Future skyline on the bay",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/ArtScience_Museum%2C_Marina_Bay_Sands%2C_Singapore.jpg/1280px-ArtScience_Museum%2C_Marina_Bay_Sands%2C_Singapore.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:ArtScience_Museum%2C_Marina_Bay_Sands%2C_Singapore.jpg",
+     "placeName": "مارينا باي ساندز"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore1.jpg/1280px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore1.jpg",
+     "author": "Mustang Joe",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore1.jpg",
+     "placeName": "حدائق الخليج"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Merlion_Statue_at_Merlion_Park%2C_Singapore_%28Ank_Kumar_%29_01.jpg/1280px-Merlion_Statue_at_Merlion_Park%2C_Singapore_%28Ank_Kumar_%29_01.jpg",
+     "author": "Ank Kumar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Merlion_Statue_at_Merlion_Park%2C_Singapore_%28Ank_Kumar_%29_01.jpg",
+     "placeName": "تمثال ميرليون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Singapore_Singapore-Flyer-Ferris-wheel-01.jpg/1280px-Singapore_Singapore-Flyer-Ferris-wheel-01.jpg",
+     "author": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Singapore_Singapore-Flyer-Ferris-wheel-01.jpg",
+     "placeName": "عجلة سنغافورة فلاير"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس خفيفة عصرية",
+     "text": "ملابس قطنية خفيفة للحر والرطوبة، وسترة خفيفة للمكيفات القوية."
+    },
+    "food": {
+     "title": "مراكز الهوكر",
+     "text": "أرز دجاج ولاكسا وساتاي في أكشاك هوكر قرب الخليج والأحياء القديمة."
+    }
+   }
+  },
+  {
+   "name": "الأحياء التراثية",
+   "nameEn": "Heritage Quarters",
+   "capital": "سنغافورة",
+   "capitalEn": "Singapore",
+   "about": "الحي الصيني والهند الصغيرة وكمبونغ غلام، بمعابد ومسجد السلطان وبيوت محلات ملوّنة وأسواق بهارات.",
+   "lat": 1.284,
+   "lng": 103.844,
+   "tagline": "ثلاث ثقافات في شوارع واحدة",
+   "taglineEn": "Three cultures in shared streets",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Praying_monks_and_nuns_in_the_Buddha_Tooth_Relic_Temple_of_Singapore.jpg/1280px-Praying_monks_and_nuns_in_the_Buddha_Tooth_Relic_Temple_of_Singapore.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Praying_monks_and_nuns_in_the_Buddha_Tooth_Relic_Temple_of_Singapore.jpg",
+     "placeName": "معبد سن بوذا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Singapore_-_Sri_Veeramakaliamman_Temple_%282025%29_-_IMG_03.jpg/1280px-Singapore_-_Sri_Veeramakaliamman_Temple_%282025%29_-_IMG_03.jpg",
+     "author": "Chainwit.",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Singapore_-_Sri_Veeramakaliamman_Temple_%282025%29_-_IMG_03.jpg",
+     "placeName": "معبد سري فيراماكاليامان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sultan_Mosque%2C_Singapore.jpg/1280px-Sultan_Mosque%2C_Singapore.jpg",
+     "author": "Johan Jönsson (Julle)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sultan_Mosque%2C_Singapore.jpg",
+     "placeName": "مسجد السلطان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Shophouses%2C_Chinatown%2C_Singapore_%282317630623%29.jpg/1280px-Shophouses%2C_Chinatown%2C_Singapore_%282317630623%29.jpg",
+     "author": "yeowatzup",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shophouses%2C_Chinatown%2C_Singapore_%282317630623%29.jpg",
+     "placeName": "الأحياء التراثية"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء تقليدية ملونة",
+     "text": "ساري وتشيونغسام وكبايا في الأعياد، ولباس محتشم عند دخول المعابد والمساجد."
+    },
+    "food": {
+     "title": "مطابخ الأحياء",
+     "text": "ديم سم صيني وكاري هندي على ورق الموز وناسي ليماك ملايوي."
+    }
+   }
+  },
+  {
+   "name": "سنتوسا",
+   "nameEn": "Sentosa",
+   "capital": "سنتوسا",
+   "capitalEn": "Sentosa",
+   "about": "جزيرة منتجعات جنوب المدينة بشواطئ رملية ومدينة ملاهٍ وأحواض مائية وفنادق، تصلها عربات تلفريك.",
+   "lat": 1.2494,
+   "lng": 103.8303,
+   "tagline": "جزيرة الشواطئ والمرح",
+   "taglineEn": "Island of beaches and fun",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Siloso_Beach%2C_Sentosa.JPG/1280px-Siloso_Beach%2C_Sentosa.JPG",
+     "author": "Grayswoodsurrey",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Siloso_Beach%2C_Sentosa.JPG",
+     "placeName": "شاطئ سيلوسو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Universal_Studios_Singapore_globe_%28125026%29.jpg/1280px-Universal_Studios_Singapore_globe_%28125026%29.jpg",
+     "author": "Moheen Reeyad",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Universal_Studios_Singapore_globe_%28125026%29.jpg",
+     "placeName": "يونيفرسال ستوديوز سنغافورة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Siloso_Beach%2C_Sentosa_Island%2C_Singapore.jpg/1280px-Siloso_Beach%2C_Sentosa_Island%2C_Singapore.jpg",
+     "author": "Wajahat Mahmood",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Siloso_Beach%2C_Sentosa_Island%2C_Singapore.jpg",
+     "placeName": "سنتوسا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Beach_at_Sentosa_Island%2C_Singapore_%289772595341%29.jpg/1280px-Beach_at_Sentosa_Island%2C_Singapore_%289772595341%29.jpg",
+     "author": "Fabio Achilli from Milano, Italy",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Beach_at_Sentosa_Island%2C_Singapore_%289772595341%29.jpg",
+     "placeName": "سنتوسا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس شاطئ",
+     "text": "ملابس سباحة وخفيفة للشواطئ والمنتجعات طوال العام."
+    },
+    "food": {
+     "title": "مطاعم الشاطئ",
+     "text": "مأكولات بحرية ومقاهٍ على رمال سيلوسو وبالاوان."
+    }
+   }
+  },
+  {
+   "name": "الشرق",
+   "nameEn": "East",
+   "capital": "تامبينيس",
+   "capitalEn": "Tampines",
+   "about": "الجهة الشرقية فيها مطار تشانغي وجوهرته الشهيرة وشاطئ الساحل الشرقي وحي كاتونغ ببيوت البراناكان.",
+   "lat": 1.345,
+   "lng": 103.94,
+   "tagline": "بوابة العالم وشواطئ هادئة",
+   "taglineEn": "World gateway and calm beaches",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Jewel_Changi_Airport_waterfall.jpg/1280px-Jewel_Changi_Airport_waterfall.jpg",
+     "author": "Nigos",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jewel_Changi_Airport_waterfall.jpg",
+     "placeName": "جوهرة تشانغي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Beach_at_East_Coast_Park%2C_Singapore_-_20050809-01.jpg/1280px-Beach_at_East_Coast_Park%2C_Singapore_-_20050809-01.jpg",
+     "author": "BertholdD.",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Beach_at_East_Coast_Park%2C_Singapore_-_20050809-01.jpg",
+     "placeName": "متنزه الساحل الشرقي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Beach_at_East_Coast_Park_Singapore.jpg/1280px-Beach_at_East_Coast_Park_Singapore.jpg",
+     "author": "AnamikaWrites",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Beach_at_East_Coast_Park_Singapore.jpg",
+     "placeName": "الشرق"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/East_Coast_Park_Beach_as_the_sun_sets_in_Singapore.jpg/1280px-East_Coast_Park_Beach_as_the_sun_sets_in_Singapore.jpg",
+     "author": "AnamikaWrites",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:East_Coast_Park_Beach_as_the_sun_sets_in_Singapore.jpg",
+     "placeName": "الشرق"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس ساحلية",
+     "text": "ملابس خفيفة للتنزه على الساحل الشرقي وركوب الدراجات."
+    },
+    "food": {
+     "title": "لاكسا كاتونغ",
+     "text": "لاكسا كاتونغ الحارة بالحليب جوز الهند، وكعك البراناكان الملون."
+    }
+   }
+  },
+  {
+   "name": "الشمال والطبيعة",
+   "nameEn": "North and Nature",
+   "capital": "وودلاندز",
+   "capitalEn": "Woodlands",
+   "about": "شمال الجزيرة وقلبها الأخضر: حديقة حيوان سنغافورة ومحمية ماكريتشي والحدائق النباتية وجزيرة أوبين.",
+   "lat": 1.404,
+   "lng": 103.793,
+   "tagline": "غابات وحدائق وحياة برية",
+   "taglineEn": "Forests, gardens and wildlife",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Singapore_Botanic_Gardens_-_VIP_Orchid_Garden_-_Aranda_Mark_Rutte_-_2022-12-12.jpg/1280px-Singapore_Botanic_Gardens_-_VIP_Orchid_Garden_-_Aranda_Mark_Rutte_-_2022-12-12.jpg",
+     "author": "Sjenghai",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Singapore_Botanic_Gardens_-_VIP_Orchid_Garden_-_Aranda_Mark_Rutte_-_2022-12-12.jpg",
+     "placeName": "الحدائق النباتية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Orangutan_Singapore_zoo_01.jpg/1280px-Orangutan_Singapore_zoo_01.jpg",
+     "author": "Emcc83",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Orangutan_Singapore_zoo_01.jpg",
+     "placeName": "حديقة حيوان سنغافورة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/House_near_the_northern_coast_of_Pulau_Ubin%2C_Singapore_-_20050803.jpg/1280px-House_near_the_northern_coast_of_Pulau_Ubin%2C_Singapore_-_20050803.jpg",
+     "author": "BertholdD.",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:House_near_the_northern_coast_of_Pulau_Ubin%2C_Singapore_-_20050803.jpg",
+     "placeName": "جزيرة أوبين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Symphony_Lake%2C_Singapore_Botanic_Gardens_-_20041025.jpg/1280px-Symphony_Lake%2C_Singapore_Botanic_Gardens_-_20041025.jpg",
+     "author": "Velela",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Symphony_Lake%2C_Singapore_Botanic_Gardens_-_20041025.jpg",
+     "placeName": "الشمال والطبيعة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس تنزه",
+     "text": "أحذية مشي وملابس خفيفة لمسارات الغابات والمحميات."
+    },
+    "food": {
+     "title": "مقاهي الحدائق",
+     "text": "وجبات خفيفة وقهوة في مقاهي الحدائق النباتية والمحميات."
+    }
+   }
+  },
+  {
+   "name": "الغرب",
+   "nameEn": "West",
+   "capital": "جورونغ إيست",
+   "capitalEn": "Jurong East",
+   "about": "غرب الجزيرة الصناعي والترفيهي، فيه فيلا هاو بار بتماثيلها الأسطورية وحدائق جورونغ وجامعات.",
+   "lat": 1.3329,
+   "lng": 103.7436,
+   "tagline": "أساطير وحدائق في الغرب",
+   "taglineEn": "Myths and gardens in the west",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/A_walk_in_Haw_Par_Villa_Singapore_%282025%29_-_img_65.jpg/1280px-A_walk_in_Haw_Par_Villa_Singapore_%282025%29_-_img_65.jpg",
+     "author": "Chainwit.",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:A_walk_in_Haw_Par_Villa_Singapore_%282025%29_-_img_65.jpg",
+     "placeName": "فيلا هاو بار"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Aerial_view_of_Chinese_Garden%2C_Singapore_-_20151026.jpg/1280px-Aerial_view_of_Chinese_Garden%2C_Singapore_-_20151026.jpg",
+     "author": "Roisingeorginabrown21.",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Chinese_Garden%2C_Singapore_-_20151026.jpg",
+     "placeName": "الغرب"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/View_of_Jurong_Lake_from_Chinese_Garden_202409.jpg/1280px-View_of_Jurong_Lake_from_Chinese_Garden_202409.jpg",
+     "author": "FN-082",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Jurong_Lake_from_Chinese_Garden_202409.jpg",
+     "placeName": "الغرب"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/View_of_Chinese_Garden_from_Japanese_Garden%2C_Singapore_202409.jpg/1280px-View_of_Chinese_Garden_from_Japanese_Garden%2C_Singapore_202409.jpg",
+     "author": "FN-082",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Chinese_Garden_from_Japanese_Garden%2C_Singapore_202409.jpg",
+     "placeName": "الغرب"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس عملية خفيفة",
+     "text": "ملابس قطنية خفيفة تناسب مناخاً استوائياً حاراً رطباً."
+    },
+    "food": {
+     "title": "هوكر جورونغ",
+     "text": "أطباق هوكر متنوعة في مراكز طعام جورونغ الشعبية."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "sg-marina-bay-sands",
+   "type": "landmark",
+   "name": "مارينا باي ساندز",
+   "nameEn": "Marina Bay Sands",
+   "region": "مارينا باي والوسطى",
+   "regionEn": "Marina Bay and Central",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "حديث",
+   "lat": 1.2836,
+   "lng": 103.8607,
+   "summary": "ثلاثة أبراج تعلوها سفينة سماوية ومسبح لا متناهٍ.",
+   "summaryEn": "Three towers topped by a sky ship and infinity pool.",
+   "description": "منتجع متكامل بأبراج فندقية ومركز مؤتمرات ومتحف على شكل زهرة لوتس، يهيمن على خليج مارينا ويُضاء ليلاً بعروض ضوئية.",
+   "history": "افتُتح عام 2010 وأصبح رمز سنغافورة الحديثة الأول.",
+   "importance": "أيقونة أفق سنغافورة المعاصرة.",
+   "facts": [
+    "افتُتح عام 2010",
+    "سطحه على شكل سفينة",
+    "فيه مسبح لا متناهٍ شهير"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/ArtScience_Museum%2C_Marina_Bay_Sands%2C_Singapore.jpg/1280px-ArtScience_Museum%2C_Marina_Bay_Sands%2C_Singapore.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:ArtScience_Museum%2C_Marina_Bay_Sands%2C_Singapore.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Cricket_match_and_Marina_Bay_Sands_Hotel_in_Singapore.jpg/1280px-Cricket_match_and_Marina_Bay_Sands_Hotel_in_Singapore.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cricket_match_and_Marina_Bay_Sands_Hotel_in_Singapore.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Marina_Bay_Sands"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-gardens-by-bay",
+   "type": "landmark",
+   "name": "حدائق الخليج",
+   "nameEn": "Gardens by the Bay",
+   "region": "مارينا باي والوسطى",
+   "regionEn": "Marina Bay and Central",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "طبيعي",
+   "lat": 1.2816,
+   "lng": 103.8636,
+   "summary": "أشجار عملاقة مضيئة وقباب زجاجية للنباتات.",
+   "summaryEn": "Illuminated supertrees and glass plant domes.",
+   "description": "حدائق مستقبلية بأشجار اصطناعية عملاقة تتوهج ليلاً بعروض موسيقية، وقبتين زجاجيتين لغابة سحابية وحديقة زهور من العالم.",
+   "history": "افتُتحت عام 2012 ضمن مشروع تحويل سنغافورة إلى مدينة في حديقة.",
+   "importance": "رمز سنغافورة الخضراء الحديثة.",
+   "facts": [
+    "افتُتحت عام 2012",
+    "أشجارها العملاقة مضيئة ليلاً",
+    "فيها قبة غابة سحابية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore1.jpg/1280px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore1.jpg",
+     "author": "Mustang Joe",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Singapore_%28SG%29%2C_Gardens_by_the_Bay%2C_Supertree_Grove_--_2019_--_4752.jpg/1280px-Singapore_%28SG%29%2C_Gardens_by_the_Bay%2C_Supertree_Grove_--_2019_--_4752.jpg",
+     "author": "Dietmar Rabich",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Singapore_%28SG%29%2C_Gardens_by_the_Bay%2C_Supertree_Grove_--_2019_--_4752.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gardens_by_the_Bay"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-merlion",
+   "type": "landmark",
+   "name": "تمثال ميرليون",
+   "nameEn": "Merlion",
+   "region": "مارينا باي والوسطى",
+   "regionEn": "Marina Bay and Central",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "حديث",
+   "lat": 1.2868,
+   "lng": 103.8545,
+   "summary": "تمثال أسد سمكة ينفث الماء في الخليج.",
+   "summaryEn": "Lion-fish statue spouting water into the bay.",
+   "description": "تمثال برأس أسد وجسد سمكة عند مصب نهر سنغافورة، يواجه مارينا باي ساندز، وهو شعار المدينة السياحي الأشهر.",
+   "history": "نُصب عام 1972 ونُقل إلى موقعه الحالي عام 2002.",
+   "importance": "الرمز الرسمي لسياحة سنغافورة.",
+   "facts": [
+    "نُصب عام 1972",
+    "رأس أسد وجسد سمكة",
+    "عند مصب نهر سنغافورة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Merlion_Statue_at_Merlion_Park%2C_Singapore_%28Ank_Kumar_%29_01.jpg/1280px-Merlion_Statue_at_Merlion_Park%2C_Singapore_%28Ank_Kumar_%29_01.jpg",
+     "author": "Ank Kumar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Merlion_Statue_at_Merlion_Park%2C_Singapore_%28Ank_Kumar_%29_01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Merlion_Statue_at_Merlion_Park%2C_Singapore_%28Ank_Kumar%29_01.jpg/1280px-Merlion_Statue_at_Merlion_Park%2C_Singapore_%28Ank_Kumar%29_01.jpg",
+     "author": "Ank Kumar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Merlion_Statue_at_Merlion_Park%2C_Singapore_%28Ank_Kumar%29_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Merlion"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-singapore-flyer",
+   "type": "landmark",
+   "name": "عجلة سنغافورة فلاير",
+   "nameEn": "Singapore Flyer",
+   "region": "مارينا باي والوسطى",
+   "regionEn": "Marina Bay and Central",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "حديث",
+   "lat": 1.2893,
+   "lng": 103.8631,
+   "summary": "عجلة مراقبة عملاقة تطل على الخليج والمدينة.",
+   "summaryEn": "Giant observation wheel over the bay and city.",
+   "description": "عجلة مراقبة بارتفاع 165 متراً بكبائن زجاجية، تطل على الخليج وأفق المدينة وحتى جزر إندونيسيا في الأيام الصافية.",
+   "history": "افتُتحت عام 2008 وكانت من أكبر عجلات المراقبة في العالم.",
+   "importance": "أفضل إطلالة بانورامية على مارينا باي.",
+   "facts": [
+    "ارتفاعها 165 متراً",
+    "افتُتحت عام 2008",
+    "كبائن زجاجية مكيفة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Singapore_Singapore-Flyer-Ferris-wheel-01.jpg/1280px-Singapore_Singapore-Flyer-Ferris-wheel-01.jpg",
+     "author": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Singapore_Singapore-Flyer-Ferris-wheel-01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Lascar_Marina_Bay_and_the_Singapore_Flyer_%28The_world%27s_tallest_observation_wheel_in_2008%29_%284510357835%29.jpg/1280px-Lascar_Marina_Bay_and_the_Singapore_Flyer_%28The_world%27s_tallest_observation_wheel_in_2008%29_%284510357835%29.jpg",
+     "author": "Jorge Láscar from Australia",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lascar_Marina_Bay_and_the_Singapore_Flyer_%28The_world%27s_tallest_observation_wheel_in_2008%29_%284510357835%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Singapore_Flyer"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-national-gallery",
+   "type": "landmark",
+   "name": "المعرض الوطني السنغافوري",
+   "nameEn": "National Gallery Singapore",
+   "region": "مارينا باي والوسطى",
+   "regionEn": "Marina Bay and Central",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "ثقافي",
+   "lat": 1.2903,
+   "lng": 103.8519,
+   "summary": "متحف فني في مبنيي المحكمة العليا والبلدية التاريخيين.",
+   "summaryEn": "Art museum in the historic Supreme Court and City Hall.",
+   "description": "أكبر متحف فني في سنغافورة داخل مبنيين استعماريين مهيبين بقباب وأعمدة، يعرض فن جنوب شرق آسيا وسطحه يطل على الخليج.",
+   "history": "افتُتح عام 2015 بعد ترميم مبنيي المحكمة العليا وقاعة المدينة.",
+   "importance": "قلب سنغافورة الثقافي وذاكرتها المعمارية.",
+   "facts": [
+    "افتُتح عام 2015",
+    "في مبنيين تاريخيين",
+    "أكبر متحف فني بالبلاد"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/National_Gallery_Singapore_Building.jpg/1280px-National_Gallery_Singapore_Building.jpg",
+     "author": "Avin Teo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:National_Gallery_Singapore_Building.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Old_Supreme_Court_Building_side_of_the_National_Gallery_Singapore_at_night_-_20150424.jpg/1280px-Old_Supreme_Court_Building_side_of_the_National_Gallery_Singapore_at_night_-_20150424.jpg",
+     "author": "Smuconlaw",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_Supreme_Court_Building_side_of_the_National_Gallery_Singapore_at_night_-_20150424.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/National_Gallery_Singapore"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-buddha-tooth",
+   "type": "landmark",
+   "name": "معبد سن بوذا",
+   "nameEn": "Buddha Tooth Relic Temple",
+   "region": "الأحياء التراثية",
+   "regionEn": "Heritage Quarters",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "ديني",
+   "lat": 1.2815,
+   "lng": 103.8443,
+   "summary": "معبد صيني مهيب في قلب الحي الصيني.",
+   "summaryEn": "Majestic Chinese temple in Chinatown heart.",
+   "description": "معبد على طراز تانغ بأربعة طوابق وقاعات مذهبة وحديقة سطح، يضم حسب التقليد سناً منسوباً إلى بوذا في مقصورة ذهبية.",
+   "history": "افتُتح عام 2007 وأصبح معلم الحي الصيني الأول.",
+   "importance": "مركز بوذي وتراثي صيني بارز.",
+   "facts": [
+    "افتُتح عام 2007",
+    "على طراز سلالة تانغ",
+    "في الحي الصيني"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Praying_monks_and_nuns_in_the_Buddha_Tooth_Relic_Temple_of_Singapore.jpg/1280px-Praying_monks_and_nuns_in_the_Buddha_Tooth_Relic_Temple_of_Singapore.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Praying_monks_and_nuns_in_the_Buddha_Tooth_Relic_Temple_of_Singapore.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Buddha_Tooth_Relic_Temple_in_Singapore.jpg/1280px-Buddha_Tooth_Relic_Temple_in_Singapore.jpg",
+     "author": "Cbogsin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Buddha_Tooth_Relic_Temple_in_Singapore.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Buddha_Tooth_Relic_Temple_and_Museum"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-sri-veeramakaliamman",
+   "type": "landmark",
+   "name": "معبد سري فيراماكاليامان",
+   "nameEn": "Sri Veeramakaliamman Temple",
+   "region": "الأحياء التراثية",
+   "regionEn": "Heritage Quarters",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "ديني",
+   "lat": 1.308,
+   "lng": 103.8523,
+   "summary": "معبد هندوسي ملوّن في الهند الصغيرة.",
+   "summaryEn": "Colourful Hindu temple in Little India.",
+   "description": "معبد للإلهة كالي ببرج غوبورام مزدحم بالتماثيل الملوّنة، في شارع سيرانغون قلب الهند الصغيرة وأسواقها.",
+   "history": "بُني عام 1881 بأيدي عمال هنود في عهد الاستعمار البريطاني.",
+   "importance": "أقدم معابد الهند الصغيرة وأيقونتها.",
+   "facts": [
+    "بُني عام 1881",
+    "للإلهة كالي",
+    "في شارع سيرانغون"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Singapore_-_Sri_Veeramakaliamman_Temple_%282025%29_-_IMG_03.jpg/1280px-Singapore_-_Sri_Veeramakaliamman_Temple_%282025%29_-_IMG_03.jpg",
+     "author": "Chainwit.",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Singapore_-_Sri_Veeramakaliamman_Temple_%282025%29_-_IMG_03.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Singapore_-_Sri_Veeramakaliamman_Temple_%282025%29_-_IMG_02.jpg/1280px-Singapore_-_Sri_Veeramakaliamman_Temple_%282025%29_-_IMG_02.jpg",
+     "author": "Chainwit.",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Singapore_-_Sri_Veeramakaliamman_Temple_%282025%29_-_IMG_02.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sri_Veeramakaliamman_Temple"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-sultan-mosque",
+   "type": "landmark",
+   "name": "مسجد السلطان",
+   "nameEn": "Sultan Mosque",
+   "region": "الأحياء التراثية",
+   "regionEn": "Heritage Quarters",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "ديني",
+   "lat": 1.3024,
+   "lng": 103.859,
+   "summary": "مسجد بقبة ذهبية في حي كمبونغ غلام.",
+   "summaryEn": "Golden-domed mosque in Kampong Glam.",
+   "description": "مسجد مهيب بقبة ذهبية ومآذن في الحي الملايوي التاريخي، تحيط به شوارع مقاهٍ ومتاجر أقمشة وبيوت ملونة.",
+   "history": "بُني بصورته الحالية عام 1928 واكتمل عام 1932.",
+   "importance": "أهم مساجد سنغافورة التاريخية ورمز تراثها الملايوي.",
+   "facts": [
+    "اكتمل عام 1932",
+    "قبته ذهبية مميزة",
+    "في كمبونغ غلام"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sultan_Mosque%2C_Singapore.jpg/1280px-Sultan_Mosque%2C_Singapore.jpg",
+     "author": "Johan Jönsson (Julle)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sultan_Mosque%2C_Singapore.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sultan_Mosque_Singapore.jpg/1280px-Sultan_Mosque_Singapore.jpg",
+     "author": "Philip Nalangan",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sultan_Mosque_Singapore.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Masjid_Sultan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-siloso-beach",
+   "type": "landmark",
+   "name": "شاطئ سيلوسو",
+   "nameEn": "Siloso Beach",
+   "region": "سنتوسا",
+   "regionEn": "Sentosa",
+   "city": "سنتوسا",
+   "cityEn": "Sentosa",
+   "category": "طبيعي",
+   "lat": 1.257,
+   "lng": 103.811,
+   "summary": "شاطئ رملي للرياضات والمقاهي في سنتوسا.",
+   "summaryEn": "Sandy beach for sports and cafes on Sentosa.",
+   "description": "شاطئ برمال ذهبية وأنشطة مائية وملاعب كرة طائرة ومقاهٍ شاطئية، قرب حصن سيلوسو التاريخي وتلفريك الجزيرة.",
+   "history": "طُوّر ضمن منتجعات سنتوسا منذ السبعينيات.",
+   "importance": "أشهر شواطئ سنتوسا الحيوية.",
+   "facts": [
+    "في جزيرة سنتوسا",
+    "أنشطة مائية ومقاهٍ",
+    "قرب حصن سيلوسو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Siloso_Beach%2C_Sentosa.JPG/1280px-Siloso_Beach%2C_Sentosa.JPG",
+     "author": "Grayswoodsurrey",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Siloso_Beach%2C_Sentosa.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Siloso_Beach%2C_Sentosa%2C_Singapur.jpg/1280px-Siloso_Beach%2C_Sentosa%2C_Singapur.jpg",
+     "author": "Fry72 (Karel Frydrýšek)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Siloso_Beach%2C_Sentosa%2C_Singapur.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Siloso_Beach"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-universal-studios",
+   "type": "landmark",
+   "name": "يونيفرسال ستوديوز سنغافورة",
+   "nameEn": "Universal Studios Singapore",
+   "region": "سنتوسا",
+   "regionEn": "Sentosa",
+   "city": "سنتوسا",
+   "cityEn": "Sentosa",
+   "category": "ترفيهي",
+   "lat": 1.254,
+   "lng": 103.8238,
+   "summary": "مدينة ملاهٍ سينمائية في منتجع وورلد سنتوسا.",
+   "summaryEn": "Movie theme park at Resorts World Sentosa.",
+   "description": "مدينة ملاهٍ بمناطق مستوحاة من أفلام هوليوود وألعاب أفعوانية وعروض، وهي أول يونيفرسال ستوديوز في جنوب شرق آسيا.",
+   "history": "افتُتحت عام 2010 ضمن منتجع وورلد سنتوسا.",
+   "importance": "وجهة الترفيه العائلية الأولى في سنغافورة.",
+   "facts": [
+    "افتُتحت عام 2010",
+    "أول يونيفرسال في جنوب شرق آسيا",
+    "في سنتوسا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Universal_Studios_Singapore_globe_%28125026%29.jpg/1280px-Universal_Studios_Singapore_globe_%28125026%29.jpg",
+     "author": "Moheen Reeyad",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Universal_Studios_Singapore_globe_%28125026%29.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Universal_Studios_Singapore_globe%2C_20240206_1324_6457.jpg/1280px-Universal_Studios_Singapore_globe%2C_20240206_1324_6457.jpg",
+     "author": "Jakub Hałun",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Universal_Studios_Singapore_globe%2C_20240206_1324_6457.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Universal_Studios_Singapore"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-jewel-changi",
+   "type": "landmark",
+   "name": "جوهرة تشانغي",
+   "nameEn": "Jewel Changi Airport",
+   "region": "الشرق",
+   "regionEn": "East",
+   "city": "تشانغي",
+   "cityEn": "Changi",
+   "category": "حديث",
+   "lat": 1.3602,
+   "lng": 103.9896,
+   "summary": "شلال داخلي عملاق وغابة داخل مطار تشانغي.",
+   "summaryEn": "Giant indoor waterfall and forest at Changi Airport.",
+   "description": "قبة زجاجية فيها أعلى شلال داخلي في العالم يهبط وسط غابة مطيرة داخلية وحدائق معلقة ومتاجر، ملحقة بمطار تشانغي.",
+   "history": "افتُتحت عام 2019 وأصبحت معلماً سياحياً بحد ذاتها.",
+   "importance": "أيقونة مطارات العالم الحديثة.",
+   "facts": [
+    "افتُتحت عام 2019",
+    "فيها أعلى شلال داخلي بالعالم",
+    "ملحقة بمطار تشانغي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Jewel_Changi_Airport_waterfall.jpg/1280px-Jewel_Changi_Airport_waterfall.jpg",
+     "author": "Nigos",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jewel_Changi_Airport_waterfall.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Jewel_Changi_Airport_Waterfall.jpg/1280px-Jewel_Changi_Airport_Waterfall.jpg",
+     "author": "Jorge Láscar",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jewel_Changi_Airport_Waterfall.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jewel_Changi_Airport"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-east-coast-park",
+   "type": "landmark",
+   "name": "متنزه الساحل الشرقي",
+   "nameEn": "East Coast Park",
+   "region": "الشرق",
+   "regionEn": "East",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "طبيعي",
+   "lat": 1.3008,
+   "lng": 103.912,
+   "summary": "شاطئ ومتنزه طويل لركوب الدراجات والشواء.",
+   "summaryEn": "Long beach park for cycling and barbecues.",
+   "description": "متنزه ساحلي بطول أكثر من عشرة كيلومترات برمال وأشجار ومسارات دراجات ومراكز أطعمة بحرية، يقصده الأهالي في عطلاتهم.",
+   "history": "أُنشئ على أراضٍ مستصلحة منذ السبعينيات.",
+   "importance": "متنفس سنغافورة الساحلي الشعبي.",
+   "facts": [
+    "طوله أكثر من 10 كيلومترات",
+    "مسارات دراجات وشواء",
+    "على أراضٍ مستصلحة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Beach_at_East_Coast_Park%2C_Singapore_-_20050809-01.jpg/1280px-Beach_at_East_Coast_Park%2C_Singapore_-_20050809-01.jpg",
+     "author": "BertholdD.",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Beach_at_East_Coast_Park%2C_Singapore_-_20050809-01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Beach_at_East_Coast_Park_Singapore.jpg/1280px-Beach_at_East_Coast_Park_Singapore.jpg",
+     "author": "AnamikaWrites",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Beach_at_East_Coast_Park_Singapore.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/East_Coast_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-botanic-gardens",
+   "type": "landmark",
+   "name": "الحدائق النباتية",
+   "nameEn": "Singapore Botanic Gardens",
+   "region": "الشمال والطبيعة",
+   "regionEn": "North and Nature",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "طبيعي",
+   "lat": 1.3138,
+   "lng": 103.8159,
+   "summary": "حدائق استوائية عمرها أكثر من 160 عاماً وتراث عالمي.",
+   "summaryEn": "Tropical gardens over 160 years old, a World Heritage site.",
+   "description": "حدائق واسعة ببحيرات وغابة مطيرة وحديقة أوركيد وطنية تضم آلاف الأنواع، وهي أول موقع تراث عالمي لليونسكو في سنغافورة.",
+   "history": "تأسست عام 1859 وأُدرجت تراثاً عالمياً عام 2015.",
+   "importance": "رئة سنغافورة الخضراء وتراثها العالمي الوحيد.",
+   "facts": [
+    "تأسست عام 1859",
+    "تراث عالمي منذ 2015",
+    "فيها حديقة الأوركيد الوطنية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Singapore_Botanic_Gardens_-_VIP_Orchid_Garden_-_Aranda_Mark_Rutte_-_2022-12-12.jpg/1280px-Singapore_Botanic_Gardens_-_VIP_Orchid_Garden_-_Aranda_Mark_Rutte_-_2022-12-12.jpg",
+     "author": "Sjenghai",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Singapore_Botanic_Gardens_-_VIP_Orchid_Garden_-_Aranda_Mark_Rutte_-_2022-12-12.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/In_the_National_Orchid_Garden_of_the_Singapore_Botanic_Gardens_in_Singapore.jpg/1280px-In_the_National_Orchid_Garden_of_the_Singapore_Botanic_Gardens_in_Singapore.jpg",
+     "author": "Tim Adams",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:In_the_National_Orchid_Garden_of_the_Singapore_Botanic_Gardens_in_Singapore.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-zoo",
+   "type": "landmark",
+   "name": "حديقة حيوان سنغافورة",
+   "nameEn": "Singapore Zoo",
+   "region": "الشمال والطبيعة",
+   "regionEn": "North and Nature",
+   "city": "مانداي",
+   "cityEn": "Mandai",
+   "category": "طبيعي",
+   "lat": 1.4043,
+   "lng": 103.793,
+   "summary": "حديقة حيوان بخنادق مفتوحة في غابة مانداي.",
+   "summaryEn": "Open-concept zoo in Mandai rainforest.",
+   "description": "حديقة تعرض الحيوانات في بيئات طبيعية بلا أقفاص ظاهرة، فيها أورانغوتان وزرافات وفطور مع الأورانغوتان الشهير.",
+   "history": "افتُتحت عام 1973 وتُعد من أفضل حدائق حيوان العالم.",
+   "importance": "نموذج عالمي لحدائق الحيوان المفتوحة.",
+   "facts": [
+    "افتُتحت عام 1973",
+    "بيئات مفتوحة بلا أقفاص",
+    "في غابة مانداي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Orangutan_Singapore_zoo_01.jpg/1280px-Orangutan_Singapore_zoo_01.jpg",
+     "author": "Emcc83",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Orangutan_Singapore_zoo_01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Orangutan_Singapore_zoo_04.jpg/1280px-Orangutan_Singapore_zoo_04.jpg",
+     "author": "Emcc83",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Orangutan_Singapore_zoo_04.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Singapore_Zoo"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-pulau-ubin",
+   "type": "landmark",
+   "name": "جزيرة أوبين",
+   "nameEn": "Pulau Ubin",
+   "region": "الشمال والطبيعة",
+   "regionEn": "North and Nature",
+   "city": "بولاو أوبين",
+   "cityEn": "Pulau Ubin",
+   "category": "طبيعي",
+   "lat": 1.41,
+   "lng": 103.96,
+   "summary": "جزيرة ريفية بقرى قديمة ودراجات ومانغروف.",
+   "summaryEn": "Rustic island with old villages, cycling and mangroves.",
+   "description": "جزيرة شمالية شرقيّة حافظت على قرى كامبونغ قديمة ومسارات دراجات وبحيرات محاجر وأراضي رطبة تشيخ جاوا الغنية بالحياة البحرية.",
+   "history": "كانت مركز تعدين غرانيت، وبقيت على حالها الريفية مع تطوير بقية سنغافورة.",
+   "importance": "صورة سنغافورة القديمة قبل الحداثة.",
+   "facts": [
+    "قرى كامبونغ قديمة",
+    "أراضي تشيخ جاوا الرطبة",
+    "تُزار بالدراجات والقوارب"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/House_near_the_northern_coast_of_Pulau_Ubin%2C_Singapore_-_20050803.jpg/1280px-House_near_the_northern_coast_of_Pulau_Ubin%2C_Singapore_-_20050803.jpg",
+     "author": "BertholdD.",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:House_near_the_northern_coast_of_Pulau_Ubin%2C_Singapore_-_20050803.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Beachside_house%2C_Pulau_Ubin%2C_Singapore_-_20070211.jpg/1280px-Beachside_house%2C_Pulau_Ubin%2C_Singapore_-_20070211.jpg",
+     "author": "alex.ch",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Beachside_house%2C_Pulau_Ubin%2C_Singapore_-_20070211.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pulau_Ubin"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-haw-par-villa",
+   "type": "landmark",
+   "name": "فيلا هاو بار",
+   "nameEn": "Haw Par Villa",
+   "region": "الغرب",
+   "regionEn": "West",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "ثقافي",
+   "lat": 1.2822,
+   "lng": 103.782,
+   "summary": "حديقة تماثيل أسطورية صينية ملوّنة.",
+   "summaryEn": "Colourful Chinese mythological statue park.",
+   "description": "حديقة فيها أكثر من ألف تمثال ومشهد من الأساطير والفولكلور الصيني، أشهرها مشاهد محاكم الجحيم العشر التعليمية.",
+   "history": "بناها الأخوان هاو بار عام 1937 مروّجا بلسم النمر الشهير.",
+   "importance": "أغرب معالم سنغافورة التراثية وأكثرها فرادة.",
+   "facts": [
+    "بُنيت عام 1937",
+    "أكثر من 1000 تمثال",
+    "من إنشاء أخوي هاو بار"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/A_walk_in_Haw_Par_Villa_Singapore_%282025%29_-_img_65.jpg/1280px-A_walk_in_Haw_Par_Villa_Singapore_%282025%29_-_img_65.jpg",
+     "author": "Chainwit.",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:A_walk_in_Haw_Par_Villa_Singapore_%282025%29_-_img_65.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/A_walk_in_Haw_Par_Villa_Singapore_%282025%29_-_img_43.jpg/1280px-A_walk_in_Haw_Par_Villa_Singapore_%282025%29_-_img_43.jpg",
+     "author": "Chainwit.",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:A_walk_in_Haw_Par_Villa_Singapore_%282025%29_-_img_43.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Haw_Par_Villa"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "sg-hotel-raffles",
+   "type": "hotel",
+   "name": "فندق رافلز سنغافورة",
+   "nameEn": "Raffles Singapore",
+   "region": "مارينا باي والوسطى",
+   "regionEn": "Marina Bay and Central",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "فندق",
+   "lat": 1.2948,
+   "lng": 103.8545,
+   "summary": "فندق استعماري تاريخي منذ 1887.",
+   "summaryEn": "Historic colonial hotel since 1887.",
+   "description": "يقع فندق رافلز سنغافورة في سنغافورة ضمن منطقة مارينا باي والوسطى، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سنغافورة يستقبل زوار منطقة مارينا باي والوسطى.",
+   "importance": "خيار إقامة لزوار سنغافورة ومعالم مارينا باي والوسطى.",
+   "facts": [
+    "يقع في سنغافورة",
+    "ضمن منطقة مارينا باي والوسطى",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/RafflesHotel-Singapore-20041025.jpg/1280px-RafflesHotel-Singapore-20041025.jpg",
+     "author": "Velela.",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:RafflesHotel-Singapore-20041025.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Raffles_Hotel"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-hotel-marina-bay-sands",
+   "type": "hotel",
+   "name": "فندق مارينا باي ساندز",
+   "nameEn": "Marina Bay Sands Hotel",
+   "region": "مارينا باي والوسطى",
+   "regionEn": "Marina Bay and Central",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "فندق",
+   "lat": 1.2836,
+   "lng": 103.8607,
+   "summary": "فندق الأبراج الثلاثة والمسبح السماوي.",
+   "summaryEn": "Hotel of the three towers and sky pool.",
+   "description": "يقع فندق مارينا باي ساندز في سنغافورة ضمن منطقة مارينا باي والوسطى، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سنغافورة يستقبل زوار منطقة مارينا باي والوسطى.",
+   "importance": "خيار إقامة لزوار سنغافورة ومعالم مارينا باي والوسطى.",
+   "facts": [
+    "يقع في سنغافورة",
+    "ضمن منطقة مارينا باي والوسطى",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Singapore_%28SG%29%2C_Marina_Bay_Sands_Hotel_--_2019_--_4535.jpg/1280px-Singapore_%28SG%29%2C_Marina_Bay_Sands_Hotel_--_2019_--_4535.jpg",
+     "author": "Dietmar Rabich",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Singapore_%28SG%29%2C_Marina_Bay_Sands_Hotel_--_2019_--_4535.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Marina_Bay_Sands"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-hotel-fullerton",
+   "type": "hotel",
+   "name": "فندق فوليرتون",
+   "nameEn": "The Fullerton Hotel Singapore",
+   "region": "مارينا باي والوسطى",
+   "regionEn": "Marina Bay and Central",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "فندق",
+   "lat": 1.2865,
+   "lng": 103.853,
+   "summary": "فندق في مبنى البريد العام التاريخي على الخليج.",
+   "summaryEn": "Hotel in the historic General Post Office on the bay.",
+   "description": "يقع فندق فوليرتون في سنغافورة ضمن منطقة مارينا باي والوسطى، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سنغافورة يستقبل زوار منطقة مارينا باي والوسطى.",
+   "importance": "خيار إقامة لزوار سنغافورة ومعالم مارينا باي والوسطى.",
+   "facts": [
+    "يقع في سنغافورة",
+    "ضمن منطقة مارينا باي والوسطى",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Aerial_photographs_of_The_Fullerton_Hotel_of_Singapore_at_night.jpg/1280px-Aerial_photographs_of_The_Fullerton_Hotel_of_Singapore_at_night.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_The_Fullerton_Hotel_of_Singapore_at_night.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Fullerton_Hotel_Singapore"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-hotel-capella",
+   "type": "hotel",
+   "name": "كابيلا سنغافورة",
+   "nameEn": "Capella Singapore",
+   "region": "سنتوسا",
+   "regionEn": "Sentosa",
+   "city": "سنتوسا",
+   "cityEn": "Sentosa",
+   "category": "فندق",
+   "lat": 1.249,
+   "lng": 103.824,
+   "summary": "منتجع في مبانٍ استعمارية وسط غابة سنتوسا.",
+   "summaryEn": "Resort in colonial buildings amid Sentosa greenery.",
+   "description": "يقع كابيلا سنغافورة في سنتوسا ضمن منطقة سنتوسا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سنتوسا يستقبل زوار منطقة سنتوسا.",
+   "importance": "خيار إقامة لزوار سنتوسا ومعالم سنتوسا.",
+   "facts": [
+    "يقع في سنتوسا",
+    "ضمن منطقة سنتوسا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Capella_Singapore_aerial_view.jpg",
+     "author": "dronepicr",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Capella_Singapore_aerial_view.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Capella_Singapore"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-hotel-shangri-la",
+   "type": "hotel",
+   "name": "شانغريلا سنغافورة",
+   "nameEn": "Shangri-La Singapore",
+   "region": "الشمال والطبيعة",
+   "regionEn": "North and Nature",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "فندق",
+   "lat": 1.311,
+   "lng": 103.826,
+   "summary": "فندق بحدائق استوائية قرب أورشارد.",
+   "summaryEn": "Hotel with tropical gardens near Orchard.",
+   "description": "يقع شانغريلا سنغافورة في سنغافورة ضمن منطقة الشمال والطبيعة، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سنغافورة يستقبل زوار منطقة الشمال والطبيعة.",
+   "importance": "خيار إقامة لزوار سنغافورة ومعالم الشمال والطبيعة.",
+   "facts": [
+    "يقع في سنغافورة",
+    "ضمن منطقة الشمال والطبيعة",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Breakfast_time_by_the_pool%2C_Shangri-La_Hotel_Singapore_-_20120826.jpg/1280px-Breakfast_time_by_the_pool%2C_Shangri-La_Hotel_Singapore_-_20120826.jpg",
+     "author": "Andrew Thomas from Shrewsbury, UK.",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Breakfast_time_by_the_pool%2C_Shangri-La_Hotel_Singapore_-_20120826.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Shangri-La_Singapore"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-hotel-ritz-millenia",
+   "type": "hotel",
+   "name": "ريتز كارلتون ميلينيا",
+   "nameEn": "The Ritz-Carlton, Millenia Singapore",
+   "region": "مارينا باي والوسطى",
+   "regionEn": "Marina Bay and Central",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "فندق",
+   "lat": 1.2915,
+   "lng": 103.8605,
+   "summary": "فندق يطل على خليج مارينا وأفق المدينة.",
+   "summaryEn": "Hotel overlooking Marina Bay and the skyline.",
+   "description": "يقع ريتز كارلتون ميلينيا في سنغافورة ضمن منطقة مارينا باي والوسطى، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سنغافورة يستقبل زوار منطقة مارينا باي والوسطى.",
+   "importance": "خيار إقامة لزوار سنغافورة ومعالم مارينا باي والوسطى.",
+   "facts": [
+    "يقع في سنغافورة",
+    "ضمن منطقة مارينا باي والوسطى",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Inside_of_The_Greenhouse_Restaurant_with_vertical_symmetry_impression_at_the_hotel_The_Ritz-Carlton_Millenia_Singapore.jpg/1280px-Inside_of_The_Greenhouse_Restaurant_with_vertical_symmetry_impression_at_the_hotel_The_Ritz-Carlton_Millenia_Singapore.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Inside_of_The_Greenhouse_Restaurant_with_vertical_symmetry_impression_at_the_hotel_The_Ritz-Carlton_Millenia_Singapore.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Ritz-Carlton,_Millenia_Singapore"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "sg-hotel-pan-pacific",
+   "type": "hotel",
+   "name": "بان باسيفيك سنغافورة",
+   "nameEn": "Pan Pacific Singapore",
+   "region": "مارينا باي والوسطى",
+   "regionEn": "Marina Bay and Central",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "فندق",
+   "lat": 1.2919,
+   "lng": 103.858,
+   "summary": "فندق في مارينا سنتر قرب الخليج.",
+   "summaryEn": "Hotel at Marina Centre near the bay.",
+   "description": "يقع بان باسيفيك سنغافورة في سنغافورة ضمن منطقة مارينا باي والوسطى، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سنغافورة يستقبل زوار منطقة مارينا باي والوسطى.",
+   "importance": "خيار إقامة لزوار سنغافورة ومعالم مارينا باي والوسطى.",
+   "facts": [
+    "يقع في سنغافورة",
+    "ضمن منطقة مارينا باي والوسطى",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Pan_Pacific_Singapore_Hotel.jpg/1280px-Pan_Pacific_Singapore_Hotel.jpg",
+     "author": "BenTanXiaoMing",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pan_Pacific_Singapore_Hotel.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pan_Pacific_Singapore"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "sg-odette",
+   "type": "restaurant",
+   "name": "مطعم أوديت",
+   "nameEn": "Odette",
+   "region": "مارينا باي والوسطى",
+   "regionEn": "Marina Bay and Central",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "مطبخ فرنسي حديث",
+   "cuisine": "مطبخ فرنسي حديث",
+   "cuisineEn": "Modern French",
+   "lat": 1.2903,
+   "lng": 103.8519,
+   "summary": "مطبخ فرنسي حديث في المعرض الوطني مدرج في دليل ميشلان.",
+   "summaryEn": "Modern French restaurant at the National Gallery listed in the MICHELIN Guide.",
+   "description": "يقع مطعم أوديت في سنغافورة ضمن منطقة مارينا باي والوسطى، ويقدم مطبخ فرنسي حديث. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في سنغافورة يستقبل زوار منطقة مارينا باي والوسطى.",
+   "importance": "خيار طعام موثق لزوار سنغافورة ومعالم مارينا باي والوسطى.",
+   "facts": [
+    "يقع في سنغافورة",
+    "المطبخ: مطبخ فرنسي حديث",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide – Singapore",
+     "url": "https://guide.michelin.com/sg/en"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "sg-les-amis",
+   "type": "restaurant",
+   "name": "مطعم ليه أمي",
+   "nameEn": "Les Amis",
+   "region": "مارينا باي والوسطى",
+   "regionEn": "Marina Bay and Central",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "مطبخ فرنسي",
+   "cuisine": "مطبخ فرنسي",
+   "cuisineEn": "French",
+   "lat": 1.304,
+   "lng": 103.832,
+   "summary": "مطبخ فرنسي راقٍ في أورشارد مدرج في دليل ميشلان.",
+   "summaryEn": "Fine French restaurant on Orchard listed in the MICHELIN Guide.",
+   "description": "يقع مطعم ليه أمي في سنغافورة ضمن منطقة مارينا باي والوسطى، ويقدم مطبخ فرنسي. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في سنغافورة يستقبل زوار منطقة مارينا باي والوسطى.",
+   "importance": "خيار طعام موثق لزوار سنغافورة ومعالم مارينا باي والوسطى.",
+   "facts": [
+    "يقع في سنغافورة",
+    "المطبخ: مطبخ فرنسي",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide – Singapore",
+     "url": "https://guide.michelin.com/sg/en"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "sg-zen",
+   "type": "restaurant",
+   "name": "مطعم زين",
+   "nameEn": "Zén",
+   "region": "الأحياء التراثية",
+   "regionEn": "Heritage Quarters",
+   "city": "سنغافورة",
+   "cityEn": "Singapore",
+   "category": "مطبخ نوردي حديث",
+   "cuisine": "مطبخ نوردي حديث",
+   "cuisineEn": "Modern Nordic",
+   "lat": 1.278,
+   "lng": 103.841,
+   "summary": "مطبخ نوردي حديث في بوكيت باسوه مدرج في دليل ميشلان.",
+   "summaryEn": "Modern Nordic restaurant in Bukit Pasoh listed in the MICHELIN Guide.",
+   "description": "يقع مطعم زين في سنغافورة ضمن منطقة الأحياء التراثية، ويقدم مطبخ نوردي حديث. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في سنغافورة يستقبل زوار منطقة الأحياء التراثية.",
+   "importance": "خيار طعام موثق لزوار سنغافورة ومعالم الأحياء التراثية.",
+   "facts": [
+    "يقع في سنغافورة",
+    "المطبخ: مطبخ نوردي حديث",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide – Singapore",
+     "url": "https://guide.michelin.com/sg/en"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الدولار السنغافوري (SGD)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
+}
