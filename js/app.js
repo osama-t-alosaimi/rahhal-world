@@ -26,7 +26,7 @@ var T = {
     locateFail: "تعذّر تحديد الموقع", results: "نتيجة", noResults: "لا نتائج مطابقة — جرّب كلمة أخرى أو غيّر الفلاتر.",
     aboutCountry: "عن الدولة", heritage: "التراث والحضارات", regionsCities: "المناطق والمدن",
     explore: "استكشف", capital: "العاصمة", priceOnContact: "السعر عند التواصل", perNight: "/ ليلة",
-    directions: "الاتجاهات", openMap: "فتح في الخرائط", listen: "استمع", stop: "إيقاف",
+    directions: "الاتجاهات", openMap: "في خرائط جوجل", listen: "استمع", stop: "إيقاف",
     favorite: "المفضلة", visited: "زرتها", addPlan: "أضف لخطة", share: "مشاركة",
     description: "عن المكان", history: "التاريخ", importance: "الأهمية", facts: "حقائق سريعة",
     location: "الموقع", rooms: "الغرف والأجنحة", amenities: "المرافق", contact: "التواصل",
@@ -72,7 +72,7 @@ var T = {
     locateFail: "Could not get your location", results: "results", noResults: "No matches — try another word or filter.",
     aboutCountry: "About the country", heritage: "Heritage & civilizations", regionsCities: "Regions & cities",
     explore: "Explore", capital: "Capital", priceOnContact: "Price on request", perNight: "/ night",
-    directions: "Directions", openMap: "Open in Maps", listen: "Listen", stop: "Stop",
+    directions: "Directions", openMap: "In Google Maps", listen: "Listen", stop: "Stop",
     favorite: "Favorite", visited: "Visited", addPlan: "Add to plan", share: "Share",
     description: "About this place", history: "History", importance: "Why it matters", facts: "Quick facts",
     location: "Location", rooms: "Rooms & suites", amenities: "Amenities", contact: "Contact",
@@ -126,7 +126,7 @@ function langMeta(code) {
 function isRTL() { return langMeta().dir === "rtl"; }
 var state = {
   lang: LANGS.some(function (l) { return l.code === store.get("lang", "ar"); }) ? store.get("lang", "ar") : "ar",
-  theme: store.get("theme", "light") === "dark" ? "dark" : "light", /* فاتح افتراضياً دائماً */
+  theme: store.get("theme", "light"), wallpaper: store.get("wallpaper", "sand"),
   index: null, packs: {}, country: store.get("country", null),
   tab: "landmarks", section: null, query: "", region: "", category: "", sort: "featured",
   pos: null, geoCountry: null, locDenied: false, heroTimer: null, speaking: false
@@ -444,7 +444,8 @@ window.addEventListener("popstate", function () {
 function applyChrome() {
   document.documentElement.lang = state.lang;
   document.documentElement.dir = langMeta().dir;
-  document.documentElement.dataset.theme = state.theme;
+  document.documentElement.dataset.theme = state.theme === "auto" ? (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : state.theme;
+  document.documentElement.dataset.wallpaper = state.wallpaper || "sand";
   $("#brandName").textContent = t("app");
   document.title = state.lang === "ar" ? t("app") + " | Rahhal World" : "Rahhal World";
   $("#btnBack").hidden = stack.length <= 1;
@@ -504,6 +505,20 @@ function drawerItem(icon, label, sub, action, extra) {
   return '<button class="drawer-item" data-action="' + action + '">' + icon +
     '<span class="grow">' + esc(label) + (sub ? "<small>" + esc(sub) + "</small>" : "") + "</span>" + (extra || "") + "</button>";
 }
+
+function wallpaperLabel(){var m={sand:["رمال ذهبية","Golden sand"],sea:["بحر فيروزي","Turquoise sea"],night:["ليل النجوم","Starry night"],palm:["واحة خضراء","Green oasis"]};return (m[state.wallpaper]||m.sand)[state.lang==="ar"?0:1];}
+function drawerAchievementsHTML(){
+  var visited=store.get("visited",[]),fav=store.get("favorites",[]),plans=store.get("plans",[]);
+  var countries={}; visited.concat(fav).forEach(function(k){countries[String(k).split(":")[0]]=1;});
+  var nc=Object.keys(countries).length, score=visited.length*10+fav.length*3+plans.length*15+nc*20;
+  var lvl=score>=300?["رحّال أسطوري","Legendary traveller"]:score>=150?["رحّال خبير","Expert traveller"]:score>=60?["مستكشف نشط","Active explorer"]:score>0?["بداية الرحلة","Journey begun"]:["رحلتك تبدأ هنا","Your journey starts here"];
+  var pct=Math.min(100,score/3);
+  var recent=store.get("recentPlaces",[]).slice(0,4);
+  return '<div class="ach-card"><div class="ach-top"><span class="ach-badge">🏅</span><span class="grow"><b>'+esc(lvl[state.lang==="ar"?0:1])+'</b><small>'+score+' '+(state.lang==="ar"?"نقطة سفر":"travel points")+'</small></span></div>'+
+  '<div class="ach-bar"><i style="width:'+pct+'%"></i></div>'+
+  '<div class="ach-stats"><span>🌍 '+nc+'<small>'+(state.lang==="ar"?"دولة":"countries")+'</small></span><span>📍 '+visited.length+'<small>'+(state.lang==="ar"?"معلم زاره":"visited")+'</small></span><span>🧭 '+plans.length+'<small>'+(state.lang==="ar"?"خطة":"plans")+'</small></span></div>'+
+  (recent.length?'<div class="ach-recent">'+recent.map(function(r){return '<button data-recent="'+esc(r.code)+':'+esc(r.id)+'">'+(r.img?'<img src="'+esc(r.img)+'" alt="" loading="lazy">':'')+'<small>'+esc(r.name)+'</small></button>';}).join("")+'</div>':"")+'</div>';
+}
 function renderDrawer() {
   var notif = store.get("notifications", false);
   var cur = state.country && countryMeta(state.country);
@@ -517,27 +532,36 @@ function renderDrawer() {
        إن كان هو الدولة الحالية المعروضة أصلاً */
     '<div class="drawer-item">' + ICON.bell + '<span class="grow">' + t("notifications") + "<small>" + t("notifSub") + '</small></span>' +
       '<label class="switch"><input type="checkbox" id="notifToggle"' + (notif ? " checked" : "") + '><i></i></label></div>' +
+    drawerAchievementsHTML() +
     '<div class="drawer-sep"></div>' +
+    drawerItem(ICON.plan, t("myPlans"), String(store.get("plans", []).length), "plans") +
     drawerItem(ICON.bookmark, t("myFavorites"), String(store.get("favorites", []).length), "favorites") +
     drawerItem(ICON.heart, t("myLikes"), String(store.get("likes", []).length), "likes") +
     drawerItem(ICON.plus, t("mySuggestions"), String(store.get("suggestions", []).length), "suggestions") +
     drawerItem(ICON.check, t("myVisited"), String(store.get("visited", []).length), "visited") +
+    drawerItem(ICON.help, state.lang === "ar" ? "تعليقاتي" : "My comments", String(Object.keys(store.get("comments", {})).length), "mycomments") +
     '<div class="drawer-sep"></div>' +
     drawerItem(ICON.lang, t("language"), langMeta().label, "language") +
-    drawerItem(ICON.sun, t("appearance"), state.theme === "dark" ? t("dark") : t("light"), "theme") +
+    drawerItem(ICON.sun, t("appearance"), state.theme === "dark" ? t("dark") : state.theme === "auto" ? (state.lang === "ar" ? "تلقائي" : "Auto") : t("light"), "theme") +
+    drawerItem(ICON.globe, state.lang === "ar" ? "الخلفية والرسومات" : "Background & art", wallpaperLabel(), "wallpaper") +
     drawerItem(ICON.gear, t("settings"), "", "settings") +
     drawerItem(ICON.bell, t("advertise"), "", "advertise") +
     drawerItem(ICON.help, t("support"), "", "support");
   $("#drawer").querySelectorAll("[data-action]").forEach(function (b) {
     b.addEventListener("click", function () { drawerAction(b.dataset.action); });
   });
+  $("#drawer").querySelectorAll("[data-recent]").forEach(function(b){b.addEventListener("click",function(){var p=b.dataset.recent.split(":");closeDrawer();nav({view:"place",code:p[0],id:p.slice(1).join(":")});});});
   $("#notifToggle").addEventListener("change", function (e) { setNotifications(e.target.checked, e.target); });
 }
 function drawerAction(a) {
   if (a === "locate") { closeDrawer(); locate(false); return; }
   if (a === "country" || a === "language") { closeDrawer(); openSheet(); return; }
+  if (a === "wallpaper") {
+    var ws=["sand","sea","night","palm"]; state.wallpaper=ws[(ws.indexOf(state.wallpaper)+1)%ws.length];
+    store.set("wallpaper", state.wallpaper); applyChrome(); renderDrawer(); toast(wallpaperLabel()); return;
+  }
   if (a === "theme") {
-    state.theme = state.theme === "dark" ? "light" : "dark";
+    state.theme = state.theme === "light" ? "dark" : state.theme === "dark" ? "auto" : "light";
     store.set("theme", state.theme); applyChrome(); renderDrawer(); return;
   }
   closeDrawer();
@@ -1379,7 +1403,8 @@ function renderCountry(app, code) {
     wireGalleries(app); wireChangeCountry(app);
     var clb = $("#countryListenBtn", app);
     if (clb) clb.addEventListener("click", function () {
-      speak(state.lang === "ar" ? [pack.name, pack.about].filter(Boolean).join(". ") : [pack.nameEn || pack.name].join(". "));
+      if (pack.audio && pack.audio.ar) playFileAudio(pack.audio.ar.file, clb);
+      else speak(state.lang === "ar" ? [pack.name, pack.about].filter(Boolean).join(". ") : [pack.nameEn || pack.name].join(". "));
     });
     app.querySelectorAll("[data-region]").forEach(function (b) {
       b.addEventListener("click", function () { nav({ view: "region", code: code, region: b.dataset.region }); });
@@ -1626,6 +1651,17 @@ function openShareSheet(code, p) {
   });
 }
 
+var fileAudio=null,fileAudioBtn=null;
+function playFileAudio(src,btn){
+  if(fileAudio && fileAudioBtn===btn && !fileAudio.paused){fileAudio.pause();btn.innerHTML=ICON.sound+t("listen");return;}
+  if(fileAudio && fileAudioBtn===btn && fileAudio.paused && fileAudio.src){fileAudio.play();btn.innerHTML=ICON.sound+t("stop");return;}
+  stopAudio(); if(fileAudio)fileAudio.pause();
+  fileAudio=new Audio(src); fileAudio.preload="none"; fileAudioBtn=btn;
+  btn.innerHTML=ICON.sound+t("stop");
+  fileAudio.addEventListener("ended",function(){btn.innerHTML=ICON.sound+t("listen");});
+  fileAudio.addEventListener("error",function(){btn.innerHTML=ICON.sound+t("listen");toast(state.lang==="ar"?"تعذر تحميل الصوت، تحقق من الاتصال":"Audio failed to load");});
+  fileAudio.play().catch(function(){btn.innerHTML=ICON.sound+t("listen");});
+}
 var currentAudio = null;
 function fmtTime(sec) { sec = Math.max(0, Math.floor(sec || 0)); return Math.floor(sec / 60) + ":" + ("0" + (sec % 60)).slice(-2); }
 function stopAudio() { if (currentAudio) { try { currentAudio.pause(); } catch (e) {} currentAudio = null; } }
@@ -1662,7 +1698,9 @@ function wireAudio(p, pack) {
     return next === null ? 0 : next - start;
   }
   var sources = [];
-  if (inApp) sources.push({ src: a.file, offset: 0, dur: a.duration || 0 });
+  if (web.url) sources.push({ src: web.url, offset: 0, dur: a.duration || 0 });
+  else if (a.file && a.webFile) sources.push({ src: a.file, offset: 0, dur: a.duration || 0 });
+  if (inApp && a.file && !a.webFile) sources.push({ src: a.file, offset: 0, dur: a.duration || 0 });
   if (web.spriteUrl && web.spritePublishedInRepo) sources.push({ src: web.spriteUrl, offset: web.spriteStartSec || 0, dur: a.duration || spriteDuration() });
   var srcIdx = -1, offset = 0, dur = sources.length ? sources[0].dur : 0, wantPlay = false, ttsMode = !sources.length;
   function showTime(cur) {
@@ -1743,12 +1781,16 @@ function renderPlace(app, code, id) {
     var p = findPlace(code, id);
     if (!p) { app.innerHTML = '<div class="empty">' + t("noResults") + "</div>"; return; }
     var key = keyOf(code, id);
+    (function(){var rec=store.get("recentPlaces",[]).filter(function(r){return !(r.code===code&&r.id===id);});
+      rec.unshift({code:code,id:id,name:p.name,img:(placeImages(p)[0]||{}).url||""});
+      store.set("recentPlaces",rec.slice(0,8));})();
     var fav = store.get("favorites", []).indexOf(key) !== -1;
     var liked = store.get("likes", []).indexOf(key) !== -1;
     var vis = store.get("visited", []).indexOf(key) !== -1;
     var images = placeImages(p);
     var isHotel = p.type === "hotel";
-    var mapUrl = p.mapUrl || (p.lat != null && p.lng != null ? "https://www.google.com/maps/search/?api=1&query=" + p.lat + "," + p.lng : "");
+    var gQuery = encodeURIComponent([p.nameEn || p.name, p.cityEn || p.city, pack.nameEn || pack.name].filter(Boolean).join(" "));
+    var mapUrl = "https://www.google.com/maps/search/?api=1&query=" + gQuery + (p.lat != null && p.lng != null ? "&center=" + p.lat + "," + p.lng : "");
     var dirUrl = p.lat != null && p.lng != null ? "https://www.google.com/maps/dir/?api=1&destination=" + p.lat + "," + p.lng : mapUrl;
     var phone = String(p.contact || "").replace(/[^\d+]/g, "");
     var waNum = phone.replace(/\D/g, "");
@@ -1836,6 +1878,7 @@ function renderPlace(app, code, id) {
         (p.lat != null && p.lng != null ? '<p class="coords" dir="ltr">' + t("coords") + ": " + (+p.lat).toFixed(5) + ", " + (+p.lng).toFixed(5) + "</p>" : "") +
         '<div class="actions">' +
         ((dirUrl || mapUrl) ? '<a class="action-btn primary" href="' + esc(dirUrl || mapUrl) + '" target="_blank" rel="noopener">' + ICON.pin + t("openMap") + "</a>" : "") +
+        '<a class="action-btn" target="_blank" rel="noopener" href="https://www.google.com/search?q=' + gQuery + '">' + (state.lang === "ar" ? "بحث جوجل عن المكان" : "Google search") + "</a>" +
         (p.lat != null ? '<button class="action-btn" id="copyCoordsBtn">' + t("copyCoords") + "</button>" : "") +
         (osm ? '<button class="action-btn" id="mapFailBtn">' + t("mapFailBtn") + "</button>" : "") +
         "</div>" +
@@ -2042,6 +2085,13 @@ function sharePlanText(pl,byKey){
   lines.push(((pl.times&&pl.times[k])?pl.times[k]+" · ":"")+nameOf(it.p)+(it.p.city?" · "+it.p.city:""));});
  lines.push(t("app")+" · "+location.origin+location.pathname);
  return lines.join("\n");
+}
+function renderMyComments(app){
+  var all=store.get("comments",{}), keys=Object.keys(all);
+  app.innerHTML='<div class="page-head"><h1>'+(state.lang==="ar"?"تعليقاتي":"My comments")+'</h1></div>'+
+   (keys.length?'<div class="list-rows">'+keys.map(function(k){var p=k.split(":");return '<button class="list-row" data-cplace="'+esc(k)+'"><span class="grow"><b>'+esc(p.slice(1).join(":"))+'</b><small>'+esc((all[k][0]||{}).text||"")+'</small></span></button>';}).join("")+'</div>'
+   :'<div class="empty">'+(state.lang==="ar"?"لا تعليقات بعد":"No comments yet")+'</div>');
+  app.querySelectorAll("[data-cplace]").forEach(function(b){b.addEventListener("click",function(){var p=b.dataset.cplace.split(":");nav({view:"place",code:p[0],id:p.slice(1).join(":")});});});
 }
 function renderPlans(app) {
   var plans = store.get("plans", []);
@@ -2338,6 +2388,7 @@ function render() { stopAudio();
   else if (r.view === "suggestions") renderSuggestions(app);
   else if (r.view === "visited") renderListPage(app, "visited", t("myVisited"), t("emptyVisited"));
   else if (r.view === "plans") renderPlans(app);
+  else if (r.view === "mycomments") renderMyComments(app);
   else if (r.view === "login") renderLogin(app);
   else if (r.view === "settings") renderSettings(app);
   else if (r.view === "advertise") renderAdvertise(app);
@@ -2385,3 +2436,5 @@ function init() {
 }
 document.addEventListener("DOMContentLoaded", init);
 })();
+
+document.querySelectorAll("[data-copy-app]").forEach(function(b){b.addEventListener("click",function(e){e.preventDefault();var u="https://osama-t-alosaimi.github.io/rahhal-world/";if(navigator.clipboard)navigator.clipboard.writeText(u);toast(state.lang==="ar"?"الحساب قريباً، نُسخ رابط التطبيق":"Account coming soon, app link copied");});});
