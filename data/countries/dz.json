@@ -168,6 +168,12 @@
      "title": "الرشتة والمثوم",
      "text": "الرشتة بالدجاج واللفت طبق العاصمة في المناسبات، والمثوم بالحمص واللحم المفروم من أطباقها المعروفة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dz/region-algiers.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -212,6 +218,12 @@
      "title": "الحريرة والكسكس",
      "text": "حريرة الغرب بالطماطم والتوابل تُفتتح بها الموائد، وكسكس بالخضار والماعز في المناسبات."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dz/region-oran-the-west.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -255,6 +267,12 @@
     "food": {
      "title": "الطاجين الحلو",
      "text": "الطاجين الحلو باللحم والبرقوق والمشمش من أطباق تلمسان الاحتفالية، مع حلوى المقروط."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dz/region-tlemcen.opus",
+     "webFile": true
     }
    }
   },
@@ -307,6 +325,12 @@
      "title": "شخشوخة الشرق",
      "text": "الشخشوخة بالمرق الحار والدجاج طبق الشرق الأول في الأعراس والمناسبات الكبرى."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dz/region-constantine-the-east.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -350,6 +374,12 @@
     "food": {
      "title": "الكسكس القبائلي",
      "text": "كسكس بالخضار وزيت الزيتون البكر من جبال القبائل، مع التين المجفف واللبن."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dz/region-b-ja-a-kabylie.opus",
+     "webFile": true
     }
    }
   },
@@ -402,6 +432,12 @@
      "title": "الشخشوخة البسكرية",
      "text": "شخشوخة بسكرية حارة بالفلفل والطماطم، وتمر دقلة نور من واحات بسكرة جنوب الأوراس."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dz/region-aur-s.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -453,6 +489,12 @@
      "title": "الكسكس المزابي",
      "text": "كسكس بالخضار والتمر، وحلويات التمر والرطب من واحات غرداية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dz/region-m-zab-gourara.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -496,6 +538,12 @@
     "food": {
      "title": "الخبز على الرمل",
      "text": "يُخبز خبز التاقلة في الرمل الساخن، ويُشرب الشاي الأخضر على ثلاث دفعات في مجالس الطوارق."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dz/region-hoggar-tamanrasset.opus",
+     "webFile": true
     }
    }
   },
@@ -547,6 +595,12 @@
     "food": {
      "title": "تمر الواحات",
      "text": "تمر جانت وحليب النوق وخبز الرمل أغذية الواحات والقوافل في أقصى الجنوب الشرقي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dz/region-tassili-djanet.opus",
+     "webFile": true
     }
    }
   }
@@ -609,7 +663,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-casbah-algiers.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-casbah-algiers.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-martyrs-memorial",
@@ -668,7 +731,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-martyrs-memorial.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-martyrs-memorial.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-notre-dame-afrique",
@@ -727,7 +799,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-notre-dame-afrique.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-notre-dame-afrique.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-tipaza",
@@ -786,7 +867,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-tipaza.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-tipaza.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-santa-cruz-oran",
@@ -845,7 +935,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-santa-cruz-oran.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-santa-cruz-oran.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-mansourah-tlemcen",
@@ -904,7 +1003,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-mansourah-tlemcen.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-mansourah-tlemcen.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-constantine-bridges",
@@ -963,7 +1071,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-constantine-bridges.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-constantine-bridges.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-djemila",
@@ -1022,7 +1139,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-djemila.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-djemila.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-hippo-annaba",
@@ -1081,7 +1207,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-hippo-annaba.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-hippo-annaba.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-bejaia-yemma",
@@ -1140,7 +1275,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-bejaia-yemma.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-bejaia-yemma.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-timgad",
@@ -1199,7 +1343,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-timgad.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-timgad.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-ghoufi",
@@ -1258,7 +1411,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-ghoufi.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-ghoufi.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-ghardaia-mzab",
@@ -1317,7 +1479,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-ghardaia-mzab.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-ghardaia-mzab.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-timimoun",
@@ -1376,7 +1547,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-timimoun.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-timimoun.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-assekrem",
@@ -1435,7 +1615,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-assekrem.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-assekrem.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-tassili",
@@ -1494,7 +1683,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-tassili.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-tassili.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-djanet-oasis",
@@ -1553,7 +1751,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-djanet-oasis.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-djanet-oasis.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1579,7 +1786,14 @@
     "ضمن منطقة الجزائر العاصمة",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://elaurassi.dz/images/gallery/piscine-700.jpg",
+     "author": "elaurassi.dz",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://elaurassi.dz/ar/galerie/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Algiers",
@@ -1595,7 +1809,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-el-aurassi.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-el-aurassi.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-sofitel-algiers",
@@ -1619,7 +1842,14 @@
     "ضمن منطقة الجزائر العاصمة",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://salam-muslim.com/wp-content/uploads/2026/08/alger-hotel-sofitel-hamma.webp",
+     "author": "salam-muslim.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://salam-muslim.com/voyage/destinations-halal/algerie/alger/hotels/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Algiers",
@@ -1635,7 +1865,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-sofitel-algiers.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-sofitel-algiers.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-marriott-algiers",
@@ -1659,7 +1898,14 @@
     "ضمن منطقة الجزائر العاصمة",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ik.imgkit.net/3vlqs5axxjf/external/https://www.cfmedia.vfmleonardo.com/imageRepo/2/0/189/112/546/2S9B5ELe02fZf5ift0Kg_algmc-exterior-2261_O.jpg?tr=w-922%2Ch-519%2Cfo-auto",
+     "author": "www.successfulmeetings.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.successfulmeetings.com/Meeting-Event-Venues/Algiers-Algeria/Convention-Hotel/Algiers-Marriott-Hotel-Bab-Ezzouar-p55324238"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Bab Ezzouar",
@@ -1675,7 +1921,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-marriott-algiers.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-marriott-algiers.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-sheraton-oran",
@@ -1722,7 +1977,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-sheraton-oran.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-sheraton-oran.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-royal-oran",
@@ -1769,7 +2033,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-royal-oran.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-royal-oran.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-marriott-constantine",
@@ -1793,7 +2066,14 @@
     "ضمن منطقة قسنطينة والشرق",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.intriqjourney.com/wp-content/uploads/2026/04/Constantine-Marriott-Hotel.png",
+     "author": "www.intriqjourney.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.intriqjourney.com/hotels/constantine-marriott-hotel-2/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Constantine",
@@ -1809,7 +2089,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-marriott-constantine.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-marriott-constantine.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-sheraton-annaba",
@@ -1856,7 +2145,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-sheraton-annaba.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-sheraton-annaba.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-tahat-tamanrasset",
@@ -1880,7 +2178,14 @@
     "ضمن منطقة الهقار وتمنراست",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/tvlk/apr-asset/bZSi52mPfjGt5XSA0UTsnnzP9Aa1taHW1q0wgSQYefw=/cloudcontent/fotos/agregadorHotelero/0040/38454/4038454/1.jpg?f=17238016&tr=q-80,c-at_max,w-1280,h-720&_src=imagekit",
+     "author": "www.traveloka.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.traveloka.com/en-au/hotel/algeria/tahat-9000006512221"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Tamanrasset",
@@ -1896,7 +2201,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-tahat-tamanrasset.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-tahat-tamanrasset.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1949,7 +2263,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-el-djenina-algiers.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-el-djenina-algiers.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-dar-yemma-algiers",
@@ -1993,7 +2316,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-dar-yemma-algiers.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-dar-yemma-algiers.opus"
+     }
+    }
+   }
   },
   {
    "id": "dz-le-bardo-algiers",
@@ -2037,7 +2369,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/dz/dz-le-bardo-algiers.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dz/dz-le-bardo-algiers.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/dz/country.opus",
+   "webFile": true
+  }
+ }
 }

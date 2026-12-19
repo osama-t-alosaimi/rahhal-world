@@ -172,6 +172,12 @@
      "title": "الكرواسون وحساء البصل",
      "text": "كرواسون الصباح من المخبز، وباغيت يومي، وحساء بصل بالجبن، وستيك فريت في المقاهي الباريسية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fr/region-ile-de-france.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -215,6 +221,12 @@
     "food": {
      "title": "كاممبير وعصير التفاح",
      "text": "جبن كاممبير وليفارو، وكريمة نورماندي، وعصير تفاح وسيدر من البساتين، ومحار الساحل."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fr/region-normandy.opus",
+     "webFile": true
     }
    }
   },
@@ -260,6 +272,12 @@
      "title": "الكريب والسيدر",
      "text": "كريب الحنطة السوداء المالح (غاليت) وكريب الحلو، وسيدر التفاح، ومأكولات بحرية من موانئ الصيد."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fr/region-brittany.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -303,6 +321,12 @@
     "food": {
      "title": "جبن الماعز ونبيذ اللوار",
      "text": "أجبان ماعز مثل سانت مور، وأسماك نهر اللوار، وكروم سوفينيون وشينين على الضفاف."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fr/region-centre-val-de-loire.opus",
+     "webFile": true
     }
    }
   },
@@ -348,6 +372,12 @@
      "title": "مطبخ ليون",
      "text": "مطاعم بوشون التقليدية، ونقانق وأجبان جبلية، وحلويات البرالين الوردية، وليون مرجع المطبخ الفرنسي."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fr/region-auvergne-rhone-alpes.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -391,6 +421,12 @@
     "food": {
      "title": "بويابيس وسلطة نيسواز",
      "text": "حساء سمك بويابيس من مارسيليا، وسلطة نيسواز بالتونة والزيتون، وزيت زيتون وأعشاب بروفانس."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fr/region-provence-alpes-cote-d-azur.opus",
+     "webFile": true
     }
    }
   },
@@ -436,6 +472,12 @@
      "title": "كاسوليه تولوز",
      "text": "يخنة الكاسوليه بالفاصوليا والبط، ونقانق تولوز، وأجبان روكفور من كهوف المنطقة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fr/region-occitanie.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -480,6 +522,12 @@
      "title": "محار أركاشون وبط الجنوب",
      "text": "محار خليج أركاشون، وبط وكونفي الجنوب الغربي، وكانيل بوردو الصغيرة بالكراميل."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fr/region-nouvelle-aquitaine.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -523,6 +571,12 @@
     "food": {
      "title": "شوكروت وتارت فلامبيه",
      "text": "ملفوف مخلل بالنقانق (شوكروت)، وفطيرة تارت فلامبيه الرقيقة، وكعك بريتزل وكروم ريسلينغ."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fr/region-grand-est.opus",
+     "webFile": true
     }
    }
   }
@@ -579,7 +633,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-eiffel-tower.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-eiffel-tower.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-louvre-museum",
@@ -632,7 +695,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-louvre-museum.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-louvre-museum.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-notre-dame-paris",
@@ -685,7 +757,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-notre-dame-paris.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-notre-dame-paris.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-palace-of-versailles",
@@ -738,7 +819,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-palace-of-versailles.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-palace-of-versailles.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-mont-saint-michel",
@@ -791,7 +881,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-mont-saint-michel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-mont-saint-michel.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-etretat-cliffs",
@@ -844,7 +943,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-etretat-cliffs.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-etretat-cliffs.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-saint-malo",
@@ -897,7 +1005,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-saint-malo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-saint-malo.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-chateau-de-chambord",
@@ -950,7 +1067,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-chateau-de-chambord.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-chateau-de-chambord.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-fourviere-basilica-lyon",
@@ -1003,7 +1129,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-fourviere-basilica-lyon.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-fourviere-basilica-lyon.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-notre-dame-de-la-garde",
@@ -1056,7 +1191,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-notre-dame-de-la-garde.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-notre-dame-de-la-garde.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-promenade-des-anglais-nice",
@@ -1109,7 +1253,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-promenade-des-anglais-nice.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-promenade-des-anglais-nice.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-pont-du-gard",
@@ -1162,7 +1315,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-pont-du-gard.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-pont-du-gard.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-carcassonne-citadel",
@@ -1215,7 +1377,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-carcassonne-citadel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-carcassonne-citadel.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-dune-of-pilat",
@@ -1268,7 +1439,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-dune-of-pilat.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-dune-of-pilat.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-strasbourg-cathedral",
@@ -1321,7 +1501,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-strasbourg-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-strasbourg-cathedral.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1370,7 +1559,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-le-bristol-paris.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-le-bristol-paris.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-ritz-paris",
@@ -1417,7 +1615,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-ritz-paris.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-ritz-paris.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-intercontinental-marseille-hotel-dieu",
@@ -1464,7 +1671,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-intercontinental-marseille-hotel-dieu.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-intercontinental-marseille-hotel-dieu.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-hotel-negresco-nice",
@@ -1511,7 +1727,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-hotel-negresco-nice.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-hotel-negresco-nice.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-hotel-barriere-le-majestic-cannes",
@@ -1558,7 +1783,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-hotel-barriere-le-majestic-cannes.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-hotel-barriere-le-majestic-cannes.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-hotel-du-palais-biarritz",
@@ -1605,7 +1839,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-hotel-du-palais-biarritz.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-hotel-du-palais-biarritz.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-sofitel-lyon-bellecour",
@@ -1652,7 +1895,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-sofitel-lyon-bellecour.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-sofitel-lyon-bellecour.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1698,7 +1950,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-table-bruno-verjus-paris.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-table-bruno-verjus-paris.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-plenitude-paris",
@@ -1742,7 +2003,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-plenitude-paris.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-plenitude-paris.opus"
+     }
+    }
+   }
   },
   {
    "id": "fr-septime-paris",
@@ -1786,7 +2056,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/fr/fr-septime-paris.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fr/fr-septime-paris.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/fr/country.opus",
+   "webFile": true
+  }
+ }
 }

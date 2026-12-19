@@ -172,6 +172,12 @@
      "title": "شاي بعد الظهر",
      "text": "شاي بالحليب مع سكونز ومربى وكريمة، وسمك وبطاطا في الحانات، وأسواق طعام عالمية في كل حي."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/gb/region-london.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -215,6 +221,12 @@
     "food": {
      "title": "محار كنت وشاي الحدائق",
      "text": "محار ويتستابل على الساحل، وفاكهة بساتين كنت الملقبة بحديقة إنجلترا، وشاي في بيوت ريفية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/gb/region-south-east-england.opus",
+     "webFile": true
     }
    }
   },
@@ -260,6 +272,12 @@
      "title": "كريم تي وفطيرة كورنوال",
      "text": "شاي الكريمة بالسكونز في ديفون وكورنوال، وفطيرة باستي الكورنية باللحم والبطاطا، وعصير تفاح السيدر."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/gb/region-south-west-england.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -303,6 +321,12 @@
     "food": {
      "title": "بودينغ يوركشير",
      "text": "بودينغ يوركشير مع اللحم المشوي، وجبن وينسليديل، وشاي يوركشير القوي، وفطائر الشمال."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/gb/region-northern-england.opus",
+     "webFile": true
     }
    }
   },
@@ -348,6 +372,12 @@
      "title": "الهاغيس والسلمون",
      "text": "هاغيس تقليدي يقدم مع البطاطا واللفت، وسلمون اسكتلندي، وشوربة كولن سكينك، وكعك الشوفان."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/gb/region-scotland.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -392,6 +422,12 @@
      "title": "جبن كيرفيلي ولحم ويلز",
      "text": "لحم ضأن ويلزي، وجبن كيرفيلي، وكعك ويلزي على الصاج، وحساء كاول التقليدي باللحم والخضار."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/gb/region-wales.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -435,6 +471,12 @@
     "food": {
      "title": "فطور أولستر",
      "text": "فطور أولستر المقلي بخبز الصودا والبطاطا، ويخنة أيرلندية، وخبز صودا يقدم مع الزبدة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/gb/region-northern-ireland.opus",
+     "webFile": true
     }
    }
   }
@@ -491,7 +533,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-tower-bridge.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-tower-bridge.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-tower-of-london",
@@ -544,7 +595,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-tower-of-london.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-tower-of-london.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-palace-of-westminster",
@@ -597,7 +657,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-palace-of-westminster.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-palace-of-westminster.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-buckingham-palace",
@@ -650,7 +719,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-buckingham-palace.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-buckingham-palace.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-british-museum",
@@ -703,7 +781,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-british-museum.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-british-museum.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-canterbury-cathedral",
@@ -756,7 +843,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-canterbury-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-canterbury-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-stonehenge",
@@ -809,7 +905,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-stonehenge.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-stonehenge.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-roman-baths-bath",
@@ -862,7 +967,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-roman-baths-bath.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-roman-baths-bath.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-york-minster",
@@ -915,7 +1029,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-york-minster.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-york-minster.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-lake-windermere",
@@ -968,7 +1091,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-lake-windermere.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-lake-windermere.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-edinburgh-castle",
@@ -1021,7 +1153,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-edinburgh-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-edinburgh-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-old-man-of-storr",
@@ -1074,7 +1215,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-old-man-of-storr.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-old-man-of-storr.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-yr-wyddfa-snowdon",
@@ -1127,7 +1277,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-yr-wyddfa-snowdon.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-yr-wyddfa-snowdon.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-conwy-castle",
@@ -1180,7 +1339,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-conwy-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-conwy-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-giants-causeway",
@@ -1233,7 +1401,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-giants-causeway.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-giants-causeway.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1282,7 +1459,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-the-ritz-london.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-the-ritz-london.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-the-savoy-london",
@@ -1329,7 +1515,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-the-savoy-london.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-the-savoy-london.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-the-balmoral-edinburgh",
@@ -1376,7 +1571,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-the-balmoral-edinburgh.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-the-balmoral-edinburgh.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-the-midland-manchester",
@@ -1423,7 +1627,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-the-midland-manchester.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-the-midland-manchester.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-grand-hotel-brighton",
@@ -1470,7 +1683,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-grand-hotel-brighton.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-grand-hotel-brighton.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-royal-crescent-hotel-bath",
@@ -1517,7 +1739,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-royal-crescent-hotel-bath.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-royal-crescent-hotel-bath.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-celtic-manor-newport",
@@ -1564,7 +1795,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-celtic-manor-newport.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-celtic-manor-newport.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1617,7 +1857,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-the-ledbury-london.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-the-ledbury-london.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-alain-ducasse-at-the-dorchester-london",
@@ -1668,7 +1917,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-alain-ducasse-at-the-dorchester-london.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-alain-ducasse-at-the-dorchester-london.opus"
+     }
+    }
+   }
   },
   {
    "id": "gb-helene-darroze-at-the-connaught-london",
@@ -1712,7 +1970,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/gb/gb-helene-darroze-at-the-connaught-london.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gb/gb-helene-darroze-at-the-connaught-london.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/gb/country.opus",
+   "webFile": true
+  }
+ }
 }

@@ -165,6 +165,12 @@
      "title": "كوكيدو مدريد",
      "text": "يخنة الكوكيدو بالحمص واللحوم، وساندويتش الكالاماري، وتشوروس بالشوكولاتة في سان خينيس."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/es/region-madrid.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -208,6 +214,12 @@
     "food": {
      "title": "خبز بالطماطم",
      "text": "بان كون توماكي بالطماطم وزيت الزيتون، وباييا بحرية، وكريما كتالانا بالكراميل."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/es/region-catalonia.opus",
+     "webFile": true
     }
    }
   },
@@ -260,6 +272,12 @@
      "title": "غازباتشو وتاباس",
      "text": "حساء الغازباتشو البارد، وتاباس إشبيلية، وسمك مقلي على طريقة مالقة، وزيت زيتون جيان."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/es/region-andalusia.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -303,6 +321,12 @@
     "food": {
      "title": "باييا بلنسية",
      "text": "الباييا الأصلية بالأرز والدجاج والأرانب من حقول ألبوفيرا، وشراب الهورشاتا من حب العزيز."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/es/region-valencia.opus",
+     "webFile": true
     }
    }
   },
@@ -348,6 +372,12 @@
      "title": "بينتشوس باسكية",
      "text": "مقبلات بينتشوس على أعواد في حانات سان سيباستيان، وسمك القد بصلصة بيل بيل، وجبن إيدياثابال."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/es/region-basque-country.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -391,6 +421,12 @@
     "food": {
      "title": "أخطبوط غاليسيا",
      "text": "أخطبوط على الطريقة الغاليسية بالبابريكا، ومحار رياس، وكعكة سانتياغو باللوز."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/es/region-galicia.opus",
+     "webFile": true
     }
    }
   },
@@ -436,6 +472,12 @@
      "title": "خنزير شقوبية المشوي",
      "text": "خنزير رضيع مشوي في شقوبية، ولحم ضأن قشتالي، وجبن مانشيغو من لا مانتشا."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/es/region-castile.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -480,6 +522,12 @@
      "title": "إنسايمادا مايوركا",
      "text": "معجنات الإنسايمادا الحلزونية بالسكر، ونقانق سوبراسادا، وأطباق بحرية متوسطية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/es/region-balearic-islands.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -523,6 +571,12 @@
     "food": {
      "title": "بطاطا مجعدة وموخو",
      "text": "بطاطا صغيرة بقشرها مع صلصة موخو الحمراء والخضراء، وأسماك أطلسية وموز الكناري."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/es/region-canary-islands.opus",
+     "webFile": true
     }
    }
   }
@@ -579,7 +633,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-prado-museum.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-prado-museum.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-royal-palace-madrid",
@@ -632,7 +695,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-royal-palace-madrid.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-royal-palace-madrid.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-sagrada-familia",
@@ -685,7 +757,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-sagrada-familia.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-sagrada-familia.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-park-guell",
@@ -738,7 +819,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-park-guell.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-park-guell.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-alhambra-granada",
@@ -791,7 +881,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-alhambra-granada.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-alhambra-granada.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-mezquita-cordoba",
@@ -844,7 +943,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-mezquita-cordoba.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-mezquita-cordoba.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-seville-cathedral-giralda",
@@ -897,7 +1005,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-seville-cathedral-giralda.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-seville-cathedral-giralda.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-ronda-puente-nuevo",
@@ -950,7 +1067,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-ronda-puente-nuevo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-ronda-puente-nuevo.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-city-of-arts-valencia",
@@ -1003,7 +1129,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-city-of-arts-valencia.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-city-of-arts-valencia.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-guggenheim-bilbao",
@@ -1056,7 +1191,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-guggenheim-bilbao.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-guggenheim-bilbao.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-santiago-cathedral",
@@ -1109,7 +1253,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-santiago-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-santiago-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-segovia-alcazar",
@@ -1162,7 +1315,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-segovia-alcazar.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-segovia-alcazar.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-toledo-old-city",
@@ -1215,7 +1377,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-toledo-old-city.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-toledo-old-city.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-palma-cathedral",
@@ -1268,7 +1439,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-palma-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-palma-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-mount-teide",
@@ -1321,7 +1501,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-mount-teide.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-mount-teide.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1370,7 +1559,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-mandarin-oriental-ritz-madrid.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-mandarin-oriental-ritz-madrid.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-hotel-alfonso-xiii-seville",
@@ -1417,7 +1615,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-hotel-alfonso-xiii-seville.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-hotel-alfonso-xiii-seville.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-parador-de-granada",
@@ -1464,7 +1671,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-parador-de-granada.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-parador-de-granada.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-hotel-maria-cristina-san-sebastian",
@@ -1511,7 +1727,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-hotel-maria-cristina-san-sebastian.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-hotel-maria-cristina-san-sebastian.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-hotel-arts-barcelona",
@@ -1558,7 +1783,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-hotel-arts-barcelona.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-hotel-arts-barcelona.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-parador-de-santiago",
@@ -1605,7 +1839,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-parador-de-santiago.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-parador-de-santiago.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-hotel-las-arenas-valencia",
@@ -1652,7 +1895,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-hotel-las-arenas-valencia.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-hotel-las-arenas-valencia.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1705,7 +1957,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-disfrutar-barcelona.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-disfrutar-barcelona.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-asador-etxebarri-atxondo",
@@ -1756,7 +2017,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-asador-etxebarri-atxondo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-asador-etxebarri-atxondo.opus"
+     }
+    }
+   }
   },
   {
    "id": "es-diverxo-madrid",
@@ -1800,7 +2070,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/es/es-diverxo-madrid.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/es/es-diverxo-madrid.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/es/country.opus",
+   "webFile": true
+  }
+ }
 }

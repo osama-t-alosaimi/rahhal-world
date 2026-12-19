@@ -165,6 +165,12 @@
      "title": "سوفلاكي أثينا",
      "text": "سوفلاكي وغيروس في أزقة بلاكا، وقهوة يونانية على مهل."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/gr/region-attica.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -208,6 +214,12 @@
     "food": {
      "title": "بوغاتسا سالونيك",
      "text": "فطيرة بوغاتسا بالكاسترد، ومأكولات بحرية على كورنيش سالونيك."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/gr/region-central-macedonia.opus",
+     "webFile": true
     }
    }
   },
@@ -253,6 +265,12 @@
      "title": "أجبان ثيساليا",
      "text": "أجبان ولحوم مشوية من سهول ثيساليا الزراعية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/gr/region-thessaly.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -296,6 +314,12 @@
     "food": {
      "title": "جبن فورما",
      "text": "أجبان جبلية وعسل بارناسوس وأعشاب برية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/gr/region-central-greece.opus",
+     "webFile": true
     }
    }
   },
@@ -341,6 +365,12 @@
      "title": "زيتون كالاماتا",
      "text": "زيتون كالاماتا وزيته الشهير، وبرتقال لاكونيا."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/gr/region-peloponnese.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -384,6 +414,12 @@
     "food": {
      "title": "داكوس كريت",
      "text": "داكوس بالطماطم والجبن على خبز شعير، وزيت زيتون كريت وعسل الجبال."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/gr/region-crete.opus",
+     "webFile": true
     }
    }
   },
@@ -429,6 +465,12 @@
      "title": "طماطم سانتوريني",
      "text": "طماطم سانتوريني الصغيرة وفول فافا، ومأكولات بحرية في الموانئ."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/gr/region-south-aegean.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -473,6 +515,12 @@
      "title": "سوفريتو كورفو",
      "text": "لحم سوفريتو بالثوم والخل، وزيت زيتون الجزر الأيونية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/gr/region-ionian-islands.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -516,6 +564,12 @@
     "food": {
      "title": "فطائر إبيروس",
      "text": "فطائر البيتا المحشوة بالخضار والجبن، ولحوم جبلية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/gr/region-epirus.opus",
+     "webFile": true
     }
    }
   }
@@ -572,7 +626,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-acropolis-athens.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-acropolis-athens.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-temple-of-poseidon-sounion",
@@ -625,7 +688,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-temple-of-poseidon-sounion.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-temple-of-poseidon-sounion.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-delphi",
@@ -678,7 +750,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-delphi.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-delphi.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-meteora",
@@ -731,7 +812,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-meteora.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-meteora.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-ancient-olympia",
@@ -784,7 +874,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-ancient-olympia.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-ancient-olympia.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-epidaurus-theatre",
@@ -837,7 +936,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-epidaurus-theatre.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-epidaurus-theatre.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-mycenae",
@@ -890,7 +998,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-mycenae.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-mycenae.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-knossos",
@@ -943,7 +1060,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-knossos.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-knossos.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-samaria-gorge",
@@ -996,7 +1122,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-samaria-gorge.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-samaria-gorge.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-oia-santorini",
@@ -1049,7 +1184,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-oia-santorini.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-oia-santorini.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-rhodes-old-town",
@@ -1102,7 +1246,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-rhodes-old-town.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-rhodes-old-town.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-corfu-old-town",
@@ -1155,7 +1308,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-corfu-old-town.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-corfu-old-town.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-white-tower-thessaloniki",
@@ -1208,7 +1370,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-white-tower-thessaloniki.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-white-tower-thessaloniki.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-mount-olympus",
@@ -1261,7 +1432,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-mount-olympus.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-mount-olympus.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-vikos-gorge",
@@ -1314,7 +1494,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-vikos-gorge.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-vikos-gorge.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1363,7 +1552,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-hotel-grande-bretagne-athens.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-hotel-grande-bretagne-athens.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-king-george-hotel-athens",
@@ -1410,7 +1608,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-king-george-hotel-athens.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-king-george-hotel-athens.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-divani-apollon-athens",
@@ -1457,7 +1664,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-divani-apollon-athens.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-divani-apollon-athens.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-makedonia-palace-thessaloniki",
@@ -1504,7 +1720,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-makedonia-palace-thessaloniki.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-makedonia-palace-thessaloniki.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-blue-palace-crete",
@@ -1551,7 +1776,16 @@
    "officialUrl": "https://www.rosewoodhotels.com/en/blue-palace/overview/location",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-blue-palace-crete.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-blue-palace-crete.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-canaves-oia-santorini",
@@ -1598,7 +1832,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-canaves-oia-santorini.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-canaves-oia-santorini.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-amanzoe-peloponnese",
@@ -1645,7 +1888,16 @@
    "officialUrl": "https://www.aman.com/residences/amanzoe",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-amanzoe-peloponnese.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-amanzoe-peloponnese.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1691,7 +1943,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-delta-athens.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-delta-athens.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-spondi-athens",
@@ -1735,7 +1996,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-spondi-athens.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-spondi-athens.opus"
+     }
+    }
+   }
   },
   {
    "id": "gr-hytra-athens",
@@ -1779,7 +2049,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/gr/gr-hytra-athens.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/gr/gr-hytra-athens.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/gr/country.opus",
+   "webFile": true
+  }
+ }
 }

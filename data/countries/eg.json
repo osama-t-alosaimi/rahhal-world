@@ -164,6 +164,12 @@
      "title": "الكشري والفول",
      "text": "الكشري والفول والطعمية أطباق شعبية قاهرية، ويُقدَّم معها الخبز البلدي والمخلل."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/eg/region-cairo.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -214,6 +220,12 @@
     "food": {
      "title": "الفطير المشلتت",
      "text": "يُشتهر الريف بالفطير المشلتت مع العسل والجبن القريش، إلى جانب المشويات قرب المناطق السياحية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/eg/region-giza.opus",
+     "webFile": true
     }
    }
   },
@@ -266,6 +278,12 @@
      "title": "السمك والصيادية",
      "text": "تشتهر بأسماك البحر المتوسط والجمبري وأرز الصيادية، وتُقدَّم في مطاعم الكورنيش وحلقة السمك."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/eg/region-alexandria.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -316,6 +334,12 @@
     "food": {
      "title": "الملوخية والفتة",
      "text": "من أطباق الصعيد الملوخية والفتة والحمام المحشي، ويُختم الطعام بشاي صعيدي ثقيل."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/eg/region-luxor.opus",
+     "webFile": true
     }
    }
   },
@@ -368,6 +392,12 @@
      "title": "سمك النيل والتمر",
      "text": "يُقدَّم سمك النيل والبلطي مع الأرز، وتشتهر أسوان بالتمر والفول السوداني والكركديه."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/eg/region-aswan.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -418,6 +448,12 @@
     "food": {
      "title": "المأكولات البحرية",
      "text": "تتصدر أسماك البحر الأحمر والجمبري والاستاكوزا موائد الغردقة ومرسى علم."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/eg/region-red-sea.opus",
+     "webFile": true
     }
    }
   },
@@ -470,6 +506,12 @@
      "title": "خبز الفراشيح والشاي البدوي",
      "text": "يُخبز الفراشيح على الصاج في الصحراء، ويُقدَّم الشاي البدوي بالأعشاب الجبلية مثل الحبق."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/eg/region-south-sinai.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -520,6 +562,12 @@
     "food": {
      "title": "الفطير والعسل الأسود",
      "text": "يُشتهر الريف بالفطير والعسل الأسود والجبن القريش وخبز الشمس الصعيدي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/eg/region-minya.opus",
+     "webFile": true
     }
    }
   }
@@ -576,7 +624,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-cairo-citadel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-cairo-citadel.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-al-azhar-mosque",
@@ -629,7 +686,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-al-azhar-mosque.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-al-azhar-mosque.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-pyramids-giza",
@@ -682,7 +748,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-pyramids-giza.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-pyramids-giza.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-great-sphinx",
@@ -735,7 +810,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-great-sphinx.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-great-sphinx.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-qaitbay-citadel",
@@ -788,7 +872,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-qaitbay-citadel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-qaitbay-citadel.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-bibliotheca-alexandrina",
@@ -841,7 +934,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-bibliotheca-alexandrina.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-bibliotheca-alexandrina.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-karnak-temple",
@@ -894,7 +996,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-karnak-temple.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-karnak-temple.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-valley-of-the-kings",
@@ -947,7 +1058,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-valley-of-the-kings.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-valley-of-the-kings.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-philae-temple",
@@ -1000,7 +1120,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-philae-temple.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-philae-temple.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-aswan-high-dam",
@@ -1053,7 +1182,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-aswan-high-dam.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-aswan-high-dam.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-giftun-island",
@@ -1106,7 +1244,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-giftun-island.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-giftun-island.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-wadi-el-gemal",
@@ -1159,7 +1306,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-wadi-el-gemal.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-wadi-el-gemal.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-st-catherine-monastery",
@@ -1212,7 +1368,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-st-catherine-monastery.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-st-catherine-monastery.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-ras-mohammed",
@@ -1265,7 +1430,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-ras-mohammed.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-ras-mohammed.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-beni-hasan",
@@ -1318,7 +1492,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-beni-hasan.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-beni-hasan.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-tuna-el-gebel",
@@ -1371,7 +1554,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-tuna-el-gebel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-tuna-el-gebel.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1420,7 +1612,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-four-seasons-nile-plaza.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-four-seasons-nile-plaza.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-marriott-mena-house",
@@ -1479,7 +1680,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-marriott-mena-house.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-marriott-mena-house.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-steigenberger-cecil",
@@ -1538,7 +1748,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-steigenberger-cecil.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-steigenberger-cecil.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-sofitel-winter-palace",
@@ -1591,7 +1810,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-sofitel-winter-palace.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-sofitel-winter-palace.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-old-cataract",
@@ -1650,7 +1878,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-old-cataract.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-old-cataract.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-steigenberger-aqua-magic",
@@ -1674,7 +1911,14 @@
     "ضمن منطقة البحر الأحمر",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://assets-hp.hotelplan.com/image/dh9RDP9M9Desrs2j5NUxrTePeXnhlRyckbNZLRTW_SQ/rs:fill:1340:890/g:fp:0.5:0.5/aHR0cHM6Ly9hc3NldHMuaG90ZWxwbGFuLmNvbS9teWFzc2V0cy93ZWJpbWFnZXMvNTE1LzUxNTQ2My5qcGc",
+     "author": "www.hotelplan.ch",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.hotelplan.ch/ferien/hurghada/steigenberger-aqua-magic-hurghada/h-7184"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Hurghada",
@@ -1690,7 +1934,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-steigenberger-aqua-magic.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-steigenberger-aqua-magic.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-four-seasons-sharm",
@@ -1714,7 +1967,14 @@
     "ضمن منطقة جنوب سيناء",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://four-seasons-resort-sharm-el-sheikh.hotelssharmelsheikh.co.uk/data/Pics/OriginalPhoto/17101/1710110/1710110297/pic-four-seasons-resort-sharm-el-sheikh-sharm-el-sheikh-8.JPEG",
+     "author": "four-seasons-resort-sharm-el-sheikh.hotelssharmelsheikh.co.uk",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://four-seasons-resort-sharm-el-sheikh.hotelssharmelsheikh.co.uk/en/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1730,7 +1990,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-four-seasons-sharm.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-four-seasons-sharm.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-grand-aton-minya",
@@ -1754,7 +2023,14 @@
     "ضمن منطقة المنيا",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://images.memphistours.com/thumbs1/1666580279_Grand-Aton-Hotel-El-Minya-Egypt.jpg",
+     "author": "www.memphistours.co.uk",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.memphistours.co.uk/egypt/egypt-desert-and-cultural-tour"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Minya",
@@ -1770,7 +2046,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-grand-aton-minya.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-grand-aton-minya.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1820,7 +2105,16 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-khufus.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-khufus.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-zooba",
@@ -1868,7 +2162,16 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-zooba.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-zooba.opus"
+     }
+    }
+   }
   },
   {
    "id": "eg-sachi-cairo",
@@ -1916,7 +2219,22 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/eg/eg-sachi-cairo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/eg/eg-sachi-cairo.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/eg/country.opus",
+   "webFile": true
+  }
+ }
 }

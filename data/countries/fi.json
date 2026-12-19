@@ -172,6 +172,12 @@
      "title": "حساء السلمون والسوق",
      "text": "حساء سلمون كريمي بالشبت، وسمك السوق المفتوح على الميناء، وفطائر كاريليا وقهوة فنلندية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fi/region-uusimaa.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -223,6 +229,12 @@
      "title": "سمك الأرخبيل",
      "text": "أسماك بحر البلطيق والرنجة، وخبز الجاودار الأسود، وحلويات المقاهي على ضفة نهر أورا."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fi/region-southwest-finland.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -266,6 +278,12 @@
     "food": {
      "title": "رنجة الساحل الغربي",
      "text": "أطباق الرنجة والسمك المدخن، وحساء سمك الساحل، وتوت الغابات في الصيف."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fi/region-satakunta.opus",
+     "webFile": true
     }
    }
   },
@@ -311,6 +329,12 @@
      "title": "نقانق تامبيري السوداء",
      "text": "النقانق السوداء (موستاماكارا) تخصص تامبيري الشهير، تؤكل مع مربى التوت البري في السوق."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fi/region-pirkanmaa.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -354,6 +378,12 @@
     "food": {
      "title": "سمك البحيرات",
      "text": "سمك الفرخ والبايك من البحيرات، وفطائر كاريليا، وتوت الغابات مع الزبادي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fi/region-central-finland.opus",
+     "webFile": true
     }
    }
   },
@@ -399,6 +429,12 @@
      "title": "فنداك سافونلينا",
      "text": "سمك الفنداك الصغير المقلي تخصص سافونلينا، وفطائر لحم وسمك (كالاكوكو) من سافو."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fi/region-south-savo.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -442,6 +478,12 @@
     "food": {
      "title": "فطائر كاريليا",
      "text": "فطائر كاريليا بالأرز مع زبدة البيض، ويخنة لحم كاريليا، وخبز الجاودار."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fi/region-north-karelia.opus",
+     "webFile": true
     }
    }
   },
@@ -494,6 +536,12 @@
      "title": "لحم الرنة والتوت السحابي",
      "text": "لحم رنة مقلي مع بطاطس مهروسة وتوت بري، وسمك سلمون قطبي، وجبن لابلاند مع التوت السحابي."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fi/region-lapland.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -537,6 +585,12 @@
     "food": {
      "title": "سمك الأرخبيل وخبز أسود",
      "text": "سمك الرنجة والأرخبيل، وخبز أولاند الأسود الحلو، وبطاطس جديدة في منتصف الصيف."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/fi/region-land.opus",
+     "webFile": true
     }
    }
   }
@@ -593,7 +647,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-helsinki-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-helsinki-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-suomenlinna",
@@ -646,7 +709,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-suomenlinna.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-suomenlinna.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-temppeliaukio-church",
@@ -699,7 +771,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-temppeliaukio-church.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-temppeliaukio-church.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-sibelius-monument",
@@ -752,7 +833,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-sibelius-monument.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-sibelius-monument.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-porvoo-old-town",
@@ -805,7 +895,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-porvoo-old-town.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-porvoo-old-town.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-turku-castle",
@@ -858,7 +957,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-turku-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-turku-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-turku-cathedral",
@@ -911,7 +1019,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-turku-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-turku-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-old-rauma",
@@ -964,7 +1081,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-old-rauma.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-old-rauma.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-tampere-cathedral",
@@ -1017,7 +1143,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-tampere-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-tampere-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-petajavesi-old-church",
@@ -1070,7 +1205,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-petajavesi-old-church.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-petajavesi-old-church.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-olavinlinna-castle",
@@ -1123,7 +1267,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-olavinlinna-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-olavinlinna-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-koli-national-park",
@@ -1176,7 +1329,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-koli-national-park.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-koli-national-park.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-santa-claus-village",
@@ -1229,7 +1391,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-santa-claus-village.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-santa-claus-village.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-pallas-yllastunturi",
@@ -1282,7 +1453,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-pallas-yllastunturi.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-pallas-yllastunturi.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-kastelholm-castle",
@@ -1335,7 +1515,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-kastelholm-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-kastelholm-castle.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1384,7 +1573,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-hotel-kamp.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-hotel-kamp.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-solo-sokos-hotel-torni",
@@ -1431,7 +1629,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-solo-sokos-hotel-torni.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-solo-sokos-hotel-torni.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-solo-sokos-turun-seurahuone",
@@ -1478,7 +1685,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-solo-sokos-turun-seurahuone.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-solo-sokos-turun-seurahuone.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-scandic-tampere-city",
@@ -1525,7 +1741,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-scandic-tampere-city.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-scandic-tampere-city.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-hotel-punkaharju",
@@ -1572,7 +1797,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-hotel-punkaharju.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-hotel-punkaharju.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-arctic-treehouse-hotel",
@@ -1619,7 +1853,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-arctic-treehouse-hotel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-arctic-treehouse-hotel.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-kakslauttanen-arctic-resort",
@@ -1666,7 +1909,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-kakslauttanen-arctic-resort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-kakslauttanen-arctic-resort.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1712,7 +1964,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-palace-helsinki.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-palace-helsinki.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-kaskis-turku",
@@ -1756,7 +2017,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-kaskis-turku.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-kaskis-turku.opus"
+     }
+    }
+   }
   },
   {
    "id": "fi-var-porvoo",
@@ -1800,7 +2070,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/fi/fi-var-porvoo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/fi/fi-var-porvoo.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/fi/country.opus",
+   "webFile": true
+  }
+ }
 }
