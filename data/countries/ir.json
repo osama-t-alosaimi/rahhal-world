@@ -1,0 +1,1783 @@
+{
+ "code": "ir",
+ "name": "إيران",
+ "nameEn": "Iran",
+ "capital": "طهران",
+ "capitalEn": "Tehran",
+ "currency": "الريال الإيراني (IRR)",
+ "language": "الفارسية",
+ "tagline": "من برسبوليس إلى قباب أصفهان الفيروزية",
+ "taglineEn": "From Persepolis to the turquoise domes of Isfahan",
+ "about": "إيران دولة في غرب آسيا عاصمتها طهران، عملتها الريال الإيراني ولغتها الرسمية الفارسية. قامت على أرضها حضارات عيلام وفارس الأخمينية والصفوية، وتضم برسبوليس وباسارغاد وأصفهان الصفوية وشيراز الشعراء ويزد الطينية ومشهد وتبريز. تنوعها من قمم البرز وزاغروس الثلجية إلى صحراء لوت وسواحل الخليج وبحر قزوين، وتراثها العالمي من أغنى تراثات آسيا.",
+ "aboutEn": "Iran is a West Asian country whose capital is Tehran, currency the Iranian rial and official language Persian. Elamite, Achaemenid and Safavid civilisations rose here, with Persepolis, Pasargadae, Safavid Isfahan, poetic Shiraz, adobe Yazd, Mashhad and Tabriz, from Alborz and Zagros peaks to the Lut Desert and Gulf and Caspian coasts.",
+ "heritage": [
+  {
+   "title": "فارس الأخمينية",
+   "text": "برسبوليس وباسارغاد وضريح قورش: عظمة أول إمبراطورية فارسية قبل 2500 عام."
+  },
+  {
+   "title": "أصفهان الصفوية",
+   "text": "ميدان نقش جهان وجسور زاينده رود والقباب الفيروزية، «أصفهان نصف العالم»."
+  },
+  {
+   "title": "شيراز والشعر الفارسي",
+   "text": "حافظ وسعدي وحدائق الورد والمسجد الوردي، روح الأدب الفارسي."
+  },
+  {
+   "title": "الحدائق الفارسية والقنوات",
+   "text": "حدائق مدرجة في التراث العالمي وقنوات مائية تحت الأرض عمرها آلاف السنين في يزد وكرمان."
+  },
+  {
+   "title": "الزي الإيراني",
+   "text": "الشادور والمانتو للنساء، والزي القشقائي الملون والأذربيجاني المطرز في المناطق، وسجاد وحرف يدوية عالمية."
+  },
+  {
+   "title": "المطبخ الفارسي",
+   "text": "تشلو كباب بالأرز والزعفران، وقورمه سبزي، وديزي، وحلويات الغاز والفالوده، وشاي بالزعفران والهيل."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Iran",
+   "url": "https://whc.unesco.org/en/statesparties/ir"
+  },
+  {
+   "name": "Wikipedia – Iran",
+   "url": "https://en.wikipedia.org/wiki/Iran"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Persepolis_-_Apadana_02.jpg/1280px-Persepolis_-_Apadana_02.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3APersepolis_-_Apadana_02.jpg",
+   "placeName": "برسبوليس (تخت جمشيد)"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Naghshe_Jahan_Square_Isfahan_modified.jpg/1280px-Naghshe_Jahan_Square_Isfahan_modified.jpg",
+   "author": "en:User:Arad",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3ANaghshe_Jahan_Square_Isfahan_modified.jpg",
+   "placeName": "ميدان نقش جهان"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Mezquita_de_Nasirolmolk%2C_Shiraz%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_66-68_HDR.jpg/1280px-Mezquita_de_Nasirolmolk%2C_Shiraz%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_66-68_HDR.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMezquita_de_Nasirolmolk%2C_Shiraz%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_66-68_HDR.jpg",
+   "placeName": "مسجد نصير الملك"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Azadi_Tower%2C_Tehran.jpg/1280px-Azadi_Tower%2C_Tehran.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAzadi_Tower%2C_Tehran.jpg",
+   "placeName": "برج آزادي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Palacio_de_Golest%C3%A1n%2C_Teher%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-17%2C_DD_24-26_HDR.jpg/1280px-Palacio_de_Golest%C3%A1n%2C_Teher%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-17%2C_DD_24-26_HDR.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3APalacio_de_Golest%C3%A1n%2C_Teher%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-17%2C_DD_24-26_HDR.jpg",
+   "placeName": "قصر غلستان"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Amir_Chakhmaq_Complex%2C_Yazd.jpg/1280px-Amir_Chakhmaq_Complex%2C_Yazd.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAmir_Chakhmaq_Complex%2C_Yazd.jpg",
+   "placeName": "مجمع أمير جخماق"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Imam_Reza_shrine.jpg/1280px-Imam_Reza_shrine.jpg",
+   "author": "mohammad hosein tabatabaeian",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3AImam_Reza_shrine.jpg",
+   "placeName": "حرم الإمام الرضا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/The_east_side_of_the_ziggurat%2C_Chogha_Zanbil%2C_Iran_%2847780495562%29.jpg/1280px-The_east_side_of_the_ziggurat%2C_Chogha_Zanbil%2C_Iran_%2847780495562%29.jpg",
+   "author": "Carole Raddato from FRANKFURT, Germany",
+   "license": "CC BY-SA 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3AThe_east_side_of_the_ziggurat%2C_Chogha_Zanbil%2C_Iran_%2847780495562%29.jpg",
+   "placeName": "تشغا زنبيل"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Fortaleza_de_Bam%2C_Ir%C3%A1n%2C_2016-09-23%2C_DD_09.jpg/1280px-Fortaleza_de_Bam%2C_Ir%C3%A1n%2C_2016-09-23%2C_DD_09.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3AFortaleza_de_Bam%2C_Ir%C3%A1n%2C_2016-09-23%2C_DD_09.jpg",
+   "placeName": "قلعة بم"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Tabriz_Grand_Bazaar_-_Carpet_Bazaar.jpg/1280px-Tabriz_Grand_Bazaar_-_Carpet_Bazaar.jpg",
+   "author": "AshkanMirshekar",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3ATabriz_Grand_Bazaar_-_Carpet_Bazaar.jpg",
+   "placeName": "بازار تبريز الكبير"
+  }
+ ],
+ "regions": [
+  {
+   "name": "طهران",
+   "nameEn": "Tehran",
+   "capital": "طهران",
+   "capitalEn": "Tehran",
+   "about": "عاصمة إيران وأكبر مدنها عند سفوح جبال البرز، فيها برج آزادي وقصر غلستان وبازارها الكبير ومتاحفها، وجبال ثلجية تطل عليها شتاءً.",
+   "lat": 35.6892,
+   "lng": 51.389,
+   "tagline": "عاصمة عند سفوح البرز",
+   "taglineEn": "Capital beneath the Alborz",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Azadi_Tower%2C_Tehran.jpg/1280px-Azadi_Tower%2C_Tehran.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAzadi_Tower%2C_Tehran.jpg",
+     "placeName": "برج آزادي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Azadi_Tower_in_the_spring.jpg/1280px-Azadi_Tower_in_the_spring.jpg",
+     "author": "بهادر های زاده",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAzadi_Tower_in_the_spring.jpg",
+     "placeName": "برج آزادي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Palacio_de_Golest%C3%A1n%2C_Teher%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-17%2C_DD_24-26_HDR.jpg/1280px-Palacio_de_Golest%C3%A1n%2C_Teher%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-17%2C_DD_24-26_HDR.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3APalacio_de_Golest%C3%A1n%2C_Teher%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-17%2C_DD_24-26_HDR.jpg",
+     "placeName": "قصر غلستان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Palacio_de_Golest%C3%A1n%2C_Teher%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-17%2C_DD_10.jpg/1280px-Palacio_de_Golest%C3%A1n%2C_Teher%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-17%2C_DD_10.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3APalacio_de_Golest%C3%A1n%2C_Teher%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-17%2C_DD_10.jpg",
+     "placeName": "قصر غلستان"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الشادور والمانتو",
+     "text": "تلبس كثير من النساء الشادور الأسود أو المانتو مع الحجاب وفق القانون، ويلبس الرجال ملابس عصرية غالباً."
+    },
+    "food": {
+     "title": "تشلو كباب وديزي",
+     "text": "التشلو كباب (أرز بالزعفران مع كباب) طبق إيران الوطني، والديزي حساء لحم وحمص يُهرس ويؤكل بالخبز."
+    }
+   }
+  },
+  {
+   "name": "أصفهان",
+   "nameEn": "Isfahan",
+   "capital": "أصفهان",
+   "capitalEn": "Isfahan",
+   "about": "مدينة صفوية على نهر زاينده رود، نصف العالم بجسورها وقبابها الفيروزية وميدان نقش جهان وبازارها وحرفها من مينا وخاتم.",
+   "lat": 32.6539,
+   "lng": 51.666,
+   "tagline": "أصفهان نصف العالم",
+   "taglineEn": "Isfahan is half the world",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Naghshe_Jahan_Square_Isfahan_modified.jpg/1280px-Naghshe_Jahan_Square_Isfahan_modified.jpg",
+     "author": "en:User:Arad",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ANaghshe_Jahan_Square_Isfahan_modified.jpg",
+     "placeName": "ميدان نقش جهان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Naqsh-e_Jahan_Square_from_the_gheisariye_Vault.jpg/1280px-Naqsh-e_Jahan_Square_from_the_gheisariye_Vault.jpg",
+     "author": "Amir Pashaei",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ANaqsh-e_Jahan_Square_from_the_gheisariye_Vault.jpg",
+     "placeName": "ميدان نقش جهان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Si-o-se_Pol%2C_Isfahan%2C_Ir%C3%A1n%2C_2016-09-19%2C_DD_07-15_HDR_PAN.jpg/1280px-Si-o-se_Pol%2C_Isfahan%2C_Ir%C3%A1n%2C_2016-09-19%2C_DD_07-15_HDR_PAN.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ASi-o-se_Pol%2C_Isfahan%2C_Ir%C3%A1n%2C_2016-09-19%2C_DD_07-15_HDR_PAN.jpg",
+     "placeName": "جسر سي وسه بل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Si-o-se_Pol%2C_Isfah%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-20%2C_DD_93.jpg/1280px-Si-o-se_Pol%2C_Isfah%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-20%2C_DD_93.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ASi-o-se_Pol%2C_Isfah%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-20%2C_DD_93.jpg",
+     "placeName": "جسر سي وسه بل"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "العباءة والشادور",
+     "text": "في أصفهان المحافظة ينتشر الشادور، وتشتهر أقمشة القلمكار المطبوعة يدوياً."
+    },
+    "food": {
+     "title": "برياني أصفهاني وغاز",
+     "text": "البرياني الأصفهاني باللحم والرئة، وحلوى الغاز بالنوجا والفستق هدية المدينة الشهيرة."
+    }
+   }
+  },
+  {
+   "name": "فارس",
+   "nameEn": "Fars",
+   "capital": "شيراز",
+   "capitalEn": "Shiraz",
+   "about": "مهد الإمبراطورية الفارسية، فيها برسبوليس وباسارغاد وشيراز مدينة الشعراء والورود بضريحي حافظ وسعدي وحدائقها.",
+   "lat": 29.5918,
+   "lng": 52.5837,
+   "tagline": "أرض الشعراء والملوك",
+   "taglineEn": "Land of poets and kings",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Persepolis_-_Apadana_02.jpg/1280px-Persepolis_-_Apadana_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3APersepolis_-_Apadana_02.jpg",
+     "placeName": "برسبوليس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Persepolis_stairs_of_the_Apadana_relief.jpg/1280px-Persepolis_stairs_of_the_Apadana_relief.jpg",
+     "author": "Phillip Maiwald (Nikopol)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3APersepolis_stairs_of_the_Apadana_relief.jpg",
+     "placeName": "برسبوليس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Mezquita_de_Nasirolmolk%2C_Shiraz%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_66-68_HDR.jpg/1280px-Mezquita_de_Nasirolmolk%2C_Shiraz%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_66-68_HDR.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMezquita_de_Nasirolmolk%2C_Shiraz%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_66-68_HDR.jpg",
+     "placeName": "مسجد نصير الملك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Mezquita_de_Nasirolmolk%2C_Shiraz%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_57-59_HDR.jpg/1280px-Mezquita_de_Nasirolmolk%2C_Shiraz%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_57-59_HDR.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMezquita_de_Nasirolmolk%2C_Shiraz%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_57-59_HDR.jpg",
+     "placeName": "مسجد نصير الملك"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الزي القشقائي الملون",
+     "text": "قبائل القشقاي في فارس تلبس نساؤها ثياباً ملونة واسعة وطبقات مزخرفة في المناسبات."
+    },
+    "food": {
+     "title": "كلم بولو وفالوده",
+     "text": "الكلم بولو أرز بالملفوف واللحم طبق شيرازي، والفالوده الشيرازية حلوى نشا بماء الورد والليمون."
+    }
+   }
+  },
+  {
+   "name": "يزد",
+   "nameEn": "Yazd",
+   "capital": "يزد",
+   "capitalEn": "Yazd",
+   "about": "مدينة طينية صحراوية بأبراج الرياح والقنوات، معقل الزرادشتيين ومعابدهم، ومدرجة في التراث العالمي كأقدم مدينة طينية مأهولة.",
+   "lat": 31.8974,
+   "lng": 54.3569,
+   "tagline": "مدينة أبراج الرياح",
+   "taglineEn": "City of windcatchers",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Amir_Chakhmaq_Complex%2C_Yazd.jpg/1280px-Amir_Chakhmaq_Complex%2C_Yazd.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAmir_Chakhmaq_Complex%2C_Yazd.jpg",
+     "placeName": "أمير جخماق"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Complejo_Amir_Chakmaq%2C_Yazd%2C_Ir%C3%A1n%2C_2016-09-21%2C_DD_46.jpg/1280px-Complejo_Amir_Chakmaq%2C_Yazd%2C_Ir%C3%A1n%2C_2016-09-21%2C_DD_46.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AComplejo_Amir_Chakmaq%2C_Yazd%2C_Ir%C3%A1n%2C_2016-09-21%2C_DD_46.jpg",
+     "placeName": "أمير جخماق"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Dowlat_Abad_Garden_Hadi_Karimi.jpg",
+     "author": "Hadi Karimi",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ADowlat_Abad_Garden_Hadi_Karimi.jpg",
+     "placeName": "حديقة دولت آباد"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Dowlat_Abad_Garden%2C_Yazd%2C_Iran.jpg",
+     "author": "David Stanley",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ADowlat_Abad_Garden%2C_Yazd%2C_Iran.jpg",
+     "placeName": "حديقة دولت آباد"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الشادور اليزدي",
+     "text": "شادور مزركش خاص بنساء يزد، وملابس قطنية خفيفة تناسب حر الصحراء."
+    },
+    "food": {
+     "title": "آش شولي وحلويات يزد",
+     "text": "آش شولي حساء خضار وحبوب، وحلويات يزد كالبقلاوة وقطاب وحاجي بادام مشهورة في إيران كلها."
+    }
+   }
+  },
+  {
+   "name": "خراسان رضوي",
+   "nameEn": "Razavi Khorasan",
+   "capital": "مشهد",
+   "capitalEn": "Mashhad",
+   "about": "شرق إيران التاريخي على طريق الحرير، عاصمته مشهد بحرم الإمام الرضا، وفيه طوس موطن الفردوسي ونيسابور مدينة الخيام والعطار.",
+   "lat": 36.2605,
+   "lng": 59.6168,
+   "tagline": "بوابة الشرق وطريق الحرير",
+   "taglineEn": "Gateway of the east and Silk Road",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Imam_Reza_shrine.jpg/1280px-Imam_Reza_shrine.jpg",
+     "author": "mohammad hosein tabatabaeian",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AImam_Reza_shrine.jpg",
+     "placeName": "حرم الإمام الرضا"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Flag_Changing_Ceremony_from_Imam_Reza_shrine%2C_Mashhad_-_8_October_2011_04.jpg",
+     "author": "Sadegh Zabbah",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AFlag_Changing_Ceremony_from_Imam_Reza_shrine%2C_Mashhad_-_8_October_2011_04.jpg",
+     "placeName": "حرم الإمام الرضا"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Tomb_of_Ferdowsi%2C_Tus%2C_Mashhad%2C_Iran_%281%29_-_Copy.jpg",
+     "author": "AR VLD",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ATomb_of_Ferdowsi%2C_Tus%2C_Mashhad%2C_Iran_%281%29_-_Copy.jpg",
+     "placeName": "ضريح الفردوسي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Tomb_of_Ferdowsi%2C_Tus%2C_Mashhad%2C_Iran_%28127%29.jpg/1280px-Tomb_of_Ferdowsi%2C_Tus%2C_Mashhad%2C_Iran_%28127%29.jpg",
+     "author": "AR VLD",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ATomb_of_Ferdowsi%2C_Tus%2C_Mashhad%2C_Iran_%28127%29.jpg",
+     "placeName": "ضريح الفردوسي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الشادور الخراساني",
+     "text": "شادور أسود واسع شائع في مشهد مدينة الزيارة، وعباءات ملونة للزائرات من أنحاء إيران."
+    },
+    "food": {
+     "title": "شيشليك مشهدي وزعفران",
+     "text": "شيشليك لحم الضأن المشوي طبق مشهد الأشهر، وخراسان أرض الزعفران والزرشك (البرباريس)."
+    }
+   }
+  },
+  {
+   "name": "خوزستان",
+   "nameEn": "Khuzestan",
+   "capital": "الأهواز",
+   "capitalEn": "Ahvaz",
+   "about": "جنوب غربي إيران على الخليج، أرض عيلام القديمة بزقورة تشغا زنبيل وشوش وشوشتر، ونخيل وأنهار كارون ودز.",
+   "lat": 31.3183,
+   "lng": 48.6706,
+   "tagline": "أرض عيلام والنخيل",
+   "taglineEn": "Land of Elam and palms",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/The_east_side_of_the_ziggurat%2C_Chogha_Zanbil%2C_Iran_%2847780495562%29.jpg/1280px-The_east_side_of_the_ziggurat%2C_Chogha_Zanbil%2C_Iran_%2847780495562%29.jpg",
+     "author": "Carole Raddato from FRANKFURT, Germany",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AThe_east_side_of_the_ziggurat%2C_Chogha_Zanbil%2C_Iran_%2847780495562%29.jpg",
+     "placeName": "تشغا زنبيل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Chogha_Zanbil_Area.jpg/1280px-Chogha_Zanbil_Area.jpg",
+     "author": "Saeedhamedian",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AChogha_Zanbil_Area.jpg",
+     "placeName": "تشغا زنبيل"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Shushtar_Watermills_and_waterfalls_-_panoramio.jpg",
+     "author": "Alireza Shakernia",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AShushtar_Watermills_and_waterfalls_-_panoramio.jpg",
+     "placeName": "منشآت شوشتر المائية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Shushtar_waterfalls.jpg/1280px-Shushtar_waterfalls.jpg",
+     "author": "Herbert karim masihi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AShushtar_waterfalls.jpg",
+     "placeName": "منشآت شوشتر المائية"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الدشداشة والعباءة العربية",
+     "text": "عرب خوزستان يلبسون الدشداشة والكوفية، وتلبس النساء العباءة العربية السوداء."
+    },
+    "food": {
+     "title": "قليه ماهي وتمر",
+     "text": "قليه ماهي حساء سمك حار بالأعشاب طبق الجنوب، وتمر خوزستان وفلفله مشهوران."
+    }
+   }
+  },
+  {
+   "name": "كرمان",
+   "nameEn": "Kerman",
+   "capital": "كرمان",
+   "capitalEn": "Kerman",
+   "about": "بوابة صحراء لوت، فيها قلعة بم الطينية وماهان الصوفية وأسواق السجاد والفستق، وواحات نخيل على أطراف الصحراء.",
+   "lat": 30.2907,
+   "lng": 57.0679,
+   "tagline": "بوابة صحراء لوت",
+   "taglineEn": "Gateway to the Lut Desert",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Fortaleza_de_Bam%2C_Ir%C3%A1n%2C_2016-09-23%2C_DD_09.jpg/1280px-Fortaleza_de_Bam%2C_Ir%C3%A1n%2C_2016-09-23%2C_DD_09.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AFortaleza_de_Bam%2C_Ir%C3%A1n%2C_2016-09-23%2C_DD_09.jpg",
+     "placeName": "قلعة بم"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Arg-%C3%A9_Bam_%28HG7_3559-2%29.jpg/1280px-Arg-%C3%A9_Bam_%28HG7_3559-2%29.jpg",
+     "author": "Herbert karim masihi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AArg-%C3%A9_Bam_%28HG7_3559-2%29.jpg",
+     "placeName": "قلعة بم"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/2020-01-03_Iran%2C_Kerman%2C_Mahan%2C_Shah_Nematollah_Vali_Shrine_DSC_0173_DxO.jpg/1280px-2020-01-03_Iran%2C_Kerman%2C_Mahan%2C_Shah_Nematollah_Vali_Shrine_DSC_0173_DxO.jpg",
+     "author": "Lrkrol",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3A2020-01-03_Iran%2C_Kerman%2C_Mahan%2C_Shah_Nematollah_Vali_Shrine_DSC_0173_DxO.jpg",
+     "placeName": "ضريح شاه نعمة الله"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Santuario_Shah_Nematollah_Vali%2C_Mahan%2C_Ir%C3%A1n%2C_2016-09-22%2C_DD_19.jpg/1280px-Santuario_Shah_Nematollah_Vali%2C_Mahan%2C_Ir%C3%A1n%2C_2016-09-22%2C_DD_19.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ASantuario_Shah_Nematollah_Vali%2C_Mahan%2C_Ir%C3%A1n%2C_2016-09-22%2C_DD_19.jpg",
+     "placeName": "ضريح شاه نعمة الله"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الشال والعمامة الكرمانية",
+     "text": "شالات كرمان الصوفية المطرزة تراث حرفي، وملابس صحراوية فضفاضة في الواحات."
+    },
+    "food": {
+     "title": "فستق وتمر بم وكشك",
+     "text": "فستق كرمان وتمر بم المضغوط مشهوران عالمياً، وطبق بزقورمه باللحم والكشك."
+    }
+   }
+  },
+  {
+   "name": "آذربيجان الشرقية",
+   "nameEn": "East Azerbaijan",
+   "capital": "تبريز",
+   "capitalEn": "Tabriz",
+   "about": "شمال غربي إيران الأذربيجاني، عاصمته تبريز ببازارها المسقوف الأكبر في العالم، وقرية كندوان الصخرية وبحيرة أورميا القريبة.",
+   "lat": 38.08,
+   "lng": 46.2919,
+   "tagline": "مدينة البازار والسجاد",
+   "taglineEn": "City of bazaar and carpets",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Tabriz_Grand_Bazaar_-_Carpet_Bazaar.jpg/1280px-Tabriz_Grand_Bazaar_-_Carpet_Bazaar.jpg",
+     "author": "AshkanMirshekar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ATabriz_Grand_Bazaar_-_Carpet_Bazaar.jpg",
+     "placeName": "بازار تبريز"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/GRAND_BAZAR_OF_TABRIZ.jpg",
+     "author": "Rei nikoo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AGRAND_BAZAR_OF_TABRIZ.jpg",
+     "placeName": "بازار تبريز"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Village_troglodyte_kandovan_iran.jpg/1280px-Village_troglodyte_kandovan_iran.jpg",
+     "author": "Unknown",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AVillage_troglodyte_kandovan_iran.jpg",
+     "placeName": "قرية كندوان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kandovan_village_-_panoramio.jpg/1280px-Kandovan_village_-_panoramio.jpg",
+     "author": "aliarji",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AKandovan_village_-_panoramio.jpg",
+     "placeName": "قرية كندوان"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الزي الأذربيجاني",
+     "text": "ثياب مخملية مطرزة وغطاء رأس تقليدي في المناسبات الريفية الأذربيجانية."
+    },
+    "food": {
+     "title": "كوفته تبريزي",
+     "text": "الكوفته التبريزية كرة لحم عملاقة محشوة بالبيض والمكسرات، وجبن ليقوان مشهور."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "ir-azadi-tower",
+   "type": "landmark",
+   "name": "برج آزادي",
+   "nameEn": "Azadi Tower",
+   "region": "طهران",
+   "regionEn": "Tehran",
+   "city": "طهران",
+   "cityEn": "Tehran",
+   "category": "معلم",
+   "lat": 35.6997,
+   "lng": 51.338,
+   "summary": "بوابة طهران الرمزية بقوسها الأبيض الشاهق.",
+   "summaryEn": "Tehran's symbolic white arch gateway.",
+   "description": "يرتفع برج آزادي (الحرية) في ساحة واسعة غرب طهران، قوساً ضخماً من الرخام الأبيض تمتزج فيه العمارة الفارسية القديمة والإسلامية والحديثة. تحت القوس متحف وقاعات، ومن أعلاه يمتد منظر العاصمة وجبال البرز المغطاة بالثلوج شتاءً.",
+   "history": "افتُتح عام 1971 احتفالاً بمرور 2500 عام على قيام الإمبراطورية الفارسية، وكان اسمه برج شهیاد ثم صار آزادي بعد ثورة 1979.",
+   "importance": "أشهر رموز طهران الحديثة وبوابتها الغربية.",
+   "facts": [
+    "افتُتح عام 1971",
+    "ارتفاعه نحو 45 متراً",
+    "يضم متحفاً في قاعدته"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Azadi_Tower%2C_Tehran.jpg/1280px-Azadi_Tower%2C_Tehran.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAzadi_Tower%2C_Tehran.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Azadi_Tower_at_night_in_low_angle.jpg/1280px-Azadi_Tower_at_night_in_low_angle.jpg",
+     "author": "بهادر های زاده",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAzadi_Tower_at_night_in_low_angle.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Azadi Tower",
+     "url": "https://en.wikipedia.org/wiki/Azadi_Tower"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-golestan-palace",
+   "type": "landmark",
+   "name": "قصر غلستان",
+   "nameEn": "Golestan Palace",
+   "region": "طهران",
+   "regionEn": "Tehran",
+   "city": "طهران",
+   "cityEn": "Tehran",
+   "category": "أثري",
+   "lat": 35.6797,
+   "lng": 51.4203,
+   "summary": "قصر قاجاري بحدائق وقاعات مرايا في قلب طهران القديمة.",
+   "summaryEn": "Qajar palace of gardens and mirror halls in old Tehran.",
+   "description": "يضم مجمع غلستان قصوراً وقاعات حول حدائق غنّاء، أبرزها قاعة المرايا المتلألئة وشمس العمارة ببرجيها. البلاط المزجج واللوحات والصور القديمة تحكي حياة بلاط القاجار في القرن التاسع عشر.",
+   "history": "كان مقر حكم القاجار، وتطورت مبانيه في عهدي ناصر الدين شاه ومظفر الدين شاه في القرن التاسع عشر.",
+   "importance": "موقع تراث عالمي وشاهد على فن وعمارة عصر القاجار.",
+   "facts": [
+    "أُدرج في التراث العالمي عام 2013",
+    "فيه قاعة مرايا شهيرة",
+    "يقع قرب بازار طهران الكبير"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Palacio_de_Golest%C3%A1n%2C_Teher%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-17%2C_DD_24-26_HDR.jpg/1280px-Palacio_de_Golest%C3%A1n%2C_Teher%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-17%2C_DD_24-26_HDR.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3APalacio_de_Golest%C3%A1n%2C_Teher%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-17%2C_DD_24-26_HDR.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Palacio_de_Golest%C3%A1n%2C_Teher%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-17%2C_DD_27-36_HDR_PAN.jpg/1280px-Palacio_de_Golest%C3%A1n%2C_Teher%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-17%2C_DD_27-36_HDR_PAN.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3APalacio_de_Golest%C3%A1n%2C_Teher%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-17%2C_DD_27-36_HDR_PAN.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Golestan Palace",
+     "url": "https://en.wikipedia.org/wiki/Golestan_Palace"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-naqsh-e-jahan",
+   "type": "landmark",
+   "name": "ميدان نقش جهان",
+   "nameEn": "Naqsh-e Jahan Square",
+   "region": "أصفهان",
+   "regionEn": "Isfahan",
+   "city": "أصفهان",
+   "cityEn": "Isfahan",
+   "category": "أثري",
+   "lat": 32.6576,
+   "lng": 51.6776,
+   "summary": "ساحة صفوية عظيمة تحفّها المساجد والقصور والبازار.",
+   "summaryEn": "Great Safavid square ringed by mosques, palaces and bazaar.",
+   "description": "من أكبر ساحات العالم، تحيط بها قباب الفيروز لمسجد الشاه ومسجد الشيخ لطف الله وقصر عالي قابو وبوابة قيصرية المؤدية إلى البازار. العربات والحدائق والنوافير تجعلها قلب أصفهان النابض من الصباح حتى الغروب.",
+   "history": "أُنشئت في عهد الشاه عباس الأول مطلع القرن السابع عشر حين صارت أصفهان عاصمة الدولة الصفوية.",
+   "importance": "تحفة العمارة الصفوية وموقع تراث عالمي، وقيل فيها «أصفهان نصف العالم».",
+   "facts": [
+    "أُدرجت في التراث العالمي عام 1979",
+    "من أكبر الساحات التاريخية في العالم",
+    "يحفّها مسجدا الشاه والشيخ لطف الله"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Naghshe_Jahan_Square_Isfahan_modified.jpg/1280px-Naghshe_Jahan_Square_Isfahan_modified.jpg",
+     "author": "en:User:Arad",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ANaghshe_Jahan_Square_Isfahan_modified.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Naqsh-e_Jahan_Square_from_the_gheisariye_Vault.jpg/1280px-Naqsh-e_Jahan_Square_from_the_gheisariye_Vault.jpg",
+     "author": "Amir Pashaei",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ANaqsh-e_Jahan_Square_from_the_gheisariye_Vault.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Naqsh-e Jahan Square",
+     "url": "https://en.wikipedia.org/wiki/Naqsh-e_Jahan_Square"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-si-o-se-pol",
+   "type": "landmark",
+   "name": "جسر سي وسه بل",
+   "nameEn": "Si-o-se-pol",
+   "region": "أصفهان",
+   "regionEn": "Isfahan",
+   "city": "أصفهان",
+   "cityEn": "Isfahan",
+   "category": "أثري",
+   "lat": 32.6444,
+   "lng": 51.6673,
+   "summary": "جسر صفوي بثلاثة وثلاثين قوساً على نهر زاينده رود.",
+   "summaryEn": "Safavid bridge of thirty-three arches over the Zayandeh Rud.",
+   "description": "يعبر الجسر نهر زاينده رود بثلاثة وثلاثين قوساً متكرراً كإيقاع موسيقي، وكان ممراً ومتنزهاً لأهل أصفهان. عند الغروب تُضاء أقواسه وتنعكس في الماء، وتحت الجسر مقاهٍ وأماكن جلوس شعبية.",
+   "history": "بُني في عهد الشاه عباس الأول مطلع القرن السابع عشر بإشراف قائده الله وردي خان، ويُعرف أيضاً بجسر الله وردي خان.",
+   "importance": "أشهر جسور أصفهان التاريخية ورمز المدينة.",
+   "facts": [
+    "له 33 قوساً ومنه اسمه بالفارسية",
+    "بُني في العهد الصفوي",
+    "يعبر نهر زاينده رود"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Si-o-se_Pol%2C_Isfahan%2C_Ir%C3%A1n%2C_2016-09-19%2C_DD_07-15_HDR_PAN.jpg/1280px-Si-o-se_Pol%2C_Isfahan%2C_Ir%C3%A1n%2C_2016-09-19%2C_DD_07-15_HDR_PAN.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ASi-o-se_Pol%2C_Isfahan%2C_Ir%C3%A1n%2C_2016-09-19%2C_DD_07-15_HDR_PAN.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Si-o-se-Pol.jpg/1280px-Si-o-se-Pol.jpg",
+     "author": "Reza Haji-pour رضا حاجی‌پور",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ASi-o-se-Pol.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Si-o-se-pol",
+     "url": "https://en.wikipedia.org/wiki/Si-o-se-pol"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-persepolis",
+   "type": "landmark",
+   "name": "برسبوليس (تخت جمشيد)",
+   "nameEn": "Persepolis",
+   "region": "فارس",
+   "regionEn": "Fars",
+   "city": "مرودشت",
+   "cityEn": "Marvdasht",
+   "category": "أثري",
+   "lat": 29.9354,
+   "lng": 52.8914,
+   "summary": "عاصمة الأخمينيين الاحتفالية بسلالم ونقوش خالدة.",
+   "summaryEn": "Ceremonial Achaemenid capital of staircases and reliefs.",
+   "description": "على مصطبة حجرية واسعة تقف أعمدة الأبادانا وبوابة كل الأمم ونقوش وفود الشعوب تحمل الهدايا إلى الملك. السلالم العريضة المنحوتة والثيران المجنحة تحكي عظمة الإمبراطورية الأخمينية قبل 2500 عام.",
+   "history": "أسسها داريوس الأول نحو 518 ق.م، وأحرقها الإسكندر الأكبر عام 330 ق.م بعد غزو فارس.",
+   "importance": "أعظم آثار إيران القديمة وموقع تراث عالمي.",
+   "facts": [
+    "أسسها داريوس الأول نحو 518 ق.م",
+    "فيها بوابة كل الأمم وقصر الأبادانا",
+    "أُدرجت في التراث العالمي عام 1979"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Persepolis_-_Apadana_02.jpg/1280px-Persepolis_-_Apadana_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3APersepolis_-_Apadana_02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Persepolis_stairs_of_the_Apadana_relief.jpg/1280px-Persepolis_stairs_of_the_Apadana_relief.jpg",
+     "author": "Phillip Maiwald (Nikopol)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3APersepolis_stairs_of_the_Apadana_relief.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Persepolis",
+     "url": "https://en.wikipedia.org/wiki/Persepolis"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-pasargadae",
+   "type": "landmark",
+   "name": "باسارغاد وضريح قورش",
+   "nameEn": "Pasargadae",
+   "region": "فارس",
+   "regionEn": "Fars",
+   "city": "باسارغاد",
+   "cityEn": "Pasargadae",
+   "category": "أثري",
+   "lat": 30.1939,
+   "lng": 53.1672,
+   "summary": "أول عاصمة أخمينية وفيها ضريح قورش الكبير.",
+   "summaryEn": "First Achaemenid capital with the Tomb of Cyrus the Great.",
+   "description": "في سهل مفتوح يقف ضريح قورش الكبير بدرجاته الحجرية الست وبنائه البسيط المهيب، وحوله أطلال قصور وبوابات وحدائق ملكية. المكان هادئ مهيب يليق بمؤسس أول إمبراطورية فارسية.",
+   "history": "أسسها قورش الكبير في القرن السادس قبل الميلاد عاصمةً لدولته، ودُفن فيها نحو 530 ق.م.",
+   "importance": "موقع تراث عالمي وشاهد ميلاد الإمبراطورية الأخمينية.",
+   "facts": [
+    "فيها ضريح قورش الكبير",
+    "أُدرجت في التراث العالمي عام 2004",
+    "كانت أول عاصمة للأخمينيين"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Tomb_of_Cyrus_the_Great.jpg",
+     "author": "Mohammad Reza Domiri Ganji محمدرضا دومیری گنجی",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ATomb_of_Cyrus_the_Great.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Pasargadae%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_03.jpg/1280px-Pasargadae%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_03.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3APasargadae%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_03.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Pasargadae",
+     "url": "https://en.wikipedia.org/wiki/Pasargadae"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-nasir-al-mulk",
+   "type": "landmark",
+   "name": "مسجد نصير الملك",
+   "nameEn": "Nasir al-Mulk Mosque",
+   "region": "فارس",
+   "regionEn": "Fars",
+   "city": "شيراز",
+   "cityEn": "Shiraz",
+   "category": "ديني",
+   "lat": 29.6083,
+   "lng": 52.5486,
+   "summary": "المسجد الوردي بزجاجه الملون الذي يرسم النور على السجاد.",
+   "summaryEn": "The Pink Mosque whose stained glass paints light on carpets.",
+   "description": "في صباح شيراز يدخل ضوء الشمس من نوافذ الزجاج الملون في قاعة الصلاة الشتوية فيرسم ألواناً وردية وزرقاء على السجاد والأعمدة. بلاطه الوردي المزخرف بالورود منحه اسم المسجد الوردي.",
+   "history": "بُني في عهد القاجار في أواخر القرن التاسع عشر بأمر ميرزا حسن علي نصير الملك.",
+   "importance": "أشهر مساجد شيراز وأيقونة التصوير في إيران.",
+   "facts": [
+    "يُعرف بالمسجد الوردي",
+    "أجمل أوقاته صباحاً مع دخول الضوء",
+    "بُني في أواخر القرن التاسع عشر"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Mezquita_de_Nasirolmolk%2C_Shiraz%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_66-68_HDR.jpg/1280px-Mezquita_de_Nasirolmolk%2C_Shiraz%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_66-68_HDR.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMezquita_de_Nasirolmolk%2C_Shiraz%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_66-68_HDR.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Mezquita_de_Nasirolmolk%2C_Shiraz%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_57-59_HDR.jpg/1280px-Mezquita_de_Nasirolmolk%2C_Shiraz%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_57-59_HDR.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMezquita_de_Nasirolmolk%2C_Shiraz%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_57-59_HDR.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Nasir al-Mulk Mosque",
+     "url": "https://en.wikipedia.org/wiki/Nasir_al-Mulk_Mosque"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-hafez-tomb",
+   "type": "landmark",
+   "name": "ضريح حافظ الشيرازي",
+   "nameEn": "Tomb of Hafez",
+   "region": "فارس",
+   "regionEn": "Fars",
+   "city": "شيراز",
+   "cityEn": "Shiraz",
+   "category": "ثقافي",
+   "lat": 29.6256,
+   "lng": 52.5586,
+   "summary": "قبر شاعر فارس الأكبر تحت قبة في حديقة مصلّى.",
+   "summaryEn": "Tomb of Persia's greatest lyric poet in the Mosalla gardens.",
+   "description": "في حدائق مصلّى بشيراز يرقد حافظ تحت قبة نحاسية على أعمدة، وحوله أحواض وأشجار نارنج ومقاهي شاي. يأتي الإيرانيون لقراءة ديوانه والتفاؤل بأبياته، فالمكان مزار أدبي حي لا متحف صامت.",
+   "history": "توفي حافظ عام 1390م، وبُني الضريح الحالي في ثلاثينيات القرن العشرين على طراز معماري فارسي.",
+   "importance": "رمز الأدب الفارسي وروح مدينة شيراز مدينة الشعراء.",
+   "facts": [
+    "توفي حافظ عام 1390م",
+    "يقرأ الزوار ديوانه عند قبره تفاؤلاً",
+    "يقع في حدائق مصلّى بشيراز"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Autumn_rain_in_the_Hafezieh_Tomb_in_Shiraz_14_%28Mehr%2C_2025%29.jpg",
+     "author": "امین فائضی",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAutumn_rain_in_the_Hafezieh_Tomb_in_Shiraz_14_%28Mehr%2C_2025%29.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Autumn_rain_in_the_Hafezieh_Tomb_in_Shiraz_2_%28Mehr%2C_2025%29.jpg",
+     "author": "امین فائضی",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAutumn_rain_in_the_Hafezieh_Tomb_in_Shiraz_2_%28Mehr%2C_2025%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Tomb of Hafez",
+     "url": "https://en.wikipedia.org/wiki/Tomb_of_Hafez"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-amir-chakhmaq",
+   "type": "landmark",
+   "name": "مجمع أمير جخماق",
+   "nameEn": "Amir Chakhmaq Complex",
+   "region": "يزد",
+   "regionEn": "Yazd",
+   "city": "يزد",
+   "cityEn": "Yazd",
+   "category": "أثري",
+   "lat": 31.8944,
+   "lng": 54.37,
+   "summary": "واجهة مهيبة بمآذن توأم في قلب يزد الطينية.",
+   "summaryEn": "Grand twin-minaret facade in the heart of adobe Yazd.",
+   "description": "تطل واجهة أمير جخماق بأقواسها المتناسقة ومئذنتيها على ساحة واسعة في يزد، وخلفها مسجد وحمّام وخانقاه من العهد التيموري. ليلاً تُضاء الواجهة فتبدو كقصر من الطين والنور في مدينة أبراج الرياح.",
+   "history": "بُني المجمع في القرن الخامس عشر في عهد التيموريين بأمر أمير جلال الدين جخماق حاكم يزد.",
+   "importance": "أشهر معالم يزد، المدينة الطينية المدرجة في التراث العالمي.",
+   "facts": [
+    "بُني في القرن الخامس عشر",
+    "يزد مدينة تراث عالمي منذ 2017",
+    "واجهته تُضاء ليلاً"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Amir_Chakhmaq_Complex%2C_Yazd.jpg/1280px-Amir_Chakhmaq_Complex%2C_Yazd.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAmir_Chakhmaq_Complex%2C_Yazd.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Complejo_Amir_Chakmaq%2C_Yazd%2C_Ir%C3%A1n%2C_2016-09-21%2C_DD_46.jpg/1280px-Complejo_Amir_Chakmaq%2C_Yazd%2C_Ir%C3%A1n%2C_2016-09-21%2C_DD_46.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AComplejo_Amir_Chakmaq%2C_Yazd%2C_Ir%C3%A1n%2C_2016-09-21%2C_DD_46.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Amir Chakhmaq Complex",
+     "url": "https://en.wikipedia.org/wiki/Amir_Chakhmaq_Complex"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-dowlat-abad",
+   "type": "landmark",
+   "name": "حديقة دولت آباد",
+   "nameEn": "Dowlat Abad Garden",
+   "region": "يزد",
+   "regionEn": "Yazd",
+   "city": "يزد",
+   "cityEn": "Yazd",
+   "category": "ثقافي",
+   "lat": 31.9047,
+   "lng": 54.3514,
+   "summary": "حديقة فارسية بأعلى برج رياح في إيران.",
+   "summaryEn": "Persian garden with Iran's tallest windcatcher.",
+   "description": "تتوسط الحديقة عمارة بقبة وبرج رياح شاهق يلتقط نسيم الصحراء ويبرّد القاعات تحت الأرض. قنوات الماء وأشجار الرمان والسرو تجعلها واحة هندسية في قلب يزد الجافة.",
+   "history": "أُنشئت في القرن الثامن عشر في عهد الزنديين مقراً لحاكم يزد محمد تقي خان.",
+   "importance": "إحدى الحدائق الفارسية التسع المدرجة في التراث العالمي.",
+   "facts": [
+    "برج رياحها من الأعلى في إيران",
+    "ضمن الحدائق الفارسية التراثية",
+    "بُنيت في القرن الثامن عشر"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Dowlat_Abad_Garden_Hadi_Karimi.jpg",
+     "author": "Hadi Karimi",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ADowlat_Abad_Garden_Hadi_Karimi.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Dowlat_Abad_Garden%2C_Yazd%2C_Iran.jpg",
+     "author": "David Stanley",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ADowlat_Abad_Garden%2C_Yazd%2C_Iran.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Dowlat Abad Garden",
+     "url": "https://en.wikipedia.org/wiki/Dowlat_Abad_Garden"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-imam-reza-shrine",
+   "type": "landmark",
+   "name": "حرم الإمام الرضا",
+   "nameEn": "Imam Reza Shrine",
+   "region": "خراسان رضوي",
+   "regionEn": "Razavi Khorasan",
+   "city": "مشهد",
+   "cityEn": "Mashhad",
+   "category": "ديني",
+   "lat": 36.2878,
+   "lng": 59.6156,
+   "summary": "أقدس مزارات إيران بقبته الذهبية وصحونه الواسعة.",
+   "summaryEn": "Iran's holiest shrine with its golden dome and vast courtyards.",
+   "description": "مجمع ضخم من الصحون والأروقة والمآذن حول قبر الإمام علي الرضا، تلمع قبته الذهبية فوق مشهد. ملايين الزوار يفدون إليه سنوياً، وفيه مكتبة ومتاحف ومسجد غوهرشاد التيموري.",
+   "history": "دُفن الإمام الرضا في مشهد عام 818م، وتوسع الحرم عبر العصور التيمورية والصفوية والقاجارية حتى اليوم.",
+   "importance": "قلب مشهد الديني وأحد أكبر المجمعات الدينية في العالم.",
+   "facts": [
+    "دُفن الإمام الرضا عام 818م",
+    "قبته مغطاة بالذهب",
+    "يزوره ملايين سنوياً"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Imam_Reza_shrine.jpg/1280px-Imam_Reza_shrine.jpg",
+     "author": "mohammad hosein tabatabaeian",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AImam_Reza_shrine.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Flag_Changing_Ceremony_from_Imam_Reza_shrine%2C_Mashhad_-_8_October_2011_04.jpg",
+     "author": "Sadegh Zabbah",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AFlag_Changing_Ceremony_from_Imam_Reza_shrine%2C_Mashhad_-_8_October_2011_04.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Imam Reza Shrine",
+     "url": "https://en.wikipedia.org/wiki/Imam_Reza_shrine"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-ferdowsi-tomb",
+   "type": "landmark",
+   "name": "ضريح الفردوسي",
+   "nameEn": "Tomb of Ferdowsi",
+   "region": "خراسان رضوي",
+   "regionEn": "Razavi Khorasan",
+   "city": "طوس",
+   "cityEn": "Tus",
+   "category": "ثقافي",
+   "lat": 36.4847,
+   "lng": 59.5144,
+   "summary": "قبر صاحب الشاهنامه في طوس قرب مشهد.",
+   "summaryEn": "Tomb of the Shahnameh poet at Tus near Mashhad.",
+   "description": "بناء حجري مهيب على طراز أخميني يحتضن قبر أبي القاسم الفردوسي صاحب ملحمة الشاهنامه، وحوله حدائق ونقوش من أبيات الملحمة ومتحف. زيارته تحية للغة الفارسية التي حفظها شعره.",
+   "history": "توفي الفردوسي نحو 1020م في طوس، وبُني الضريح الحالي في ثلاثينيات القرن العشرين.",
+   "importance": "رمز الأدب الفارسي وملحمة إيران الوطنية.",
+   "facts": [
+    "صاحب ملحمة الشاهنامه",
+    "توفي نحو 1020م",
+    "يقع في طوس قرب مشهد"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Tomb_of_Ferdowsi%2C_Tus%2C_Mashhad%2C_Iran_%281%29_-_Copy.jpg",
+     "author": "AR VLD",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ATomb_of_Ferdowsi%2C_Tus%2C_Mashhad%2C_Iran_%281%29_-_Copy.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Tomb_of_Ferdowsi%2C_Tus%2C_Mashhad%2C_Iran_%28127%29.jpg/1280px-Tomb_of_Ferdowsi%2C_Tus%2C_Mashhad%2C_Iran_%28127%29.jpg",
+     "author": "AR VLD",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ATomb_of_Ferdowsi%2C_Tus%2C_Mashhad%2C_Iran_%28127%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Tomb of Ferdowsi",
+     "url": "https://en.wikipedia.org/wiki/Tomb_of_Ferdowsi"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-chogha-zanbil",
+   "type": "landmark",
+   "name": "تشغا زنبيل",
+   "nameEn": "Chogha Zanbil",
+   "region": "خوزستان",
+   "regionEn": "Khuzestan",
+   "city": "شوش",
+   "cityEn": "Shush",
+   "category": "أثري",
+   "lat": 32.0081,
+   "lng": 48.5211,
+   "summary": "زقورة عيلامية من الطوب عمرها أكثر من 3200 عام.",
+   "summaryEn": "Elamite brick ziggurat over 3,200 years old.",
+   "description": "ترتفع الزقورة المدرجة من سهل خوزستان طبقاتٍ من الطوب المزجج بالنقوش المسمارية، وحولها معابد وقصور مدينة دور أونتاش العيلامية. هي أفضل زقورة محفوظة خارج بلاد الرافدين.",
+   "history": "بناها الملك العيلامي أونتاش نابيريشا نحو 1250 ق.م مركزاً دينياً لعيلام.",
+   "importance": "أول موقع إيراني أُدرج في التراث العالمي عام 1979.",
+   "facts": [
+    "بُنيت نحو 1250 ق.م",
+    "أول تراث عالمي في إيران 1979",
+    "زقورة عيلامية من الطوب"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/The_east_side_of_the_ziggurat%2C_Chogha_Zanbil%2C_Iran_%2847780495562%29.jpg/1280px-The_east_side_of_the_ziggurat%2C_Chogha_Zanbil%2C_Iran_%2847780495562%29.jpg",
+     "author": "Carole Raddato from FRANKFURT, Germany",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AThe_east_side_of_the_ziggurat%2C_Chogha_Zanbil%2C_Iran_%2847780495562%29.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Chogha_Zanbil_Area.jpg/1280px-Chogha_Zanbil_Area.jpg",
+     "author": "Saeedhamedian",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AChogha_Zanbil_Area.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Chogha Zanbil",
+     "url": "https://en.wikipedia.org/wiki/Chogha_Zanbil"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-shushtar",
+   "type": "landmark",
+   "name": "منشآت شوشتر المائية",
+   "nameEn": "Shushtar Historical Hydraulic System",
+   "region": "خوزستان",
+   "regionEn": "Khuzestan",
+   "city": "شوشتر",
+   "cityEn": "Shushtar",
+   "category": "أثري",
+   "lat": 32.0522,
+   "lng": 48.8569,
+   "summary": "سدود وقنوات وطواحين ماء من العهد الساساني.",
+   "summaryEn": "Sasanian dams, canals and watermills on the Karun.",
+   "description": "شبكة مائية عبقرية حوّلت نهر كارون بسدود وقنوات محفورة في الصخر إلى طواحين وشلالات وريّ للسهول. شلالات شوشتر وطواحينها من أجمل مشاهد خوزستان.",
+   "history": "تعود أصولها إلى العهد الأخميني واكتملت في العهد الساساني في القرن الثالث الميلادي بأيدي أسرى رومان.",
+   "importance": "موقع تراث عالمي وشاهد هندسة الماء الفارسية القديمة.",
+   "facts": [
+    "أُدرجت في التراث العالمي عام 2009",
+    "فيها طواحين ماء وشلالات",
+    "على نهر كارون في شوشتر"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Shushtar_Watermills_and_waterfalls_-_panoramio.jpg",
+     "author": "Alireza Shakernia",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AShushtar_Watermills_and_waterfalls_-_panoramio.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Shushtar_waterfalls.jpg/1280px-Shushtar_waterfalls.jpg",
+     "author": "Herbert karim masihi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AShushtar_waterfalls.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Shushtar Historical Hydraulic System",
+     "url": "https://en.wikipedia.org/wiki/Shushtar_Historical_Hydraulic_System"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-arg-e-bam",
+   "type": "landmark",
+   "name": "قلعة بم",
+   "nameEn": "Arg-e Bam",
+   "region": "كرمان",
+   "regionEn": "Kerman",
+   "city": "بم",
+   "cityEn": "Bam",
+   "category": "أثري",
+   "lat": 29.1169,
+   "lng": 58.3694,
+   "summary": "أكبر مدينة طينية في العالم على طريق الحرير.",
+   "summaryEn": "The world's largest adobe citadel on the Silk Road.",
+   "description": "مدينة كاملة من الطين واللبن بأسوار وأبراج وبيوت وسوق ومسجد، تتوسطها قلعة الحاكم على تل. أعيد ترميمها بعد زلزال 2003 المدمر لتبقى شاهداً على عمارة الواحات الصحراوية.",
+   "history": "تعود أصولها إلى العهد الأخميني وازدهرت في العصور الإسلامية محطةً على طريق الحرير وتجارة التمر والحرير.",
+   "importance": "موقع تراث عالمي وأكبر بناء طيني في العالم.",
+   "facts": [
+    "أكبر مدينة طينية في العالم",
+    "ضربها زلزال مدمر عام 2003",
+    "أُدرجت في التراث العالمي عام 2004"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Fortaleza_de_Bam%2C_Ir%C3%A1n%2C_2016-09-23%2C_DD_09.jpg/1280px-Fortaleza_de_Bam%2C_Ir%C3%A1n%2C_2016-09-23%2C_DD_09.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AFortaleza_de_Bam%2C_Ir%C3%A1n%2C_2016-09-23%2C_DD_09.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Arg-%C3%A9_Bam_%28HG7_3559-2%29.jpg/1280px-Arg-%C3%A9_Bam_%28HG7_3559-2%29.jpg",
+     "author": "Herbert karim masihi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AArg-%C3%A9_Bam_%28HG7_3559-2%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Arg-e Bam",
+     "url": "https://en.wikipedia.org/wiki/Arg-e_Bam"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-mahan-shrine",
+   "type": "landmark",
+   "name": "ضريح شاه نعمة الله ولي",
+   "nameEn": "Shah Nematollah Vali Shrine",
+   "region": "كرمان",
+   "regionEn": "Kerman",
+   "city": "ماهان",
+   "cityEn": "Mahan",
+   "category": "ديني",
+   "lat": 30.0589,
+   "lng": 57.2872,
+   "summary": "مزار صوفي بقباب فيروزية وحدائق في ماهان.",
+   "summaryEn": "Sufi shrine of turquoise domes and gardens in Mahan.",
+   "description": "مجمع هادئ من الصحون والقباب الفيروزية والمآذن التوأم حول قبر الشاعر الصوفي شاه نعمة الله ولي، تحيط به حدائق وسرو. من أجمل المزارات الصوفية في إيران.",
+   "history": "توفي شاه نعمة الله عام 1431م، وبُني المجمع وتوسع في العهود التيمورية والصفوية والقاجارية.",
+   "importance": "مركز صوفي تاريخي قرب كرمان وبوابة صحراء لوت.",
+   "facts": [
+    "توفي صاحبه عام 1431م",
+    "قباب فيروزية ومآذن توأم",
+    "في ماهان قرب كرمان"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/2020-01-03_Iran%2C_Kerman%2C_Mahan%2C_Shah_Nematollah_Vali_Shrine_DSC_0173_DxO.jpg/1280px-2020-01-03_Iran%2C_Kerman%2C_Mahan%2C_Shah_Nematollah_Vali_Shrine_DSC_0173_DxO.jpg",
+     "author": "Lrkrol",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3A2020-01-03_Iran%2C_Kerman%2C_Mahan%2C_Shah_Nematollah_Vali_Shrine_DSC_0173_DxO.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Santuario_Shah_Nematollah_Vali%2C_Mahan%2C_Ir%C3%A1n%2C_2016-09-22%2C_DD_19.jpg/1280px-Santuario_Shah_Nematollah_Vali%2C_Mahan%2C_Ir%C3%A1n%2C_2016-09-22%2C_DD_19.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ASantuario_Shah_Nematollah_Vali%2C_Mahan%2C_Ir%C3%A1n%2C_2016-09-22%2C_DD_19.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Shah Nematollah Vali Shrine",
+     "url": "https://en.wikipedia.org/wiki/Shah_Nematollah_Vali_Shrine"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-tabriz-bazaar",
+   "type": "landmark",
+   "name": "بازار تبريز الكبير",
+   "nameEn": "Tabriz Grand Bazaar",
+   "region": "آذربيجان الشرقية",
+   "regionEn": "East Azerbaijan",
+   "city": "تبريز",
+   "cityEn": "Tabriz",
+   "category": "ثقافي",
+   "lat": 38.0814,
+   "lng": 46.2922,
+   "summary": "أكبر بازار مسقوف في العالم وقلب تجارة طريق الحرير.",
+   "summaryEn": "World's largest covered bazaar, heart of Silk Road trade.",
+   "description": "متاهة من القباب الطوبية والأقواس تضم آلاف الحوانيت والخانات والمساجد، أشهرها سوق السجاد الأذربيجاني والذهب والتوابل. كان عقدة طريق الحرير بين الشرق والغرب قروناً.",
+   "history": "ازدهر في عهد الصفويين حين كانت تبريز عاصمة، ووصفه الرحالة ماركو بولو بأنه من أعظم أسواق العالم.",
+   "importance": "موقع تراث عالمي وأكبر بازار مغطى في العالم.",
+   "facts": [
+    "أُدرج في التراث العالمي عام 2010",
+    "أكبر بازار مسقوف في العالم",
+    "مشهور بسجاد تبريز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Tabriz_Grand_Bazaar_-_Carpet_Bazaar.jpg/1280px-Tabriz_Grand_Bazaar_-_Carpet_Bazaar.jpg",
+     "author": "AshkanMirshekar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ATabriz_Grand_Bazaar_-_Carpet_Bazaar.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/GRAND_BAZAR_OF_TABRIZ.jpg",
+     "author": "Rei nikoo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AGRAND_BAZAR_OF_TABRIZ.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Tabriz Grand Bazaar",
+     "url": "https://en.wikipedia.org/wiki/Bazaar_of_Tabriz"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-kandovan",
+   "type": "landmark",
+   "name": "قرية كندوان",
+   "nameEn": "Kandovan Village",
+   "region": "آذربيجان الشرقية",
+   "regionEn": "East Azerbaijan",
+   "city": "كندوان",
+   "cityEn": "Kandovan",
+   "category": "طبيعي",
+   "lat": 37.7958,
+   "lng": 46.2417,
+   "summary": "بيوت منحوتة في صخور بركانية مخروطية قرب تبريز.",
+   "summaryEn": "Homes carved into conical volcanic rock near Tabriz.",
+   "description": "بيوت القرية منحوتة داخل مخاريط صخرية بركانية تشبه خلايا النحل، يسكنها الناس منذ قرون، وسقوف بيت هي فناء بيت آخر. حولها بساتين وينابيع معدنية عند سفح جبل سهند.",
+   "history": "يعود سكن الكهوف الصخرية فيها إلى قرون مضت، ويُشبَّه بناؤها بقرى كبادوكيا في تركيا مع فارق أنها ما تزال مسكونة.",
+   "importance": "قرية صخرية حية فريدة في إيران.",
+   "facts": [
+    "بيوت منحوتة في الصخر البركاني",
+    "ما تزال مسكونة حتى اليوم",
+    "عند سفح جبل سهند"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Village_troglodyte_kandovan_iran.jpg/1280px-Village_troglodyte_kandovan_iran.jpg",
+     "author": "Unknown",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AVillage_troglodyte_kandovan_iran.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kandovan_village_-_panoramio.jpg/1280px-Kandovan_village_-_panoramio.jpg",
+     "author": "aliarji",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AKandovan_village_-_panoramio.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Kandovan Village",
+     "url": "https://en.wikipedia.org/wiki/Kandovan,_East_Azerbaijan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "ir-espinas-palace",
+   "type": "hotel",
+   "name": "فندق إسبيناس بالاس",
+   "nameEn": "Espinas Palace Hotel",
+   "region": "طهران",
+   "regionEn": "Tehran",
+   "city": "طهران",
+   "cityEn": "Tehran",
+   "category": "فندق",
+   "lat": 35.79,
+   "lng": 51.41,
+   "summary": "فندق في سعادت آباد شمال طهران.",
+   "summaryEn": "Hotel in Saadat Abad, north Tehran.",
+   "description": "يقع فندق إسبيناس بالاس في طهران ضمن منطقة طهران، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في طهران يستقبل زوار منطقة طهران.",
+   "importance": "خيار إقامة لزوار طهران ومعالم طهران.",
+   "facts": [
+    "يقع في طهران",
+    "ضمن منطقة طهران",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Espinas_Palace_Hotel_2020.jpg/1280px-Espinas_Palace_Hotel_2020.jpg",
+     "author": "DiegounTraveler",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AEspinas_Palace_Hotel_2020.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Tehran",
+     "url": "https://en.wikipedia.org/wiki/Tehran"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-parsian-azadi",
+   "type": "hotel",
+   "name": "فندق بارسيان آزادي",
+   "nameEn": "Parsian Azadi Hotel",
+   "region": "طهران",
+   "regionEn": "Tehran",
+   "city": "طهران",
+   "cityEn": "Tehran",
+   "category": "فندق",
+   "lat": 35.784,
+   "lng": 51.415,
+   "summary": "فندق قرب تقاطع تشمران في طهران.",
+   "summaryEn": "Hotel near Chamran junction, Tehran.",
+   "description": "يقع فندق بارسيان آزادي في طهران ضمن منطقة طهران، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في طهران يستقبل زوار منطقة طهران.",
+   "importance": "خيار إقامة لزوار طهران ومعالم طهران.",
+   "facts": [
+    "يقع في طهران",
+    "ضمن منطقة طهران",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Tehran",
+     "url": "https://en.wikipedia.org/wiki/Tehran"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-abbasi-isfahan",
+   "type": "hotel",
+   "name": "فندق عباسي",
+   "nameEn": "Abbasi Hotel",
+   "region": "أصفهان",
+   "regionEn": "Isfahan",
+   "city": "أصفهان",
+   "cityEn": "Isfahan",
+   "category": "فندق",
+   "lat": 32.657,
+   "lng": 51.668,
+   "summary": "فندق في خانقاه صفوية تاريخية بأصفهان.",
+   "summaryEn": "Hotel in a historic Safavid caravanserai, Isfahan.",
+   "description": "يقع فندق عباسي في أصفهان ضمن منطقة أصفهان، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أصفهان يستقبل زوار منطقة أصفهان.",
+   "importance": "خيار إقامة لزوار أصفهان ومعالم أصفهان.",
+   "facts": [
+    "يقع في أصفهان",
+    "ضمن منطقة أصفهان",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Abbasi_Hotel_in_Isfahan-1434662729.jpg/1280px-Abbasi_Hotel_in_Isfahan-1434662729.jpg",
+     "author": "Kian",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAbbasi_Hotel_in_Isfahan-1434662729.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Isfahan",
+     "url": "https://en.wikipedia.org/wiki/Isfahan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-homa-shiraz",
+   "type": "hotel",
+   "name": "فندق هما شيراز",
+   "nameEn": "Homa Hotel Shiraz",
+   "region": "فارس",
+   "regionEn": "Fars",
+   "city": "شيراز",
+   "cityEn": "Shiraz",
+   "category": "فندق",
+   "lat": 29.63,
+   "lng": 52.53,
+   "summary": "فندق في حي مشكين فام بشيراز.",
+   "summaryEn": "Hotel in Meshkin Fam, Shiraz.",
+   "description": "يقع فندق هما شيراز في شيراز ضمن منطقة فارس، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في شيراز يستقبل زوار منطقة فارس.",
+   "importance": "خيار إقامة لزوار شيراز ومعالم فارس.",
+   "facts": [
+    "يقع في شيراز",
+    "ضمن منطقة فارس",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Shiraz",
+     "url": "https://en.wikipedia.org/wiki/Shiraz"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-darvish-mashhad",
+   "type": "hotel",
+   "name": "فندق درويش الكبير",
+   "nameEn": "Darvish Grand Hotel",
+   "region": "خراسان رضوي",
+   "regionEn": "Razavi Khorasan",
+   "city": "مشهد",
+   "cityEn": "Mashhad",
+   "category": "فندق",
+   "lat": 36.288,
+   "lng": 59.61,
+   "summary": "فندق قرب حرم الإمام الرضا بمشهد.",
+   "summaryEn": "Hotel near Imam Reza Shrine, Mashhad.",
+   "description": "يقع فندق درويش الكبير في مشهد ضمن منطقة خراسان رضوي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في مشهد يستقبل زوار منطقة خراسان رضوي.",
+   "importance": "خيار إقامة لزوار مشهد ومعالم خراسان رضوي.",
+   "facts": [
+    "يقع في مشهد",
+    "ضمن منطقة خراسان رضوي",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Mashhad",
+     "url": "https://en.wikipedia.org/wiki/Mashhad"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-safaiyeh-yazd",
+   "type": "hotel",
+   "name": "فندق صفائيه يزد",
+   "nameEn": "Safaiyeh Hotel Yazd",
+   "region": "يزد",
+   "regionEn": "Yazd",
+   "city": "يزد",
+   "cityEn": "Yazd",
+   "category": "فندق",
+   "lat": 31.88,
+   "lng": 54.36,
+   "summary": "فندق في حديقة تاريخية بيزد.",
+   "summaryEn": "Hotel in a historic garden in Yazd.",
+   "description": "يقع فندق صفائيه يزد في يزد ضمن منطقة يزد، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في يزد يستقبل زوار منطقة يزد.",
+   "importance": "خيار إقامة لزوار يزد ومعالم يزد.",
+   "facts": [
+    "يقع في يزد",
+    "ضمن منطقة يزد",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Yazd",
+     "url": "https://en.wikipedia.org/wiki/Yazd"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ir-pars-tabriz",
+   "type": "hotel",
+   "name": "فندق بارس تبريز",
+   "nameEn": "Pars Hotel Tabriz",
+   "region": "آذربيجان الشرقية",
+   "regionEn": "East Azerbaijan",
+   "city": "تبريز",
+   "cityEn": "Tabriz",
+   "category": "فندق",
+   "lat": 38.04,
+   "lng": 46.33,
+   "summary": "فندق في تبريز قرب حديقة إيل غلي.",
+   "summaryEn": "Hotel in Tabriz near El Goli park.",
+   "description": "يقع فندق بارس تبريز في تبريز ضمن منطقة آذربيجان الشرقية، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في تبريز يستقبل زوار منطقة آذربيجان الشرقية.",
+   "importance": "خيار إقامة لزوار تبريز ومعالم آذربيجان الشرقية.",
+   "facts": [
+    "يقع في تبريز",
+    "ضمن منطقة آذربيجان الشرقية",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Tabriz",
+     "url": "https://en.wikipedia.org/wiki/Tabriz"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ]
+}

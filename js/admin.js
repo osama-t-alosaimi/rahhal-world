@@ -168,6 +168,17 @@ function regionSelect(val) {
     return '<option value="' + esc(r.name) + '"' + (r.name === val ? " selected" : "") + ">" + esc(r.name) + "</option>";
   }).join("") + "</select></label>";
 }
+/* خطوة مرقمة في المحرر: تجمع الحقول المتقاربة تحت عنوان واضح */
+function step(n, title, inner) {
+  return '<fieldset class="form-step"><legend><span class="step-num">' + n + "</span>" +
+    esc(title) + '</legend><div class="step-grid">' + inner + "</div></fieldset>";
+}
+function editingBanner(item, noun) {
+  return item && item.name
+    ? '<p class="editing-banner">تعدّل الآن ' + noun + " «" + esc(item.name) +
+      "» — الحفظ يحدّثه محلياً، و«نموذج جديد» يبدأ عنصراً آخر.</p>"
+    : "";
+}
 function photoFields(kind, img) {
   img = img || {};
   var preview = devicePhoto[kind] || img.url || "";
@@ -229,29 +240,34 @@ function countryFormHTML() {
   var m = meta() || {};
   /* رمز الدولة بعرض كامل: فيقترن الاسم/الاسم بالإنجليزية في صف،
      والعاصمة/العاصمة بالإنجليزية في الصف التالي معاً ظاهرتين */
-  return field("code", "رمز الدولة (حرفان، مثال eg) — لدولة جديدة غيّره ثم احفظ", code, "text", true, 'maxlength="2" required') +
-    field("name", "اسم الدولة بالعربية *", pack.name, "text", false, "required") +
-    field("nameEn", "الاسم بالإنجليزية", pack.nameEn) +
-    field("capital", "العاصمة", pack.capital) +
-    field("capitalEn", "العاصمة بالإنجليزية", pack.capitalEn) +
-    field("tagline", "شعار قصير", pack.tagline || m.tagline, "text", true) +
-    field("taglineEn", "الشعار بالإنجليزية", pack.taglineEn || m.taglineEn, "text", true) +
-    area("about", "عن الدولة", pack.about, 4) +
+  return step(1, "هوية الدولة",
+      field("code", "رمز الدولة (حرفان، مثال eg) — لدولة جديدة غيّره ثم احفظ", code, "text", true, 'maxlength="2" required') +
+      field("name", "اسم الدولة بالعربية *", pack.name, "text", false, "required") +
+      field("nameEn", "الاسم بالإنجليزية", pack.nameEn) +
+      field("capital", "العاصمة", pack.capital) +
+      field("capitalEn", "العاصمة بالإنجليزية", pack.capitalEn)) +
+    step(2, "الشعار والتعريف",
+      field("tagline", "شعار قصير", pack.tagline || m.tagline, "text", true) +
+      field("taglineEn", "الشعار بالإنجليزية", pack.taglineEn || m.taglineEn, "text", true) +
+      area("about", "عن الدولة", pack.about, 4)) +
     '<div class="row-btns"><button class="btn" type="submit">حفظ الدولة محلياً</button>' +
     '<button class="btn secondary" type="button" id="newCountryBtn">دولة جديدة فارغة</button></div>';
 }
 function regionFormHTML() {
   var r = editing.region != null ? pack.regions[editing.region] : {};
-  return field("name", "اسم المنطقة *", r.name, "text", false, "required") +
-    field("nameEn", "الاسم بالإنجليزية", r.nameEn) +
-    field("capital", "العاصمة/المدينة الرئيسة", r.capital) +
-    field("capitalEn", "بالإنجليزية", r.capitalEn) +
-    field("tagline", "شعار قصير", r.tagline, "text", true) +
-    field("taglineEn", "الشعار بالإنجليزية", r.taglineEn, "text", true) +
-    field("lat", "خط العرض", r.lat, "number", false, 'step="any"') +
-    field("lng", "خط الطول", r.lng, "number", false, 'step="any"') +
-    area("about", "عن المنطقة", r.about) +
-    photoFields("region", (r.images || [])[0]) +
+  return editingBanner(editing.region != null ? r : null, "المنطقة") +
+    step(1, "بيانات المنطقة",
+      field("name", "اسم المنطقة *", r.name, "text", false, "required") +
+      field("nameEn", "الاسم بالإنجليزية", r.nameEn) +
+      field("capital", "العاصمة/المدينة الرئيسة", r.capital) +
+      field("capitalEn", "بالإنجليزية", r.capitalEn) +
+      field("tagline", "شعار قصير", r.tagline, "text", true) +
+      field("taglineEn", "الشعار بالإنجليزية", r.taglineEn, "text", true)) +
+    step(2, "الموقع والتعريف",
+      field("lat", "خط العرض", r.lat, "number", false, 'step="any"') +
+      field("lng", "خط الطول", r.lng, "number", false, 'step="any"') +
+      area("about", "عن المنطقة", r.about)) +
+    step(3, "الصورة الموثقة", photoFields("region", (r.images || [])[0])) +
     '<div class="row-btns"><button class="btn" type="submit">' + (editing.region != null ? "حفظ تعديل المنطقة" : "إضافة المنطقة") + "</button>" +
     '<button class="btn secondary" type="button" data-clear="region">نموذج جديد</button></div>';
 }
@@ -259,29 +275,33 @@ function placeFormHTML(kind) {
   var list = kind === "hotel" ? pack.hotels : pack.landmarks;
   var p = editing[kind] != null ? list[editing[kind]] : {};
   var isHotel = kind === "hotel";
-  return field("name", (isHotel ? "اسم الفندق *" : "اسم المعلم *"), p.name, "text", false, "required") +
-    field("nameEn", "الاسم بالإنجليزية", p.nameEn) +
-    regionSelect(p.region) +
-    field("city", "المدينة", p.city) +
-    field("category", "التصنيف", p.category || (isHotel ? "فندق" : "")) +
-    field("id", "المعرّف الإنجليزي (id) — اتركه فارغاً للتوليد", p.id) +
-    field("lat", "خط العرض", p.lat, "number", false, 'step="any"') +
-    field("lng", "خط الطول", p.lng, "number", false, 'step="any"') +
-    area("summary", "ملخص قصير", p.summary, 2) +
-    area("description", "الوصف", p.description, 4) +
-    (isHotel ? "" : area("history", "التاريخ", p.history, 3) + area("importance", "الأهمية", p.importance, 2) +
-      area("facts", "حقائق سريعة (كل حقيقة في سطر)", (p.facts || []).join("\n"), 3)) +
-    (isHotel ?
-      field("stars", "النجوم (إن موثقة)", p.stars, "number", false, 'min="1" max="5"') +
-      field("pricePerNight", "سعر الليلة (إن موثق فقط)", p.pricePerNight, "number", false, 'step="any"') +
-      field("currency", "العملة", p.currency) +
-      field("contact", "رقم التواصل/واتساب الموثق (دولياً)", p.contact, "tel") +
-      field("officialUrl", "الموقع الرسمي", p.officialUrl, "url", true) +
-      field("amenities", "المرافق (مفصولة بفاصلة)", (p.amenities || []).join("، "), "text", true) +
-      area("rooms", "الغرف: كل سطر «الاسم | السعر | السعة»", (p.rooms || []).map(function (r) {
-        return [r.name, r.price == null ? "" : r.price, r.capacity == null ? "" : r.capacity].join(" | ");
-      }).join("\n"), 3) : "") +
-    photoFields(kind, (p.images || [])[0]) +
+  return editingBanner(editing[kind] != null ? p : null, isHotel ? "الفندق" : "المعلم") +
+    step(1, "البيانات الأساسية",
+      field("name", (isHotel ? "اسم الفندق *" : "اسم المعلم *"), p.name, "text", false, "required") +
+      field("nameEn", "الاسم بالإنجليزية", p.nameEn) +
+      regionSelect(p.region) +
+      field("city", "المدينة", p.city) +
+      field("category", "التصنيف", p.category || (isHotel ? "فندق" : "")) +
+      field("id", "المعرّف الإنجليزي (id) — اتركه فارغاً للتوليد", p.id)) +
+    step(2, "الموقع",
+      field("lat", "خط العرض", p.lat, "number", false, 'step="any"') +
+      field("lng", "خط الطول", p.lng, "number", false, 'step="any"')) +
+    step(3, isHotel ? "المحتوى وتفاصيل الفندق الموثقة" : "المحتوى والتاريخ",
+      area("summary", "ملخص قصير", p.summary, 2) +
+      area("description", "الوصف", p.description, 4) +
+      (isHotel ? "" : area("history", "التاريخ", p.history, 3) + area("importance", "الأهمية", p.importance, 2) +
+        area("facts", "حقائق سريعة (كل حقيقة في سطر)", (p.facts || []).join("\n"), 3)) +
+      (isHotel ?
+        field("stars", "النجوم (إن موثقة)", p.stars, "number", false, 'min="1" max="5"') +
+        field("pricePerNight", "سعر الليلة (إن موثق فقط)", p.pricePerNight, "number", false, 'step="any"') +
+        field("currency", "العملة", p.currency) +
+        field("contact", "رقم التواصل/واتساب الموثق (دولياً)", p.contact, "tel") +
+        field("officialUrl", "الموقع الرسمي", p.officialUrl, "url", true) +
+        field("amenities", "المرافق (مفصولة بفاصلة)", (p.amenities || []).join("، "), "text", true) +
+        area("rooms", "الغرف: كل سطر «الاسم | السعر | السعة»", (p.rooms || []).map(function (r) {
+          return [r.name, r.price == null ? "" : r.price, r.capacity == null ? "" : r.capacity].join(" | ");
+        }).join("\n"), 3) : "")) +
+    step(4, "الصورة الموثقة", photoFields(kind, (p.images || [])[0])) +
     '<div class="row-btns"><button class="btn" type="submit">' +
     (editing[kind] != null ? "حفظ التعديل" : (isHotel ? "إضافة الفندق" : "إضافة المعلم")) + "</button>" +
     '<button class="btn secondary" type="button" data-clear="' + kind + '">نموذج جديد</button></div>';
@@ -365,8 +385,9 @@ function rowHTML(p, kind, i, metaText) {
     '<span class="ops"><button class="mini-btn" type="button" data-edit="' + kind + ":" + i + '">تعديل</button>' +
     '<button class="mini-btn del" type="button" data-del="' + kind + ":" + i + '">حذف</button></span></div>';
 }
-function listHTML(items, kind, query, sort) {
+function listHTML(items, kind, query, sort, regionFilter) {
   var rows = filterSort(items, query, sort);
+  if (regionFilter) rows = rows.filter(function (r) { return r.p.region === regionFilter; });
   return {
     shown: rows.length,
     html: rows.map(function (r) {
@@ -375,7 +396,21 @@ function listHTML(items, kind, query, sort) {
     }).join("") || '<p class="muted small">لا عناصر مطابقة.</p>'
   };
 }
+/* خيارات فلتر المنطقة من مناطق الدولة الحالية، مع إبقاء الاختيار إن بقي صالحاً */
+function fillRegionFilter(id) {
+  var sel = document.getElementById(id);
+  if (!sel) return "";
+  var cur = sel.value;
+  var names = (pack.regions || []).map(function (r) { return r.name; }).filter(Boolean);
+  sel.innerHTML = '<option value="">كل المناطق</option>' + names.map(function (n) {
+    return '<option value="' + esc(n) + '">' + esc(n) + "</option>";
+  }).join("");
+  sel.value = names.indexOf(cur) !== -1 ? cur : "";
+  return sel.value;
+}
 function renderLists() {
+  var landmarkRegion = fillRegionFilter("filterLandmarkRegion");
+  var hotelRegion = fillRegionFilter("filterHotelRegion");
   var regions = (pack.regions || []).map(function (r, i) {
     var places = (pack.landmarks || []).concat(pack.hotels || [])
       .filter(function (p) { return p.region === r.name; }).length;
@@ -391,10 +426,10 @@ function renderLists() {
     return rowHTML(r.p, "region", r.i, fmt(r.places) + " مكان · " + fmt((r.p.images || []).length) + " صورة");
   }).join("") || '<p class="muted small">لا مناطق مطابقة.</p>';
   $("#regionCount").textContent = "عرض " + fmt(regionRows.length) + " من " + fmt((pack.regions || []).length) + " منطقة";
-  var lm = listHTML(pack.landmarks || [], "landmark", $("#searchLandmarks").value, $("#sortLandmarks").value);
+  var lm = listHTML(pack.landmarks || [], "landmark", $("#searchLandmarks").value, $("#sortLandmarks").value, landmarkRegion);
   $("#landmarkList").innerHTML = lm.html;
   $("#landmarkCount").textContent = "عرض " + fmt(lm.shown) + " من " + fmt((pack.landmarks || []).length) + " معلم";
-  var ht = listHTML(pack.hotels || [], "hotel", $("#searchHotels").value, $("#sortHotels").value);
+  var ht = listHTML(pack.hotels || [], "hotel", $("#searchHotels").value, $("#sortHotels").value, hotelRegion);
   $("#hotelList").innerHTML = ht.html;
   $("#hotelCount").textContent = "عرض " + fmt(ht.shown) + " من " + fmt((pack.hotels || []).length) + " فندق";
   document.querySelectorAll("[data-edit]").forEach(function (b) {
@@ -467,9 +502,67 @@ function renderStats() {
     statCard("i-landmark", totals.landmarks, "معالم", "في كل الدول المتاحة") +
     statCard("i-hotel", totals.hotels, "فنادق", "في كل الدول المتاحة") +
     statCard("i-photo", totals.photos, "صور موثقة", "معالم وفنادق ومناطق");
+  renderChart(countries.length, (index.comingSoon || []).length, totals);
   $("#statsUpdated").textContent = liveUpdatedAt
     ? "آخر قراءة للأعداد الحية من Appwrite: " + liveUpdatedAt + " — إن تعذّرت قراءة عدد ظهر «غير متاح الآن» بدل أي رقم مخترع."
     : "الأعداد الحية: جارٍ القراءة من Appwrite…";
+}
+
+/* رسوم بصرية SVG/CSS بلا مكتبات: أعمدة تفاعل حية، حلقة دول متاحة/قادمة،
+   وأعمدة محتوى. القيم غير المقروءة تظهر «—» بلا أي رقم مخترع،
+   وأطوال الأعمدة بمقياس جذري (موضّح في واجهة البطاقة). */
+function barRow(label, value, gold) {
+  var known = typeof value === "number";
+  return { label: label, value: value, gold: !!gold, known: known };
+}
+function barsHTML(rows) {
+  var max = Math.max.apply(null, rows.map(function (r) { return r.known ? r.value : 0; }).concat([1]));
+  return rows.map(function (r) {
+    var pct = r.known && r.value > 0 ? Math.max(3, Math.round(Math.sqrt(r.value / max) * 100)) : 0;
+    return '<div class="bar-row"><span class="bar-lbl">' + esc(r.label) + '</span>' +
+      '<span class="bar-track"><span class="bar-fill' + (r.gold ? " gold" : "") +
+      '" style="display:block;width:' + pct + '%"></span></span>' +
+      '<span class="bar-val' + (r.known ? "" : " na") + '">' +
+      (r.known ? fmt(r.value) : "—") + "</span></div>";
+  }).join("");
+}
+function renderChart(available, coming, totals) {
+  var host = $("#chartBody");
+  if (!host) return;
+  var totalCountries = available + coming;
+  var frac = totalCountries ? available / totalCountries : 0;
+  var circ = 2 * Math.PI * 52;
+  var donut =
+    '<svg class="donut" viewBox="0 0 128 128" role="img" aria-label="دول متاحة ' +
+      fmt(available) + " من " + fmt(totalCountries) + '">' +
+      '<circle cx="64" cy="64" r="52" fill="none" stroke="#f2d492" stroke-width="15"/>' +
+      '<circle cx="64" cy="64" r="52" fill="none" stroke="url(#donutGrad)" stroke-width="15" ' +
+        'stroke-linecap="round" stroke-dasharray="' + (frac * circ).toFixed(1) + " " + circ.toFixed(1) +
+        '" transform="rotate(-90 64 64)"/>' +
+      '<defs><linearGradient id="donutGrad" x1="0" y1="0" x2="1" y2="1">' +
+        '<stop offset="0" stop-color="#0a5a68"/><stop offset="1" stop-color="#2bb3a3"/></linearGradient></defs>' +
+      '<text class="donut-num" x="64" y="64" text-anchor="middle">' + fmt(totalCountries) + "</text>" +
+      '<text class="donut-sub" x="64" y="82" text-anchor="middle">دولة في الفهرس</text></svg>';
+  host.innerHTML =
+    '<div class="chart-panel"><h4>التفاعل الحي</h4>' + barsHTML([
+      barRow("مثبتون", live.installs, true),
+      barRow("زيارات أماكن", live.visits),
+      barRow("تعليقات", live.comments),
+      barRow("تقييمات", live.ratings),
+      barRow("قلوب", live.hearts)
+    ]) + "</div>" +
+    '<div class="chart-panel"><h4>الدول: متاحة مقابل قادمة</h4><div class="donut-wrap">' + donut +
+      '<div class="legend">' +
+      '<span><i class="sw-teal"></i>متاحة بمحتوى كامل <b>' + fmt(available) + "</b></span>" +
+      '<span><i class="sw-gold"></i>قادمة قريباً <b>' + fmt(coming) + "</b></span>" +
+      '<span class="muted">اكتمل ' + fmt(Math.round(frac * 100)) + "٪ من الفهرس</span>" +
+      "</div></div></div>" +
+    '<div class="chart-panel"><h4>حجم المحتوى</h4>' + barsHTML([
+      barRow("مناطق", totals.regions),
+      barRow("معالم", totals.landmarks),
+      barRow("فنادق", totals.hotels),
+      barRow("صور موثقة", totals.photos, true)
+    ]) + "</div>";
 }
 
 /* قراءة أعداد Appwrite كزائر: قيم config العامة فقط، بلا أي سر.
@@ -642,10 +735,12 @@ function bindForms() {
   }
   $("#landmarkForm").addEventListener("submit", placeSubmit("landmark"));
   $("#hotelForm").addEventListener("submit", placeSubmit("hotel"));
-  ["searchRegions", "searchLandmarks", "searchHotels"].forEach(function (id) {
+  ["searchRegions", "searchLandmarks", "searchHotels",
+   "filterLandmarkRegion", "filterHotelRegion"].forEach(function (id) {
     document.getElementById(id).addEventListener("input", renderLists);
   });
-  ["sortRegions", "sortLandmarks", "sortHotels"].forEach(function (id) {
+  ["sortRegions", "sortLandmarks", "sortHotels",
+   "filterLandmarkRegion", "filterHotelRegion"].forEach(function (id) {
     document.getElementById(id).addEventListener("change", renderLists);
   });
   /* حفظ تلقائي للمسودة أثناء الكتابة في أي نموذج تعديل */
@@ -743,12 +838,27 @@ function init() {
     if (index && pack) renderStats();
     fetchLiveStats().then(function () { toast("حُدّثت الأعداد الحية من Appwrite."); });
   });
+  function markNavActive(targetId) {
+    document.querySelectorAll("[data-open-sec],[data-goto]").forEach(function (b) {
+      var t = b.dataset.openSec || b.dataset.goto;
+      b.classList.toggle("active", t === targetId);
+    });
+  }
   document.querySelectorAll("[data-open-sec]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var sec = document.getElementById(btn.dataset.openSec);
       if (!sec) return;
       sec.open = true;
+      markNavActive(btn.dataset.openSec);
       sec.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+  document.querySelectorAll("[data-goto]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var el = document.getElementById(btn.dataset.goto);
+      if (!el) return;
+      markNavActive(btn.dataset.goto);
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
     });
   });
   var localIndex = store.get("admin:index", null);

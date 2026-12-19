@@ -1,0 +1,1899 @@
+{
+ "code": "tn",
+ "name": "تونس",
+ "nameEn": "Tunisia",
+ "capital": "تونس",
+ "capitalEn": "Tunis",
+ "currency": "الدينار التونسي (TND)",
+ "language": "العربية",
+ "tagline": "قرطاج والمدن العتيقة من المتوسط إلى أبواب الصحراء",
+ "taglineEn": "Carthage and old medinas from the Mediterranean to the gates of the Sahara",
+ "about": "تونس دولة في شمال أفريقيا على ساحل البحر الأبيض المتوسط، عاصمتها تونس وعملتها الدينار التونسي ولغتها الرسمية العربية. تجمع آثار قرطاج الفينيقية والرومانية ومدناً عتيقة إسلامية كالقيروان وسوسة وتونس، وسواحل وجزراً مثل جربة، وواحات وصحارى في الجنوب حول توزر ودوز ومطماطة. موقعها بين الجزائر غرباً وليبيا شرقاً جعلها ملتقى حضارات المتوسط وأفريقيا عبر القرون.",
+ "aboutEn": "Tunisia is a North African country on the Mediterranean coast whose capital is Tunis, currency the Tunisian dinar and official language Arabic. It holds Phoenician and Roman Carthage, Islamic old cities such as Kairouan, Sousse and Tunis, coasts and islands like Djerba, and southern oases and desert around Tozeur, Douz and Matmata. Between Algeria to the west and Libya to the east, it has long been a meeting point of Mediterranean and African civilisations.",
+ "heritage": [
+  {
+   "title": "قرطاج والآثار الرومانية",
+   "text": "من قرطاج الفينيقية إلى دقة والجمّ وسبيطلة، تروي الحمامات والمعابد والمسارح والمدرجات قصة ألف عام من حضارات المتوسط على أرض تونس."
+  },
+  {
+   "title": "المدن العتيقة والقيروان",
+   "text": "أزقة المدينة العتيقة في تونس وسوسة وصفاقس، وجامع عقبة بن نافع في القيروان، ورباطات الساحل، شواهد على العمارة الإسلامية المغاربية."
+  },
+  {
+   "title": "الزي التونسي",
+   "text": "الجبة والشاشية الحمراء للرجال في المناسبات، والسفساري والملحفة والبرنوس في جهات مختلفة، وتطريز ذهبي مشهور في مدن الساحل والجنوب."
+  },
+  {
+   "title": "المطبخ التونسي",
+   "text": "الكسكسي بالسمك أو اللحم، والبريك بالبيض، واللبلابي، والهريسة الحارة، وزيت الزيتون والتمر في الجنوب، أركان مائدة تونسية متنوعة بين الساحل والداخل."
+  },
+  {
+   "title": "الواحات والصحراء",
+   "text": "واحات توزر ونفطة وشط الجريد، وبيوت مطماطة المحفورة في الأرض، وقصور تطاوين، وبوابة الصحراء في دوز، وجه آخر لتونس بعيد عن الساحل."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia – Tunisia",
+   "url": "https://en.wikipedia.org/wiki/Tunisia"
+  },
+  {
+   "name": "UNESCO – Tunisia",
+   "url": "https://whc.unesco.org/en/statesparties/tn"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Super_moon_over_Medina_of_Tunis.jpg/1280px-Super_moon_over_Medina_of_Tunis.jpg",
+   "author": "IssamBarhoumi",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Super_moon_over_Medina_of_Tunis.jpg",
+   "placeName": "المدينة العتيقة وجامع الزيتونة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/BAR_-_Marine-life_Roman_mosaic_in_the_Bardo_National_Museum%2C_Tunis%2C_2018.jpg/1280px-BAR_-_Marine-life_Roman_mosaic_in_the_Bardo_National_Museum%2C_Tunis%2C_2018.jpg",
+   "author": "Josep M. Gracia",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:BAR_-_Marine-life_Roman_mosaic_in_the_Bardo_National_Museum,_Tunis,_2018.jpg",
+   "placeName": "متحف باردو الوطني"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/01996_01434_Ruins_of_Antonine_Baths_at_Carthage.jpg/1280px-01996_01434_Ruins_of_Antonine_Baths_at_Carthage.jpg",
+   "author": "Silar",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:01996_01434_Ruins_of_Antonine_Baths_at_Carthage.jpg",
+   "placeName": "قرطاج الأثرية"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Sidi_Bou_Said_02.jpg/1280px-Sidi_Bou_Said_02.jpg",
+   "author": "Rene Cortin",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said_02.jpg",
+   "placeName": "سيدي بو سعيد"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Capitol_of_Dougga_-_High_relief_details.jpg/1280px-Capitol_of_Dougga_-_High_relief_details.jpg",
+   "author": "IssamBarhoumi",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Capitol_of_Dougga_-_High_relief_details.jpg",
+   "placeName": "دقة الأثرية"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tabarka%2C_d%C3%A9cembre_2014_%2825%29.jpg/1280px-Tabarka%2C_d%C3%A9cembre_2014_%2825%29.jpg",
+   "author": "Habib M'henni",
+   "license": "CC BY 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Tabarka,_d%C3%A9cembre_2014_(25).jpg",
+   "placeName": "طبرقة وساحل المرجان"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/View_of_the_Ichkeul_Park.jpg/1280px-View_of_the_Ichkeul_Park.jpg",
+   "author": "Majbri wael",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_the_Ichkeul_Park.jpg",
+   "placeName": "بحيرة إشكل"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Vieux_port%2C_Bizerte%2C_Tunisie.jpg/1280px-Vieux_port%2C_Bizerte%2C_Tunisie.jpg",
+   "author": "Imen Bouhajja",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Vieux_port,_Bizerte,_Tunisie.jpg",
+   "placeName": "الميناء القديم في بنزرت"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Great_Mosque_of_Kairouan_mihrab_view.jpg/1280px-Great_Mosque_of_Kairouan_mihrab_view.jpg",
+   "author": "IssamBarhoumi",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_mihrab_view.jpg",
+   "placeName": "جامع عقبة بن نافع بالقيروان"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Medina_of_Sousse%2C_Sousse_Governorate%2C_Tunisia%2C_January_2024_-_Ribat_Fortress.jpg/1280px-Medina_of_Sousse%2C_Sousse_Governorate%2C_Tunisia%2C_January_2024_-_Ribat_Fortress.jpg",
+   "author": "Sharon Hahn Darlin",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Medina_of_Sousse,_Sousse_Governorate,_Tunisia,_January_2024_-_Ribat_Fortress.jpg",
+   "placeName": "مدينة سوسة العتيقة ورباطها"
+  }
+ ],
+ "regions": [
+  {
+   "name": "تونس",
+   "nameEn": "Tunis",
+   "capital": "تونس",
+   "capitalEn": "Tunis",
+   "about": "العاصمة وأكبر مدن البلاد على خليج تونس، فيها المدينة العتيقة وجامع الزيتونة ومتحف باردو، وقريبة منها قرطاج وسيدي بو سعيد وحلق الوادي.",
+   "lat": 36.8065,
+   "lng": 10.1815,
+   "tagline": "عاصمة بين المدينة العتيقة وقرطاج",
+   "taglineEn": "Capital between the medina and Carthage",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Super_moon_over_Medina_of_Tunis.jpg/1280px-Super_moon_over_Medina_of_Tunis.jpg",
+     "author": "IssamBarhoumi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Super_moon_over_Medina_of_Tunis.jpg",
+     "placeName": "المدينة العتيقة وجامع الزيتونة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/View_of_Tunis_through_Zitouna_Mosque.jpg/1280px-View_of_Tunis_through_Zitouna_Mosque.jpg",
+     "author": "Sami Mlouhi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Tunis_through_Zitouna_Mosque.jpg",
+     "placeName": "المدينة العتيقة وجامع الزيتونة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mosqu%C3%A9e_el_Zitouna_%C3%A0_Tunis_2.jpg/1280px-Mosqu%C3%A9e_el_Zitouna_%C3%A0_Tunis_2.jpg",
+     "author": "Youssefbensaad",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_el_Zitouna_%C3%A0_Tunis_2.jpg",
+     "placeName": "المدينة العتيقة وجامع الزيتونة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/BAR_-_Marine-life_Roman_mosaic_in_the_Bardo_National_Museum%2C_Tunis%2C_2018.jpg/1280px-BAR_-_Marine-life_Roman_mosaic_in_the_Bardo_National_Museum%2C_Tunis%2C_2018.jpg",
+     "author": "Josep M. Gracia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:BAR_-_Marine-life_Roman_mosaic_in_the_Bardo_National_Museum,_Tunis,_2018.jpg",
+     "placeName": "متحف باردو الوطني"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الجبة والشاشية",
+     "text": "تُلبس الجبة المطرزة والشاشية الحمراء في الأعراس والمناسبات، وما زالت أسواق المدينة العتيقة تصنعها وتبيعها."
+    },
+    "food": {
+     "title": "اللبلابي والبريك",
+     "text": "اللبلابي حساء حمص حار يُقدَّم بالخبز والبيض، والبريك ورقة مقلية محشوة بالبيض والتونة من أشهر مقبلات العاصمة."
+    }
+   }
+  },
+  {
+   "name": "الشمال الغربي",
+   "nameEn": "Northwest",
+   "capital": "الكاف",
+   "capitalEn": "El Kef",
+   "about": "جهة جبلية خضراء قرب الحدود الجزائرية، فيها الكاف وطبرقة وعين دراهم ودقة الأثرية، وغابات بلوط وفلين وساحل وعر على المتوسط.",
+   "lat": 36.5,
+   "lng": 8.7,
+   "tagline": "جبال خضراء وآثار رومانية",
+   "taglineEn": "Green mountains and Roman ruins",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Capitol_of_Dougga_-_High_relief_details.jpg/1280px-Capitol_of_Dougga_-_High_relief_details.jpg",
+     "author": "IssamBarhoumi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Capitol_of_Dougga_-_High_relief_details.jpg",
+     "placeName": "دقة الأثرية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Wall_of_Dougga_Capitol.jpg/1280px-Wall_of_Dougga_Capitol.jpg",
+     "author": "Dennis G. Jarvis",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wall_of_Dougga_Capitol.jpg",
+     "placeName": "دقة الأثرية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Capitol_of_Dougga.jpg/1280px-Capitol_of_Dougga.jpg",
+     "author": "Dennis G. Jarvis",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Capitol_of_Dougga.jpg",
+     "placeName": "دقة الأثرية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tabarka%2C_d%C3%A9cembre_2014_%2825%29.jpg/1280px-Tabarka%2C_d%C3%A9cembre_2014_%2825%29.jpg",
+     "author": "Habib M'henni",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tabarka,_d%C3%A9cembre_2014_(25).jpg",
+     "placeName": "طبرقة وساحل المرجان"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الملحفة والبرنوس",
+     "text": "في الجبال يُلبس البرنوس الصوفي شتاءً، وتلبس النساء الملحفة المزخرفة في المناسبات الريفية."
+    },
+    "food": {
+     "title": "كسكسي الشمال",
+     "text": "يُطهى الكسكسي بلحم الضأن والخضار، وتشتهر طبرقة بالمأكولات البحرية والسمك المشوي."
+    }
+   }
+  },
+  {
+   "name": "بنزرت",
+   "nameEn": "Bizerte",
+   "capital": "بنزرت",
+   "capitalEn": "Bizerte",
+   "about": "أقصى مدن تونس شمالاً، ميناء قديم بقصبة وميناء صيد ملون، وقربها بحيرة إشكل المصنفة محمية عالمية للطيور المهاجرة.",
+   "lat": 37.2744,
+   "lng": 9.8739,
+   "tagline": "ميناء الشمال وبحيرة إشكل",
+   "taglineEn": "Northern port and Lake Ichkeul",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/View_of_the_Ichkeul_Park.jpg/1280px-View_of_the_Ichkeul_Park.jpg",
+     "author": "Majbri wael",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_the_Ichkeul_Park.jpg",
+     "placeName": "بحيرة إشكل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/View_of_the_Ichkeul_Park_01.jpg/1280px-View_of_the_Ichkeul_Park_01.jpg",
+     "author": "Majbri wael",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_the_Ichkeul_Park_01.jpg",
+     "placeName": "بحيرة إشكل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ichkeul_mountain_at_sunset_captured_from_Bizerte_lake.jpg/1280px-Ichkeul_mountain_at_sunset_captured_from_Bizerte_lake.jpg",
+     "author": "Marwenwafi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ichkeul_mountain_at_sunset_captured_from_Bizerte_lake.jpg",
+     "placeName": "بحيرة إشكل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Vieux_port%2C_Bizerte%2C_Tunisie.jpg/1280px-Vieux_port%2C_Bizerte%2C_Tunisie.jpg",
+     "author": "Imen Bouhajja",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Vieux_port,_Bizerte,_Tunisie.jpg",
+     "placeName": "الميناء القديم في بنزرت"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "اللباس البحري",
+     "text": "يرتدي الصيادون ملابس العمل البحرية، وفي المناسبات تظهر الجبة والشاشية كما في بقية الشمال."
+    },
+    "food": {
+     "title": "سمك بنزرت",
+     "text": "السمك الطازج من الميناء القديم أساس المائدة، مع الكسكسي بالسمك وسلطات البحر المتوسط."
+    }
+   }
+  },
+  {
+   "name": "القيروان",
+   "nameEn": "Kairouan",
+   "capital": "القيروان",
+   "capitalEn": "Kairouan",
+   "about": "مدينة مقدسة في الإسلام المغاربي أسسها عقبة بن نافع، فيها الجامع الكبير وأسواق السجاد والمدينة العتيقة المسورة في قلب السهوب.",
+   "lat": 35.6781,
+   "lng": 10.0963,
+   "tagline": "مدينة عقبة بن نافع",
+   "taglineEn": "City of Uqba ibn Nafi",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Great_Mosque_of_Kairouan_mihrab_view.jpg/1280px-Great_Mosque_of_Kairouan_mihrab_view.jpg",
+     "author": "IssamBarhoumi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_mihrab_view.jpg",
+     "placeName": "جامع عقبة بن نافع بالقيروان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Great_Mosque_of_Kairouan_minaret_view_01.jpg/1280px-Great_Mosque_of_Kairouan_minaret_view_01.jpg",
+     "author": "IssamBarhoumi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_minaret_view_01.jpg",
+     "placeName": "جامع عقبة بن نافع بالقيروان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Great_Mosque_of_Kairouan_%28Okba_Mosque%29%2C_the_main_dome_3.jpg/1280px-Great_Mosque_of_Kairouan_%28Okba_Mosque%29%2C_the_main_dome_3.jpg",
+     "author": "IssamBarhoumi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_(Okba_Mosque),_the_main_dome_3.jpg",
+     "placeName": "جامع عقبة بن نافع بالقيروان"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زربية القيروان والجبة",
+     "text": "تشتهر المدينة بالسجاد القيرواني المنسوج يدوياً، ويلبس الرجال الجبة في المناسبات الدينية والاجتماعية."
+    },
+    "food": {
+     "title": "المقروض",
+     "text": "مقروض القيروان حلوى السميد المحشوة بالتمر والمقلية، أشهر ما يُهدى من المدينة."
+    }
+   }
+  },
+  {
+   "name": "سوسة والمنستير",
+   "nameEn": "Sousse & Monastir",
+   "capital": "سوسة",
+   "capitalEn": "Sousse",
+   "about": "ساحل شرقي بشواطئ رملية ومدينتين عتيقتين ورباطين بحريين، وبينهما القنطاوي والحمامات شمالاً والجمّ الأثرية جنوباً.",
+   "lat": 35.8256,
+   "lng": 10.6084,
+   "tagline": "رباطات وشواطئ الساحل الشرقي",
+   "taglineEn": "Ribats and beaches of the east coast",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Medina_of_Sousse%2C_Sousse_Governorate%2C_Tunisia%2C_January_2024_-_Ribat_Fortress.jpg/1280px-Medina_of_Sousse%2C_Sousse_Governorate%2C_Tunisia%2C_January_2024_-_Ribat_Fortress.jpg",
+     "author": "Sharon Hahn Darlin",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Medina_of_Sousse,_Sousse_Governorate,_Tunisia,_January_2024_-_Ribat_Fortress.jpg",
+     "placeName": "مدينة سوسة العتيقة ورباطها"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Medina_of_Sousse%2C_Sousse_Governorate%2C_Tunisia%2C_January_2024_-_Fortress_Ribat.jpg/1280px-Medina_of_Sousse%2C_Sousse_Governorate%2C_Tunisia%2C_January_2024_-_Fortress_Ribat.jpg",
+     "author": "Sharon Hahn Darlin",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Medina_of_Sousse,_Sousse_Governorate,_Tunisia,_January_2024_-_Fortress_Ribat.jpg",
+     "placeName": "مدينة سوسة العتيقة ورباطها"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Medina_of_Sousse-130323.jpg/1280px-Medina_of_Sousse-130323.jpg",
+     "author": "Christian Manhart",
+     "license": "CC BY-SA 3.0 igo",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Medina_of_Sousse-130323.jpg",
+     "placeName": "مدينة سوسة العتيقة ورباطها"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Anfiteatro%2C_El_Jem%2C_T%C3%BAnez%2C_2016-09-04%2C_DD_38-40_HDR.jpg/1280px-Anfiteatro%2C_El_Jem%2C_T%C3%BAnez%2C_2016-09-04%2C_DD_38-40_HDR.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Anfiteatro,_El_Jem,_T%C3%BAnez,_2016-09-04,_DD_38-40_HDR.jpg",
+     "placeName": "مدرج الجمّ الروماني"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "التطريز الساحلي",
+     "text": "تطريز ذهبي وفضي على فساتين العرائس في سوسة والمنستير، مع الجبة الرجالية المطرزة."
+    },
+    "food": {
+     "title": "كسكسي بالسمك",
+     "text": "الكسكسي بالسمك والحوت المقلي من أطباق الساحل، مع زيت الزيتون والهريسة."
+    }
+   }
+  },
+  {
+   "name": "صفاقس وقابس",
+   "nameEn": "Sfax & Gabès",
+   "capital": "صفاقس",
+   "capitalEn": "Sfax",
+   "about": "ثاني مدن البلاد وميناء الزيتون الأول، بمدينة عتيقة مسورة كاملة، وجنوبها قابس بواحتها البحرية النادرة وجزيرة قرقنة.",
+   "lat": 34.7406,
+   "lng": 10.7603,
+   "tagline": "عاصمة الزيتون والواحة البحرية",
+   "taglineEn": "Capital of olives and the sea oasis",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_02.jpg/1280px-Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_02.jpg",
+     "author": "Houssem Abida",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_02.jpg",
+     "placeName": "المدينة العتيقة بصفاقس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_01.jpg/1280px-Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_01.jpg",
+     "author": "Houssem Abida",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_01.jpg",
+     "placeName": "المدينة العتيقة بصفاقس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_04.jpg/1280px-Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_04.jpg",
+     "author": "Houssem Abida",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_04.jpg",
+     "placeName": "المدينة العتيقة بصفاقس"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الملحفة الصفاقسية",
+     "text": "تلبس النساء الملحفة المطرزة في الأعراس، ويُعرف الرجال بالجبة الصفاقسية الخفيفة صيفاً."
+    },
+    "food": {
+     "title": "شرمولة صفاقس",
+     "text": "الشرمولة بصل وزبيب يُقدَّم مع السمك المملح في عيد الفطر، وزيت الزيتون حاضر في كل طبق."
+    }
+   }
+  },
+  {
+   "name": "مدنين وجربة",
+   "nameEn": "Medenine & Djerba",
+   "capital": "مدنين",
+   "capitalEn": "Medenine",
+   "about": "جنوب شرقي يجمع جزيرة جربة بمنازلها البيضاء وكنيس الغريبة، وقصور تطاوين الجبلية وبيوت مطماطة المحفورة تحت الأرض.",
+   "lat": 33.3549,
+   "lng": 10.5053,
+   "tagline": "جربة والقصور الصحراوية",
+   "taglineEn": "Djerba and the desert ksour",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Minaret_de_la_mosqu%C3%A9e_El_Cheikh_%C3%A0_Houmt_Souk_%28Djerba%2C_Tunisie%29.jpg/1280px-Minaret_de_la_mosqu%C3%A9e_El_Cheikh_%C3%A0_Houmt_Souk_%28Djerba%2C_Tunisie%29.jpg",
+     "author": "Krabaa.anis",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Minaret_de_la_mosqu%C3%A9e_El_Cheikh_%C3%A0_Houmt_Souk_(Djerba,_Tunisie).jpg",
+     "placeName": "حومة السوق بجربة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/%C3%89glise_Saint_Joseph_de_Djerba_04.jpg/1280px-%C3%89glise_Saint_Joseph_de_Djerba_04.jpg",
+     "author": "Rawen Abbassi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint_Joseph_de_Djerba_04.jpg",
+     "placeName": "حومة السوق بجربة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Porte_de_la_mosqu%C3%A9e_El_Cheikh%2C_Houmt_Souk%2C_Djerba.jpg/1280px-Porte_de_la_mosqu%C3%A9e_El_Cheikh%2C_Houmt_Souk%2C_Djerba.jpg",
+     "author": "Krabaa.anis",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Porte_de_la_mosqu%C3%A9e_El_Cheikh,_Houmt_Souk,_Djerba.jpg",
+     "placeName": "حومة السوق بجربة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Matmata_Panorama.jpg/1280px-Matmata_Panorama.jpg",
+     "author": "Pratyeka",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Matmata_Panorama.jpg",
+     "placeName": "بيوت مطماطة المحفورة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الملحفة الجربية",
+     "text": "في جربة تلبس النساء الملحفة البيضاء وقبعة المظلة الشهيرة، وفي تطاوين أزياء بربرية ملونة."
+    },
+    "food": {
+     "title": "كسكسي جربة",
+     "text": "كسكسي بالسمك والأخطبوط في جربة، والعصيدة والبسيسة في قرى الجنوب الشرقي."
+    }
+   }
+  },
+  {
+   "name": "توزر وقبلي",
+   "nameEn": "Tozeur & Kebili",
+   "capital": "توزر",
+   "capitalEn": "Tozeur",
+   "about": "واحات النخيل الكبرى حول شط الجريد، ودوز بوابة الصحراء الكبرى برمالها الذهبية وقوافل الجمال ومهرجان الصحراء.",
+   "lat": 33.9197,
+   "lng": 8.1335,
+   "tagline": "واحات النخيل وبوابة الصحراء",
+   "taglineEn": "Palm oases and gate of the Sahara",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Inside_Tozeur_Oasis_01.jpg/1280px-Inside_Tozeur_Oasis_01.jpg",
+     "author": "Houss 2020",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Inside_Tozeur_Oasis_01.jpg",
+     "placeName": "واحة توزر وشط الجريد"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Inside_Tozeur_Oasis_02.jpg/1280px-Inside_Tozeur_Oasis_02.jpg",
+     "author": "Houss 2020",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Inside_Tozeur_Oasis_02.jpg",
+     "placeName": "واحة توزر وشط الجريد"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Inside_Tozeur_Oasis_03.jpg/1280px-Inside_Tozeur_Oasis_03.jpg",
+     "author": "Houss 2020",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Inside_Tozeur_Oasis_03.jpg",
+     "placeName": "واحة توزر وشط الجريد"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/D%C3%A9sert_de_Douz%2C_20220325_120718.jpg/1280px-D%C3%A9sert_de_Douz%2C_20220325_120718.jpg",
+     "author": "Habib M'henni",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:D%C3%A9sert_de_Douz,_20220325_120718.jpg",
+     "placeName": "دوز وبوابة الصحراء"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "البرنوس والعمامة",
+     "text": "يلبس أهل الصحراء البرنوس والعمامة اتقاءً للشمس والرمل، وأزياء مطرزة في واحات الجريد."
+    },
+    "food": {
+     "title": "تمر دقلة نور",
+     "text": "دقلة نور من أجود تمور العالم، ويُقدَّم مع الحليب أو في أطباق الواحات كالكسكسي بالتمر."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "tn-medina-tunis",
+   "type": "landmark",
+   "name": "المدينة العتيقة وجامع الزيتونة",
+   "nameEn": "Medina of Tunis and Zitouna Mosque",
+   "region": "تونس",
+   "regionEn": "Tunis",
+   "city": "تونس",
+   "cityEn": "Tunis",
+   "category": "تاريخي",
+   "lat": 36.7975,
+   "lng": 10.1711,
+   "summary": "مدينة عتيقة مسجلة تراثاً عالمياً حول جامع الزيتونة وأسواقها المقببة.",
+   "summaryEn": "UNESCO-listed old city around the Zitouna Mosque and its vaulted souks.",
+   "description": "تتشابك أزقة المدينة العتيقة حول جامع الزيتونة بمئذنته المربعة، وبينها أسواق العطارين والشواشين والبركة وقصور البايات. من سطوحها تُرى قباب المدينة وخليج تونس في مشهد واحد.",
+   "history": "نشأت المدينة في القرن السابع حول جامع الزيتونة الذي كان جامعة كبرى في المغرب الإسلامي، وتوسعت في عهود الحفصيين والمراديين والحسينيين.",
+   "importance": "قلب تونس التاريخي وموقع تراث عالمي، وجامع الزيتونة من أقدم جامعات العالم الإسلامي.",
+   "facts": [
+    "جامع الزيتونة من أقدم مساجد المغرب الإسلامي",
+    "المدينة العتيقة مسجلة في قائمة التراث العالمي",
+    "أسواقها ما زالت تصنع الشاشية والجلد والنحاس"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Super_moon_over_Medina_of_Tunis.jpg/1280px-Super_moon_over_Medina_of_Tunis.jpg",
+     "author": "IssamBarhoumi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Super_moon_over_Medina_of_Tunis.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/View_of_Tunis_through_Zitouna_Mosque.jpg/1280px-View_of_Tunis_through_Zitouna_Mosque.jpg",
+     "author": "Sami Mlouhi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Tunis_through_Zitouna_Mosque.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mosqu%C3%A9e_el_Zitouna_%C3%A0_Tunis_2.jpg/1280px-Mosqu%C3%A9e_el_Zitouna_%C3%A0_Tunis_2.jpg",
+     "author": "Youssefbensaad",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_el_Zitouna_%C3%A0_Tunis_2.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Medina of Tunis and Zitouna Mosque",
+     "url": "https://en.wikipedia.org/wiki/Medina_of_Tunis"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-bardo-museum",
+   "type": "landmark",
+   "name": "متحف باردو الوطني",
+   "nameEn": "Bardo National Museum",
+   "region": "تونس",
+   "regionEn": "Tunis",
+   "city": "تونس",
+   "cityEn": "Tunis",
+   "category": "متحف",
+   "lat": 36.8094,
+   "lng": 10.1342,
+   "summary": "أكبر متاحف تونس وأشهرها بلوحات الفسيفساء الرومانية.",
+   "summaryEn": "Tunisia's largest museum, famed for Roman mosaics.",
+   "description": "يقع المتحف في قصر باردو القديم ويضم أكبر مجموعة فسيفساء رومانية في العالم تقريباً، من قرطاج ودقة وسوسة، إلى جانب آثار فينيقية وإسلامية.",
+   "history": "أُسس المتحف في أواخر القرن التاسع عشر في قصر البايات، وتوسع عبر القرن العشرين والحادي والعشرين.",
+   "importance": "ذاكرة تونس الأثرية الأولى ومرجع عالمي لفن الفسيفساء الرومانية.",
+   "facts": [
+    "يضم من أكبر مجموعات الفسيفساء الرومانية في العالم",
+    "يقع في قصر باردو التاريخي",
+    "فيه آثار من قرطاج ودقة ومدن رومانية تونسية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/BAR_-_Marine-life_Roman_mosaic_in_the_Bardo_National_Museum%2C_Tunis%2C_2018.jpg/1280px-BAR_-_Marine-life_Roman_mosaic_in_the_Bardo_National_Museum%2C_Tunis%2C_2018.jpg",
+     "author": "Josep M. Gracia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:BAR_-_Marine-life_Roman_mosaic_in_the_Bardo_National_Museum,_Tunis,_2018.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bardo_National_Museum_%28Tunis%29_03.jpg/1280px-Bardo_National_Museum_%28Tunis%29_03.jpg",
+     "author": "Houss 2020",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bardo_National_Museum_(Tunis)_03.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/BAR_-_Roman_maritime_mosaics_in_the_Bardo_National_Museum%2C_Tunis%2C_2018.jpg/1280px-BAR_-_Roman_maritime_mosaics_in_the_Bardo_National_Museum%2C_Tunis%2C_2018.jpg",
+     "author": "Josep M. Gracia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:BAR_-_Roman_maritime_mosaics_in_the_Bardo_National_Museum,_Tunis,_2018.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Bardo National Museum",
+     "url": "https://en.wikipedia.org/wiki/Bardo_National_Museum_(Tunis)"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-carthage",
+   "type": "landmark",
+   "name": "قرطاج الأثرية",
+   "nameEn": "Archaeological Site of Carthage",
+   "region": "تونس",
+   "regionEn": "Tunis",
+   "city": "قرطاج",
+   "cityEn": "Carthage",
+   "category": "أثري",
+   "lat": 36.8529,
+   "lng": 10.3233,
+   "summary": "أطلال المدينة الفينيقية والرومانية التي نافست روما على المتوسط.",
+   "summaryEn": "Ruins of the Phoenician and Roman city that rivalled Rome.",
+   "description": "على تلال تطل على خليج تونس تنتشر حمامات أنطونيوس والميناءان البونيقيان والمسرح الروماني وبقايا الأحياء السكنية، وبينها متحف قرطاج وكاتدرائية القديس لويس.",
+   "history": "أسس الفينيقيون قرطاج في القرن التاسع قبل الميلاد، وخاضت الحروب البونية ضد روما حتى دُمرت ثم أُعيد بناؤها مدينة رومانية كبرى.",
+   "importance": "موقع تراث عالمي ورمز تاريخي لتونس، ومسقط رأس القائد حنبعل.",
+   "facts": [
+    "أسسها الفينيقيون في القرن التاسع قبل الميلاد",
+    "منها انطلق حنبعل في حروبه ضد روما",
+    "حمامات أنطونيوس من أكبر حمامات العالم الروماني"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/01996_01434_Ruins_of_Antonine_Baths_at_Carthage.jpg/1280px-01996_01434_Ruins_of_Antonine_Baths_at_Carthage.jpg",
+     "author": "Silar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:01996_01434_Ruins_of_Antonine_Baths_at_Carthage.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Antonine_Baths_at_Carthage.jpg/1280px-Antonine_Baths_at_Carthage.jpg",
+     "author": "Institute for the Study of the Ancient World",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Antonine_Baths_at_Carthage.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Thermes_d%27Antonin_de_Carthage_31.jpg/1280px-Thermes_d%27Antonin_de_Carthage_31.jpg",
+     "author": "Noomen9",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Thermes_d%27Antonin_de_Carthage_31.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Archaeological Site of Carthage",
+     "url": "https://en.wikipedia.org/wiki/Carthage"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-sidi-bou-said",
+   "type": "landmark",
+   "name": "سيدي بو سعيد",
+   "nameEn": "Sidi Bou Said",
+   "region": "تونس",
+   "regionEn": "Tunis",
+   "city": "سيدي بو سعيد",
+   "cityEn": "Sidi Bou Said",
+   "category": "ثقافي",
+   "lat": 36.8702,
+   "lng": 10.3417,
+   "summary": "قرية بيضاء وزرقاء على جرف يطل على خليج تونس.",
+   "summaryEn": "White-and-blue village on a cliff above the Gulf of Tunis.",
+   "description": "بيوت بيضاء بأبواب ونوافذ زرقاء وأزقة مرصوفة بالحجر تصعد إلى مقهى عالٍ يطل على الخليج وقرطاج. اشتهرت القرية بفنانيها وبقصر النجمة الزهراء.",
+   "history": "سكنها الولي الصوفي أبو سعيد الباجي في القرن الثالث عشر فحملت اسمه، وصارت في القرن العشرين ملاذاً للفنانين والكتاب.",
+   "importance": "أشهر صورة بصرية لتونس وملتقى فني عريق على المتوسط.",
+   "facts": [
+    "بيوتها بيضاء بأبواب زرقاء بقرار حماية قديم",
+    "تطل على خليج تونس وقرطاج",
+    "فيها قصر النجمة الزهراء مركز الموسيقى العربية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Sidi_Bou_Said_02.jpg/1280px-Sidi_Bou_Said_02.jpg",
+     "author": "Rene Cortin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said_02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Sidi_Bou_Said_03.jpg/1280px-Sidi_Bou_Said_03.jpg",
+     "author": "Rene Cortin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said_03.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Sidi_Bou_Said_01.jpg/1280px-Sidi_Bou_Said_01.jpg",
+     "author": "Rene Cortin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Sidi Bou Said",
+     "url": "https://en.wikipedia.org/wiki/Sidi_Bou_Said"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-dougga",
+   "type": "landmark",
+   "name": "دقة الأثرية",
+   "nameEn": "Dougga",
+   "region": "الشمال الغربي",
+   "regionEn": "Northwest",
+   "city": "تبرسق",
+   "cityEn": "Téboursouk",
+   "category": "أثري",
+   "lat": 36.4233,
+   "lng": 9.2203,
+   "summary": "أكمل مدينة رومانية صغيرة محفوظة في شمال أفريقيا.",
+   "summaryEn": "The best-preserved small Roman town in North Africa.",
+   "description": "بين حقول القمح تقف معابد الكابيتول والمسرح والسوق والحمامات والضريح الملكي النوميدي في مدينة لم تُبنَ فوقها مدينة حديثة، فبقيت شوارعها كما كانت.",
+   "history": "كانت عاصمة نوميدية ثم مدينة رومانية مزدهرة، وازدهرت بزراعة القمح والزيتون في سهول الشمال الغربي.",
+   "importance": "موقع تراث عالمي ونموذج نادر لمدينة رومانية أفريقية كاملة.",
+   "facts": [
+    "فيها ضريح نوميدي ملكي نادر",
+    "مسرحها الروماني ما زال يستضيف العروض",
+    "مسجلة في قائمة التراث العالمي منذ 1997"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Capitol_of_Dougga_-_High_relief_details.jpg/1280px-Capitol_of_Dougga_-_High_relief_details.jpg",
+     "author": "IssamBarhoumi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Capitol_of_Dougga_-_High_relief_details.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Wall_of_Dougga_Capitol.jpg/1280px-Wall_of_Dougga_Capitol.jpg",
+     "author": "Dennis G. Jarvis",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wall_of_Dougga_Capitol.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Capitol_of_Dougga.jpg/1280px-Capitol_of_Dougga.jpg",
+     "author": "Dennis G. Jarvis",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Capitol_of_Dougga.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Dougga",
+     "url": "https://en.wikipedia.org/wiki/Dougga"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-tabarka",
+   "type": "landmark",
+   "name": "طبرقة وساحل المرجان",
+   "nameEn": "Tabarka",
+   "region": "الشمال الغربي",
+   "regionEn": "Northwest",
+   "city": "طبرقة",
+   "cityEn": "Tabarka",
+   "category": "طبيعي",
+   "lat": 36.9544,
+   "lng": 8.757,
+   "summary": "ميناء صيد وساحل صخري بإبر حجرية وغابات فلين خلفه.",
+   "summaryEn": "Fishing port and rocky coast with stone needles and cork forests behind.",
+   "description": "تقف الإبر الصخرية الحمراء قرب ميناء طبرقة وحصنها الجنوي على جزيرة صغيرة، وخلف المدينة غابات البلوط والفلين في عين دراهم والخمير.",
+   "history": "عرفها الفينيقيون والرومان ميناءً للمرجان، وتنازعها الجنويون والعثمانيون قروناً لغناها بالمرجان والسمك.",
+   "importance": "وجهة طبيعية مختلفة عن سواحل تونس الرملية، ومركز مهرجانات الجاز والموسيقى.",
+   "facts": [
+    "اشتهرت تاريخياً بصيد المرجان",
+    "فيها حصن جنوي على جزيرة قرب الميناء",
+    "تحيط بها غابات فلين وبلوط كثيفة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tabarka%2C_d%C3%A9cembre_2014_%2825%29.jpg/1280px-Tabarka%2C_d%C3%A9cembre_2014_%2825%29.jpg",
+     "author": "Habib M'henni",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tabarka,_d%C3%A9cembre_2014_(25).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tabarka%2C_Tunisia_-_panoramio_%281%29.jpg/1280px-Tabarka%2C_Tunisia_-_panoramio_%281%29.jpg",
+     "author": "Omar Ilyes",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tabarka,_Tunisia_-_panoramio_(1).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Tabarka_-_Tunisia.jpg/1280px-Tabarka_-_Tunisia.jpg",
+     "author": "Ahmedmhirsi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tabarka_-_Tunisia.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Tabarka",
+     "url": "https://en.wikipedia.org/wiki/Tabarka"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-ichkeul",
+   "type": "landmark",
+   "name": "بحيرة إشكل",
+   "nameEn": "Lake Ichkeul",
+   "region": "بنزرت",
+   "regionEn": "Bizerte",
+   "city": "بنزرت",
+   "cityEn": "Bizerte",
+   "category": "طبيعي",
+   "lat": 37.1667,
+   "lng": 9.6667,
+   "summary": "بحيرة ومستنقعات محمية عالمية للطيور المهاجرة قرب بنزرت.",
+   "summaryEn": "Lake and wetlands of world importance for migratory birds near Bizerte.",
+   "description": "تتغير ملوحة البحيرة بين الشتاء والصيف فتستقبل مئات آلاف البط والإوز واللقالق المهاجرة من أوروبا، ويشرف عليها جبل إشكل بأحراشه.",
+   "history": "كانت البحيرة آخر حلقة في سلسلة بحيرات خليج تونس القديم، وصُنفت محمية وطنية وموقع تراث عالمي طبيعي.",
+   "importance": "أهم أراضي تونس الرطبة ومحطة رئيسية على طريق هجرة الطيور بين أوروبا وأفريقيا.",
+   "facts": [
+    "موقع تراث عالمي طبيعي",
+    "تستقبل مئات آلاف الطيور المهاجرة شتاءً",
+    "تتغير ملوحتها مع الفصول"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/View_of_the_Ichkeul_Park.jpg/1280px-View_of_the_Ichkeul_Park.jpg",
+     "author": "Majbri wael",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_the_Ichkeul_Park.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/View_of_the_Ichkeul_Park_01.jpg/1280px-View_of_the_Ichkeul_Park_01.jpg",
+     "author": "Majbri wael",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_the_Ichkeul_Park_01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ichkeul_mountain_at_sunset_captured_from_Bizerte_lake.jpg/1280px-Ichkeul_mountain_at_sunset_captured_from_Bizerte_lake.jpg",
+     "author": "Marwenwafi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ichkeul_mountain_at_sunset_captured_from_Bizerte_lake.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Lake Ichkeul",
+     "url": "https://en.wikipedia.org/wiki/Ichkeul_National_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-bizerte-old-port",
+   "type": "landmark",
+   "name": "الميناء القديم في بنزرت",
+   "nameEn": "Old Port of Bizerte",
+   "region": "بنزرت",
+   "regionEn": "Bizerte",
+   "city": "بنزرت",
+   "cityEn": "Bizerte",
+   "category": "تاريخي",
+   "lat": 37.2765,
+   "lng": 9.875,
+   "summary": "ميناء صيد ملون بقصبة وبيوت عتيقة على قناة بنزرت.",
+   "summaryEn": "Colourful fishing port with a kasbah and old houses on the Bizerte canal.",
+   "description": "تصطف قوارب الصيد الملونة أمام بيوت الميناء القديم وقصبته، وتعبر الجسور المتحركة قناة تصل البحر ببحيرة بنزرت الكبيرة.",
+   "history": "بنزرت من أقدم مدن تونس، أسسها الفينيقيون وكانت قاعدة بحرية فرنسية كبرى في عهد الحماية.",
+   "importance": "بوابة الشمال البحرية وصورة بنزرت الأشهر.",
+   "facts": [
+    "من أقدم المدن الفينيقية في تونس",
+    "قناتها تصل البحر الأبيض المتوسط ببحيرة بنزرت",
+    "قصبتها تطل على الميناء القديم"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Vieux_port%2C_Bizerte%2C_Tunisie.jpg/1280px-Vieux_port%2C_Bizerte%2C_Tunisie.jpg",
+     "author": "Imen Bouhajja",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Vieux_port,_Bizerte,_Tunisie.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Vieux_port-Bizerte-Tunisie.jpg/1280px-Vieux_port-Bizerte-Tunisie.jpg",
+     "author": "Nizar Louhichi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Vieux_port-Bizerte-Tunisie.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Vieux_Port%2C_Bizerte%2C_Tunisia.jpg/1280px-Vieux_Port%2C_Bizerte%2C_Tunisia.jpg",
+     "author": "Imen Bouhajja",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Vieux_Port,_Bizerte,_Tunisia.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Old Port of Bizerte",
+     "url": "https://en.wikipedia.org/wiki/Bizerte"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-kairouan-mosque",
+   "type": "landmark",
+   "name": "جامع عقبة بن نافع بالقيروان",
+   "nameEn": "Great Mosque of Kairouan",
+   "region": "القيروان",
+   "regionEn": "Kairouan",
+   "city": "القيروان",
+   "cityEn": "Kairouan",
+   "category": "ديني",
+   "lat": 35.6814,
+   "lng": 10.1039,
+   "summary": "أقدم مساجد المغرب الإسلامي وأعظمها بمئذنته المربعة الضخمة.",
+   "summaryEn": "The oldest and greatest mosque of the Islamic Maghreb, with its massive square minaret.",
+   "description": "يقف الجامع الكبير بأسواره الضخمة ومئذنته المربعة الشاهقة وصحنه الواسع وقاعة صلاته ذات الأعمدة الرخامية المجلوبة من آثار رومانية وبيزنطية.",
+   "history": "أسس عقبة بن نافع القيروان والجامع في القرن السابع، وأعاد الأغالبة بناءه في القرن التاسع فصار نموذجاً لعمارة المساجد في المغرب والأندلس.",
+   "importance": "رابع المدن المقدسة في الإسلام عند كثير من المؤرخين، وموقع تراث عالمي.",
+   "facts": [
+    "أُسس في القرن السابع الميلادي",
+    "مئذنته من أقدم المآذن القائمة في العالم الإسلامي",
+    "أعمدته مجلوبة من مدن أثرية قديمة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Great_Mosque_of_Kairouan_mihrab_view.jpg/1280px-Great_Mosque_of_Kairouan_mihrab_view.jpg",
+     "author": "IssamBarhoumi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_mihrab_view.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Great_Mosque_of_Kairouan_minaret_view_01.jpg/1280px-Great_Mosque_of_Kairouan_minaret_view_01.jpg",
+     "author": "IssamBarhoumi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_minaret_view_01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Great_Mosque_of_Kairouan_%28Okba_Mosque%29%2C_the_main_dome_3.jpg/1280px-Great_Mosque_of_Kairouan_%28Okba_Mosque%29%2C_the_main_dome_3.jpg",
+     "author": "IssamBarhoumi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_(Okba_Mosque),_the_main_dome_3.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Great Mosque of Kairouan",
+     "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Kairouan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-sousse-medina",
+   "type": "landmark",
+   "name": "مدينة سوسة العتيقة ورباطها",
+   "nameEn": "Medina and Ribat of Sousse",
+   "region": "سوسة والمنستير",
+   "regionEn": "Sousse & Monastir",
+   "city": "سوسة",
+   "cityEn": "Sousse",
+   "category": "تاريخي",
+   "lat": 35.827,
+   "lng": 10.638,
+   "summary": "مدينة عتيقة مسورة ورباط بحري من القرن الثامن على الساحل.",
+   "summaryEn": "Walled old city and an 8th-century coastal ribat.",
+   "description": "تحيط الأسوار بمدينة سوسة العتيقة وجامعها الكبير ورباطها ذي البرج المطل على الميناء، وأزقتها مليئة بأسواق النحاس والجلد والسجاد.",
+   "history": "أسس الفينيقيون حضرموت هنا، وبنى الأغالبة الرباط والأسوار في القرنين الثامن والتاسع لحماية الساحل.",
+   "importance": "موقع تراث عالمي وشاهد على عمارة الرباطات الإسلامية البحرية.",
+   "facts": [
+    "رباطها بُني في القرن الثامن الميلادي",
+    "مدينتها العتيقة مسجلة تراثاً عالمياً",
+    "فيها متحف أثري بقصبة المدينة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Medina_of_Sousse%2C_Sousse_Governorate%2C_Tunisia%2C_January_2024_-_Ribat_Fortress.jpg/1280px-Medina_of_Sousse%2C_Sousse_Governorate%2C_Tunisia%2C_January_2024_-_Ribat_Fortress.jpg",
+     "author": "Sharon Hahn Darlin",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Medina_of_Sousse,_Sousse_Governorate,_Tunisia,_January_2024_-_Ribat_Fortress.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Medina_of_Sousse%2C_Sousse_Governorate%2C_Tunisia%2C_January_2024_-_Fortress_Ribat.jpg/1280px-Medina_of_Sousse%2C_Sousse_Governorate%2C_Tunisia%2C_January_2024_-_Fortress_Ribat.jpg",
+     "author": "Sharon Hahn Darlin",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Medina_of_Sousse,_Sousse_Governorate,_Tunisia,_January_2024_-_Fortress_Ribat.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Medina_of_Sousse-130323.jpg/1280px-Medina_of_Sousse-130323.jpg",
+     "author": "Christian Manhart",
+     "license": "CC BY-SA 3.0 igo",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Medina_of_Sousse-130323.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Medina and Ribat of Sousse",
+     "url": "https://en.wikipedia.org/wiki/Medina_of_Sousse"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-el-jem",
+   "type": "landmark",
+   "name": "مدرج الجمّ الروماني",
+   "nameEn": "Amphitheatre of El Jem",
+   "region": "سوسة والمنستير",
+   "regionEn": "Sousse & Monastir",
+   "city": "الجمّ",
+   "cityEn": "El Jem",
+   "category": "أثري",
+   "lat": 35.2964,
+   "lng": 10.7069,
+   "summary": "ثالث أكبر مدرجات العالم الروماني يقف كاملاً في سهل الزيتون.",
+   "summaryEn": "The third-largest Roman amphitheatre, standing complete in the olive plain.",
+   "description": "يعلو مدرج الجمّ الحجري فوق بيوت المدينة الصغيرة بأقواسه الثلاثة الطوابق، ويمكن النزول إلى سراديبه حيث كانت الوحوش والمصارعون.",
+   "history": "بُني في القرن الثالث الميلادي حين كانت ثيسدروس مدينة زيتون غنية، واستُخدم حصناً في عصور لاحقة.",
+   "importance": "موقع تراث عالمي وأعظم آثار تونس الرومانية حجماً وحفظاً.",
+   "facts": [
+    "يتسع لنحو 35 ألف متفرج",
+    "بُني في القرن الثالث الميلادي",
+    "من أكبر مدرجات العالم الروماني"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Anfiteatro%2C_El_Jem%2C_T%C3%BAnez%2C_2016-09-04%2C_DD_38-40_HDR.jpg/1280px-Anfiteatro%2C_El_Jem%2C_T%C3%BAnez%2C_2016-09-04%2C_DD_38-40_HDR.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Anfiteatro,_El_Jem,_T%C3%BAnez,_2016-09-04,_DD_38-40_HDR.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Anfiteatro%2C_El_Jem%2C_T%C3%BAnez%2C_2016-09-04%2C_DD_55-66_HDR_PAN.jpg/1280px-Anfiteatro%2C_El_Jem%2C_T%C3%BAnez%2C_2016-09-04%2C_DD_55-66_HDR_PAN.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Anfiteatro,_El_Jem,_T%C3%BAnez,_2016-09-04,_DD_55-66_HDR_PAN.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Anfiteatro%2C_El_Jem%2C_T%C3%BAnez%2C_2016-09-04%2C_DD_35-37_HDR.jpg/1280px-Anfiteatro%2C_El_Jem%2C_T%C3%BAnez%2C_2016-09-04%2C_DD_35-37_HDR.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Anfiteatro,_El_Jem,_T%C3%BAnez,_2016-09-04,_DD_35-37_HDR.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Amphitheatre of El Jem",
+     "url": "https://en.wikipedia.org/wiki/Amphitheatre_of_El_Jem"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-monastir-ribat",
+   "type": "landmark",
+   "name": "رباط المنستير",
+   "nameEn": "Ribat of Monastir",
+   "region": "سوسة والمنستير",
+   "regionEn": "Sousse & Monastir",
+   "city": "المنستير",
+   "cityEn": "Monastir",
+   "category": "تاريخي",
+   "lat": 35.776,
+   "lng": 10.833,
+   "summary": "أقدم رباطات تونس وأشهرها على شاطئ المنستير.",
+   "summaryEn": "Tunisia's oldest and most famous ribat, on the Monastir shore.",
+   "description": "يقف الرباط ببرجه العالي نادوراً على البحر، وبجانبه ضريح الحبيب بورقيبة والميناء الترفيهي ومدينة المنستير العتيقة.",
+   "history": "بُني الرباط في القرن الثامن في عهد هرثمة بن أعين، وتوسع في العهود الأغلبية والفاطمية.",
+   "importance": "رمز المنستير ومسقط رأس الرئيس الحبيب بورقيبة، وموقع تصوير أفلام عالمية.",
+   "facts": [
+    "بُني في القرن الثامن الميلادي",
+    "برجه كان منارة ومرقباً للساحل",
+    "بجانبه ضريح الحبيب بورقيبة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ribat_de_Monastir_111.jpg/1280px-Ribat_de_Monastir_111.jpg",
+     "author": "IssamBarhoumi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ribat_de_Monastir_111.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ribat_of_Monastir%2C_April_3%2C_2025_%2803%29.jpg/1280px-Ribat_of_Monastir%2C_April_3%2C_2025_%2803%29.jpg",
+     "author": "Habib M'henni",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ribat_of_Monastir,_April_3,_2025_(03).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/TUNISIE_MONASTIR_RIBAT_02.jpg/1280px-TUNISIE_MONASTIR_RIBAT_02.jpg",
+     "author": "GIRAUD Patrick",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:TUNISIE_MONASTIR_RIBAT_02.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Ribat of Monastir",
+     "url": "https://en.wikipedia.org/wiki/Ribat_of_Monastir"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-sfax-medina",
+   "type": "landmark",
+   "name": "المدينة العتيقة بصفاقس",
+   "nameEn": "Medina of Sfax",
+   "region": "صفاقس وقابس",
+   "regionEn": "Sfax & Gabès",
+   "city": "صفاقس",
+   "cityEn": "Sfax",
+   "category": "تاريخي",
+   "lat": 34.735,
+   "lng": 10.762,
+   "summary": "مدينة عتيقة مسورة كاملة الأسوار بجامعها الكبير وأسواقها.",
+   "summaryEn": "A fully walled old city with its great mosque and souks.",
+   "description": "تحفظ صفاقس أسوارها الأغلبية شبه كاملة بأبراجها، وداخلها جامع كبير وأسواق الحدادين والنجارين وبيوت التجار القدامى.",
+   "history": "أسسها الأغالبة في القرن التاسع ميناءً ومركزاً لزيت الزيتون، وقاومت الغزوات عبر القرون.",
+   "importance": "من أكمل المدن العتيقة المسورة في المغرب العربي، وعاصمة اقتصادية للجنوب.",
+   "facts": [
+    "أسوارها الأغلبية ما زالت قائمة شبه كاملة",
+    "صفاقس أكبر موانئ زيت الزيتون في تونس",
+    "جامعها الكبير من العهد الأغلبي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_02.jpg/1280px-Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_02.jpg",
+     "author": "Houssem Abida",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_01.jpg/1280px-Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_01.jpg",
+     "author": "Houssem Abida",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_04.jpg/1280px-Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_04.jpg",
+     "author": "Houssem Abida",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Murailles_de_la_m%C3%A9dina_de_Sfax_Walls_of_the_Medina_of_Sfax_04.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Medina of Sfax",
+     "url": "https://en.wikipedia.org/wiki/Sfax"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-djerba-houmt-souk",
+   "type": "landmark",
+   "name": "حومة السوق بجربة",
+   "nameEn": "Houmt Souk, Djerba",
+   "region": "مدنين وجربة",
+   "regionEn": "Medenine & Djerba",
+   "city": "حومة السوق",
+   "cityEn": "Houmt Souk",
+   "category": "ثقافي",
+   "lat": 33.8758,
+   "lng": 10.8572,
+   "summary": "عاصمة جزيرة جربة بأسواقها وبرجها الإسباني ومنازلها البيضاء.",
+   "summaryEn": "Capital of Djerba island, with its souks, Spanish fort and white houses.",
+   "description": "تتفرع أسواق حومة السوق حول مقاهيها ومساجدها الصغيرة، ويطل برج الغازي مصطفى على الميناء، وفي الجزيرة كنيس الغريبة من أقدم كنائس أفريقيا.",
+   "history": "تناوب على جربة الفينيقيون والرومان والإسبان والعثمانيون، واشتهرت بتجارة الإسفنج والزيتون.",
+   "importance": "جزيرة الأساطير التي ربطها هوميروس بآكلي اللوتس، ومجتمع متنوع الأديان.",
+   "facts": [
+    "كنيس الغريبة من أقدم كنائس أفريقيا",
+    "فيها برج إسباني من القرن السادس عشر",
+    "جربة أكبر جزر شمال أفريقيا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Minaret_de_la_mosqu%C3%A9e_El_Cheikh_%C3%A0_Houmt_Souk_%28Djerba%2C_Tunisie%29.jpg/1280px-Minaret_de_la_mosqu%C3%A9e_El_Cheikh_%C3%A0_Houmt_Souk_%28Djerba%2C_Tunisie%29.jpg",
+     "author": "Krabaa.anis",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Minaret_de_la_mosqu%C3%A9e_El_Cheikh_%C3%A0_Houmt_Souk_(Djerba,_Tunisie).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/%C3%89glise_Saint_Joseph_de_Djerba_04.jpg/1280px-%C3%89glise_Saint_Joseph_de_Djerba_04.jpg",
+     "author": "Rawen Abbassi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint_Joseph_de_Djerba_04.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Porte_de_la_mosqu%C3%A9e_El_Cheikh%2C_Houmt_Souk%2C_Djerba.jpg/1280px-Porte_de_la_mosqu%C3%A9e_El_Cheikh%2C_Houmt_Souk%2C_Djerba.jpg",
+     "author": "Krabaa.anis",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Porte_de_la_mosqu%C3%A9e_El_Cheikh,_Houmt_Souk,_Djerba.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Houmt Souk, Djerba",
+     "url": "https://en.wikipedia.org/wiki/Djerba"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-matmata",
+   "type": "landmark",
+   "name": "بيوت مطماطة المحفورة",
+   "nameEn": "Troglodyte Houses of Matmata",
+   "region": "مدنين وجربة",
+   "regionEn": "Medenine & Djerba",
+   "city": "مطماطة",
+   "cityEn": "Matmata",
+   "category": "ثقافي",
+   "lat": 33.5446,
+   "lng": 9.9713,
+   "summary": "بيوت أمازيغية محفورة تحت الأرض حول حفرة مركزية.",
+   "summaryEn": "Berber houses dug underground around a central pit.",
+   "description": "حفر سكان مطماطة الأمازيغ بيوتهم في التربة الطرية حول فناء دائري عميق، فبقيت باردة صيفاً ودافئة شتاءً، وصارت أشهرها موقع تصوير فيلم حرب النجوم.",
+   "history": "سكن الأمازيغ جبال الجنوب التونسي منذ قرون وطوّروا هذا النمط المعماري للتكيف مع حر الصحراء.",
+   "importance": "نموذج عالمي للعمارة المتكيفة مع المناخ وتراث أمازيغي حي.",
+   "facts": [
+    "البيوت محفورة حول فناء مركزي تحت الأرض",
+    "صُوّر فيها فيلم حرب النجوم",
+    "تحافظ على حرارة معتدلة طوال العام"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Matmata_Panorama.jpg/1280px-Matmata_Panorama.jpg",
+     "author": "Pratyeka",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Matmata_Panorama.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Matmata_-_panoramio_%2814%29.jpg/1280px-Matmata_-_panoramio_%2814%29.jpg",
+     "author": "Tanya Dedyukhina",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Matmata_-_panoramio_(14).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Environnement_de_Matmata.jpg/1280px-Environnement_de_Matmata.jpg",
+     "author": "Ahmedhamouda",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Environnement_de_Matmata.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Troglodyte Houses of Matmata",
+     "url": "https://en.wikipedia.org/wiki/Matmata,_Tunisia"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-chenini",
+   "type": "landmark",
+   "name": "قرية شنني وقصور تطاوين",
+   "nameEn": "Chenini and the Ksour of Tataouine",
+   "region": "مدنين وجربة",
+   "regionEn": "Medenine & Djerba",
+   "city": "تطاوين",
+   "cityEn": "Tataouine",
+   "category": "تاريخي",
+   "lat": 32.9072,
+   "lng": 10.2647,
+   "summary": "قرية جبلية أمازيغية وقصور حبوب محصنة في جنوب تونس.",
+   "summaryEn": "Berber mountain village and fortified granaries in southern Tunisia.",
+   "description": "تتسلق بيوت شنني الحجرية سفح الجبل تحت مسجدها الأبيض، وحول تطاوين تنتشر قصور الحبوب ذات الغرف المقببة المتراكبة كخلايا النحل.",
+   "history": "بنى الأمازيغ القصور في القرون الوسطى مخازن محصنة للحبوب والزيتون ضد الغزوات، وسكنوا القمم الجبلية.",
+   "importance": "شاهد فريد على عمارة التخزين الجماعي في شمال أفريقيا.",
+   "facts": [
+    "قصور الحبوب غرف مقببة متراكبة",
+    "شنني قرية أمازيغية على قمة جبل",
+    "المنطقة ألهمت اسم كوكب تاتوين في حرب النجوم"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ksar_Chenini_vue_6.jpg/1280px-Ksar_Chenini_vue_6.jpg",
+     "author": "Skander zarrad",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ksar_Chenini_vue_6.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Vue_panoramique_du_village_berb%C3%A8re_de_Chenini%2C_Tataouine%2C_Tunisie.jpg/1280px-Vue_panoramique_du_village_berb%C3%A8re_de_Chenini%2C_Tataouine%2C_Tunisie.jpg",
+     "author": "Krabaa.anis",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Vue_panoramique_du_village_berb%C3%A8re_de_Chenini,_Tataouine,_Tunisie.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Chenini_8567.jpg/1280px-Chenini_8567.jpg",
+     "author": "Nassima Chahboun",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chenini_8567.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Chenini and the Ksour of Tataouine",
+     "url": "https://en.wikipedia.org/wiki/Chenini"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-tozeur-oasis",
+   "type": "landmark",
+   "name": "واحة توزر وشط الجريد",
+   "nameEn": "Tozeur Oasis and Chott el Jerid",
+   "region": "توزر وقبلي",
+   "regionEn": "Tozeur & Kebili",
+   "city": "توزر",
+   "cityEn": "Tozeur",
+   "category": "طبيعي",
+   "lat": 33.9197,
+   "lng": 8.1335,
+   "summary": "واحة نخيل كبرى بعمارة آجر مزخرفة على ضفة شط ملحي واسع.",
+   "summaryEn": "Great palm oasis with patterned brick architecture by a vast salt flat.",
+   "description": "تمتد واحة توزر بمئات آلاف النخيل وينابيعها، وبيوتها القديمة مزخرفة بالآجر الأصفر على أشكال هندسية، وجنوبها يلمع شط الجريد الملحي حتى الأفق.",
+   "history": "كانت توزر عاصمة بلاد الجريد ومحطة قوافل بين الشمال والصحراء، واشتهرت بتمر دقلة نور.",
+   "importance": "أشهر واحات تونس وبوابة الجنوب الغربي وسياحة الصحراء.",
+   "facts": [
+    "فيها مئات آلاف أشجار النخيل",
+    "عمارتها بالآجر المزخرف فريدة في تونس",
+    "شط الجريد من أكبر الشطوط الملحية في العالم"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Inside_Tozeur_Oasis_01.jpg/1280px-Inside_Tozeur_Oasis_01.jpg",
+     "author": "Houss 2020",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Inside_Tozeur_Oasis_01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Inside_Tozeur_Oasis_02.jpg/1280px-Inside_Tozeur_Oasis_02.jpg",
+     "author": "Houss 2020",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Inside_Tozeur_Oasis_02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Inside_Tozeur_Oasis_03.jpg/1280px-Inside_Tozeur_Oasis_03.jpg",
+     "author": "Houss 2020",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Inside_Tozeur_Oasis_03.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Tozeur Oasis and Chott el Jerid",
+     "url": "https://en.wikipedia.org/wiki/Tozeur"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-douz-sahara",
+   "type": "landmark",
+   "name": "دوز وبوابة الصحراء",
+   "nameEn": "Douz, Gate of the Sahara",
+   "region": "توزر وقبلي",
+   "regionEn": "Tozeur & Kebili",
+   "city": "دوز",
+   "cityEn": "Douz",
+   "category": "طبيعي",
+   "lat": 33.4667,
+   "lng": 9.0167,
+   "summary": "بلدة واحات عند أول كثبان الصحراء الكبرى الذهبية.",
+   "summaryEn": "Oasis town at the first golden dunes of the Sahara.",
+   "description": "من دوز تنطلق قوافل الجمال ورحلات الكثبان إلى عمق الصحراء الكبرى، وتستضيف البلدة مهرجان الصحراء الدولي بعروض الفرسان والشعر البدوي.",
+   "history": "كانت دوز محطة قوافل لقبائل المرازيق الرحّل، وما زالت ثقافة البدو حية فيها.",
+   "importance": "بوابة الصحراء التونسية ومركز ثقافة البدو والجمال.",
+   "facts": [
+    "تُلقب ببوابة الصحراء",
+    "تستضيف مهرجان الصحراء الدولي",
+    "منها تنطلق رحلات الجمال في الكثبان"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/D%C3%A9sert_de_Douz%2C_20220325_120718.jpg/1280px-D%C3%A9sert_de_Douz%2C_20220325_120718.jpg",
+     "author": "Habib M'henni",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:D%C3%A9sert_de_Douz,_20220325_120718.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Sand_desert_near_Douz.jpg/1280px-Sand_desert_near_Douz.jpg",
+     "author": "Pa681998",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sand_desert_near_Douz.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/D%C3%A9sert_de_Douz%2C_20220325_120642.jpg/1280px-D%C3%A9sert_de_Douz%2C_20220325_120642.jpg",
+     "author": "Habib M'henni",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:D%C3%A9sert_de_Douz,_20220325_120642.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Douz, Gate of the Sahara",
+     "url": "https://en.wikipedia.org/wiki/Douz"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "tn-laico-tunis",
+   "type": "hotel",
+   "name": "فندق لايكو تونس",
+   "nameEn": "Laico Tunis Hotel",
+   "region": "تونس",
+   "regionEn": "Tunis",
+   "city": "تونس",
+   "cityEn": "Tunis",
+   "category": "فندق",
+   "lat": 36.8155,
+   "lng": 10.187,
+   "summary": "فندق في شارع محمد الخامس بقلب العاصمة.",
+   "summaryEn": "Hotel on Avenue Mohamed V in the heart of the capital.",
+   "description": "يقع فندق لايكو تونس في تونس ضمن منطقة تونس، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في تونس يستقبل زوار منطقة تونس.",
+   "importance": "خيار إقامة لزوار تونس ومعالم تونس.",
+   "facts": [
+    "يقع في تونس",
+    "ضمن منطقة تونس",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Tunis",
+     "url": "https://en.wikipedia.org/wiki/Tunis"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-movenpick-lac",
+   "type": "hotel",
+   "name": "فندق موفنبيك البحيرة تونس",
+   "nameEn": "Mövenpick Hotel du Lac Tunis",
+   "region": "تونس",
+   "regionEn": "Tunis",
+   "city": "تونس",
+   "cityEn": "Tunis",
+   "category": "فندق",
+   "lat": 36.832,
+   "lng": 10.24,
+   "summary": "فندق على ضفاف بحيرة تونس قرب المطار والمدينة العتيقة.",
+   "summaryEn": "Hotel on the shores of Lake Tunis near the airport and medina.",
+   "description": "يقع فندق موفنبيك البحيرة تونس في تونس ضمن منطقة تونس، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في تونس يستقبل زوار منطقة تونس.",
+   "importance": "خيار إقامة لزوار تونس ومعالم تونس.",
+   "facts": [
+    "يقع في تونس",
+    "ضمن منطقة تونس",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Tunis",
+     "url": "https://en.wikipedia.org/wiki/Tunis"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-four-seasons-tunis",
+   "type": "hotel",
+   "name": "فندق فور سيزونز تونس",
+   "nameEn": "Four Seasons Hotel Tunis",
+   "region": "تونس",
+   "regionEn": "Tunis",
+   "city": "قمرت",
+   "cityEn": "Gammarth",
+   "category": "فندق",
+   "lat": 36.917,
+   "lng": 10.286,
+   "summary": "منتجع على شاطئ قمرت شمال العاصمة قرب قرطاج وسيدي بو سعيد.",
+   "summaryEn": "Beach resort at Gammarth north of the capital, near Carthage and Sidi Bou Said.",
+   "description": "يقع فندق فور سيزونز تونس في قمرت ضمن منطقة تونس، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في قمرت يستقبل زوار منطقة تونس.",
+   "importance": "خيار إقامة لزوار قمرت ومعالم تونس.",
+   "facts": [
+    "يقع في قمرت",
+    "ضمن منطقة تونس",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Gammarth",
+     "url": "https://en.wikipedia.org/wiki/Gammarth"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-el-mouradi-kantaoui",
+   "type": "hotel",
+   "name": "فندق المرادي بالاس القنطاوي",
+   "nameEn": "El Mouradi Palace Port El Kantaoui",
+   "region": "سوسة والمنستير",
+   "regionEn": "Sousse & Monastir",
+   "city": "القنطاوي",
+   "cityEn": "Port El Kantaoui",
+   "category": "فندق",
+   "lat": 35.894,
+   "lng": 10.598,
+   "summary": "منتجع على شاطئ القنطاوي شمال سوسة قرب الميناء الترفيهي.",
+   "summaryEn": "Beach resort at Port El Kantaoui north of Sousse near the marina.",
+   "description": "يقع فندق المرادي بالاس القنطاوي في القنطاوي ضمن منطقة سوسة والمنستير، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في القنطاوي يستقبل زوار منطقة سوسة والمنستير.",
+   "importance": "خيار إقامة لزوار القنطاوي ومعالم سوسة والمنستير.",
+   "facts": [
+    "يقع في القنطاوي",
+    "ضمن منطقة سوسة والمنستير",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Port El Kantaoui",
+     "url": "https://en.wikipedia.org/wiki/Port_El_Kantaoui"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-movenpick-sousse",
+   "type": "hotel",
+   "name": "فندق موفنبيك سوسة",
+   "nameEn": "Mövenpick Resort & Marine Spa Sousse",
+   "region": "سوسة والمنستير",
+   "regionEn": "Sousse & Monastir",
+   "city": "سوسة",
+   "cityEn": "Sousse",
+   "category": "فندق",
+   "lat": 35.848,
+   "lng": 10.625,
+   "summary": "منتجع على شاطئ سوسة قرب المدينة العتيقة والميناء.",
+   "summaryEn": "Beach resort in Sousse near the medina and marina.",
+   "description": "يقع فندق موفنبيك سوسة في سوسة ضمن منطقة سوسة والمنستير، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سوسة يستقبل زوار منطقة سوسة والمنستير.",
+   "importance": "خيار إقامة لزوار سوسة ومعالم سوسة والمنستير.",
+   "facts": [
+    "يقع في سوسة",
+    "ضمن منطقة سوسة والمنستير",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Sousse",
+     "url": "https://en.wikipedia.org/wiki/Sousse"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-radisson-djerba",
+   "type": "hotel",
+   "name": "فندق راديسون بلو جربة",
+   "nameEn": "Radisson Blu Resort & Thalasso, Djerba",
+   "region": "مدنين وجربة",
+   "regionEn": "Medenine & Djerba",
+   "city": "ميدون",
+   "cityEn": "Midoun",
+   "category": "فندق",
+   "lat": 33.819,
+   "lng": 11.045,
+   "summary": "منتجع على شاطئ ميدون بجزيرة جربة.",
+   "summaryEn": "Beach resort at Midoun on Djerba island.",
+   "description": "يقع فندق راديسون بلو جربة في ميدون ضمن منطقة مدنين وجربة، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في ميدون يستقبل زوار منطقة مدنين وجربة.",
+   "importance": "خيار إقامة لزوار ميدون ومعالم مدنين وجربة.",
+   "facts": [
+    "يقع في ميدون",
+    "ضمن منطقة مدنين وجربة",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Midoun",
+     "url": "https://en.wikipedia.org/wiki/Djerba"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-anantara-tozeur",
+   "type": "hotel",
+   "name": "منتجع أنانتارا توزر",
+   "nameEn": "Anantara Sahara Tozeur Resort & Villas",
+   "region": "توزر وقبلي",
+   "regionEn": "Tozeur & Kebili",
+   "city": "توزر",
+   "cityEn": "Tozeur",
+   "category": "فندق",
+   "lat": 33.942,
+   "lng": 8.095,
+   "summary": "منتجع صحراوي على أطراف واحة توزر يطل على شط الجريد.",
+   "summaryEn": "Desert resort on the edge of Tozeur oasis overlooking Chott el Jerid.",
+   "description": "يقع منتجع أنانتارا توزر في توزر ضمن منطقة توزر وقبلي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في توزر يستقبل زوار منطقة توزر وقبلي.",
+   "importance": "خيار إقامة لزوار توزر ومعالم توزر وقبلي.",
+   "facts": [
+    "يقع في توزر",
+    "ضمن منطقة توزر وقبلي",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Tozeur",
+     "url": "https://en.wikipedia.org/wiki/Tozeur"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tn-dar-ismail-tabarka",
+   "type": "hotel",
+   "name": "فندق دار إسماعيل طبرقة",
+   "nameEn": "Dar Ismail Tabarka",
+   "region": "الشمال الغربي",
+   "regionEn": "Northwest",
+   "city": "طبرقة",
+   "cityEn": "Tabarka",
+   "category": "فندق",
+   "lat": 36.963,
+   "lng": 8.764,
+   "summary": "فندق على شاطئ طبرقة قرب الغابات والميناء.",
+   "summaryEn": "Hotel on Tabarka beach near the forests and port.",
+   "description": "يقع فندق دار إسماعيل طبرقة في طبرقة ضمن منطقة الشمال الغربي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في طبرقة يستقبل زوار منطقة الشمال الغربي.",
+   "importance": "خيار إقامة لزوار طبرقة ومعالم الشمال الغربي.",
+   "facts": [
+    "يقع في طبرقة",
+    "ضمن منطقة الشمال الغربي",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Tabarka",
+     "url": "https://en.wikipedia.org/wiki/Tabarka"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الدينار التونسي (TND)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ]
+}

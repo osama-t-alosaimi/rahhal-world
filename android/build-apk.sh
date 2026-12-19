@@ -54,9 +54,11 @@ for d in css js data icons flags; do
     cp -R "$APP_DIR/$d/." "assets/$d/"
   else echo "WARN: $d/ missing, skipped" >&2; fi
 done
-if [ -d "$AND_DIR/audio-src" ]; then
+AUDIO_SRC="$AND_DIR/audio-src"
+[ -d "$AND_DIR/audio-src-v130" ] && AUDIO_SRC="$AND_DIR/audio-src-v130"
+if [ -d "$AUDIO_SRC" ]; then
   mkdir -p assets/audio
-  cp -R "$AND_DIR/audio-src/." assets/audio/
+  cp -R "$AUDIO_SRC/." assets/audio/
   echo "audio: $(find assets/audio -type f | wc -l) files, $(du -sh assets/audio | cut -f1)"
 fi
 find assets -name '.*' -delete

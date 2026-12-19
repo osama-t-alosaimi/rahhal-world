@@ -1,0 +1,1651 @@
+{
+ "code": "fr",
+ "name": "فرنسا",
+ "nameEn": "France",
+ "capital": "باريس",
+ "capitalEn": "Paris",
+ "currency": "اليورو (EUR)",
+ "language": "الفرنسية",
+ "tagline": "باريس والقصور والريف والسواحل",
+ "taglineEn": "Paris, chateaux, countryside and coasts",
+ "about": "فرنسا دولة في غرب أوروبا عاصمتها باريس، عملتها اليورو ولغتها الفرنسية. تمتد من سهول الشمال ونورماندي إلى جبال الألب والبيرينيه وسواحل الأطلسي والمتوسط وكوت دازور، وتجمع كاتدرائيات قوطية وقصور لوفر وفرساي وقرى حجرية وكروم عنب. تراثها العالمي من الأوسع في العالم، ومطبخها وأزياؤها وفنونها مرجع عالمي.",
+ "aboutEn": "France is a Western European country whose capital is Paris, currency the euro and language French. From northern plains and Normandy to the Alps, Pyrenees, Atlantic and Mediterranean coasts, it combines Gothic cathedrals, the Louvre and Versailles, stone villages and vineyards.",
+ "heritage": [
+  {
+   "title": "الكاتدرائيات القوطية",
+   "text": "نوتردام باريس وستراسبورغ وشارتر: أقواس مدببة وزجاج ملون وأبراج حجرية من العصور الوسطى."
+  },
+  {
+   "title": "القصور والحدائق",
+   "text": "فرساي وقصور وادي اللوار كشامبور، وحدائق فرنسية هندسية على الطراز الكلاسيكي."
+  },
+  {
+   "title": "الريف والقرى",
+   "text": "قرى حجرية وكروم بوردو وبورغونيا وحقول لافندر بروفانس وأسواق أسبوعية في كل بلدة."
+  },
+  {
+   "title": "السواحل والجبال",
+   "text": "جروف إتريتا وكثيب بيلا وكوت دازور المشمسة وقمم الألب والبيرينيه للتزلج والتسلق."
+  },
+  {
+   "title": "الزي التقليدي والأزياء",
+   "text": "باريس عاصمة الموضة العالمية، وللأقاليم أزياء تقليدية كقبعة بريتاني المطرزة وشالات بروفانس الملونة وأزياء الألزاس، وقبعة البيريه رمز شعبي فرنسي."
+  },
+  {
+   "title": "الأكلات: الكرواسون والجبن",
+   "text": "الكرواسون والباغيت، وأجبان بمئات الأنواع، وحساء البصل، وبوف بورغينيون، وكريب بريتاني، وحلويات الماكرون، ونبيذ الأقاليم على الموائد."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – France",
+   "url": "https://whc.unesco.org/en/statesparties/fr"
+  },
+  {
+   "name": "France.fr – Official tourism",
+   "url": "https://www.france.fr/en"
+  },
+  {
+   "name": "Wikipedia – France",
+   "url": "https://en.wikipedia.org/wiki/France"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Tour_eiffel_at_sunrise_from_the_trocadero.jpg/1280px-Tour_eiffel_at_sunrise_from_the_trocadero.jpg",
+   "author": "Tristan Nitot",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Tour_eiffel_at_sunrise_from_the_trocadero.jpg",
+   "placeName": "برج إيفل"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/1280px-Louvre_Museum_Wikimedia_Commons.jpg",
+   "author": "Benh LIEU SONG ( Flickr )",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg",
+   "placeName": "متحف اللوفر"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/1280px-Notre-Dame_de_Paris%2C_4_October_2017.jpg",
+   "author": "Ali Sabbagh",
+   "license": "CC0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg",
+   "placeName": "كاتدرائية نوتردام باريس"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg/1280px-Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg",
+   "author": "ToucanWings",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Versailles_Palace_(FRA)_%E2%80%93_Equestrian_Olympic_Venue.jpg",
+   "placeName": "قصر فرساي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mont-Saint-Michel_vu_du_ciel.jpg/1280px-Mont-Saint-Michel_vu_du_ciel.jpg",
+   "author": "Amaustan",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_vu_du_ciel.jpg",
+   "placeName": "مون سان ميشيل"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Aerial_image_of_Ch%C3%A2teau_de_Chambord_%28view_from_the_southeast%29.jpg/1280px-Aerial_image_of_Ch%C3%A2teau_de_Chambord_%28view_from_the_southeast%29.jpg",
+   "author": "Carsten Steger",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Ch%C3%A2teau_de_Chambord_(view_from_the_southeast).jpg",
+   "placeName": "قصر شامبور"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Pont_du_Gard_BLS.jpg/1280px-Pont_du_Gard_BLS.jpg",
+   "author": "Benh LIEU SONG ( Flickr )",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg",
+   "placeName": "بون دو غار"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/1_carcassonne_aerial_2016.jpg/1280px-1_carcassonne_aerial_2016.jpg",
+   "author": "Chensiyuan",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:1_carcassonne_aerial_2016.jpg",
+   "placeName": "قلعة كاركاسون"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Strasbourg_Cathedral_Exterior_-_Diliff.jpg/1280px-Strasbourg_Cathedral_Exterior_-_Diliff.jpg",
+   "author": "Diliff",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Exterior_-_Diliff.jpg",
+   "placeName": "كاتدرائية ستراسبورغ"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Beach_and_Cliffs_of_%C3%89tretat%2C_Normandy-8172.jpg/1280px-Beach_and_Cliffs_of_%C3%89tretat%2C_Normandy-8172.jpg",
+   "author": "Raimond Spekking",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Beach_and_Cliffs_of_%C3%89tretat,_Normandy-8172.jpg",
+   "placeName": "جروف إتريتا"
+  }
+ ],
+ "regions": [
+  {
+   "name": "إيل دو فرانس",
+   "nameEn": "Ile-de-France",
+   "capital": "باريس",
+   "capitalEn": "Paris",
+   "about": "منطقة العاصمة باريس حول نهر السين، فيها برج إيفل واللوفر ونوتردام وقصر فرساي وأحياء تاريخية ومتاحف عالمية.",
+   "lat": 48.8566,
+   "lng": 2.3522,
+   "tagline": "باريس مدينة النور",
+   "taglineEn": "Paris, City of Light",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Tour_eiffel_at_sunrise_from_the_trocadero.jpg/1280px-Tour_eiffel_at_sunrise_from_the_trocadero.jpg",
+     "author": "Tristan Nitot",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tour_eiffel_at_sunrise_from_the_trocadero.jpg",
+     "placeName": "برج إيفل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/1280px-Louvre_Museum_Wikimedia_Commons.jpg",
+     "author": "Benh LIEU SONG ( Flickr )",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg",
+     "placeName": "متحف اللوفر"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/1280px-Notre-Dame_de_Paris%2C_4_October_2017.jpg",
+     "author": "Ali Sabbagh",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg",
+     "placeName": "كاتدرائية نوتردام باريس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg/1280px-Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg",
+     "author": "ToucanWings",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Versailles_Palace_(FRA)_%E2%80%93_Equestrian_Olympic_Venue.jpg",
+     "placeName": "قصر فرساي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أناقة باريس",
+     "text": "باريس عاصمة الموضة، ويغلب الأسلوب البسيط الأنيق: معطف وقميص وحذاء جلدي ووشاح، وقبعة البيريه في الصور السياحية."
+    },
+    "food": {
+     "title": "الكرواسون وحساء البصل",
+     "text": "كرواسون الصباح من المخبز، وباغيت يومي، وحساء بصل بالجبن، وستيك فريت في المقاهي الباريسية."
+    }
+   }
+  },
+  {
+   "name": "نورماندي",
+   "nameEn": "Normandy",
+   "capital": "روان",
+   "capitalEn": "Rouen",
+   "about": "شمال غرب فرنسا على المانش، فيه مون سان ميشيل وجروف إتريتا البيضاء وموانئ صيد ومراعٍ خضراء وجبن كاممبير.",
+   "lat": 49.4432,
+   "lng": 1.0993,
+   "tagline": "جروف بيضاء وجزيرة الدير",
+   "taglineEn": "White cliffs and the abbey island",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mont-Saint-Michel_vu_du_ciel.jpg/1280px-Mont-Saint-Michel_vu_du_ciel.jpg",
+     "author": "Amaustan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_vu_du_ciel.jpg",
+     "placeName": "مون سان ميشيل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Beach_and_Cliffs_of_%C3%89tretat%2C_Normandy-8172.jpg/1280px-Beach_and_Cliffs_of_%C3%89tretat%2C_Normandy-8172.jpg",
+     "author": "Raimond Spekking",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Beach_and_Cliffs_of_%C3%89tretat,_Normandy-8172.jpg",
+     "placeName": "جروف إتريتا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Cliffs_of_Etretat%2C_Normandy%2C_France%2C_December_2022.jpg/1280px-Cliffs_of_Etretat%2C_Normandy%2C_France%2C_December_2022.jpg",
+     "author": "Mathieu Chollet",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cliffs_of_Etretat,_Normandy,_France,_December_2022.jpg",
+     "placeName": "جروف إتريتا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس بحرية مخططة",
+     "text": "القميص المخطط البحري (مارينيير) من ساحل نورماندي وبريتاني صار رمزاً فرنسياً، مع معاطف مطر للمانش."
+    },
+    "food": {
+     "title": "كاممبير وعصير التفاح",
+     "text": "جبن كاممبير وليفارو، وكريمة نورماندي، وعصير تفاح وسيدر من البساتين، ومحار الساحل."
+    }
+   }
+  },
+  {
+   "name": "بريتاني",
+   "nameEn": "Brittany",
+   "capital": "رين",
+   "capitalEn": "Rennes",
+   "about": "شبه جزيرة غربية سلتيكية الثقافة، فيها سان مالو المسورة وموانئ صيد ومنارات وكريب وسيدر وتقاليد بحرية عريقة.",
+   "lat": 48.1173,
+   "lng": -1.6778,
+   "tagline": "أسوار سان مالو وبحر السلتيك",
+   "taglineEn": "Saint-Malo walls and Celtic sea",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Aerial_image_of_Saint-Malo_%28view_from_the_south%29.jpg/1280px-Aerial_image_of_Saint-Malo_%28view_from_the_south%29.jpg",
+     "author": "Carsten Steger",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Saint-Malo_(view_from_the_south).jpg",
+     "placeName": "سان مالو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Saint-Malo_Panorama_Remparts_Walled_City_Altstadt_mit_Stadtmauern_Bastion_St_Philippe_Kathedrale_St_Vincent_Foto_2017_Wolfgang_Pehlemann_P1170149.jpg/1280px-Saint-Malo_Panorama_Remparts_Walled_City_Altstadt_mit_Stadtmauern_Bastion_St_Philippe_Kathedrale_St_Vincent_Foto_2017_Wolfgang_Pehlemann_P1170149.jpg",
+     "author": "Wolfgang Pehlemann",
+     "license": "CC BY-SA 3.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Saint-Malo_Panorama_Remparts_Walled_City_Altstadt_mit_Stadtmauern_Bastion_St_Philippe_Kathedrale_St_Vincent_Foto_2017_Wolfgang_Pehlemann_P1170149.jpg",
+     "placeName": "أسوار سان مالو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Saint-Malo_mairie.jpg/1280px-Saint-Malo_mairie.jpg",
+     "author": "Remi Jouan",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Saint-Malo_mairie.jpg",
+     "placeName": "بلدية سان مالو"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "قبعة بريتاني المطرزة",
+     "text": "تلبس النساء في الاحتفالات قبعات دانتيل بيضاء مطرزة وصدريات مخملية، ويلبس الرجال قبعات مستديرة تقليدية."
+    },
+    "food": {
+     "title": "الكريب والسيدر",
+     "text": "كريب الحنطة السوداء المالح (غاليت) وكريب الحلو، وسيدر التفاح، ومأكولات بحرية من موانئ الصيد."
+    }
+   }
+  },
+  {
+   "name": "سانتر فال دو لوار",
+   "nameEn": "Centre-Val de Loire",
+   "capital": "أورليان",
+   "capitalEn": "Orleans",
+   "about": "وادي نهر اللوار وحديقة فرنسا، فيه قصور ملكية كشامبور وشنونسو وكروم وبلدات حجرية على ضفاف النهر.",
+   "lat": 47.9029,
+   "lng": 1.9093,
+   "tagline": "وادي القصور الملكية",
+   "taglineEn": "Valley of the royal chateaux",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Aerial_image_of_Ch%C3%A2teau_de_Chambord_%28view_from_the_southeast%29.jpg/1280px-Aerial_image_of_Ch%C3%A2teau_de_Chambord_%28view_from_the_southeast%29.jpg",
+     "author": "Carsten Steger",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Ch%C3%A2teau_de_Chambord_(view_from_the_southeast).jpg",
+     "placeName": "قصر شامبور"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Ch%C3%A2teau_de_Chambord%2C_2008.jpg/1280px-Ch%C3%A2teau_de_Chambord%2C_2008.jpg",
+     "author": "Michal Osmenda from Brussels, Belgium",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Chambord,_2008.jpg",
+     "placeName": "قصر شامبور"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/ChambordRoof.jpg",
+     "author": "Manfred Heyde",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:ChambordRoof.jpg",
+     "placeName": "سطح قصر شامبور"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء بلاط النهضة",
+     "text": "تُستحضر أزياء عصر النهضة في مهرجانات القصور، وتغلب اليوم ملابس ريفية عملية في البلدات."
+    },
+    "food": {
+     "title": "جبن الماعز ونبيذ اللوار",
+     "text": "أجبان ماعز مثل سانت مور، وأسماك نهر اللوار، وكروم سوفينيون وشينين على الضفاف."
+    }
+   }
+  },
+  {
+   "name": "أوفيرن رون ألب",
+   "nameEn": "Auvergne-Rhone-Alpes",
+   "capital": "ليون",
+   "capitalEn": "Lyon",
+   "about": "جنوب شرق فرنسا بين نهري الرون والسون وجبال الألب، عاصمته ليون عاصمة المطبخ الفرنسي، وفيه شاموني وقمم الألب.",
+   "lat": 45.764,
+   "lng": 4.8357,
+   "tagline": "ليون عاصمة المذاق والألب",
+   "taglineEn": "Lyon, capital of taste and the Alps",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/France-003038_-_Basilica_of_Notre-Dame_de_Fourvi%C3%A8re_%2815939822990%29.jpg/1280px-France-003038_-_Basilica_of_Notre-Dame_de_Fourvi%C3%A8re_%2815939822990%29.jpg",
+     "author": "Dennis G. Jarvis",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:France-003038_-_Basilica_of_Notre-Dame_de_Fourvi%C3%A8re_(15939822990).jpg",
+     "placeName": "بازيليكا نوتردام دو فورفيير"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Basilica_Fourviere_Lyon_HDR.jpg/1280px-Basilica_Fourviere_Lyon_HDR.jpg",
+     "author": "Elwood j blues",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Basilica_Fourviere_Lyon_HDR.jpg",
+     "placeName": "بازيليكا نوتردام دو فورفيير"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Interior_of_the_Basilica_of_Notre_Dame_de_Fourvi%C3%A8re_in_Lyon%2C_France_with_candles.jpg/1280px-Interior_of_the_Basilica_of_Notre_Dame_de_Fourvi%C3%A8re_in_Lyon%2C_France_with_candles.jpg",
+     "author": "Tim Adams",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Basilica_of_Notre_Dame_de_Fourvi%C3%A8re_in_Lyon,_France_with_candles.jpg",
+     "placeName": "بازيليكا نوتردام دو فورفيير"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس جبال الألب",
+     "text": "في منتجعات الألب تُلبس ملابس تزلج تقنية، وفي ليون أناقة مدينية عملية بين النهرين."
+    },
+    "food": {
+     "title": "مطبخ ليون",
+     "text": "مطاعم بوشون التقليدية، ونقانق وأجبان جبلية، وحلويات البرالين الوردية، وليون مرجع المطبخ الفرنسي."
+    }
+   }
+  },
+  {
+   "name": "بروفانس ألب كوت دازور",
+   "nameEn": "Provence-Alpes-Cote d'Azur",
+   "capital": "مارسيليا",
+   "capitalEn": "Marseille",
+   "about": "جنوب فرنسا المشمس على المتوسط، فيه مارسيليا ونيس وكان وحقول لافندر بروفانس وقرى جبلية وشواطئ كوت دازور.",
+   "lat": 43.2965,
+   "lng": 5.3698,
+   "tagline": "شمس المتوسط واللافندر",
+   "taglineEn": "Mediterranean sun and lavender",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Notre_Dame_de_la_Garde.jpg/1280px-Notre_Dame_de_la_Garde.jpg",
+     "author": "Benh LIEU SONG",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_la_Garde.jpg",
+     "placeName": "بازيليكا نوتردام دو لا غارد"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Promenade_des_Anglais_in_Nice.jpg/1280px-Promenade_des_Anglais_in_Nice.jpg",
+     "author": "Staeiou",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_in_Nice.jpg",
+     "placeName": "كورنيش الإنجليز في نيس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/CollineDuChateau_NiceFrance2022.png/1280px-CollineDuChateau_NiceFrance2022.png",
+     "author": "3602kiva",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:CollineDuChateau_NiceFrance2022.png",
+     "placeName": "كورنيش الإنجليز في نيس"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أقمشة بروفانس الملونة",
+     "text": "أقمشة قطنية مطبوعة بألوان اللافندر والشمس، وقبعات قش في الصيف، وملابس بحرية على الكورنيش."
+    },
+    "food": {
+     "title": "بويابيس وسلطة نيسواز",
+     "text": "حساء سمك بويابيس من مارسيليا، وسلطة نيسواز بالتونة والزيتون، وزيت زيتون وأعشاب بروفانس."
+    }
+   }
+  },
+  {
+   "name": "أوكسيتاني",
+   "nameEn": "Occitanie",
+   "capital": "تولوز",
+   "capitalEn": "Toulouse",
+   "about": "جنوب فرنسا بين المتوسط والبيرينيه، فيه قناة بون دو غار الرومانية وقلعة كاركاسون وتولوز الوردية وكروم لانغدوك.",
+   "lat": 43.6047,
+   "lng": 1.4442,
+   "tagline": "روما وكاركاسون وتولوز الوردية",
+   "taglineEn": "Rome, Carcassonne and pink Toulouse",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Pont_du_Gard_BLS.jpg/1280px-Pont_du_Gard_BLS.jpg",
+     "author": "Benh LIEU SONG ( Flickr )",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg",
+     "placeName": "بون دو غار"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/1_carcassonne_aerial_2016.jpg/1280px-1_carcassonne_aerial_2016.jpg",
+     "author": "Chensiyuan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:1_carcassonne_aerial_2016.jpg",
+     "placeName": "قلعة كاركاسون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Carcassonne_Cite.jpg/1280px-Carcassonne_Cite.jpg",
+     "author": "Benh LIEU SONG ( Flickr )",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Carcassonne_Cite.jpg",
+     "placeName": "قلعة كاركاسون"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس جنوبية خفيفة",
+     "text": "شمس الجنوب تفرض ملابس قطنية فاتحة وقبعات، وتحتفظ المهرجانات بأزياء أوكسيتانية تقليدية."
+    },
+    "food": {
+     "title": "كاسوليه تولوز",
+     "text": "يخنة الكاسوليه بالفاصوليا والبط، ونقانق تولوز، وأجبان روكفور من كهوف المنطقة."
+    }
+   }
+  },
+  {
+   "name": "نوفيل أكيتين",
+   "nameEn": "Nouvelle-Aquitaine",
+   "capital": "بوردو",
+   "capitalEn": "Bordeaux",
+   "about": "جنوب غرب فرنسا الأطلسي، فيه بوردو عاصمة النبيذ وكثيب بيلا الأعلى في أوروبا وبياريتز وساحل الباسك واللاند.",
+   "lat": 44.8378,
+   "lng": -0.5792,
+   "tagline": "بوردو وكثيب بيلا الأطلسي",
+   "taglineEn": "Bordeaux and the Atlantic dune",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sommet_de_la_Dune_du_Pilat.jpg/1280px-Sommet_de_la_Dune_du_Pilat.jpg",
+     "author": "Jörg Braukmann",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sommet_de_la_Dune_du_Pilat.jpg",
+     "placeName": "كثيب بيلا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/DunePyla.JPG/1280px-DunePyla.JPG",
+     "author": "Larrousiney at French Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:DunePyla.JPG",
+     "placeName": "كثيب بيلا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/H%C3%B4tel_du_Palais_de_Biarritz.jpg/1280px-H%C3%B4tel_du_Palais_de_Biarritz.jpg",
+     "author": "Christian David",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_du_Palais_de_Biarritz.jpg",
+     "placeName": "فندق القصر في بياريتز"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "بيريه الباسك",
+     "text": "قبعة البيريه أصلها من جبال البيرينيه والباسك، وتُلبس في مهرجانات بيون بالأبيض والأحمر."
+    },
+    "food": {
+     "title": "محار أركاشون وبط الجنوب",
+     "text": "محار خليج أركاشون، وبط وكونفي الجنوب الغربي، وكانيل بوردو الصغيرة بالكراميل."
+    }
+   }
+  },
+  {
+   "name": "غراند إيست",
+   "nameEn": "Grand Est",
+   "capital": "ستراسبورغ",
+   "capitalEn": "Strasbourg",
+   "about": "شرق فرنسا على الراين، فيه ستراسبورغ وكاتدرائيتها القوطية وحي فرنسا الصغيرة وبلدات الألزاس وكرومها وجبال الفوج.",
+   "lat": 48.5734,
+   "lng": 7.7521,
+   "tagline": "الألزاس على نهر الراين",
+   "taglineEn": "Alsace on the Rhine",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Strasbourg_Cathedral_Exterior_-_Diliff.jpg/1280px-Strasbourg_Cathedral_Exterior_-_Diliff.jpg",
+     "author": "Diliff",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Exterior_-_Diliff.jpg",
+     "placeName": "كاتدرائية ستراسبورغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Strasbourg_-_Cathedral_-_West_Fa%C3%A7ade_I.jpg/1280px-Strasbourg_-_Cathedral_-_West_Fa%C3%A7ade_I.jpg",
+     "author": "Txllxt TxllxT",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Strasbourg_-_Cathedral_-_West_Fa%C3%A7ade_I.jpg",
+     "placeName": "كاتدرائية ستراسبورغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Strasbourg_-_Notre-Dame_de_Strasbourg_-_West_fa%C3%A7ade_of_the_cathedral_-_Chimera_01.jpg/1280px-Strasbourg_-_Notre-Dame_de_Strasbourg_-_West_fa%C3%A7ade_of_the_cathedral_-_Chimera_01.jpg",
+     "author": "Txllxt TxllxT",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Strasbourg_-_Notre-Dame_de_Strasbourg_-_West_fa%C3%A7ade_of_the_cathedral_-_Chimera_01.jpg",
+     "placeName": "كاتدرائية ستراسبورغ"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي الألزاس التقليدي",
+     "text": "تلبس نساء الألزاس تنانير ملونة وصدريات وقبعة سوداء بعقدة كبيرة في الاحتفالات، وهو من أشهر أزياء فرنسا الإقليمية."
+    },
+    "food": {
+     "title": "شوكروت وتارت فلامبيه",
+     "text": "ملفوف مخلل بالنقانق (شوكروت)، وفطيرة تارت فلامبيه الرقيقة، وكعك بريتزل وكروم ريسلينغ."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "fr-eiffel-tower",
+   "type": "landmark",
+   "name": "برج إيفل",
+   "nameEn": "Eiffel Tower",
+   "region": "إيل دو فرانس",
+   "regionEn": "Ile-de-France",
+   "city": "باريس",
+   "cityEn": "Paris",
+   "category": "ثقافي",
+   "lat": 48.8584,
+   "lng": 2.2945,
+   "summary": "برج حديدي أيقوني يطل على السين وباريس.",
+   "summaryEn": "Iconic iron tower above the Seine and Paris.",
+   "description": "يرتفع البرج الشبكي فوق شامب دو مارس، ومنصاته تكشف باريس وأحياءها ونهر السين، وليلاً يتلألأ كل ساعة بإضاءة ذهبية. صار منذ معرض 1889 رمز فرنسا الأول رغم اعتراض فنانين على بنائه أول الأمر.",
+   "history": "صممه غوستاف إيفل لمعرض باريس العالمي عام 1889 احتفالاً بمئوية الثورة الفرنسية.",
+   "importance": "رمز باريس وفرنسا وأشهر معلم مدفوع الزيارة في العالم.",
+   "facts": [
+    "ارتفاعه نحو 330 متراً مع الهوائي",
+    "بُني لمعرض 1889",
+    "يضاء ليلاً كل ساعة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Tour_eiffel_at_sunrise_from_the_trocadero.jpg/1280px-Tour_eiffel_at_sunrise_from_the_trocadero.jpg",
+     "author": "Tristan Nitot",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tour_eiffel_at_sunrise_from_the_trocadero.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Eiffel_Tower_Paris_June_2010.jpg/1280px-Eiffel_Tower_Paris_June_2010.jpg",
+     "author": "King of Hearts",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_Paris_June_2010.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-louvre-museum",
+   "type": "landmark",
+   "name": "متحف اللوفر",
+   "nameEn": "Louvre Museum",
+   "region": "إيل دو فرانس",
+   "regionEn": "Ile-de-France",
+   "city": "باريس",
+   "cityEn": "Paris",
+   "category": "ثقافي",
+   "lat": 48.8606,
+   "lng": 2.3376,
+   "summary": "أكبر متاحف العالم وهرمه الزجاجي في قصر ملكي سابق.",
+   "summaryEn": "World's largest museum, with its glass pyramid in a former royal palace.",
+   "description": "يمتد قصر اللوفر على ضفة السين بأجنحة تحيط بساحة نابليون وهرمها الزجاجي، وداخله الموناليزا وفينوس ميلو وآثار مصر والشرق ولوحات أوروبا. زيارته رحلة في تاريخ الفن والحضارات عبر آلاف السنين.",
+   "history": "كان قلعة ثم قصراً ملكياً، وافتُتح متحفاً عام 1793 بعد الثورة.",
+   "importance": "أكثر متاحف العالم زيارة وكنز فن عالمي.",
+   "facts": [
+    "افتُتح متحفاً عام 1793",
+    "فيه الموناليزا",
+    "هرمه الزجاجي من عام 1989"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/1280px-Louvre_Museum_Wikimedia_Commons.jpg",
+     "author": "Benh LIEU SONG ( Flickr )",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/The_Louvre_Glass_Pyramid%2C_Paris%2C_France_%2853198133274%29.jpg/1280px-The_Louvre_Glass_Pyramid%2C_Paris%2C_France_%2853198133274%29.jpg",
+     "author": "Stefan Wloch",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Louvre_Glass_Pyramid,_Paris,_France_(53198133274).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Louvre"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-notre-dame-paris",
+   "type": "landmark",
+   "name": "كاتدرائية نوتردام باريس",
+   "nameEn": "Notre-Dame de Paris",
+   "region": "إيل دو فرانس",
+   "regionEn": "Ile-de-France",
+   "city": "باريس",
+   "cityEn": "Paris",
+   "category": "ديني",
+   "lat": 48.853,
+   "lng": 2.3499,
+   "summary": "كاتدرائية قوطية على جزيرة المدينة في قلب باريس.",
+   "summaryEn": "Gothic cathedral on the Ile de la Cite in central Paris.",
+   "description": "تقف واجهتها ببرجيها ونافذتها الوردية على جزيرة المدينة وسط السين، وكانت مسرح رواية فيكتور هوغو الشهيرة. احترق سقفها وبرجها المستدق عام 2019 وأُعيد افتتاحها بعد ترميم ضخم عام 2024، والصور هنا قبل الحريق وبعده بسنوات.",
+   "history": "بدأ بناؤها عام 1163 واستغرق نحو قرنين في ذروة العمارة القوطية.",
+   "importance": "قلب باريس الروحي والتاريخي وتراث عالمي.",
+   "facts": [
+    "بدأ بناؤها عام 1163",
+    "احترقت عام 2019 ورُممت",
+    "أُعيد افتتاحها عام 2024"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/1280px-Notre-Dame_de_Paris%2C_4_October_2017.jpg",
+     "author": "Ali Sabbagh",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Cath%C3%A9drale_Notre-Dame_de_Paris_-_10.jpg/1280px-Cath%C3%A9drale_Notre-Dame_de_Paris_-_10.jpg",
+     "author": "Carlos Delgado",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre-Dame_de_Paris_-_10.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-palace-of-versailles",
+   "type": "landmark",
+   "name": "قصر فرساي",
+   "nameEn": "Palace of Versailles",
+   "region": "إيل دو فرانس",
+   "regionEn": "Ile-de-France",
+   "city": "فرساي",
+   "cityEn": "Versailles",
+   "category": "أثري",
+   "lat": 48.8014,
+   "lng": 2.1301,
+   "summary": "قصر الملك الشمس وحدائقه الهندسية وقاعة المرايا.",
+   "summaryEn": "Sun King's palace with formal gardens and Hall of Mirrors.",
+   "description": "يمتد القصر بواجهات حجرية وحدائق فرنسية هندسية وقنوات ونوافير، وداخله قاعة المرايا التي وُقعت فيها معاهدة فرساي عام 1919. كان مركز ملكية لويس الرابع عشر المطلقة وبلاطه، وهو اليوم متحف وتراث عالمي يقصده ملايين الزوار.",
+   "history": "حوّله لويس الرابع عشر من نزل صيد إلى عاصمة ملكية في القرن السابع عشر.",
+   "importance": "قمة العمارة الملكية الفرنسية وتراث عالمي.",
+   "facts": [
+    "قاعة المرايا أشهر قاعاته",
+    "مقر لويس الرابع عشر",
+    "تراث عالمي منذ 1979"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg/1280px-Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg",
+     "author": "ToucanWings",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Versailles_Palace_(FRA)_%E2%80%93_Equestrian_Olympic_Venue.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Chateau_Versailles_Galerie_des_Glaces.jpg/1280px-Chateau_Versailles_Galerie_des_Glaces.jpg",
+     "author": "Myrabella",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chateau_Versailles_Galerie_des_Glaces.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Palace_of_Versailles"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-mont-saint-michel",
+   "type": "landmark",
+   "name": "مون سان ميشيل",
+   "nameEn": "Mont Saint-Michel",
+   "region": "نورماندي",
+   "regionEn": "Normandy",
+   "city": "مون سان ميشيل",
+   "cityEn": "Mont Saint-Michel",
+   "category": "ديني",
+   "lat": 48.6361,
+   "lng": -1.5115,
+   "summary": "دير قوطي على جزيرة صخرية يحيط بها المد والجزر.",
+   "summaryEn": "Gothic abbey on a rocky island ringed by tides.",
+   "description": "يعلو الدير قرية حجرية متدرجة على جزيرة مخروطية في خليج تتسع فيه حركة المد والجزر من الأسرع في أوروبا، فيبدو معزولاً بالماء ثم متصلاً بالرمال. أزقته الضيقة وأسواره تحكي قروناً من الحج والدفاع ضد الإنجليز.",
+   "history": "بُني الدير منذ القرن الثامن وتوسع قوطياً في العصور الوسطى.",
+   "importance": "أيقونة نورماندي وتراث عالمي.",
+   "facts": [
+    "مدّه وجَزره من الأقوى في أوروبا",
+    "ديره من العصور الوسطى",
+    "تراث عالمي منذ 1979"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mont-Saint-Michel_vu_du_ciel.jpg/1280px-Mont-Saint-Michel_vu_du_ciel.jpg",
+     "author": "Amaustan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_vu_du_ciel.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Mont-Saint-Michel_-_Novembre_2011_%2824%29.jpg/1280px-Mont-Saint-Michel_-_Novembre_2011_%2824%29.jpg",
+     "author": "Moustachioed Womanizer",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_-_Novembre_2011_(24).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-etretat-cliffs",
+   "type": "landmark",
+   "name": "جروف إتريتا",
+   "nameEn": "Etretat Cliffs",
+   "region": "نورماندي",
+   "regionEn": "Normandy",
+   "city": "إتريتا",
+   "cityEn": "Etretat",
+   "category": "طبيعي",
+   "lat": 49.7073,
+   "lng": 0.2041,
+   "summary": "جروف طباشيرية بيضاء وأقواس طبيعية على المانش.",
+   "summaryEn": "White chalk cliffs and natural arches on the Channel.",
+   "description": "تنحدر جروف طباشيرية بيضاء إلى بحر المانش بأقواس طبيعية كقوس أفال وإبرة صخرية، ألهمت مونيه ورواد الانطباعية لوحات شهيرة. تمتد مسارات المشي على قممها فوق بلدة إتريتا وشاطئها الحصوي.",
+   "history": "تشكلت بتعرية البحر للطباشير عبر ملايين السنين.",
+   "importance": "أشهر مناظر ساحل الألباستر النورماندي.",
+   "facts": [
+    "جروفها من الطباشير الأبيض",
+    "رسمها مونيه مراراً",
+    "فيها قوس أفال الطبيعي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Beach_and_Cliffs_of_%C3%89tretat%2C_Normandy-8172.jpg/1280px-Beach_and_Cliffs_of_%C3%89tretat%2C_Normandy-8172.jpg",
+     "author": "Raimond Spekking",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Beach_and_Cliffs_of_%C3%89tretat,_Normandy-8172.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Cliffs_of_Etretat%2C_Normandy%2C_France%2C_December_2022.jpg/1280px-Cliffs_of_Etretat%2C_Normandy%2C_France%2C_December_2022.jpg",
+     "author": "Mathieu Chollet",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cliffs_of_Etretat,_Normandy,_France,_December_2022.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/%C3%89tretat"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-saint-malo",
+   "type": "landmark",
+   "name": "سان مالو المسورة",
+   "nameEn": "Saint-Malo",
+   "region": "بريتاني",
+   "regionEn": "Brittany",
+   "city": "سان مالو",
+   "cityEn": "Saint-Malo",
+   "category": "أثري",
+   "lat": 48.6493,
+   "lng": -2.0257,
+   "summary": "مدينة قراصنة مسورة على ساحل بريتاني.",
+   "summaryEn": "Walled corsair city on the Brittany coast.",
+   "description": "تحيط الأسوار الجرانيتية بمدينة سان مالو القديمة ومينائها، ويمكن المشي عليها كاملة فوق البحر والشواطئ. كانت قاعدة قراصنة مرخصين (كورسير) في خدمة ملوك فرنسا، ودُمرت في الحرب العالمية الثانية ثم أُعيد بناؤها بأمانة.",
+   "history": "ازدهرت في القرنين السابع عشر والثامن عشر بمينائها وتجارتها البحرية.",
+   "importance": "رمز بريتاني البحرية ومدينة الكورسير.",
+   "facts": [
+    "أسوارها قابلة للمشي كاملة",
+    "مدينة قراصنة تاريخية",
+    "أُعيد بناؤها بعد الحرب العالمية الثانية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Aerial_image_of_Saint-Malo_%28view_from_the_south%29.jpg/1280px-Aerial_image_of_Saint-Malo_%28view_from_the_south%29.jpg",
+     "author": "Carsten Steger",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Saint-Malo_(view_from_the_south).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Saint-Malo_Panorama_Remparts_Walled_City_Altstadt_mit_Stadtmauern_Bastion_St_Philippe_Kathedrale_St_Vincent_Foto_2017_Wolfgang_Pehlemann_P1170149.jpg/1280px-Saint-Malo_Panorama_Remparts_Walled_City_Altstadt_mit_Stadtmauern_Bastion_St_Philippe_Kathedrale_St_Vincent_Foto_2017_Wolfgang_Pehlemann_P1170149.jpg",
+     "author": "Wolfgang Pehlemann",
+     "license": "CC BY-SA 3.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Saint-Malo_Panorama_Remparts_Walled_City_Altstadt_mit_Stadtmauern_Bastion_St_Philippe_Kathedrale_St_Vincent_Foto_2017_Wolfgang_Pehlemann_P1170149.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Saint-Malo"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-chateau-de-chambord",
+   "type": "landmark",
+   "name": "قصر شامبور",
+   "nameEn": "Chateau de Chambord",
+   "region": "سانتر فال دو لوار",
+   "regionEn": "Centre-Val de Loire",
+   "city": "شامبور",
+   "cityEn": "Chambord",
+   "category": "أثري",
+   "lat": 47.6161,
+   "lng": 1.517,
+   "summary": "أكبر قصور اللوار بسطح مليء بالأبراج والمداخن.",
+   "summaryEn": "Largest Loire chateau, its roof a skyline of towers and chimneys.",
+   "description": "يقف القصر وسط غابة وحدائق واسعة بسطح يبدو مدينة صغيرة من الأبراج والمداخن، وداخله سلم حلزوني مزدوج يُنسب تصميمه لليوناردو دا فينشي. بناه فرانسوا الأول نزل صيد ملكياً لا مقر إقامة دائماً.",
+   "history": "بدأ بناؤه عام 1519 في عصر النهضة الفرنسية.",
+   "importance": "أيقونة قصور وادي اللوار وتراث عالمي.",
+   "facts": [
+    "بدأ عام 1519",
+    "سلّمه الحلزوني مزدوج",
+    "أكبر قصور اللوار"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Aerial_image_of_Ch%C3%A2teau_de_Chambord_%28view_from_the_southeast%29.jpg/1280px-Aerial_image_of_Ch%C3%A2teau_de_Chambord_%28view_from_the_southeast%29.jpg",
+     "author": "Carsten Steger",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Ch%C3%A2teau_de_Chambord_(view_from_the_southeast).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Ch%C3%A2teau_de_Chambord%2C_2008.jpg/1280px-Ch%C3%A2teau_de_Chambord%2C_2008.jpg",
+     "author": "Michal Osmenda from Brussels, Belgium",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Chambord,_2008.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-fourviere-basilica-lyon",
+   "type": "landmark",
+   "name": "بازيليكا نوتردام دو فورفيير",
+   "nameEn": "Basilica of Notre-Dame de Fourviere",
+   "region": "أوفيرن رون ألب",
+   "regionEn": "Auvergne-Rhone-Alpes",
+   "city": "ليون",
+   "cityEn": "Lyon",
+   "category": "ديني",
+   "lat": 45.7623,
+   "lng": 4.8226,
+   "summary": "بازيليكا بيضاء تطل على ليون من تل فورفيير.",
+   "summaryEn": "White basilica overlooking Lyon from Fourviere hill.",
+   "description": "تعلو أبراج البازيليكا الأربعة تل فورفيير فوق ليون القديمة ونهر السون، وداخلها فسيفساء ذهبية غنية. بُنيت شكراً لنجاة المدينة في الحرب الفرنسية البروسية، ومن شرفتها منظر بانورامي للمدينة والألب في الأيام الصافية.",
+   "history": "بُنيت بين 1872 و1884 بطراز يجمع القوطي والبيزنطي.",
+   "importance": "رمز ليون وحارسة مدينتها في المعتقد المحلي.",
+   "facts": [
+    "بُنيت في القرن التاسع عشر",
+    "تطل على ليون من التل",
+    "فسيفساؤها الداخلية ذهبية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/France-003038_-_Basilica_of_Notre-Dame_de_Fourvi%C3%A8re_%2815939822990%29.jpg/1280px-France-003038_-_Basilica_of_Notre-Dame_de_Fourvi%C3%A8re_%2815939822990%29.jpg",
+     "author": "Dennis G. Jarvis",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:France-003038_-_Basilica_of_Notre-Dame_de_Fourvi%C3%A8re_(15939822990).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Basilica_Fourviere_Lyon_HDR.jpg/1280px-Basilica_Fourviere_Lyon_HDR.jpg",
+     "author": "Elwood j blues",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Basilica_Fourviere_Lyon_HDR.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Basilica_of_Notre-Dame_de_Fourvi%C3%A8re"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-notre-dame-de-la-garde",
+   "type": "landmark",
+   "name": "بازيليكا نوتردام دو لا غارد",
+   "nameEn": "Notre-Dame de la Garde",
+   "region": "بروفانس ألب كوت دازور",
+   "regionEn": "Provence-Alpes-Cote d'Azur",
+   "city": "مارسيليا",
+   "cityEn": "Marseille",
+   "category": "ديني",
+   "lat": 43.284,
+   "lng": 5.3714,
+   "summary": "بازيليكا تاجها تمثال ذهبي تحرس ميناء مارسيليا.",
+   "summaryEn": "Basilica crowned by a golden statue guarding Marseille's port.",
+   "description": "تقف البازيليكا المخططة بالحجر على أعلى تلال مارسيليا يعلوها تمثال ذهبي للعذراء، ويسميها أهل المدينة الأم الطيبة الحارسة للبحارة والصيادين. من شرفتها منظر شامل للميناء القديم وجزر فريول والبحر المتوسط.",
+   "history": "بُنيت بصورتها الحالية في القرن التاسع عشر فوق حصن وكنيسة أقدم.",
+   "importance": "رمز مارسيليا وحارسة بحارتها.",
+   "facts": [
+    "تمثالها الذهبي يعلو برجها",
+    "تلقب بالأم الطيبة",
+    "تطل على الميناء القديم"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Notre_Dame_de_la_Garde.jpg/1280px-Notre_Dame_de_la_Garde.jpg",
+     "author": "Benh LIEU SONG",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_la_Garde.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Coupole_de_N.D.de_la_Garde.JPG/1280px-Coupole_de_N.D.de_la_Garde.JPG",
+     "author": "Robert Valette",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Coupole_de_N.D.de_la_Garde.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Notre-Dame_de_la_Garde"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-promenade-des-anglais-nice",
+   "type": "landmark",
+   "name": "كورنيش الإنجليز في نيس",
+   "nameEn": "Promenade des Anglais, Nice",
+   "region": "بروفانس ألب كوت دازور",
+   "regionEn": "Provence-Alpes-Cote d'Azur",
+   "city": "نيس",
+   "cityEn": "Nice",
+   "category": "ساحلي",
+   "lat": 43.6945,
+   "lng": 7.265,
+   "summary": "كورنيش نخيل على خليج الملائكة في كوت دازور.",
+   "summaryEn": "Palm-lined promenade on the Baie des Anges, Cote d'Azur.",
+   "description": "يمتد الكورنيش منحنياً على خليج الملائكة بين شاطئ حصوي وفنادق تاريخية كنغراسكو، بمسارات مشي ودراجات وكراسٍ زرقاء شهيرة. بناه الإنجليز المقيمون شتاءً في نيس في القرن التاسع عشر فحمل اسمهم.",
+   "history": "أُنشئ في عشرينيات القرن التاسع عشر بمبادرة الجالية الإنجليزية.",
+   "importance": "واجهة نيس وكوت دازور الأشهر وتراث عالمي ضمن نيس.",
+   "facts": [
+    "على خليج الملائكة",
+    "بُني في القرن التاسع عشر",
+    "كراسيه الزرقاء أيقونة نيس"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Promenade_des_Anglais_in_Nice.jpg/1280px-Promenade_des_Anglais_in_Nice.jpg",
+     "author": "Staeiou",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_in_Nice.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/CollineDuChateau_NiceFrance2022.png/1280px-CollineDuChateau_NiceFrance2022.png",
+     "author": "3602kiva",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:CollineDuChateau_NiceFrance2022.png"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Promenade_des_Anglais"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-pont-du-gard",
+   "type": "landmark",
+   "name": "بون دو غار",
+   "nameEn": "Pont du Gard",
+   "region": "أوكسيتاني",
+   "regionEn": "Occitanie",
+   "city": "فير بون دو غار",
+   "cityEn": "Vers-Pont-du-Gard",
+   "category": "أثري",
+   "lat": 43.9476,
+   "lng": 4.535,
+   "summary": "قناة ماء رومانية بثلاثة طوابق فوق نهر غاردون.",
+   "summaryEn": "Three-tier Roman aqueduct over the Gardon river.",
+   "description": "تعبر القناة الحجرية ذات الطوابق الثلاثة وادي غاردون بأقواس متناسقة حملت الماء إلى مدينة نيم الرومانية مسافة خمسين كيلومتراً. هي أعلى قنوات الرومان الباقية، وتحيط بها غابات متوسطية ومسارات مشي وسباحة صيفاً.",
+   "history": "بُنيت في القرن الأول الميلادي في عهد الإمبراطور كلوديوس تقريباً.",
+   "importance": "أعظم قنوات روما الباقية وتراث عالمي.",
+   "facts": [
+    "ثلاثة طوابق من الأقواس",
+    "من القرن الأول الميلادي",
+    "كانت تغذي مدينة نيم"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Pont_du_Gard_BLS.jpg/1280px-Pont_du_Gard_BLS.jpg",
+     "author": "Benh LIEU SONG ( Flickr )",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Pont_du_Gard_HDR.jpg/1280px-Pont_du_Gard_HDR.jpg",
+     "author": "Wolfgang Staudt",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_HDR.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pont_du_Gard"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-carcassonne-citadel",
+   "type": "landmark",
+   "name": "قلعة كاركاسون",
+   "nameEn": "Carcassonne Citadel",
+   "region": "أوكسيتاني",
+   "regionEn": "Occitanie",
+   "city": "كاركاسون",
+   "cityEn": "Carcassonne",
+   "category": "أثري",
+   "lat": 43.2061,
+   "lng": 2.3642,
+   "summary": "مدينة مسورة بأسوار مزدوجة وأبراج مخروطية.",
+   "summaryEn": "Walled city with double ramparts and conical towers.",
+   "description": "تحيط أسوار مزدوجة بثلاثة كيلومترات و52 برجاً بمدينة كاركاسون العليا وقلعتها وكاتدرائيتها، في مشهد من العصور الوسطى أعاد ترميمه فيوليه لو دوك في القرن التاسع عشر. أزقتها الحجرية ومتاجرها تجذبان ملايين الزوار سنوياً.",
+   "history": "كانت حصناً حدودياً بين فرنسا وأراغون ومركز الكاثار في القرن الثالث عشر.",
+   "importance": "أكمل مدينة مسورة في أوروبا وتراث عالمي.",
+   "facts": [
+    "أسوارها مزدوجة بطول 3 كيلومترات",
+    "فيها 52 برجاً",
+    "تراث عالمي منذ 1997"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/1_carcassonne_aerial_2016.jpg/1280px-1_carcassonne_aerial_2016.jpg",
+     "author": "Chensiyuan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:1_carcassonne_aerial_2016.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Carcassonne_Cite.jpg/1280px-Carcassonne_Cite.jpg",
+     "author": "Benh LIEU SONG ( Flickr )",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Carcassonne_Cite.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Carcassonne"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-dune-of-pilat",
+   "type": "landmark",
+   "name": "كثيب بيلا",
+   "nameEn": "Dune of Pilat",
+   "region": "نوفيل أكيتين",
+   "regionEn": "Nouvelle-Aquitaine",
+   "city": "لا تيست دو بوش",
+   "cityEn": "La Teste-de-Buch",
+   "category": "طبيعي",
+   "lat": 44.5896,
+   "lng": -1.213,
+   "summary": "أعلى كثيب رملي في أوروبا بين الغابة والأطلسي.",
+   "summaryEn": "Europe's tallest sand dune between forest and Atlantic.",
+   "description": "يرتفع الكثيب الرملي نحو مئة متر بين غابة صنوبر اللاند وخليج أركاشون، ومن قمته منظر بانورامي للمحيط وكاب فيريه والجزر الرملية. يتحرك الكثيب ببطء نحو الداخل بفعل الرياح، ويصعده الزوار بسلالم موسمية أو حفاة على الرمل.",
+   "history": "تشكل بتراكم رمال الأطلسي عبر قرون على ساحل جيروند.",
+   "importance": "أعلى كثيب في أوروبا ومشهد أطلسي فريد.",
+   "facts": [
+    "ارتفاعه نحو 100 متر",
+    "بين غابة وخليج أركاشون",
+    "يتحرك بفعل الرياح"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sommet_de_la_Dune_du_Pilat.jpg/1280px-Sommet_de_la_Dune_du_Pilat.jpg",
+     "author": "Jörg Braukmann",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sommet_de_la_Dune_du_Pilat.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/DunePyla.JPG/1280px-DunePyla.JPG",
+     "author": "Larrousiney at French Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:DunePyla.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dune_of_Pilat"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-strasbourg-cathedral",
+   "type": "landmark",
+   "name": "كاتدرائية ستراسبورغ",
+   "nameEn": "Strasbourg Cathedral",
+   "region": "غراند إيست",
+   "regionEn": "Grand Est",
+   "city": "ستراسبورغ",
+   "cityEn": "Strasbourg",
+   "category": "ديني",
+   "lat": 48.5818,
+   "lng": 7.7508,
+   "summary": "كاتدرائية قوطية بحجر وردي وبرج واحد مخرم.",
+   "summaryEn": "Gothic cathedral in pink stone with a single lacy spire.",
+   "description": "ترتفع واجهة الكاتدرائية المنحوتة كالدانتيل بحجر الفوج الوردي فوق ساحة ستراسبورغ القديمة، وبرجها الوحيد كان الأعلى في العالم المسيحي قروناً. داخلها ساعة فلكية من عصر النهضة ونافذة وردية، وحولها حي فرنسا الصغيرة بقنواته وبيوته الخشبية.",
+   "history": "بُنيت بين القرنين الحادي عشر والخامس عشر، واكتمل برجها عام 1439.",
+   "importance": "ذروة القوطي المتأخر وقلب تراث ستراسبورغ العالمي.",
+   "facts": [
+    "برجها اكتمل عام 1439",
+    "حجرها وردي من الفوج",
+    "فيها ساعة فلكية شهيرة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Strasbourg_Cathedral_Exterior_-_Diliff.jpg/1280px-Strasbourg_Cathedral_Exterior_-_Diliff.jpg",
+     "author": "Diliff",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Exterior_-_Diliff.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Strasbourg_-_Cathedral_-_West_Fa%C3%A7ade_I.jpg/1280px-Strasbourg_-_Cathedral_-_West_Fa%C3%A7ade_I.jpg",
+     "author": "Txllxt TxllxT",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Strasbourg_-_Cathedral_-_West_Fa%C3%A7ade_I.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Strasbourg_Cathedral"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "fr-le-bristol-paris",
+   "type": "hotel",
+   "name": "فندق لو بريستول باريس",
+   "nameEn": "Le Bristol Paris",
+   "region": "إيل دو فرانس",
+   "regionEn": "Ile-de-France",
+   "city": "باريس",
+   "cityEn": "Paris",
+   "category": "فندق",
+   "lat": 48.8718,
+   "lng": 2.3148,
+   "summary": "فندق قصر تاريخي في شارع فوبورغ سانت أونوريه.",
+   "summaryEn": "Historic palace hotel on Rue du Faubourg Saint-Honore.",
+   "description": "يقع فندق لو بريستول باريس في باريس ضمن منطقة إيل دو فرانس، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في باريس يستقبل زوار منطقة إيل دو فرانس.",
+   "importance": "خيار إقامة لزوار باريس ومعالم إيل دو فرانس.",
+   "facts": [
+    "يقع في باريس",
+    "ضمن منطقة إيل دو فرانس",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/H%C3%B4tel_Le_Bristol_Paris.jpg/1280px-H%C3%B4tel_Le_Bristol_Paris.jpg",
+     "author": "Joeshlabotnik",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Le_Bristol_Paris.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Le_Bristol_Paris"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-ritz-paris",
+   "type": "hotel",
+   "name": "فندق ريتز باريس",
+   "nameEn": "Ritz Paris",
+   "region": "إيل دو فرانس",
+   "regionEn": "Ile-de-France",
+   "city": "باريس",
+   "cityEn": "Paris",
+   "category": "فندق",
+   "lat": 48.8683,
+   "lng": 2.3288,
+   "summary": "فندق أسطوري في ساحة فاندوم.",
+   "summaryEn": "Legendary hotel on Place Vendome.",
+   "description": "يقع فندق ريتز باريس في باريس ضمن منطقة إيل دو فرانس، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في باريس يستقبل زوار منطقة إيل دو فرانس.",
+   "importance": "خيار إقامة لزوار باريس ومعالم إيل دو فرانس.",
+   "facts": [
+    "يقع في باريس",
+    "ضمن منطقة إيل دو فرانس",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Place_Vend%C3%B4me_-_H%C3%B4tel_Ritz_%28Paris%29.jpg/1280px-Place_Vend%C3%B4me_-_H%C3%B4tel_Ritz_%28Paris%29.jpg",
+     "author": "Gzen92",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Place_Vend%C3%B4me_-_H%C3%B4tel_Ritz_(Paris).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ritz_Paris"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-intercontinental-marseille-hotel-dieu",
+   "type": "hotel",
+   "name": "فندق إنتركونتيننتال مارسيليا أوتيل ديو",
+   "nameEn": "InterContinental Marseille - Hotel Dieu",
+   "region": "بروفانس ألب كوت دازور",
+   "regionEn": "Provence-Alpes-Cote d'Azur",
+   "city": "مارسيليا",
+   "cityEn": "Marseille",
+   "category": "فندق",
+   "lat": 43.296,
+   "lng": 5.367,
+   "summary": "فندق في مستشفى تاريخي يطل على الميناء القديم.",
+   "summaryEn": "Hotel in a historic hospital overlooking the Old Port.",
+   "description": "يقع فندق إنتركونتيننتال مارسيليا أوتيل ديو في مارسيليا ضمن منطقة بروفانس ألب كوت دازور، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في مارسيليا يستقبل زوار منطقة بروفانس ألب كوت دازور.",
+   "importance": "خيار إقامة لزوار مارسيليا ومعالم بروفانس ألب كوت دازور.",
+   "facts": [
+    "يقع في مارسيليا",
+    "ضمن منطقة بروفانس ألب كوت دازور",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Marseille_20131005_02.jpg/1280px-Marseille_20131005_02.jpg",
+     "author": "Georges Seguin ( Okki )",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Marseille_20131005_02.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/InterContinental_Marseille_%E2%80%93_Hotel_Dieu"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-hotel-negresco-nice",
+   "type": "hotel",
+   "name": "فندق نيغرسكو نيس",
+   "nameEn": "Hotel Negresco Nice",
+   "region": "بروفانس ألب كوت دازور",
+   "regionEn": "Provence-Alpes-Cote d'Azur",
+   "city": "نيس",
+   "cityEn": "Nice",
+   "category": "فندق",
+   "lat": 43.6947,
+   "lng": 7.258,
+   "summary": "فندق تاريخي بقبة وردية على كورنيش الإنجليز.",
+   "summaryEn": "Historic hotel with a pink dome on the Promenade des Anglais.",
+   "description": "يقع فندق نيغرسكو نيس في نيس ضمن منطقة بروفانس ألب كوت دازور، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في نيس يستقبل زوار منطقة بروفانس ألب كوت دازور.",
+   "importance": "خيار إقامة لزوار نيس ومعالم بروفانس ألب كوت دازور.",
+   "facts": [
+    "يقع في نيس",
+    "ضمن منطقة بروفانس ألب كوت دازور",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nice_H%C3%B4tel_Negresco_Ext%C3%A9rieur_11.jpg/1280px-Nice_H%C3%B4tel_Negresco_Ext%C3%A9rieur_11.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nice_H%C3%B4tel_Negresco_Ext%C3%A9rieur_11.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Le_Negresco"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-hotel-barriere-le-majestic-cannes",
+   "type": "hotel",
+   "name": "فندق باريير لو ماجستيك كان",
+   "nameEn": "Hotel Barriere Le Majestic Cannes",
+   "region": "بروفانس ألب كوت دازور",
+   "regionEn": "Provence-Alpes-Cote d'Azur",
+   "city": "كان",
+   "cityEn": "Cannes",
+   "category": "فندق",
+   "lat": 43.5513,
+   "lng": 7.0179,
+   "summary": "فندق على كورنيش كروازيت مقابل قصر المهرجانات.",
+   "summaryEn": "Hotel on the Croisette facing the Festival Palace.",
+   "description": "يقع فندق باريير لو ماجستيك كان في كان ضمن منطقة بروفانس ألب كوت دازور، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في كان يستقبل زوار منطقة بروفانس ألب كوت دازور.",
+   "importance": "خيار إقامة لزوار كان ومعالم بروفانس ألب كوت دازور.",
+   "facts": [
+    "يقع في كان",
+    "ضمن منطقة بروفانس ألب كوت دازور",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/H%C3%B4tel_Majestic_Barri%C3%A8re_%282014%29.JPG/1280px-H%C3%B4tel_Majestic_Barri%C3%A8re_%282014%29.JPG",
+     "author": "Florian Pépellin",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Majestic_Barri%C3%A8re_(2014).JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/H%C3%B4tel_Barri%C3%A8re_Le_Majestic_Cannes"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-hotel-du-palais-biarritz",
+   "type": "hotel",
+   "name": "فندق القصر بياريتز",
+   "nameEn": "Hotel du Palais Biarritz",
+   "region": "نوفيل أكيتين",
+   "regionEn": "Nouvelle-Aquitaine",
+   "city": "بياريتز",
+   "cityEn": "Biarritz",
+   "category": "فندق",
+   "lat": 43.486,
+   "lng": -1.559,
+   "summary": "قصر الإمبراطورة أوجيني السابق على شاطئ بياريتز.",
+   "summaryEn": "Former palace of Empress Eugenie on Biarritz beach.",
+   "description": "يقع فندق القصر بياريتز في بياريتز ضمن منطقة نوفيل أكيتين، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بياريتز يستقبل زوار منطقة نوفيل أكيتين.",
+   "importance": "خيار إقامة لزوار بياريتز ومعالم نوفيل أكيتين.",
+   "facts": [
+    "يقع في بياريتز",
+    "ضمن منطقة نوفيل أكيتين",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/H%C3%B4tel_du_Palais_de_Biarritz.jpg/1280px-H%C3%B4tel_du_Palais_de_Biarritz.jpg",
+     "author": "Christian David",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_du_Palais_de_Biarritz.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/H%C3%B4tel_du_Palais,_Biarritz"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "fr-sofitel-lyon-bellecour",
+   "type": "hotel",
+   "name": "فندق سوفيتيل ليون بيلكور",
+   "nameEn": "Sofitel Lyon Bellecour",
+   "region": "أوفيرن رون ألب",
+   "regionEn": "Auvergne-Rhone-Alpes",
+   "city": "ليون",
+   "cityEn": "Lyon",
+   "category": "فندق",
+   "lat": 45.757,
+   "lng": 4.828,
+   "summary": "فندق على ضفة السون قرب ساحة بيلكور.",
+   "summaryEn": "Hotel on the Saone near Place Bellecour.",
+   "description": "يقع فندق سوفيتيل ليون بيلكور في ليون ضمن منطقة أوفيرن رون ألب، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في ليون يستقبل زوار منطقة أوفيرن رون ألب.",
+   "importance": "خيار إقامة لزوار ليون ومعالم أوفيرن رون ألب.",
+   "facts": [
+    "يقع في ليون",
+    "ضمن منطقة أوفيرن رون ألب",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lyon"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ]
+}

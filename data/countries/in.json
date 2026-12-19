@@ -1,0 +1,1784 @@
+{
+ "code": "in",
+ "name": "الهند",
+ "nameEn": "India",
+ "capital": "نيودلهي",
+ "capitalEn": "New Delhi",
+ "currency": "الروبية الهندية (INR)",
+ "language": "الهندية والإنجليزية (رسميتان) ولغات إقليمية عديدة",
+ "tagline": "من تاج محل إلى معابد الجنوب الملونة",
+ "taglineEn": "From the Taj Mahal to the colourful southern temples",
+ "about": "الهند دولة في جنوب آسيا عاصمتها نيودلهي، عملتها الروبية الهندية ولغتاها الرسميتان الهندية والإنجليزية مع عشرات اللغات الإقليمية. حضارتها من أقدم حضارات العالم، فيها تاج محل ودلهي المغولية وفاراناسي على الغانج وراجستان القلاع ومومباي البحرية وهامبي ومعابد تاميل نادو ومياه كيرلا الخلفية وكولكاتا الثقافية، من قمم الهيمالايا إلى سواحل المحيط الهندي.",
+ "aboutEn": "India is a South Asian country whose capital is New Delhi, currency the Indian rupee, official languages Hindi and English with many regional languages. One of the world's oldest civilisations, it holds the Taj Mahal, Mughal Delhi, Varanasi on the Ganges, Rajasthan forts, coastal Mumbai, Hampi, Tamil Nadu temples, Kerala backwaters and cultural Kolkata, from the Himalayas to the Indian Ocean.",
+ "heritage": [
+  {
+   "title": "تاج محل والمغول",
+   "text": "تاج محل والقلعة الحمراء وفاتحبور سيكري: ذروة العمارة المغولية الهندية الإسلامية."
+  },
+  {
+   "title": "المعابد والروحانية",
+   "text": "فاراناسي على الغانج ومعابد مادوراي وتانجافور وأجانتا البوذية: طبقات دينية آلاف السنين."
+  },
+  {
+   "title": "قلاع راجستان وقصورها",
+   "text": "عامر وهوا محل وقصور البحيرات، أرض المهراجاوات والألوان."
+  },
+  {
+   "title": "الموسيقى والرقص والسينما",
+   "text": "موسيقى كارناتيك وهندوستانية، ورقص بهاراتاناتيام وكاثاك، وبوليوود أكبر صناعات السينما."
+  },
+  {
+   "title": "الزي الهندي",
+   "text": "الساري بأساليب كل منطقة، والكورتا والعمامة الراجستانية، وحرير كانشيبورام وميسور."
+  },
+  {
+   "title": "المطبخ الهندي",
+   "text": "توابل وكاري وبرياني ودوسا وتشات، ومطابخ إقليمية من بنجاب إلى كيرلا لا تنتهي."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – India",
+   "url": "https://whc.unesco.org/en/statesparties/in"
+  },
+  {
+   "name": "Wikipedia – India",
+   "url": "https://en.wikipedia.org/wiki/India"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Taj_Mahal%2C_Agra%2C_India_edit2.jpg/1280px-Taj_Mahal%2C_Agra%2C_India_edit2.jpg",
+   "author": "Yann; edited by King of Hearts",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3ATaj_Mahal%2C_Agra%2C_India_edit2.jpg",
+   "placeName": "تاج محل"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/India_Gate_1_%28New_Delhi%29.jpg/1280px-India_Gate_1_%28New_Delhi%29.jpg",
+   "author": "Subeesh Balan സുഭീഷ് ബാലൻ",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3AIndia_Gate_1_%28New_Delhi%29.jpg",
+   "placeName": "بوابة الهند"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/1280px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
+   "author": "Chainwit.",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3AEast_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
+   "placeName": "قصر الرياح (هوا محل)"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Gateway_Of_India.jpg/1280px-Gateway_Of_India.jpg",
+   "author": "Joe Ravi",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3AGateway_Of_India.jpg",
+   "placeName": "بوابة الهند (مومباي)"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Meenakshi_Temple%2C_Madurai%2C_India.jpg/1280px-Meenakshi_Temple%2C_Madurai%2C_India.jpg",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMeenakshi_Temple%2C_Madurai%2C_India.jpg",
+   "placeName": "معبد ميناكشي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Houseboat_on_Alleppey_backwaters_%28Kerala%2C_India_2023%29_%2852704577484%29.jpg/1280px-Houseboat_on_Alleppey_backwaters_%28Kerala%2C_India_2023%29_%2852704577484%29.jpg",
+   "author": "Paul Arps from The Netherlands",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3AHouseboat_on_Alleppey_backwaters_%28Kerala%2C_India_2023%29_%2852704577484%29.jpg",
+   "placeName": "مياه أليبي الخلفية"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Victoria_Memorial_Kolkata_at_night.jpg/1280px-Victoria_Memorial_Kolkata_at_night.jpg",
+   "author": "DeepanjanGhosh",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3AVictoria_Memorial_Kolkata_at_night.jpg",
+   "placeName": "نصب فيكتوريا التذكاري"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Lahori_Gate_%28Red_Fort%29%2C_Delhi%2C_India_%282017%29.jpg/1280px-Lahori_Gate_%28Red_Fort%29%2C_Delhi%2C_India_%282017%29.jpg",
+   "author": "Lucky181993",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3ALahori_Gate_%28Red_Fort%29%2C_Delhi%2C_India_%282017%29.jpg",
+   "placeName": "القلعة الحمراء"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hampi_-_Hemakuta_Hill%2C_Virupaksha_Temple.jpg/1280px-Hampi_-_Hemakuta_Hill%2C_Virupaksha_Temple.jpg",
+   "author": "Ingo Mehling",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3AHampi_-_Hemakuta_Hill%2C_Virupaksha_Temple.jpg",
+   "placeName": "هامبي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Varanasi_Munshi_Ghat3.jpg/1280px-Varanasi_Munshi_Ghat3.jpg",
+   "author": "Marcin Białek",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File%3AVaranasi_Munshi_Ghat3.jpg",
+   "placeName": "غاتات فاراناسي"
+  }
+ ],
+ "regions": [
+  {
+   "name": "دلهي",
+   "nameEn": "Delhi",
+   "capital": "نيودلهي",
+   "capitalEn": "New Delhi",
+   "about": "عاصمة الهند، مدينة طبقات تاريخية من منارة قطب والقلعة الحمراء المغولية إلى نيودلهي الاستعمارية وبوابة الهند.",
+   "lat": 28.6139,
+   "lng": 77.209,
+   "tagline": "عاصمة الإمبراطوريات",
+   "taglineEn": "Capital of empires",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Lahori_Gate_%28Red_Fort%29%2C_Delhi%2C_India_%282017%29.jpg/1280px-Lahori_Gate_%28Red_Fort%29%2C_Delhi%2C_India_%282017%29.jpg",
+     "author": "Lucky181993",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ALahori_Gate_%28Red_Fort%29%2C_Delhi%2C_India_%282017%29.jpg",
+     "placeName": "القلعة الحمراء"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Lahori_Gate%2C_Red_Fort%2C_Delhi.jpg/1280px-Lahori_Gate%2C_Red_Fort%2C_Delhi.jpg",
+     "author": "Ranjeet Chauhan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ALahori_Gate%2C_Red_Fort%2C_Delhi.jpg",
+     "placeName": "القلعة الحمراء"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/India_Gate_1_%28New_Delhi%29.jpg/1280px-India_Gate_1_%28New_Delhi%29.jpg",
+     "author": "Subeesh Balan സുഭീഷ് ബാലൻ",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AIndia_Gate_1_%28New_Delhi%29.jpg",
+     "placeName": "بوابة الهند"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/India_Gate_-_Delhi_%2837282946605%29.jpg/1280px-India_Gate_-_Delhi_%2837282946605%29.jpg",
+     "author": "Mike_fleming from London, England",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AIndia_Gate_-_Delhi_%2837282946605%29.jpg",
+     "placeName": "بوابة الهند"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الساري والكورتا",
+     "text": "الساري والسلوار كميز للنساء، والكورتا والنهرو جاكيت للرجال في المناسبات."
+    },
+    "food": {
+     "title": "تشات وبتر تشيكن",
+     "text": "تشات الشوارع الحار، وبتر تشيكن (دجاج بالزبدة) وُلد في دلهي، وباراثا تشاندني تشوك."
+    }
+   }
+  },
+  {
+   "name": "أوتار برديش",
+   "nameEn": "Uttar Pradesh",
+   "capital": "لكناو",
+   "capitalEn": "Lucknow",
+   "about": "قلب الهند الشمالي على الغانج ويامونا، فيه تاج محل بأغرا وفاراناسي المقدسة ولكناو مدينة النواب والثقافة الأردية.",
+   "lat": 26.8467,
+   "lng": 80.9462,
+   "tagline": "أرض تاج محل والغانج",
+   "taglineEn": "Land of the Taj and the Ganges",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Taj_Mahal%2C_Agra%2C_India_edit2.jpg/1280px-Taj_Mahal%2C_Agra%2C_India_edit2.jpg",
+     "author": "Yann; edited by King of Hearts",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ATaj_Mahal%2C_Agra%2C_India_edit2.jpg",
+     "placeName": "تاج محل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/El_Taj_Mahal-Agra_India0023.JPG/1280px-El_Taj_Mahal-Agra_India0023.JPG",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AEl_Taj_Mahal-Agra_India0023.JPG",
+     "placeName": "تاج محل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Varanasi_Munshi_Ghat3.jpg/1280px-Varanasi_Munshi_Ghat3.jpg",
+     "author": "Marcin Białek",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AVaranasi_Munshi_Ghat3.jpg",
+     "placeName": "غاتات فاراناسي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Varanasi%2C_India%2C_Ghats_on_Ganges_River.jpg/1280px-Varanasi%2C_India%2C_Ghats_on_Ganges_River.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AVaranasi%2C_India%2C_Ghats_on_Ganges_River.jpg",
+     "placeName": "غاتات فاراناسي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "التشيكان اللكناوي",
+     "text": "تطريز التشيكان الأبيض الرقيق من لكناو على الكورتا والساري."
+    },
+    "food": {
+     "title": "كباب لكناو وبيدا أغرا",
+     "text": "تونـده كباب لكناو الذائب، وبيثا أغرا الحلوى، وشات فاراناسي."
+    }
+   }
+  },
+  {
+   "name": "راجستان",
+   "nameEn": "Rajasthan",
+   "capital": "جايبور",
+   "capitalEn": "Jaipur",
+   "about": "أرض المهراجاوات والقلاع الصحراوية، جايبور الوردية وأودايبور البحيرات وجايسالمر الذهبية على صحراء ثار.",
+   "lat": 26.9124,
+   "lng": 75.7873,
+   "tagline": "أرض الملوك والقلاع",
+   "taglineEn": "Land of kings and forts",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/1280px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
+     "author": "Chainwit.",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AEast_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
+     "placeName": "قصر الرياح"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Hawa_Mahal_%28The_Palace_of_Winds%29_in_Jaipur%2C_20191218_1201_9174.jpg/1280px-Hawa_Mahal_%28The_Palace_of_Winds%29_in_Jaipur%2C_20191218_1201_9174.jpg",
+     "author": "Jakub Hałun",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AHawa_Mahal_%28The_Palace_of_Winds%29_in_Jaipur%2C_20191218_1201_9174.jpg",
+     "placeName": "قصر الرياح"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Amber_Fort-Jaipur-India0016.JPG/1280px-Amber_Fort-Jaipur-India0016.JPG",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAmber_Fort-Jaipur-India0016.JPG",
+     "placeName": "قلعة عامر"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Amer_Fort%2C_Jaipur%2C_Rajasthan%2C_India.jpg",
+     "author": "SpeakingArch",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAmer_Fort%2C_Jaipur%2C_Rajasthan%2C_India.jpg",
+     "placeName": "قلعة عامر"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "العمامة الراجستانية والغاغرا",
+     "text": "عمائم ملونة ضخمة للرجال، وغاغرا تشولي مطرزة ومرايا للنساء في الرقص الشعبي."
+    },
+    "food": {
+     "title": "دال باتي تشورما",
+     "text": "دال باتي كرات قمح مخبوزة بالسمن مع العدس، ولال ماس لحم حار بالفلفل الأحمر."
+    }
+   }
+  },
+  {
+   "name": "ماهاراشترا",
+   "nameEn": "Maharashtra",
+   "capital": "مومباي",
+   "capitalEn": "Mumbai",
+   "about": "غرب الهند على بحر العرب، عاصمته مومباي مدينة بوليوود والميناء، وفيه كهوف أجانتا وإلورا وبوني وجبال الغات الغربية.",
+   "lat": 19.076,
+   "lng": 72.8777,
+   "tagline": "بوابة الهند وبوليوود",
+   "taglineEn": "Gateway of India and Bollywood",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Panoramic_view_of_Taj_Palace_Hotel_and_Taj_Tower_with_the_iconic_Gateway_of_India_in_the_background.jpg/1280px-Panoramic_view_of_Taj_Palace_Hotel_and_Taj_Tower_with_the_iconic_Gateway_of_India_in_the_background.jpg",
+     "author": "iMahesh",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3APanoramic_view_of_Taj_Palace_Hotel_and_Taj_Tower_with_the_iconic_Gateway_of_India_in_the_background.jpg",
+     "placeName": "بوابة الهند"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Gateway_of_India_in_the_evening%2C_Mumbai%2C_India.jpg/1280px-Gateway_of_India_in_the_evening%2C_Mumbai%2C_India.jpg",
+     "author": "SriSriChinmaya",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AGateway_of_India_in_the_evening%2C_Mumbai%2C_India.jpg",
+     "placeName": "بوابة الهند"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ajanta_caves_panorama_2010.jpg/1280px-Ajanta_caves_panorama_2010.jpg",
+     "author": "Marcin Białek",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAjanta_caves_panorama_2010.jpg",
+     "placeName": "كهوف أجانتا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Cave_26%2C_Ajanta.jpg/1280px-Cave_26%2C_Ajanta.jpg",
+     "author": "Dey.sandip",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ACave_26%2C_Ajanta.jpg",
+     "placeName": "كهوف أجانتا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الساري الناوفاري",
+     "text": "ساري ناوفاري تقليدي بطول تسع ياردات في المناسبات الماراثية، وقبعة غاندي البيضاء."
+    },
+    "food": {
+     "title": "فادا باف وباف بهاجي",
+     "text": "فادا باف برغر مومباي الشعبي، وباف بهاجي خضار مهروسة بالزبدة، ومأكولات بحرية كونكانية."
+    }
+   }
+  },
+  {
+   "name": "كارناتاكا",
+   "nameEn": "Karnataka",
+   "capital": "بنغالورو",
+   "capitalEn": "Bengaluru",
+   "about": "جنوب الهند، بنغالورو عاصمة التقنية، وميسور قصور المهراجاوات، وهامبي أطلال فيجاياناغارا، وساحل مانغالور.",
+   "lat": 12.9716,
+   "lng": 77.5946,
+   "tagline": "من هامبي إلى بنغالورو",
+   "taglineEn": "From Hampi to Bengaluru",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hampi_-_Hemakuta_Hill%2C_Virupaksha_Temple.jpg/1280px-Hampi_-_Hemakuta_Hill%2C_Virupaksha_Temple.jpg",
+     "author": "Ingo Mehling",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AHampi_-_Hemakuta_Hill%2C_Virupaksha_Temple.jpg",
+     "placeName": "هامبي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Hampi_-_Hemakuta_Hill_-_Sri_Guddada_Moola_Virupaksha_Temple.jpg/1280px-Hampi_-_Hemakuta_Hill_-_Sri_Guddada_Moola_Virupaksha_Temple.jpg",
+     "author": "Ingo Mehling",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AHampi_-_Hemakuta_Hill_-_Sri_Guddada_Moola_Virupaksha_Temple.jpg",
+     "placeName": "هامبي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Mysore_Palace_Morning.jpg/1280px-Mysore_Palace_Morning.jpg",
+     "author": "Muhammad Mahdi Karim",
+     "license": "GFDL 1.2",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMysore_Palace_Morning.jpg",
+     "placeName": "قصر ميسور"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Mysuru_Palace_-_Left_Front_Towers.jpg/1280px-Mysuru_Palace_-_Left_Front_Towers.jpg",
+     "author": "Ingo Mehling",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMysuru_Palace_-_Left_Front_Towers.jpg",
+     "placeName": "قصر ميسور"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "حرير ميسور",
+     "text": "ساري حرير ميسور بخيوط ذهبية، وعمامة ميسور (بيتا) للرجال في المناسبات."
+    },
+    "food": {
+     "title": "ميسالا دوسا وبيسي بيلي باث",
+     "text": "دوسا ميسور بالميسالا، وبيسي بيلي باث أرز بالعدس والخضار، وقهوة مرشحة جنوبية."
+    }
+   }
+  },
+  {
+   "name": "تاميل نادو",
+   "nameEn": "Tamil Nadu",
+   "capital": "تشيناي",
+   "capitalEn": "Chennai",
+   "about": "أقصى جنوب الهند التاميلي، معابد غوبورام ملونة في مادوراي وتانجافور، وتشيناي على خليج البنغال وموسيقى كارناتيك.",
+   "lat": 13.0827,
+   "lng": 80.2707,
+   "tagline": "أرض المعابد والموسيقى",
+   "taglineEn": "Land of temples and music",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sri_Meenakshi_Devasthanam_Temple_from_courtyard.jpg/1280px-Sri_Meenakshi_Devasthanam_Temple_from_courtyard.jpg",
+     "author": "Jim Evans",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ASri_Meenakshi_Devasthanam_Temple_from_courtyard.jpg",
+     "placeName": "معبد ميناكشي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Meenakshi_Temple%2C_Madurai%2C_India.jpg/1280px-Meenakshi_Temple%2C_Madurai%2C_India.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMeenakshi_Temple%2C_Madurai%2C_India.jpg",
+     "placeName": "معبد ميناكشي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Brihadeeswarar_Temple_02.jpg/1280px-Brihadeeswarar_Temple_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ABrihadeeswarar_Temple_02.jpg",
+     "placeName": "معبد بريهاديشوارا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Brihadeeswarar_Temple_Thanjavur_TN.jpg/1280px-Brihadeeswarar_Temple_Thanjavur_TN.jpg",
+     "author": "Shajinss",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ABrihadeeswarar_Temple_Thanjavur_TN.jpg",
+     "placeName": "معبد بريهاديشوارا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ساري كانشيبورام الحريري",
+     "text": "حرير كانشيبورام الفاخر بحواف ذهبية للنساء، وفيشتي أبيض للرجال."
+    },
+    "food": {
+     "title": "إدلي ودوسا وسامبار",
+     "text": "إدلي ودوسا مع سامبار وجوز الهند، ووجبة على ورق الموز في المناسبات."
+    }
+   }
+  },
+  {
+   "name": "كيرلا",
+   "nameEn": "Kerala",
+   "capital": "ثيروفانانثابورام",
+   "capitalEn": "Thiruvananthapuram",
+   "about": "ساحل مالابار الأخضر، مياه خلفية وقنوات ونخيل وتوابل، وكوتشي التاريخية وتلال الشاي في مونار، «بلد الله» في شعاراتها.",
+   "lat": 8.5241,
+   "lng": 76.9366,
+   "tagline": "بلد الله الأخضر",
+   "taglineEn": "God's Own Country",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Houseboat_on_Alleppey_backwaters_%28Kerala%2C_India_2023%29_%2852704577484%29.jpg/1280px-Houseboat_on_Alleppey_backwaters_%28Kerala%2C_India_2023%29_%2852704577484%29.jpg",
+     "author": "Paul Arps from The Netherlands",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AHouseboat_on_Alleppey_backwaters_%28Kerala%2C_India_2023%29_%2852704577484%29.jpg",
+     "placeName": "مياه أليبي الخلفية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Houseboat_on_Alleppey_backwaters_%28Kerala%2C_India_2023%29_%2852703799562%29.jpg/1280px-Houseboat_on_Alleppey_backwaters_%28Kerala%2C_India_2023%29_%2852703799562%29.jpg",
+     "author": "Paul Arps from The Netherlands",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AHouseboat_on_Alleppey_backwaters_%28Kerala%2C_India_2023%29_%2852703799562%29.jpg",
+     "placeName": "مياه أليبي الخلفية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Chinese_fishingnet_kochi.jpg/1280px-Chinese_fishingnet_kochi.jpg",
+     "author": "Challiyil Eswaramangalath Vipin from Chalakudy, India",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AChinese_fishingnet_kochi.jpg",
+     "placeName": "فورت كوتشي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Sunset_with_Chinese_Fishing_Nets%2C_Fort_Kochi_1.jpg/1280px-Sunset_with_Chinese_Fishing_Nets%2C_Fort_Kochi_1.jpg",
+     "author": "Rangan Datta Wiki",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ASunset_with_Chinese_Fishing_Nets%2C_Fort_Kochi_1.jpg",
+     "placeName": "فورت كوتشي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الساري الكاسافو",
+     "text": "ساري كاسافو أبيض بحافة ذهبية للنساء، وموندو أبيض للرجال."
+    },
+    "food": {
+     "title": "ساديا وكاري السمك",
+     "text": "ساديا وليمة على ورق الموز، وكاري سمك بجوز الهند والتمر الهندي، وأبام مع حساء."
+    }
+   }
+  },
+  {
+   "name": "البنغال الغربية",
+   "nameEn": "West Bengal",
+   "capital": "كولكاتا",
+   "capitalEn": "Kolkata",
+   "about": "شرق الهند على دلتا الغانج، كولكاتا مدينة الثقافة والأدب ونصب فيكتوريا، ودارجيلنغ شاي الهيمالايا وسونداربانس المانغروف.",
+   "lat": 22.5726,
+   "lng": 88.3639,
+   "tagline": "مدينة الفرح والثقافة",
+   "taglineEn": "City of joy and culture",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Victoria_Memorial_Kolkata_at_night.jpg/1280px-Victoria_Memorial_Kolkata_at_night.jpg",
+     "author": "DeepanjanGhosh",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AVictoria_Memorial_Kolkata_at_night.jpg",
+     "placeName": "نصب فيكتوريا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Victoria_Memorial_situated_in_Kolkata.jpg/1280px-Victoria_Memorial_situated_in_Kolkata.jpg",
+     "author": "Subhrajyoti07",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AVictoria_Memorial_situated_in_Kolkata.jpg",
+     "placeName": "نصب فيكتوريا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Howrah_Bridge%2C_Foggy.jpg/1280px-Howrah_Bridge%2C_Foggy.jpg",
+     "author": "Dey.sandip",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AHowrah_Bridge%2C_Foggy.jpg",
+     "placeName": "جسر هاورا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Howrah_Bridge_Kolkata_Photography_by_Argha_Mallick_03.jpg/1280px-Howrah_Bridge_Kolkata_Photography_by_Argha_Mallick_03.jpg",
+     "author": "Arghamallick5151",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AHowrah_Bridge_Kolkata_Photography_by_Argha_Mallick_03.jpg",
+     "placeName": "جسر هاورا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الساري البنغالي",
+     "text": "ساري تانت قطني خفيف يلبس على الطريقة البنغالية، وكورتا للرجال."
+    },
+    "food": {
+     "title": "روغولا وكاري السمك",
+     "text": "روغولا وميشتي دوي حلويات بنغالية، وكاري سمك الخردل وأرز."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "in-taj-mahal",
+   "type": "landmark",
+   "name": "تاج محل",
+   "nameEn": "Taj Mahal",
+   "region": "أوتار برديش",
+   "regionEn": "Uttar Pradesh",
+   "city": "أغرا",
+   "cityEn": "Agra",
+   "category": "أثري",
+   "lat": 27.1751,
+   "lng": 78.0421,
+   "summary": "ضريح رخامي أبيض على نهر يامونا في أغرا.",
+   "summaryEn": "White marble mausoleum on the Yamuna at Agra.",
+   "description": "قبة رخامية بيضاء تحفّها أربع مآذن وحدائق وقنوات تعكس صورتها في الماء، تتغير ألوانه من الوردي فجراً إلى الذهبي غروباً. داخله قبرا شاه جهان وممتاز محل مكسوان بالتطعيم الحجري الملون.",
+   "history": "بناه الإمبراطور المغولي شاه جهان ضريحاً لزوجته ممتاز محل بين 1632 و1653.",
+   "importance": "إحدى عجائب الدنيا السبع الجديدة وموقع تراث عالمي، وأشهر رموز الهند.",
+   "facts": [
+    "بُني بين 1632 و1653",
+    "تراث عالمي منذ 1983",
+    "على ضفة نهر يامونا بأغرا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Taj_Mahal%2C_Agra%2C_India_edit2.jpg/1280px-Taj_Mahal%2C_Agra%2C_India_edit2.jpg",
+     "author": "Yann; edited by King of Hearts",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ATaj_Mahal%2C_Agra%2C_India_edit2.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Taj_Mahal_Sunset.jpg/1280px-Taj_Mahal_Sunset.jpg",
+     "author": "Muhammad Mahdi Karim, Stitching assisted by Benh",
+     "license": "GFDL 1.2",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ATaj_Mahal_Sunset.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Taj Mahal",
+     "url": "https://en.wikipedia.org/wiki/Taj_Mahal"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-varanasi-ghats",
+   "type": "landmark",
+   "name": "غاتات فاراناسي",
+   "nameEn": "Varanasi Ghats",
+   "region": "أوتار برديش",
+   "regionEn": "Uttar Pradesh",
+   "city": "فاراناسي",
+   "cityEn": "Varanasi",
+   "category": "ديني",
+   "lat": 25.3109,
+   "lng": 83.0107,
+   "summary": "درجات حجرية على الغانج في أقدس مدن الهندوس.",
+   "summaryEn": "Stone steps on the Ganges in Hinduism's holiest city.",
+   "description": "عشرات الغاتات الحجرية تنحدر إلى نهر الغانج حيث يغتسل الحجاج فجراً وتقام طقوس الآرتي بالنار مساءً. قارب عند الشروق يكشف المدينة القديمة ومعابدها وقصورها على الضفة.",
+   "history": "فاراناسي من أقدم مدن العالم المأهولة باستمرار، وغاتاتها الحالية من عهود الماراثا في القرن الثامن عشر.",
+   "importance": "أقدس مدن الهندوسية وقلبها الروحي على الغانج.",
+   "facts": [
+    "من أقدم مدن العالم",
+    "طقوس آرتي مسائية على النهر",
+    "الاغتسال الفجري في الغانج"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Varanasi_Munshi_Ghat3.jpg/1280px-Varanasi_Munshi_Ghat3.jpg",
+     "author": "Marcin Białek",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AVaranasi_Munshi_Ghat3.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Varanasi%2C_India%2C_Ghats_on_Ganges_River.jpg/1280px-Varanasi%2C_India%2C_Ghats_on_Ganges_River.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AVaranasi%2C_India%2C_Ghats_on_Ganges_River.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Varanasi Ghats",
+     "url": "https://en.wikipedia.org/wiki/Ghats_in_Varanasi"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-red-fort-delhi",
+   "type": "landmark",
+   "name": "القلعة الحمراء",
+   "nameEn": "Red Fort",
+   "region": "دلهي",
+   "regionEn": "Delhi",
+   "city": "دلهي",
+   "cityEn": "Delhi",
+   "category": "أثري",
+   "lat": 28.6562,
+   "lng": 77.241,
+   "summary": "قلعة مغولية بالحجر الأحمر في دلهي القديمة.",
+   "summaryEn": "Mughal red-sandstone fort in Old Delhi.",
+   "description": "أسوار حمراء شاهقة وبوابة لاهوري وقاعات رخامية وحدائق، كانت قصر شاه جهان وعاصمة إمبراطوريته. من أسوارها يُرفع علم الهند في عيد الاستقلال كل عام.",
+   "history": "بناها شاه جهان بين 1639 و1648 حين نقل عاصمته إلى شاه جهان آباد (دلهي القديمة).",
+   "importance": "موقع تراث عالمي ورمز استقلال الهند.",
+   "facts": [
+    "بُنيت بين 1639 و1648",
+    "تراث عالمي منذ 2007",
+    "يُرفع علم الاستقلال من أسوارها"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Lahori_Gate_%28Red_Fort%29%2C_Delhi%2C_India_%282017%29.jpg/1280px-Lahori_Gate_%28Red_Fort%29%2C_Delhi%2C_India_%282017%29.jpg",
+     "author": "Lucky181993",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ALahori_Gate_%28Red_Fort%29%2C_Delhi%2C_India_%282017%29.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Lahori_Gate%2C_Red_Fort%2C_Delhi.jpg/1280px-Lahori_Gate%2C_Red_Fort%2C_Delhi.jpg",
+     "author": "Ranjeet Chauhan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ALahori_Gate%2C_Red_Fort%2C_Delhi.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Red Fort",
+     "url": "https://en.wikipedia.org/wiki/Red_Fort"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-qutub-minar",
+   "type": "landmark",
+   "name": "منارة قطب",
+   "nameEn": "Qutb Minar",
+   "region": "دلهي",
+   "regionEn": "Delhi",
+   "city": "دلهي",
+   "cityEn": "Delhi",
+   "category": "أثري",
+   "lat": 28.5245,
+   "lng": 77.1855,
+   "summary": "أعلى مئذنة حجرية في الهند من القرن الثاني عشر.",
+   "summaryEn": "India's tallest stone minaret, from the 12th century.",
+   "description": "برج مخروطي من الحجر الأحمر والرخام مزخرف بالنقوش والآيات يرتفع فوق مجمع قطب ومسجد قوة الإسلام والعمود الحديدي الذي لم يصدأ. شاهقاً فوق جنوب دلهي منذ ثمانية قرون.",
+   "history": "بدأ بناءها قطب الدين أيبك عام 1199 وأكملها خلفاؤه في القرن الثالث عشر.",
+   "importance": "موقع تراث عالمي وأيقونة دلهي الإسلامية الأولى.",
+   "facts": [
+    "ارتفاعها نحو 73 متراً",
+    "بدأت عام 1199",
+    "تراث عالمي منذ 1993"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Qutb_Minar_with_Neem_Tree.jpg/1280px-Qutb_Minar_with_Neem_Tree.jpg",
+     "author": "Shikhers",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AQutb_Minar_with_Neem_Tree.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Qutb_Minar_2011.jpg/1280px-Qutb_Minar_2011.jpg",
+     "author": "Sfu",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AQutb_Minar_2011.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Qutb Minar",
+     "url": "https://en.wikipedia.org/wiki/Qutb_Minar"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-india-gate",
+   "type": "landmark",
+   "name": "بوابة الهند",
+   "nameEn": "India Gate",
+   "region": "دلهي",
+   "regionEn": "Delhi",
+   "city": "دلهي",
+   "cityEn": "Delhi",
+   "category": "ثقافي",
+   "lat": 28.6129,
+   "lng": 77.2295,
+   "summary": "قوس نصر تذكاري في قلب نيودلهي.",
+   "summaryEn": "Triumphal memorial arch in the heart of New Delhi.",
+   "description": "قوس حجري ضخم على محور راجباث تحفّه حدائق ونافورات، منقوشة عليه أسماء جنود سقطوا في الحروب، وتحت قبته شعلة الشهداء. متنزه أهل دلهي مساءً ومسرح احتفالات يوم الجمهورية.",
+   "history": "صممه إدوين لوتينز واكتمل عام 1931 نصباً لجنود الهند في الحرب العالمية الأولى.",
+   "importance": "رمز نيودلهي ونصبها الوطني الأبرز.",
+   "facts": [
+    "اكتمل عام 1931",
+    "صممه إدوين لوتينز",
+    "على محور راجباث الاحتفالي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/India_Gate_1_%28New_Delhi%29.jpg/1280px-India_Gate_1_%28New_Delhi%29.jpg",
+     "author": "Subeesh Balan സുഭീഷ് ബാലൻ",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AIndia_Gate_1_%28New_Delhi%29.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/India_Gate%2C_New_Delhi_from_West.jpg/1280px-India_Gate%2C_New_Delhi_from_West.jpg",
+     "author": "Nikhilb239",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AIndia_Gate%2C_New_Delhi_from_West.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – India Gate",
+     "url": "https://en.wikipedia.org/wiki/India_Gate"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-hawa-mahal",
+   "type": "landmark",
+   "name": "قصر الرياح (هوا محل)",
+   "nameEn": "Hawa Mahal",
+   "region": "راجستان",
+   "regionEn": "Rajasthan",
+   "city": "جايبور",
+   "cityEn": "Jaipur",
+   "category": "أثري",
+   "lat": 26.9239,
+   "lng": 75.8267,
+   "summary": "واجهة وردية بمئات النوافذ في جايبور الوردية.",
+   "summaryEn": "Pink facade of hundreds of windows in Jaipur.",
+   "description": "واجهة من الحجر الوردي بخمسة طوابق ومئات النوافذ المشبكة (جهروكا) صُممت لتشاهد نساء القصر الشارع دون أن يُرين. من داخلها يطل الزائر على بازار جايبور وقلعة ناهارغار.",
+   "history": "بناه المهراجا ساواي براتاب سينغ عام 1799 على طراز تاج كريشنا.",
+   "importance": "أيقونة جايبور المدينة الوردية.",
+   "facts": [
+    "بُني عام 1799",
+    "واجهته بمئات النوافذ المشبكة",
+    "خمسة طوابق من الحجر الوردي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/1280px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
+     "author": "Chainwit.",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AEast_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Hawa_Mahal_%28The_Palace_of_Winds%29_in_Jaipur%2C_20191218_1201_9174.jpg/1280px-Hawa_Mahal_%28The_Palace_of_Winds%29_in_Jaipur%2C_20191218_1201_9174.jpg",
+     "author": "Jakub Hałun",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AHawa_Mahal_%28The_Palace_of_Winds%29_in_Jaipur%2C_20191218_1201_9174.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Hawa Mahal",
+     "url": "https://en.wikipedia.org/wiki/Hawa_Mahal"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-amber-fort",
+   "type": "landmark",
+   "name": "قلعة عامر",
+   "nameEn": "Amber Fort",
+   "region": "راجستان",
+   "regionEn": "Rajasthan",
+   "city": "جايبور",
+   "cityEn": "Jaipur",
+   "category": "أثري",
+   "lat": 26.9855,
+   "lng": 75.8513,
+   "summary": "قلعة راجبوتية فوق بحيرة ماوتا قرب جايبور.",
+   "summaryEn": "Rajput fort above Maota Lake near Jaipur.",
+   "description": "أسوار صفراء وردية تصعد تلاً فوق بحيرة، داخلها قاعة المرايا (شيش محل) وقصور وحدائق وساحات ملكية. انعكاسها في البحيرة صباحاً من أجمل مناظر راجستان.",
+   "history": "بدأها راجا مان سينغ عام 1592 عاصمةً لدولة عامر قبل قيام جايبور.",
+   "importance": "ضمن قلاع راجستان المدرجة في التراث العالمي.",
+   "facts": [
+    "بدأ بناؤها عام 1592",
+    "فيها قاعة مرايا شهيرة",
+    "تراث عالمي ضمن قلاع راجستان"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Amber_Fort-Jaipur-India0016.JPG/1280px-Amber_Fort-Jaipur-India0016.JPG",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAmber_Fort-Jaipur-India0016.JPG"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Amer_Fort%2C_Jaipur%2C_Rajasthan%2C_India.jpg",
+     "author": "SpeakingArch",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAmer_Fort%2C_Jaipur%2C_Rajasthan%2C_India.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Amber Fort",
+     "url": "https://en.wikipedia.org/wiki/Amber_Fort"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-gateway-of-india",
+   "type": "landmark",
+   "name": "بوابة الهند (مومباي)",
+   "nameEn": "Gateway of India",
+   "region": "ماهاراشترا",
+   "regionEn": "Maharashtra",
+   "city": "مومباي",
+   "cityEn": "Mumbai",
+   "category": "ثقافي",
+   "lat": 18.922,
+   "lng": 72.8347,
+   "summary": "قوس بازلتي على ميناء مومباي قبالة فندق تاج.",
+   "summaryEn": "Basalt arch on Mumbai harbour facing the Taj hotel.",
+   "description": "قوس ضخم على الطراز الهندوسي الإسلامي يطل على بحر العرب وقوارب جزيرة إليفانتا، وخلفه فندق تاج محل بالاس بقبته الحمراء. ساحة نابضة بالباعة والزوار والحمام.",
+   "history": "اكتمل عام 1924 تخليداً لزيارة الملك جورج الخامس عام 1911، ومنه غادر آخر جنود بريطانيا عام 1948.",
+   "importance": "أيقونة مومباي وبوابتها البحرية.",
+   "facts": [
+    "اكتمل عام 1924",
+    "قبالة فندق تاج محل بالاس",
+    "منه غادر آخر جنود بريطانيا 1948"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Gateway_Of_India.jpg/1280px-Gateway_Of_India.jpg",
+     "author": "Joe Ravi",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AGateway_Of_India.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Gateway_of_India_in_the_evening%2C_Mumbai%2C_India.jpg/1280px-Gateway_of_India_in_the_evening%2C_Mumbai%2C_India.jpg",
+     "author": "SriSriChinmaya",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AGateway_of_India_in_the_evening%2C_Mumbai%2C_India.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Gateway of India",
+     "url": "https://en.wikipedia.org/wiki/Gateway_of_India"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-ajanta-caves",
+   "type": "landmark",
+   "name": "كهوف أجانتا",
+   "nameEn": "Ajanta Caves",
+   "region": "ماهاراشترا",
+   "regionEn": "Maharashtra",
+   "city": "أورانغاباد",
+   "cityEn": "Aurangabad",
+   "category": "أثري",
+   "lat": 20.5519,
+   "lng": 75.7033,
+   "summary": "كهوف بوذية منحوتة بلوحات جدارية خالدة.",
+   "summaryEn": "Rock-cut Buddhist caves with timeless murals.",
+   "description": "ثلاثون كهفاً منحوتاً في منحنى صخري فوق نهر واغور، جدرانها لوحات بوذية من أقدم وأجمل فن الهند، وتماثيل بوذا في قاعات صلاة وأديرة. لوحة بوديساتفا بادماباني أشهرها.",
+   "history": "نُحتت على مرحلتين بين القرن الثاني قبل الميلاد والقرن الخامس الميلادي، وأعيد اكتشافها عام 1819.",
+   "importance": "موقع تراث عالمي وذروة الفن البوذي الهندي.",
+   "facts": [
+    "نحو 30 كهفاً منحوتاً",
+    "تراث عالمي منذ 1983",
+    "أعيد اكتشافها عام 1819"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ajanta_caves_panorama_2010.jpg/1280px-Ajanta_caves_panorama_2010.jpg",
+     "author": "Marcin Białek",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AAjanta_caves_panorama_2010.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Cave_26%2C_Ajanta.jpg/1280px-Cave_26%2C_Ajanta.jpg",
+     "author": "Dey.sandip",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ACave_26%2C_Ajanta.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Ajanta Caves",
+     "url": "https://en.wikipedia.org/wiki/Ajanta_Caves"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-hampi",
+   "type": "landmark",
+   "name": "هامبي",
+   "nameEn": "Hampi",
+   "region": "كارناتاكا",
+   "regionEn": "Karnataka",
+   "city": "هامبي",
+   "cityEn": "Hampi",
+   "category": "أثري",
+   "lat": 15.335,
+   "lng": 76.46,
+   "summary": "أطلال عاصمة فيجاياناغارا بين صخور ونهر تونغابهادرا.",
+   "summaryEn": "Ruins of Vijayanagara capital among boulders and the Tungabhadra.",
+   "description": "معابد وأسواق وقصور متناثرة بين تلال صخرية عملاقة ونخيل على نهر تونغابهادرا، أبرزها معبد فيروباكشا وعربة فيتالا الحجرية. كانت من أغنى مدن العالم في القرن السادس عشر.",
+   "history": "عاصمة إمبراطورية فيجاياناغارا من القرن الرابع عشر حتى دمارها عام 1565.",
+   "importance": "موقع تراث عالمي وأعظم أطلال جنوب الهند.",
+   "facts": [
+    "تراث عالمي منذ 1986",
+    "عاصمة فيجاياناغارا سابقاً",
+    "فيها عربة حجرية شهيرة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hampi_-_Hemakuta_Hill%2C_Virupaksha_Temple.jpg/1280px-Hampi_-_Hemakuta_Hill%2C_Virupaksha_Temple.jpg",
+     "author": "Ingo Mehling",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AHampi_-_Hemakuta_Hill%2C_Virupaksha_Temple.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Hampi_-_Hemakuta_Hill_-_Sri_Guddada_Moola_Virupaksha_Temple.jpg/1280px-Hampi_-_Hemakuta_Hill_-_Sri_Guddada_Moola_Virupaksha_Temple.jpg",
+     "author": "Ingo Mehling",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AHampi_-_Hemakuta_Hill_-_Sri_Guddada_Moola_Virupaksha_Temple.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Hampi",
+     "url": "https://en.wikipedia.org/wiki/Hampi"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-mysore-palace",
+   "type": "landmark",
+   "name": "قصر ميسور",
+   "nameEn": "Mysore Palace",
+   "region": "كارناتاكا",
+   "regionEn": "Karnataka",
+   "city": "ميسور",
+   "cityEn": "Mysore",
+   "category": "ثقافي",
+   "lat": 12.3052,
+   "lng": 76.6552,
+   "summary": "قصر مهراجا وديار بزخارف ملونة يُضاء بآلاف المصابيح.",
+   "summaryEn": "Maharajas' palace of colour lit by thousands of bulbs.",
+   "description": "قصر ضخم بقباب وردية وقاعات مذهبة ولوحات، يُضاء ليلاً بآلاف المصابيح في مشهد أسطوري، وخاصة في مهرجان دوسيهرا بموكب الفيلة. حدائقه ومعابده حوله مدينة ملكية مصغرة.",
+   "history": "بُني القصر الحالي بين 1897 و1912 بعد حريق القصر الخشبي، مقراً لمهراجاوات وديار.",
+   "importance": "أشهر قصور جنوب الهند وقلب مهرجان دوسيهرا.",
+   "facts": [
+    "بُني بين 1897 و1912",
+    "يُضاء بآلاف المصابيح ليلاً",
+    "مقر مهراجاوات وديار"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Mysore_Palace_Morning.jpg/1280px-Mysore_Palace_Morning.jpg",
+     "author": "Muhammad Mahdi Karim",
+     "license": "GFDL 1.2",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMysore_Palace_Morning.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Mysuru_Palace_-_Left_Front_Towers.jpg/1280px-Mysuru_Palace_-_Left_Front_Towers.jpg",
+     "author": "Ingo Mehling",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMysuru_Palace_-_Left_Front_Towers.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Mysore Palace",
+     "url": "https://en.wikipedia.org/wiki/Mysore_Palace"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-meenakshi-temple",
+   "type": "landmark",
+   "name": "معبد ميناكشي",
+   "nameEn": "Meenakshi Temple",
+   "region": "تاميل نادو",
+   "regionEn": "Tamil Nadu",
+   "city": "مادوراي",
+   "cityEn": "Madurai",
+   "category": "ديني",
+   "lat": 9.9195,
+   "lng": 78.1193,
+   "summary": "معبد بأبراج ملونة منحوتة في قلب مادوراي.",
+   "summaryEn": "Temple of sculpted colourful towers in Madurai's heart.",
+   "description": "أبراج غوبورام شاهقة مغطاة بآلاف التماثيل الملونة للآلهة والأساطير تحرس معبد الإلهة ميناكشي وشيفا. قاعة الألف عمود وحمّام اللوتس الذهبي داخل أسواره مدينة دينية نابضة.",
+   "history": "تعود أصوله لقرون قديمة وأعيد بناؤه في القرنين السادس عشر والسابع عشر في عهد ناياك.",
+   "importance": "أيقونة عمارة المعابد التاميلية وروح مادوراي.",
+   "facts": [
+    "أبراجه مغطاة بتماثيل ملونة",
+    "فيه قاعة الألف عمود",
+    "قلب مدينة مادوراي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Meenakshi_Temple%2C_Madurai%2C_India.jpg/1280px-Meenakshi_Temple%2C_Madurai%2C_India.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMeenakshi_Temple%2C_Madurai%2C_India.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Meenakshi_Temple%2C_Hinduism%2C_Madurai%2C_India.jpg/1280px-Meenakshi_Temple%2C_Hinduism%2C_Madurai%2C_India.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AMeenakshi_Temple%2C_Hinduism%2C_Madurai%2C_India.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Meenakshi Temple",
+     "url": "https://en.wikipedia.org/wiki/Meenakshi_Temple"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-brihadeeswarar",
+   "type": "landmark",
+   "name": "معبد بريهاديشوارا",
+   "nameEn": "Brihadeeswarar Temple",
+   "region": "تاميل نادو",
+   "regionEn": "Tamil Nadu",
+   "city": "تانجافور",
+   "cityEn": "Thanjavur",
+   "category": "ديني",
+   "lat": 10.7828,
+   "lng": 79.1318,
+   "summary": "معبد تشولا العظيم ببرج غرانيتي عمره ألف عام.",
+   "summaryEn": "Great Chola temple with a thousand-year-old granite tower.",
+   "description": "برج فيمانا غرانيتي شاهق فوق قدس الأقداس تحرسه تماثيل ناندي ضخمة، وساحات واسعة بنقوش تشولا. بناؤه بلا ملاط تقريباً لغز هندسي ما يزال يبهر المهندسين.",
+   "history": "بناه راجا راجا تشولا الأول واكتمل عام 1010م.",
+   "importance": "ضمن معابد تشولا العظيمة المدرجة في التراث العالمي.",
+   "facts": [
+    "اكتمل عام 1010م",
+    "تراث عالمي ضمن معابد تشولا",
+    "برجه من الغرانيت الشاهق"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Brihadeeswarar_Temple_02.jpg/1280px-Brihadeeswarar_Temple_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ABrihadeeswarar_Temple_02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Brihadeeswarar_Temple_Thanjavur_TN.jpg/1280px-Brihadeeswarar_Temple_Thanjavur_TN.jpg",
+     "author": "Shajinss",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ABrihadeeswarar_Temple_Thanjavur_TN.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Brihadeeswarar Temple",
+     "url": "https://en.wikipedia.org/wiki/Brihadeeswarar_Temple"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-alleppey",
+   "type": "landmark",
+   "name": "مياه أليبي الخلفية",
+   "nameEn": "Alleppey Backwaters",
+   "region": "كيرلا",
+   "regionEn": "Kerala",
+   "city": "أليبي",
+   "cityEn": "Alappuzha",
+   "category": "طبيعي",
+   "lat": 9.4981,
+   "lng": 76.3388,
+   "summary": "قنوات وبحيرات وقوارب سكنية في كيرلا الخضراء.",
+   "summaryEn": "Canals, lagoons and houseboats in green Kerala.",
+   "description": "شبكة قنوات وبحيرات بين حقول أرز ونخيل جوز الهند، تجوبها قوارب الكيتوفالام السكنية ببطء. قرى على الضفاف وحياة مائية كاملة، وسباقات قوارب الثعابين في المهرجانات.",
+   "history": "كانت أليبي ميناءً تجارياً للتوابل وجوز الهند، وقنواتها شرايين نقل تاريخية في كيرلا.",
+   "importance": "وجه كيرلا السياحي الأشهر عالمياً.",
+   "facts": [
+    "قوارب سكنية تقليدية",
+    "قنوات بين حقول الأرز والنخيل",
+    "سباقات قوارب الثعابين سنوياً"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Houseboat_on_Alleppey_backwaters_%28Kerala%2C_India_2023%29_%2852704577484%29.jpg/1280px-Houseboat_on_Alleppey_backwaters_%28Kerala%2C_India_2023%29_%2852704577484%29.jpg",
+     "author": "Paul Arps from The Netherlands",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AHouseboat_on_Alleppey_backwaters_%28Kerala%2C_India_2023%29_%2852704577484%29.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Houseboat_on_Alleppey_backwaters_%28Kerala%2C_India_2023%29_%2852703799562%29.jpg/1280px-Houseboat_on_Alleppey_backwaters_%28Kerala%2C_India_2023%29_%2852703799562%29.jpg",
+     "author": "Paul Arps from The Netherlands",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AHouseboat_on_Alleppey_backwaters_%28Kerala%2C_India_2023%29_%2852703799562%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Alleppey Backwaters",
+     "url": "https://en.wikipedia.org/wiki/Alappuzha"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-fort-kochi",
+   "type": "landmark",
+   "name": "فورت كوتشي وشباك الصيد الصينية",
+   "nameEn": "Fort Kochi Chinese Fishing Nets",
+   "region": "كيرلا",
+   "regionEn": "Kerala",
+   "city": "كوتشي",
+   "cityEn": "Kochi",
+   "category": "ساحلي",
+   "lat": 9.967,
+   "lng": 76.242,
+   "summary": "شباك صيد صينية عملاقة على شاطئ كوتشي التاريخي.",
+   "summaryEn": "Giant Chinese fishing nets on historic Kochi shore.",
+   "description": "هياكل خشبية شاهقة بشباك تُرفع وتُنزل بأثقال حجرية على شاطئ فورت كوتشي، خلفها كنائس برتغالية وهولندية وبيوت استعمارية ومقاهٍ فنية. غروبها من أجمل مناظر ساحل مالابار.",
+   "history": "يُرجع تقليد الشباك إلى تجار صينيين في القرن الرابع عشر، وكانت كوتشي ميناء توابل عالمياً.",
+   "importance": "رمز كوتشي وتاريخها التجاري العالمي.",
+   "facts": [
+    "شباك على الطراز الصيني القديم",
+    "ميناء توابل تاريخي",
+    "أحياء برتغالية وهولندية قديمة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Chinese_fishingnet_kochi.jpg/1280px-Chinese_fishingnet_kochi.jpg",
+     "author": "Challiyil Eswaramangalath Vipin from Chalakudy, India",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AChinese_fishingnet_kochi.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Sunset_with_Chinese_Fishing_Nets%2C_Fort_Kochi_1.jpg/1280px-Sunset_with_Chinese_Fishing_Nets%2C_Fort_Kochi_1.jpg",
+     "author": "Rangan Datta Wiki",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ASunset_with_Chinese_Fishing_Nets%2C_Fort_Kochi_1.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Fort Kochi Chinese Fishing Nets",
+     "url": "https://en.wikipedia.org/wiki/Fort_Kochi"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-victoria-memorial",
+   "type": "landmark",
+   "name": "نصب فيكتوريا التذكاري",
+   "nameEn": "Victoria Memorial",
+   "region": "البنغال الغربية",
+   "regionEn": "West Bengal",
+   "city": "كولكاتا",
+   "cityEn": "Kolkata",
+   "category": "ثقافي",
+   "lat": 22.5448,
+   "lng": 88.3426,
+   "summary": "قصر رخامي أبيض وحدائق في قلب كولكاتا.",
+   "summaryEn": "White marble palace and gardens in Kolkata's heart.",
+   "description": "بناء رخامي أبيض بقبة ضخمة وتمثال ملاك النصر يدور مع الريح، تحيط به حدائق وبحيرات في ميدان كولكاتا. داخله متحف تاريخ الهند الاستعماري ولوحات ومقتنيات.",
+   "history": "اكتمل عام 1921 تخليداً للملكة فيكتوريا حين كانت كولكاتا عاصمة الهند البريطانية.",
+   "importance": "أيقونة كولكاتا وأجمل مبانيها الاستعمارية.",
+   "facts": [
+    "اكتمل عام 1921",
+    "من الرخام الأبيض",
+    "فيه متحف وحدائق واسعة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Victoria_Memorial_Kolkata_at_night.jpg/1280px-Victoria_Memorial_Kolkata_at_night.jpg",
+     "author": "DeepanjanGhosh",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AVictoria_Memorial_Kolkata_at_night.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Victoria_Memorial_situated_in_Kolkata.jpg/1280px-Victoria_Memorial_situated_in_Kolkata.jpg",
+     "author": "Subhrajyoti07",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AVictoria_Memorial_situated_in_Kolkata.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Victoria Memorial",
+     "url": "https://en.wikipedia.org/wiki/Victoria_Memorial,_Kolkata"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-howrah-bridge",
+   "type": "landmark",
+   "name": "جسر هاورا",
+   "nameEn": "Howrah Bridge",
+   "region": "البنغال الغربية",
+   "regionEn": "West Bengal",
+   "city": "كولكاتا",
+   "cityEn": "Kolkata",
+   "category": "معلم",
+   "lat": 22.5851,
+   "lng": 88.3468,
+   "summary": "جسر فولاذي ناتئ فوق نهر هوغلي يصل كولكاتا بهاورا.",
+   "summaryEn": "Cantilever steel bridge over the Hooghly linking Kolkata and Howrah.",
+   "description": "هيكل فولاذي عملاق بلا أبراج وسطية يعبر نهر هوغلي، تعبره ملايين الأقدام والسيارات يومياً وبجانبه سوق الزهور ومحطة هاورا. إضاءته ليلاً تنعكس في النهر.",
+   "history": "افتُتح عام 1943 بديلاً لجسر عائم، وكان من أطول الجسور الناتئة في العالم.",
+   "importance": "رمز كولكاتا الهندسي وشرايينها اليومية.",
+   "facts": [
+    "افتُتح عام 1943",
+    "من أطول الجسور الناتئة تاريخياً",
+    "يعبر نهر هوغلي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Howrah_Bridge%2C_Foggy.jpg/1280px-Howrah_Bridge%2C_Foggy.jpg",
+     "author": "Dey.sandip",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AHowrah_Bridge%2C_Foggy.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Howrah_Bridge_Kolkata_Photography_by_Argha_Mallick_03.jpg/1280px-Howrah_Bridge_Kolkata_Photography_by_Argha_Mallick_03.jpg",
+     "author": "Arghamallick5151",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AHowrah_Bridge_Kolkata_Photography_by_Argha_Mallick_03.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Howrah Bridge",
+     "url": "https://en.wikipedia.org/wiki/Howrah_Bridge"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "in-itc-maurya",
+   "type": "hotel",
+   "name": "فندق آي تي سي موريا",
+   "nameEn": "ITC Maurya",
+   "region": "دلهي",
+   "regionEn": "Delhi",
+   "city": "نيودلهي",
+   "cityEn": "New Delhi",
+   "category": "فندق",
+   "lat": 28.597,
+   "lng": 77.173,
+   "summary": "فندق في الحي الدبلوماسي بنيودلهي.",
+   "summaryEn": "Hotel in the Diplomatic Enclave, New Delhi.",
+   "description": "يقع فندق آي تي سي موريا في نيودلهي ضمن منطقة دلهي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في نيودلهي يستقبل زوار منطقة دلهي.",
+   "importance": "خيار إقامة لزوار نيودلهي ومعالم دلهي.",
+   "facts": [
+    "يقع في نيودلهي",
+    "ضمن منطقة دلهي",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – New Delhi",
+     "url": "https://en.wikipedia.org/wiki/Delhi"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-oberoi-amarvilas",
+   "type": "hotel",
+   "name": "فندق أوبروي أمارفيلاس",
+   "nameEn": "The Oberoi Amarvilas",
+   "region": "أوتار برديش",
+   "regionEn": "Uttar Pradesh",
+   "city": "أغرا",
+   "cityEn": "Agra",
+   "category": "فندق",
+   "lat": 27.168,
+   "lng": 78.049,
+   "summary": "فندق قرب تاج محل في أغرا.",
+   "summaryEn": "Hotel near the Taj Mahal, Agra.",
+   "description": "يقع فندق أوبروي أمارفيلاس في أغرا ضمن منطقة أوتار برديش، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أغرا يستقبل زوار منطقة أوتار برديش.",
+   "importance": "خيار إقامة لزوار أغرا ومعالم أوتار برديش.",
+   "facts": [
+    "يقع في أغرا",
+    "ضمن منطقة أوتار برديش",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Agra",
+     "url": "https://en.wikipedia.org/wiki/Agra"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-taj-lake-palace",
+   "type": "hotel",
+   "name": "فندق تاج ليك بالاس",
+   "nameEn": "Taj Lake Palace",
+   "region": "راجستان",
+   "regionEn": "Rajasthan",
+   "city": "أودايبور",
+   "cityEn": "Udaipur",
+   "category": "فندق",
+   "lat": 24.575,
+   "lng": 73.68,
+   "summary": "فندق قصر على بحيرة بيتشولا بأودايبور.",
+   "summaryEn": "Palace hotel on Lake Pichola, Udaipur.",
+   "description": "يقع فندق تاج ليك بالاس في أودايبور ضمن منطقة راجستان، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أودايبور يستقبل زوار منطقة راجستان.",
+   "importance": "خيار إقامة لزوار أودايبور ومعالم راجستان.",
+   "facts": [
+    "يقع في أودايبور",
+    "ضمن منطقة راجستان",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Taj_Lake_Palace_Udaipur_from_City_Palace.jpg/1280px-Taj_Lake_Palace_Udaipur_from_City_Palace.jpg",
+     "author": "Navneet Sharma",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ATaj_Lake_Palace_Udaipur_from_City_Palace.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Udaipur",
+     "url": "https://en.wikipedia.org/wiki/Udaipur"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-taj-mahal-palace-mumbai",
+   "type": "hotel",
+   "name": "فندق تاج محل بالاس مومباي",
+   "nameEn": "Taj Mahal Palace, Mumbai",
+   "region": "ماهاراشترا",
+   "regionEn": "Maharashtra",
+   "city": "مومباي",
+   "cityEn": "Mumbai",
+   "category": "فندق",
+   "lat": 18.9217,
+   "lng": 72.8333,
+   "summary": "فندق تاريخي قبالة بوابة الهند بمومباي.",
+   "summaryEn": "Historic hotel facing the Gateway of India, Mumbai.",
+   "description": "يقع فندق تاج محل بالاس مومباي في مومباي ضمن منطقة ماهاراشترا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في مومباي يستقبل زوار منطقة ماهاراشترا.",
+   "importance": "خيار إقامة لزوار مومباي ومعالم ماهاراشترا.",
+   "facts": [
+    "يقع في مومباي",
+    "ضمن منطقة ماهاراشترا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Taj_Mahal_Palace_Hotel.jpg/1280px-Taj_Mahal_Palace_Hotel.jpg",
+     "author": "Joe Ravi",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3ATaj_Mahal_Palace_Hotel.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Mumbai",
+     "url": "https://en.wikipedia.org/wiki/Mumbai"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-taj-west-end",
+   "type": "hotel",
+   "name": "فندق تاج ويست إند",
+   "nameEn": "Taj West End",
+   "region": "كارناتاكا",
+   "regionEn": "Karnataka",
+   "city": "بنغالورو",
+   "cityEn": "Bengaluru",
+   "category": "فندق",
+   "lat": 12.984,
+   "lng": 77.582,
+   "summary": "فندق في حدائق ببنغالورو.",
+   "summaryEn": "Garden hotel in Bengaluru.",
+   "description": "يقع فندق تاج ويست إند في بنغالورو ضمن منطقة كارناتاكا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بنغالورو يستقبل زوار منطقة كارناتاكا.",
+   "importance": "خيار إقامة لزوار بنغالورو ومعالم كارناتاكا.",
+   "facts": [
+    "يقع في بنغالورو",
+    "ضمن منطقة كارناتاكا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Bengaluru",
+     "url": "https://en.wikipedia.org/wiki/Bengaluru"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-leela-palace-chennai",
+   "type": "hotel",
+   "name": "فندق ليلا بالاس تشيناي",
+   "nameEn": "The Leela Palace Chennai",
+   "region": "تاميل نادو",
+   "regionEn": "Tamil Nadu",
+   "city": "تشيناي",
+   "cityEn": "Chennai",
+   "category": "فندق",
+   "lat": 13.019,
+   "lng": 80.271,
+   "summary": "فندق على ساحل تشيناي.",
+   "summaryEn": "Hotel on the Chennai coast.",
+   "description": "يقع فندق ليلا بالاس تشيناي في تشيناي ضمن منطقة تاميل نادو، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في تشيناي يستقبل زوار منطقة تاميل نادو.",
+   "importance": "خيار إقامة لزوار تشيناي ومعالم تاميل نادو.",
+   "facts": [
+    "يقع في تشيناي",
+    "ضمن منطقة تاميل نادو",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Leela_Palace_Chennai.jpg/1280px-The_Leela_Palace_Chennai.jpg",
+     "author": "Aravind Sivaraj",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AThe_Leela_Palace_Chennai.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Chennai",
+     "url": "https://en.wikipedia.org/wiki/Chennai"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-kumarakom-lake-resort",
+   "type": "hotel",
+   "name": "منتجع بحيرة كوماراكوم",
+   "nameEn": "Kumarakom Lake Resort",
+   "region": "كيرلا",
+   "regionEn": "Kerala",
+   "city": "كوماراكوم",
+   "cityEn": "Kumarakom",
+   "category": "فندق",
+   "lat": 9.617,
+   "lng": 76.429,
+   "summary": "منتجع على بحيرة فيمباناد بكيرلا.",
+   "summaryEn": "Resort on Vembanad Lake, Kerala.",
+   "description": "يقع منتجع بحيرة كوماراكوم في كوماراكوم ضمن منطقة كيرلا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في كوماراكوم يستقبل زوار منطقة كيرلا.",
+   "importance": "خيار إقامة لزوار كوماراكوم ومعالم كيرلا.",
+   "facts": [
+    "يقع في كوماراكوم",
+    "ضمن منطقة كيرلا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Kumarakom",
+     "url": "https://en.wikipedia.org/wiki/Kerala"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "in-taj-bengal",
+   "type": "hotel",
+   "name": "فندق تاج بنغال",
+   "nameEn": "Taj Bengal",
+   "region": "البنغال الغربية",
+   "regionEn": "West Bengal",
+   "city": "كولكاتا",
+   "cityEn": "Kolkata",
+   "category": "فندق",
+   "lat": 22.534,
+   "lng": 88.333,
+   "summary": "فندق في أليبور بكولكاتا.",
+   "summaryEn": "Hotel in Alipore, Kolkata.",
+   "description": "يقع فندق تاج بنغال في كولكاتا ضمن منطقة البنغال الغربية، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في كولكاتا يستقبل زوار منطقة البنغال الغربية.",
+   "importance": "خيار إقامة لزوار كولكاتا ومعالم البنغال الغربية.",
+   "facts": [
+    "يقع في كولكاتا",
+    "ضمن منطقة البنغال الغربية",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/A_view_of_Kolkata_captured_from_the_University_of_Calcutta_Alipore_campus_showing_the_Taj_Bengal_Hotel_and_the_Vidyasagar_Setu.jpg",
+     "author": "Billjones94",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File%3AA_view_of_Kolkata_captured_from_the_University_of_Calcutta_Alipore_campus_showing_the_Taj_Bengal_Hotel_and_the_Vidyasagar_Setu.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Kolkata",
+     "url": "https://en.wikipedia.org/wiki/Kolkata"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ]
+}

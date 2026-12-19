@@ -1,0 +1,1711 @@
+{
+  "code": "my",
+  "name": "ماليزيا",
+  "nameEn": "Malaysia",
+  "capital": "كوالالمبور",
+  "capitalEn": "Kuala Lumpur",
+  "currency": "الرينغيت الماليزي (MYR)",
+  "language": "الملايوية (بهاسا ملايو)",
+  "tagline": "أبراج وغابات مطيرة وجزر بين بحرين",
+  "taglineEn": "Towers, rainforests and islands between two seas",
+  "about": "ماليزيا دولة في جنوب شرق آسيا عاصمتها كوالالمبور، عملتها الرينغيت ولغتها الرسمية الملايوية. تنقسم إلى شبه جزيرة على مضيق ملقا وولايتي صباح وسراوق في جزيرة بورنيو. تجمع أبراج بتروناس ومدناً تراثية كجورج تاون وملقا وجزر لانكاوي ومرتفعات الشاي وغابات مطيرة من أقدم غابات الأرض، بثقافات ملايوية وصينية وهندية وداياك متعايشة.",
+  "aboutEn": "Malaysia is a Southeast Asian country whose capital is Kuala Lumpur, currency the ringgit and official language Malay. It spans a peninsula on the Strait of Malacca and Sabah and Sarawak on Borneo, combining the Petronas Towers, heritage George Town and Malacca, Langkawi islands, tea highlands and ancient rainforests.",
+  "heritage": [
+    {
+      "title": "مدن التراث العالمي",
+      "text": "جورج تاون وملقا مدينتا ميناء تاريخيتان على مضيق ملقا، ومنتزه كينابالو وغونونغ مولو تراث طبيعي عالمي في بورنيو."
+    },
+    {
+      "title": "الزي التقليدي",
+      "text": "الباجو ملايو والسونغكوك للرجال، والباجو كورونغ والكيبايا والسارونغ الباتيك للنساء، وأزياء الكادازان والإيبان الاحتفالية في بورنيو."
+    },
+    {
+      "title": "الأكلات الماليزية",
+      "text": "ناسي ليماك وساتيه وروتي تشاناي ولاكسا بينانغ وسراوق، مطبخ يمزج الملايوي والصيني والهندي."
+    },
+    {
+      "title": "الغابات المطيرة",
+      "text": "غابات بورنيو وشبه الجزيرة من أقدم غابات العالم، موطن إنسان الغاب والنمور وأزهار الرافليسيا العملاقة."
+    },
+    {
+      "title": "التعايش الثقافي",
+      "text": "مساجد ومعابد هندوسية وبوذية وكنائس متجاورة، وأعياد عيد الفطر وديوالي ورأس السنة الصينية يحتفل بها الجميع."
+    }
+  ],
+  "sources": [
+    {
+      "name": "UNESCO – Malaysia",
+      "url": "https://whc.unesco.org/en/statesparties/my"
+    },
+    {
+      "name": "Tourism Malaysia",
+      "url": "https://www.malaysia.travel/"
+    },
+    {
+      "name": "Wikipedia – Malaysia",
+      "url": "https://en.wikipedia.org/wiki/Malaysia"
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Skybridge_petronas_twin_towers_kl.jpg/1280px-Skybridge_petronas_twin_towers_kl.jpg",
+      "author": "Irwan Shah Bin Abdullah / https://ehalal.io/muslim-friendly-travel-2024/Kuala_Lumpur",
+      "license": "CC BY 3.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Skybridge_petronas_twin_towers_kl.jpg",
+      "placeName": "برجا بتروناس التوأم"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/KL_Tower_head_in_dusk%2C_trees_leafage.jpg/1280px-KL_Tower_head_in_dusk%2C_trees_leafage.jpg",
+      "author": "NickLubushko",
+      "license": "CC BY-SA 4.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:KL_Tower_head_in_dusk,_trees_leafage.jpg",
+      "placeName": "برج كوالالمبور"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Batu_Caves_stairs_2022-05.jpg/1280px-Batu_Caves_stairs_2022-05.jpg",
+      "author": "Chainwit.",
+      "license": "CC BY-SA 4.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Batu_Caves_stairs_2022-05.jpg",
+      "placeName": "كهوف باتو"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/PUTRA_MOSQUE_ARCHITECTURE.jpg/1280px-PUTRA_MOSQUE_ARCHITECTURE.jpg",
+      "author": "Iamsantanubose",
+      "license": "CC BY-SA 4.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:PUTRA_MOSQUE_ARCHITECTURE.jpg",
+      "placeName": "مسجد بوترا"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/George_Town_Padang_Kota_2023.jpg/1280px-George_Town_Padang_Kota_2023.jpg",
+      "author": "HundenvonPenang",
+      "license": "CC BY-SA 4.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:George_Town_Padang_Kota_2023.jpg",
+      "placeName": "مدينة جورج تاون التاريخية"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Kek_Lok_Si_1.jpg/1280px-Kek_Lok_Si_1.jpg",
+      "author": "Arne Müseler",
+      "license": "CC BY-SA 3.0 de",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kek_Lok_Si_1.jpg",
+      "placeName": "معبد كيك لوك سي"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/A_Famosa_Fortress.JPG/1280px-A_Famosa_Fortress.JPG",
+      "author": "Chongkian",
+      "license": "CC BY-SA 4.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:A_Famosa_Fortress.JPG",
+      "placeName": "حصن أ فاموسا"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Malacca_stadhuys1.jpg/1280px-Malacca_stadhuys1.jpg",
+      "author": "User: (WT-shared) Slleong at wts wikivoyage",
+      "license": "CC BY 1.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Malacca_stadhuys1.jpg",
+      "placeName": "مبنى ستادتهويس الأحمر"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Langkawi_Sky_Bridge%2C_Malaysia.jpg/1280px-Langkawi_Sky_Bridge%2C_Malaysia.jpg",
+      "author": "s13n1",
+      "license": "CC BY-SA 2.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Langkawi_Sky_Bridge,_Malaysia.jpg",
+      "placeName": "جسر لانكاوي السماوي"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Tea_fields_%28Will_Ellis%29.jpg/1280px-Tea_fields_%28Will_Ellis%29.jpg",
+      "author": "Will Ellis from Reading, England",
+      "license": "CC BY 2.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tea_fields_(Will_Ellis).jpg",
+      "placeName": "مرتفعات كاميرون ومزارع الشاي"
+    }
+  ],
+  "regions": [
+    {
+      "name": "كوالالمبور",
+      "nameEn": "Kuala Lumpur",
+      "capital": "كوالالمبور",
+      "capitalEn": "Kuala Lumpur",
+      "about": "عاصمة ماليزيا وأكبر مدنها، مدينة ناطحات سحاب وحدائق ومساجد وأسواق، تتوسطها أبراج بتروناس وبرج كوالالمبور، وهي بوابة البلاد الثقافية والاقتصادية.",
+      "lat": 3.139,
+      "lng": 101.6869,
+      "tagline": "عاصمة الأبراج التوأم والحدائق",
+      "taglineEn": "Capital of twin towers and gardens",
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Skybridge_petronas_twin_towers_kl.jpg/1280px-Skybridge_petronas_twin_towers_kl.jpg",
+          "author": "Irwan Shah Bin Abdullah / https://ehalal.io/muslim-friendly-travel-2024/Kuala_Lumpur",
+          "license": "CC BY 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Skybridge_petronas_twin_towers_kl.jpg",
+          "placeName": "برجا بتروناس التوأم"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/KL_Tower_head_in_dusk%2C_trees_leafage.jpg/1280px-KL_Tower_head_in_dusk%2C_trees_leafage.jpg",
+          "author": "NickLubushko",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:KL_Tower_head_in_dusk,_trees_leafage.jpg",
+          "placeName": "برج كوالالمبور"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Petronas_Twin_Towers%2C_Kuala_Lumpur%2C_Malaysia_%2861%29.jpg/1280px-Petronas_Twin_Towers%2C_Kuala_Lumpur%2C_Malaysia_%2861%29.jpg",
+          "author": "Frostpolar",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Petronas_Twin_Towers,_Kuala_Lumpur,_Malaysia_(61).jpg",
+          "placeName": "برجا بتروناس التوأم"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Petronas_Twin_Towers_in_Kuala_Lumpur_%281%29_%2810498571923%29.jpg/1280px-Petronas_Twin_Towers_in_Kuala_Lumpur_%281%29_%2810498571923%29.jpg",
+          "author": "V. Epiney",
+          "license": "CC BY-SA 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Petronas_Twin_Towers_in_Kuala_Lumpur_(1)_(10498571923).jpg",
+          "placeName": "برجا بتروناس التوأم"
+        }
+      ],
+      "culture": {
+        "clothing": {
+          "title": "الباجو ملايو والباجو كورونغ",
+          "text": "يرتدي الرجال الباجو ملايو مع السونغكوك في المناسبات، والنساء الباجو كورونغ والكيبايا بألوان زاهية."
+        },
+        "food": {
+          "title": "ناسي ليماك وساتيه",
+          "text": "ناسي ليماك بالأرز المطهو بحليب جوز الهند مع السامبال، وساتيه اللحم المشوي من أشهر أطباق العاصمة."
+        }
+      }
+    },
+    {
+      "name": "سلانغور وبوتراجايا",
+      "nameEn": "Selangor & Putrajaya",
+      "capital": "شاه عالم",
+      "capitalEn": "Shah Alam",
+      "about": "الولاية الأكثر سكاناً حول العاصمة، فيها كهوف باتو ومسجد شاه عالم الأزرق، وإلى جنوبها بوتراجايا العاصمة الإدارية ببحيرتها ومسجدها الوردي.",
+      "lat": 3.0738,
+      "lng": 101.5183,
+      "tagline": "كهوف مقدسة وعاصمة إدارية على بحيرة",
+      "taglineEn": "Sacred caves and a lakeside administrative capital",
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Batu_Caves_stairs_2022-05.jpg/1280px-Batu_Caves_stairs_2022-05.jpg",
+          "author": "Chainwit.",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Batu_Caves_stairs_2022-05.jpg",
+          "placeName": "كهوف باتو"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/PUTRA_MOSQUE_ARCHITECTURE.jpg/1280px-PUTRA_MOSQUE_ARCHITECTURE.jpg",
+          "author": "Iamsantanubose",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:PUTRA_MOSQUE_ARCHITECTURE.jpg",
+          "placeName": "مسجد بوترا"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/20190821_Batu_Caves_temple-1.jpg/1280px-20190821_Batu_Caves_temple-1.jpg",
+          "author": "Wikimedia Commons",
+          "license": "CC0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:20190821_Batu_Caves_temple-1.jpg",
+          "placeName": "كهوف باتو"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Batu_Cave_looking_forwards.jpg/1280px-Batu_Cave_looking_forwards.jpg",
+          "author": "Passengerpigeon",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Batu_Cave_looking_forwards.jpg",
+          "placeName": "كهوف باتو"
+        }
+      ],
+      "culture": {
+        "clothing": {
+          "title": "الزي الملايوي التقليدي",
+          "text": "الباجو كورونغ للنساء والباجو ملايو للرجال في الأعياد والمناسبات الرسمية."
+        },
+        "food": {
+          "title": "روتي تشاناي وته تاريك",
+          "text": "خبز روتي تشاناي مع الكاري وشاي ته تاريك المسحوب رغوةً من طقوس المقاهي الشعبية."
+        }
+      }
+    },
+    {
+      "name": "بينانغ",
+      "nameEn": "Penang",
+      "capital": "جورج تاون",
+      "capitalEn": "George Town",
+      "about": "جزيرة وولاية على الساحل الشمالي الغربي، عاصمتها جورج تاون موقع تراث عالمي ببيوتها الاستعمارية ومعابدها وفن الشارع، وتشتهر بمطبخها الشهير عالمياً.",
+      "lat": 5.4164,
+      "lng": 100.3327,
+      "tagline": "جزيرة التراث والمطبخ العالمي",
+      "taglineEn": "Island of heritage and world-famous food",
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/George_Town_Padang_Kota_2023.jpg/1280px-George_Town_Padang_Kota_2023.jpg",
+          "author": "HundenvonPenang",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:George_Town_Padang_Kota_2023.jpg",
+          "placeName": "مدينة جورج تاون التاريخية"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Kek_Lok_Si_1.jpg/1280px-Kek_Lok_Si_1.jpg",
+          "author": "Arne Müseler",
+          "license": "CC BY-SA 3.0 de",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kek_Lok_Si_1.jpg",
+          "placeName": "معبد كيك لوك سي"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Victoria_St%2C_George_Town%2C_Penang.jpg/1280px-Victoria_St%2C_George_Town%2C_Penang.jpg",
+          "author": "Andrew Yong",
+          "license": "CC BY-SA 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Victoria_St,_George_Town,_Penang.jpg",
+          "placeName": "مدينة جورج تاون التاريخية"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Gurney_Bay_in_George_Town%2C_Penang_at_dusk_2024.jpg/1280px-Gurney_Bay_in_George_Town%2C_Penang_at_dusk_2024.jpg",
+          "author": "HundenvonPenang",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Gurney_Bay_in_George_Town,_Penang_at_dusk_2024.jpg",
+          "placeName": "مدينة جورج تاون التاريخية"
+        }
+      ],
+      "culture": {
+        "clothing": {
+          "title": "الكيبايا نونيا",
+          "text": "ترتدي نساء البيراناكان الكيبايا المطرزة مع السارونغ الباتيك في المناسبات."
+        },
+        "food": {
+          "title": "تشار كواي تياو وأسام لاكسا",
+          "text": "نودلز تشار كواي تياو المقلية وحساء أسام لاكسا الحامض بالسمك من رموز مطبخ بينانغ."
+        }
+      }
+    },
+    {
+      "name": "ملقا",
+      "nameEn": "Malacca",
+      "capital": "مدينة ملقا",
+      "capitalEn": "Malacca City",
+      "about": "ولاية تاريخية على المضيق الذي يحمل اسمها، كانت ميناءً عالمياً للتوابل، وفي عاصمتها حصن برتغالي وكنائس هولندية وأحياء صينية على النهر.",
+      "lat": 2.1896,
+      "lng": 102.2501,
+      "tagline": "ميناء التوابل التاريخي على المضيق",
+      "taglineEn": "Historic spice port on the strait",
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/A_Famosa_Fortress.JPG/1280px-A_Famosa_Fortress.JPG",
+          "author": "Chongkian",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:A_Famosa_Fortress.JPG",
+          "placeName": "حصن أ فاموسا"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Malacca_stadhuys1.jpg/1280px-Malacca_stadhuys1.jpg",
+          "author": "User: (WT-shared) Slleong at wts wikivoyage",
+          "license": "CC BY 1.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Malacca_stadhuys1.jpg",
+          "placeName": "مبنى ستادتهويس الأحمر"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Melaka_Malaysia_A-Famosa-01.jpg/1280px-Melaka_Malaysia_A-Famosa-01.jpg",
+          "author": "CEphoto, Uwe Aranas",
+          "license": "CC BY-SA 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Melaka_Malaysia_A-Famosa-01.jpg",
+          "placeName": "حصن أ فاموسا"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Melaka-Porta-de-Santiago-2Cimg2194.jpg/1280px-Melaka-Porta-de-Santiago-2Cimg2194.jpg",
+          "author": "User:Vmenkov",
+          "license": "CC BY-SA 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Melaka-Porta-de-Santiago-2Cimg2194.jpg",
+          "placeName": "حصن أ فاموسا"
+        }
+      ],
+      "culture": {
+        "clothing": {
+          "title": "زي البيراناكان",
+          "text": "الكيبايا والسارونغ المزخرفان لدى مجتمع البيراناكان في ملقا."
+        },
+        "food": {
+          "title": "أرز كرات الدجاج وسندول",
+          "text": "كرات الأرز مع الدجاج الهايناني وحلوى السندول بجوز الهند والسكر البني."
+        }
+      }
+    },
+    {
+      "name": "قدح ولانكاوي",
+      "nameEn": "Kedah & Langkawi",
+      "capital": "ألور ستار",
+      "capitalEn": "Alor Setar",
+      "about": "ولاية الأرز في الشمال الغربي، تتبعها أرخبيل لانكاوي بجزرها الجيرية وشواطئها وجسرها السماوي المعلق فوق الغابات المطيرة.",
+      "lat": 6.35,
+      "lng": 99.8,
+      "tagline": "جزر لانكاوي الجيرية وشواطئها",
+      "taglineEn": "Langkawi limestone islands and beaches",
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Langkawi_Sky_Bridge%2C_Malaysia.jpg/1280px-Langkawi_Sky_Bridge%2C_Malaysia.jpg",
+          "author": "s13n1",
+          "license": "CC BY-SA 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Langkawi_Sky_Bridge,_Malaysia.jpg",
+          "placeName": "جسر لانكاوي السماوي"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Langkawi_Sky_Bridge_Photosphere.jpg/1280px-Langkawi_Sky_Bridge_Photosphere.jpg",
+          "author": "s13n1",
+          "license": "CC BY-SA 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Langkawi_Sky_Bridge_Photosphere.jpg",
+          "placeName": "جسر لانكاوي السماوي"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Langkawi_Sky_Bridge_%28November_2016%29.jpg/1280px-Langkawi_Sky_Bridge_%28November_2016%29.jpg",
+          "author": "Engin Akyurt",
+          "license": "CC0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Langkawi_Sky_Bridge_(November_2016).jpg",
+          "placeName": "جسر لانكاوي السماوي"
+        }
+      ],
+      "culture": {
+        "clothing": {
+          "title": "الباتيك والسارونغ",
+          "text": "أقمشة الباتيك الملونة والسارونغ لباس شائع في القرى والجزر."
+        },
+        "food": {
+          "title": "لاكسا قدح والمأكولات البحرية",
+          "text": "لاكسا السمك الحامضة والمشويات البحرية الطازجة في أسواق لانكاوي الليلية."
+        }
+      }
+    },
+    {
+      "name": "باهانغ",
+      "nameEn": "Pahang",
+      "capital": "كوانتان",
+      "capitalEn": "Kuantan",
+      "about": "أكبر ولايات شبه الجزيرة، فيها مرتفعات كاميرون بمزارع الشاي الباردة وغابات تامان نيغارا المطيرة القديمة وساحل طويل على بحر الصين الجنوبي.",
+      "lat": 3.8077,
+      "lng": 103.326,
+      "tagline": "مرتفعات الشاي والغابات القديمة",
+      "taglineEn": "Tea highlands and ancient rainforest",
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Tea_fields_%28Will_Ellis%29.jpg/1280px-Tea_fields_%28Will_Ellis%29.jpg",
+          "author": "Will Ellis from Reading, England",
+          "license": "CC BY 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tea_fields_(Will_Ellis).jpg",
+          "placeName": "مرتفعات كاميرون ومزارع الشاي"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/BrinchangCameronHighlands.jpg/1280px-BrinchangCameronHighlands.jpg",
+          "author": "Ynxz9612",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BrinchangCameronHighlands.jpg",
+          "placeName": "مرتفعات كاميرون ومزارع الشاي"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Gunung_Irau_%28The_Mossy_Forest%29_%2826119232711%29.jpg/1280px-Gunung_Irau_%28The_Mossy_Forest%29_%2826119232711%29.jpg",
+          "author": "Visions of Domino",
+          "license": "CC BY 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Gunung_Irau_(The_Mossy_Forest)_(26119232711).jpg",
+          "placeName": "مرتفعات كاميرون ومزارع الشاي"
+        }
+      ],
+      "culture": {
+        "clothing": {
+          "title": "ملابس المرتفعات",
+          "text": "ملابس دافئة خفيفة في مرتفعات كاميرون الباردة، والباتيك في المدن الساحلية."
+        },
+        "food": {
+          "title": "شاي كاميرون والفراولة",
+          "text": "شاي المرتفعات مع كعك الفراولة الطازجة من مزارع كاميرون هايلاندز."
+        }
+      }
+    },
+    {
+      "name": "صباح",
+      "nameEn": "Sabah",
+      "capital": "كوتا كينابالو",
+      "capitalEn": "Kota Kinabalu",
+      "about": "ولاية في شمال بورنيو الماليزية، فيها جبل كينابالو أعلى قمم البلاد، ومحمية سيبيلوك لإنسان الغاب، وجزر وشعاب مرجانية في بحر سيليبس.",
+      "lat": 5.9804,
+      "lng": 116.0735,
+      "tagline": "جبل كينابالو وإنسان الغاب",
+      "taglineEn": "Mount Kinabalu and orangutans",
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/St._John%27s_Peak_Mount_Kinabalu_3.jpg/1280px-St._John%27s_Peak_Mount_Kinabalu_3.jpg",
+          "author": "kallerna",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:St._John%27s_Peak_Mount_Kinabalu_3.jpg",
+          "placeName": "جبل كينابالو"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sandakan_Sabah_Sepilok-Orangutan-Rehabilitation-Centre-01a.jpg/1280px-Sandakan_Sabah_Sepilok-Orangutan-Rehabilitation-Centre-01a.jpg",
+          "author": "CEphoto, Uwe Aranas",
+          "license": "CC BY-SA 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sandakan_Sabah_Sepilok-Orangutan-Rehabilitation-Centre-01a.jpg",
+          "placeName": "محمية سيبيلوك لإنسان الغاب"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg/1280px-Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg",
+          "author": "kallerna",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg",
+          "placeName": "جبل كينابالو"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Rainforest_cloud_forming_Kinabalu_Sabah_Borneo_Kampong_Kundasang_2.jpg/1280px-Rainforest_cloud_forming_Kinabalu_Sabah_Borneo_Kampong_Kundasang_2.jpg",
+          "author": "kallerna",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Rainforest_cloud_forming_Kinabalu_Sabah_Borneo_Kampong_Kundasang_2.jpg",
+          "placeName": "جبل كينابالو"
+        }
+      ],
+      "culture": {
+        "clothing": {
+          "title": "زي الكادازان-دوسون",
+          "text": "أزياء سوداء مطرزة بالذهبي لدى شعب الكادازان-دوسون في مهرجان الحصاد."
+        },
+        "food": {
+          "title": "هينافا ومي غورينغ صباح",
+          "text": "هينافا السمك النيء المتبل بالليمون من أطباق الكادازان، ونودلز مي غورينغ شعبية."
+        }
+      }
+    },
+    {
+      "name": "سراوق",
+      "nameEn": "Sarawak",
+      "capital": "كوتشينغ",
+      "capitalEn": "Kuching",
+      "about": "أكبر ولايات ماليزيا في بورنيو، أنهار وغابات مطيرة وكهوف غونونغ مولو العملاقة، وثقافات الإيبان والداياك وبيوتهم الطويلة على ضفاف الأنهار.",
+      "lat": 1.5533,
+      "lng": 110.3592,
+      "tagline": "كهوف مولو وأنهار بورنيو",
+      "taglineEn": "Mulu caves and Borneo rivers",
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/1996_Mulu_05.jpg/1280px-1996_Mulu_05.jpg",
+          "author": "Slimguy",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1996_Mulu_05.jpg",
+          "placeName": "منتزه غونونغ مولو وكهوفه"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Astana_Sarawak.JPG/1280px-Astana_Sarawak.JPG",
+          "author": "Cerevisae",
+          "license": "CC BY-SA 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Astana_Sarawak.JPG",
+          "placeName": "واجهة كوتشينغ النهرية"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Mulu_Pinnacles.jpg/1280px-Mulu_Pinnacles.jpg",
+          "author": "Nur Nafis Naim",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mulu_Pinnacles.jpg",
+          "placeName": "منتزه غونونغ مولو وكهوفه"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Entrance_to_Deer_Cave.jpg/1280px-Entrance_to_Deer_Cave.jpg",
+          "author": "Bernard DUPONT from France",
+          "license": "CC BY-SA 2.5",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Entrance_to_Deer_Cave.jpg",
+          "placeName": "منتزه غونونغ مولو وكهوفه"
+        }
+      ],
+      "culture": {
+        "clothing": {
+          "title": "زي الإيبان والداياك",
+          "text": "منسوجات بوا كومبو وأزياء احتفالية مزخرفة لدى الإيبان والداياك."
+        },
+        "food": {
+          "title": "لاكسا سراوق ومانوك بانسوه",
+          "text": "حساء لاكسا سراوق الحار والدجاج المطهو في الخيزران مانوك بانسوه."
+        }
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "my-petronas-towers",
+      "type": "landmark",
+      "name": "برجا بتروناس التوأم",
+      "nameEn": "Petronas Twin Towers",
+      "region": "كوالالمبور",
+      "regionEn": "Kuala Lumpur",
+      "city": "كوالالمبور",
+      "cityEn": "Kuala Lumpur",
+      "category": "معماري",
+      "lat": 3.1579,
+      "lng": 101.7116,
+      "summary": "برجان توأم يربطهما جسر سماوي، رمز ماليزيا الحديثة.",
+      "summaryEn": "Twin towers linked by a skybridge, symbol of modern Malaysia.",
+      "description": "يقف البرجان في قلب منطقة كوالالمبور التجارية فوق حدائق كوالالمبور المركزية، ويربطهما جسر مزدوج الطوابق يتيح إطلالة على المدينة. صُمما بروح العمارة الإسلامية بمسقط نجمي، ويضيئان ليلاً كمنارتين فوق العاصمة.",
+      "history": "اكتمل بناؤهما عام 1998 وكانا أطول مباني العالم حتى عام 2004.",
+      "importance": "أيقونة ماليزيا الوطنية وأشهر معالم عاصمتها عالمياً.",
+      "facts": [
+        "ارتفاعهما نحو 452 متراً",
+        "يربطهما جسر سماوي على الطابقين 41 و42",
+        "كانا أطول مباني العالم عند افتتاحهما"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Skybridge_petronas_twin_towers_kl.jpg/1280px-Skybridge_petronas_twin_towers_kl.jpg",
+          "author": "Irwan Shah Bin Abdullah / https://ehalal.io/muslim-friendly-travel-2024/Kuala_Lumpur",
+          "license": "CC BY 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Skybridge_petronas_twin_towers_kl.jpg",
+          "placeName": "برجا بتروناس التوأم"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Petronas_Twin_Towers%2C_Kuala_Lumpur%2C_Malaysia_%2861%29.jpg/1280px-Petronas_Twin_Towers%2C_Kuala_Lumpur%2C_Malaysia_%2861%29.jpg",
+          "author": "Frostpolar",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Petronas_Twin_Towers,_Kuala_Lumpur,_Malaysia_(61).jpg",
+          "placeName": "برجا بتروناس التوأم"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Petronas_Twin_Towers_in_Kuala_Lumpur_%281%29_%2810498571923%29.jpg/1280px-Petronas_Twin_Towers_in_Kuala_Lumpur_%281%29_%2810498571923%29.jpg",
+          "author": "V. Epiney",
+          "license": "CC BY-SA 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Petronas_Twin_Towers_in_Kuala_Lumpur_(1)_(10498571923).jpg",
+          "placeName": "برجا بتروناس التوأم"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia – Petronas Twin Towers",
+          "url": "https://en.wikipedia.org/wiki/Petronas_Towers"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-kl-tower",
+      "type": "landmark",
+      "name": "برج كوالالمبور",
+      "nameEn": "Kuala Lumpur Tower",
+      "region": "كوالالمبور",
+      "regionEn": "Kuala Lumpur",
+      "city": "كوالالمبور",
+      "cityEn": "Kuala Lumpur",
+      "category": "معماري",
+      "lat": 3.1528,
+      "lng": 101.7038,
+      "summary": "برج اتصالات ومراقبة فوق تل أخضر وسط العاصمة.",
+      "summaryEn": "Communications and observation tower on a green hill in the capital.",
+      "description": "يرتفع البرج فوق محمية بوكيت ناناس الغابية في قلب المدينة، وفي قمته منصة مراقبة ومطعم دوّار يطل على أبراج بتروناس وأحياء العاصمة.",
+      "history": "اكتمل عام 1995 ليكون برج الاتصالات الرئيسي للعاصمة.",
+      "importance": "من أفضل نقاط مشاهدة أفق كوالالمبور من جميع الجهات.",
+      "facts": [
+        "ارتفاعه نحو 421 متراً",
+        "يقف فوق محمية غابية وسط المدينة",
+        "فيه منصة مراقبة ومطعم دوّار"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/KL_Tower_head_in_dusk%2C_trees_leafage.jpg/1280px-KL_Tower_head_in_dusk%2C_trees_leafage.jpg",
+          "author": "NickLubushko",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:KL_Tower_head_in_dusk,_trees_leafage.jpg",
+          "placeName": "برج كوالالمبور"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/KL_Tower_View_from_below.jpg/1280px-KL_Tower_View_from_below.jpg",
+          "author": "Wikieditkid",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:KL_Tower_View_from_below.jpg",
+          "placeName": "برج كوالالمبور"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kuala_Lumpur_Tower_20250822_%281%29.jpg/1280px-Kuala_Lumpur_Tower_20250822_%281%29.jpg",
+          "author": "DvTor8303",
+          "license": "CC0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Tower_20250822_(1).jpg",
+          "placeName": "برج كوالالمبور"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia – Kuala Lumpur Tower",
+          "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur_Tower"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-batu-caves",
+      "type": "landmark",
+      "name": "كهوف باتو",
+      "nameEn": "Batu Caves",
+      "region": "سلانغور وبوتراجايا",
+      "regionEn": "Selangor & Putrajaya",
+      "city": "غومباك",
+      "cityEn": "Gombak",
+      "category": "ديني",
+      "lat": 3.2379,
+      "lng": 101.683,
+      "summary": "كهوف جيرية بمعبد هندوسي وتمثال مورغان العملاق ودرج ملوّن.",
+      "summaryEn": "Limestone caves with a Hindu temple, giant Murugan statue and rainbow stairs.",
+      "description": "تصعد درجات ملوّنة شديدة الانحدار إلى كهف المعبد الرئيسي داخل تل جيري، ويحرس المدخل تمثال ذهبي ضخم للإله مورغان. تعج الكهوف بالقرود وتزدحم في مهرجان ثايبوسام بآلاف الحجاج الهندوس.",
+      "history": "صارت مركز عبادة هندوسياً منذ أواخر القرن التاسع عشر.",
+      "importance": "أهم موقع هندوسي في ماليزيا ومسرح مهرجان ثايبوسام.",
+      "facts": [
+        "الدرج الرئيسي 272 درجة",
+        "تمثال مورغان من أطول التماثيل في ماليزيا",
+        "يُحتفل فيه بمهرجان ثايبوسام سنوياً"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Batu_Caves_stairs_2022-05.jpg/1280px-Batu_Caves_stairs_2022-05.jpg",
+          "author": "Chainwit.",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Batu_Caves_stairs_2022-05.jpg",
+          "placeName": "كهوف باتو"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/20190821_Batu_Caves_temple-1.jpg/1280px-20190821_Batu_Caves_temple-1.jpg",
+          "author": "Wikimedia Commons",
+          "license": "CC0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:20190821_Batu_Caves_temple-1.jpg",
+          "placeName": "كهوف باتو"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Batu_Cave_looking_forwards.jpg/1280px-Batu_Cave_looking_forwards.jpg",
+          "author": "Passengerpigeon",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Batu_Cave_looking_forwards.jpg",
+          "placeName": "كهوف باتو"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia – Batu Caves",
+          "url": "https://en.wikipedia.org/wiki/Batu_Caves"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-putra-mosque",
+      "type": "landmark",
+      "name": "مسجد بوترا",
+      "nameEn": "Putra Mosque",
+      "region": "سلانغور وبوتراجايا",
+      "regionEn": "Selangor & Putrajaya",
+      "city": "بوتراجايا",
+      "cityEn": "Putrajaya",
+      "category": "ديني",
+      "lat": 2.9362,
+      "lng": 101.6893,
+      "summary": "مسجد بقبة وردية على بحيرة بوتراجايا الإدارية.",
+      "summaryEn": "Pink-domed mosque on the Putrajaya lake.",
+      "description": "يطل المسجد بقبته الوردية ومئذنته الشاهقة على بحيرة بوتراجايا الاصطناعية، وبجانبه جسر بوترا ومباني الحكومة. تفتح أبوابه للزوار خارج أوقات الصلاة بملابس محتشمة توفرها الإدارة.",
+      "history": "اكتمل بناؤه عام 1999 مع تأسيس العاصمة الإدارية بوتراجايا.",
+      "importance": "رمز بوتراجايا وأحد أشهر مساجد ماليزيا الحديثة.",
+      "facts": [
+        "قبة من الغرانيت الوردي",
+        "مئذنته من أطول مآذن المنطقة",
+        "يقع على ضفة بحيرة بوتراجايا"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/PUTRA_MOSQUE_ARCHITECTURE.jpg/1280px-PUTRA_MOSQUE_ARCHITECTURE.jpg",
+          "author": "Iamsantanubose",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:PUTRA_MOSQUE_ARCHITECTURE.jpg",
+          "placeName": "مسجد بوترا"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Masjid_Putra%2C_Putrajaya%2C_Malaysia.jpg/1280px-Masjid_Putra%2C_Putrajaya%2C_Malaysia.jpg",
+          "author": "iPhone",
+          "license": "CC BY 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Masjid_Putra,_Putrajaya,_Malaysia.jpg",
+          "placeName": "مسجد بوترا"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Masjid_Putra%2C_Putra_Jaya_KL_Malaysia_-_Photo_Bart_Sakwerda.jpg/1280px-Masjid_Putra%2C_Putra_Jaya_KL_Malaysia_-_Photo_Bart_Sakwerda.jpg",
+          "author": "Barts83eu",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Masjid_Putra,_Putra_Jaya_KL_Malaysia_-_Photo_Bart_Sakwerda.jpg",
+          "placeName": "مسجد بوترا"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia – Putra Mosque",
+          "url": "https://en.wikipedia.org/wiki/Putra_Mosque"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-george-town",
+      "type": "landmark",
+      "name": "مدينة جورج تاون التاريخية",
+      "nameEn": "George Town Historic City",
+      "region": "بينانغ",
+      "regionEn": "Penang",
+      "city": "جورج تاون",
+      "cityEn": "George Town",
+      "category": "تاريخي",
+      "lat": 5.4141,
+      "lng": 100.3288,
+      "summary": "مدينة تراث عالمي ببيوت استعمارية وفن شارع ومعابد متجاورة.",
+      "summaryEn": "World Heritage city of shophouses, street art and neighbouring temples.",
+      "description": "تجمع أزقة جورج تاون بيوت المحلات الصينية والمساجد والمعابد الهندوسية والكنائس في نسيج واحد، وتزين جدرانها رسوم فن الشارع الشهيرة. أسواقها ومقاهيها الشعبية جعلتها عاصمة ماليزيا للطعام.",
+      "history": "أسسها البريطانيون عام 1786 ميناءً حراً، وأُدرجت تراثاً عالمياً عام 2008.",
+      "importance": "نموذج عالمي للتعايش الثقافي في مدينة ميناء آسيوية.",
+      "facts": [
+        "موقع تراث عالمي منذ 2008",
+        "مشهورة بفن الشارع على الجدران",
+        "تتجاور فيها دور عبادة أديان عدة"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/George_Town_Padang_Kota_2023.jpg/1280px-George_Town_Padang_Kota_2023.jpg",
+          "author": "HundenvonPenang",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:George_Town_Padang_Kota_2023.jpg",
+          "placeName": "مدينة جورج تاون التاريخية"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Victoria_St%2C_George_Town%2C_Penang.jpg/1280px-Victoria_St%2C_George_Town%2C_Penang.jpg",
+          "author": "Andrew Yong",
+          "license": "CC BY-SA 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Victoria_St,_George_Town,_Penang.jpg",
+          "placeName": "مدينة جورج تاون التاريخية"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Gurney_Bay_in_George_Town%2C_Penang_at_dusk_2024.jpg/1280px-Gurney_Bay_in_George_Town%2C_Penang_at_dusk_2024.jpg",
+          "author": "HundenvonPenang",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Gurney_Bay_in_George_Town,_Penang_at_dusk_2024.jpg",
+          "placeName": "مدينة جورج تاون التاريخية"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia – George Town Historic City",
+          "url": "https://en.wikipedia.org/wiki/George_Town,_Penang"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-kek-lok-si",
+      "type": "landmark",
+      "name": "معبد كيك لوك سي",
+      "nameEn": "Kek Lok Si Temple",
+      "region": "بينانغ",
+      "regionEn": "Penang",
+      "city": "آير إيتام",
+      "cityEn": "Air Itam",
+      "category": "ديني",
+      "lat": 5.3995,
+      "lng": 100.2736,
+      "summary": "معبد بوذي ضخم ببرج متعدد الطرز وتمثال كوان يين.",
+      "summaryEn": "Vast Buddhist temple with a multi-style pagoda and Kuan Yin statue.",
+      "description": "يتربع المعبد على تلال آير إيتام فوق جورج تاون، وفيه برج يجمع الطرز الصينية والتايلاندية والبورمية، وتمثال برونزي شاهق لكوان يين إلهة الرحمة، ويضاء بآلاف الفوانيس في رأس السنة الصينية.",
+      "history": "بدأ بناؤه عام 1890 وتوسع على مراحل أكثر من قرن.",
+      "importance": "من أكبر المعابد البوذية في جنوب شرق آسيا.",
+      "facts": [
+        "برجه يجمع ثلاثة طرز معمارية",
+        "تمثال كوان يين بارتفاع يقارب 37 متراً",
+        "يضاء بآلاف الفوانيس في المناسبات"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Kek_Lok_Si_1.jpg/1280px-Kek_Lok_Si_1.jpg",
+          "author": "Arne Müseler",
+          "license": "CC BY-SA 3.0 de",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kek_Lok_Si_1.jpg",
+          "placeName": "معبد كيك لوك سي"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Kek_Lok_Si_at_dusk.jpg/1280px-Kek_Lok_Si_at_dusk.jpg",
+          "author": "HundenvonPenang",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kek_Lok_Si_at_dusk.jpg",
+          "placeName": "معبد كيك لوك سي"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Kek_Lok_Si_during_Chinese_New_Year_2025.jpg/1280px-Kek_Lok_Si_during_Chinese_New_Year_2025.jpg",
+          "author": "HundenvonPenang",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kek_Lok_Si_during_Chinese_New_Year_2025.jpg",
+          "placeName": "معبد كيك لوك سي"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia – Kek Lok Si Temple",
+          "url": "https://en.wikipedia.org/wiki/Kek_Lok_Si_Temple"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-a-famosa",
+      "type": "landmark",
+      "name": "حصن أ فاموسا",
+      "nameEn": "A Famosa",
+      "region": "ملقا",
+      "regionEn": "Malacca",
+      "city": "مدينة ملقا",
+      "cityEn": "Malacca City",
+      "category": "أثري",
+      "lat": 2.1917,
+      "lng": 102.2503,
+      "summary": "بوابة حصن برتغالي من القرن السادس عشر في ملقا.",
+      "summaryEn": "Gate of a 16th-century Portuguese fortress in Malacca.",
+      "description": "لم يبق من حصن أ فاموسا البرتغالي إلا بوابة بورتا دي سانتياغو الحجرية، شاهدة على قرون تنافس البرتغاليين والهولنديين والبريطانيين على ميناء ملقا. حولها كنيسة القديس بولس على التل والمباني الحمراء الهولندية.",
+      "history": "بنى البرتغاليون الحصن عام 1511 بعد احتلال ملقا.",
+      "importance": "أقدم بقايا معمارية أوروبية في جنوب شرق آسيا.",
+      "facts": [
+        "بُني عام 1511",
+        "بقيت بوابته بورتا دي سانتياغو",
+        "ضمن موقع تراث ملقا العالمي"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/A_Famosa_Fortress.JPG/1280px-A_Famosa_Fortress.JPG",
+          "author": "Chongkian",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:A_Famosa_Fortress.JPG",
+          "placeName": "حصن أ فاموسا"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Melaka_Malaysia_A-Famosa-01.jpg/1280px-Melaka_Malaysia_A-Famosa-01.jpg",
+          "author": "CEphoto, Uwe Aranas",
+          "license": "CC BY-SA 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Melaka_Malaysia_A-Famosa-01.jpg",
+          "placeName": "حصن أ فاموسا"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Melaka-Porta-de-Santiago-2Cimg2194.jpg/1280px-Melaka-Porta-de-Santiago-2Cimg2194.jpg",
+          "author": "User:Vmenkov",
+          "license": "CC BY-SA 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Melaka-Porta-de-Santiago-2Cimg2194.jpg",
+          "placeName": "حصن أ فاموسا"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia – A Famosa",
+          "url": "https://en.wikipedia.org/wiki/A_Famosa"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-stadthuys",
+      "type": "landmark",
+      "name": "مبنى ستادتهويس الأحمر",
+      "nameEn": "Stadthuys",
+      "region": "ملقا",
+      "regionEn": "Malacca",
+      "city": "مدينة ملقا",
+      "cityEn": "Malacca City",
+      "category": "تاريخي",
+      "lat": 2.1944,
+      "lng": 102.2492,
+      "summary": "مبنى إداري هولندي أحمر يطل على ساحة ملقا التاريخية.",
+      "summaryEn": "Red Dutch administrative building on Malacca historic square.",
+      "description": "يطل المبنى الأحمر الضخم على ساحة المدينة وبرج الساعة ونافورة الملكة فيكتوريا، وهو اليوم متحف لتاريخ ملقا وإثنوغرافيتها. تحيط به كنيسة المسيح الحمراء وعربات الريكشا المزينة بالأزهار.",
+      "history": "بُني في منتصف القرن السابع عشر مقراً لحاكم ملقا الهولندي.",
+      "importance": "من أقدم المباني الهولندية الباقية في آسيا.",
+      "facts": [
+        "بُني في القرن السابع عشر",
+        "يضم متحف تاريخ ملقا",
+        "يطل على ساحة المدينة الحمراء"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Malacca_stadhuys1.jpg/1280px-Malacca_stadhuys1.jpg",
+          "author": "User: (WT-shared) Slleong at wts wikivoyage",
+          "license": "CC BY 1.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Malacca_stadhuys1.jpg",
+          "placeName": "مبنى ستادتهويس الأحمر"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Stadhuys_Malaka_1986.jpg/1280px-Stadhuys_Malaka_1986.jpg",
+          "author": "Ulli 2mecs",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Stadhuys_Malaka_1986.jpg",
+          "placeName": "مبنى ستادتهويس الأحمر"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia – Stadthuys",
+          "url": "https://en.wikipedia.org/wiki/Stadthuys"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-langkawi-sky-bridge",
+      "type": "landmark",
+      "name": "جسر لانكاوي السماوي",
+      "nameEn": "Langkawi Sky Bridge",
+      "region": "قدح ولانكاوي",
+      "regionEn": "Kedah & Langkawi",
+      "city": "لانكاوي",
+      "cityEn": "Langkawi",
+      "category": "طبيعي",
+      "lat": 6.3863,
+      "lng": 99.6625,
+      "summary": "جسر معلق منحني فوق قمم جبل ماتشينتشانغ وغابات لانكاوي.",
+      "summaryEn": "Curved suspended bridge above Mount Mat Chinchang and Langkawi forests.",
+      "description": "يصل الزائر بالتلفريك إلى قمة جبل ماتشينتشانغ ثم يعبر جسراً معلقاً منحنياً فوق الهاوية، فيرى جزر الأرخبيل وبحر أندامان والغابات المطيرة تحت قدميه.",
+      "history": "افتُتح الجسر عام 2005 ويرتفع نحو 660 متراً فوق البحر.",
+      "importance": "أشهر معالم لانكاوي وإطلالة الأرخبيل الكبرى.",
+      "facts": [
+        "طوله نحو 125 متراً",
+        "يُصعد إليه بتلفريك لانكاوي",
+        "يطل على بحر أندامان والجزر"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Langkawi_Sky_Bridge%2C_Malaysia.jpg/1280px-Langkawi_Sky_Bridge%2C_Malaysia.jpg",
+          "author": "s13n1",
+          "license": "CC BY-SA 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Langkawi_Sky_Bridge,_Malaysia.jpg",
+          "placeName": "جسر لانكاوي السماوي"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Langkawi_Sky_Bridge_Photosphere.jpg/1280px-Langkawi_Sky_Bridge_Photosphere.jpg",
+          "author": "s13n1",
+          "license": "CC BY-SA 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Langkawi_Sky_Bridge_Photosphere.jpg",
+          "placeName": "جسر لانكاوي السماوي"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Langkawi_Sky_Bridge_%28November_2016%29.jpg/1280px-Langkawi_Sky_Bridge_%28November_2016%29.jpg",
+          "author": "Engin Akyurt",
+          "license": "CC0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Langkawi_Sky_Bridge_(November_2016).jpg",
+          "placeName": "جسر لانكاوي السماوي"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia – Langkawi Sky Bridge",
+          "url": "https://en.wikipedia.org/wiki/Langkawi_Sky_Bridge"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-cameron-highlands",
+      "type": "landmark",
+      "name": "مرتفعات كاميرون ومزارع الشاي",
+      "nameEn": "Cameron Highlands Tea Plantations",
+      "region": "باهانغ",
+      "regionEn": "Pahang",
+      "city": "تاناه راتا",
+      "cityEn": "Tanah Rata",
+      "category": "طبيعي",
+      "lat": 4.4719,
+      "lng": 101.3763,
+      "summary": "مدرجات شاي خضراء وبلدات باردة في مرتفعات باهانغ.",
+      "summaryEn": "Green tea terraces and cool towns in the Pahang highlands.",
+      "description": "تتموج مزارع الشاي على تلال باردة حول تاناه راتا وبرينتشانغ، وبينها مزارع فراولة وأسواق ليلية وغابات طحلبية ضبابية. أسسها البريطانيون منتجعاً جبلياً هرباً من حر الساحل.",
+      "history": "سُميت باسم المسّاح وليام كاميرون الذي رسم خرائطها عام 1885.",
+      "importance": "أشهر منتجع جبلي ومزارع شاي في ماليزيا.",
+      "facts": [
+        "ارتفاعها نحو 1500 متر",
+        "مزارع شاي وفراولة واسعة",
+        "مناخ بارد طوال العام"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Tea_fields_%28Will_Ellis%29.jpg/1280px-Tea_fields_%28Will_Ellis%29.jpg",
+          "author": "Will Ellis from Reading, England",
+          "license": "CC BY 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tea_fields_(Will_Ellis).jpg",
+          "placeName": "مرتفعات كاميرون ومزارع الشاي"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/BrinchangCameronHighlands.jpg/1280px-BrinchangCameronHighlands.jpg",
+          "author": "Ynxz9612",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BrinchangCameronHighlands.jpg",
+          "placeName": "مرتفعات كاميرون ومزارع الشاي"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Gunung_Irau_%28The_Mossy_Forest%29_%2826119232711%29.jpg/1280px-Gunung_Irau_%28The_Mossy_Forest%29_%2826119232711%29.jpg",
+          "author": "Visions of Domino",
+          "license": "CC BY 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Gunung_Irau_(The_Mossy_Forest)_(26119232711).jpg",
+          "placeName": "مرتفعات كاميرون ومزارع الشاي"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia – Cameron Highlands Tea Plantations",
+          "url": "https://en.wikipedia.org/wiki/Cameron_Highlands"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-mount-kinabalu",
+      "type": "landmark",
+      "name": "جبل كينابالو",
+      "nameEn": "Mount Kinabalu",
+      "region": "صباح",
+      "regionEn": "Sabah",
+      "city": "راناو",
+      "cityEn": "Ranau",
+      "category": "طبيعي",
+      "lat": 6.0754,
+      "lng": 116.5588,
+      "summary": "أعلى جبال ماليزيا بقمة غرانيتية فوق غابات بورنيو.",
+      "summaryEn": "Malaysia highest mountain, a granite peak above Borneo forests.",
+      "description": "يرتفع الجبل من منتزه كينابالو الوطني، موقع تراث عالمي لغاباته وتنوعه النباتي، ويصعد المتسلقون ليلاً إلى قمة لاو بيك لمشاهدة الشروق فوق بحر من السحاب.",
+      "history": "يقدسه شعب الكادازان-دوسون موطناً لأرواح الأجداد.",
+      "importance": "أعلى قمة في ماليزيا وقلب تراث صباح الطبيعي.",
+      "facts": [
+        "ارتفاعه نحو 4095 متراً",
+        "منتزهه موقع تراث عالمي",
+        "موطن نباتات إبريق آكلة للحشرات"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/St._John%27s_Peak_Mount_Kinabalu_3.jpg/1280px-St._John%27s_Peak_Mount_Kinabalu_3.jpg",
+          "author": "kallerna",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:St._John%27s_Peak_Mount_Kinabalu_3.jpg",
+          "placeName": "جبل كينابالو"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg/1280px-Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg",
+          "author": "kallerna",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg",
+          "placeName": "جبل كينابالو"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Rainforest_cloud_forming_Kinabalu_Sabah_Borneo_Kampong_Kundasang_2.jpg/1280px-Rainforest_cloud_forming_Kinabalu_Sabah_Borneo_Kampong_Kundasang_2.jpg",
+          "author": "kallerna",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Rainforest_cloud_forming_Kinabalu_Sabah_Borneo_Kampong_Kundasang_2.jpg",
+          "placeName": "جبل كينابالو"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia – Mount Kinabalu",
+          "url": "https://en.wikipedia.org/wiki/Mount_Kinabalu"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-sepilok",
+      "type": "landmark",
+      "name": "محمية سيبيلوك لإنسان الغاب",
+      "nameEn": "Sepilok Orangutan Rehabilitation Centre",
+      "region": "صباح",
+      "regionEn": "Sabah",
+      "city": "سانداكان",
+      "cityEn": "Sandakan",
+      "category": "طبيعي",
+      "lat": 5.8646,
+      "lng": 117.95,
+      "summary": "مركز تأهيل إنسان الغاب اليتيم في غابات صباح.",
+      "summaryEn": "Rehabilitation centre for orphaned orangutans in Sabah forest.",
+      "description": "يؤهل المركز صغار إنسان الغاب اليتيمة للعودة إلى الغابة، ويشاهد الزوار إطعامها من منصات وسط محمية كابيلي-سيبيلوك الغابية قرب سانداكان.",
+      "history": "تأسس عام 1964 من أوائل مراكز تأهيل إنسان الغاب في العالم.",
+      "importance": "رمز حماية الحياة البرية في بورنيو الماليزية.",
+      "facts": [
+        "تأسس عام 1964",
+        "يؤهل إنسان الغاب للعودة للبرية",
+        "داخل محمية غابية قرب سانداكان"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sandakan_Sabah_Sepilok-Orangutan-Rehabilitation-Centre-01a.jpg/1280px-Sandakan_Sabah_Sepilok-Orangutan-Rehabilitation-Centre-01a.jpg",
+          "author": "CEphoto, Uwe Aranas",
+          "license": "CC BY-SA 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sandakan_Sabah_Sepilok-Orangutan-Rehabilitation-Centre-01a.jpg",
+          "placeName": "محمية سيبيلوك لإنسان الغاب"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Sandakan_Sabah_Visitors-at-Sepilok-Orangutan-Rehabilitation-Centre-01.jpg/1280px-Sandakan_Sabah_Visitors-at-Sepilok-Orangutan-Rehabilitation-Centre-01.jpg",
+          "author": "CEphoto, Uwe Aranas",
+          "license": "CC BY-SA 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sandakan_Sabah_Visitors-at-Sepilok-Orangutan-Rehabilitation-Centre-01.jpg",
+          "placeName": "محمية سيبيلوك لإنسان الغاب"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia – Sepilok Orangutan Rehabilitation Centre",
+          "url": "https://en.wikipedia.org/wiki/Sepilok"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-gunung-mulu",
+      "type": "landmark",
+      "name": "منتزه غونونغ مولو وكهوفه",
+      "nameEn": "Gunung Mulu National Park",
+      "region": "سراوق",
+      "regionEn": "Sarawak",
+      "city": "مولو",
+      "cityEn": "Mulu",
+      "category": "طبيعي",
+      "lat": 4.0425,
+      "lng": 114.8125,
+      "summary": "كهوف عملاقة وقمم جيرية حادة في غابات سراوق.",
+      "summaryEn": "Giant caves and sharp limestone pinnacles in Sarawak rainforest.",
+      "description": "يضم المنتزه كهف الغزلان بأحد أكبر ممرات الكهوف في العالم، وقاعة سراوق الشاسعة، وقمماً جيرية حادة كالسكاكين، وتخرج ملايين الخفافيش مساءً في أسراب دوّارة.",
+      "history": "أُدرج تراثاً عالمياً عام 2000 لكهوفه وتنوعه الحيوي.",
+      "importance": "من أعظم مواقع الكهوف والكارست في العالم.",
+      "facts": [
+        "موقع تراث عالمي منذ 2000",
+        "كهف الغزلان من أكبر ممرات الكهوف",
+        "قمم جيرية حادة فريدة"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/1996_Mulu_05.jpg/1280px-1996_Mulu_05.jpg",
+          "author": "Slimguy",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1996_Mulu_05.jpg",
+          "placeName": "منتزه غونونغ مولو وكهوفه"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Mulu_Pinnacles.jpg/1280px-Mulu_Pinnacles.jpg",
+          "author": "Nur Nafis Naim",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mulu_Pinnacles.jpg",
+          "placeName": "منتزه غونونغ مولو وكهوفه"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Entrance_to_Deer_Cave.jpg/1280px-Entrance_to_Deer_Cave.jpg",
+          "author": "Bernard DUPONT from France",
+          "license": "CC BY-SA 2.5",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Entrance_to_Deer_Cave.jpg",
+          "placeName": "منتزه غونونغ مولو وكهوفه"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia – Gunung Mulu National Park",
+          "url": "https://en.wikipedia.org/wiki/Gunung_Mulu_National_Park"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-kuching-waterfront",
+      "type": "landmark",
+      "name": "واجهة كوتشينغ النهرية",
+      "nameEn": "Kuching Waterfront",
+      "region": "سراوق",
+      "regionEn": "Sarawak",
+      "city": "كوتشينغ",
+      "cityEn": "Kuching",
+      "category": "ثقافي",
+      "lat": 1.56,
+      "lng": 110.345,
+      "summary": "ممشى على نهر سراوق أمام مبنى البرلمان وقصر أستانا.",
+      "summaryEn": "Promenade on the Sarawak River facing the parliament and Astana palace.",
+      "description": "يمتد الممشى على ضفة نهر سراوق أمام مبنى مجلس الولاية ذي السقف المظلي وقصر أستانا، وتعبره القوارب الصغيرة سامبان إلى القرى الملايوية على الضفة المقابلة.",
+      "history": "كانت كوتشينغ عاصمة مملكة الراجات البيض آل بروك في القرن التاسع عشر.",
+      "importance": "قلب سراوق الثقافي وواجهتها النهرية الأشهر.",
+      "facts": [
+        "على ضفة نهر سراوق",
+        "يقابله قصر أستانا التاريخي",
+        "قوارب سامبان تعبر النهر"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Astana_Sarawak.JPG/1280px-Astana_Sarawak.JPG",
+          "author": "Cerevisae",
+          "license": "CC BY-SA 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Astana_Sarawak.JPG",
+          "placeName": "واجهة كوتشينغ النهرية"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Darul_Hana_Purple.jpg/1280px-Darul_Hana_Purple.jpg",
+          "author": "Imaadwhd",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Darul_Hana_Purple.jpg",
+          "placeName": "واجهة كوتشينغ النهرية"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Panorama_of_Kuching.jpg/1280px-Panorama_of_Kuching.jpg",
+          "author": "chipmunk_1",
+          "license": "CC BY-SA 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Panorama_of_Kuching.jpg",
+          "placeName": "واجهة كوتشينغ النهرية"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia – Kuching Waterfront",
+          "url": "https://en.wikipedia.org/wiki/Kuching"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    }
+  ],
+  "hotels": [
+    {
+      "id": "my-mandarin-oriental-kl",
+      "type": "hotel",
+      "name": "فندق ماندارين أورينتال كوالالمبور",
+      "nameEn": "Mandarin Oriental, Kuala Lumpur",
+      "region": "كوالالمبور",
+      "regionEn": "Kuala Lumpur",
+      "city": "كوالالمبور",
+      "cityEn": "Kuala Lumpur",
+      "category": "فندق",
+      "lat": 3.156,
+      "lng": 101.712,
+      "summary": "فندق في كوالالمبور ضمن منطقة كوالالمبور.",
+      "summaryEn": "Hotel in Kuala Lumpur, Kuala Lumpur region.",
+      "description": "يقع فندق ماندارين أورينتال كوالالمبور في كوالالمبور ضمن منطقة كوالالمبور، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+      "history": "فندق عامل في كوالالمبور يستقبل زوار منطقة كوالالمبور.",
+      "importance": "خيار إقامة لزوار كوالالمبور ومعالم كوالالمبور.",
+      "facts": [
+        "يقع في كوالالمبور",
+        "ضمن منطقة كوالالمبور",
+        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+      ],
+      "images": [],
+      "sources": [
+        {
+          "name": "Wikipedia – Kuala Lumpur",
+          "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-traders-kl",
+      "type": "hotel",
+      "name": "فندق تريدرز كوالالمبور",
+      "nameEn": "Traders Hotel Kuala Lumpur",
+      "region": "كوالالمبور",
+      "regionEn": "Kuala Lumpur",
+      "city": "كوالالمبور",
+      "cityEn": "Kuala Lumpur",
+      "category": "فندق",
+      "lat": 3.153,
+      "lng": 101.711,
+      "summary": "فندق في كوالالمبور ضمن منطقة كوالالمبور.",
+      "summaryEn": "Hotel in Kuala Lumpur, Kuala Lumpur region.",
+      "description": "يقع فندق تريدرز كوالالمبور في كوالالمبور ضمن منطقة كوالالمبور، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+      "history": "فندق عامل في كوالالمبور يستقبل زوار منطقة كوالالمبور.",
+      "importance": "خيار إقامة لزوار كوالالمبور ومعالم كوالالمبور.",
+      "facts": [
+        "يقع في كوالالمبور",
+        "ضمن منطقة كوالالمبور",
+        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+      ],
+      "images": [],
+      "sources": [
+        {
+          "name": "Wikipedia – Kuala Lumpur",
+          "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-eastern-oriental-penang",
+      "type": "hotel",
+      "name": "فندق إيسترن آند أورينتال بينانغ",
+      "nameEn": "Eastern & Oriental Hotel",
+      "region": "بينانغ",
+      "regionEn": "Penang",
+      "city": "جورج تاون",
+      "cityEn": "George Town",
+      "category": "فندق",
+      "lat": 5.423,
+      "lng": 100.336,
+      "summary": "فندق في جورج تاون ضمن منطقة بينانغ.",
+      "summaryEn": "Hotel in George Town, Penang region.",
+      "description": "يقع فندق إيسترن آند أورينتال بينانغ في جورج تاون ضمن منطقة بينانغ، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+      "history": "فندق عامل في جورج تاون يستقبل زوار منطقة بينانغ.",
+      "importance": "خيار إقامة لزوار جورج تاون ومعالم بينانغ.",
+      "facts": [
+        "يقع في جورج تاون",
+        "ضمن منطقة بينانغ",
+        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Eastern_%26_Oriental_Hotel_April_2025.jpg/1280px-Eastern_%26_Oriental_Hotel_April_2025.jpg",
+          "author": "HundenvonPenang",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Eastern_%26_Oriental_Hotel_April_2025.jpg",
+          "placeName": "فندق إيسترن آند أورينتال بينانغ"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia – George Town",
+          "url": "https://en.wikipedia.org/wiki/George_Town"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-casa-del-rio-melaka",
+      "type": "hotel",
+      "name": "فندق كازا ديل ريو ملقا",
+      "nameEn": "Casa del Rio Melaka",
+      "region": "ملقا",
+      "regionEn": "Malacca",
+      "city": "مدينة ملقا",
+      "cityEn": "Malacca City",
+      "category": "فندق",
+      "lat": 2.196,
+      "lng": 102.247,
+      "summary": "فندق في مدينة ملقا ضمن منطقة ملقا.",
+      "summaryEn": "Hotel in Malacca City, Malacca region.",
+      "description": "يقع فندق كازا ديل ريو ملقا في مدينة ملقا ضمن منطقة ملقا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+      "history": "فندق عامل في مدينة ملقا يستقبل زوار منطقة ملقا.",
+      "importance": "خيار إقامة لزوار مدينة ملقا ومعالم ملقا.",
+      "facts": [
+        "يقع في مدينة ملقا",
+        "ضمن منطقة ملقا",
+        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+      ],
+      "images": [],
+      "sources": [
+        {
+          "name": "Wikipedia – Malacca City",
+          "url": "https://en.wikipedia.org/wiki/Malacca_City"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-datai-langkawi",
+      "type": "hotel",
+      "name": "منتجع داتاي لانكاوي",
+      "nameEn": "The Datai Langkawi",
+      "region": "قدح ولانكاوي",
+      "regionEn": "Kedah & Langkawi",
+      "city": "لانكاوي",
+      "cityEn": "Langkawi",
+      "category": "فندق",
+      "lat": 6.422,
+      "lng": 99.671,
+      "summary": "فندق في لانكاوي ضمن منطقة قدح ولانكاوي.",
+      "summaryEn": "Hotel in Langkawi, Kedah & Langkawi region.",
+      "description": "يقع منتجع داتاي لانكاوي في لانكاوي ضمن منطقة قدح ولانكاوي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+      "history": "فندق عامل في لانكاوي يستقبل زوار منطقة قدح ولانكاوي.",
+      "importance": "خيار إقامة لزوار لانكاوي ومعالم قدح ولانكاوي.",
+      "facts": [
+        "يقع في لانكاوي",
+        "ضمن منطقة قدح ولانكاوي",
+        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/The_Datai_Langkawi_-_Resort_Overview.jpg/1280px-The_Datai_Langkawi_-_Resort_Overview.jpg",
+          "author": "DataiOnline",
+          "license": "CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Datai_Langkawi_-_Resort_Overview.jpg",
+          "placeName": "منتجع داتاي لانكاوي"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia – Langkawi",
+          "url": "https://en.wikipedia.org/wiki/Langkawi"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-shangri-la-rasa-ria",
+      "type": "hotel",
+      "name": "منتجع شانغريلا راسا ريا صباح",
+      "nameEn": "Shangri-La Rasa Ria, Kota Kinabalu",
+      "region": "صباح",
+      "regionEn": "Sabah",
+      "city": "كوتا كينابالو",
+      "cityEn": "Kota Kinabalu",
+      "category": "فندق",
+      "lat": 6.159,
+      "lng": 116.147,
+      "summary": "فندق في كوتا كينابالو ضمن منطقة صباح.",
+      "summaryEn": "Hotel in Kota Kinabalu, Sabah region.",
+      "description": "يقع منتجع شانغريلا راسا ريا صباح في كوتا كينابالو ضمن منطقة صباح، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+      "history": "فندق عامل في كوتا كينابالو يستقبل زوار منطقة صباح.",
+      "importance": "خيار إقامة لزوار كوتا كينابالو ومعالم صباح.",
+      "facts": [
+        "يقع في كوتا كينابالو",
+        "ضمن منطقة صباح",
+        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+      ],
+      "images": [],
+      "sources": [
+        {
+          "name": "Wikipedia – Kota Kinabalu",
+          "url": "https://en.wikipedia.org/wiki/Kota_Kinabalu"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-hilton-kuching",
+      "type": "hotel",
+      "name": "فندق هيلتون كوتشينغ",
+      "nameEn": "Hilton Kuching",
+      "region": "سراوق",
+      "regionEn": "Sarawak",
+      "city": "كوتشينغ",
+      "cityEn": "Kuching",
+      "category": "فندق",
+      "lat": 1.556,
+      "lng": 110.352,
+      "summary": "فندق في كوتشينغ ضمن منطقة سراوق.",
+      "summaryEn": "Hotel in Kuching, Sarawak region.",
+      "description": "يقع فندق هيلتون كوتشينغ في كوتشينغ ضمن منطقة سراوق، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+      "history": "فندق عامل في كوتشينغ يستقبل زوار منطقة سراوق.",
+      "importance": "خيار إقامة لزوار كوتشينغ ومعالم سراوق.",
+      "facts": [
+        "يقع في كوتشينغ",
+        "ضمن منطقة سراوق",
+        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+      ],
+      "images": [],
+      "sources": [
+        {
+          "name": "Wikipedia – Kuching",
+          "url": "https://en.wikipedia.org/wiki/Kuching"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    },
+    {
+      "id": "my-cameron-highlands-resort",
+      "type": "hotel",
+      "name": "منتجع كاميرون هايلاندز",
+      "nameEn": "Cameron Highlands Resort",
+      "region": "باهانغ",
+      "regionEn": "Pahang",
+      "city": "تاناه راتا",
+      "cityEn": "Tanah Rata",
+      "category": "فندق",
+      "lat": 4.48,
+      "lng": 101.37,
+      "summary": "فندق في تاناه راتا ضمن منطقة باهانغ.",
+      "summaryEn": "Hotel in Tanah Rata, Pahang region.",
+      "description": "يقع منتجع كاميرون هايلاندز في تاناه راتا ضمن منطقة باهانغ، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+      "history": "فندق عامل في تاناه راتا يستقبل زوار منطقة باهانغ.",
+      "importance": "خيار إقامة لزوار تاناه راتا ومعالم باهانغ.",
+      "facts": [
+        "يقع في تاناه راتا",
+        "ضمن منطقة باهانغ",
+        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+      ],
+      "images": [],
+      "sources": [
+        {
+          "name": "Wikipedia – Tanah Rata",
+          "url": "https://en.wikipedia.org/wiki/Tanah_Rata"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "pricePerNight": null,
+      "currency": "الرينغيت الماليزي (MYR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null
+    }
+  ]
+}

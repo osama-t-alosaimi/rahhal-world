@@ -1,0 +1,1563 @@
+{
+ "code": "jp",
+ "name": "اليابان",
+ "nameEn": "Japan",
+ "capital": "طوكيو",
+ "capitalEn": "Tokyo",
+ "currency": "الين الياباني (JPY)",
+ "language": "اليابانية",
+ "tagline": "جزر المعابد والبراكين وأزهار الكرز",
+ "taglineEn": "Islands of temples, volcanoes and cherry blossom",
+ "about": "اليابان أرخبيل في شرق آسيا عاصمته طوكيو، عملته الين ولغته اليابانية. تمتد جزرها الكبرى هوكايدو وهونشو وشيكوكو وكيوشو وأوكيناوا بين بحر اليابان والمحيط الهادئ، وتجمع بين مدن فائقة الحداثة ومعابد بوذية ومزارات شنتو وقلاع ساموراي وجبال بركانية في مقدمتها جبل فوجي. تراثها العالمي يشمل كيوتو ونارا وهيميجي وهيروشيما وشيراكاوا-غو.",
+ "aboutEn": "Japan is an East Asian archipelago whose capital is Tokyo, currency the yen and language Japanese. Its islands — Hokkaido, Honshu, Shikoku, Kyushu and Okinawa — combine ultramodern cities with Buddhist temples, Shinto shrines, samurai castles and volcanic mountains led by Mount Fuji.",
+ "heritage": [
+  {
+   "title": "المعابد والمزارات",
+   "text": "مزارات الشنتو ببوابات التوري الحمراء ومعابد البوذية بأجراسها وحدائقها، من فوشيمي إيناري في كيوتو إلى توداي-جي في نارا."
+  },
+  {
+   "title": "القلاع والساموراي",
+   "text": "قلاع مثل هيميجي وأوساكا تحكي عصر الشوغون والساموراي، بأبراج بيضاء وخنادق حجرية وحدائق كرز."
+  },
+  {
+   "title": "الطبيعة والفصول",
+   "text": "أزهار الكرز في الربيع وألوان الخريف والثلوج في هوكايدو والينابيع الحارة (أونسن) في الجبال البركانية."
+  },
+  {
+   "title": "المدن والتقنية",
+   "text": "طوكيو وأوساكا من أكبر تجمعات العالم، بشبكات قطارات سريعة وأحياء نيون وأسواق سمك ومعابد قديمة بين الأبراج."
+  },
+  {
+   "title": "الزي التقليدي: الكيمونو",
+   "text": "الكيمونو ثوب ملفوف بحزام الأوبي يُلبس في الاحتفالات والمناسبات، ويوكاتا قطني خفيف في الصيف والمهرجانات، وما تزال نساء كيوتو يرتدينه في الأحياء القديمة."
+  },
+  {
+   "title": "الأكلات: السوشي والرامن",
+   "text": "السوشي والساشيمي بالأرز والسمك الطازج، والرامن بمرقه الغني، والتاكوياكي في أوساكا، وحساء الميسو والتمبورا، وتتصدر كيوتو بمطبخ الكايسيكي الراقي."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Japan",
+   "url": "https://whc.unesco.org/en/statesparties/jp"
+  },
+  {
+   "name": "Japan National Tourism Organization",
+   "url": "https://www.japan.travel/en/"
+  },
+  {
+   "name": "Wikipedia – Japan",
+   "url": "https://en.wikipedia.org/wiki/Japan"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sensoji_2023.jpg/1280px-Sensoji_2023.jpg",
+   "author": "Akonnchiroll",
+   "license": "CC0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Sensoji_2023.jpg",
+   "placeName": "معبد سينسو-جي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/1280px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+   "author": "Suicasmo",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+   "placeName": "جبل فوجي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/1280px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg",
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg",
+   "placeName": "مزار فوشيمي إيناري"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg/1280px-Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg",
+   "author": "Nacaru",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg",
+   "placeName": "الجناح الذهبي كينكاكو-جي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/1280px-Himeji_castle_in_may_2015.jpg",
+   "author": "Nikos Kitsakis",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg",
+   "placeName": "قلعة هيميجي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Osaka_Castle_03bs3200.jpg/1280px-Osaka_Castle_03bs3200.jpg",
+   "author": "663highland",
+   "license": "CC BY 2.5",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg",
+   "placeName": "قلعة أوساكا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg/1280px-Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg",
+   "author": "redlegsfan21",
+   "license": "CC BY-SA 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Itsukushima_Shrine_Torii_Gate_(13890465459).jpg",
+   "placeName": "مزار إيتسوكوشيما"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Shirakawa-go_Full_view.jpg/1280px-Shirakawa-go_Full_view.jpg",
+   "author": "MaedaAkihiko",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Shirakawa-go_Full_view.jpg",
+   "placeName": "قرية شيراكاوا-غو"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/T%C5%8Ddai-ji_Temple%2C_Nara%3B_November_2010_%2801%29.jpg/1280px-T%C5%8Ddai-ji_Temple%2C_Nara%3B_November_2010_%2801%29.jpg",
+   "author": "TANAKA Juuyoh (田中十洋)",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:T%C5%8Ddai-ji_Temple,_Nara;_November_2010_(01).jpg",
+   "placeName": "معبد توداي-جي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Naha_Okinawa_Japan_Shuri-Castle-01.jpg/1280px-Naha_Okinawa_Japan_Shuri-Castle-01.jpg",
+   "author": "CEphoto, Uwe Aranas",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Naha_Okinawa_Japan_Shuri-Castle-01.jpg",
+   "placeName": "قلعة شوري"
+  }
+ ],
+ "regions": [
+  {
+   "name": "كانتو",
+   "nameEn": "Kanto",
+   "capital": "طوكيو",
+   "capitalEn": "Tokyo",
+   "about": "سهل كانتو حول العاصمة طوكيو أكبر تجمع حضري في اليابان، فيه معابد أساكوسا ومزار ميجي وبرج سكاي تري، وشماله مزارات نيكو الجبلية.",
+   "lat": 35.6762,
+   "lng": 139.6503,
+   "tagline": "العاصمة بين المعبد والبرج",
+   "taglineEn": "The capital between temple and tower",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sensoji_2023.jpg/1280px-Sensoji_2023.jpg",
+     "author": "Akonnchiroll",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sensoji_2023.jpg",
+     "placeName": "معبد سينسو-جي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tokyo_Skytree_2014_%E2%85%A2.jpg/1280px-Tokyo_Skytree_2014_%E2%85%A2.jpg",
+     "author": "Kakidai",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_2014_%E2%85%A2.jpg",
+     "placeName": "برج طوكيو سكاي تري"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Meiji_Jingu_2023-3.jpg/1280px-Meiji_Jingu_2023-3.jpg",
+     "author": "Akonnchiroll",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Meiji_Jingu_2023-3.jpg",
+     "placeName": "مزار ميجي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/200801_Nikko_Tosho-gu_Nikko_Japan03s3.jpg/1280px-200801_Nikko_Tosho-gu_Nikko_Japan03s3.jpg",
+     "author": "663highland",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:200801_Nikko_Tosho-gu_Nikko_Japan03s3.jpg",
+     "placeName": "مزار نيكو توشو-غو"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الكيمونو في أساكوسا",
+     "text": "يستأجر الزوار الكيمونو للتجول حول سينسو-جي، وتلبس الموظفات والموظفون بدلات رسمية في أحياء الأعمال."
+    },
+    "food": {
+     "title": "سوشي إيدو والتمبورا",
+     "text": "اشتهرت طوكيو (إيدو قديماً) بالسوشي على طريقة النيغيري والتمبورا والسوبا، وأسواق السمك في تويوسو."
+    }
+   }
+  },
+  {
+   "name": "تشوبو",
+   "nameEn": "Chubu",
+   "capital": "ناغويا",
+   "capitalEn": "Nagoya",
+   "about": "وسط هونشو الجبلي، فيه جبل فوجي وبحيراته وقرى شيراكاوا-غو ذات الأسطح القشية ومدينة ناغويا الصناعية وجبال الألب اليابانية.",
+   "lat": 35.1815,
+   "lng": 136.9066,
+   "tagline": "فوجي وقرى الأسطح القشية",
+   "taglineEn": "Fuji and thatched-roof villages",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/1280px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+     "author": "Suicasmo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+     "placeName": "جبل فوجي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Aerial_panorama_of_Mount_Fuji_from_Lake_Saiko._June_2023.jpg/1280px-Aerial_panorama_of_Mount_Fuji_from_Lake_Saiko._June_2023.jpg",
+     "author": "Bob Tan",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_panorama_of_Mount_Fuji_from_Lake_Saiko._June_2023.jpg",
+     "placeName": "جبل فوجي وبحيرة سايكو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Shirakawa-go_Full_view.jpg/1280px-Shirakawa-go_Full_view.jpg",
+     "author": "MaedaAkihiko",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shirakawa-go_Full_view.jpg",
+     "placeName": "قرية شيراكاوا-غو"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس الجبال والثلج",
+     "text": "في القرى الجبلية تُلبس ملابس دافئة عملية في الشتاء الطويل، وكانت بيوت الغاشو مصممة لتحمل ثلوجاً كثيفة."
+    },
+    "food": {
+     "title": "الهوتو والميسو",
+     "text": "نودلز الهوتو بالخضار في ياماناشي قرب فوجي، وأطباق ميسو ناغويا الداكن مثل الميسو كاتسو."
+    }
+   }
+  },
+  {
+   "name": "كانساي",
+   "nameEn": "Kansai",
+   "capital": "أوساكا",
+   "capitalEn": "Osaka",
+   "about": "قلب اليابان التاريخي: كيوتو عاصمة الإمبراطورية ألف عام، ونارا أول عاصمة دائمة، وأوساكا مدينة التجارة والطعام، وقلعة هيميجي البيضاء.",
+   "lat": 34.6937,
+   "lng": 135.5023,
+   "tagline": "كيوتو ونارا وأوساكا",
+   "taglineEn": "Kyoto, Nara and Osaka",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/1280px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg",
+     "placeName": "مزار فوشيمي إيناري"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg/1280px-Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg",
+     "author": "Nacaru",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg",
+     "placeName": "الجناح الذهبي كينكاكو-جي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Osaka_Castle_03bs3200.jpg/1280px-Osaka_Castle_03bs3200.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg",
+     "placeName": "قلعة أوساكا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/1280px-Himeji_castle_in_may_2015.jpg",
+     "author": "Nikos Kitsakis",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg",
+     "placeName": "قلعة هيميجي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "كيمونو كيوتو",
+     "text": "ما يزال الكيمونو حاضراً في أحياء غيون وكيوتو القديمة، وتلبسه الغيشا والمايكو في المناسبات والاحتفالات."
+    },
+    "food": {
+     "title": "تاكوياكي أوساكا وكايسيكي كيوتو",
+     "text": "أوساكا عاصمة أكل الشارع بالتاكوياكي والأوكونومياكي، وكيوتو بمطبخ الكايسيكي والشاي الأخضر الماتشا."
+    }
+   }
+  },
+  {
+   "name": "تشوغوكو",
+   "nameEn": "Chugoku",
+   "capital": "هيروشيما",
+   "capitalEn": "Hiroshima",
+   "about": "غرب هونشو على بحر سيتو الداخلي، فيه جزيرة مياجيما وبوابة إيتسوكوشيما العائمة وهيروشيما مدينة السلام وقلاع وحدائق تاريخية.",
+   "lat": 34.3853,
+   "lng": 132.4553,
+   "tagline": "بوابة عائمة على بحر سيتو",
+   "taglineEn": "A floating gate on the Seto Inland Sea",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg/1280px-Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg",
+     "author": "redlegsfan21",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Itsukushima_Shrine_Torii_Gate_(13890465459).jpg",
+     "placeName": "مزار إيتسوكوشيما"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/20131012_07_Miyajima_-_Torii_%2810491662566%29.jpg/1280px-20131012_07_Miyajima_-_Torii_%2810491662566%29.jpg",
+     "author": "Sjaak Kempe from Groningen, The Netherlands",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20131012_07_Miyajima_-_Torii_(10491662566).jpg",
+     "placeName": "بوابة مزار إيتسوكوشيما"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Five-Tiered_Pagoda_%28Miyajima%29.jpg/1280px-Five-Tiered_Pagoda_%28Miyajima%29.jpg",
+     "author": "Dariusz Jemielniak (\"Pundit\")",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Five-Tiered_Pagoda_(Miyajima).jpg",
+     "placeName": "باغودا مياجيما"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس ساحلية عملية",
+     "text": "تغلب الملابس العصرية الخفيفة على ساحل بحر سيتو، ويُلبس اليوكاتا في مهرجانات الصيف."
+    },
+    "food": {
+     "title": "المحار والأوكونومياكي",
+     "text": "تشتهر هيروشيما بمحار بحر سيتو وبنسختها الطبقية من الأوكونومياكي بالنودلز."
+    }
+   }
+  },
+  {
+   "name": "هوكايدو",
+   "nameEn": "Hokkaido",
+   "capital": "سابورو",
+   "capitalEn": "Sapporo",
+   "about": "الجزيرة الشمالية الواسعة، عاصمتها سابورو المشهورة بمهرجان الثلج، وفيها براكين وبحيرات ومزارع وحقول لافندر وشتاء طويل قارس.",
+   "lat": 43.0618,
+   "lng": 141.3545,
+   "tagline": "جزيرة الثلج والبراكين",
+   "taglineEn": "Island of snow and volcanoes",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sapporo-Clock-Tower-2018.jpg/1280px-Sapporo-Clock-Tower-2018.jpg",
+     "author": "Bjørn Christian Tørrissen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sapporo-Clock-Tower-2018.jpg",
+     "placeName": "برج ساعة سابورو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Sapporo_Clock_Tower_%2816144265946%29.jpg/1280px-Sapporo_Clock_Tower_%2816144265946%29.jpg",
+     "author": "redlegsfan21",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sapporo_Clock_Tower_(16144265946).jpg",
+     "placeName": "برج ساعة سابورو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Sapporo_Clock_Tower_130.JPG/1280px-Sapporo_Clock_Tower_130.JPG",
+     "author": "Ninosan",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sapporo_Clock_Tower_130.JPG",
+     "placeName": "برج ساعة سابورو"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "معاطف الشتاء الثقيلة",
+     "text": "شتاء هوكايدو يتطلب معاطف وقبعات وقفازات سميكة، وتُبنى المدن بممرات مغطاة اتقاءً للثلج."
+    },
+    "food": {
+     "title": "رامن سابورو والمأكولات البحرية",
+     "text": "رامن الميسو بالذرة والزبدة من سابورو، وسلطعون وقنافذ بحر وحليب وجبن من مزارع الجزيرة."
+    }
+   }
+  },
+  {
+   "name": "كيوشو",
+   "nameEn": "Kyushu",
+   "capital": "فوكوكا",
+   "capitalEn": "Fukuoka",
+   "about": "الجزيرة الجنوبية الغربية، بوابة اليابان التاريخية إلى آسيا، فيها فوكوكا وناغازاكي وينابيع بيبو الحارة وبركان آسو وقلاع ومدن موانئ.",
+   "lat": 33.5904,
+   "lng": 130.4017,
+   "tagline": "بوابة اليابان إلى آسيا",
+   "taglineEn": "Japan's gateway to Asia",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nagasaki_%284696131594%29.jpg/1280px-Nagasaki_%284696131594%29.jpg",
+     "author": "jimmyweee",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nagasaki_(4696131594).jpg",
+     "placeName": "حديقة سلام ناغازاكي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Nagasaki_Fountain_of_Peace.jpg/1280px-Nagasaki_Fountain_of_Peace.jpg",
+     "author": "Masgatotkaca",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nagasaki_Fountain_of_Peace.jpg",
+     "placeName": "نافورة السلام في ناغازاكي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Hotel_Nikk%C5%8D_Fukuoka_18-25_Hakata-ekimae_2-ch%C5%8Dme_Hakata-ku_Fukuoka_20230907.jpg/1280px-Hotel_Nikk%C5%8D_Fukuoka_18-25_Hakata-ekimae_2-ch%C5%8Dme_Hakata-ku_Fukuoka_20230907.jpg",
+     "author": "Hirho",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Nikk%C5%8D_Fukuoka_18-25_Hakata-ekimae_2-ch%C5%8Dme_Hakata-ku_Fukuoka_20230907.jpg",
+     "placeName": "فندق نيكو فوكوكا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "يوكاتا الينابيع الحارة",
+     "text": "في مدن الأونسن مثل بيبو يُلبس اليوكاتا القطني بين الحمامات والنزل التقليدية الريوكان."
+    },
+    "food": {
+     "title": "رامن هاكاتا",
+     "text": "رامن التونكوتسو بمرق عظام الخنزير من هاكاتا في فوكوكا، وأكشاك الياتاي الليلية على النهر."
+    }
+   }
+  },
+  {
+   "name": "أوكيناوا",
+   "nameEn": "Okinawa",
+   "capital": "ناها",
+   "capitalEn": "Naha",
+   "about": "جزر استوائية جنوبية كانت مملكة ريوكيو المستقلة، عاصمتها ناها وفيها قلعة شوري وشعاب مرجانية وشواطئ فيروزية وثقافة مميزة.",
+   "lat": 26.2124,
+   "lng": 127.6809,
+   "tagline": "مملكة ريوكيو والشعاب المرجانية",
+   "taglineEn": "Ryukyu kingdom and coral reefs",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Naha_Okinawa_Japan_Shuri-Castle-01.jpg/1280px-Naha_Okinawa_Japan_Shuri-Castle-01.jpg",
+     "author": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Naha_Okinawa_Japan_Shuri-Castle-01.jpg",
+     "placeName": "قلعة شوري"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2014-02-28_Shuri_Castle%2CNaha%2COkinawa_%E9%A6%96%E9%87%8C%E5%9F%8E%EF%BC%88%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%EF%BC%89DSCF8640.jpg/1280px-2014-02-28_Shuri_Castle%2CNaha%2COkinawa_%E9%A6%96%E9%87%8C%E5%9F%8E%EF%BC%88%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%EF%BC%89DSCF8640.jpg",
+     "author": "松岡明芳",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:2014-02-28_Shuri_Castle,Naha,Okinawa_%E9%A6%96%E9%87%8C%E5%9F%8E%EF%BC%88%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%EF%BC%89DSCF8640.jpg",
+     "placeName": "قلعة شوري"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Benzaiten-d%C5%8D%2C_Shurij%C5%8D_Park_%2817174940310%29.jpg/1280px-Benzaiten-d%C5%8D%2C_Shurij%C5%8D_Park_%2817174940310%29.jpg",
+     "author": "x768",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Benzaiten-d%C5%8D,_Shurij%C5%8D_Park_(17174940310).jpg",
+     "placeName": "حديقة قلعة شوري"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "قميص كاريوشي",
+     "text": "يلبس أهل أوكيناوا قميص كاريوشي المزخرف بنقوش استوائية في العمل والمناسبات، بديلاً خفيفاً عن البدلة."
+    },
+    "food": {
+     "title": "تشامبورو والبطاطا البنفسجية",
+     "text": "غويا تشامبورو بالقرع المر والتوفو، وبطاطا بنفسجية حلوة، وينعكس غذاء أوكيناوا في طول أعمار أهلها."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "jp-senso-ji-temple",
+   "type": "landmark",
+   "name": "معبد سينسو-جي",
+   "nameEn": "Senso-ji Temple",
+   "region": "كانتو",
+   "regionEn": "Kanto",
+   "city": "طوكيو",
+   "cityEn": "Tokyo",
+   "category": "ديني",
+   "lat": 35.7148,
+   "lng": 139.7967,
+   "summary": "أقدم معابد طوكيو في حي أساكوسا وبوابة الرعد كاميناريمون.",
+   "summaryEn": "Tokyo's oldest temple in Asakusa, with the Kaminarimon thunder gate.",
+   "description": "يقف المعبد في قلب أساكوسا الشعبية، يقود إليه شارع ناكاميسه التجاري من بوابة كاميناريمون ذات الفانوس الأحمر العملاق. قاعته الرئيسية وباغوداه ذات الطوابق الخمسة تجذبان ملايين الزوار سنوياً بين بخور المصلين وأكشاك الحلوى التقليدية.",
+   "history": "تأسس في القرن السابع الميلادي حول تمثال كانون وجده صيادان في نهر سوميدا، وأُعيد بناؤه بعد دمار الحرب العالمية الثانية.",
+   "importance": "رمز طوكيو القديمة (إيدو) ومركز عبادة كانون الرحمة.",
+   "facts": [
+    "أقدم معبد في طوكيو",
+    "بوابته كاميناريمون بفانوس أحمر ضخم",
+    "يقع في حي أساكوسا على نهر سوميدا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sensoji_2023.jpg/1280px-Sensoji_2023.jpg",
+     "author": "Akonnchiroll",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sensoji_2023.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Sensoji_at_night.JPG/1280px-Sensoji_at_night.JPG",
+     "author": "Kakidai",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sensoji_at_night.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sens%C5%8D-ji"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-tokyo-skytree",
+   "type": "landmark",
+   "name": "برج طوكيو سكاي تري",
+   "nameEn": "Tokyo Skytree",
+   "region": "كانتو",
+   "regionEn": "Kanto",
+   "city": "طوكيو",
+   "cityEn": "Tokyo",
+   "category": "ثقافي",
+   "lat": 35.7101,
+   "lng": 139.8107,
+   "summary": "أطول برج في اليابان بإطلالات على طوكيو وفوجي في الأيام الصافية.",
+   "summaryEn": "Japan's tallest tower, with views over Tokyo and to Fuji on clear days.",
+   "description": "يرتفع البرج فوق حي سوميدا قرب أساكوسا، ومنصتا مراقبته على ارتفاع 350 و450 متراً تكشفان نسيج طوكيو الشاسع ونهر سوميدا. في الأيام الصافية يظهر جبل فوجي غرباً، وليلاً يضاء البرج بألوان متناوبة.",
+   "history": "افتُتح عام 2012 برجاً للبث التلفزيوني خلفاً لبرج طوكيو القديم.",
+   "importance": "أطول مبنى في اليابان وأحد أطول أبراج العالم.",
+   "facts": [
+    "ارتفاعه 634 متراً",
+    "افتُتح عام 2012",
+    "منصتا مراقبة على 350 و450 متراً"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tokyo_Skytree_2014_%E2%85%A2.jpg/1280px-Tokyo_Skytree_2014_%E2%85%A2.jpg",
+     "author": "Kakidai",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_2014_%E2%85%A2.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Aerial_view_of_tokyo_skytree.jpg/1280px-Aerial_view_of_tokyo_skytree.jpg",
+     "author": "Ian G Shingler",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_tokyo_skytree.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tokyo_Skytree"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-meiji-shrine",
+   "type": "landmark",
+   "name": "مزار ميجي",
+   "nameEn": "Meiji Shrine",
+   "region": "كانتو",
+   "regionEn": "Kanto",
+   "city": "طوكيو",
+   "cityEn": "Tokyo",
+   "category": "ديني",
+   "lat": 35.6764,
+   "lng": 139.6993,
+   "summary": "مزار شنتو وسط غابة في قلب طوكيو بجوار هاراجوكو.",
+   "summaryEn": "Shinto shrine in a forest in central Tokyo, beside Harajuku.",
+   "description": "تخفي غابة كثيفة من الأشجار المزروعة المزارَ عن صخب شيبويا وهاراجوكو المجاورين، ويمر الزائر تحت بوابات توري خشبية عملاقة على دروب حصوية هادئة. تُقام فيه أعراس تقليدية واحتفالات رأس السنة التي يقصدها ملايين اليابانيين.",
+   "history": "بُني عام 1920 تخليداً للإمبراطور ميجي وزوجته، وأُعيد بناؤه بعد الحرب.",
+   "importance": "واحة روحية في قلب العاصمة ورمز عصر ميجي الذي حدّث اليابان.",
+   "facts": [
+    "افتُتح عام 1920",
+    "تحيط به غابة من نحو مئة ألف شجرة",
+    "بجوار حي هاراجوكو الشبابي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Meiji_Jingu_2023-3.jpg/1280px-Meiji_Jingu_2023-3.jpg",
+     "author": "Akonnchiroll",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Meiji_Jingu_2023-3.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Meiji-jingu_torii.JPG/1280px-Meiji-jingu_torii.JPG",
+     "author": "Harajuku at English Wikipedia",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Meiji-jingu_torii.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Meiji_Shrine"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-nikko-toshogu",
+   "type": "landmark",
+   "name": "مزار نيكو توشو-غو",
+   "nameEn": "Nikko Toshogu Shrine",
+   "region": "كانتو",
+   "regionEn": "Kanto",
+   "city": "نيكو",
+   "cityEn": "Nikko",
+   "category": "ديني",
+   "lat": 36.7581,
+   "lng": 139.5985,
+   "summary": "ضريح الشوغون توكوغاوا إيياسو المزخرف في جبال نيكو.",
+   "summaryEn": "Ornate mausoleum of shogun Tokugawa Ieyasu in the Nikko mountains.",
+   "description": "تتكدس في المزار منحوتات ملونة مذهبة على بوابة يومييمون الشهيرة، ومنها القرود الثلاثة الحكيمة وقط نائم منحوت. تحيط به أشجار أرز عملاقة في جبال توتشيغي، وهو جزء من موقع تراث عالمي يضم معابد ومزارات نيكو.",
+   "history": "بُني في القرن السابع عشر ضريحاً لتوكوغاوا إيياسو مؤسس شوغونية إيدو.",
+   "importance": "قمة فن الزخرفة في عصر إيدو وموقع تراث عالمي.",
+   "facts": [
+    "ضريح توكوغاوا إيياسو",
+    "فيه منحوتة القرود الثلاثة",
+    "مدرج في التراث العالمي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/200801_Nikko_Tosho-gu_Nikko_Japan03s3.jpg/1280px-200801_Nikko_Tosho-gu_Nikko_Japan03s3.jpg",
+     "author": "663highland",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:200801_Nikko_Tosho-gu_Nikko_Japan03s3.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Karamon_of_Nikko_Tosho_Shrine.JPG/1280px-Karamon_of_Nikko_Tosho_Shrine.JPG",
+     "author": "そらみみ",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Karamon_of_Nikko_Tosho_Shrine.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nikk%C5%8D_T%C5%8Dsh%C5%8D-g%C5%AB"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-mount-fuji",
+   "type": "landmark",
+   "name": "جبل فوجي",
+   "nameEn": "Mount Fuji",
+   "region": "تشوبو",
+   "regionEn": "Chubu",
+   "city": "فوجيوشيدا",
+   "cityEn": "Fujiyoshida",
+   "category": "طبيعي",
+   "lat": 35.3606,
+   "lng": 139.7274,
+   "summary": "أعلى قمة في اليابان وبركان مقدس تكلله الثلوج.",
+   "summaryEn": "Japan's highest peak, a sacred snow-capped volcano.",
+   "description": "يهيمن مخروط فوجي المتناسق على بحيرات فوجي الخمس، وينعكس في مياه كاواغوتشي بين أزهار الكرز والقيقب الأحمر. يصعده مئات آلاف الحجاج والمتسلقين صيفاً لمشاهدة شروق الشمس من قمته البالغة 3776 متراً.",
+   "history": "بركان نشط تاريخياً، آخر ثورانه الكبير عام 1707، وهو جبل مقدس في الشنتو والبوذية.",
+   "importance": "رمز اليابان الأول وموقع تراث عالمي ثقافي منذ 2013.",
+   "facts": [
+    "ارتفاعه 3776 متراً",
+    "أعلى جبل في اليابان",
+    "موسم التسلق في الصيف"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/1280px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+     "author": "Suicasmo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Aerial_panorama_of_Mount_Fuji_from_Lake_Saiko._June_2023.jpg/1280px-Aerial_panorama_of_Mount_Fuji_from_Lake_Saiko._June_2023.jpg",
+     "author": "Bob Tan",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_panorama_of_Mount_Fuji_from_Lake_Saiko._June_2023.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mount_Fuji"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-shirakawa-go",
+   "type": "landmark",
+   "name": "قرية شيراكاوا-غو",
+   "nameEn": "Shirakawa-go Village",
+   "region": "تشوبو",
+   "regionEn": "Chubu",
+   "city": "شيراكاوا",
+   "cityEn": "Shirakawa",
+   "category": "ثقافي",
+   "lat": 36.2577,
+   "lng": 136.9063,
+   "summary": "قرية بيوت الغاشو ذات الأسطح القشية الشديدة الانحدار.",
+   "summaryEn": "Village of gassho-zukuri farmhouses with steep thatched roofs.",
+   "description": "تصطف بيوت خشبية بأسطح قشية مثلثة كأكف مصلية (غاشو) في وادٍ جبلي بمحافظة غيفو، صُممت لتحمل أثقل ثلوج اليابان. في الشتاء تضاء القرية ليلاً فتبدو كمشهد من حكاية، وحقول الأرز تحيط بها صيفاً.",
+   "history": "سكنتها أسر مزارعة منذ قرون وعاشت على تربية دود القز، وأُدرجت مع غوكاياما تراثاً عالمياً عام 1995.",
+   "importance": "نموذج نادر للعمارة الريفية اليابانية وموقع تراث عالمي.",
+   "facts": [
+    "أسطحها على هيئة أكف مصلية",
+    "تراث عالمي منذ 1995",
+    "من أكثر مناطق اليابان ثلجاً"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Shirakawa-go_Full_view.jpg/1280px-Shirakawa-go_Full_view.jpg",
+     "author": "MaedaAkihiko",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shirakawa-go_Full_view.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ogimachi_Village-02.jpg/1280px-Ogimachi_Village-02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ogimachi_Village-02.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Shirakawa,_Gifu"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-fushimi-inari",
+   "type": "landmark",
+   "name": "مزار فوشيمي إيناري",
+   "nameEn": "Fushimi Inari Shrine",
+   "region": "كانساي",
+   "regionEn": "Kansai",
+   "city": "كيوتو",
+   "cityEn": "Kyoto",
+   "category": "ديني",
+   "lat": 34.9671,
+   "lng": 135.7727,
+   "summary": "آلاف بوابات التوري الحمراء تصعد جبل إيناري في كيوتو.",
+   "summaryEn": "Thousands of vermilion torii gates climbing Mount Inari in Kyoto.",
+   "description": "تتتابع بوابات توري قرمزية تبرع بها تجار ومصلون عبر قرون لتشكل أنفاقاً حمراء تصعد جبل إيناري بين الغابات وتماثيل الثعالب. المزار الرئيسي لإيناري إله الأرز والخصب، وزيارته عند الفجر أو الغروب تخفف الزحام وتضاعف السحر.",
+   "history": "تأسس عام 711 قبل أن تصبح كيوتو عاصمة، وهو رأس آلاف مزارات إيناري في اليابان.",
+   "importance": "أشهر مشاهد كيوتو ورمز مزارات إيناري.",
+   "facts": [
+    "تأسس عام 711 ميلادية",
+    "آلاف بوابات التوري على الجبل",
+    "الثعلب رسول إله إيناري"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/1280px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2026-06-29_kyoto-fushimi-inari_torii-romon_night.jpg/1280px-2026-06-29_kyoto-fushimi-inari_torii-romon_night.jpg",
+     "author": "DuckMaestro",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:2026-06-29_kyoto-fushimi-inari_torii-romon_night.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Fushimi_Inari-taisha"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-kinkaku-ji",
+   "type": "landmark",
+   "name": "الجناح الذهبي كينكاكو-جي",
+   "nameEn": "Kinkaku-ji (Golden Pavilion)",
+   "region": "كانساي",
+   "regionEn": "Kansai",
+   "city": "كيوتو",
+   "cityEn": "Kyoto",
+   "category": "ديني",
+   "lat": 35.0394,
+   "lng": 135.7292,
+   "summary": "جناح مغطى بورق الذهب ينعكس في بركة بحديقة كيوتو.",
+   "summaryEn": "Gold-leaf pavilion reflected in a Kyoto garden pond.",
+   "description": "يطفو الجناح ذو الطوابق الثلاثة المكسوة بورق الذهب فوق بركة المرآة في شمال غرب كيوتو، تحيط به صنوبرات مشذبة وجزر صخرية. يتغير المشهد مع الفصول: كرز الربيع وخضرة الصيف وقيقب الخريف وثلج الشتاء.",
+   "history": "كان فيلا الشوغون أشيكاغا يوشيميتسو في القرن الرابع عشر ثم صار معبداً زن، وأُعيد بناؤه بعد حريق 1950.",
+   "importance": "أيقونة كيوتو وجزء من تراثها العالمي.",
+   "facts": [
+    "مغطى بورق الذهب",
+    "بُني في القرن الرابع عشر",
+    "جزء من مواقع كيوتو التراثية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg/1280px-Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg",
+     "author": "Nacaru",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Kinkaku-ji%2C_Kyoto.jpg/1280px-Kinkaku-ji%2C_Kyoto.jpg",
+     "author": "27curlyta",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kinkaku-ji,_Kyoto.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kinkaku-ji"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-himeji-castle",
+   "type": "landmark",
+   "name": "قلعة هيميجي",
+   "nameEn": "Himeji Castle",
+   "region": "كانساي",
+   "regionEn": "Kansai",
+   "city": "هيميجي",
+   "cityEn": "Himeji",
+   "category": "أثري",
+   "lat": 34.8394,
+   "lng": 134.6939,
+   "summary": "قلعة البلشون الأبيض، أجمل قلاع اليابان الأصلية.",
+   "summaryEn": "The White Heron Castle, Japan's finest original castle.",
+   "description": "ترتفع أبراج القلعة البيضاء كبلشون يهم بالطيران فوق مدينة هيميجي، بجدران مبيضة ومتاهات دفاعية وبوابات متعرجة. هي أكبر قلاع اليابان وأكملها حفظاً، وتحيط بها حدائق كرز تزدحم في الربيع.",
+   "history": "اكتملت صورتها الحالية عام 1609 في عهد إيكيدا تيروماسا، ونجت من الحروب والزلازل.",
+   "importance": "أول مواقع اليابان في التراث العالمي وكنز وطني.",
+   "facts": [
+    "اكتملت عام 1609",
+    "تلقب بقلعة البلشون الأبيض",
+    "تراث عالمي منذ 1993"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/1280px-Himeji_castle_in_may_2015.jpg",
+     "author": "Nikos Kitsakis",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Ch%C3%A2teau_de_Himeji01.jpg/1280px-Ch%C3%A2teau_de_Himeji01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Himeji01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Himeji_Castle"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-todai-ji",
+   "type": "landmark",
+   "name": "معبد توداي-جي",
+   "nameEn": "Todai-ji Temple",
+   "region": "كانساي",
+   "regionEn": "Kansai",
+   "city": "نارا",
+   "cityEn": "Nara",
+   "category": "ديني",
+   "lat": 34.689,
+   "lng": 135.8398,
+   "summary": "قاعة بوذا العظيم في نارا، من أكبر المباني الخشبية في العالم.",
+   "summaryEn": "Hall of the Great Buddha in Nara, among the world's largest wooden buildings.",
+   "description": "تحتضن قاعة دايبوتسودين الخشبية الضخمة تمثال بوذا البرونزي العظيم بارتفاع يقارب 15 متراً، في حديقة نارا حيث تتجول الغزلان المقدسة بحرية بين الزوار. بوابة ناندايمون بحراسها الخشبيين العملاقين مدخل مهيب للمجمع.",
+   "history": "بُني في القرن الثامن حين كانت نارا عاصمة، وكان مركز البوذية الرسمية في اليابان.",
+   "importance": "قلب تراث نارا العالمي وشاهد عصرها الذهبي.",
+   "facts": [
+    "تمثال بوذا بارتفاع نحو 15 متراً",
+    "بُني في القرن الثامن",
+    "تحيط به غزلان حديقة نارا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/T%C5%8Ddai-ji_Temple%2C_Nara%3B_November_2010_%2801%29.jpg/1280px-T%C5%8Ddai-ji_Temple%2C_Nara%3B_November_2010_%2801%29.jpg",
+     "author": "TANAKA Juuyoh (田中十洋)",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:T%C5%8Ddai-ji_Temple,_Nara;_November_2010_(01).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/T%C5%8Ddai-ji_Temple%2C_Nara%3B_November_2010_%2802%29.jpg/1280px-T%C5%8Ddai-ji_Temple%2C_Nara%3B_November_2010_%2802%29.jpg",
+     "author": "TANAKA Juuyoh (田中十洋)",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:T%C5%8Ddai-ji_Temple,_Nara;_November_2010_(02).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-osaka-castle",
+   "type": "landmark",
+   "name": "قلعة أوساكا",
+   "nameEn": "Osaka Castle",
+   "region": "كانساي",
+   "regionEn": "Kansai",
+   "city": "أوساكا",
+   "cityEn": "Osaka",
+   "category": "أثري",
+   "lat": 34.6873,
+   "lng": 135.5262,
+   "summary": "قلعة تويوتومي هيديوشي بخنادقها وحدائق الكرز.",
+   "summaryEn": "Toyotomi Hideyoshi's castle with moats and cherry gardens.",
+   "description": "يعلو برج القلعة المزخرف بالذهب فوق أسوار حجرية عملاقة وخنادق واسعة في قلب أوساكا، وحديقتها من أشهر مواقع مشاهدة الكرز. داخل البرج متحف يحكي توحيد اليابان وحصار أوساكا، ومن أعلاه إطلالة على المدينة الحديثة.",
+   "history": "بناها تويوتومي هيديوشي عام 1583، ودُمرت وأُعيد بناؤها مراراً حتى صورتها الحالية عام 1931.",
+   "importance": "رمز أوساكا وتوحيد اليابان في القرن السادس عشر.",
+   "facts": [
+    "بُنيت عام 1583",
+    "برجها الحالي من عام 1931",
+    "حديقتها مشهورة بالكرز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Osaka_Castle_03bs3200.jpg/1280px-Osaka_Castle_03bs3200.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Osaka_Castle_Keep_Tower_in_201504_001.JPG/1280px-Osaka_Castle_Keep_Tower_in_201504_001.JPG",
+     "author": "Mc681",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_Keep_Tower_in_201504_001.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Osaka_Castle"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-itsukushima-shrine",
+   "type": "landmark",
+   "name": "مزار إيتسوكوشيما",
+   "nameEn": "Itsukushima Shrine",
+   "region": "تشوغوكو",
+   "regionEn": "Chugoku",
+   "city": "مياجيما",
+   "cityEn": "Miyajima",
+   "category": "ديني",
+   "lat": 34.2958,
+   "lng": 132.3198,
+   "summary": "بوابة توري عائمة في البحر عند جزيرة مياجيما.",
+   "summaryEn": "Floating torii gate in the sea at Miyajima island.",
+   "description": "تقوم بوابة التوري القرمزية العملاقة في مياه خليج هيروشيما أمام مزار مبني على ركائز فوق المد، فتبدو عائمة عند ارتفاع الماء. الجزيرة نفسها مقدسة في الشنتو، بغاباتها وغزلانها وباغودتها ذات الطوابق الخمسة.",
+   "history": "بُني المزار بصورته الحالية في القرن الثاني عشر برعاية تايرا نو كيوموري.",
+   "importance": "أحد أشهر مناظر اليابان الثلاثة الكلاسيكية وتراث عالمي.",
+   "facts": [
+    "بوابتها في البحر مباشرة",
+    "تراث عالمي منذ 1996",
+    "الجزيرة مقدسة في الشنتو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg/1280px-Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg",
+     "author": "redlegsfan21",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Itsukushima_Shrine_Torii_Gate_(13890465459).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/20131012_07_Miyajima_-_Torii_%2810491662566%29.jpg/1280px-20131012_07_Miyajima_-_Torii_%2810491662566%29.jpg",
+     "author": "Sjaak Kempe from Groningen, The Netherlands",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20131012_07_Miyajima_-_Torii_(10491662566).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Itsukushima_Shrine"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-sapporo-clock-tower",
+   "type": "landmark",
+   "name": "برج ساعة سابورو",
+   "nameEn": "Sapporo Clock Tower",
+   "region": "هوكايدو",
+   "regionEn": "Hokkaido",
+   "city": "سابورو",
+   "cityEn": "Sapporo",
+   "category": "ثقافي",
+   "lat": 43.0626,
+   "lng": 141.3535,
+   "summary": "برج خشبي أمريكي الطراز من عصر استيطان هوكايدو.",
+   "summaryEn": "American-style wooden tower from Hokkaido's settlement era.",
+   "description": "يقف المبنى الخشبي الأبيض بساعته في وسط سابورو الحديثة شاهداً صغيراً على بدايات المدينة، وكان قاعة تدريب للكلية الزراعية. حوله حديقة أودوري التي تستضيف مهرجان الثلج الشهير كل شتاء بمنحوتات جليدية عملاقة.",
+   "history": "بُني عام 1878 بإشراف خبراء أمريكيين في تطوير هوكايدو.",
+   "importance": "رمز سابورو وذاكرة استيطان الجزيرة الشمالية.",
+   "facts": [
+    "بُني عام 1878",
+    "كان قاعة للكلية الزراعية",
+    "قرب حديقة أودوري ومهرجان الثلج"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sapporo-Clock-Tower-2018.jpg/1280px-Sapporo-Clock-Tower-2018.jpg",
+     "author": "Bjørn Christian Tørrissen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sapporo-Clock-Tower-2018.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Sapporo_Clock_Tower_%2816144265946%29.jpg/1280px-Sapporo_Clock_Tower_%2816144265946%29.jpg",
+     "author": "redlegsfan21",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sapporo_Clock_Tower_(16144265946).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sapporo_Clock_Tower"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-nagasaki-peace-park",
+   "type": "landmark",
+   "name": "حديقة سلام ناغازاكي",
+   "nameEn": "Nagasaki Peace Park",
+   "region": "كيوشو",
+   "regionEn": "Kyushu",
+   "city": "ناغازاكي",
+   "cityEn": "Nagasaki",
+   "category": "ثقافي",
+   "lat": 32.7737,
+   "lng": 129.863,
+   "summary": "تمثال السلام ونافورته قرب مركز انفجار القنبلة الذرية.",
+   "summaryEn": "Peace statue and fountain near the atomic bomb hypocenter.",
+   "description": "يقف تمثال السلام البرونزي رافعاً يداً نحو السماء ومشيراً بالأخرى إلى السلام، قرب نافورة السلام ومتحف القنبلة الذرية. الحديقة مكان تأمل عالمي في أهوال الحرب النووية ودعوة ناغازاكي لأن تكون آخر مدينة تتعرض لها.",
+   "history": "أُنشئت بعد قصف 9 أغسطس 1945 الذري، واكتمل تمثال السلام عام 1955.",
+   "importance": "شاهد عالمي على الذاكرة النووية ورسالة السلام.",
+   "facts": [
+    "قرب مركز انفجار 1945",
+    "تمثال السلام من عام 1955",
+    "فيها نافورة السلام"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nagasaki_%284696131594%29.jpg/1280px-Nagasaki_%284696131594%29.jpg",
+     "author": "jimmyweee",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nagasaki_(4696131594).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Nagasaki_Fountain_of_Peace.jpg/1280px-Nagasaki_Fountain_of_Peace.jpg",
+     "author": "Masgatotkaca",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nagasaki_Fountain_of_Peace.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nagasaki_Peace_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-shuri-castle",
+   "type": "landmark",
+   "name": "قلعة شوري",
+   "nameEn": "Shuri Castle",
+   "region": "أوكيناوا",
+   "regionEn": "Okinawa",
+   "city": "ناها",
+   "cityEn": "Naha",
+   "category": "أثري",
+   "lat": 26.217,
+   "lng": 127.7195,
+   "summary": "قصر ملوك ريوكيو الأحمر فوق تلال ناها.",
+   "summaryEn": "Red palace of the Ryukyu kings above Naha.",
+   "description": "تعلو أسوار القلعة الحجرية المنحنية وقاعتها الرئيسية الحمراء المزخرفة بعناصر صينية ويابانية مدينة ناها، شاهدة على مملكة ريوكيو التي تاجرت بين الصين واليابان وجنوب شرق آسيا. احترقت القاعة الرئيسية عام 2019 ويجري إعادة بنائها، والصور هنا من قبل الحريق.",
+   "history": "كانت مقر ملوك ريوكيو قروناً حتى ضم اليابان المملكة عام 1879.",
+   "importance": "قلب تراث ريوكيو العالمي ورمز أوكيناوا.",
+   "facts": [
+    "مقر مملكة ريوكيو",
+    "احترقت قاعتها عام 2019 ويعاد بناؤها",
+    "تراث عالمي ضمن مواقع ريوكيو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Naha_Okinawa_Japan_Shuri-Castle-01.jpg/1280px-Naha_Okinawa_Japan_Shuri-Castle-01.jpg",
+     "author": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Naha_Okinawa_Japan_Shuri-Castle-01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2014-02-28_Shuri_Castle%2CNaha%2COkinawa_%E9%A6%96%E9%87%8C%E5%9F%8E%EF%BC%88%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%EF%BC%89DSCF8640.jpg/1280px-2014-02-28_Shuri_Castle%2CNaha%2COkinawa_%E9%A6%96%E9%87%8C%E5%9F%8E%EF%BC%88%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%EF%BC%89DSCF8640.jpg",
+     "author": "松岡明芳",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:2014-02-28_Shuri_Castle,Naha,Okinawa_%E9%A6%96%E9%87%8C%E5%9F%8E%EF%BC%88%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%EF%BC%89DSCF8640.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Shuri_Castle"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "jp-imperial-hotel-tokyo",
+   "type": "hotel",
+   "name": "فندق إمبريال طوكيو",
+   "nameEn": "Imperial Hotel Tokyo",
+   "region": "كانتو",
+   "regionEn": "Kanto",
+   "city": "طوكيو",
+   "cityEn": "Tokyo",
+   "category": "فندق",
+   "lat": 35.67,
+   "lng": 139.758,
+   "summary": "فندق تاريخي قرب حدائق القصر الإمبراطوري وغينزا.",
+   "summaryEn": "Historic hotel near the Imperial Palace gardens and Ginza.",
+   "description": "يقع فندق إمبريال طوكيو في طوكيو ضمن منطقة كانتو، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في طوكيو يستقبل زوار منطقة كانتو.",
+   "importance": "خيار إقامة لزوار طوكيو ومعالم كانتو.",
+   "facts": [
+    "يقع في طوكيو",
+    "ضمن منطقة كانتو",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Imperial_Hotel_Tokyo.JPG/1280px-Imperial_Hotel_Tokyo.JPG",
+     "author": "Kakidai",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Imperial_Hotel_Tokyo.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Imperial_Hotel,_Tokyo"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-hotel-new-otani-tokyo",
+   "type": "hotel",
+   "name": "فندق نيو أوتاني طوكيو",
+   "nameEn": "Hotel New Otani Tokyo",
+   "region": "كانتو",
+   "regionEn": "Kanto",
+   "city": "طوكيو",
+   "cityEn": "Tokyo",
+   "category": "فندق",
+   "lat": 35.681,
+   "lng": 139.734,
+   "summary": "فندق واسع بحديقة يابانية تاريخية في أكاساكا.",
+   "summaryEn": "Large hotel with a historic Japanese garden in Akasaka.",
+   "description": "يقع فندق نيو أوتاني طوكيو في طوكيو ضمن منطقة كانتو، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في طوكيو يستقبل زوار منطقة كانتو.",
+   "importance": "خيار إقامة لزوار طوكيو ومعالم كانتو.",
+   "facts": [
+    "يقع في طوكيو",
+    "ضمن منطقة كانتو",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Hotel_New_Otani_Tokyo_Garden_Tower.JPG/1280px-Hotel_New_Otani_Tokyo_Garden_Tower.JPG",
+     "author": "Abasaa",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_New_Otani_Tokyo_Garden_Tower.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hotel_New_Otani_Tokyo"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-hotel-granvia-kyoto",
+   "type": "hotel",
+   "name": "فندق غرانفيا كيوتو",
+   "nameEn": "Hotel Granvia Kyoto",
+   "region": "كانساي",
+   "regionEn": "Kansai",
+   "city": "كيوتو",
+   "cityEn": "Kyoto",
+   "category": "فندق",
+   "lat": 34.9855,
+   "lng": 135.7585,
+   "summary": "فندق داخل مجمع محطة كيوتو الحديثة.",
+   "summaryEn": "Hotel within the modern Kyoto Station complex.",
+   "description": "يقع فندق غرانفيا كيوتو في كيوتو ضمن منطقة كانساي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في كيوتو يستقبل زوار منطقة كانساي.",
+   "importance": "خيار إقامة لزوار كيوتو ومعالم كانساي.",
+   "facts": [
+    "يقع في كيوتو",
+    "ضمن منطقة كانساي",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Hotel_Granvia_Kyoto_20111007-001.jpg/1280px-Hotel_Granvia_Kyoto_20111007-001.jpg",
+     "author": "J o",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Granvia_Kyoto_20111007-001.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hotel_Granvia_Kyoto"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-swissotel-nankai-osaka",
+   "type": "hotel",
+   "name": "فندق سويس أوتيل نانكاي أوساكا",
+   "nameEn": "Swissotel Nankai Osaka",
+   "region": "كانساي",
+   "regionEn": "Kansai",
+   "city": "أوساكا",
+   "cityEn": "Osaka",
+   "category": "فندق",
+   "lat": 34.665,
+   "lng": 135.501,
+   "summary": "فندق فوق محطة نامبا في قلب أوساكا التجاري.",
+   "summaryEn": "Hotel above Namba Station in commercial Osaka.",
+   "description": "يقع فندق سويس أوتيل نانكاي أوساكا في أوساكا ضمن منطقة كانساي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أوساكا يستقبل زوار منطقة كانساي.",
+   "importance": "خيار إقامة لزوار أوساكا ومعالم كانساي.",
+   "facts": [
+    "يقع في أوساكا",
+    "ضمن منطقة كانساي",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Swissotel_Nankai_Osaka_20051210-001.jpg/1280px-Swissotel_Nankai_Osaka_20051210-001.jpg",
+     "author": "J o",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Swissotel_Nankai_Osaka_20051210-001.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Swiss%C3%B4tel_Nankai_Osaka"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-hotel-nikko-fukuoka",
+   "type": "hotel",
+   "name": "فندق نيكو فوكوكا",
+   "nameEn": "Hotel Nikko Fukuoka",
+   "region": "كيوشو",
+   "regionEn": "Kyushu",
+   "city": "فوكوكا",
+   "cityEn": "Fukuoka",
+   "category": "فندق",
+   "lat": 33.589,
+   "lng": 130.42,
+   "summary": "فندق قرب محطة هاكاتا في فوكوكا.",
+   "summaryEn": "Hotel near Hakata Station in Fukuoka.",
+   "description": "يقع فندق نيكو فوكوكا في فوكوكا ضمن منطقة كيوشو، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في فوكوكا يستقبل زوار منطقة كيوشو.",
+   "importance": "خيار إقامة لزوار فوكوكا ومعالم كيوشو.",
+   "facts": [
+    "يقع في فوكوكا",
+    "ضمن منطقة كيوشو",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Hotel_Nikk%C5%8D_Fukuoka_18-25_Hakata-ekimae_2-ch%C5%8Dme_Hakata-ku_Fukuoka_20230907.jpg/1280px-Hotel_Nikk%C5%8D_Fukuoka_18-25_Hakata-ekimae_2-ch%C5%8Dme_Hakata-ku_Fukuoka_20230907.jpg",
+     "author": "Hirho",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Nikk%C5%8D_Fukuoka_18-25_Hakata-ekimae_2-ch%C5%8Dme_Hakata-ku_Fukuoka_20230907.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hotel_Nikko_Fukuoka"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-jr-tower-hotel-nikko-sapporo",
+   "type": "hotel",
+   "name": "فندق جي آر تاور نيكو سابورو",
+   "nameEn": "JR Tower Hotel Nikko Sapporo",
+   "region": "هوكايدو",
+   "regionEn": "Hokkaido",
+   "city": "سابورو",
+   "cityEn": "Sapporo",
+   "category": "فندق",
+   "lat": 43.068,
+   "lng": 141.351,
+   "summary": "فندق في برج محطة سابورو بإطلالات على المدينة.",
+   "summaryEn": "Hotel in the Sapporo Station tower with city views.",
+   "description": "يقع فندق جي آر تاور نيكو سابورو في سابورو ضمن منطقة هوكايدو، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سابورو يستقبل زوار منطقة هوكايدو.",
+   "importance": "خيار إقامة لزوار سابورو ومعالم هوكايدو.",
+   "facts": [
+    "يقع في سابورو",
+    "ضمن منطقة هوكايدو",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sapporo_Station"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "jp-hyatt-regency-naha-okinawa",
+   "type": "hotel",
+   "name": "فندق حياة ريجنسي ناها أوكيناوا",
+   "nameEn": "Hyatt Regency Naha Okinawa",
+   "region": "أوكيناوا",
+   "regionEn": "Okinawa",
+   "city": "ناها",
+   "cityEn": "Naha",
+   "category": "فندق",
+   "lat": 26.214,
+   "lng": 127.686,
+   "summary": "فندق قرب شارع كوكوساي في ناها.",
+   "summaryEn": "Hotel near Kokusai Street in Naha.",
+   "description": "يقع فندق حياة ريجنسي ناها أوكيناوا في ناها ضمن منطقة أوكيناوا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في ناها يستقبل زوار منطقة أوكيناوا.",
+   "importance": "خيار إقامة لزوار ناها ومعالم أوكيناوا.",
+   "facts": [
+    "يقع في ناها",
+    "ضمن منطقة أوكيناوا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Naha"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ]
+}
