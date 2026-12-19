@@ -506,3 +506,11 @@ html[data-wallpaper="night"] body{color:#fff7e6}
 .sources{opacity:1}
 html[data-theme="dark"] body{background:linear-gradient(180deg,#101d29,#14202a 45%)!important;color:#fff7e6}
 html[data-theme="dark"] .app-footer{background:linear-gradient(180deg,transparent,rgba(53,196,181,.10))}
+/* فلاتر التصنيف والمنطقة: عدّاد واضح وزر إلغاء */
+.result-line b{color:var(--teal-dark)}
+.clear-filters-btn{
+  display:inline-flex;align-items:center;gap:4px;margin-inline-start:6px;padding:3px 12px;
+  border:1px solid var(--border);border-radius:99px;background:var(--surface);
+  color:var(--teal-dark);font:inherit;font-size:.85rem;font-weight:800;cursor:pointer;vertical-align:middle;
+}
+.clear-filters-btn:active{transform:scale(.97)}

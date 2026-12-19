@@ -821,8 +821,38 @@ function matchesQuery(p, pack, query) {
 function searchPack(pack, query, limit) {
   return allPlaces(pack).filter(function (p) { return matchesQuery(p, pack, query); }).slice(0, limit || 12);
 }
+/* ---------- فلاتر التصنيف والمنطقة ----------
+   القاعدة: التصنيفات من القسم الحالي فقط (لا فنادق/مطاعم داخل المعالم)،
+   والمنطقة تُصفّي القسم الحالي وتبقى فعالة عند التنقل بين الأقسام،
+   وأي فلتر لا يعود صالحاً في الدولة/القسم الحاليين يُصفَّر وحده. */
+function sectionPlaces(pack, tab) {
+  return ((tab || state.tab) === "hotels" ? pack.hotels
+    : (tab || state.tab) === "restaurants" ? pack.restaurants : pack.landmarks) || [];
+}
+function sectionCategories(pack, tab) {
+  var cats = [];
+  sectionPlaces(pack, tab).forEach(function (pl) {
+    if (pl.category && cats.indexOf(pl.category) === -1) cats.push(pl.category);
+  });
+  return cats;
+}
+function hasActiveFilters() {
+  return !!(state.region || state.category || state.query.trim());
+}
+function clearFilters() { state.region = ""; state.category = ""; state.query = ""; }
+function validateFilters(pack) {
+  if (state.region &&
+      !(pack.regions || []).some(function (r) { return r.name === state.region; }) &&
+      !allPlaces(pack).some(function (pl) { return pl.region === state.region; })) state.region = "";
+  if (state.category && sectionCategories(pack).indexOf(state.category) === -1) state.category = "";
+}
+function clearFiltersLabel() {
+  var m = { ar: "إلغاء الفلاتر", en: "Clear filters", fr: "Effacer les filtres",
+    es: "Borrar filtros", ur: "فلٹرز صاف کریں", zh: "清除筛选" };
+  return m[state.lang] || m.en;
+}
 function filteredPlaces(pack) {
-  var list = (state.tab === "hotels" ? pack.hotels : state.tab === "restaurants" ? pack.restaurants : pack.landmarks) || [];
+  var list = sectionPlaces(pack);
   list = list.filter(function (p) {
     if (state.region && p.region !== state.region) return false;
     if (state.category && p.category !== state.category) return false;
@@ -1050,9 +1080,8 @@ function renderHome(app) {
   loadPack(state.country).then(function (pack) {
     if (current().view !== "home") return;
     var slides = heroSlides(pack);
-    var regions = (pack.regions || []).map(function (r) { return r.name; });
-    var cats = [];
-    allPlaces(pack).forEach(function (p) { if (p.category && cats.indexOf(p.category) === -1) cats.push(p.category); });
+    if (state.section && state.section !== "regions") validateFilters(pack);
+    var cats = sectionCategories(pack);
     if (state.tab === "offers") state.tab = "landmarks";
 
     var meta0 = countryMeta(state.country) || pack;
@@ -1103,12 +1132,13 @@ function renderHome(app) {
           var id = b.dataset.section;
           if (id === "offers") { openOffers(); return; }
           if (id === "plans") { nav({ view: "plans" }); return; }
-          state.section = id; state.tab = id === "regions" ? "landmarks" : id; state.category = ""; render();
+          state.section = id; if (id !== "regions") state.tab = id; render();
         });
       });
       var qs = $("#quickSearch", app);
       qs.addEventListener("change", function () {
-        state.query = qs.value.trim(); state.section = "landmarks"; state.tab = "landmarks"; render();
+        state.query = qs.value.trim(); state.region = ""; state.category = "";
+        state.section = "landmarks"; state.tab = "landmarks"; render();
       });
       $("#locateBtn", app).addEventListener("click", function () { locate(false); });
       var la = $("#locAskBtn", app); if (la) la.addEventListener("click", function () { locate(false); });
@@ -1145,8 +1175,16 @@ function renderHome(app) {
       esc(state.section === "regions" ? t("regions") : t(state.tab)) + ' · ' + esc(nameOf(meta)) + '</h2></div>' +
       (state.section === "regions" ?
         '<div class="grid">' + (pack.regions || []).map(function (r) {
+          var inRegion = function (tab) {
+            return sectionPlaces(pack, tab).filter(function (pl) { return pl.region === r.name; }).length;
+          };
+          var parts = [["landmarks", inRegion("landmarks")], ["hotels", inRegion("hotels")],
+            ["restaurants", inRegion("restaurants")]]
+            .filter(function (x) { return x[1]; })
+            .map(function (x) { return x[1] + " " + t(x[0]); });
           return '<button class="region-card" data-region="' + esc(r.name) + '"><b>' + esc(nameOf(r)) + '</b>' +
-            (r.capital ? '<small>' + esc(r.capital) + '</small>' : '') + '</button>';
+            (r.capital ? '<small>' + esc(capitalOf(r)) + '</small>' : '') +
+            '<small>' + esc(parts.join(" · ") || resultsLabel(0)) + '</small></button>';
         }).join("") + '</div>' :
       '<section class="tools"><div class="tabs" role="tablist">' +
       '<button data-tab="landmarks" class="' + (state.tab === "landmarks" ? "selected" : "") + '">' + t("landmarks") + "</button>" +
@@ -1157,18 +1195,38 @@ function renderHome(app) {
       '<input id="searchInput" type="search" placeholder="' + esc(t("search")) + '" value="' + esc(state.query) + '"></label>' +
       '<button id="locateBtn" class="locate-btn' + (state.pos ? " on" : "") + '">' + ICON.target + t("locate") + "</button></div>" +
       '<div class="filter-row">' +
-      '<select id="regionSel"><option value="">' + t("allRegions") + "</option>" +
-      (pack.regions || []).map(function (r) { return '<option' + (state.region === r.name ? " selected" : "") + ' value="' + esc(r.name) + '">' + esc(nameOf(r)) + "</option>"; }).join("") + "</select>" +
-      '<select id="catSel"><option value="">' + t("allCats") + "</option>" +
-      cats.map(function (c) { return '<option' + (state.category === c ? " selected" : "") + ' value="' + esc(c) + '">' + esc(catOf(c)) + "</option>"; }).join("") + "</select>" +
+      '<select id="regionSel" aria-label="' + esc(t("allRegions")) + '"><option value="">' + t("allRegions") + "</option>" +
+      (pack.regions || []).map(function (r) {
+        var n = sectionPlaces(pack).filter(function (pl) {
+          return pl.region === r.name && (!state.category || pl.category === state.category);
+        }).length;
+        return '<option' + (state.region === r.name ? " selected" : "") + ' value="' + esc(r.name) + '">' +
+          esc(nameOf(r)) + " (" + n + ")</option>";
+      }).join("") + "</select>" +
+      '<select id="catSel" aria-label="' + esc(t("allCats")) + '"><option value="">' + t("allCats") + "</option>" +
+      cats.map(function (c) {
+        var n = sectionPlaces(pack).filter(function (pl) {
+          return pl.category === c && (!state.region || pl.region === state.region);
+        }).length;
+        return '<option' + (state.category === c ? " selected" : "") + ' value="' + esc(c) + '">' +
+          esc(catOf(c)) + " (" + n + ")</option>";
+      }).join("") + "</select>" +
       '<select id="sortSel">' +
       '<option value="featured"' + (state.sort === "featured" ? " selected" : "") + ">" + t("sortFeatured") + "</option>" +
       '<option value="nearest"' + (state.sort === "nearest" ? " selected" : "") + ">" + t("sortNearest") + "</option>" +
       '<option value="name"' + (state.sort === "name" ? " selected" : "") + ">" + t("sortName") + "</option></select></div>" +
-      '<p class="result-line">' + resultsLabel(list.length) + " · " + esc(nameOf(pack)) +
+      '<p class="result-line"><b>' + resultsLabel(list.length) + " / " + sectionPlaces(pack).length + "</b> · " +
+      esc(t(state.tab)) + " · " + esc(nameOf(pack)) +
+      (state.region ? " · " + esc(regionNameOf(pack, state.region)) : "") +
+      (state.category ? " · " + esc(catOf(state.category)) : "") +
+      (state.query.trim() ? " · «" + esc(state.query.trim()) + "»" : "") +
+      (hasActiveFilters() ? ' <button type="button" class="clear-filters-btn" data-clear-filters>✕ ' +
+        esc(clearFiltersLabel()) + "</button>" : "") +
       ' <span class="muted">· ' + esc(t("searchHint")) + "</span></p></section>" +
       (list.length ? '<div class="grid">' + list.map(function (p) { return cardHTML(p, pack.code); }).join("") + "</div>"
-                   : '<div class="empty"><p>' + (state.tab === "restaurants" && !(pack.restaurants || []).length ? t("noRestaurants") : t("noResults")) + "</p></div>") +
+                   : '<div class="empty"><p>' + (state.tab === "restaurants" && !(pack.restaurants || []).length && !hasActiveFilters() ? t("noRestaurants") : t("noResults")) + "</p>" +
+                     (hasActiveFilters() ? '<p style="margin-top:12px"><button type="button" class="btn" data-clear-filters>' +
+                       esc(clearFiltersLabel()) + "</button></p>" : "") + "</div>") +
       (state.query.trim() ? '<p style="margin-top:14px;text-align:center"><button class="action-btn" id="suggestBtn">' + ICON.plus + t("suggestPlace") + "</button></p>" : "")) +
       '<p class="footer-note">' + t("app") + " · " + t("version") + " " + esc(CFG.version || "1.0.0") +
       ' · <a href="privacy.html">' + t("privacy") + "</a></p>";
@@ -1182,12 +1240,12 @@ function renderHome(app) {
     var ob=$("[data-open-offers]", app); if(ob) ob.addEventListener("click", openOffers);
     loadOffers().then(function(all){var n=activeOffers(all,state.country).length;var el=$("#offersCount",app);if(el)el.textContent=n?("("+n+")"):"";});
     $("[data-view-country]", app).addEventListener("click", function () { nav({ view: "country", code: state.country }); });
-    var bh = $("#backHome", app); if (bh) bh.addEventListener("click", function () { state.section = null; state.query = ""; render(); });
+    var bh = $("#backHome", app); if (bh) bh.addEventListener("click", function () { state.section = null; render(); });
     app.querySelectorAll("[data-region]").forEach(function (b) {
       b.addEventListener("click", function () { nav({ view: "region", code: state.country, region: b.dataset.region }); });
     });
     app.querySelectorAll("[data-tab]").forEach(function (b) {
-      b.addEventListener("click", function () { state.tab = b.dataset.tab; state.section = b.dataset.tab; state.category = ""; render(); });
+      b.addEventListener("click", function () { state.tab = b.dataset.tab; state.section = b.dataset.tab; render(); });
     });
     var si = $("#searchInput", app);
     if (si) si.addEventListener("input", function () {
@@ -1197,6 +1255,9 @@ function renderHome(app) {
     });
     var _rs=$("#regionSel", app); if(_rs) _rs.addEventListener("change", function (e) { state.region = e.target.value; render(); });
     var _cs=$("#catSel", app); if(_cs) _cs.addEventListener("change", function (e) { state.category = e.target.value; render(); });
+    app.querySelectorAll("[data-clear-filters]").forEach(function (b) {
+      b.addEventListener("click", function () { clearFilters(); render(); });
+    });
     var _ss=$("#sortSel", app); if(_ss) _ss.addEventListener("change", function (e) {
       state.sort = e.target.value;
       if (state.sort === "nearest" && !state.pos) locate(true); else render();
@@ -1410,7 +1471,8 @@ function renderCountry(app, code) {
       b.addEventListener("click", function () { nav({ view: "region", code: code, region: b.dataset.region }); });
     });
     $("[data-explore]", app).addEventListener("click", function () {
-      state.country = code; store.set("country", code); state.region = "";
+      state.country = code; store.set("country", code);
+      clearFilters(); state.section = null;
       stack = [{ view: "home" }]; render();
     });
   }).catch(function () { app.innerHTML = '<div class="empty">' + t("loadError") + "</div>"; });
@@ -1424,6 +1486,9 @@ function renderRegion(app, code, regionName) {
     var region = (pack.regions || []).filter(function (r) { return r.name === regionName; })[0] || { name: regionName };
     var gallery = regionImages(pack, region);
     var places = allPlaces(pack).filter(function (p) { return p.region === regionName; });
+    var regionGroups = ["landmarks", "hotels", "restaurants"].map(function (tab) {
+      return { tab: tab, items: sectionPlaces(pack, tab).filter(function (p) { return p.region === regionName; }) };
+    }).filter(function (g) { return g.items.length; });
     app.innerHTML =
       '<div class="page-head"><h1>' + esc(nameOf(region)) + "</h1>" +
       (regionTaglineOf(region) ? '<p class="muted">' + esc(regionTaglineOf(region)) + "</p>" : "") +
@@ -1447,7 +1512,10 @@ function renderRegion(app, code, regionName) {
               (c.photo.author ? '<p class="muted small">' + t("photoBy") + ": " + esc(c.photo.author) + (c.photo.license ? " · " + esc(c.photo.license) : "") + "</p>" : "") : "");
         }).join("") + "</section>" : "") +
       '<section class="section"><h2>' + t("placesInRegion") + " (" + places.length + ")</h2>" +
-      (places.length ? '<div class="grid">' + places.map(function (p) { return cardHTML(p, code); }).join("") + "</div>"
+      (places.length ? regionGroups.map(function (g) {
+          return '<h3 class="near-title">' + esc(t(g.tab)) + " (" + g.items.length + ')</h3>' +
+            '<div class="grid">' + g.items.map(function (p) { return cardHTML(p, code); }).join("") + "</div>";
+        }).join("")
                      : '<div class="empty">' + t("noResults") + "</div>") + "</section>" +
       '<p style="margin-top:16px"><button class="action-btn" id="regionListenBtn">' + ICON.sound + t("listen") + "</button> " + '<button class="action-btn" data-filter-home>' + t("explore") + "</button></p>" +
       sourcesHTML(pack.sources);
@@ -1459,7 +1527,9 @@ function renderRegion(app, code, regionName) {
                                 : [region.nameEn || region.name, prof.aboutEn].filter(Boolean).join(". "));
     });
     $("[data-filter-home]", app).addEventListener("click", function () {
-      state.country = code; store.set("country", code); state.region = regionName;
+      state.country = code; store.set("country", code);
+      state.region = regionName; state.category = ""; state.query = "";
+      state.section = "landmarks"; state.tab = "landmarks";
       stack = [{ view: "home" }]; render();
     });
   }).catch(function () { app.innerHTML = '<div class="empty">' + t("loadError") + "</div>"; });

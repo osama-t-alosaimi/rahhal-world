@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": "1.6.0",
  "updatedAt": "2026-12-20",
  "countries": [
   {
@@ -5971,149 +5971,1509 @@
      "placeName": "دير هاغبات"
     }
    ]
-  }
- ],
- "comingSoon": [
-  {
-   "code": "af",
-   "name": "أفغانستان",
-   "nameEn": "Afghanistan",
-   "flag": "flags/af.svg",
-   "region": "جنوب آسيا",
-   "regionEn": "Southern Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
-   "code": "uz",
-   "name": "أوزباكستان",
-   "nameEn": "Uzbekistan",
-   "flag": "flags/uz.svg",
-   "region": "آسيا الوسطى",
-   "regionEn": "Central Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
-   "code": "bn",
-   "name": "بروناي",
-   "nameEn": "Brunei",
-   "flag": "flags/bn.svg",
-   "region": "جنوب شرق آسيا",
-   "regionEn": "South-Eastern Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
-   "code": "bt",
-   "name": "بوتان",
-   "nameEn": "Bhutan",
-   "flag": "flags/bt.svg",
-   "region": "جنوب آسيا",
-   "regionEn": "Southern Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
-   "code": "tm",
-   "name": "تركمانستان",
-   "nameEn": "Turkmenistan",
-   "flag": "flags/tm.svg",
-   "region": "آسيا الوسطى",
-   "regionEn": "Central Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
-   "code": "tl",
-   "name": "تيمور الشرقية",
-   "nameEn": "Timor-Leste",
-   "flag": "flags/tl.svg",
-   "region": "جنوب شرق آسيا",
-   "regionEn": "South-Eastern Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
-   "code": "tj",
-   "name": "طاجيكستان",
-   "nameEn": "Tajikistan",
-   "flag": "flags/tj.svg",
-   "region": "آسيا الوسطى",
-   "regionEn": "Central Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
-  },
-  {
-   "code": "kg",
-   "name": "قيرغيزستان",
-   "nameEn": "Kyrgyzstan",
-   "flag": "flags/kg.svg",
-   "region": "آسيا الوسطى",
-   "regionEn": "Central Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
   },
   {
    "code": "kz",
    "name": "كازاخستان",
    "nameEn": "Kazakhstan",
    "flag": "flags/kz.svg",
-   "region": "آسيا الوسطى",
-   "regionEn": "Central Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
+   "capital": "أستانا",
+   "capitalEn": "Astana",
+   "tagline": "سهوب لا نهائية وأستانا المستقبلية وجبال تيان شان وطريق الحرير",
+   "taglineEn": "Endless steppe, futuristic Astana, Tian Shan mountains and the Silk Road",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/View_from_Bayterek_tower.jpg/1280px-View_from_Bayterek_tower.jpg",
+    "author": "Ken and Nyetta",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:View_from_Bayterek_tower.jpg",
+    "placeName": "برج بيتيريك"
+   },
+   "pack": "data/countries/kz.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/View_from_Bayterek_tower.jpg/1280px-View_from_Bayterek_tower.jpg",
+     "author": "Ken and Nyetta",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_from_Bayterek_tower.jpg",
+     "placeName": "برج بيتيريك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Astana_DSC04278_%287711035070%29.jpg/1280px-Astana_DSC04278_%287711035070%29.jpg",
+     "author": "jtstewart",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Astana_DSC04278_(7711035070).jpg",
+     "placeName": "خان شاتير"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0%2C_%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%A5%D0%B0%D0%B7%D1%80%D0%B5%D1%82_%D0%A1%D1%83%D0%BB%D1%82%D0%B0%D0%BD_-_panoramio_%281%29.jpg/1280px-%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0%2C_%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%A5%D0%B0%D0%B7%D1%80%D0%B5%D1%82_%D0%A1%D1%83%D0%BB%D1%82%D0%B0%D0%BD_-_panoramio_%281%29.jpg",
+     "author": "Сергей Марцынюк",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0,_%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%A5%D0%B0%D0%B7%D1%80%D0%B5%D1%82_%D0%A1%D1%83%D0%BB%D1%82%D0%B0%D0%BD_-_panoramio_(1).jpg",
+     "placeName": "مسجد حضرة سلطان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/The_Apple_Fountain_on_Kok_Tobe_in_Almaty%2C_Kazakhstan.jpg/1280px-The_Apple_Fountain_on_Kok_Tobe_in_Almaty%2C_Kazakhstan.jpg",
+     "author": "Wing",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Apple_Fountain_on_Kok_Tobe_in_Almaty,_Kazakhstan.jpg",
+     "placeName": "تل كوك توبي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Bandy_in_Medeu_Kazakhstan.JPG/1280px-Bandy_in_Medeu_Kazakhstan.JPG",
+     "author": "A.Burgermeister",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bandy_in_Medeu_Kazakhstan.JPG",
+     "placeName": "حلبة ميديو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Big_Almaty_Lake_in_the_Trans-Ili_Alatau_Mountains%2C_Kazakhstan.jpg/1280px-Big_Almaty_Lake_in_the_Trans-Ili_Alatau_Mountains%2C_Kazakhstan.jpg",
+     "author": "Vikas Tanwar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Almaty_Lake_in_the_Trans-Ili_Alatau_Mountains,_Kazakhstan.jpg",
+     "placeName": "بحيرة ألماتي الكبيرة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/210722_Charyn_Canyon1.jpg/960px-210722_Charyn_Canyon1.jpg",
+     "author": "Jjm2311",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:210722_Charyn_Canyon1.jpg",
+     "placeName": "أخدود تشارين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Kolsai_lakes.jpg/1280px-Kolsai_lakes.jpg",
+     "author": "Dimash Kenesbek",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kolsai_lakes.jpg",
+     "placeName": "بحيرات كولساي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Petroglyphs_in_Tamgaly%2C_Kazakhstan_02.jpg/1280px-Petroglyphs_in_Tamgaly%2C_Kazakhstan_02.jpg",
+     "author": "Ninaras",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Petroglyphs_in_Tamgaly,_Kazakhstan_02.jpg",
+     "placeName": "نقوش تامغالي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mausoleum_of_Khoja_Ahmed_Yasawi_in_Hazrat-e_Turkestan%2C_Kazakhstan.jpg/1280px-Mausoleum_of_Khoja_Ahmed_Yasawi_in_Hazrat-e_Turkestan%2C_Kazakhstan.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Khoja_Ahmed_Yasawi_in_Hazrat-e_Turkestan,_Kazakhstan.jpg",
+     "placeName": "ضريح خوجا أحمد يسوي"
+    }
+   ],
+   "counts": {
+    "landmarks": 16,
+    "hotels": 7,
+    "restaurants": 3,
+    "regions": 9,
+    "photos": 30,
+    "gallery": 10,
+    "regionPhotos": 14
+   }
   },
   {
-   "code": "kh",
-   "name": "كمبوديا",
-   "nameEn": "Cambodia",
-   "flag": "flags/kh.svg",
-   "region": "جنوب شرق آسيا",
-   "regionEn": "South-Eastern Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
+   "code": "uz",
+   "name": "أوزباكستان",
+   "nameEn": "Uzbekistan",
+   "flag": "flags/uz.svg",
+   "capital": "طشقند",
+   "capitalEn": "Tashkent",
+   "tagline": "سمرقند وبخارى وخيوة: قباب فيروزية على طريق الحرير",
+   "taglineEn": "Samarkand, Bukhara and Khiva: turquoise domes on the Silk Road",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Registan_02.jpg/1280px-Registan_02.jpg",
+    "author": "Bgag",
+    "license": "CC0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Registan_02.jpg",
+    "placeName": "الريغستان"
+   },
+   "pack": "data/countries/uz.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Registan_02.jpg/1280px-Registan_02.jpg",
+     "author": "Bgag",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Registan_02.jpg",
+     "placeName": "الريغستان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/ShrineofAmirTimur.jpg/1280px-ShrineofAmirTimur.jpg",
+     "author": "Willard84",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:ShrineofAmirTimur.jpg",
+     "placeName": "ضريح غور أمير"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Shah-i-Zinda_03.jpg/1280px-Shah-i-Zinda_03.jpg",
+     "author": "Bgag",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shah-i-Zinda_03.jpg",
+     "placeName": "شاه زنده"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Inner_courtyard_of_Kalyan_Mosque.jpg/1280px-Inner_courtyard_of_Kalyan_Mosque.jpg",
+     "author": "Erik Albers",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Inner_courtyard_of_Kalyan_Mosque.jpg",
+     "placeName": "مجمع بوي كلان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Ark_of_Bukhara_20.jpg/1280px-Ark_of_Bukhara_20.jpg",
+     "author": "Nassima Chahboun",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ark_of_Bukhara_20.jpg",
+     "placeName": "قلعة بخارى"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Chor_Minor_mosque_%28%D0%A7%D0%BE%D1%80-%D0%9C%D0%B8%D0%BD%D0%BE%D1%80%2C_%D0%91%D1%83%D1%85%D0%B0%D1%80%D0%B0%29.jpg/1280px-Chor_Minor_mosque_%28%D0%A7%D0%BE%D1%80-%D0%9C%D0%B8%D0%BD%D0%BE%D1%80%2C_%D0%91%D1%83%D1%85%D0%B0%D1%80%D0%B0%29.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chor_Minor_mosque_(%D0%A7%D0%BE%D1%80-%D0%9C%D0%B8%D0%BD%D0%BE%D1%80,_%D0%91%D1%83%D1%85%D0%B0%D1%80%D0%B0).jpg",
+     "placeName": "تشور منار"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Ceiling_in_Kukeldash_Madrassa_Bukhara_03.jpg/1280px-Ceiling_in_Kukeldash_Madrassa_Bukhara_03.jpg",
+     "author": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ceiling_in_Kukeldash_Madrassa_Bukhara_03.jpg",
+     "placeName": "ليابي حوض"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%D0%A1%D1%82%D0%B5%D0%BD%D0%B0_%D0%98%D1%87%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D1%8B_%28Ichan-kal%E2%80%99a_devori%2C_Itchan_Kala_walls%29.jpg/1280px-%D0%A1%D1%82%D0%B5%D0%BD%D0%B0_%D0%98%D1%87%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D1%8B_%28Ichan-kal%E2%80%99a_devori%2C_Itchan_Kala_walls%29.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B5%D0%BD%D0%B0_%D0%98%D1%87%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D1%8B_(Ichan-kal%E2%80%99a_devori,_Itchan_Kala_walls).jpg",
+     "placeName": "إيتشان قلعة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Kaltaminor%2C_Khiva_%28%D0%9C%D0%B8%D0%BD%D0%B0%D1%80%D0%B5%D1%82_%D0%9A%D0%B0%D0%BB%D1%8C%D1%82%D0%B0_%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%29.jpg/1280px-Kaltaminor%2C_Khiva_%28%D0%9C%D0%B8%D0%BD%D0%B0%D1%80%D0%B5%D1%82_%D0%9A%D0%B0%D0%BB%D1%8C%D1%82%D0%B0_%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%29.jpg",
+     "author": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kaltaminor,_Khiva_(%D0%9C%D0%B8%D0%BD%D0%B0%D1%80%D0%B5%D1%82_%D0%9A%D0%B0%D0%BB%D1%8C%D1%82%D0%B0_%D0%BC%D0%B8%D0%BD%D0%B0%D1%80).jpg",
+     "placeName": "منارة كالتا منار"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Chorsu_Bazaar_in_Tashkent.jpg/1280px-Chorsu_Bazaar_in_Tashkent.jpg",
+     "author": "Adam Harangozó",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chorsu_Bazaar_in_Tashkent.jpg",
+     "placeName": "بازار تشورسو"
+    }
+   ],
+   "counts": {
+    "landmarks": 16,
+    "hotels": 7,
+    "restaurants": 3,
+    "regions": 8,
+    "photos": 31,
+    "gallery": 10,
+    "regionPhotos": 16
+   }
   },
   {
-   "code": "kp",
-   "name": "كوريا الشمالية",
-   "nameEn": "North Korea",
-   "flag": "flags/kp.svg",
-   "region": "شرق آسيا",
-   "regionEn": "Eastern Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
+   "code": "kg",
+   "name": "قيرغيزستان",
+   "nameEn": "Kyrgyzstan",
+   "flag": "flags/kg.svg",
+   "capital": "بيشكيك",
+   "capitalEn": "Bishkek",
+   "tagline": "بحيرة إيسيك كول وجبال تيان شان وخيام اليورت والفرسان",
+   "taglineEn": "Lake Issyk-Kul, Tian Shan peaks, yurts and horsemen",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bishkek_P9170507_014_%2840103613941%29.jpg/1280px-Bishkek_P9170507_014_%2840103613941%29.jpg",
+    "author": "t_y_l",
+    "license": "CC BY-SA 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bishkek_P9170507_014_(40103613941).jpg",
+    "placeName": "ساحة ألا تو"
+   },
+   "pack": "data/countries/kg.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bishkek_P9170507_014_%2840103613941%29.jpg/1280px-Bishkek_P9170507_014_%2840103613941%29.jpg",
+     "author": "t_y_l",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bishkek_P9170507_014_(40103613941).jpg",
+     "placeName": "ساحة ألا تو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Burana_Tower_site_04.jpg/1280px-Burana_Tower_site_04.jpg",
+     "author": "Bgag",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Burana_Tower_site_04.jpg",
+     "placeName": "برج بورانا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Ala_Archa_2.JPG/1280px-Ala_Archa_2.JPG",
+     "author": "Mass Ave 975",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ala_Archa_2.JPG",
+     "placeName": "منتزه ألا أرتشا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/20141010_Kyrgyzstan_1169_Lake_Issyk-Kul_%2815635724474%29.jpg/1280px-20141010_Kyrgyzstan_1169_Lake_Issyk-Kul_%2815635724474%29.jpg",
+     "author": "Dan Lundberg",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20141010_Kyrgyzstan_1169_Lake_Issyk-Kul_(15635724474).jpg",
+     "placeName": "بحيرة إيسيك كول"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Jeti-%C3%96g%C3%BCz_Rocks_-_Issyk-Kul_Region%2C_Jeti-Oguz_District.jpg/1280px-Jeti-%C3%96g%C3%BCz_Rocks_-_Issyk-Kul_Region%2C_Jeti-Oguz_District.jpg",
+     "author": "Jiří Komárek",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jeti-%C3%96g%C3%BCz_Rocks_-_Issyk-Kul_Region,_Jeti-Oguz_District.jpg",
+     "placeName": "جيتي أوغوز"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Canyon_de_Skazka.jpg/1280px-Canyon_de_Skazka.jpg",
+     "author": "Humbie78",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Canyon_de_Skazka.jpg",
+     "placeName": "أخدود سكازكا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Tash_Rabat_in_mountains.jpg/1280px-Tash_Rabat_in_mountains.jpg",
+     "author": "Firespeaker",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tash_Rabat_in_mountains.jpg",
+     "placeName": "تاش رابات"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Kyrgyzstan_yurts_at_Song_Kul_%2848221119097%29.jpg/1280px-Kyrgyzstan_yurts_at_Song_Kul_%2848221119097%29.jpg",
+     "author": "Kalpak Travel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kyrgyzstan_yurts_at_Song_Kul_(48221119097).jpg",
+     "placeName": "بحيرة سونغ كول"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Building_at_Sulayman_Mountain_in_Osh.jpg/1280px-Building_at_Sulayman_Mountain_in_Osh.jpg",
+     "author": "Adam Harangozó",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Building_at_Sulayman_Mountain_in_Osh.jpg",
+     "placeName": "جبل سليمان تو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Uzgen_Minaret.jpg/1280px-Uzgen_Minaret.jpg",
+     "author": "Ekrem Canli",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Uzgen_Minaret.jpg",
+     "placeName": "مئذنة أوزغن"
+    }
+   ],
+   "counts": {
+    "landmarks": 16,
+    "hotels": 7,
+    "restaurants": 3,
+    "regions": 8,
+    "photos": 28,
+    "gallery": 10,
+    "regionPhotos": 17
+   }
   },
   {
-   "code": "la",
-   "name": "لاوس",
-   "nameEn": "Laos",
-   "flag": "flags/la.svg",
-   "region": "جنوب شرق آسيا",
-   "regionEn": "South-Eastern Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
+   "code": "tj",
+   "name": "طاجيكستان",
+   "nameEn": "Tajikistan",
+   "flag": "flags/tj.svg",
+   "capital": "دوشنبه",
+   "capitalEn": "Dushanbe",
+   "tagline": "جبال بامير وفان وطريق بامير السريع وبحيرات فيروزية",
+   "taglineEn": "Pamir and Fann mountains, the Pamir Highway and turquoise lakes",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Ustod_Rudaki_Park_and_Palace_of_the_Nation_in_Dushanbe_-_panoramio.jpg/1280px-Ustod_Rudaki_Park_and_Palace_of_the_Nation_in_Dushanbe_-_panoramio.jpg",
+    "author": "Maris Teteris",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Ustod_Rudaki_Park_and_Palace_of_the_Nation_in_Dushanbe_-_panoramio.jpg",
+    "placeName": "حديقة روداكي وتمثال سوموني"
+   },
+   "pack": "data/countries/tj.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Ustod_Rudaki_Park_and_Palace_of_the_Nation_in_Dushanbe_-_panoramio.jpg/1280px-Ustod_Rudaki_Park_and_Palace_of_the_Nation_in_Dushanbe_-_panoramio.jpg",
+     "author": "Maris Teteris",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ustod_Rudaki_Park_and_Palace_of_the_Nation_in_Dushanbe_-_panoramio.jpg",
+     "placeName": "حديقة روداكي وتمثال سوموني"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Dushanbe_-_National_Museum_of_Antiquities_-_Takhti_Sangin_Site.jpg/1280px-Dushanbe_-_National_Museum_of_Antiquities_-_Takhti_Sangin_Site.jpg",
+     "author": "Jeffrey C Rozwadowski",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dushanbe_-_National_Museum_of_Antiquities_-_Takhti_Sangin_Site.jpg",
+     "placeName": "المتحف الوطني الطاجيكي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Kohi_Navruz_%28Navruz_Palace%29_in_Dushanbe%2C_Tajikistan_%28G_gpJOZc7q4%29.jpg/1280px-Kohi_Navruz_%28Navruz_Palace%29_in_Dushanbe%2C_Tajikistan_%28G_gpJOZc7q4%29.jpg",
+     "author": "Sorbon689",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kohi_Navruz_(Navruz_Palace)_in_Dushanbe,_Tajikistan_(G_gpJOZc7q4).jpg",
+     "placeName": "قصر نوروز"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Gissar_%28Hisor%29_fortress_-_panoramio.jpg/1280px-Gissar_%28Hisor%29_fortress_-_panoramio.jpg",
+     "author": "Maris Teteris",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gissar_(Hisor)_fortress_-_panoramio.jpg",
+     "placeName": "قلعة حصار"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Iskander-kul%2C_Tajikistan.JPG/1280px-Iskander-kul%2C_Tajikistan.JPG",
+     "author": "Rjruiziii",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Iskander-kul,_Tajikistan.JPG",
+     "placeName": "بحيرة إسكندركول"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Panjakent%2CRudakiMuseum.jpg/1280px-Panjakent%2CRudakiMuseum.jpg",
+     "author": "Bertramz",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Panjakent,RudakiMuseum.jpg",
+     "placeName": "بنجكنت القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sarazm%2Carea12-W.jpg/1280px-Sarazm%2Carea12-W.jpg",
+     "author": "Bertramz",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sarazm,area12-W.jpg",
+     "placeName": "سارازم"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Historical_Museum_of_Sughd_Region.jpg/1280px-Historical_Museum_of_Sughd_Region.jpg",
+     "author": "Zack Knowles",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Historical_Museum_of_Sughd_Region.jpg",
+     "placeName": "قلعة خوجند"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Arbob_Palace.jpg/1280px-Arbob_Palace.jpg",
+     "author": "Tuyuhun",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Arbob_Palace.jpg",
+     "placeName": "قصر أرباب"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ancient_Town_Khulbuk%2C_Tajikistan_%2828912837737%29.jpg/1280px-Ancient_Town_Khulbuk%2C_Tajikistan_%2828912837737%29.jpg",
+     "author": "Ninara from Helsinki, Finland",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ancient_Town_Khulbuk,_Tajikistan_(28912837737).jpg",
+     "placeName": "قلعة هولبوك"
+    }
+   ],
+   "counts": {
+    "landmarks": 16,
+    "hotels": 7,
+    "restaurants": 3,
+    "regions": 6,
+    "photos": 29,
+    "gallery": 10,
+    "regionPhotos": 15
+   }
+  },
+  {
+   "code": "tm",
+   "name": "تركمانستان",
+   "nameEn": "Turkmenistan",
+   "flag": "flags/tm.svg",
+   "capital": "عشق آباد",
+   "capitalEn": "Ashgabat",
+   "tagline": "عشق آباد البيضاء وحفرة دارفازا النارية ومرو القديمة",
+   "taglineEn": "White-marble Ashgabat, Darvaza fire crater and ancient Merv",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/View_of_Ashgabat_from_Arch_of_Neutrality_%2841652998734%29.jpg/1280px-View_of_Ashgabat_from_Arch_of_Neutrality_%2841652998734%29.jpg",
+    "author": "John Pavelka from Austin, TX, USA",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Ashgabat_from_Arch_of_Neutrality_(41652998734).jpg",
+    "placeName": "نصب الحياد"
+   },
+   "pack": "data/countries/tm.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/View_of_Ashgabat_from_Arch_of_Neutrality_%2841652998734%29.jpg/1280px-View_of_Ashgabat_from_Arch_of_Neutrality_%2841652998734%29.jpg",
+     "author": "John Pavelka from Austin, TX, USA",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Ashgabat_from_Arch_of_Neutrality_(41652998734).jpg",
+     "placeName": "نصب الحياد"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/10000_manat._T%C3%BCrkmenistan%2C_2003_b.jpg/1280px-10000_manat._T%C3%BCrkmenistan%2C_2003_b.jpg",
+     "author": "Central Bank of Turkmenistan",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:10000_manat._T%C3%BCrkmenistan,_2003_b.jpg",
+     "placeName": "نصب الاستقلال"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Murli_Deora_visiting_Gypjak_Mosque%2C_Ashgabat_the_biggest_mosque_in_Central_Asia_on_the_occasion_of_India%2C_Afghanistan%2C_Pakistan.jpg/1280px-Murli_Deora_visiting_Gypjak_Mosque%2C_Ashgabat_the_biggest_mosque_in_Central_Asia_on_the_occasion_of_India%2C_Afghanistan%2C_Pakistan.jpg",
+     "author": "Ministry of Petroleum and Natural Gas",
+     "license": "GODL-India",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Murli_Deora_visiting_Gypjak_Mosque,_Ashgabat_the_biggest_mosque_in_Central_Asia_on_the_occasion_of_India,_Afghanistan,_Pakistan.jpg",
+     "placeName": "مسجد تركمانباشي روحي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Architectural_pieces_from_old_Nisa%2C_2nd_cent._BCE%3B_National_Museum_of_History%2C_Ashgabat%2C_Turkmenistan.jpg/1280px-Architectural_pieces_from_old_Nisa%2C_2nd_cent._BCE%3B_National_Museum_of_History%2C_Ashgabat%2C_Turkmenistan.jpg",
+     "author": "Richard Mortel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Architectural_pieces_from_old_Nisa,_2nd_cent._BCE;_National_Museum_of_History,_Ashgabat,_Turkmenistan.jpg",
+     "placeName": "المتحف الوطني التركماني"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Nisa-Entrance-2015.JPG/1280px-Nisa-Entrance-2015.JPG",
+     "author": "Bjørn Christian Tørrissen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nisa-Entrance-2015.JPG",
+     "placeName": "نيسا القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Darvasa_gas_crater_panorama.jpg/1280px-Darvasa_gas_crater_panorama.jpg",
+     "author": "Tormod Sandtorv",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Darvasa_gas_crater_panorama.jpg",
+     "placeName": "حفرة دارفازا الغازية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Cyark_merv_2.jpg/1280px-Cyark_merv_2.jpg",
+     "author": "CyArk",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cyark_merv_2.jpg",
+     "placeName": "مرو القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/BMAC_bronze_tools.jpg/1280px-BMAC_bronze_tools.jpg",
+     "author": "Berger, Kaniuth, Boroffka, Brügmann, Kraus, Lutz, Teufer, Wittke and Pernicka",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:BMAC_bronze_tools.jpg",
+     "placeName": "غونور تيبي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/KonyeUrgenchMausoleum.jpg/1280px-KonyeUrgenchMausoleum.jpg",
+     "author": "Doron",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:KonyeUrgenchMausoleum.jpg",
+     "placeName": "كونيا أورغينتش"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Turkmenistan_-_Yangykala_Canyon.jpg/1280px-Turkmenistan_-_Yangykala_Canyon.jpg",
+     "author": "Kalpak Travel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Turkmenistan_-_Yangykala_Canyon.jpg",
+     "placeName": "أخاديد يانغيكالا"
+    }
+   ],
+   "counts": {
+    "landmarks": 15,
+    "hotels": 7,
+    "restaurants": 3,
+    "regions": 6,
+    "photos": 21,
+    "gallery": 10,
+    "regionPhotos": 12
+   }
+  },
+  {
+   "code": "af",
+   "name": "أفغانستان",
+   "nameEn": "Afghanistan",
+   "flag": "flags/af.svg",
+   "capital": "كابل",
+   "capitalEn": "Kabul",
+   "tagline": "جبال هندوكوش ومئذنة جام وباميان وهرات الفيروزية",
+   "taglineEn": "Hindu Kush peaks, the Minaret of Jam, Bamiyan and turquoise Herat",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Babur_supervising_the_laying_out_of_the_Garden_of_Fidelity_in_Kabul_%28facing_double_page%29.jpg/1280px-Babur_supervising_the_laying_out_of_the_Garden_of_Fidelity_in_Kabul_%28facing_double_page%29.jpg",
+    "author": "1589-90 artist",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Babur_supervising_the_laying_out_of_the_Garden_of_Fidelity_in_Kabul_(facing_double_page).jpg",
+    "placeName": "حدائق بابور"
+   },
+   "pack": "data/countries/af.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Babur_supervising_the_laying_out_of_the_Garden_of_Fidelity_in_Kabul_%28facing_double_page%29.jpg/1280px-Babur_supervising_the_laying_out_of_the_Garden_of_Fidelity_in_Kabul_%28facing_double_page%29.jpg",
+     "author": "1589-90 artist",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Babur_supervising_the_laying_out_of_the_Garden_of_Fidelity_in_Kabul_(facing_double_page).jpg",
+     "placeName": "حدائق بابور"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Herat_Friday_Mosque%2C_1916%2C_Niedermayer.jpg/1280px-Herat_Friday_Mosque%2C_1916%2C_Niedermayer.jpg",
+     "author": "Oskar Ritter von Niedermayer (8 November 1885 – 25 September 1948)",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Herat_Friday_Mosque,_1916,_Niedermayer.jpg",
+     "placeName": "المسجد الجامع في هرات"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Minaret_of_jam_2009_ghor.jpg",
+     "author": "david adamec",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Minaret_of_jam_2009_ghor.jpg",
+     "placeName": "مئذنة جام"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Flickr_-_DVIDSHUB_-_Giant_standing_Buddhas_of_Bamiyan_still_cast_shadows_%28Image_2_of_8%29.jpg/1280px-Flickr_-_DVIDSHUB_-_Giant_standing_Buddhas_of_Bamiyan_still_cast_shadows_%28Image_2_of_8%29.jpg",
+     "author": "Sgt. Ken Scar",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Flickr_-_DVIDSHUB_-_Giant_standing_Buddhas_of_Bamiyan_still_cast_shadows_(Image_2_of_8).jpg",
+     "placeName": "تماثيل بوذا باميان"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Lake_Band-e-Amir.jpg",
+     "author": "Carl Montgomery",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Band-e-Amir.jpg",
+     "placeName": "بحيرات بند أمير"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Blue_Mosque_%28general_view%29%2C_Mazar-i_Sharif%2C_Afghanistan.jpg",
+     "author": "Saeedeh Joshaghani et al.",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Blue_Mosque_(general_view),_Mazar-i_Sharif,_Afghanistan.jpg",
+     "placeName": "المسجد الأزرق في مزار الشريف"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Minaret_of_Bahram_Shah_%28with_Minaret_of_Mas%27ud_III_in_the_background%29._Ghazni%2C_Afghanistan_2014.jpg/1280px-Minaret_of_Bahram_Shah_%28with_Minaret_of_Mas%27ud_III_in_the_background%29._Ghazni%2C_Afghanistan_2014.jpg",
+     "author": "AhmadElhan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Minaret_of_Bahram_Shah_(with_Minaret_of_Mas%27ud_III_in_the_background)._Ghazni,_Afghanistan_2014.jpg",
+     "placeName": "منارتا غزني"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Cheval_Wakhan_corridor_2.jpg/1280px-Cheval_Wakhan_corridor_2.jpg",
+     "author": "Benoît Vicart",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cheval_Wakhan_corridor_2.jpg",
+     "placeName": "ممر واخان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Panjshir_River_Valley_in_May_2011.jpg/1280px-Panjshir_River_Valley_in_May_2011.jpg",
+     "author": "Master Sgt. Michael O'Connor (U.S. armed forces)",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Panjshir_River_Valley_in_May_2011.jpg",
+     "placeName": "وادي بنجشير"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Darul-Aman_Palace_in_2002.jpg/1280px-Darul-Aman_Palace_in_2002.jpg",
+     "author": "Cpl Matthew Roberson, USMC/USAID",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Darul-Aman_Palace_in_2002.jpg",
+     "placeName": "قصر دار الأمان"
+    }
+   ],
+   "counts": {
+    "landmarks": 16,
+    "hotels": 7,
+    "restaurants": 3,
+    "regions": 9,
+    "photos": 35,
+    "gallery": 10,
+    "regionPhotos": 16
+   }
   },
   {
    "code": "mn",
    "name": "منغوليا",
    "nameEn": "Mongolia",
    "flag": "flags/mn.svg",
-   "region": "شرق آسيا",
-   "regionEn": "Eastern Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
+   "capital": "أولان باتور",
+   "capitalEn": "Ulaanbaatar",
+   "tagline": "سهوب لا نهائية وخيام غير وصحراء غوبي وجنكيز خان",
+   "taglineEn": "Endless steppe, ger camps, the Gobi Desert and Genghis Khan",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Genghis_Khan_Equestrian_Statue_2011.jpg/1280px-Genghis_Khan_Equestrian_Statue_2011.jpg",
+    "author": "Chinneeb",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Genghis_Khan_Equestrian_Statue_2011.jpg",
+    "placeName": "تمثال جنكيز خان الفروسي"
+   },
+   "pack": "data/countries/mn.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Genghis_Khan_Equestrian_Statue_2011.jpg/1280px-Genghis_Khan_Equestrian_Statue_2011.jpg",
+     "author": "Chinneeb",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Genghis_Khan_Equestrian_Statue_2011.jpg",
+     "placeName": "تمثال جنكيز خان الفروسي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lama_in_the_Gandan_Monastery_in_Ulan_Bator%2C_Mongolia%2C_1981.jpg/1280px-Lama_in_the_Gandan_Monastery_in_Ulan_Bator%2C_Mongolia%2C_1981.jpg",
+     "author": "Hans Bernhard (Schnobby)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lama_in_the_Gandan_Monastery_in_Ulan_Bator,_Mongolia,_1981.jpg",
+     "placeName": "دير غاندان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Erdene_Zuu_Monastery_08.jpg/1280px-Erdene_Zuu_Monastery_08.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Erdene_Zuu_Monastery_08.jpg",
+     "placeName": "دير إرديني زو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Khuvsgul_Lake.jpg/1280px-Khuvsgul_Lake.jpg",
+     "author": "Teo Romera",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Khuvsgul_Lake.jpg",
+     "placeName": "بحيرة خوفسغول"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Khongoryn_Els_08.jpg/1280px-Khongoryn_Els_08.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Khongoryn_Els_08.jpg",
+     "placeName": "كثبان خونغور"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Resized_pan-flaming-cropped2.jpg/1280px-Resized_pan-flaming-cropped2.jpg",
+     "author": "Zoharby",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Resized_pan-flaming-cropped2.jpg",
+     "placeName": "منحدرات بايانزاغ المشتعلة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Ovoos_in_Gorkhi-Terelj_National_Park_%283%29.JPG/1280px-Ovoos_in_Gorkhi-Terelj_National_Park_%283%29.JPG",
+     "author": "PIERRE ANDRE LECLERCQ",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ovoos_in_Gorkhi-Terelj_National_Park_(3).JPG",
+     "placeName": "حديقة غورخي تيريليج الوطنية"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Burkhan_Khaldun_mount2.jpg",
+     "author": "Ganzorig Gavaa",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Burkhan_Khaldun_mount2.jpg",
+     "placeName": "جبل بورخان خالدون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/S%C3%BCkhbaatar_Square.jpg/1280px-S%C3%BCkhbaatar_Square.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:S%C3%BCkhbaatar_Square.jpg",
+     "placeName": "ساحة سوخباتار"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Altai_Tavan_Bogd_-_panoramio.jpg/1280px-Altai_Tavan_Bogd_-_panoramio.jpg",
+     "author": "Mongolia Expeditions…",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Altai_Tavan_Bogd_-_panoramio.jpg",
+     "placeName": "جبال ألتاي تافان بوغد"
+    }
+   ],
+   "counts": {
+    "landmarks": 16,
+    "hotels": 7,
+    "restaurants": 3,
+    "regions": 8,
+    "photos": 35,
+    "gallery": 10,
+    "regionPhotos": 13
+   }
+  },
+  {
+   "code": "bt",
+   "name": "بوتان",
+   "nameEn": "Bhutan",
+   "flag": "flags/bt.svg",
+   "capital": "تيمبو",
+   "capitalEn": "Thimphu",
+   "tagline": "دير عش النمر ودزونغات بيضاء وسعادة وطنية إجمالية",
+   "taglineEn": "Tiger's Nest monastery, white dzongs and Gross National Happiness",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/1280px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg",
+    "author": "Original:  Nina R from Africa\n\nDerivative work:  UnpetitproleX",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+    "placeName": "دير عش النمر"
+   },
+   "pack": "data/countries/bt.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/1280px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg",
+     "author": "Original:  Nina R from Africa\n\nDerivative work:  UnpetitproleX",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+     "placeName": "دير عش النمر"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Punakha_Dzong%2C_Bhutan_02.jpg/1280px-Punakha_Dzong%2C_Bhutan_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Punakha_Dzong,_Bhutan_02.jpg",
+     "placeName": "دزونغ بوناخا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Buddha_Dordenma_statue%2C_Thimphu_06.jpg/1280px-Buddha_Dordenma_statue%2C_Thimphu_06.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Buddha_Dordenma_statue,_Thimphu_06.jpg",
+     "placeName": "تمثال بوذا دوردينما"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Some_of_108_chortens%2C_Dochula_pass.jpg/1280px-Some_of_108_chortens%2C_Dochula_pass.jpg",
+     "author": "Stephen Shephard",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Some_of_108_chortens,_Dochula_pass.jpg",
+     "placeName": "ممر دوتشولا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Trongsa-Dzong-124-2015-gje.jpg/1280px-Trongsa-Dzong-124-2015-gje.jpg",
+     "author": "Gerd Eichmann",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Trongsa-Dzong-124-2015-gje.jpg",
+     "placeName": "دزونغ ترونغسا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Rinpung_Dzong_Paro_2007-11-11_CJF.JPG/1280px-Rinpung_Dzong_Paro_2007-11-11_CJF.JPG",
+     "author": "Christopher Fynn",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Rinpung_Dzong_Paro_2007-11-11_CJF.JPG",
+     "placeName": "دزونغ بارو رينبونغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Tashichho_Dzong%2C_Bhutan_02.jpg/1280px-Tashichho_Dzong%2C_Bhutan_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tashichho_Dzong,_Bhutan_02.jpg",
+     "placeName": "تاشيتشو دزونغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Gangtey_Monastery_Bhutan_2001.JPG/1280px-Gangtey_Monastery_Bhutan_2001.JPG",
+     "author": "Christopher J. Fynn",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gangtey_Monastery_Bhutan_2001.JPG",
+     "placeName": "دير غانغتي ووادي فوبجيكا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bumthang-Jambay_Lhakhang-06-2015-gje.jpg/1280px-Bumthang-Jambay_Lhakhang-06-2015-gje.jpg",
+     "author": "Gerd Eichmann",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bumthang-Jambay_Lhakhang-06-2015-gje.jpg",
+     "placeName": "معبد جامباي لاخانغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Mount_Jomolhari_2016.jpg/1280px-Mount_Jomolhari_2016.jpg",
+     "author": "Martyn Smith",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Jomolhari_2016.jpg",
+     "placeName": "جبل جومولهاري"
+    }
+   ],
+   "counts": {
+    "landmarks": 16,
+    "hotels": 7,
+    "restaurants": 3,
+    "regions": 8,
+    "photos": 33,
+    "gallery": 10,
+    "regionPhotos": 13
+   }
+  },
+  {
+   "code": "kh",
+   "name": "كمبوديا",
+   "nameEn": "Cambodia",
+   "flag": "flags/kh.svg",
+   "capital": "بنوم بنه",
+   "capitalEn": "Phnom Penh",
+   "tagline": "أنغكور وات ووجوه بايون وبحيرة تونلي ساب وجزر بيضاء",
+   "taglineEn": "Angkor Wat, Bayon faces, Tonlé Sap lake and white islands",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Angkor_Wat_with_its_reflection_%28cropped%29.jpg/1280px-Angkor_Wat_with_its_reflection_%28cropped%29.jpg",
+    "author": "Satdeep Gill",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
+    "placeName": "أنغكور وات"
+   },
+   "pack": "data/countries/kh.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Angkor_Wat_with_its_reflection_%28cropped%29.jpg/1280px-Angkor_Wat_with_its_reflection_%28cropped%29.jpg",
+     "author": "Satdeep Gill",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
+     "placeName": "أنغكور وات"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Bayon%2C_Angkor_Thom%2C_Camboya%2C_2013-08-17%2C_DD_37.JPG/1280px-Bayon%2C_Angkor_Thom%2C_Camboya%2C_2013-08-17%2C_DD_37.JPG",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bayon,_Angkor_Thom,_Camboya,_2013-08-17,_DD_37.JPG",
+     "placeName": "معبد بايون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Cambodge_Garuda_in_Ta_Prohm_Temple_%281%29.jpg/1280px-Cambodge_Garuda_in_Ta_Prohm_Temple_%281%29.jpg",
+     "author": "Pierre André Leclercq",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cambodge_Garuda_in_Ta_Prohm_Temple_(1).jpg",
+     "placeName": "معبد تا بروم"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Royal_Palace%2C_Phnom_Penh_Cambodia_1.jpg/1280px-Royal_Palace%2C_Phnom_Penh_Cambodia_1.jpg",
+     "author": "Hanay",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Royal_Palace,_Phnom_Penh_Cambodia_1.jpg",
+     "placeName": "القصر الملكي في بنوم بنه"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Preah_Vihear_Cambodia_004.jpg",
+     "author": "Tetsuya Kitahata",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Preah_Vihear_Cambodia_004.jpg",
+     "placeName": "معبد برياه فيهير"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Koh_Rong_Sanloem_estuary.jpg/1280px-Koh_Rong_Sanloem_estuary.jpg",
+     "author": "Wikirictor",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Koh_Rong_Sanloem_estuary.jpg",
+     "placeName": "جزيرة كوه رونغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Reliefs_of_Shiva_Dancing_%28Banteay_Srei%29.jpg/1280px-Reliefs_of_Shiva_Dancing_%28Banteay_Srei%29.jpg",
+     "author": "Pierre André Leclercq",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Reliefs_of_Shiva_Dancing_(Banteay_Srei).jpg",
+     "placeName": "معبد بانتياي سري"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/2016_Phnom_Penh%2C_Wat_Phnom_%2807%29.jpg/1280px-2016_Phnom_Penh%2C_Wat_Phnom_%2807%29.jpg",
+     "author": "Marcin Konsek",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Wat_Phnom_(07).jpg",
+     "placeName": "وات بنوم"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Bokor_palace_hotel_Cambodia.jpg/1280px-Bokor_palace_hotel_Cambodia.jpg",
+     "author": "Matnkat",
+     "license": "CC BY 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bokor_palace_hotel_Cambodia.jpg",
+     "placeName": "محطة بوكور الجبلية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Yeak_Laom_Lake_in_Paranoma_-Photo_2016-.jpg/1280px-Yeak_Laom_Lake_in_Paranoma_-Photo_2016-.jpg",
+     "author": "Chamnanmuon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Yeak_Laom_Lake_in_Paranoma_-Photo_2016-.jpg",
+     "placeName": "بحيرة ياك لوم"
+    }
+   ],
+   "counts": {
+    "landmarks": 16,
+    "hotels": 7,
+    "restaurants": 3,
+    "regions": 8,
+    "photos": 33,
+    "gallery": 10,
+    "regionPhotos": 14
+   }
+  },
+  {
+   "code": "la",
+   "name": "لاوس",
+   "nameEn": "Laos",
+   "flag": "flags/la.svg",
+   "capital": "فيينتيان",
+   "capitalEn": "Vientiane",
+   "tagline": "لوانغ برابانغ ورهبان الفجر وشلالات فيروزية وسهل الجرار",
+   "taglineEn": "Luang Prabang, dawn monks, turquoise falls and the Plain of Jars",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Temple_Wat_Xieng_Thong_-_Luang_Prabang_-_Laos.jpg/1280px-Temple_Wat_Xieng_Thong_-_Luang_Prabang_-_Laos.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Temple_Wat_Xieng_Thong_-_Luang_Prabang_-_Laos.jpg",
+    "placeName": "وات شيانغ ثونغ"
+   },
+   "pack": "data/countries/la.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Temple_Wat_Xieng_Thong_-_Luang_Prabang_-_Laos.jpg/1280px-Temple_Wat_Xieng_Thong_-_Luang_Prabang_-_Laos.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Temple_Wat_Xieng_Thong_-_Luang_Prabang_-_Laos.jpg",
+     "placeName": "وات شيانغ ثونغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Pha_That_Luang_Vientiane_Laos_Wikimedia_Commons.jpg/1280px-Pha_That_Luang_Vientiane_Laos_Wikimedia_Commons.jpg",
+     "author": "Benh LIEU SONG",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pha_That_Luang_Vientiane_Laos_Wikimedia_Commons.jpg",
+     "placeName": "فا ثات لوانغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Kuang_Si_Falls_and_a_turquoise_water_pool_in_Luang_Prabang_province_Laos.jpg/1280px-Kuang_Si_Falls_and_a_turquoise_water_pool_in_Luang_Prabang_province_Laos.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kuang_Si_Falls_and_a_turquoise_water_pool_in_Luang_Prabang_province_Laos.jpg",
+     "placeName": "شلالات كوانغ سي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/20171115_Plain_of_Jars_Laos_2540_DxO.jpg/1280px-20171115_Plain_of_Jars_Laos_2540_DxO.jpg",
+     "author": "Jakub Hałun",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20171115_Plain_of_Jars_Laos_2540_DxO.jpg",
+     "placeName": "سهل الجرار"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Clothed_statues_of_the_Buddha_in_the_ruined_Khmer_Hindu_temple_of_Wat_Phou%2C_Champasak%2C_Laos.jpg/1280px-Clothed_statues_of_the_Buddha_in_the_ruined_Khmer_Hindu_temple_of_Wat_Phou%2C_Champasak%2C_Laos.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Clothed_statues_of_the_Buddha_in_the_ruined_Khmer_Hindu_temple_of_Wat_Phou,_Champasak,_Laos.jpg",
+     "placeName": "وات فو تشامباساك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Luang_Prabang_Takuhatsu_%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%91%E3%83%90%E3%83%BC%E3%83%B3_%E6%89%98%E9%89%A2%E5%83%A7_DSCF6990.JPG/1280px-Luang_Prabang_Takuhatsu_%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%91%E3%83%90%E3%83%BC%E3%83%B3_%E6%89%98%E9%89%A2%E5%83%A7_DSCF6990.JPG",
+     "author": "Akiyoshi Matsuoka (松岡明芳)",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Luang_Prabang_Takuhatsu_%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%91%E3%83%90%E3%83%BC%E3%83%B3_%E6%89%98%E9%89%A2%E5%83%A7_DSCF6990.JPG",
+     "placeName": "البلدة القديمة في لوانغ برابانغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Vientiane-Patu_Xay-10-Allee-gje.jpg/1280px-Vientiane-Patu_Xay-10-Allee-gje.jpg",
+     "author": "Gerd Eichmann",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Vientiane-Patu_Xay-10-Allee-gje.jpg",
+     "placeName": "باتوكساي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Khone_Phapheng_Falls%2C_Si_Phan_Don%2C_Laos%2C_widest_waterfall_in_the_world.jpg/1280px-Khone_Phapheng_Falls%2C_Si_Phan_Don%2C_Laos%2C_widest_waterfall_in_the_world.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Khone_Phapheng_Falls,_Si_Phan_Don,_Laos,_widest_waterfall_in_the_world.jpg",
+     "placeName": "جزر سي فان دون وشلالات خون فافينغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/20191212_Luang_Prabang_view_Phousi_Hill-10.jpg/1280px-20191212_Luang_Prabang_view_Phousi_Hill-10.jpg",
+     "author": "Balon Greyjoy",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20191212_Luang_Prabang_view_Phousi_Hill-10.jpg",
+     "placeName": "جبل فوسي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Konglor_cave_laos.JPG/1280px-Konglor_cave_laos.JPG",
+     "author": "Busy",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Konglor_cave_laos.JPG",
+     "placeName": "كهف كونغلور"
+    }
+   ],
+   "counts": {
+    "landmarks": 16,
+    "hotels": 7,
+    "restaurants": 3,
+    "regions": 8,
+    "photos": 35,
+    "gallery": 10,
+    "regionPhotos": 14
+   }
   },
   {
    "code": "mm",
    "name": "ميانمار",
    "nameEn": "Myanmar",
    "flag": "flags/mm.svg",
-   "region": "جنوب شرق آسيا",
-   "regionEn": "South-Eastern Asia",
-   "continent": "آسيا",
-   "continentEn": "Asia"
+   "capital": "نايبيداو",
+   "capitalEn": "Naypyidaw",
+   "tagline": "معابد باغان الذهبية وبحيرة إنلي وباغودا شويداغون",
+   "taglineEn": "Bagan's golden temples, Inle Lake and Shwedagon Pagoda",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/20160813_Shwedagon_Pagoda_9949_DxO.jpg/1280px-20160813_Shwedagon_Pagoda_9949_DxO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:20160813_Shwedagon_Pagoda_9949_DxO.jpg",
+    "placeName": "باغودا شويداغون"
+   },
+   "pack": "data/countries/mm.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/20160813_Shwedagon_Pagoda_9949_DxO.jpg/1280px-20160813_Shwedagon_Pagoda_9949_DxO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Jakub Hałun",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20160813_Shwedagon_Pagoda_9949_DxO.jpg",
+     "placeName": "باغودا شويداغون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/20160815_Sule_Pagoda_Yangon_0307.jpg/1280px-20160815_Sule_Pagoda_Yangon_0307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Jakub Hałun",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20160815_Sule_Pagoda_Yangon_0307.jpg",
+     "placeName": "باغودا سولي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Kandawgyi_Natural_Garden_Yangon.jpg/1280px-Kandawgyi_Natural_Garden_Yangon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kandawgyi_Natural_Garden_Yangon.jpg",
+     "placeName": "بحيرة كانداوغي وقصر كاراويك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/01-yangon-chaukhtatgyi-paya-d01.jpg/1280px-01-yangon-chaukhtatgyi-paya-d01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Colegota",
+     "license": "CC BY-SA 2.5 es",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:01-yangon-chaukhtatgyi-paya-d01.jpg",
+     "placeName": "بوذا تشاوكتاتغي المستلقي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/20160801_Ananda_Temple_Bagan_Myanmar_6682.jpg/1280px-20160801_Ananda_Temple_Bagan_Myanmar_6682.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Jakub Hałun",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20160801_Ananda_Temple_Bagan_Myanmar_6682.jpg",
+     "placeName": "معبد أناندا في باغان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Shwezigon.jpg/1280px-Shwezigon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "DIMMIS",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shwezigon.jpg",
+     "placeName": "باغودا شويزيغون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/20160729_Mandalay_Hill_5827.jpg/1280px-20160729_Mandalay_Hill_5827.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Jakub Hałun",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20160729_Mandalay_Hill_5827.jpg",
+     "placeName": "تلة ماندلاي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Mahamuni_Buddha_Temple_3.jpg/1280px-Mahamuni_Buddha_Temple_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Philip Nalangan",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mahamuni_Buddha_Temple_3.jpg",
+     "placeName": "معبد ماهاموني بوذا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/U_Bein_Bridge_Mandalay_3.jpg/1280px-U_Bein_Bridge_Mandalay_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:U_Bein_Bridge_Mandalay_3.jpg",
+     "placeName": "جسر أو بين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Leg_Rowing_Fisherman_Inle_Lake_Myanmar.jpg/1280px-Leg_Rowing_Fisherman_Inle_Lake_Myanmar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Benh LIEU SONG (Flickr)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Leg_Rowing_Fisherman_Inle_Lake_Myanmar.jpg",
+     "placeName": "بحيرة إنلي"
+    }
+   ],
+   "counts": {
+    "landmarks": 16,
+    "hotels": 7,
+    "restaurants": 3,
+    "regions": 8,
+    "photos": 34,
+    "gallery": 10,
+    "regionPhotos": 13
+   }
   },
+  {
+   "code": "bn",
+   "name": "بروناي",
+   "nameEn": "Brunei",
+   "flag": "flags/bn.svg",
+   "capital": "بندر سري بكاوان",
+   "capitalEn": "Bandar Seri Begawan",
+   "tagline": "مساجد ذهبية وقرية على الماء وغابات مطيرة بكر",
+   "taglineEn": "Golden mosques, a water village and pristine rainforest",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Sultan_Omar_Ali_Saifuddin_Mosque_02.jpg/1280px-Sultan_Omar_Ali_Saifuddin_Mosque_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "sam garza from Los Angeles, USA",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sultan_Omar_Ali_Saifuddin_Mosque_02.jpg",
+    "placeName": "مسجد عمر علي سيف الدين"
+   },
+   "pack": "data/countries/bn.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Sultan_Omar_Ali_Saifuddin_Mosque_02.jpg/1280px-Sultan_Omar_Ali_Saifuddin_Mosque_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "sam garza from Los Angeles, USA",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sultan_Omar_Ali_Saifuddin_Mosque_02.jpg",
+     "placeName": "مسجد عمر علي سيف الدين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Jame%27_Asr_Hassanil_Bolkiah_Mosque%2C_Brunei%2C_April_2025_06.jpg/1280px-Jame%27_Asr_Hassanil_Bolkiah_Mosque%2C_Brunei%2C_April_2025_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Calistemon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jame%27_Asr_Hassanil_Bolkiah_Mosque,_Brunei,_April_2025_06.jpg",
+     "placeName": "جامع حسن البلقية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Kampong_Ayer%2C_Brunei_in_January_2026_%28DSCF1416%29.jpg/1280px-Kampong_Ayer%2C_Brunei_in_January_2026_%28DSCF1416%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Yu Chu Chin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
+     "placeName": "كمبونغ آير"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Istana-nurul-iman.jpg/1280px-Istana-nurul-iman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "de:Benutzer:Chtrede",
+     "license": "CC BY-SA 3.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Istana-nurul-iman.jpg",
+     "placeName": "قصر إستانا نور الإيمان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Royal_Regalie_%281%29.JPG/1280px-Royal_Regalie_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Hajotthu",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Royal_Regalie_(1).JPG",
+     "placeName": "متحف الكنوز الملكية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Local_produce._Tamu_Kianggeh_Brunei._%2811194506414%29.jpg/1280px-Local_produce._Tamu_Kianggeh_Brunei._%2811194506414%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Local_produce._Tamu_Kianggeh_Brunei._(11194506414).jpg",
+     "placeName": "سوق تامو كيانغيه"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Tasek_Lama_Recreational_Park.jpg/1280px-Tasek_Lama_Recreational_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Uhooep",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tasek_Lama_Recreational_Park.jpg",
+     "placeName": "حديقة تاسيك لاما"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Gadong_Night_Market_01.jpg/1280px-Gadong_Night_Market_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Pangalau",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gadong_Night_Market_01.jpg",
+     "placeName": "سوق جادونغ الليلي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Jerudong_Park_01.jpg/1280px-Jerudong_Park_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Pangalau",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jerudong_Park_01.jpg",
+     "placeName": "منتزه جيرودونغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Muara%2C_Brunei_-_panoramio_%285%29.jpg/1280px-Muara%2C_Brunei_-_panoramio_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Lucas Migliorelli",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Muara,_Brunei_-_panoramio_(5).jpg",
+     "placeName": "شاطئ موارا"
+    }
+   ],
+   "counts": {
+    "landmarks": 15,
+    "hotels": 7,
+    "restaurants": 3,
+    "regions": 6,
+    "photos": 34,
+    "gallery": 10,
+    "regionPhotos": 11
+   }
+  },
+  {
+   "code": "tl",
+   "name": "تيمور الشرقية",
+   "nameEn": "Timor-Leste",
+   "flag": "flags/tl.svg",
+   "capital": "ديلي",
+   "capitalEn": "Dili",
+   "tagline": "كريستو ري ديلي وجزيرة جاكو وقمة راميلاو",
+   "taglineEn": "Dili's Cristo Rei, Jaco Island and Mount Ramelau",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Cristo_Rei_beach%2C_Dili%2C_2018_%2804%29.jpg/1280px-Cristo_Rei_beach%2C_Dili%2C_2018_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Bahnfrend",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_beach,_Dili,_2018_(04).jpg",
+    "placeName": "تمثال كريستو ري"
+   },
+   "pack": "data/countries/tl.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Cristo_Rei_beach%2C_Dili%2C_2018_%2804%29.jpg/1280px-Cristo_Rei_beach%2C_Dili%2C_2018_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Bahnfrend",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_beach,_Dili,_2018_(04).jpg",
+     "placeName": "تمثال كريستو ري"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Areia_Branca_Dili_Timor_Leste.jpg/1280px-Areia_Branca_Dili_Timor_Leste.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Philip Nalangan",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Areia_Branca_Dili_Timor_Leste.jpg",
+     "placeName": "شاطئ أريا برانكا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Tais_Market%2C_Dili%2C_2018_%2805%29.jpg/1280px-Tais_Market%2C_Dili%2C_2018_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Bahnfrend",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tais_Market,_Dili,_2018_(05).jpg",
+     "placeName": "سوق التايس"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Rampa_entrada_AMRT1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Isabel Nolasco Timor",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Rampa_entrada_AMRT1.jpg",
+     "placeName": "متحف المقاومة التيمورية"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Santa_Cruz_Cemetery_%286395937961%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "David Stanley from Nanaimo, Canada",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Santa_Cruz_Cemetery_(6395937961).jpg",
+     "placeName": "مقبرة سانتا كروز"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Motael_Church%2C_Dili%2C_East_Timor_%28312012049%29.jpg/1280px-Motael_Church%2C_Dili%2C_East_Timor_%28312012049%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "yeowatzup",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Motael_Church,_Dili,_East_Timor_(312012049).jpg",
+     "placeName": "كنيسة موتايل"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Atauro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Yu Hui",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Atauro.jpg",
+     "placeName": "جزيرة أتاورو"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/View_to_Mt_Tatamailau%2C_Ainaro_on_a_clear_day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Colin Trainor",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_to_Mt_Tatamailau,_Ainaro_on_a_clear_day.jpg",
+     "placeName": "جبل راميلاو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Souls_Day_in_Maubisse%2C_Timor-Leste.jpg/1280px-Souls_Day_in_Maubisse%2C_Timor-Leste.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Diamantino Soares",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Souls_Day_in_Maubisse,_Timor-Leste.jpg",
+     "placeName": "ماوبيسي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mercado_Municipal%2C_Baucau%2C_East_Timor_%28312012058%29.jpg/1280px-Mercado_Municipal%2C_Baucau%2C_East_Timor_%28312012058%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "yeowatzup",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mercado_Municipal,_Baucau,_East_Timor_(312012058).jpg",
+     "placeName": "بلدة باوكاو القديمة"
+    }
+   ],
+   "counts": {
+    "landmarks": 16,
+    "hotels": 7,
+    "restaurants": 3,
+    "regions": 8,
+    "photos": 39,
+    "gallery": 10,
+    "regionPhotos": 12
+   }
+  },
+  {
+   "code": "kp",
+   "name": "كوريا الشمالية",
+   "nameEn": "North Korea",
+   "flag": "flags/kp.svg",
+   "capital": "بيونغ يانغ",
+   "capitalEn": "Pyongyang",
+   "tagline": "بيونغ يانغ الضخمة وجبل بايكدو وكايسونغ القديمة",
+   "taglineEn": "Monumental Pyongyang, Mount Paektu and old Kaesong",
+   "hero": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Kim_Il-sung_Square_-_02.jpg/1280px-Kim_Il-sung_Square_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Jan Engelhardt",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Kim_Il-sung_Square_-_02.jpg",
+    "placeName": "ساحة كيم إيل سونغ"
+   },
+   "pack": "data/countries/kp.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Kim_Il-sung_Square_-_02.jpg/1280px-Kim_Il-sung_Square_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Jan Engelhardt",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kim_Il-sung_Square_-_02.jpg",
+     "placeName": "ساحة كيم إيل سونغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Juche-Tower-2014.jpg/1280px-Juche-Tower-2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Bjørn Christian Tørrissen",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Juche-Tower-2014.jpg",
+     "placeName": "برج جوتشه"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Pyongyang_Arch_of_Triumph_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "David Clayton Ellsworth",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pyongyang_Arch_of_Triumph_view.jpg",
+     "placeName": "قوس النصر"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mansudae-Monument-Bow-2014.jpg/1280px-Mansudae-Monument-Bow-2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Bjørn Christian Tørrissen",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mansudae-Monument-Bow-2014.jpg",
+     "placeName": "نصب مانسوداي الكبير"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Pr%C3%A1zdn%C3%A9_slnice_a_rozestav%C4%9Bn%C3%BD_hotel_Ryugyong_-_panoramio.jpg/1280px-Pr%C3%A1zdn%C3%A9_slnice_a_rozestav%C4%9Bn%C3%BD_hotel_Ryugyong_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Martin Cígler",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pr%C3%A1zdn%C3%A9_slnice_a_rozestav%C4%9Bn%C3%BD_hotel_Ryugyong_-_panoramio.jpg",
+     "placeName": "فندق ريوغيونغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Pyongyang_-_Kaeson_station_2010.jpg/1280px-Pyongyang_-_Kaeson_station_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "David Stanley from Nanaimo, Canada",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pyongyang_-_Kaeson_station_2010.jpg",
+     "placeName": "مترو بيونغ يانغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/USS_Pueblo_in_Pyongyang_2.jpg/1280px-USS_Pueblo_in_Pyongyang_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Christophe95",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:USS_Pueblo_in_Pyongyang_2.jpg",
+     "placeName": "متحف حرب تحرير الوطن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kumsusan_Memorial_Palace%2C_Pyongyang.jpg/1280px-Kumsusan_Memorial_Palace%2C_Pyongyang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mark Scott Johnson from Sydney, Australia",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kumsusan_Memorial_Palace,_Pyongyang.jpg",
+     "placeName": "قصر كومسوسان للشمس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Aeryon_Hall%2C_Moran_Hill%2C_Pyongyang_%285063173807%29.jpg/1280px-Aeryon_Hall%2C_Moran_Hill%2C_Pyongyang_%285063173807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "David Stanley from Nanaimo, Canada",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aeryon_Hall,_Moran_Hill,_Pyongyang_(5063173807).jpg",
+     "placeName": "تلة موران"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Koryo_Museum%2C_Kaesong%2C_North_Korea_%282914916058%29.jpg/1280px-Koryo_Museum%2C_Kaesong%2C_North_Korea_%282914916058%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "yeowatzup",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Koryo_Museum,_Kaesong,_North_Korea_(2914916058).jpg",
+     "placeName": "متحف غوريو في كايسونغ"
+    }
+   ],
+   "counts": {
+    "landmarks": 16,
+    "hotels": 7,
+    "restaurants": 3,
+    "regions": 8,
+    "photos": 39,
+    "gallery": 10,
+    "regionPhotos": 15
+   }
+  },
+  {
+   "code": "mt",
+   "name": "مالطا",
+   "nameEn": "Malta",
+   "flag": "flags/mt.svg",
+   "capital": "فاليتا",
+   "capitalEn": "Valletta",
+   "tagline": "فاليتا الفرسان ومعابد حجرية أقدم من الأهرام وبحر فيروزي",
+   "taglineEn": "Knights' Valletta, temples older than the pyramids and turquoise sea",
+   "hero": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Interior_of_St._John%27s_Co-Cathedral%2C_Valletta_%28V%26A_Museum%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Interior_of_St._John%27s_Co-Cathedral,_Valletta_(V%26A_Museum).jpg",
+    "placeName": "كاتدرائية القديس يوحنا"
+   },
+   "pack": "data/countries/mt.json",
+   "available": true,
+   "gallery": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Interior_of_St._John%27s_Co-Cathedral%2C_Valletta_%28V%26A_Museum%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Interior_of_St._John%27s_Co-Cathedral,_Valletta_(V%26A_Museum).jpg",
+     "placeName": "كاتدرائية القديس يوحنا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Saluting_battery_from_Upper_Barrakka_gardens.jpg/1280px-Saluting_battery_from_Upper_Barrakka_gardens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "This photo was taken by Anton Zelenov. Please credit this with : Photo : Anton Z",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Saluting_battery_from_Upper_Barrakka_gardens.jpg",
+     "placeName": "حدائق باراكا العليا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Palacio_del_Gran_Maestre%2C_La_Valeta%2C_isla_de_Malta%2C_Malta%2C_2021-08-25%2C_DD_219.jpg/1280px-Palacio_del_Gran_Maestre%2C_La_Valeta%2C_isla_de_Malta%2C_Malta%2C_2021-08-25%2C_DD_219.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palacio_del_Gran_Maestre,_La_Valeta,_isla_de_Malta,_Malta,_2021-08-25,_DD_219.jpg",
+     "placeName": "قصر الغراند ماستر"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Malta_-_Valletta_-_St._Elmo_Place_-_Fort_St._Elmo_01.jpg/1280px-Malta_-_Valletta_-_St._Elmo_Place_-_Fort_St._Elmo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Txllxt TxllxT",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_St._Elmo_Place_-_Fort_St._Elmo_01.jpg",
+     "placeName": "حصن سانت إلمو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Small_boat_at_the_Senglea_waterfront_with_Birgu_in_the_background%2C_Malta_%28PPL1-Corrected%29_julesvernex2.jpg/1280px-Small_boat_at_the_Senglea_waterfront_with_Birgu_in_the_background%2C_Malta_%28PPL1-Corrected%29_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Jules Verne Times Two",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Small_boat_at_the_Senglea_waterfront_with_Birgu_in_the_background,_Malta_(PPL1-Corrected)_julesvernex2.jpg",
+     "placeName": "واجهة بيرغو والمدن الثلاث"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bah%C3%ADa_de_Spinola%2C_San_Juli%C3%A1n%2C_isla_de_Malta%2C_Malta%2C_2021-08-25%2C_DD_01-08_PAN.jpg/1280px-Bah%C3%ADa_de_Spinola%2C_San_Juli%C3%A1n%2C_isla_de_Malta%2C_Malta%2C_2021-08-25%2C_DD_01-08_PAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bah%C3%ADa_de_Spinola,_San_Juli%C3%A1n,_isla_de_Malta,_Malta,_2021-08-25,_DD_01-08_PAN.jpg",
+     "placeName": "خليج سبينولا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Puerta_en_Mdina%2C_isla_de_Malta%2C_Malta%2C_2021-08-25%2C_DD_157.jpg/1280px-Puerta_en_Mdina%2C_isla_de_Malta%2C_Malta%2C_2021-08-25%2C_DD_157.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Puerta_en_Mdina,_isla_de_Malta,_Malta,_2021-08-25,_DD_157.jpg",
+     "placeName": "مدينا المدينة الصامتة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Catacombas_de_San_Pablo%2C_Rabat%2C_isla_de_Malta%2C_Malta%2C_2021-08-25%2C_DD_164.jpg/1280px-Catacombas_de_San_Pablo%2C_Rabat%2C_isla_de_Malta%2C_Malta%2C_2021-08-25%2C_DD_164.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Catacombas_de_San_Pablo,_Rabat,_isla_de_Malta,_Malta,_2021-08-25,_DD_164.jpg",
+     "placeName": "سراديب القديس بولس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/%C4%A6a%C4%A1ar_Qim_and_Mnajdra_Archaeological_Park_March_2025_05.jpg/1280px-%C4%A6a%C4%A1ar_Qim_and_Mnajdra_Archaeological_Park_March_2025_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Simon Burchell",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%C4%A6a%C4%A1ar_Qim_and_Mnajdra_Archaeological_Park_March_2025_05.jpg",
+     "placeName": "معابد هاجر قيم ومناجدرا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Malta_Blue_Grotto_BW_2011-10-09_11-08-16.JPG/1280px-Malta_Blue_Grotto_BW_2011-10-09_11-08-16.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Berthold Werner",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Malta_Blue_Grotto_BW_2011-10-09_11-08-16.JPG",
+     "placeName": "الكهف الأزرق"
+    }
+   ],
+   "counts": {
+    "landmarks": 16,
+    "hotels": 7,
+    "restaurants": 3,
+    "regions": 8,
+    "photos": 37,
+    "gallery": 10,
+    "regionPhotos": 15
+   }
+  }
+ ],
+ "comingSoon": [
   {
    "code": "ug",
    "name": "أوغندا",
@@ -6781,16 +8141,6 @@
    "flag": "flags/li.svg",
    "region": "غرب أوروبا",
    "regionEn": "Western Europe",
-   "continent": "أوروبا",
-   "continentEn": "Europe"
-  },
-  {
-   "code": "mt",
-   "name": "مالطا",
-   "nameEn": "Malta",
-   "flag": "flags/mt.svg",
-   "region": "جنوب أوروبا",
-   "regionEn": "Southern Europe",
    "continent": "أوروبا",
    "continentEn": "Europe"
   },

@@ -1,0 +1,2151 @@
+{
+ "code": "mn",
+ "name": "منغوليا",
+ "nameEn": "Mongolia",
+ "capital": "أولان باتور",
+ "capitalEn": "Ulaanbaatar",
+ "currency": "التوغروغ المنغولي (MNT)",
+ "language": "المنغولية",
+ "tagline": "سهوب لا نهائية وخيام غير وصحراء غوبي وجنكيز خان",
+ "taglineEn": "Endless steppe, ger camps, the Gobi Desert and Genghis Khan",
+ "about": "منغوليا دولة غير ساحلية واسعة بين روسيا والصين، عاصمتها أولان باتور وعملتها التوغروغ ولغتها المنغولية. بلد السهوب والرعاة الرحل والخيام المستديرة، فيه صحراء غوبي بكثبانها المغنية ومنحدرات الديناصورات، وبحيرة خوفسغول الزرقاء، ووادي أورخون عاصمة الإمبراطورية المغولية، وجبال ألتاي غرباً. أسس جنكيز خان إمبراطوريتها في القرن الثالث عشر وما زال حضوره في كل مكان.",
+ "aboutEn": "Mongolia is a vast landlocked country between Russia and China; its capital is Ulaanbaatar, currency the tugrik, language Mongolian. Land of steppe, nomadic herders and round gers, it holds the Gobi Desert with singing dunes and dinosaur cliffs, blue Lake Khuvsgul, the Orkhon Valley capital of the Mongol Empire, and the Altai Mountains in the west. Genghis Khan founded its empire in the 13th century and his presence is everywhere.",
+ "heritage": [
+  {
+   "title": "إمبراطورية جنكيز خان",
+   "text": "وحّد جنكيز خان القبائل عام 1206 وأسس أكبر إمبراطورية برية متصلة في التاريخ، وعاصمتها قراقورم في وادي أورخون."
+  },
+  {
+   "title": "مهرجان نادام",
+   "text": "ألعاب الرجال الثلاثة: المصارعة وسباق الخيل والرماية بالقوس، تُقام كل يوليو ومسجلة في تراث اليونسكو."
+  },
+  {
+   "title": "الخيمة الغير",
+   "text": "مسكن الرعاة المستدير من اللباد والخشب، يُنصب ويُفكك بسرعة ويرمز لحياة الترحال المنغولية."
+  },
+  {
+   "title": "الغناء الحلقي والمورين خور",
+   "text": "الخومي غناء حلقي يصدر نغمتين معاً، والمورين خور كمان برأس حصان، كلاهما تراث عالمي لليونسكو."
+  },
+  {
+   "title": "الزي التقليدي: الديل",
+   "text": "عباءة الديل الطويلة بحزام ملون وقبعة وحذاء جلدي مزخرف، بألوان زاهية في مهرجان نادام."
+  },
+  {
+   "title": "الأكلات: البوز والخورخوغ",
+   "text": "البوز فطائر لحم بالبخار، والخورشوغ المقلية، وخورخوغ اللحم بالحجارة الساخنة، وشاي الحليب المملح."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Mongolia",
+   "url": "https://whc.unesco.org/en/statesparties/mn"
+  },
+  {
+   "name": "Mongolia Travel – official tourism",
+   "url": "https://www.mongoliatravel.guide/"
+  },
+  {
+   "name": "Wikipedia – Mongolia",
+   "url": "https://en.wikipedia.org/wiki/Mongolia"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Genghis_Khan_Equestrian_Statue_2011.jpg/1280px-Genghis_Khan_Equestrian_Statue_2011.jpg",
+   "author": "Chinneeb",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Genghis_Khan_Equestrian_Statue_2011.jpg",
+   "placeName": "تمثال جنكيز خان الفروسي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lama_in_the_Gandan_Monastery_in_Ulan_Bator%2C_Mongolia%2C_1981.jpg/1280px-Lama_in_the_Gandan_Monastery_in_Ulan_Bator%2C_Mongolia%2C_1981.jpg",
+   "author": "Hans Bernhard (Schnobby)",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Lama_in_the_Gandan_Monastery_in_Ulan_Bator,_Mongolia,_1981.jpg",
+   "placeName": "دير غاندان"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Erdene_Zuu_Monastery_08.jpg/1280px-Erdene_Zuu_Monastery_08.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Erdene_Zuu_Monastery_08.jpg",
+   "placeName": "دير إرديني زو"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Khuvsgul_Lake.jpg/1280px-Khuvsgul_Lake.jpg",
+   "author": "Teo Romera",
+   "license": "CC BY-SA 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Khuvsgul_Lake.jpg",
+   "placeName": "بحيرة خوفسغول"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Khongoryn_Els_08.jpg/1280px-Khongoryn_Els_08.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Khongoryn_Els_08.jpg",
+   "placeName": "كثبان خونغور"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Resized_pan-flaming-cropped2.jpg/1280px-Resized_pan-flaming-cropped2.jpg",
+   "author": "Zoharby",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Resized_pan-flaming-cropped2.jpg",
+   "placeName": "منحدرات بايانزاغ المشتعلة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Ovoos_in_Gorkhi-Terelj_National_Park_%283%29.JPG/1280px-Ovoos_in_Gorkhi-Terelj_National_Park_%283%29.JPG",
+   "author": "PIERRE ANDRE LECLERCQ",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Ovoos_in_Gorkhi-Terelj_National_Park_(3).JPG",
+   "placeName": "حديقة غورخي تيريليج الوطنية"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Burkhan_Khaldun_mount2.jpg",
+   "author": "Ganzorig Gavaa",
+   "license": "CC BY-SA 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Burkhan_Khaldun_mount2.jpg",
+   "placeName": "جبل بورخان خالدون"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/S%C3%BCkhbaatar_Square.jpg/1280px-S%C3%BCkhbaatar_Square.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:S%C3%BCkhbaatar_Square.jpg",
+   "placeName": "ساحة سوخباتار"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Altai_Tavan_Bogd_-_panoramio.jpg/1280px-Altai_Tavan_Bogd_-_panoramio.jpg",
+   "author": "Mongolia Expeditions…",
+   "license": "CC BY 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Altai_Tavan_Bogd_-_panoramio.jpg",
+   "placeName": "جبال ألتاي تافان بوغد"
+  }
+ ],
+ "regions": [
+  {
+   "name": "أولان باتور",
+   "nameEn": "Ulaanbaatar",
+   "capital": "أولان باتور",
+   "capitalEn": "Ulaanbaatar",
+   "about": "العاصمة على نهر تول، فيها ساحة سوخباتار ودير غاندان وتمثال جنكيز خان وتيريليج القريبة.",
+   "lat": 47.92,
+   "lng": 106.92,
+   "tagline": "أولان باتور عاصمة السهوب",
+   "taglineEn": "Ulaanbaatar, capital of the steppe",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/S%C3%BCkhbaatar_Square.jpg/1280px-S%C3%BCkhbaatar_Square.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:S%C3%BCkhbaatar_Square.jpg",
+     "placeName": "ساحة سوخباتار"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lama_in_the_Gandan_Monastery_in_Ulan_Bator%2C_Mongolia%2C_1981.jpg/1280px-Lama_in_the_Gandan_Monastery_in_Ulan_Bator%2C_Mongolia%2C_1981.jpg",
+     "author": "Hans Bernhard (Schnobby)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lama_in_the_Gandan_Monastery_in_Ulan_Bator,_Mongolia,_1981.jpg",
+     "placeName": "دير غاندان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Winter_Palace_of_the_Bogd_Khan_01.jpg/1280px-Winter_Palace_of_the_Bogd_Khan_01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Winter_Palace_of_the_Bogd_Khan_01.jpg",
+     "placeName": "قصر بوغد خان الشتوي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الديل المنغولي",
+     "text": "الديل عباءة طويلة بحزام ملون يرتديها الرجال والنساء، مع قبعات وحذاء جلدي مرتفع في الأرياف والمهرجانات."
+    },
+    "food": {
+     "title": "البوز والخورشوغ",
+     "text": "البوز فطائر لحم مطهوة بالبخار، والخورشوغ مقلية، وخورخوغ لحم يُطهى بالحجارة الساخنة، وشاي بالحليب والملح."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/mn/region-ulaanbaatar.opus",
+     "webFile": true,
+     "duration": 9.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 34.0,
+      "spriteEndSec": 43.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "name": "أوفورخانغاي",
+   "nameEn": "Uvurkhangai",
+   "capital": "أرفايخير",
+   "capitalEn": "Arvaikheer",
+   "about": "قلب منغوليا التاريخي بوادي أورخون وقراقورم ودير إرديني زو.",
+   "lat": 46.27,
+   "lng": 102.78,
+   "tagline": "وادي أورخون وقراقورم",
+   "taglineEn": "Orkhon Valley and Karakorum",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Erdene_Zuu_Monastery_08.jpg/1280px-Erdene_Zuu_Monastery_08.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Erdene_Zuu_Monastery_08.jpg",
+     "placeName": "دير إرديني زو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Ulaan_Tsutgalan_Waterfall.jpg/1280px-Ulaan_Tsutgalan_Waterfall.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ulaan_Tsutgalan_Waterfall.jpg",
+     "placeName": "وادي أورخون وقراقورم"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الديل المنغولي",
+     "text": "الديل عباءة طويلة بحزام ملون يرتديها الرجال والنساء، مع قبعات وحذاء جلدي مرتفع في الأرياف والمهرجانات."
+    },
+    "food": {
+     "title": "البوز والخورشوغ",
+     "text": "البوز فطائر لحم مطهوة بالبخار، والخورشوغ مقلية، وخورخوغ لحم يُطهى بالحجارة الساخنة، وشاي بالحليب والملح."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/mn/region-uvurkhangai.opus",
+     "webFile": true,
+     "duration": 7.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 43.9,
+      "spriteEndSec": 51.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "name": "سيلينغي",
+   "nameEn": "Selenge",
+   "capital": "سوخباتار",
+   "capitalEn": "Sukhbaatar",
+   "about": "شمال أخضر على حدود سيبيريا فيه دير أمار باياسغالانت وغابات الصنوبر.",
+   "lat": 49.4,
+   "lng": 105.6,
+   "tagline": "سيلينغي الخضراء وديرها الهادئ",
+   "taglineEn": "Green Selenge and its serene monastery",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Amarbayasgalant_Monastery.JPG/1280px-Amarbayasgalant_Monastery.JPG",
+     "author": "Bogomolov.PL",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Amarbayasgalant_Monastery.JPG",
+     "placeName": "دير أمار باياسغالانت"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الديل المنغولي",
+     "text": "الديل عباءة طويلة بحزام ملون يرتديها الرجال والنساء، مع قبعات وحذاء جلدي مرتفع في الأرياف والمهرجانات."
+    },
+    "food": {
+     "title": "البوز والخورشوغ",
+     "text": "البوز فطائر لحم مطهوة بالبخار، والخورشوغ مقلية، وخورخوغ لحم يُطهى بالحجارة الساخنة، وشاي بالحليب والملح."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/mn/region-selenge.opus",
+     "webFile": true,
+     "duration": 6.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 51.6,
+      "spriteEndSec": 58.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "name": "خوفسغول",
+   "nameEn": "Khuvsgul",
+   "capital": "مورون",
+   "capitalEn": "Murun",
+   "about": "شمال جبلي غابي تتوسطه بحيرة خوفسغول الزرقاء ورعاة الرنة.",
+   "lat": 50.6,
+   "lng": 100.16,
+   "tagline": "خوفسغول لؤلؤة الشمال الزرقاء",
+   "taglineEn": "Khuvsgul, blue pearl of the north",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Khuvsgul_Lake.jpg/1280px-Khuvsgul_Lake.jpg",
+     "author": "Teo Romera",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Khuvsgul_Lake.jpg",
+     "placeName": "بحيرة خوفسغول"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الديل المنغولي",
+     "text": "الديل عباءة طويلة بحزام ملون يرتديها الرجال والنساء، مع قبعات وحذاء جلدي مرتفع في الأرياف والمهرجانات."
+    },
+    "food": {
+     "title": "البوز والخورشوغ",
+     "text": "البوز فطائر لحم مطهوة بالبخار، والخورشوغ مقلية، وخورخوغ لحم يُطهى بالحجارة الساخنة، وشاي بالحليب والملح."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/mn/region-khuvsgul.opus",
+     "webFile": true,
+     "duration": 6.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 58.5,
+      "spriteEndSec": 65.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "name": "أومنوغوفي",
+   "nameEn": "Umnugovi",
+   "capital": "دالانزادغاد",
+   "capitalEn": "Dalanzadgad",
+   "about": "بوابة صحراء غوبي بكثبان خونغور ومنحدرات بايانزاغ ووادي يولين أم.",
+   "lat": 43.57,
+   "lng": 104.42,
+   "tagline": "أومنوغوفي بوابة غوبي",
+   "taglineEn": "Umnugovi, gateway to the Gobi",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Khongoryn_Els_08.jpg/1280px-Khongoryn_Els_08.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Khongoryn_Els_08.jpg",
+     "placeName": "كثبان خونغور"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Resized_pan-flaming-cropped2.jpg/1280px-Resized_pan-flaming-cropped2.jpg",
+     "author": "Zoharby",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Resized_pan-flaming-cropped2.jpg",
+     "placeName": "منحدرات بايانزاغ المشتعلة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Yolyn_Am_2015_%281%29.JPG/1280px-Yolyn_Am_2015_%281%29.JPG",
+     "author": "Römert",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Yolyn_Am_2015_(1).JPG",
+     "placeName": "وادي يولين أم"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الديل المنغولي",
+     "text": "الديل عباءة طويلة بحزام ملون يرتديها الرجال والنساء، مع قبعات وحذاء جلدي مرتفع في الأرياف والمهرجانات."
+    },
+    "food": {
+     "title": "البوز والخورشوغ",
+     "text": "البوز فطائر لحم مطهوة بالبخار، والخورشوغ مقلية، وخورخوغ لحم يُطهى بالحجارة الساخنة، وشاي بالحليب والملح."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/mn/region-umnugovi.opus",
+     "webFile": true,
+     "duration": 8.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 65.1,
+      "spriteEndSec": 73.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "name": "بايان أولغي",
+   "nameEn": "Bayan-Ulgii",
+   "capital": "أولغي",
+   "capitalEn": "Ulgii",
+   "about": "أقصى الغرب الكازاخي بجبال ألتاي وصيادي الصقور وقمم ثلجية.",
+   "lat": 48.97,
+   "lng": 89.97,
+   "tagline": "بايان أولغي ألتاي والصقور",
+   "taglineEn": "Bayan-Ulgii of Altai and eagles",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Altai_Tavan_Bogd_-_panoramio.jpg/1280px-Altai_Tavan_Bogd_-_panoramio.jpg",
+     "author": "Mongolia Expeditions…",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Altai_Tavan_Bogd_-_panoramio.jpg",
+     "placeName": "جبال ألتاي تافان بوغد"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الديل المنغولي",
+     "text": "الديل عباءة طويلة بحزام ملون يرتديها الرجال والنساء، مع قبعات وحذاء جلدي مرتفع في الأرياف والمهرجانات."
+    },
+    "food": {
+     "title": "البوز والخورشوغ",
+     "text": "البوز فطائر لحم مطهوة بالبخار، والخورشوغ مقلية، وخورخوغ لحم يُطهى بالحجارة الساخنة، وشاي بالحليب والملح."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/mn/region-bayan-ulgii.opus",
+     "webFile": true,
+     "duration": 8.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 73.1,
+      "spriteEndSec": 81.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "name": "خنتي",
+   "nameEn": "Khentii",
+   "capital": "أوندرخان",
+   "capitalEn": "Undurkhan",
+   "about": "شرق سهوبي مرتبط بميلاد جنكيز خان وجبل بورخان خالدون المقدس.",
+   "lat": 47.32,
+   "lng": 110.65,
+   "tagline": "خنتي مهد جنكيز خان",
+   "taglineEn": "Khentii, cradle of Genghis Khan",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Burkhan_Khaldun_mount2.jpg",
+     "author": "Ganzorig Gavaa",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Burkhan_Khaldun_mount2.jpg",
+     "placeName": "جبل بورخان خالدون"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الديل المنغولي",
+     "text": "الديل عباءة طويلة بحزام ملون يرتديها الرجال والنساء، مع قبعات وحذاء جلدي مرتفع في الأرياف والمهرجانات."
+    },
+    "food": {
+     "title": "البوز والخورشوغ",
+     "text": "البوز فطائر لحم مطهوة بالبخار، والخورشوغ مقلية، وخورخوغ لحم يُطهى بالحجارة الساخنة، وشاي بالحليب والملح."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/mn/region-khentii.opus",
+     "webFile": true,
+     "duration": 6.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 81.1,
+      "spriteEndSec": 87.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "name": "أوفس",
+   "nameEn": "Uvs",
+   "capital": "أولانغوم",
+   "capitalEn": "Ulaangom",
+   "about": "شمال غربي ببحيرة أوفس الملحية وحوضها المحمي عالمياً.",
+   "lat": 49.98,
+   "lng": 92.07,
+   "tagline": "أوفس بحيرة الملح الكبرى",
+   "taglineEn": "Uvs, the great salt lake",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Uvs_n%C3%BAr.JPG/1280px-Uvs_n%C3%BAr.JPG",
+     "author": "Original uploader was Jan Sysel at cs.wikipedia",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Uvs_n%C3%BAr.JPG",
+     "placeName": "بحيرة أوفس"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الديل المنغولي",
+     "text": "الديل عباءة طويلة بحزام ملون يرتديها الرجال والنساء، مع قبعات وحذاء جلدي مرتفع في الأرياف والمهرجانات."
+    },
+    "food": {
+     "title": "البوز والخورشوغ",
+     "text": "البوز فطائر لحم مطهوة بالبخار، والخورشوغ مقلية، وخورخوغ لحم يُطهى بالحجارة الساخنة، وشاي بالحليب والملح."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/mn/region-uvs.opus",
+     "webFile": true,
+     "duration": 6.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 87.9,
+      "spriteEndSec": 94.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "mn-sukhbaatar-square",
+   "type": "landmark",
+   "name": "ساحة سوخباتار",
+   "nameEn": "Sukhbaatar Square",
+   "region": "أولان باتور",
+   "regionEn": "Ulaanbaatar",
+   "city": "أولان باتور",
+   "cityEn": "Ulaanbaatar",
+   "category": "ساحة",
+   "lat": 47.9186,
+   "lng": 106.9176,
+   "summary": "ساحة العاصمة الكبرى أمام قصر الحكومة وتمثال جنكيز خان.",
+   "summaryEn": "The capital's grand square before the Government Palace and Genghis Khan statue.",
+   "description": "ساحة واسعة تتوسطها تماثيل سوخباتار وجنكيز خان الجالس، تحيط بها مبانٍ حكومية ومتاحف ومسرح، وتستضيف مهرجان نادام واحتفالات الدولة.",
+   "history": "سُميت باسم دامدين سوخباتار قائد ثورة 1921، وأُعيد تصميمها مرات في العهد الاشتراكي وبعده.",
+   "importance": "قلب أولان باتور السياسي والاحتفالي.",
+   "facts": [
+    "تمثال جنكيز خان الجالس",
+    "قصر الحكومة",
+    "مهرجان نادام"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/S%C3%BCkhbaatar_Square.jpg/1280px-S%C3%BCkhbaatar_Square.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:S%C3%BCkhbaatar_Square.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/S%C3%BCkhbaatar_Square_Ulaanbaatar_July_2013.jpg/1280px-S%C3%BCkhbaatar_Square_Ulaanbaatar_July_2013.jpg",
+     "author": "Krokus",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:S%C3%BCkhbaatar_Square_Ulaanbaatar_July_2013.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/S%C3%BCkhbaatar_Square"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-sukhbaatar-square.opus",
+     "webFile": true,
+     "duration": 21.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 94.1,
+      "spriteEndSec": 115.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-gandan-monastery",
+   "type": "landmark",
+   "name": "دير غاندان",
+   "nameEn": "Gandantegchinlen Monastery",
+   "region": "أولان باتور",
+   "regionEn": "Ulaanbaatar",
+   "city": "أولان باتور",
+   "cityEn": "Ulaanbaatar",
+   "category": "دير بوذي",
+   "lat": 47.9238,
+   "lng": 106.8947,
+   "summary": "أهم أديرة منغوليا وتمثال بوذا العملاق المذهب.",
+   "summaryEn": "Mongolia's chief monastery with a giant gilded Buddha statue.",
+   "description": "مجمع معابد بوذية تبتية في غرب العاصمة، يضم تمثال ميغجيد جانرايسيغ بارتفاع 26 متراً ورهباناً يدرسون النصوص، وحمائم كثيرة في ساحاته.",
+   "history": "أُسس في القرن التاسع عشر، وكان الدير الوحيد العامل تقريباً في العهد الاشتراكي، وازدهر بعد 1990.",
+   "importance": "مركز البوذية المنغولية الروحي.",
+   "facts": [
+    "تمثال بارتفاع 26 متراً",
+    "دير عامل برهبانه",
+    "بوذية تبتية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lama_in_the_Gandan_Monastery_in_Ulan_Bator%2C_Mongolia%2C_1981.jpg/1280px-Lama_in_the_Gandan_Monastery_in_Ulan_Bator%2C_Mongolia%2C_1981.jpg",
+     "author": "Hans Bernhard (Schnobby)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lama_in_the_Gandan_Monastery_in_Ulan_Bator,_Mongolia,_1981.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Oulan-Bator.-_Queti_in_Gandan_Monastery.jpg/1280px-Oulan-Bator.-_Queti_in_Gandan_Monastery.jpg",
+     "author": "Pierre André Leclercq",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Oulan-Bator.-_Queti_in_Gandan_Monastery.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gandantegchinlen_Monastery"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-gandan-monastery.opus",
+     "webFile": true,
+     "duration": 20.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 115.2,
+      "spriteEndSec": 135.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-bogd-khan-palace",
+   "type": "landmark",
+   "name": "قصر بوغد خان الشتوي",
+   "nameEn": "Winter Palace of the Bogd Khan",
+   "region": "أولان باتور",
+   "regionEn": "Ulaanbaatar",
+   "city": "أولان باتور",
+   "cityEn": "Ulaanbaatar",
+   "category": "قصر ومتحف",
+   "lat": 47.8978,
+   "lng": 106.9069,
+   "summary": "قصر آخر خانات منغوليا بمعابده وكنوزه.",
+   "summaryEn": "Palace of Mongolia's last khan with its temples and treasures.",
+   "description": "مجمع قصر أوروبي ومعابد بوذية على ضفة نهر تول، يضم عرش بوغد خان ومقتنياته وسيارته الأولى وحيوانات محنطة أُهديت إليه.",
+   "history": "بُني بين 1893 و1903 لبوغد خان الثامن، آخر ملوك منغوليا، وحُوّل متحفاً بعد وفاته عام 1924.",
+   "importance": "شاهد على منغوليا الملكية قبل العهد الاشتراكي.",
+   "facts": [
+    "آخر خانات منغوليا",
+    "بُني عام 1893",
+    "على نهر تول"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Winter_Palace_of_the_Bogd_Khan_01.jpg/1280px-Winter_Palace_of_the_Bogd_Khan_01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Winter_Palace_of_the_Bogd_Khan_01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Winter_Palace_of_the_Bogd_Khan_03.jpg/1280px-Winter_Palace_of_the_Bogd_Khan_03.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Winter_Palace_of_the_Bogd_Khan_03.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Winter_Palace_of_the_Bogd_Khan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-bogd-khan-palace.opus",
+     "webFile": true,
+     "duration": 21.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 135.2,
+      "spriteEndSec": 156.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-zaisan-memorial",
+   "type": "landmark",
+   "name": "نصب زايسان التذكاري",
+   "nameEn": "Zaisan Memorial",
+   "region": "أولان باتور",
+   "regionEn": "Ulaanbaatar",
+   "city": "أولان باتور",
+   "cityEn": "Ulaanbaatar",
+   "category": "نصب تذكاري",
+   "lat": 47.8864,
+   "lng": 106.9158,
+   "summary": "نصب على تلة جنوب العاصمة بإطلالة شاملة على أولان باتور.",
+   "summaryEn": "Hilltop memorial south of the capital with a panorama of Ulaanbaatar.",
+   "description": "نصب دائري بلوحات فسيفساء تروي الصداقة المنغولية السوفييتية، يصعد إليه درج طويل، ويطل على العاصمة ونهر تول وجبل بوغد خان.",
+   "history": "بُني عام 1971 تخليداً لجنود سقطوا في الحرب العالمية الثانية.",
+   "importance": "أفضل إطلالة بانورامية على العاصمة.",
+   "facts": [
+    "فسيفساء تاريخية",
+    "إطلالة بانورامية",
+    "بُني عام 1971"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Zaisan_Memorial_04.jpg/1280px-Zaisan_Memorial_04.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Zaisan_Memorial_04.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Zaisan_Memorial_02.jpg/1280px-Zaisan_Memorial_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Zaisan_Memorial_02.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Zaisan_Memorial"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-zaisan-memorial.opus",
+     "webFile": true,
+     "duration": 21.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 156.5,
+      "spriteEndSec": 177.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-genghis-khan-statue",
+   "type": "landmark",
+   "name": "تمثال جنكيز خان الفروسي",
+   "nameEn": "Genghis Khan Equestrian Statue",
+   "region": "أولان باتور",
+   "regionEn": "Ulaanbaatar",
+   "city": "تسونجين بولدوغ",
+   "cityEn": "Tsonjin Boldog",
+   "category": "تمثال",
+   "lat": 47.8083,
+   "lng": 107.5306,
+   "summary": "أضخم تمثال فروسي في العالم شرق العاصمة.",
+   "summaryEn": "The world's tallest equestrian statue, east of the capital.",
+   "description": "تمثال فولاذي لجنكيز خان على حصانه بارتفاع 40 متراً فوق قاعدة تضم متحفاً، ويمكن الصعود إلى رأس الحصان لإطلالة على السهوب.",
+   "history": "افتُتح عام 2008 في موقع يُقال إن جنكيز خان وجد فيه سوطاً ذهبياً.",
+   "importance": "رمز منغوليا الحديث وأيقونتها السياحية الأولى.",
+   "facts": [
+    "ارتفاعه 40 متراً",
+    "افتُتح عام 2008",
+    "متحف في قاعدته"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Genghis_Khan_Equestrian_Statue_2011.jpg/1280px-Genghis_Khan_Equestrian_Statue_2011.jpg",
+     "author": "Chinneeb",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Genghis_Khan_Equestrian_Statue_2011.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mongolian_Goats_with_Genghis_Khan_Equestrian_Statue.jpg/1280px-Mongolian_Goats_with_Genghis_Khan_Equestrian_Statue.jpg",
+     "author": "Аркадий Зарубин",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mongolian_Goats_with_Genghis_Khan_Equestrian_Statue.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Equestrian_statue_of_Genghis_Khan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-genghis-khan-statue.opus",
+     "webFile": true,
+     "duration": 21.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 177.9,
+      "spriteEndSec": 199.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-terelj-national-park",
+   "type": "landmark",
+   "name": "حديقة غورخي تيريليج الوطنية",
+   "nameEn": "Gorkhi-Terelj National Park",
+   "region": "أولان باتور",
+   "regionEn": "Ulaanbaatar",
+   "city": "تيريليج",
+   "cityEn": "Terelj",
+   "category": "حديقة وطنية",
+   "lat": 48.15,
+   "lng": 107.45,
+   "summary": "صخور غرانيتية ووديان خضراء وخيام غير قرب العاصمة.",
+   "summaryEn": "Granite rocks, green valleys and ger camps near the capital.",
+   "description": "حديقة جبلية شرق أولان باتور فيها صخرة السلحفاة الشهيرة ونهر تول وغابات صنوبر ومعسكرات خيام تقليدية وركوب خيل.",
+   "history": "أُعلنت منطقة محمية عام 1993 ضمن مجمع خان خينتي الأوسع.",
+   "importance": "أقرب برية منغولية إلى العاصمة ومقصد عطلاتها.",
+   "facts": [
+    "صخرة السلحفاة",
+    "خيام غير",
+    "ركوب خيل"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Ovoos_in_Gorkhi-Terelj_National_Park_%283%29.JPG/1280px-Ovoos_in_Gorkhi-Terelj_National_Park_%283%29.JPG",
+     "author": "PIERRE ANDRE LECLERCQ",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ovoos_in_Gorkhi-Terelj_National_Park_(3).JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gorkhi-Terelj_National_Park.jpg/1280px-Gorkhi-Terelj_National_Park.jpg",
+     "author": "Chongkian",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gorkhi-Terelj_National_Park.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gorkhi-Terelj_National_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-terelj-national-park.opus",
+     "webFile": true,
+     "duration": 22.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 199.3,
+      "spriteEndSec": 221.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-erdene-zuu",
+   "type": "landmark",
+   "name": "دير إرديني زو",
+   "nameEn": "Erdene Zuu Monastery",
+   "region": "أوفورخانغاي",
+   "regionEn": "Uvurkhangai",
+   "city": "خارخورين",
+   "cityEn": "Kharkhorin",
+   "category": "دير بوذي",
+   "lat": 47.2025,
+   "lng": 102.8433,
+   "summary": "أقدم أديرة منغوليا بسوره الأبيض وستوباه المئة.",
+   "summaryEn": "Mongolia's oldest monastery with its white wall and hundred stupas.",
+   "description": "مجمع معابد داخل سور مربع تعلوه 108 ستوبا بيضاء، بجوار أطلال قراقورم عاصمة الإمبراطورية المغولية، في وادي أورخون.",
+   "history": "بُني عام 1586 بمواد من أطلال قراقورم، ونجا جزئياً من تطهيرات الثلاثينيات وحُوّل متحفاً ثم عاد ديراً عاملاً.",
+   "importance": "قلب التراث البوذي والمغولي في وادي أورخون.",
+   "facts": [
+    "108 ستوبا بيضاء",
+    "بُني عام 1586",
+    "بجوار قراقورم"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Erdene_Zuu_Monastery_08.jpg/1280px-Erdene_Zuu_Monastery_08.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Erdene_Zuu_Monastery_08.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Erdene_Zuu_Monastery_06.jpg/1280px-Erdene_Zuu_Monastery_06.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Erdene_Zuu_Monastery_06.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Erdene_Zuu_Monastery"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-erdene-zuu.opus",
+     "webFile": true,
+     "duration": 21.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 221.5,
+      "spriteEndSec": 242.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-orkhon-valley",
+   "type": "landmark",
+   "name": "وادي أورخون وقراقورم",
+   "nameEn": "Orkhon Valley and Karakorum",
+   "region": "أوفورخانغاي",
+   "regionEn": "Uvurkhangai",
+   "city": "خارخورين",
+   "cityEn": "Kharkhorin",
+   "category": "وادٍ تاريخي",
+   "lat": 47.1969,
+   "lng": 102.8258,
+   "summary": "وادي نهر أورخون وعاصمة جنكيز خان القديمة، تراث عالمي.",
+   "summaryEn": "Orkhon River valley and Genghis Khan's old capital, a World Heritage site.",
+   "description": "سهوب واسعة على نهر أورخون تضم أطلال قراقورم ونقوشاً تركية قديمة وشلال أورخون وخيام رعاة، سجلتها اليونسكو منظراً ثقافياً عالمياً.",
+   "history": "كانت قراقورم عاصمة الإمبراطورية المغولية في القرن الثالث عشر قبل انتقال العاصمة إلى بكين.",
+   "importance": "مهد إمبراطوريات السهوب عبر ألفي عام.",
+   "facts": [
+    "عاصمة مغولية قديمة",
+    "تراث عالمي لليونسكو",
+    "نقوش تركية قديمة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Ulaan_Tsutgalan_Waterfall.jpg/1280px-Ulaan_Tsutgalan_Waterfall.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ulaan_Tsutgalan_Waterfall.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Ulaan_Tsutgalan_waterfall_%2825156776167%29.jpg/1280px-The_Ulaan_Tsutgalan_waterfall_%2825156776167%29.jpg",
+     "author": "Sergio Tittarini from Shanghai, China",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Ulaan_Tsutgalan_waterfall_(25156776167).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Orkhon_Valley"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-orkhon-valley.opus",
+     "webFile": true,
+     "duration": 23.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 242.7,
+      "spriteEndSec": 266.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-amar-bayasgalant",
+   "type": "landmark",
+   "name": "دير أمار باياسغالانت",
+   "nameEn": "Amarbayasgalant Monastery",
+   "region": "سيلينغي",
+   "regionEn": "Selenge",
+   "city": "بارون بورين",
+   "cityEn": "Baruunburen",
+   "category": "دير بوذي",
+   "lat": 49.4736,
+   "lng": 105.0847,
+   "summary": "دير بوذي هادئ في وادٍ أخضر شمال منغوليا.",
+   "summaryEn": "Serene Buddhist monastery in a green northern valley.",
+   "description": "مجمع معابد متناسق على الطراز الصيني المنغولي في وادي إيفين، تحيط به تلال خضراء، وهو من أكمل الأديرة الناجية في البلاد.",
+   "history": "بُني بين 1727 و1736 بأمر الإمبراطور يونغ تشنغ تخليداً لزانابازار، أول زعيم بوذي منغولي.",
+   "importance": "من أجمل أديرة منغوليا وأكثرها سلامة.",
+   "facts": [
+    "بُني في القرن الثامن عشر",
+    "وادي إيفين الأخضر",
+    "دير عامل"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Amarbayasgalant_Monastery.JPG/1280px-Amarbayasgalant_Monastery.JPG",
+     "author": "Bogomolov.PL",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Amarbayasgalant_Monastery.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Buddhist_monastery_door_in_Amarbayasgalant_monastery_in_Mongolia.jpg/1280px-Buddhist_monastery_door_in_Amarbayasgalant_monastery_in_Mongolia.jpg",
+     "author": "Martin Vorel",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Buddhist_monastery_door_in_Amarbayasgalant_monastery_in_Mongolia.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Amarbayasgalant_Monastery"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-amar-bayasgalant.opus",
+     "webFile": true,
+     "duration": 21.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 266.0,
+      "spriteEndSec": 287.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-lake-khuvsgul",
+   "type": "landmark",
+   "name": "بحيرة خوفسغول",
+   "nameEn": "Lake Khövsgöl",
+   "region": "خوفسغول",
+   "regionEn": "Khuvsgul",
+   "city": "خاتغال",
+   "cityEn": "Khatgal",
+   "category": "بحيرة",
+   "lat": 51.1,
+   "lng": 100.5,
+   "summary": "بحيرة زرقاء عميقة بين الجبال والغابات شمال منغوليا.",
+   "summaryEn": "Deep blue lake among mountains and forests in northern Mongolia.",
+   "description": "بحيرة عذبة ضخمة قرب حدود سيبيريا، تحيط بها جبال وغابات تايغا، ويسكن ضفافها رعاة التساتان وغزلان الرنة، وتتجمد شتاءً.",
+   "history": "تُلقب بلؤلؤة منغوليا الزرقاء وتحوي نحو 70 بالمئة من مياهها العذبة.",
+   "importance": "أصفى بحيرات منغوليا وقلب طبيعتها الشمالية.",
+   "facts": [
+    "لؤلؤة منغوليا الزرقاء",
+    "رعاة الرنة",
+    "تتجمد شتاءً"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Khuvsgul_Lake.jpg/1280px-Khuvsgul_Lake.jpg",
+     "author": "Teo Romera",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Khuvsgul_Lake.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/The_frozen_Khuvsgul_Lake_in_Mongolia_%28iss074e0247458%29.jpg/1280px-The_frozen_Khuvsgul_Lake_in_Mongolia_%28iss074e0247458%29.jpg",
+     "author": "NASA Johnson Space Center",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_frozen_Khuvsgul_Lake_in_Mongolia_(iss074e0247458).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lake_Kh%C3%B6vsg%C3%B6l"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-lake-khuvsgul.opus",
+     "webFile": true,
+     "duration": 22.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 22.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-khongoryn-els",
+   "type": "landmark",
+   "name": "كثبان خونغور",
+   "nameEn": "Khongoryn Els",
+   "region": "أومنوغوفي",
+   "regionEn": "Umnugovi",
+   "city": "سيفري",
+   "cityEn": "Sevrei",
+   "category": "كثبان رملية",
+   "lat": 43.8,
+   "lng": 102.2,
+   "summary": "كثبان غوبي العملاقة التي تغني رمالها مع الريح.",
+   "summaryEn": "Giant Gobi dunes whose sands sing in the wind.",
+   "description": "شريط كثبان يمتد نحو 180 كيلومتراً ويرتفع 300 متر في صحراء غوبي، بجوار نهر صغير وواحة خضراء وقطعان جمال ذات سنامين.",
+   "history": "تُسمى الرمال المغنية لصوت انهيار رمالها، وهي جزء من حديقة غوبي غورفان سايخان الوطنية.",
+   "importance": "أعظم مشاهد صحراء غوبي الرملية.",
+   "facts": [
+    "ارتفاعها 300 متر",
+    "الرمال المغنية",
+    "جمال ذات سنامين"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Khongoryn_Els_08.jpg/1280px-Khongoryn_Els_08.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Khongoryn_Els_08.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Khongoryn_Els_04.jpg/1280px-Khongoryn_Els_04.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Khongoryn_Els_04.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Khongoryn_Els"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-khongoryn-els.opus",
+     "webFile": true,
+     "duration": 21.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 22.2,
+      "spriteEndSec": 43.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-bayanzag",
+   "type": "landmark",
+   "name": "منحدرات بايانزاغ المشتعلة",
+   "nameEn": "Bayanzag Flaming Cliffs",
+   "region": "أومنوغوفي",
+   "regionEn": "Umnugovi",
+   "city": "بولغان",
+   "cityEn": "Bulgan",
+   "category": "منحدرات حمراء",
+   "lat": 44.1375,
+   "lng": 103.7289,
+   "summary": "منحدرات حمراء وجدت فيها أول بيض ديناصورات معروف.",
+   "summaryEn": "Red cliffs where the first known dinosaur eggs were found.",
+   "description": "منحدرات رملية حمراء تتوهج عند الغروب وسط شجيرات الساكساول في غوبي، وموقع حفريات شهير عالمياً.",
+   "history": "اكتشف روي تشابمان أندروز بعثته عام 1922 أول بيض ديناصورات موثق وأحافير فيلوسيرابتور.",
+   "importance": "مهد علم أحافير الديناصورات في آسيا.",
+   "facts": [
+    "أول بيض ديناصورات",
+    "تتوهج عند الغروب",
+    "بعثة 1922"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Resized_pan-flaming-cropped2.jpg/1280px-Resized_pan-flaming-cropped2.jpg",
+     "author": "Zoharby",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Resized_pan-flaming-cropped2.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Bayanzag_09.jpg/1280px-Bayanzag_09.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bayanzag_09.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bayanzag"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-bayanzag.opus",
+     "webFile": true,
+     "duration": 20.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 43.5,
+      "spriteEndSec": 63.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-yolyn-am",
+   "type": "landmark",
+   "name": "وادي يولين أم",
+   "nameEn": "Yolyn Am",
+   "region": "أومنوغوفي",
+   "regionEn": "Umnugovi",
+   "city": "دالانزادغاد",
+   "cityEn": "Dalanzadgad",
+   "category": "وادٍ جبلي",
+   "lat": 43.4908,
+   "lng": 104.08,
+   "summary": "وادٍ ضيق في غوبي يحتفظ بجليده حتى الصيف.",
+   "summaryEn": "Narrow Gobi gorge that keeps its ice into summer.",
+   "description": "ممر صخري عميق في جبال غورفان سايخان تجري فيه جداول وتتراكم طبقات جليد تبقى أشهراً، وتسكنه نسور ووعول.",
+   "history": "سُمي باسم طائر اليول (النسر الملتحي) الذي يحلق فوقه.",
+   "importance": "مفاجأة غوبي الخضراء الجليدية وسط الصحراء.",
+   "facts": [
+    "جليد حتى الصيف",
+    "نسور ووعول",
+    "جبال غورفان سايخان"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Yolyn_Am_2015_%281%29.JPG/1280px-Yolyn_Am_2015_%281%29.JPG",
+     "author": "Römert",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Yolyn_Am_2015_(1).JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Yolyn_Am_2015_%289%29.JPG/1280px-Yolyn_Am_2015_%289%29.JPG",
+     "author": "Römert",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Yolyn_Am_2015_(9).JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Yolyn_Am"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-yolyn-am.opus",
+     "webFile": true,
+     "duration": 20.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 63.6,
+      "spriteEndSec": 83.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-altai-tavan-bogd",
+   "type": "landmark",
+   "name": "جبال ألتاي تافان بوغد",
+   "nameEn": "Altai Tavan Bogd",
+   "region": "بايان أولغي",
+   "regionEn": "Bayan-Ulgii",
+   "city": "أولغي",
+   "cityEn": "Ulgii",
+   "category": "جبال",
+   "lat": 49.15,
+   "lng": 87.82,
+   "summary": "قمم ألتاي الثلجية وأنهارها الجليدية غرب منغوليا.",
+   "summaryEn": "Snowy Altai peaks and glaciers in western Mongolia.",
+   "description": "حديقة وطنية تضم قمة خويتين أعلى قمم منغوليا ونهر بوتانين الجليدي وبحيرات زرقاء ونقوشاً صخرية قديمة، ويسكنها الكازاخ بصقورهم.",
+   "history": "نقوشها الصخرية مسجلة تراثاً عالمياً لليونسكو منذ 2011.",
+   "importance": "سقف منغوليا وموطن صيادي الصقور الكازاخ.",
+   "facts": [
+    "أعلى قمة في منغوليا",
+    "نقوش صخرية عالمية",
+    "صيادو صقور كازاخ"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Altai_Tavan_Bogd_-_panoramio.jpg/1280px-Altai_Tavan_Bogd_-_panoramio.jpg",
+     "author": "Mongolia Expeditions…",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Altai_Tavan_Bogd_-_panoramio.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Altai_Tavan_Bogd_-_Potanin_glacier_-_panoramio.jpg/1280px-Altai_Tavan_Bogd_-_Potanin_glacier_-_panoramio.jpg",
+     "author": "Mongolia Expeditions…",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Altai_Tavan_Bogd_-_Potanin_glacier_-_panoramio.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Altai_Tavan_Bogd_National_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-altai-tavan-bogd.opus",
+     "webFile": true,
+     "duration": 23.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 83.6,
+      "spriteEndSec": 107.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-burkhan-khaldun",
+   "type": "landmark",
+   "name": "جبل بورخان خالدون",
+   "nameEn": "Burkhan Khaldun",
+   "region": "خنتي",
+   "regionEn": "Khentii",
+   "city": "أوندرخان",
+   "cityEn": "Undurkhan",
+   "category": "جبل مقدس",
+   "lat": 48.76,
+   "lng": 109.0,
+   "summary": "الجبل المقدس المرتبط بميلاد جنكيز خان وقبره.",
+   "summaryEn": "Sacred mountain linked to Genghis Khan's birth and tomb.",
+   "description": "قمة خضراء في جبال خينتي تحيط بها أنهار أونون وخيرلين، يقدسها المنغول ويُعتقد أن جنكيز خان دُفن في جوارها سراً.",
+   "history": "سجلته اليونسكو تراثاً عالمياً عام 2015 منظراً مقدساً مرتبطاً بعبادة الجبال.",
+   "importance": "أقدس جبال منغوليا في وجدانها الوطني.",
+   "facts": [
+    "تراث عالمي لليونسكو",
+    "مرتبط بجنكيز خان",
+    "جبال خينتي"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Burkhan_Khaldun_mount2.jpg",
+     "author": "Ganzorig Gavaa",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Burkhan_Khaldun_mount2.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Burkhan_Khaldun_mount3.jpg",
+     "author": "Ganzorig Gavaa",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Burkhan_Khaldun_mount3.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Burkhan_Khaldun"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-burkhan-khaldun.opus",
+     "webFile": true,
+     "duration": 21.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 107.3,
+      "spriteEndSec": 128.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-lake-uvs",
+   "type": "landmark",
+   "name": "بحيرة أوفس",
+   "nameEn": "Lake Uvs",
+   "region": "أوفس",
+   "regionEn": "Uvs",
+   "city": "أولانغوم",
+   "cityEn": "Ulaangom",
+   "category": "بحيرة ملحية",
+   "lat": 50.3,
+   "lng": 92.75,
+   "summary": "بحيرة ملحية واسعة في حوض صحراوي شمال غرب منغوليا.",
+   "summaryEn": "Vast salt lake in a desert basin in north-western Mongolia.",
+   "description": "أكبر بحيرات منغوليا مساحة، ضحلة وملحية، تحيط بها سهوب وصحارٍ وجبال، وهي قلب محمية حوض أوفس نوار المسجلة تراثاً عالمياً.",
+   "history": "يمتد الحوض عبر الحدود الروسية ويجمع أنظمة بيئية من الصحراء إلى التايغا.",
+   "importance": "أكبر بحيرات البلاد ومحمية عالمية عابرة للحدود.",
+   "facts": [
+    "أكبر بحيرات منغوليا",
+    "تراث عالمي لليونسكو",
+    "حوض عابر للحدود"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Uvs_n%C3%BAr.JPG/1280px-Uvs_n%C3%BAr.JPG",
+     "author": "Original uploader was Jan Sysel at cs.wikipedia",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Uvs_n%C3%BAr.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Uvs_Nuur_drainage_basin.jpg/1280px-Uvs_Nuur_drainage_basin.jpg",
+     "author": "NASA",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Uvs_Nuur_drainage_basin.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Uvs_Lake"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-lake-uvs.opus",
+     "webFile": true,
+     "duration": 23.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 128.6,
+      "spriteEndSec": 151.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  }
+ ],
+ "hotels": [
+  {
+   "id": "mn-shangri-la-ub",
+   "type": "hotel",
+   "name": "فندق شانغريلا أولان باتور",
+   "nameEn": "Shangri-La Ulaanbaatar",
+   "region": "أولان باتور",
+   "regionEn": "Ulaanbaatar",
+   "city": "أولان باتور",
+   "cityEn": "Ulaanbaatar",
+   "category": "فندق",
+   "lat": 47.9147,
+   "lng": 106.9186,
+   "summary": "فندق فاخر قرب ساحة سوخباتار بقلب العاصمة.",
+   "summaryEn": "Luxury hotel near Sukhbaatar Square in the capital centre.",
+   "description": "يقع فندق شانغريلا أولان باتور في أولان باتور ضمن منطقة أولان باتور، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في أولان باتور يستقبل زوار منطقة أولان باتور.",
+   "importance": "خيار إقامة لزوار أولان باتور ومعالم أولان باتور.",
+   "facts": [
+    "يقع في أولان باتور",
+    "ضمن منطقة أولان باتور",
+    "السعر عند التواصل"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/11th_ASEM_Summit_Shangri-La_Hotel_Ulaanbaatar_Mongolia_July_15_2016_%28PID-0053677%29.jpg/1280px-11th_ASEM_Summit_Shangri-La_Hotel_Ulaanbaatar_Mongolia_July_15_2016_%28PID-0053677%29.jpg",
+     "author": "Press Information Department",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:11th_ASEM_Summit_Shangri-La_Hotel_Ulaanbaatar_Mongolia_July_15_2016_(PID-0053677).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikivoyage – Ulaanbaatar",
+     "url": "https://en.wikivoyage.org/wiki/Ulaanbaatar"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-shangri-la-ub.opus",
+     "webFile": true,
+     "duration": 31.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 151.9,
+      "spriteEndSec": 183.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-kempinski-khan-palace",
+   "type": "hotel",
+   "name": "فندق كمبينسكي خان بالاس",
+   "nameEn": "Kempinski Hotel Khan Palace",
+   "region": "أولان باتور",
+   "regionEn": "Ulaanbaatar",
+   "city": "أولان باتور",
+   "cityEn": "Ulaanbaatar",
+   "category": "فندق",
+   "lat": 47.9167,
+   "lng": 106.945,
+   "summary": "فندق في الحي الشرقي من أولان باتور.",
+   "summaryEn": "Hotel in Ulaanbaatar's eastern district.",
+   "description": "يقع فندق كمبينسكي خان بالاس في أولان باتور ضمن منطقة أولان باتور، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في أولان باتور يستقبل زوار منطقة أولان باتور.",
+   "importance": "خيار إقامة لزوار أولان باتور ومعالم أولان باتور.",
+   "facts": [
+    "يقع في أولان باتور",
+    "ضمن منطقة أولان باتور",
+    "السعر عند التواصل"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikivoyage – Ulaanbaatar",
+     "url": "https://en.wikivoyage.org/wiki/Ulaanbaatar"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-kempinski-khan-palace.opus",
+     "webFile": true,
+     "duration": 30.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 183.5,
+      "spriteEndSec": 214.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-blue-sky-ub",
+   "type": "hotel",
+   "name": "فندق بلو سكاي",
+   "nameEn": "Blue Sky Hotel and Tower",
+   "region": "أولان باتور",
+   "regionEn": "Ulaanbaatar",
+   "city": "أولان باتور",
+   "cityEn": "Ulaanbaatar",
+   "category": "فندق",
+   "lat": 47.9164,
+   "lng": 106.9153,
+   "summary": "برج زجاجي مائل قرب ساحة سوخباتار.",
+   "summaryEn": "Leaning glass tower near Sukhbaatar Square.",
+   "description": "يقع فندق بلو سكاي في أولان باتور ضمن منطقة أولان باتور، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في أولان باتور يستقبل زوار منطقة أولان باتور.",
+   "importance": "خيار إقامة لزوار أولان باتور ومعالم أولان باتور.",
+   "facts": [
+    "يقع في أولان باتور",
+    "ضمن منطقة أولان باتور",
+    "السعر عند التواصل"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Blue_Sky_Tower_%28Ulaanbaatar_-_54511139108%29.jpg/1280px-Blue_Sky_Tower_%28Ulaanbaatar_-_54511139108%29.jpg",
+     "author": "xiquinhosilva",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Blue_Sky_Tower_(Ulaanbaatar_-_54511139108).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikivoyage – Ulaanbaatar",
+     "url": "https://en.wikivoyage.org/wiki/Ulaanbaatar"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-blue-sky-ub.opus",
+     "webFile": true,
+     "duration": 28.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 214.3,
+      "spriteEndSec": 243.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-best-western-tuushin",
+   "type": "hotel",
+   "name": "فندق بيست ويسترن بريمير توشين",
+   "nameEn": "Best Western Premier Tuushin Hotel",
+   "region": "أولان باتور",
+   "regionEn": "Ulaanbaatar",
+   "city": "أولان باتور",
+   "cityEn": "Ulaanbaatar",
+   "category": "فندق",
+   "lat": 47.9197,
+   "lng": 106.9189,
+   "summary": "فندق مركزي شمال ساحة سوخباتار.",
+   "summaryEn": "Central hotel north of Sukhbaatar Square.",
+   "description": "يقع فندق بيست ويسترن بريمير توشين في أولان باتور ضمن منطقة أولان باتور، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في أولان باتور يستقبل زوار منطقة أولان باتور.",
+   "importance": "خيار إقامة لزوار أولان باتور ومعالم أولان باتور.",
+   "facts": [
+    "يقع في أولان باتور",
+    "ضمن منطقة أولان باتور",
+    "السعر عند التواصل"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikivoyage – Ulaanbaatar",
+     "url": "https://en.wikivoyage.org/wiki/Ulaanbaatar"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-best-western-tuushin.opus",
+     "webFile": true,
+     "duration": 32.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 243.2,
+      "spriteEndSec": 276.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-ramada-ub",
+   "type": "hotel",
+   "name": "فندق رامادا أولان باتور",
+   "nameEn": "Ramada by Wyndham Ulaanbaatar Citycenter",
+   "region": "أولان باتور",
+   "regionEn": "Ulaanbaatar",
+   "city": "أولان باتور",
+   "cityEn": "Ulaanbaatar",
+   "category": "فندق",
+   "lat": 47.9089,
+   "lng": 106.9089,
+   "summary": "فندق في مجمع غانغار قرب وسط العاصمة.",
+   "summaryEn": "Hotel in the Gangaar complex near the centre.",
+   "description": "يقع فندق رامادا أولان باتور في أولان باتور ضمن منطقة أولان باتور، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في أولان باتور يستقبل زوار منطقة أولان باتور.",
+   "importance": "خيار إقامة لزوار أولان باتور ومعالم أولان باتور.",
+   "facts": [
+    "يقع في أولان باتور",
+    "ضمن منطقة أولان باتور",
+    "السعر عند التواصل"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikivoyage – Ulaanbaatar",
+     "url": "https://en.wikivoyage.org/wiki/Ulaanbaatar"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-ramada-ub.opus",
+     "webFile": true,
+     "duration": 30.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 30.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-three-camel-lodge",
+   "type": "hotel",
+   "name": "نزل الجمال الثلاثة",
+   "nameEn": "Three Camel Lodge",
+   "region": "أومنوغوفي",
+   "regionEn": "Umnugovi",
+   "city": "بولغان",
+   "cityEn": "Bulgan",
+   "category": "فندق",
+   "lat": 44.1,
+   "lng": 103.8,
+   "summary": "نزل خيام فاخر في صحراء غوبي قرب بايانزاغ.",
+   "summaryEn": "Luxury ger lodge in the Gobi near Bayanzag.",
+   "description": "يقع نزل الجمال الثلاثة في بولغان ضمن منطقة أومنوغوفي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في بولغان يستقبل زوار منطقة أومنوغوفي.",
+   "importance": "خيار إقامة لزوار بولغان ومعالم أومنوغوفي.",
+   "facts": [
+    "يقع في بولغان",
+    "ضمن منطقة أومنوغوفي",
+    "السعر عند التواصل"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Three Camel Lodge – official",
+     "url": "https://www.threecamellodge.com/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-three-camel-lodge.opus",
+     "webFile": true,
+     "duration": 31.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-3.opus.b64",
+      "spriteStartSec": 30.0,
+      "spriteEndSec": 61.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-terelj-hotel",
+   "type": "hotel",
+   "name": "فندق تيريليج",
+   "nameEn": "Terelj Hotel",
+   "region": "أولان باتور",
+   "regionEn": "Ulaanbaatar",
+   "city": "تيريليج",
+   "cityEn": "Terelj",
+   "category": "فندق",
+   "lat": 48.0,
+   "lng": 107.45,
+   "summary": "منتجع في وادي تيريليج شرق العاصمة.",
+   "summaryEn": "Resort in the Terelj valley east of the capital.",
+   "description": "يقع فندق تيريليج في تيريليج ضمن منطقة أولان باتور، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في تيريليج يستقبل زوار منطقة أولان باتور.",
+   "importance": "خيار إقامة لزوار تيريليج ومعالم أولان باتور.",
+   "facts": [
+    "يقع في تيريليج",
+    "ضمن منطقة أولان باتور",
+    "السعر عند التواصل"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Terelj_Hotel.jpg/1280px-Terelj_Hotel.jpg",
+     "author": "Chongkian",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Terelj_Hotel.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikivoyage – Gorkhi-Terelj",
+     "url": "https://en.wikivoyage.org/wiki/Gorkhi-Terelj_National_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-terelj-hotel.opus",
+     "webFile": true,
+     "duration": 28.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-3.opus.b64",
+      "spriteStartSec": 61.7,
+      "spriteEndSec": 90.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "mn-modern-nomads",
+   "type": "restaurant",
+   "name": "مطعم مودرن نومادز",
+   "nameEn": "Modern Nomads",
+   "region": "أولان باتور",
+   "regionEn": "Ulaanbaatar",
+   "city": "أولان باتور",
+   "cityEn": "Ulaanbaatar",
+   "category": "مطبخ منغولي",
+   "cuisine": "مطبخ منغولي",
+   "cuisineEn": "Mongolian",
+   "lat": 47.918,
+   "lng": 106.916,
+   "summary": "مطبخ منغولي تقليدي بلمسة عصرية في وسط العاصمة.",
+   "summaryEn": "Traditional Mongolian food with a modern touch in the centre.",
+   "description": "يقع مطعم مودرن نومادز في أولان باتور ضمن منطقة أولان باتور، ويقدم مطبخ منغولي. اختير ضمن مختارات موثقة بالمصدر المذكور في المصادر، ويُنصح بالتحقق من ساعات العمل والحجز قبل الزيارة.",
+   "history": "مطعم عامل في أولان باتور يستقبل زوار منطقة أولان باتور.",
+   "importance": "خيار طعام موثق لزوار أولان باتور ومعالم أولان باتور.",
+   "facts": [
+    "يقع في أولان باتور",
+    "مطبخ منغولي",
+    "يُنصح بالتحقق من ساعات العمل"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikivoyage – Ulaanbaatar eat",
+     "url": "https://en.wikivoyage.org/wiki/Ulaanbaatar"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-modern-nomads.opus",
+     "webFile": true,
+     "duration": 30.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-3.opus.b64",
+      "spriteStartSec": 90.4,
+      "spriteEndSec": 121.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-veranda-ub",
+   "type": "restaurant",
+   "name": "مطعم فيراندا",
+   "nameEn": "Veranda",
+   "region": "أولان باتور",
+   "regionEn": "Ulaanbaatar",
+   "city": "أولان باتور",
+   "cityEn": "Ulaanbaatar",
+   "category": "مطبخ عالمي",
+   "cuisine": "مطبخ عالمي",
+   "cuisineEn": "International",
+   "lat": 47.9195,
+   "lng": 106.9155,
+   "summary": "مطعم بإطلالة على ساحة سوخباتار يقدم أطباقاً عالمية.",
+   "summaryEn": "Restaurant overlooking Sukhbaatar Square serving international dishes.",
+   "description": "يقع مطعم فيراندا في أولان باتور ضمن منطقة أولان باتور، ويقدم مطبخ عالمي. اختير ضمن مختارات موثقة بالمصدر المذكور في المصادر، ويُنصح بالتحقق من ساعات العمل والحجز قبل الزيارة.",
+   "history": "مطعم عامل في أولان باتور يستقبل زوار منطقة أولان باتور.",
+   "importance": "خيار طعام موثق لزوار أولان باتور ومعالم أولان باتور.",
+   "facts": [
+    "يقع في أولان باتور",
+    "مطبخ عالمي",
+    "يُنصح بالتحقق من ساعات العمل"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Veranda_Restaurant_Dinner.jpg/1280px-Veranda_Restaurant_Dinner.jpg",
+     "author": "https://www.flickr.com/photos/joeflasher/",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Veranda_Restaurant_Dinner.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikivoyage – Ulaanbaatar eat",
+     "url": "https://en.wikivoyage.org/wiki/Ulaanbaatar"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-veranda-ub.opus",
+     "webFile": true,
+     "duration": 28.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-3.opus.b64",
+      "spriteStartSec": 121.2,
+      "spriteEndSec": 149.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  },
+  {
+   "id": "mn-silk-road-ub",
+   "type": "restaurant",
+   "name": "مطعم سيلك رود",
+   "nameEn": "Silk Road Bar & Grill",
+   "region": "أولان باتور",
+   "regionEn": "Ulaanbaatar",
+   "city": "أولان باتور",
+   "cityEn": "Ulaanbaatar",
+   "category": "مشويات عالمية",
+   "cuisine": "مشويات عالمية",
+   "cuisineEn": "Grill",
+   "lat": 47.9147,
+   "lng": 106.9186,
+   "summary": "مشويات في فندق شانغريلا بأولان باتور.",
+   "summaryEn": "Grill restaurant at Shangri-La Ulaanbaatar.",
+   "description": "يقع مطعم سيلك رود في أولان باتور ضمن منطقة أولان باتور، ويقدم مشويات عالمية. اختير ضمن مختارات موثقة بالمصدر المذكور في المصادر، ويُنصح بالتحقق من ساعات العمل والحجز قبل الزيارة.",
+   "history": "مطعم عامل في أولان باتور يستقبل زوار منطقة أولان باتور.",
+   "importance": "خيار طعام موثق لزوار أولان باتور ومعالم أولان باتور.",
+   "facts": [
+    "يقع في أولان باتور",
+    "مشويات عالمية",
+    "يُنصح بالتحقق من ساعات العمل"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Shangri-La Ulaanbaatar – dining",
+     "url": "https://www.shangri-la.com/ulaanbaatar/shangrila/dining/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "التوغروغ المنغولي (MNT)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/mn/mn-silk-road-ub.opus",
+     "webFile": true,
+     "duration": 27.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-3.opus.b64",
+      "spriteStartSec": 149.4,
+      "spriteEndSec": 176.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
+  }
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/mn/country.opus",
+   "webFile": true,
+   "duration": 34.0,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 34.0,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
+}
