@@ -19,7 +19,7 @@ var store = {
 var T = {
   ar: {
     app: "رحّال العالم", loading: "جارٍ التحميل…", countries: "اختر دولتك", comingSoon: "قادمة قريباً",
-    landmarks: "المعالم", hotels: "الفنادق", regions: "المناطق", photos: "صورة",
+    landmarks: "المعالم", hotels: "الفنادق", restaurants: "المطاعم", offers: "العروض والخصومات", featuredBadge: "مميز", noRestaurants: "لا مطاعم مضافة في هذه الدولة بعد.", noOffers: "لا عروض فعالة في هذه الدولة حالياً.", offerUntil: "حتى", branchLink: "رابط الفرع", offersSub: "عروض وفعاليات داخل دولتك، بتذكير غير مزعج", regions: "المناطق", photos: "صورة",
     search: "ابحث عن معلم…", allRegions: "كل المناطق", allCats: "كل التصنيفات",
     sortFeatured: "الأبرز", sortNearest: "الأقرب إليّ", sortName: "الاسم",
     locate: "حدد موقعي", located: "تم تحديد موقعك — تُعرض المسافات الآن",
@@ -65,7 +65,7 @@ var T = {
   },
   en: {
     app: "Rahhal World", loading: "Loading…", countries: "Choose your country", comingSoon: "Coming soon",
-    landmarks: "Landmarks", hotels: "Hotels", regions: "Regions", photos: "photos",
+    landmarks: "Landmarks", hotels: "Hotels", restaurants: "Restaurants", offers: "Offers & discounts", featuredBadge: "Featured", noRestaurants: "No restaurants added in this country yet.", noOffers: "No active offers in this country right now.", offerUntil: "until", branchLink: "Branch link", offersSub: "Offers and events in your country, with gentle reminders", regions: "Regions", photos: "photos",
     search: "Search a place or city…", allRegions: "All regions", allCats: "All categories",
     sortFeatured: "Featured", sortNearest: "Nearest", sortName: "Name",
     locate: "My location", located: "Location set — distances are shown now",
@@ -257,7 +257,7 @@ function loadPack(code) {
 function countryMeta(code) {
   return ((state.index && state.index.countries) || []).filter(function (c) { return c.code === code; })[0] || null;
 }
-function allPlaces(pack) { return (pack.landmarks || []).concat(pack.hotels || []); }
+function allPlaces(pack) { return (pack.landmarks || []).concat(pack.hotels || [], pack.restaurants || []); }
 function findPlace(code, id) {
   var pack = state.packs[code]; if (!pack) return null;
   return allPlaces(pack).filter(function (p) { return String(p.id) === String(id); })[0] || null;
@@ -513,6 +513,7 @@ function renderDrawer() {
     '<div class="drawer-item">' + ICON.bell + '<span class="grow">' + t("notifications") + "<small>" + t("notifSub") + '</small></span>' +
       '<label class="switch"><input type="checkbox" id="notifToggle"' + (notif ? " checked" : "") + '><i></i></label></div>' +
     '<div class="drawer-sep"></div>' +
+    drawerItem(ICON.bell, t("offers"), t("offersSub"), "offers") +
     drawerItem(ICON.bookmark, t("myFavorites"), String(store.get("favorites", []).length), "favorites") +
     drawerItem(ICON.heart, t("myLikes"), String(store.get("likes", []).length), "likes") +
     drawerItem(ICON.plus, t("mySuggestions"), String(store.get("suggestions", []).length), "suggestions") +
@@ -536,6 +537,7 @@ function drawerAction(a) {
     store.set("theme", state.theme); applyChrome(); renderDrawer(); return;
   }
   closeDrawer();
+  if (a === "offers") { state.tab = "offers"; stack = [{ view: "home" }]; render(); return; }
   nav({ view: a });
 }
 function setNotifications(on, input) {
@@ -691,7 +693,7 @@ function cardHTML(p, code) {
   return '<button class="card" data-place="' + esc(p.id) + '" data-code="' + esc(code) + '">' +
     '<span class="card-media">' +
     (im ? '<img src="' + esc(im.url) + '" alt="" loading="lazy" onerror="this.remove()">' : '<span class="ph">' + esc(nameOf(p)) + "</span>") +
-    (p.category ? '<span class="badge">' + esc(catOf(p.category)) + "</span>" : "") +
+    (p.placement && p.placement !== "normal" ? '<span class="badge featured">★ ' + t("featuredBadge") + "</span>" : p.category ? '<span class="badge">' + esc(catOf(p.category)) + "</span>" : "") +
     (dist ? '<span class="dist">' + esc(dist) + "</span>" : "") + "</span>" +
     '<span class="card-body"><b>' + esc(nameOf(p)) + "</b>" +
     '<span class="where">' + esc(whereOf(p, state.packs[code])) + "</span>" +
@@ -792,13 +794,17 @@ function searchPack(pack, query, limit) {
   return allPlaces(pack).filter(function (p) { return matchesQuery(p, pack, query); }).slice(0, limit || 12);
 }
 function filteredPlaces(pack) {
-  var list = (state.tab === "hotels" ? pack.hotels : pack.landmarks) || [];
+  var list = (state.tab === "hotels" ? pack.hotels : state.tab === "restaurants" ? pack.restaurants : pack.landmarks) || [];
   list = list.filter(function (p) {
     if (state.region && p.region !== state.region) return false;
     if (state.category && p.category !== state.category) return false;
     return matchesQuery(p, pack, state.query);
   });
-  if (state.sort === "name") list = list.slice().sort(function (a, b) { return nameOf(a).localeCompare(nameOf(b), state.lang); });
+  if (state.sort === "featured" && (state.tab === "hotels" || state.tab === "restaurants")) {
+    var rank = { first: 0, middle: 1, normal: 2 };
+    list = list.slice().sort(function (a, b) { return (rank[a.placement] == null ? 2 : rank[a.placement]) - (rank[b.placement] == null ? 2 : rank[b.placement]); });
+  }
+  else if (state.sort === "name") list = list.slice().sort(function (a, b) { return nameOf(a).localeCompare(nameOf(b), state.lang); });
   else if (state.sort === "nearest" && state.pos) {
     list = list.slice().sort(function (a, b) {
       var da = a.lat == null ? 1e9 : haversine(state.pos.lat, state.pos.lng, +a.lat, +a.lng);
@@ -873,6 +879,44 @@ function wireNear(root) {
     b.addEventListener("click", function () { nav({ view: "region", code: b.dataset.nearCode, region: b.dataset.nearRegion }); });
   });
 }
+
+var offersCache=null;
+function loadOffers(){
+ if(offersCache)return Promise.resolve(offersCache);
+ var local=store.get("admin:offers",[]);
+ return fetchJSON("data/offers.json").then(function(d){
+   var pub=(d&&d.offers)||[]; var ids={}; pub.forEach(function(o){ids[o.id]=1;});
+   offersCache=pub.concat(local.filter(function(o){return o.active&&!ids[o.id];})); return offersCache;
+ }).catch(function(){offersCache=local.filter(function(o){return o.active;});return offersCache;});
+}
+function activeOffers(list,code){
+ var today=new Date().toISOString().slice(0,10);
+ return (list||[]).filter(function(o){return o.active!==false&&o.country===code&&(!o.starts||o.starts<=today)&&(!o.ends||o.ends>=today);});
+}
+function offersHTML(list,code){
+ var offers=activeOffers(list,code);
+ if(!offers.length)return "";
+ return '<section class="section offers-sec"><h2>🎁 '+esc(t("offers"))+'</h2><div class="offers-row">'+offers.map(function(o){
+  return '<article class="offer-card"><span class="offer-disc">'+esc(o.discount||"")+'</span><b>'+esc(o.title)+'</b>'+
+  (o.branch?'<small>'+esc(o.branch)+'</small>':"")+(o.note?'<p>'+esc(o.note)+'</p>':"")+
+  (o.ends?'<small>'+esc(t("offerUntil"))+' '+esc(o.ends)+'</small>':"")+
+  (o.branchUrl?'<a class="action-btn" target="_blank" rel="noopener" href="'+esc(o.branchUrl)+'">'+esc(t("branchLink"))+'</a>':"")+'</article>';
+ }).join("")+'</div></section>';
+}
+function maybeOfferReminder(list,code){
+ if(!store.get("notifications",false))return;
+ var offers=activeOffers(list,code); if(!offers.length)return;
+ var now=Date.now(), log=store.get("offerNotifLog",[]).filter(function(x){return now-x<7*864e5;});
+ var seen=store.get("offerNotifSeen",[]);
+ var fresh=offers.filter(function(o){return seen.indexOf(o.id)===-1;});
+ if(!fresh.length||log.length>=2)return;
+ log.push(now); seen.push(fresh[0].id);
+ store.set("offerNotifLog",log); store.set("offerNotifSeen",seen.slice(-50));
+ toast("🎁 "+fresh[0].title+(fresh[0].discount?" · "+fresh[0].discount:""));
+ if("Notification" in window&&Notification.permission==="granted"){
+   try{new Notification(t("offers"),{body:fresh[0].title,icon:"icons/icon-192.png"});}catch(e){}
+ }
+}
 function renderHome(app) {
   var countries = (state.index && state.index.countries) || [];
   if (!state.country || !countryMeta(state.country)) {
@@ -889,7 +933,7 @@ function renderHome(app) {
     var regions = (pack.regions || []).map(function (r) { return r.name; });
     var cats = [];
     allPlaces(pack).forEach(function (p) { if (p.category && cats.indexOf(p.category) === -1) cats.push(p.category); });
-    var list = filteredPlaces(pack);
+    var list = state.tab === "offers" ? [] : filteredPlaces(pack);
     var meta = countryMeta(state.country) || pack;
     var counts = meta.counts || {};
     app.innerHTML =
@@ -897,7 +941,7 @@ function renderHome(app) {
         '<section class="hero"><div class="hero-media">' +
         slides.map(function (s, i) { return '<img src="' + esc(s.url) + '" alt="" class="' + (i ? "" : "show") + '" onerror="this.remove()">'; }).join("") +
         '<div class="hero-caption">' + esc(slides[0].title) + (slides[0].sub ? "<small>" + esc(slides[0].sub) + "</small>" : "") + "</div></div></section>" : "") +
-      locBannerHTML() + nearSectionHTML(pack) +
+      locBannerHTML() + '<div id="offersSlot"></div>' + nearSectionHTML(pack) +
       /* داخل الدولة: علم/اسم الدولة الحالية فقط، بلا بطاقات دول أخرى؛
          قائمة الدول لا تظهر إلا بضغط «تغيير الدولة» */
       '<section class="current-country" aria-label="' + esc(t("currentCountry") + ": " + nameOf(meta)) + '">' +
@@ -914,7 +958,9 @@ function renderHome(app) {
       changeCountryBtnHTML() + "</div></section>" +
       '<section class="tools"><div class="tabs" role="tablist">' +
       '<button data-tab="landmarks" class="' + (state.tab === "landmarks" ? "selected" : "") + '">' + t("landmarks") + "</button>" +
-      '<button data-tab="hotels" class="' + (state.tab === "hotels" ? "selected" : "") + '">' + t("hotels") + "</button></div>" +
+      '<button data-tab="hotels" class="' + (state.tab === "hotels" ? "selected" : "") + '">' + t("hotels") + "</button>" +
+      '<button data-tab="restaurants" class="' + (state.tab === "restaurants" ? "selected" : "") + '">' + t("restaurants") + "</button>" +
+      '<button data-tab="offers" class="' + (state.tab === "offers" ? "selected" : "") + '">' + t("offers") + "</button></div>" +
       '<div class="search-row"><label class="search-box">' + ICON.search +
       '<input id="searchInput" type="search" placeholder="' + esc(t("search")) + '" value="' + esc(state.query) + '"></label>' +
       '<button id="locateBtn" class="locate-btn' + (state.pos ? " on" : "") + '">' + ICON.target + t("locate") + "</button></div>" +
@@ -930,11 +976,16 @@ function renderHome(app) {
       '<p class="result-line">' + resultsLabel(list.length) + " · " + esc(nameOf(pack)) +
       ' <span class="muted">· ' + esc(t("searchHint")) + "</span></p></section>" +
       (list.length ? '<div class="grid">' + list.map(function (p) { return cardHTML(p, pack.code); }).join("") + "</div>"
-                   : '<div class="empty"><p>' + t("noResults") + "</p></div>") +
+                   : '<div class="empty"><p>' + (state.tab === "restaurants" && !(pack.restaurants || []).length ? t("noRestaurants") : state.tab === "offers" ? t("noOffers") : t("noResults")) + "</p></div>") +
       (state.query.trim() ? '<p style="margin-top:14px;text-align:center"><button class="action-btn" id="suggestBtn">' + ICON.plus + t("suggestPlace") + "</button></p>" : "") +
       '<p class="footer-note">' + t("app") + " · " + t("version") + " " + esc(CFG.version || "1.0.0") +
       ' · <a href="privacy.html">' + t("privacy") + "</a></p>";
     startHero(slides);
+    loadOffers().then(function (all) {
+      var slot = $("#offersSlot", app);
+      if (slot) slot.innerHTML = state.tab === "offers" ? (offersHTML(all, pack.code) || '<div class="empty">' + t("noOffers") + "</div>") : offersHTML(all, pack.code);
+      maybeOfferReminder(all, pack.code);
+    });
     wireChangeCountry(app);
     $("[data-view-country]", app).addEventListener("click", function () { nav({ view: "country", code: state.country }); });
     app.querySelectorAll("[data-tab]").forEach(function (b) {

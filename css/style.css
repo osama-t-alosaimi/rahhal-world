@@ -405,3 +405,10 @@ html[dir="rtl"] .gal-btn,html[dir="rtl"] .lb-btn.lb-prev,html[dir="rtl"] .lb-btn
 .phone-row{display:flex;gap:8px}
 .phone-row select{max-width:46%;min-height:48px;border-radius:12px;font:inherit}
 .phone-row input{flex:1;min-height:48px}
+
+/* v1.3.1 عروض ومميز */
+.badge.featured{background:linear-gradient(135deg,#c99a2e,#f2d492);color:#4a3200;font-weight:900}
+.offers-row{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x mandatory}
+.offer-card{flex:0 0 min(280px,82vw);scroll-snap-align:start;display:flex;flex-direction:column;gap:6px;padding:18px;border-radius:20px;color:#07333c;background:linear-gradient(145deg,#fff8e6,#e0f8f5);border:1px solid #c99a2e66;box-shadow:0 12px 30px rgba(10,90,104,.14)}
+.offer-disc{align-self:flex-start;padding:5px 12px;border-radius:99px;background:linear-gradient(135deg,#0a7c86,#12b5a5);color:#fff;font-weight:900}
+.offer-card .action-btn{margin-top:auto;text-align:center}

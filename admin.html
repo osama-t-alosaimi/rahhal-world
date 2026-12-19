@@ -34,7 +34,11 @@
     <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></symbol>
     <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 3v5h-5"/></symbol>
     <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.6-4.6"/></symbol>
-  </defs>
+  <symbol id="i-food" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 3v8M3.5 3v4a2.5 2.5 0 0 0 5 0V3M6 11v10M17 3c-2 2-2.5 6 0 8v10M17 3v18"/></symbol>
+<symbol id="i-offer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 12V4h8l9 9-8 8-9-9Z"/><circle cx="8" cy="9" r="1.6"/></symbol>
+<symbol id="i-invoice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21V3Z"/><path d="M9 8h6M9 12h6M9 16h4"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></symbol>
+</defs>
 </svg>
 
 <div class="shell">
@@ -72,7 +76,7 @@
     </nav>
     <div class="side-foot">
       <a class="side-app" href="index.html">فتح التطبيق كزائر</a>
-      <span class="side-ver">إصدار اللوحة <b dir="ltr">v1.3.0</b></span>
+      <span class="side-ver">إصدار اللوحة <b dir="ltr">v1.3.1</b></span>
     </div>
   </aside>
 
@@ -95,7 +99,7 @@
       <div class="hero-top">
         <img class="logo" src="icons/icon.svg" alt="شعار رحّال العالم">
         <div class="hero-txt">
-          <span class="hero-chip">لوحة قيادة رقمية · <span dir="ltr">v1.3.0</span></span>
+          <span class="hero-chip">لوحة قيادة رقمية · <span dir="ltr">v1.3.1</span></span>
           <h1>لوحة مسؤول رحّال العالم</h1>
           <p class="sub">عدّل على راحتك: الحفظ المحلي تلقائي، والنشر بخطوة واضحة عندما تجهز.</p>
           <div class="gold-line" aria-hidden="true"></div>
@@ -119,17 +123,10 @@
     </details>
 
     <section id="sec-stats" aria-label="إحصاءات رحّال العالم">
-      <h2 class="section-title">رحّال العالم بالأرقام</h2>
-      <p class="section-sub">المحتوى من فهرس الدول، والمثبتون والتفاعل أعداد حية من قاعدة Appwrite تُقرأ كزائر — بلا أي مفتاح سري.</p>
+      <h2 class="section-title">نظرة اليوم</h2>
+      <p class="section-sub">ثلاثة أرقام فقط عند الدخول: المناطق، التثبيتات، المشاهدات.</p>
       <div class="stat-grid" id="statTiles" aria-live="polite"></div>
 
-      <div class="chart-card" id="chartCard">
-        <div class="chart-head">
-          <h3><svg class="btn-ico" aria-hidden="true"><use href="#i-chart"/></svg>نظرة بصرية</h3>
-          <span>أطوال الأعمدة بمقياس جذري لتبقى القيم الصغيرة مرئية؛ الرقم بجانب كل عمود هو العدد الحقيقي.</span>
-        </div>
-        <div class="chart-grid" id="chartBody" aria-live="polite"></div>
-      </div>
 
       <p class="install-note"><b>عدد المثبتين بصدق:</b> هو عدد أجهزة سجّلت تثبيتها منذ تفعيل العدّ في
       <span dir="ltr">v1.2.1</span> فقط. لا يشمل تثبيتات ما قبل العدّ، ولا ينقص عند حذف التطبيق،
@@ -228,7 +225,11 @@
       </div>
     </details>
 
-    <details class="sec" id="sec-export">
+    <details class="sec" id="sec-restaurants"><summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-food"/></svg></span>المطاعم: إضافة / تعديل<span class="count-badge" id="badgeRestaurants">—</span><span class="chev">▾</span></summary><div class="det-body"><form class="adm-form" id="restaurantForm"></form><div class="list-tools"><span class="search-wrap"><svg aria-hidden="true"><use href="#i-search"/></svg><input class="adm-search" id="searchRestaurants" type="search" placeholder="ابحث في المطاعم…"></span></div><p class="list-count" id="restaurantCount"></p><div class="place-grid" id="restaurantList"></div></div></details>
+<details class="sec" id="sec-offers"><summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-offer"/></svg></span>العروض والخصومات<span class="count-badge" id="badgeOffers">—</span><span class="chev">▾</span></summary><div class="det-body"><p class="muted small">عروض تظهر داخل دولة الفرع فقط. الحفظ محلي للمعاينة، وصدّر offers.json للنشر. الإشعار غير مزعج: بموافقة الزائر وحد أقصى تذكيران أسبوعياً.</p><form class="adm-form" id="offerForm"></form><div class="place-grid" id="offerList"></div><div class="row-btns"><button class="btn" id="exportOffersBtn" type="button">تصدير العروض للنشر JSON</button></div></div></details>
+<details class="sec" id="sec-invoices"><summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-invoice"/></svg></span>الفواتير والاشتراكات<span class="count-badge" id="badgeInvoices">—</span><span class="chev">▾</span></summary><div class="det-body"><p class="muted small">فواتير جميلة قابلة للطباعة والحفظ PDF وإرسالها لصاحب الفرع. لا تُعد مدفوعة إلا بعد تأكيدك الدفع. الآيبان محلي في اللوحة فقط ولا يُنشر للزوار.</p><div class="place-grid" id="invoiceList"></div></div></details>
+<details class="sec" id="sec-settings"><summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-gear"/></svg></span>الإعدادات<span class="count-badge">v1.3.1</span><span class="chev">▾</span></summary><div class="det-body"><form class="adm-form" id="settingsForm"></form></div></details>
+<details class="sec" id="sec-export">
       <summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-export"/></svg></span>تصدير / استيراد / إعادة تعيين
         <span class="count-badge">JSON</span><span class="chev" aria-hidden="true">▾</span></summary>
       <div class="det-body">
@@ -245,24 +246,20 @@
       </div>
     </details>
 
-    <p class="footer-note">رحّال العالم — لوحة المسؤول <span dir="ltr">v1.3.0</span> · الحفظ محلي على هذا الجهاز، والنشر بتصدير JSON ورفعه للمستودع.</p>
+    <p class="footer-note">رحّال العالم — لوحة المسؤول <span dir="ltr">v1.3.1</span> · الحفظ محلي على هذا الجهاز، والنشر بتصدير JSON ورفعه للمستودع.</p>
   </div>
 </div>
 
 <!-- تنقل سفلي: جوال -->
 <nav class="bottomnav" aria-label="تنقل اللوحة">
-  <button class="bnav-link active" type="button" data-goto="sec-stats">
-    <svg aria-hidden="true"><use href="#i-chart"/></svg><span>الأرقام</span></button>
-  <button class="bnav-link" type="button" data-open-sec="sec-country">
-    <svg aria-hidden="true"><use href="#i-flag"/></svg><span>الدولة</span></button>
-  <button class="bnav-link" type="button" data-open-sec="sec-regions">
-    <svg aria-hidden="true"><use href="#i-map"/></svg><span>المناطق</span></button>
-  <button class="bnav-link" type="button" data-open-sec="sec-landmarks">
-    <svg aria-hidden="true"><use href="#i-landmark"/></svg><span>المعالم</span></button>
-  <button class="bnav-link" type="button" data-open-sec="sec-hotels">
-    <svg aria-hidden="true"><use href="#i-hotel"/></svg><span>الفنادق</span></button>
-  <button class="bnav-link" type="button" data-open-sec="sec-export">
-    <svg aria-hidden="true"><use href="#i-export"/></svg><span>تصدير</span></button>
+<button class="bnav-link active" type="button" data-window="home"><svg><use href="#i-chart"/></svg><span>الرئيسية</span></button>
+<button class="bnav-link" type="button" data-window="sec-country"><svg><use href="#i-flag"/></svg><span>الدول/المناطق</span></button>
+<button class="bnav-link" type="button" data-window="sec-landmarks"><svg><use href="#i-landmark"/></svg><span>المعالم</span></button>
+<button class="bnav-link" type="button" data-window="sec-hotels"><svg><use href="#i-hotel"/></svg><span>الفنادق</span></button>
+<button class="bnav-link" type="button" data-window="sec-restaurants"><svg><use href="#i-food"/></svg><span>المطاعم</span></button>
+<button class="bnav-link" type="button" data-window="sec-offers"><svg><use href="#i-offer"/></svg><span>العروض</span></button>
+<button class="bnav-link" type="button" data-window="sec-invoices"><svg><use href="#i-invoice"/></svg><span>الفواتير</span></button>
+<button class="bnav-link" type="button" data-window="sec-settings"><svg><use href="#i-gear"/></svg><span>الإعدادات</span></button>
 </nav>
 
 <div id="toast" class="toast" role="status" hidden></div>
