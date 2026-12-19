@@ -1,6 +1,6 @@
 {
   "app": "rahhal-world",
-  "version": 27,
+  "version": 28,
   "files": [
     {
       "path": "admin.html",
@@ -19,8 +19,8 @@
     },
     {
       "path": "css/style.css",
-      "sha256": "3c842b9f588fc8bcdc745796d1f7cc0d0f2671919b3ad60a34260c39b46c37c8",
-      "bytes": 31906
+      "sha256": "dbd89273457e5eafa433dbe76ad551f5d143f6c70f016cfb5e9b1b84e4e43ae1",
+      "bytes": 31828
     },
     {
       "path": "data/ads.json",
@@ -34,13 +34,13 @@
     },
     {
       "path": "data/countries/at.json",
-      "sha256": "7bd119f6c4f05551c362d1c48c2a27f92883d3d589d315d102341df2911fa80c",
-      "bytes": 80113
+      "sha256": "5374c0f2367a458a6ef7117c9b91a43a7686c8eb16ce12c608238c2b21a58743",
+      "bytes": 80570
     },
     {
       "path": "data/countries/be.json",
-      "sha256": "15f159d8e3b8572cad75bf78201901ea1deccb50825257086f8c7ddf2763e166",
-      "bytes": 85649
+      "sha256": "9e6014ef5a26567f2a6edd1c26dccd9d5f2f213136aea51e6db9db69d1dcb32e",
+      "bytes": 85948
     },
     {
       "path": "data/countries/bh.json",
@@ -49,13 +49,13 @@
     },
     {
       "path": "data/countries/ch.json",
-      "sha256": "0ec9696e141343e4a4dd12b135bd8a294853d8a85689e57785fe9cf4cbc0f7c2",
-      "bytes": 78372
+      "sha256": "5dea0e153dfb0e53621c4c85cfe98193f70bd0382da2dbc14bc69b2f17da02ab",
+      "bytes": 78725
     },
     {
       "path": "data/countries/cn.json",
-      "sha256": "586838e115b4bafe787b938da6117ea41a9632dad1bbdf79c361683052e74b15",
-      "bytes": 75168
+      "sha256": "0147cf9d35b06ed5b793958c42f1b45c165108a8a358cf128ecf4c2579b89977",
+      "bytes": 75525
     },
     {
       "path": "data/countries/de.json",
@@ -64,23 +64,23 @@
     },
     {
       "path": "data/countries/dk.json",
-      "sha256": "8d6d22289d34c1e8a58f2db6138a8550011e12d6ed3a067c1bb9028c1519321a",
-      "bytes": 84391
+      "sha256": "86f923504d59ef35f500ebc970e643cd72f98ff0d46e709729ea65d4cd3f0609",
+      "bytes": 84956
     },
     {
       "path": "data/countries/dz.json",
-      "sha256": "2aa0a797dd90091ff65f2d2d732bb953634e8334af1d79e2499a4829421012f1",
-      "bytes": 95757
+      "sha256": "2cd427f5140171fac6a66624b2fdb16b3cb28ba7317e0dbff77ddb485ed1474f",
+      "bytes": 96971
     },
     {
       "path": "data/countries/eg.json",
-      "sha256": "fa8e03c69fa0b60475507564895862ea34bf6c559b07db98787ea490b83d95c8",
-      "bytes": 88691
+      "sha256": "8dbd292eef5068c9eca12f91dc61b3407af8fd65181ab0dfaebeafb0b79f55fd",
+      "bytes": 89121
     },
     {
       "path": "data/countries/es.json",
-      "sha256": "43bb5e77c9e995c97a82c8b0cc46018745b83994d47c7d4df1b9c615a716efc3",
-      "bytes": 83659
+      "sha256": "17799c0e5076dae75a1acbd710f7d53dace7b66d012a8a8c13c3ceb19587bb79",
+      "bytes": 84307
     },
     {
       "path": "data/countries/fi.json",
@@ -89,23 +89,23 @@
     },
     {
       "path": "data/countries/fr.json",
-      "sha256": "79423f6c1bb330b80f89d68e15df027da1909d9f1ffb7884530803088e990261",
-      "bytes": 83805
+      "sha256": "7f2772e1353a4a4298ce876f16576a0938e0dc26969b596175d8b1e63501734c",
+      "bytes": 84163
     },
     {
       "path": "data/countries/gb.json",
-      "sha256": "7611f02e96953ea8f528c1a3a29bf91aebed71dfe0d079084ab115d94a3dd833",
-      "bytes": 77679
+      "sha256": "a5edb98184bcdc838ae8e78d5dda8633c93f22f0d0b9e529bab30c77097fc6af",
+      "bytes": 78482
     },
     {
       "path": "data/countries/gr.json",
-      "sha256": "ee56931b8645b649a91edbda523ae58427e67f51a690b03c15e6bb3c0dbdf9d8",
-      "bytes": 79240
+      "sha256": "c46afbb5b9013ce5449a3cecfdc9e64aac48d9d4fbba51fa1817a3cf0719cb1e",
+      "bytes": 79535
     },
     {
       "path": "data/countries/id.json",
-      "sha256": "7ec87adb975402720625976a654044e77fc104b11a3ab8da08e069d492298c24",
-      "bytes": 90463
+      "sha256": "19606348abdb792669adedce7503cdaac3422bb1a412fbf32dfc8d3c3ce9694b",
+      "bytes": 91621
     },
     {
       "path": "data/countries/ie.json",
@@ -114,23 +114,23 @@
     },
     {
       "path": "data/countries/in.json",
-      "sha256": "bce29388b35876468051680899664dfc984a3e69d0fb71eac4d2f3f36afb5f59",
-      "bytes": 87855
+      "sha256": "6274e8b575730bc6fa7ce39e75d44cc887cd99dec8e99bb245ac4183a7c5357f",
+      "bytes": 88824
     },
     {
       "path": "data/countries/iq.json",
-      "sha256": "104873aaab1bf9a2b6501382df0546e4b28c1a3d560b1e859e8288b44ceafb68",
-      "bytes": 82925
+      "sha256": "198d41b79dcfeaf1dee71e2b0306cbb06c4fb2bf78e96ee3abdbca3966087c84",
+      "bytes": 83192
     },
     {
       "path": "data/countries/ir.json",
-      "sha256": "9aa10b793912bc40f73a961bf33952f8510516beb5706e3a044100cad7642ac3",
-      "bytes": 89284
+      "sha256": "7ac597acbb367dc9b06a6c01de5772f2ea05515aaf627c0e82e0ade77bf89c66",
+      "bytes": 90370
     },
     {
       "path": "data/countries/it.json",
-      "sha256": "b4d9084c20dd6233efda6210f42980648b7ae6b79a2ae19adeed4279d057c3e8",
-      "bytes": 79613
+      "sha256": "b7dcd80a68752606e797dfc10759e95bd1ac2d9cda84f21392a3b9ff93457481",
+      "bytes": 79956
     },
     {
       "path": "data/countries/jo.json",
@@ -154,8 +154,8 @@
     },
     {
       "path": "data/countries/ly.json",
-      "sha256": "183b23c8a430cb5bb5c1a31163bcf24742229111b76abe4b2683e23353d41dfc",
-      "bytes": 88383
+      "sha256": "acc0b5108175f98bff34de568cee2771a218c32ca5e31d65b6d6cc18e26bf84f",
+      "bytes": 89143
     },
     {
       "path": "data/countries/ma.json",
@@ -174,13 +174,13 @@
     },
     {
       "path": "data/countries/nl.json",
-      "sha256": "065af51e797180eec7d2e8e1f3b16003f8d654f58d2af84c30a970ea2889f1f0",
-      "bytes": 81423
+      "sha256": "b7ad445c10d0fab340c8a6a1c22b1b864126030b5bc8eff011459e4035026d76",
+      "bytes": 81709
     },
     {
       "path": "data/countries/no.json",
-      "sha256": "39e7b52a0882c316bd787b25421b505dea09bb2141daa36fabfdefd7cfdd6645",
-      "bytes": 87195
+      "sha256": "119ea60dd63c0c44294619ec4b0ac0a983971612b97b1126767a528ca6e34e34",
+      "bytes": 87540
     },
     {
       "path": "data/countries/om.json",
@@ -209,8 +209,8 @@
     },
     {
       "path": "data/countries/sa.json",
-      "sha256": "94a3227f9ecb74152daa92369b89a774f07927c9e719cdb5369a046e5b7bcc0a",
-      "bytes": 505639
+      "sha256": "55a06aa930a6240589c7b46c8b11e9c880c29f0e6745c6910f8b8a641a5b71aa",
+      "bytes": 505958
     },
     {
       "path": "data/countries/sd.json",
@@ -219,8 +219,8 @@
     },
     {
       "path": "data/countries/se.json",
-      "sha256": "a6a65e41e8c2fe64f70989fd4e4eb024d235fbe18c9778c4234765e9bb1c7b8a",
-      "bytes": 85505
+      "sha256": "5be71cf1de30b5df8579e9e5bd291255f878476a91cfb061800386d109f8d52e",
+      "bytes": 85791
     },
     {
       "path": "data/countries/sy.json",
@@ -234,18 +234,18 @@
     },
     {
       "path": "data/countries/th.json",
-      "sha256": "25f2beaa4903fd1a9466c972b06e3c2a307e28239c2d55161b8da102799d81a4",
-      "bytes": 93489
+      "sha256": "06f26355268611f2476846368ceac877895d382323b3c1997c5a1cff03a6c510",
+      "bytes": 95027
     },
     {
       "path": "data/countries/tn.json",
-      "sha256": "7f5657ecc3e63811f9d74b4651db3c2ef342bd2bebcab81279c1b7a1c0de25bf",
-      "bytes": 98727
+      "sha256": "45445ef26236c6aedc482eb6652be3228b1bac6440846a4e02b74db2be7855f6",
+      "bytes": 99290
     },
     {
       "path": "data/countries/tr.json",
-      "sha256": "8fa082d479b40eedae30e3e01fb1007761f3e488e896a45a21b1026e94a1fb4a",
-      "bytes": 99481
+      "sha256": "b41d1b696e4722835379627758cd71677c6c81c4203b3d16aeca2db5e1b4dd5a",
+      "bytes": 101158
     },
     {
       "path": "data/countries/ye.json",
@@ -259,7 +259,7 @@
     },
     {
       "path": "data/index.json",
-      "sha256": "fde1ee6d80fc75b23db5e08dd08e8c8b1d11a24ae82ab60f9fcf46ff6883dfbb",
+      "sha256": "f84cd4ed3f11d28e1e6a5dcca61387fc9d74e28691546f8413644e7c90f06b82",
       "bytes": 275427
     },
     {
@@ -1284,8 +1284,8 @@
     },
     {
       "path": "js/app.js",
-      "sha256": "ab07dedd44edc297ef545a6a3ac3efbee73c35730a8488a3ecac974ec3741c43",
-      "bytes": 160162
+      "sha256": "da7104be3b2138a5057eff1e8d856e238be58d70fea0332d7153bcc3981e4b84",
+      "bytes": 163144
     },
     {
       "path": "js/auth.js",
@@ -1294,7 +1294,7 @@
     },
     {
       "path": "js/config.js",
-      "sha256": "02b4e66b9251c7bc037b654f6f411e92b3e04a27e080df414dc30daa117bf717",
+      "sha256": "6992b313581c3d2fdb99eeb346c076ee5e6b7a6c50e6f607210f3aaa746050f9",
       "bytes": 1071
     },
     {
