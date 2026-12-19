@@ -754,6 +754,9 @@ function renderCommerce(){
   '<div class="row-btns"><button class="btn" type="submit">حفظ الإعدادات</button></div>';
  sf.onsubmit=function(e){e.preventDefault();var fd=new FormData(sf);store.set("admin:settings",{maxNotif:+fd.get("maxNotif"),notif:!!fd.get("notif")});toast("حُفظت إعدادات الإشعارات محلياً.");};
 }
+/* العروض نافذة مخفية في اللوحة: تفتح بزر صغير فقط وتغلق بوضوح */
+function openAdminOffers(){var w=$("#offersModalWrap");if(!w)return;w.hidden=false;var c=$("#adminOffersClose");if(c)c.focus();}
+function closeAdminOffers(){var w=$("#offersModalWrap");if(w)w.hidden=true;}
 function showWindow(id){
  var home=id==="home";
  ["sec-stats"].forEach(function(x){var el=document.getElementById(x);if(el)el.hidden=!home;});
@@ -1013,6 +1016,10 @@ function init() {
   }
   var st=$("#sideToggle");if(st)st.addEventListener("click",function(){$(".sidebar").classList.toggle("open");});
   document.querySelectorAll("[data-window]").forEach(function(btn){btn.addEventListener("click",function(){showWindow(btn.dataset.window);});}); showWindow("home");
+  document.querySelectorAll("[data-open-admin-offers]").forEach(function(btn){btn.addEventListener("click",openAdminOffers);});
+  var aoc=$("#adminOffersClose"); if(aoc)aoc.addEventListener("click",closeAdminOffers);
+  document.querySelectorAll("[data-close-admin-offers]").forEach(function(el){el.addEventListener("click",closeAdminOffers);});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")closeAdminOffers();});
   document.querySelectorAll("[data-open-sec]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var sec = document.getElementById(btn.dataset.openSec);

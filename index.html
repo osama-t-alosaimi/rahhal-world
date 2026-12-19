@@ -43,6 +43,17 @@
   <section id="sheet" class="sheet" role="dialog" aria-modal="true" aria-label="اختيار الدولة واللغة"></section>
 </div>
 
+<div id="offersWrap" class="offers-wrap" hidden>
+  <div class="sheet-scrim" data-close-offers></div>
+  <section class="offers-modal" role="dialog" aria-modal="true" aria-labelledby="offersTitle">
+    <div class="offers-modal-head">
+      <h2 id="offersTitle">🎁 العروض والخصومات</h2>
+      <button id="offersClose" class="offers-close" type="button" aria-label="إغلاق">✕</button>
+    </div>
+    <div id="offersBody" class="offers-body"></div>
+  </section>
+</div>
+
 <main id="app" class="app" tabindex="-1">
   <div class="loading"><img src="icons/icon.svg" alt="" width="72" height="72"><p id="loadingText">جارٍ التحميل…</p></div>
 </main>
