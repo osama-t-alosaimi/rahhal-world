@@ -164,6 +164,12 @@
      "title": "المجبوس والمحمر",
      "text": "يتصدر المجبوس بالسمك أو اللحم مع الأرز المتبل موائد المنامة، إلى جانب المحمر الحلو والهريس والحلويات البحرينية كالحلوى والزلابية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/bh/region-manama.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -214,6 +220,12 @@
     "food": {
      "title": "سمك المحرق وحلوياتها",
      "text": "تشتهر المحرق بالسمك المشوي والمقلي مع الأرز، وبحلويات شعبية مثل الخنفروش واللقيمات التي تقدم في المقاهي القديمة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/bh/region-muharraq.opus",
+     "webFile": true
     }
    }
   },
@@ -266,6 +278,12 @@
      "title": "رطب البساتين",
      "text": "تشتهر قرى الشمالية بتمور النخيل والرطب الموسمي، وبأطباق السمك الطازج من سواحل باربار والبديع."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/bh/region-northern-governorate.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -316,6 +334,12 @@
     "food": {
      "title": "مجبوس اللحم",
      "text": "يميل مطبخ الرفاع والجنوب إلى مجبوس اللحم والهريس والمضروبة، أطباق برية تناسب مجالس الضيافة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/bh/region-riffa-and-southern-governorate.opus",
+     "webFile": true
     }
    }
   },
@@ -368,6 +392,12 @@
      "title": "مأكولات بحرية غربية",
      "text": "تقدم مطاعم الزلاق السمك والروبيان الطازج من مياه الساحل الغربي مع الأرز المحمر والسلطات البحرية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/bh/region-zallaq-and-west-coast.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -418,6 +448,12 @@
     "food": {
      "title": "صيد اليوم",
      "text": "يعتمد مطبخ الجزر على صيد اليوم من الهامور والصافي والروبيان، يقدم مشوياً أو في مجبوس السمك."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/bh/region-sitra-and-hawar-islands.opus",
+     "webFile": true
     }
    }
   }
@@ -486,7 +522,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-bab-al-bahrain.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-bab-al-bahrain.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-national-museum",
@@ -551,7 +596,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-national-museum.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-national-museum.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-al-fateh-mosque",
@@ -616,7 +670,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-al-fateh-mosque.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-al-fateh-mosque.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-beit-al-quran",
@@ -669,7 +732,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-beit-al-quran.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-beit-al-quran.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-arad-fort",
@@ -722,7 +794,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-arad-fort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-arad-fort.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-sheikh-isa-house",
@@ -787,7 +868,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-sheikh-isa-house.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-sheikh-isa-house.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-siyadi-house",
@@ -852,7 +942,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-siyadi-house.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-siyadi-house.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-qalat-al-bahrain",
@@ -917,7 +1016,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-qalat-al-bahrain.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-qalat-al-bahrain.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-barbar-temple",
@@ -982,7 +1090,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-barbar-temple.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-barbar-temple.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-aali-mounds",
@@ -1035,7 +1152,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-aali-mounds.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-aali-mounds.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-riffa-fort",
@@ -1094,7 +1220,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-riffa-fort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-riffa-fort.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-tree-of-life",
@@ -1159,7 +1294,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-tree-of-life.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-tree-of-life.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-al-areen",
@@ -1224,7 +1368,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-al-areen.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-al-areen.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-international-circuit",
@@ -1277,7 +1430,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-international-circuit.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-international-circuit.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-hawar-islands",
@@ -1336,7 +1498,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-hawar-islands.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-hawar-islands.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-sitra-dhow-harbour",
@@ -1395,7 +1566,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-sitra-dhow-harbour.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-sitra-dhow-harbour.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1444,7 +1624,16 @@
    "officialUrl": "https://www.fourseasons.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-four-seasons-bahrain-bay.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-four-seasons-bahrain-bay.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-ritz-carlton-bahrain",
@@ -1491,7 +1680,16 @@
    "officialUrl": "https://www.ritzcarlton.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-ritz-carlton-bahrain.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-ritz-carlton-bahrain.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-gulf-hotel",
@@ -1538,7 +1736,16 @@
    "officialUrl": "https://www.gulfhotelbahrain.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-gulf-hotel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-gulf-hotel.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-sofitel-zallaq",
@@ -1562,7 +1769,14 @@
     "شاطئ على الساحل الغربي",
     "قرب حلبة الصخير"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://tourismbh.com/uploads/accommodation/sofitel_banner.webp",
+     "author": "www.bahrain.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.bahrain.com/ar/sofitel-bahrain-zallaq-thalassa-sea-and-spa"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1578,7 +1792,16 @@
    "officialUrl": "https://www.sofitel.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-sofitel-zallaq.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-sofitel-zallaq.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-movenpick-bahrain",
@@ -1602,7 +1825,14 @@
     "قرب مطار البحرين",
     "قرب قلعة عراد"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ik.imgkit.net/3vlqs5axxjf/external/https://media.iceportal.com/133355/photos/86145012_XL.jpg?tr=w-1200%2Cfo-auto",
+     "author": "www.businesstravelnews.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.businesstravelnews.com/Hotels/Muharraq-Bahrain/Moevenpick-Hotel-Bahrain/Images-p3179918"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1618,7 +1848,16 @@
    "officialUrl": "https://www.movenpick.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-movenpick-bahrain.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-movenpick-bahrain.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-art-rotana-amwaj",
@@ -1642,7 +1881,14 @@
     "شاطئ خاص",
     "على جزر أمواج"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://storagelargeimg.imgix.net/art-rotana-amwaj-islands-01.jpg?fm=jpg&auto=format",
+     "author": "newgctest.southalltravel.co.uk",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://newgctest.southalltravel.co.uk/holidays/middle-east/bahrain/the-art-hotel-and-resort.aspx?hid=The Art Hotel @ Resort&dest=Bahrain&night=7&BB=Half Board&Star=5"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1658,7 +1904,16 @@
    "officialUrl": "https://www.rotana.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-art-rotana-amwaj.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-art-rotana-amwaj.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1708,7 +1963,16 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-fusions-by-tala.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-fusions-by-tala.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-cut-wolfgang-puck",
@@ -1756,7 +2020,16 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-cut-wolfgang-puck.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-cut-wolfgang-puck.opus"
+     }
+    }
+   }
   },
   {
    "id": "bh-rasoi-by-vineet",
@@ -1800,7 +2073,22 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/bh/bh-rasoi-by-vineet.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/bh/bh-rasoi-by-vineet.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/bh/country.opus",
+   "webFile": true
+  }
+ }
 }

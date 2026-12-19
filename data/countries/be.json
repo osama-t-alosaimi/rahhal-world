@@ -172,6 +172,12 @@
      "title": "وافل بروكسل والشوكولاتة",
      "text": "وافل مستطيل بالسكر والفراولة، وبرالين شوكولاتة من متاجر الساحة الكبرى."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/be/region-brussels-capital-region.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -222,6 +228,12 @@
     "food": {
      "title": "أسماك الميناء",
      "text": "سمك نهر سخيلدت وبلح البحر، وحلوى يد أنتويرب الشوكولاتية على شكل كف."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/be/region-antwerp-province.opus",
+     "webFile": true
     }
    }
   },
@@ -274,6 +286,12 @@
      "title": "يخنة غنت وحلوى الأنف",
      "text": "يخنة لحم على الطريقة الفلمنكية، وحلوى كوبردون البنفسجية على شكل أنف."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/be/region-east-flanders.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -325,6 +343,12 @@
      "title": "بلح البحر والبطاطس",
      "text": "بلح بحر مع بطاطس مقلية في مطاعم القنوات، وشوكولاتة حرفية في كل زقاق."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/be/region-west-flanders.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -368,6 +392,12 @@
     "food": {
      "title": "مطابخ لوفين الطلابية",
      "text": "مطاعم عالمية بأسعار طلابية حول ساحة السوق القديمة، وبطاطس مقلية بلجيكية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/be/region-flemish-brabant.opus",
+     "webFile": true
     }
    }
   },
@@ -420,6 +450,12 @@
      "title": "مأكولات هينو الريفية",
      "text": "أجبان وتارت سكرية من تورناي، ويخنات ريفية والونية دسمة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/be/region-hainaut-province.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -463,6 +499,12 @@
     "food": {
      "title": "وافل لييج",
      "text": "وافل لييج الكثيف بسكر اللؤلؤ المكرمل، وكرات لحم بصلصة حلوة حامضة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/be/region-li-ge-province.opus",
+     "webFile": true
     }
    }
   },
@@ -515,6 +557,12 @@
      "title": "بسكويت دينان الصلب",
      "text": "بسكويت كويك الصلب المزخرف من دينان، وأسماك نهر الميز في مطاعم الضفاف."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/be/region-namur-province.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -558,6 +606,12 @@
     "food": {
      "title": "لحم أردين المدخن",
      "text": "لحم خنزير أردين المدخن وأجبان ريفية، ويخنات غابات في نزل القرى."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/be/region-luxembourg-province.opus",
+     "webFile": true
     }
    }
   }
@@ -614,7 +668,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-grand-place-brussels.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-grand-place-brussels.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-atomium",
@@ -667,7 +730,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-atomium.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-atomium.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-manneken-pis",
@@ -720,7 +792,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-manneken-pis.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-manneken-pis.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-antwerp-cathedral",
@@ -773,7 +854,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-antwerp-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-antwerp-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-plantin-moretus-museum",
@@ -826,7 +916,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-plantin-moretus-museum.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-plantin-moretus-museum.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-gravensteen-ghent",
@@ -879,7 +978,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-gravensteen-ghent.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-gravensteen-ghent.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-st-bavos-cathedral-ghent",
@@ -932,7 +1040,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-st-bavos-cathedral-ghent.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-st-bavos-cathedral-ghent.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-bruges-belfry",
@@ -985,7 +1102,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-bruges-belfry.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-bruges-belfry.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-historic-centre-bruges",
@@ -1038,7 +1164,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-historic-centre-bruges.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-historic-centre-bruges.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-leuven-town-hall",
@@ -1091,7 +1226,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-leuven-town-hall.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-leuven-town-hall.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-tournai-cathedral",
@@ -1144,7 +1288,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-tournai-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-tournai-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-belfry-of-mons",
@@ -1197,7 +1350,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-belfry-of-mons.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-belfry-of-mons.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-liege-guillemins-station",
@@ -1250,7 +1412,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-liege-guillemins-station.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-liege-guillemins-station.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-citadel-of-namur",
@@ -1303,7 +1474,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-citadel-of-namur.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-citadel-of-namur.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-dinant-citadel",
@@ -1356,7 +1536,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-dinant-citadel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-dinant-citadel.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-bouillon-castle",
@@ -1409,7 +1598,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-bouillon-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-bouillon-castle.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1458,7 +1656,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-hotel-amigo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-hotel-amigo.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-hotel-metropole-brussels",
@@ -1505,7 +1712,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-hotel-metropole-brussels.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-hotel-metropole-brussels.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-botanic-sanctuary-antwerp",
@@ -1552,7 +1768,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-botanic-sanctuary-antwerp.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-botanic-sanctuary-antwerp.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-pillows-reylof-ghent",
@@ -1576,7 +1801,14 @@
     "ضمن منطقة فلاندرز الشرقية",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://a-us.storyblok.com/f/1018769/1500x1001/d7389d1aa3/photos-pillows-grand-boutique-hotel-reylof-ghent.jpg/m/1024x768",
+     "author": "www.efadventures.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.efadventures.com/guided-tours/biking-ghent-gouda-belgium-netherlands"
+    }
+   ],
    "sources": [
     {
      "name": "Official hotel",
@@ -1592,7 +1824,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-pillows-reylof-ghent.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-pillows-reylof-ghent.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-hotel-dukes-palace-bruges",
@@ -1616,7 +1857,14 @@
     "ضمن منطقة فلاندرز الغربية",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://dam2.kadanza.io/cdn/332a6ebf8d8596f93015f81b1d0af3ba/6fe692dad6ae48338cfb0eb47ad2e5f4/9BA55E6E-87D0-4713-957B6ED52649D13F_Dukes%20Palace%20%28c%29%20Jan%20Darthet/resize/800x534/webp",
+     "author": "www.visitflanders.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.visitflanders.com/en/discover-flanders/arts-and-heritage/castles-and-gardens-outside-city-walls/bruges-and-bruges"
+    }
+   ],
    "sources": [
     {
      "name": "Official hotel",
@@ -1632,7 +1880,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-hotel-dukes-palace-bruges.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-hotel-dukes-palace-bruges.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-hotel-de-orangerie-bruges",
@@ -1679,7 +1936,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-hotel-de-orangerie-bruges.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-hotel-de-orangerie-bruges.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-van-der-valk-liege-congres",
@@ -1703,7 +1969,14 @@
     "ضمن منطقة مقاطعة لييج",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/20180923_liege24.jpg/1280px-20180923_liege24.jpg",
+     "author": "Jean Housen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20180923_liege24.jpg"
+    }
+   ],
    "sources": [
     {
      "name": "Official hotel",
@@ -1719,7 +1992,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-van-der-valk-liege-congres.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-van-der-valk-liege-congres.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1765,7 +2047,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-zilte-antwerp.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-zilte-antwerp.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-boury-roeselare",
@@ -1809,7 +2100,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-boury-roeselare.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-boury-roeselare.opus"
+     }
+    }
+   }
   },
   {
    "id": "be-hof-van-cleve-kruisem",
@@ -1860,7 +2160,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/be/be-hof-van-cleve-kruisem.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/be/be-hof-van-cleve-kruisem.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/be/country.opus",
+   "webFile": true
+  }
+ }
 }

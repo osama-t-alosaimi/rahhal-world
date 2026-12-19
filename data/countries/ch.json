@@ -165,6 +165,12 @@
      "title": "راكليت فاليه",
      "text": "راكليت الجبن الذائب من فاليه أصلها، ولحوم مجففة هوائية، وكروم فندانت على منحدرات الرون."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ch/region-valais.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -208,6 +214,12 @@
     "food": {
      "title": "روستي برن",
      "text": "روستي البطاطس على طريقة برن، وطبق برنر بلاته اللحمي، وجبن إيمنتال من وديان الكانتون."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ch/region-bern.opus",
+     "webFile": true
     }
    }
   },
@@ -253,6 +265,12 @@
      "title": "تشوغلي كعك لوسرن",
      "text": "فطيرة تشوغلي باللوز، وأسماك بحيرة لوسرن، وأجبان وسط سويسرا الجبلية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ch/region-lucerne.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -296,6 +314,12 @@
     "food": {
      "title": "زيورخر غشنيتسلتس",
      "text": "لحم عجل بشرائح بصلصة كريمية على طريقة زيورخ مع روستي، وشوكولاتة زيورخ الشهيرة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ch/region-zurich.opus",
+     "webFile": true
     }
    }
   },
@@ -341,6 +365,12 @@
      "title": "فيليه الفرخ ببحيرة جنيف",
      "text": "فيليه سمك فرخ بحيرة جنيف بالزبدة والليمون، وفوندو في مطاعم المدينة القديمة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ch/region-geneva.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -384,6 +414,12 @@
     "food": {
      "title": "سوسيسون فو وكروم لافو",
      "text": "نقانق ملفوف فو، وأسماك بحيرة جنيف، وكروم شاسلا المدرجة على منحدرات لافو."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ch/region-vaud.opus",
+     "webFile": true
     }
    }
   },
@@ -429,6 +465,12 @@
      "title": "ريزوتو وغروتو تيتشينو",
      "text": "ريزوتو وبولينتا ذرة في مطاعم غروتو الحجرية، وسلامي ونبيذ ميرلو تيتشينو."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ch/region-ticino.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -473,6 +515,12 @@
      "title": "كابونز وبيزوكيل",
      "text": "زلابية كابونز بالسلق، وباستا بيزوكيل بالحليب والجبن، وكعكة جوز إنجادين."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ch/region-graubunden.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -516,6 +564,12 @@
     "food": {
      "title": "سمك الراين وكروم الشمال",
      "text": "أسماك نهر الراين، وكروم بينو نوار في كليتغاو، وفطائر بصل موسمية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ch/region-schaffhausen.opus",
+     "webFile": true
     }
    }
   }
@@ -572,7 +626,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-matterhorn.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-matterhorn.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-aletsch-glacier",
@@ -625,7 +688,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-aletsch-glacier.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-aletsch-glacier.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-zytglogge",
@@ -678,7 +750,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-zytglogge.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-zytglogge.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-jungfraujoch",
@@ -731,7 +812,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-jungfraujoch.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-jungfraujoch.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-staubbach-falls",
@@ -784,7 +874,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-staubbach-falls.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-staubbach-falls.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-chapel-bridge",
@@ -837,7 +936,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-chapel-bridge.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-chapel-bridge.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-mount-pilatus",
@@ -890,7 +998,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-mount-pilatus.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-mount-pilatus.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-grossmunster",
@@ -943,7 +1060,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-grossmunster.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-grossmunster.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-jet-deau",
@@ -996,7 +1122,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-jet-deau.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-jet-deau.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-chillon-castle",
@@ -1049,7 +1184,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-chillon-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-chillon-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-lausanne-cathedral",
@@ -1102,7 +1246,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-lausanne-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-lausanne-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-lake-lugano",
@@ -1155,7 +1308,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-lake-lugano.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-lake-lugano.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-landwasser-viaduct",
@@ -1208,7 +1370,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-landwasser-viaduct.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-landwasser-viaduct.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-lake-st-moritz",
@@ -1261,7 +1432,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-lake-st-moritz.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-lake-st-moritz.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-rhine-falls",
@@ -1314,7 +1494,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-rhine-falls.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-rhine-falls.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1363,7 +1552,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-baur-au-lac.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-baur-au-lac.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-beau-rivage-geneva",
@@ -1410,7 +1608,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-beau-rivage-geneva.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-beau-rivage-geneva.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-victoria-jungfrau",
@@ -1457,7 +1664,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-victoria-jungfrau.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-victoria-jungfrau.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-montreux-palace",
@@ -1504,7 +1720,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-montreux-palace.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-montreux-palace.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-kulm-st-moritz",
@@ -1551,7 +1776,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-kulm-st-moritz.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-kulm-st-moritz.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-gstaad-palace",
@@ -1598,7 +1832,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-gstaad-palace.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-gstaad-palace.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-schweizerhof-lucerne",
@@ -1645,7 +1888,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-schweizerhof-lucerne.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-schweizerhof-lucerne.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1673,7 +1925,20 @@
     "المطبخ: مطبخ إبداعي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/SchlossSchauenstein.JPG",
+     "author": "Peter Berger",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:SchlossSchauenstein.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Unteres_Schloss_F%C3%BCrstenau_Front.jpg/1280px-Unteres_Schloss_F%C3%BCrstenau_Front.jpg",
+     "author": "Adrian Michael",
+     "license": "CC BY-SA 1.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Unteres_Schloss_F%C3%BCrstenau_Front.jpg"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Switzerland 2026",
@@ -1691,7 +1956,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-schloss-schauenstein-furstenau.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-schloss-schauenstein-furstenau.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-hotel-de-ville-crissier",
@@ -1742,7 +2016,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-hotel-de-ville-crissier.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-hotel-de-ville-crissier.opus"
+     }
+    }
+   }
   },
   {
    "id": "ch-ecco-ascona",
@@ -1786,7 +2069,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ch/ch-ecco-ascona.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ch/ch-ecco-ascona.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/ch/country.opus",
+   "webFile": true
+  }
+ }
 }

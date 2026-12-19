@@ -172,6 +172,12 @@
      "title": "سموربرود ومعجنات",
      "text": "سندويشات سموربرود مفتوحة بالرنجة والروبيان، ومعجنات دنماركية (فينربروود) وقهوة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dk/region-copenhagen.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -222,6 +228,12 @@
     "food": {
      "title": "سمك مضيق أوريسوند",
      "text": "أسماك مضيق أوريسوند الطازجة، وسندويشات مفتوحة في مقاهي هيلسينغور وهيليرود."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dk/region-north-zealand.opus",
+     "webFile": true
     }
    }
   },
@@ -274,6 +286,12 @@
      "title": "بطاطس وأسماك المضايق",
      "text": "بطاطس جديدة دنماركية، وأسماك مضايق زيلاند، وجبن محلي وخبز جاودار داكن."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dk/region-zealand.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -324,6 +342,12 @@
     "food": {
      "title": "مدخنات فيونن",
      "text": "أسماك مدخنة من موانئ فيونن، وكعك محلي، ومنتجات مزارع الجزيرة الخضراء."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dk/region-funen.opus",
+     "webFile": true
     }
    }
   },
@@ -376,6 +400,12 @@
      "title": "محار وادن ولحم يوتلاند",
      "text": "محار بحر وادن، ولحم خنزير يوتلاندي، وخبز جاودار وكعك جنوبي."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dk/region-southern-jutland.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -427,6 +457,12 @@
      "title": "مطبخ آرهوس الحديث",
      "text": "مطاعم شمالية حديثة في آرهوس، وسندويشات مفتوحة، ومنتجات مزارع يوتلاند."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dk/region-east-jutland.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -477,6 +513,12 @@
     "food": {
      "title": "روبيان سكاغن",
      "text": "روبيان وسرطان سكاغن الطازج، وسمك موسى، وبطاطس رملية شمالية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dk/region-north-jutland.opus",
+     "webFile": true
     }
    }
   }
@@ -533,7 +575,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-nyhavn.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-nyhavn.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-little-mermaid",
@@ -586,7 +637,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-little-mermaid.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-little-mermaid.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-amalienborg",
@@ -639,7 +699,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-amalienborg.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-amalienborg.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-rosenborg-castle",
@@ -692,7 +761,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-rosenborg-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-rosenborg-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-tivoli-gardens",
@@ -745,7 +823,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-tivoli-gardens.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-tivoli-gardens.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-kronborg-castle",
@@ -798,7 +885,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-kronborg-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-kronborg-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-frederiksborg-castle",
@@ -851,7 +947,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-frederiksborg-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-frederiksborg-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-roskilde-cathedral",
@@ -904,7 +1009,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-roskilde-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-roskilde-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-stevns-klint",
@@ -957,7 +1071,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-stevns-klint.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-stevns-klint.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-mons-klint",
@@ -1010,7 +1133,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-mons-klint.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-mons-klint.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-egeskov-castle",
@@ -1063,7 +1195,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-egeskov-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-egeskov-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-jelling-stones",
@@ -1116,7 +1257,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-jelling-stones.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-jelling-stones.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-ribe",
@@ -1169,7 +1319,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-ribe.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-ribe.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-christiansfeld",
@@ -1222,7 +1381,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-christiansfeld.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-christiansfeld.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-den-gamle-by",
@@ -1275,7 +1443,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-den-gamle-by.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-den-gamle-by.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-grenen-skagen",
@@ -1328,7 +1505,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-grenen-skagen.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-grenen-skagen.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1377,7 +1563,16 @@
    "officialUrl": "https://www.dangleterre.com/en",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-hotel-dangleterre.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-hotel-dangleterre.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-nimb-hotel",
@@ -1424,7 +1619,16 @@
    "officialUrl": "https://www.nimb.dk/en",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-nimb-hotel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-nimb-hotel.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-marienlyst-strandhotel",
@@ -1471,7 +1675,16 @@
    "officialUrl": "https://www.marienlyst.dk/en/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-marienlyst-strandhotel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-marienlyst-strandhotel.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-hotel-prindsen-roskilde",
@@ -1518,7 +1731,16 @@
    "officialUrl": "https://prindsen.dk/moderogkonferencer/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-hotel-prindsen-roskilde.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-hotel-prindsen-roskilde.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-hotel-odeon-odense",
@@ -1565,7 +1787,16 @@
    "officialUrl": "https://hotelodeon.dk/en/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-hotel-odeon-odense.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-hotel-odeon-odense.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-hotel-koldingfjord",
@@ -1612,7 +1843,16 @@
    "officialUrl": "https://www.koldingfjord.dk/en",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-hotel-koldingfjord.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-hotel-koldingfjord.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-hotel-royal-aarhus",
@@ -1659,7 +1899,16 @@
    "officialUrl": "https://hotelroyal.dk/?lang=en",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-hotel-royal-aarhus.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-hotel-royal-aarhus.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1712,7 +1961,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-geranium-copenhagen.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-geranium-copenhagen.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-kadeau-copenhagen",
@@ -1763,7 +2021,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-kadeau-copenhagen.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-kadeau-copenhagen.opus"
+     }
+    }
+   }
   },
   {
    "id": "dk-alchemist-copenhagen",
@@ -1807,7 +2074,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/dk/dk-alchemist-copenhagen.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/dk/dk-alchemist-copenhagen.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/dk/country.opus",
+   "webFile": true
+  }
+ }
 }

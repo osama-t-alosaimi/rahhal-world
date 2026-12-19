@@ -165,6 +165,12 @@
      "title": "بط بكين والدامبلينغ",
      "text": "بط بكين المشوي بشرائح رقيقة وفطائر، ودامبلينغ الجياوتسي، وحساء وحلويات أزقة الهوتونغ."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/cn/region-beijing.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -208,6 +214,12 @@
     "food": {
      "title": "شياولونغباو",
      "text": "فطائر شياولونغباو المحشوة بالمرق، وسمك النهر وحلويات المدينة القديمة حول حديقة يو."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/cn/region-shanghai.opus",
+     "webFile": true
     }
    }
   },
@@ -253,6 +265,12 @@
      "title": "نودلز بيانغ بيانغ",
      "text": "نودلز عريضة بالفلفل الحار واللحم، وبرغر روجيامو، وأسواق الحي المسلم في شيان."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/cn/region-shaanxi.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -296,6 +314,12 @@
     "food": {
      "title": "هوت بوت سيتشوان",
      "text": "قدر ساخن بمرق حار مخدر بالفلفل السيشواني، ومابو توفو، وأطباق تجمع الحار والخدر والنكهة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/cn/region-sichuan.opus",
+     "webFile": true
     }
    }
   },
@@ -341,6 +365,12 @@
      "title": "سمك بحيرة الغرب بالخل",
      "text": "سمك بحيرة الغرب الحامض الحلو، وروبيان لونغجينغ بالشاي الأخضر، وأطباق جيانغنان الرقيقة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/cn/region-zhejiang.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -384,6 +414,12 @@
     "food": {
      "title": "الديم سوم الكانتوني",
      "text": "ديم سوم الصباح مع الشاي (يوم تشا)، ومأكولات بحرية وكونجي وأطباق كانتونية دقيقة النكهة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/cn/region-guangdong.opus",
+     "webFile": true
     }
    }
   },
@@ -429,6 +465,12 @@
      "title": "نودلز عبور الجسر",
      "text": "نودلز أرز بمرق ساخن من كونمينغ، وفطر بري وجبن ماعز وشاي بوير المعتق."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/cn/region-yunnan.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -472,6 +514,12 @@
     "food": {
      "title": "نودلز قويلين بالأرز",
      "text": "نودلز أرز قويلين الشهيرة، وسمك نهر لي بالبيرة، وفواكه استوائية من الجنوب."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/cn/region-guangxi.opus",
+     "webFile": true
     }
    }
   }
@@ -528,7 +576,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-great-wall.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-great-wall.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-forbidden-city",
@@ -581,7 +638,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-forbidden-city.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-forbidden-city.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-temple-of-heaven",
@@ -634,7 +700,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-temple-of-heaven.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-temple-of-heaven.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-terracotta-army",
@@ -687,7 +762,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-terracotta-army.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-terracotta-army.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-giant-wild-goose-pagoda",
@@ -740,7 +824,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-giant-wild-goose-pagoda.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-giant-wild-goose-pagoda.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-the-bund",
@@ -793,7 +886,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-the-bund.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-the-bund.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-yu-garden",
@@ -846,7 +948,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-yu-garden.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-yu-garden.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-west-lake-hangzhou",
@@ -899,7 +1010,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-west-lake-hangzhou.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-west-lake-hangzhou.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-chengdu-panda-base",
@@ -952,7 +1072,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-chengdu-panda-base.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-chengdu-panda-base.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-leshan-giant-buddha",
@@ -1005,7 +1134,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-leshan-giant-buddha.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-leshan-giant-buddha.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-li-river-guilin",
@@ -1058,7 +1196,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-li-river-guilin.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-li-river-guilin.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-stone-forest-shilin",
@@ -1111,7 +1258,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-stone-forest-shilin.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-stone-forest-shilin.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-canton-tower",
@@ -1164,7 +1320,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-canton-tower.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-canton-tower.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-chen-clan-ancestral-hall",
@@ -1217,7 +1382,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-chen-clan-ancestral-hall.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-chen-clan-ancestral-hall.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1266,7 +1440,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-peninsula-beijing.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-peninsula-beijing.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-waldorf-astoria-shanghai-bund",
@@ -1313,7 +1496,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-waldorf-astoria-shanghai-bund.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-waldorf-astoria-shanghai-bund.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-sofitel-legend-peoples-grand-xian",
@@ -1337,7 +1529,14 @@
     "ضمن منطقة شنشي",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.xianprivatetour.com/upload/ueditor/image/20251218/Sofitel-Legend-People's-Grand-Hotel-Xian.png",
+     "author": "www.xianprivatetour.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.xianprivatetour.com/xian/luxury-xian-hotel.htm"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1353,7 +1552,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-sofitel-legend-peoples-grand-xian.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-sofitel-legend-peoples-grand-xian.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-ritz-carlton-chengdu",
@@ -1377,7 +1585,14 @@
     "ضمن منطقة سيتشوان",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/assets.curatorstravel.com/original/hotels/560/1657007928357.webp",
+     "author": "www.curatorstravel.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.curatorstravel.com/tw/hotel/detail/the-ritz-carlton-chengdu"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1393,7 +1608,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-ritz-carlton-chengdu.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-ritz-carlton-chengdu.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-four-seasons-guangzhou",
@@ -1440,7 +1664,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-four-seasons-guangzhou.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-four-seasons-guangzhou.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-four-seasons-hangzhou-west-lake",
@@ -1464,7 +1697,14 @@
     "ضمن منطقة تشجيانغ",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Four_Seasons_Hotel_Hangzhou_West_Lake_20201001.jpg/1280px-Four_Seasons_Hotel_Hangzhou_West_Lake_20201001.jpg",
+     "author": "Nat4Eben",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_Hangzhou_West_Lake_20201001.jpg"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1480,7 +1720,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-four-seasons-hangzhou-west-lake.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-four-seasons-hangzhou-west-lake.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-shangri-la-guilin",
@@ -1527,7 +1776,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-shangri-la-guilin.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-shangri-la-guilin.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1573,7 +1831,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-meet-the-bund-shanghai.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-meet-the-bund-shanghai.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-fu-he-hui-shanghai",
@@ -1617,7 +1884,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-fu-he-hui-shanghai.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-fu-he-hui-shanghai.opus"
+     }
+    }
+   }
   },
   {
    "id": "cn-lamdre-beijing",
@@ -1661,7 +1937,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/cn/cn-lamdre-beijing.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/cn/cn-lamdre-beijing.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/cn/country.opus",
+   "webFile": true
+  }
+ }
 }

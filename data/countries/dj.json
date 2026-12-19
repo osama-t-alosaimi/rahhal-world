@@ -1,0 +1,1639 @@
+{
+ "code": "dj",
+ "name": "جيبوتي",
+ "nameEn": "Djibouti",
+ "capital": "مدينة جيبوتي",
+ "capitalEn": "Djibouti City",
+ "currency": "الفرنك الجيبوتي (DJF)",
+ "language": "الفرنسية والعربية (رسميتان)، والصومالية والعفرية واسعتا الانتشار",
+ "tagline": "بحيرات ملحية وبراكين وباب المندب",
+ "taglineEn": "Salt lakes, volcanoes and the Bab el-Mandeb strait",
+ "about": "جيبوتي دولة صغيرة في القرن الأفريقي على مضيق باب المندب بين البحر الأحمر وخليج عدن، عاصمتها مدينة جيبوتي وعملتها الفرنك الجيبوتي ولغتاها الرسميتان الفرنسية والعربية. أرضها بركانية قاحلة في الغالب، فيها بحيرة عسل أخفض نقطة في أفريقيا، وبحيرة عبي بمداخنها الكلسية، وغابة داي الجبلية، وشواطئ على خليج تاجورة يزورها قرش الحوت موسمياً.",
+ "aboutEn": "Djibouti is a small Horn of Africa country on the Bab el-Mandeb strait between the Red Sea and the Gulf of Aden. Its capital is Djibouti City, its currency the Djiboutian franc and its official languages French and Arabic. Mostly arid volcanic land, it holds Lake Assal, Africa's lowest point, the limestone chimneys of Lake Abhe, the Day mountain forest and Gulf of Tadjoura shores visited seasonally by whale sharks.",
+ "heritage": [
+  {
+   "title": "العفر والصوماليون",
+   "text": "يكوّن العفر والصوماليون (ومنهم العيسى) غالبية السكان، لكلٍّ لغته وتقاليده في الرعي والملاحة والتجارة عبر باب المندب."
+  },
+  {
+   "title": "الموانئ وباب المندب",
+   "text": "موقعها على أحد أهم ممرات الملاحة العالمية جعل ميناءها وسكة حديدها إلى إثيوبيا شرياناً تجارياً للقرن الأفريقي منذ القرن التاسع عشر."
+  },
+  {
+   "title": "السلطنات والمدن البيضاء",
+   "text": "تاجورة وأوبوك سلطنتان عفريتان قديمتان بمساجد بيضاء وبيوت مرجانية، ومدينة جيبوتي بُنيت ميناءً فرنسياً في أواخر القرن التاسع عشر."
+  },
+  {
+   "title": "الزي التقليدي",
+   "text": "يلبس الرجال الماكاوي (إزار ملون) والقميص، وتلبس النساء الديرع الطويل الملون والحجاب، مع حلي فضية وذهبية في المناسبات."
+  },
+  {
+   "title": "الأكلات: السكودهكاريس والمقباصة",
+   "text": "السكودهكاريس أرز متبل باللحم على الطريقة الصومالية، والمقباصة سمك مشوي يُقدَّم مع خبز وموز وعسل، واللحوح خبز إسفنجي للفطور."
+  },
+  {
+   "title": "القهوة والشاي",
+   "text": "تُشرب القهوة والشاي المتبل في المقاهي والمجالس، ويرافق الضيافة في المدن والقرى الرعوية."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Djibouti",
+   "url": "https://whc.unesco.org/en/statesparties/dj"
+  },
+  {
+   "name": "Agence Nationale du Tourisme de Djibouti",
+   "url": "https://guide.visitdjibouti.dj/liste-des-hotels/"
+  },
+  {
+   "name": "Wikipedia – Djibouti",
+   "url": "https://en.wikipedia.org/wiki/Djibouti"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Lake_Assal_1-Djibouti.jpg/1280px-Lake_Assal_1-Djibouti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Fishercd",
+   "license": "Public domain",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Assal_1-Djibouti.jpg",
+   "placeName": "بحيرة عسل"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Tukul_Lake_Abbe_Djibouti.jpg/1280px-Tukul_Lake_Abbe_Djibouti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Andrinivo",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Tukul_Lake_Abbe_Djibouti.jpg",
+   "placeName": "بحيرة عبي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Goda_Mountains_-_National_Park_of_For%C3%AAt_du_Day_%28cropped%29.jpg/1280px-Goda_Mountains_-_National_Park_of_For%C3%AAt_du_Day_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Singlab",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Goda_Mountains_-_National_Park_of_For%C3%AAt_du_Day_(cropped).jpg",
+   "placeName": "غابة داي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Minaret_of_Hamoudi_Mosque_overlooking_Djibouti_City%27s_central_bus_terminal_%28May_2024%29.jpg/1280px-Minaret_of_Hamoudi_Mosque_overlooking_Djibouti_City%27s_central_bus_terminal_%28May_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Ch1pabeck",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Minaret_of_Hamoudi_Mosque_overlooking_Djibouti_City%27s_central_bus_terminal_(May_2024).jpg",
+   "placeName": "مسجد الحمودي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Tadjoura_in_1887.jpg/1280px-Tadjoura_in_1887.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Skilla1st",
+   "license": "Public domain",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Tadjoura_in_1887.jpg",
+   "placeName": "تاجورة البيضاء"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Ardoukoba_Crater_Dec_2015.jpg/1280px-Ardoukoba_Crater_Dec_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Albert Backer",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Ardoukoba_Crater_Dec_2015.jpg",
+   "placeName": "بركان أردوكوبا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Khor_Ambado_beach%2C_Djibouti.jpg/1280px-Khor_Ambado_beach%2C_Djibouti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Nkm08pv7",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Khor_Ambado_beach,_Djibouti.jpg",
+   "placeName": "شاطئ خور أمبادو"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Obock%2C_Djibouti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "Luc Michel",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Obock,_Djibouti.jpg",
+   "placeName": "أوبوك القديمة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/180504-N-FD185-7900_PORT_OF_DJIBOUTI%2C_Djibouti_%2842035449301%29.jpg/1280px-180504-N-FD185-7900_PORT_OF_DJIBOUTI%2C_Djibouti_%2842035449301%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Commander, U.S. Naval Forces Europe-Africa/U.S. 6th Fleet",
+   "license": "Public domain",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:180504-N-FD185-7900_PORT_OF_DJIBOUTI,_Djibouti_(42035449301).jpg",
+   "placeName": "ميناء جيبوتي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Bankouale_2015_Village_Entrance.jpg/1280px-Bankouale_2015_Village_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Albert Backer",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Bankouale_2015_Village_Entrance.jpg",
+   "placeName": "بانكوالي"
+  }
+ ],
+ "regions": [
+  {
+   "name": "مدينة جيبوتي",
+   "nameEn": "Djibouti City",
+   "capital": "مدينة جيبوتي",
+   "capitalEn": "Djibouti City",
+   "about": "العاصمة والميناء الرئيس على خليج تاجورة، فيها مسجد الحمودي وساحة مينليك والمدينة القديمة والكورنيش.",
+   "lat": 11.5721,
+   "lng": 43.1456,
+   "tagline": "عاصمة على باب المندب",
+   "taglineEn": "Capital on the Bab el-Mandeb",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Minaret_of_Hamoudi_Mosque_overlooking_Djibouti_City%27s_central_bus_terminal_%28May_2024%29.jpg/1280px-Minaret_of_Hamoudi_Mosque_overlooking_Djibouti_City%27s_central_bus_terminal_%28May_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Ch1pabeck",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Minaret_of_Hamoudi_Mosque_overlooking_Djibouti_City%27s_central_bus_terminal_(May_2024).jpg",
+     "placeName": "مسجد الحمودي"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/An_aerial_view_of_Djibouti_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Skilla1st",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_Djibouti_City.jpg",
+     "placeName": "مدينة جيبوتي"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Rue_de_Rome_%28Rome_Street%29_of_Djibouti_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Skilla1st",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Rue_de_Rome_(Rome_Street)_of_Djibouti_City.jpg",
+     "placeName": "مدينة جيبوتي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Djibouti%2C_Djibouti_ville.jpg/1280px-Djibouti%2C_Djibouti_ville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Clovis conchou",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Djibouti,_Djibouti_ville.jpg",
+     "placeName": "مدينة جيبوتي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس ساحلية خفيفة",
+     "text": "ملابس قطنية خفيفة للحر والرطوبة، والماكاوي الملون للرجال والديرع للنساء."
+    },
+    "food": {
+     "title": "المقباصة والسمك",
+     "text": "سمك مشوي بالمقباصة مع الموز والعسل، وأرز السكودهكاريس باللحم."
+    }
+   }
+  },
+  {
+   "name": "علي صبيح",
+   "nameEn": "Ali Sabieh",
+   "capital": "علي صبيح",
+   "capitalEn": "Ali Sabieh",
+   "about": "إقليم جنوبي على حدود إثيوبيا والصومال، مدينته علي صبيح محطة على سكة الحديد، وفيه أسامو وحصنها القديم.",
+   "lat": 11.155,
+   "lng": 42.712,
+   "tagline": "بوابة الجنوب وسكة الحديد",
+   "taglineEn": "Southern gateway and the railway",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/View_of_Ali_Sabieh.JPG/1280px-View_of_Ali_Sabieh.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Skilla1st",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Ali_Sabieh.JPG",
+     "placeName": "علي صبيح"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ali_Sabieh_in_1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Skilla1st",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ali_Sabieh_in_1970.jpg",
+     "placeName": "علي صبيح"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/The_old_French_fort_overlooking_Assamo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Skilla1st",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_old_French_fort_overlooking_Assamo.png",
+     "placeName": "أسامو وحصنها"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء رعوية",
+     "text": "ملابس خفيفة تقي الشمس في السهول الجنوبية الحارة."
+    },
+    "food": {
+     "title": "لحم وأرز متبل",
+     "text": "أرز متبل باللحم وحليب الإبل في المجتمعات الرعوية."
+    }
+   }
+  },
+  {
+   "name": "أرتا",
+   "nameEn": "Arta",
+   "capital": "أرتا",
+   "capitalEn": "Arta",
+   "about": "إقليم جنوب العاصمة يضم بلدة أرتا المرتفعة الأبرد نسبياً وشاطئ أرتا بلاج وبركان أردوكوبا وصحراء غراند بارا.",
+   "lat": 11.516,
+   "lng": 42.85,
+   "tagline": "مرتفعات أرتا وشاطئها",
+   "taglineEn": "Arta heights and its beach",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/De_koron_%C3%A0_Arta_plage%2C_Djibouti.jpg/1280px-De_koron_%C3%A0_Arta_plage%2C_Djibouti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Clovis conchou",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:De_koron_%C3%A0_Arta_plage,_Djibouti.jpg",
+     "placeName": "أرتا"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/CECAP_-_Entree_Arta_plage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Davric",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:CECAP_-_Entree_Arta_plage.jpg",
+     "placeName": "أرتا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Ardoukoba_Crater_Dec_2015.jpg/1280px-Ardoukoba_Crater_Dec_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Albert Backer",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ardoukoba_Crater_Dec_2015.jpg",
+     "placeName": "بركان أردوكوبا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس للمرتفعات",
+     "text": "هواء أرتا ألطف من الساحل، وتفيد طبقة خفيفة في المساء."
+    },
+    "food": {
+     "title": "سمك الشاطئ",
+     "text": "أسماك خليج تاجورة المشوية في مطاعم الشاطئ."
+    }
+   }
+  },
+  {
+   "name": "دخيل",
+   "nameEn": "Dikhil",
+   "capital": "دخيل",
+   "capitalEn": "Dikhil",
+   "about": "إقليم غربي واسع قاحل مدينته دخيل، وفيه بحيرة عبي بمداخنها الكلسية على حدود إثيوبيا وواحات النخيل.",
+   "lat": 11.107,
+   "lng": 42.369,
+   "tagline": "بحيرة عبي والواحات",
+   "taglineEn": "Lake Abhe and the oases",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/View_approaching_Dikhil%2C_Djibouti_from_RN1_-_Mapillary_%28382278977102494%29.jpg/1280px-View_approaching_Dikhil%2C_Djibouti_from_RN1_-_Mapillary_%28382278977102494%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "muda @ Mapillary",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_approaching_Dikhil,_Djibouti_from_RN1_-_Mapillary_(382278977102494).jpg",
+     "placeName": "دخيل"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Porte_de_Dikhil.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Cjulien21",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Porte_de_Dikhil.JPG",
+     "placeName": "دخيل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Dikhil_2015.jpg/1280px-Dikhil_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Albert Backer",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dikhil_2015.jpg",
+     "placeName": "دخيل"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Cisterns_for_Dikhil%2C_Djibouti%2C_March_2011_%285577224314%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "US Army Africa from Vicenza, Italy",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cisterns_for_Dikhil,_Djibouti,_March_2011_(5577224314).jpg",
+     "placeName": "دخيل"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس صحراوية",
+     "text": "أغطية رأس وملابس فضفاضة فاتحة لشمس الصحراء الغربية."
+    },
+    "food": {
+     "title": "تمر وحليب",
+     "text": "تمر الواحات وحليب الإبل والماعز في القرى."
+    }
+   }
+  },
+  {
+   "name": "أوبوك",
+   "nameEn": "Obock",
+   "capital": "أوبوك",
+   "capitalEn": "Obock",
+   "about": "إقليم شمالي على باب المندب، مدينته أوبوك ميناء عفري قديم قرب رأس سيان وجزر الإخوة السبعة.",
+   "lat": 11.963,
+   "lng": 43.291,
+   "tagline": "ميناء باب المندب القديم",
+   "taglineEn": "Old port of the Bab el-Mandeb",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Small_tugboat_and_pier_in_Obock%2C_Djibouti.jpg/1280px-Small_tugboat_and_pier_in_Obock%2C_Djibouti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "MC1 Robert Ressler",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Small_tugboat_and_pier_in_Obock,_Djibouti.jpg",
+     "placeName": "أوبوك القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Ensemble_de_photographies_de_Tadjoura_et_Obock_%28Djibouti%29_-_btv1b101044213_%2804_of_37%29.jpg/1280px-Ensemble_de_photographies_de_Tadjoura_et_Obock_%28Djibouti%29_-_btv1b101044213_%2804_of_37%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Maindron, Maurice (1857-1911). Photographe",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ensemble_de_photographies_de_Tadjoura_et_Obock_(Djibouti)_-_btv1b101044213_(04_of_37).jpg",
+     "placeName": "أوبوك القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Ensemble_de_photographies_de_Tadjoura_et_Obock_%28Djibouti%29_-_btv1b101044213_%2837_of_37%29.jpg/1280px-Ensemble_de_photographies_de_Tadjoura_et_Obock_%28Djibouti%29_-_btv1b101044213_%2837_of_37%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Maindron, Maurice (1857-1911). Photographe",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ensemble_de_photographies_de_Tadjoura_et_Obock_(Djibouti)_-_btv1b101044213_(37_of_37).jpg",
+     "placeName": "أوبوك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Ensemble_de_photographies_de_Tadjoura_et_Obock_%28Djibouti%29_-_btv1b101044213_%2832_of_37%29.jpg/1280px-Ensemble_de_photographies_de_Tadjoura_et_Obock_%28Djibouti%29_-_btv1b101044213_%2832_of_37%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Maindron, Maurice (1857-1911). Photographe",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ensemble_de_photographies_de_Tadjoura_et_Obock_(Djibouti)_-_btv1b101044213_(32_of_37).jpg",
+     "placeName": "أوبوك"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء ساحلية عفرية",
+     "text": "ملابس خفيفة وحلي تقليدية في المناسبات العفرية."
+    },
+    "food": {
+     "title": "سمك باب المندب",
+     "text": "سمك طازج من مضيق باب المندب مع الأرز."
+    }
+   }
+  },
+  {
+   "name": "تاجورة",
+   "nameEn": "Tadjoura",
+   "capital": "تاجورة",
+   "capitalEn": "Tadjoura",
+   "about": "إقليم شمالي جبلي على الخليج، مدينته تاجورة البيضاء أقدم مدن البلاد، وفيه بحيرة عسل وغابة داي وبانكوالي.",
+   "lat": 11.783,
+   "lng": 42.883,
+   "tagline": "المدينة البيضاء وبحيرة عسل",
+   "taglineEn": "White town and Lake Assal",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Tadjoura_in_1887.jpg/1280px-Tadjoura_in_1887.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Skilla1st",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tadjoura_in_1887.jpg",
+     "placeName": "تاجورة البيضاء"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Tadjoura_sultan_Mohammed_Leitah_1885-1889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tadjoura_sultan_Mohammed_Leitah_1885-1889.jpg",
+     "placeName": "تاجورة"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Central_of_Tadjoura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Skilla1st",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Central_of_Tadjoura.jpg",
+     "placeName": "تاجورة"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Gulf_of_Tadjoura_area_with_description.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Skilla1st",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gulf_of_Tadjoura_area_with_description.png",
+     "placeName": "تاجورة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء جبلية وساحلية",
+     "text": "ملابس أثقل قليلاً في جبال غودا الباردة ليلاً."
+    },
+    "food": {
+     "title": "عسل بانكوالي",
+     "text": "عسل وفاكهة واحات بانكوالي وراندا الجبلية."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "dj-lake-assal",
+   "type": "landmark",
+   "name": "بحيرة عسل",
+   "nameEn": "Lake Assal",
+   "region": "تاجورة",
+   "regionEn": "Tadjoura",
+   "city": "بحيرة عسل",
+   "cityEn": "Lake Assal",
+   "category": "طبيعي",
+   "lat": 11.65,
+   "lng": 42.42,
+   "summary": "بحيرة ملحية في فوهة بركانية، أخفض نقطة في أفريقيا.",
+   "summaryEn": "Salt lake in a volcanic crater, Africa's lowest point.",
+   "description": "تقع بحيرة عسل في منخفض عفار على ارتفاع نحو 155 متراً تحت سطح البحر، وهي أخفض نقطة في أفريقيا ومن أملح بحيرات العالم. تحيط بها قباب ملحية بيضاء وحقول حمم سوداء، ويستخرج العفر الملح منها منذ قرون على ظهور الإبل.",
+   "history": "استُخرج الملح من البحيرة تجارياً منذ عصور، وكان يُنقل بالقوافل إلى إثيوبيا.",
+   "importance": "أشهر معالم جيبوتي الطبيعية ومثال نادر على منخفضات الصدع الأفريقي.",
+   "facts": [
+    "نحو 155 متراً تحت سطح البحر",
+    "من أملح بحيرات العالم",
+    "قباب ملحية بيضاء حولها"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Lake_Assal_1-Djibouti.jpg/1280px-Lake_Assal_1-Djibouti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Fishercd",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Assal_1-Djibouti.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Lake_Assal_3-Djibouti.jpg/1280px-Lake_Assal_3-Djibouti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Fishercd",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Assal_3-Djibouti.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lake_Assal"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-lake-abhe",
+   "type": "landmark",
+   "name": "بحيرة عبي",
+   "nameEn": "Lake Abhe",
+   "region": "دخيل",
+   "regionEn": "Dikhil",
+   "city": "بحيرة عبي",
+   "cityEn": "Lake Abhe",
+   "category": "طبيعي",
+   "lat": 11.17,
+   "lng": 41.83,
+   "summary": "بحيرة حدودية بمداخن كلسية تنفث البخار وطيور فلامنغو.",
+   "summaryEn": "Border lake of steaming limestone chimneys and flamingos.",
+   "description": "على حدود إثيوبيا تمتد بحيرة عبي الضحلة، تنتصب على ضفافها مداخن كلسية ترسبت من ينابيع حارة وينبعث منها البخار. ترتادها أسراب الفلامنغو والبجع، وتحيط بها أكواخ العفر التقليدية (الطوكول).",
+   "history": "كانت البحيرة أكبر بكثير في عصور مطيرة قديمة، وانكمشت مع جفاف منخفض عفار.",
+   "importance": "منظر جيولوجي فريد في القرن الأفريقي ومحطة طيور مهمة.",
+   "facts": [
+    "مداخن كلسية بخارية",
+    "على حدود إثيوبيا",
+    "فلامنغو وبجع"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Tukul_Lake_Abbe_Djibouti.jpg/1280px-Tukul_Lake_Abbe_Djibouti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Andrinivo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tukul_Lake_Abbe_Djibouti.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Flamants_roses_du_Lac_Abbe.JPG/1280px-Flamants_roses_du_Lac_Abbe.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Cjulien21",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Flamants_roses_du_Lac_Abbe.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lake_Abhe"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-day-forest",
+   "type": "landmark",
+   "name": "غابة داي",
+   "nameEn": "Day Forest National Park",
+   "region": "تاجورة",
+   "regionEn": "Tadjoura",
+   "city": "جبال غودا",
+   "cityEn": "Goda Mountains",
+   "category": "طبيعي",
+   "lat": 11.78,
+   "lng": 42.65,
+   "summary": "غابة جبلية من العرعر في جبال غودا، أول متنزه وطني في البلاد.",
+   "summaryEn": "Juniper mountain forest in the Goda range, the country's first national park.",
+   "description": "في جبال غودا شمالاً تنمو غابة داي، بقية غابات جبلية رطبة من العرعر الأفريقي والزيتون البري على ارتفاع يقارب 1500 متر. تأوي طائر الدرّاج الجيبوتي النادر وقروداً وحيوانات جبلية، وهي أبرد وأخضر بقاع البلاد.",
+   "history": "أُعلنت متنزهاً وطنياً عام 1939 في عهد الإدارة الفرنسية.",
+   "importance": "ملاذ بيئي نادر في بلد قاحل وموطن أنواع متوطنة.",
+   "facts": [
+    "عرعر أفريقي جبلي",
+    "أُعلنت متنزهاً عام 1939",
+    "موطن الدرّاج الجيبوتي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Goda_Mountains_-_National_Park_of_For%C3%AAt_du_Day_%28cropped%29.jpg/1280px-Goda_Mountains_-_National_Park_of_For%C3%AAt_du_Day_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Singlab",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Goda_Mountains_-_National_Park_of_For%C3%AAt_du_Day_(cropped).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Goda_Mountains_-_National_Park_of_For%C3%AAt_du_Day.jpg/1280px-Goda_Mountains_-_National_Park_of_For%C3%AAt_du_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Singlab",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Goda_Mountains_-_National_Park_of_For%C3%AAt_du_Day.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Day_Forest_National_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-hamoudi-mosque",
+   "type": "landmark",
+   "name": "مسجد الحمودي",
+   "nameEn": "Hamoudi Mosque",
+   "region": "مدينة جيبوتي",
+   "regionEn": "Djibouti City",
+   "city": "مدينة جيبوتي",
+   "cityEn": "Djibouti City",
+   "category": "ديني",
+   "lat": 11.595,
+   "lng": 43.148,
+   "summary": "مسجد تاريخي بمئذنة بيضاء في قلب العاصمة القديمة.",
+   "summaryEn": "Historic mosque with a white minaret in the old capital.",
+   "description": "بُني مسجد الحمودي في أوائل القرن العشرين بتمويل تاجر يمني، ومئذنته البيضاء علامة في حي السوق ومحطة الحافلات المركزية. حوله أزقة المدينة القديمة ومقاهيها وأسواقها.",
+   "history": "أُسس عام 1906 تقريباً على يد الحاج حمودي، تاجر من أصل يمني.",
+   "importance": "رمز ديني وتاريخي لمدينة جيبوتي وترابطها باليمن عبر البحر.",
+   "facts": [
+    "بُني في أوائل القرن العشرين",
+    "مئذنة بيضاء مميزة",
+    "في حي السوق القديم"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Minaret_of_Hamoudi_Mosque_overlooking_Djibouti_City%27s_central_bus_terminal_%28May_2024%29.jpg/1280px-Minaret_of_Hamoudi_Mosque_overlooking_Djibouti_City%27s_central_bus_terminal_%28May_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Ch1pabeck",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Minaret_of_Hamoudi_Mosque_overlooking_Djibouti_City%27s_central_bus_terminal_(May_2024).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Hamoudi_Mosque_%28210510633%29.jpeg/1280px-Hamoudi_Mosque_%28210510633%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Francisco Anzola",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hamoudi_Mosque_(210510633).jpeg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hamoudi_Mosque"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-ardoukoba",
+   "type": "landmark",
+   "name": "بركان أردوكوبا",
+   "nameEn": "Ardoukoba Volcano",
+   "region": "أرتا",
+   "regionEn": "Arta",
+   "city": "أردوكوبا",
+   "cityEn": "Ardoukoba",
+   "category": "طبيعي",
+   "lat": 11.575,
+   "lng": 42.485,
+   "summary": "بركان درعي ثار عام 1978 قرب خليج غوبت.",
+   "summaryEn": "Shield volcano that erupted in 1978 near the Ghoubbet bay.",
+   "description": "أردوكوبا بركان درعي بين بحيرة عسل وخليج غوبت، ثار آخر مرة عام 1978 فشق الأرض بحمم جديدة على امتداد صدع عفار. حوله حقول حمم سوداء وفوهات صغيرة تشهد نشاط الصدع الأفريقي الشرقي.",
+   "history": "ثار في نوفمبر 1978 بعد زلازل، وكان أول ثوران موثق في المنطقة منذ قرون.",
+   "importance": "دليل حي على انشقاق قارة أفريقيا في منخفض عفار.",
+   "facts": [
+    "ثار عام 1978",
+    "قرب بحيرة عسل",
+    "على صدع عفار"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Ardoukoba_Crater_Dec_2015.jpg/1280px-Ardoukoba_Crater_Dec_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Albert Backer",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ardoukoba_Crater_Dec_2015.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Ardoukoba.jpg/1280px-Ardoukoba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Rolfcosar",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ardoukoba.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ardoukoba"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-obock",
+   "type": "landmark",
+   "name": "أوبوك القديمة",
+   "nameEn": "Obock Old Town",
+   "region": "أوبوك",
+   "regionEn": "Obock",
+   "city": "أوبوك",
+   "cityEn": "Obock",
+   "category": "تاريخي",
+   "lat": 11.963,
+   "lng": 43.291,
+   "summary": "ميناء عفري قديم على باب المندب بمسجد وبيوت مرجانية.",
+   "summaryEn": "Old Afar port on the Bab el-Mandeb with coral-stone houses.",
+   "description": "أوبوك من أقدم موانئ الساحل العفري، كانت محطة تجارة ورقيقاً في القرن التاسع عشر ثم أول موطئ فرنسي في المنطقة عام 1862. بقيت فيها بيوت مرجانية ومسجد قديم ومقابر، وتطل على مضيق باب المندب وجزر الإخوة السبعة.",
+   "history": "وقّع الفرنسيون مع سلطانها اتفاقية عام 1862، قبل تأسيس مدينة جيبوتي.",
+   "importance": "بوابة تاريخية لباب المندب وشاهد على تجارة البحر الأحمر.",
+   "facts": [
+    "أول موطئ فرنسي 1862",
+    "بيوت من الحجر المرجاني",
+    "تطل على باب المندب"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Obock%2C_Djibouti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Luc Michel",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Obock,_Djibouti.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Obock%2C_Djibouti_-_panoramio.jpg/1280px-Obock%2C_Djibouti_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "vxr7475",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Obock,_Djibouti_-_panoramio.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Obock"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-grand-bara",
+   "type": "landmark",
+   "name": "صحراء غراند بارا",
+   "nameEn": "Grand Bara Desert",
+   "region": "أرتا",
+   "regionEn": "Arta",
+   "city": "غراند بارا",
+   "cityEn": "Grand Bara",
+   "category": "طبيعي",
+   "lat": 11.3,
+   "lng": 42.65,
+   "summary": "سهل صحراوي واسع جنوب العاصمة يمر به الطريق إلى إثيوبيا.",
+   "summaryEn": "Vast desert plain south of the capital on the Ethiopia road.",
+   "description": "غراند بارا سهل رملي وحصوي شاسع جنوب مدينة جيبوتي، تعبره الطرق وسكة الحديد نحو إثيوبيا، وتقام فيه سنوياً سباقات جري صحراوية. تحيط به جبال بركانية وتجوبه قطعان الرعاة في مواسم المطر القصيرة.",
+   "history": "كان ممر قوافل قديماً بين الساحل وداخل الحبشة.",
+   "importance": "أكبر سهول البلاد ومسرح سباق غراند بارا السنوي.",
+   "facts": [
+    "سهل صحراوي شاسع",
+    "سباق جري سنوي",
+    "على طريق إثيوبيا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/GrandBaraDesert.JPG/1280px-GrandBaraDesert.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Skilla1st",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:GrandBaraDesert.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/US_Navy_111208-F-UI176-273_A_row_of_rocks_define_the_course_at_the_29th_annual_Grand_Bara_15K_race_in_the_Grand_Bara_Desert%2C_Djibouti.jpg/1280px-US_Navy_111208-F-UI176-273_A_row_of_rocks_define_the_course_at_the_29th_annual_Grand_Bara_15K_race_in_the_Grand_Bara_Desert%2C_Djibouti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "U.S. Air Force photo by Staff Sgt. Jonathan Steffen",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:US_Navy_111208-F-UI176-273_A_row_of_rocks_define_the_course_at_the_29th_annual_Grand_Bara_15K_race_in_the_Grand_Bara_Desert,_Djibouti.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Djibouti"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-khor-ambado",
+   "type": "landmark",
+   "name": "شاطئ خور أمبادو",
+   "nameEn": "Khor Ambado Beach",
+   "region": "مدينة جيبوتي",
+   "regionEn": "Djibouti City",
+   "city": "خور أمبادو",
+   "cityEn": "Khor Ambado",
+   "category": "طبيعي",
+   "lat": 11.62,
+   "lng": 43.22,
+   "summary": "شاطئ رملي هادئ شمال العاصمة على خليج تاجورة.",
+   "summaryEn": "Quiet sandy beach north of the capital on the Gulf of Tadjoura.",
+   "description": "خور أمبادو شاطئ رملي تصطف عليه الأكواخ وأشجار المانغروف شمال مدينة جيبوتي، يقصده السكان للسباحة والتنزه. مياه خليج تاجورة حوله غنية بالشعاب والأسماك، ويظهر قرش الحوت في موسمه قرب الساحل.",
+   "history": "من متنفسات العاصمة الشاطئية التقليدية منذ عقود.",
+   "importance": "أقرب الشواطئ الرملية إلى العاصمة.",
+   "facts": [
+    "شمال مدينة جيبوتي",
+    "مانغروف وشعاب مرجانية",
+    "سباحة وتنزه"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Khor_Ambado_beach%2C_Djibouti.jpg/1280px-Khor_Ambado_beach%2C_Djibouti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Nkm08pv7",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Khor_Ambado_beach,_Djibouti.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/06_khor_ambado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Billiet Benoit",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:06_khor_ambado.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Djibouti"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-randa",
+   "type": "landmark",
+   "name": "راندا",
+   "nameEn": "Randa",
+   "region": "تاجورة",
+   "regionEn": "Tadjoura",
+   "city": "راندا",
+   "cityEn": "Randa",
+   "category": "طبيعي",
+   "lat": 11.85,
+   "lng": 42.7,
+   "summary": "قرية جبلية خضراء في جبال غودا قرب غابة داي.",
+   "summaryEn": "Green mountain village in the Goda range near Day Forest.",
+   "description": "راندا قرية في وادٍ جبلي بجبال غودا، تحيط بها البساتين والينابيع وأشجار النخيل والدوم، وهواؤها أبرد من الساحل. هي محطة في الطريق إلى غابة داي وبانكوالي، ومنها تُرى قمم غودا البركانية.",
+   "history": "استوطنها العفر مزارعين ورعاة حول ينابيع الوادي.",
+   "importance": "واحة جبلية نادرة الخضرة في جيبوتي القاحلة.",
+   "facts": [
+    "في جبال غودا",
+    "ينابيع وبساتين",
+    "طريق غابة داي"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Randa_valley_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Skilla1st",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Randa_valley_view.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Randa%2C_Djibouti_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Skilla1st",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Randa,_Djibouti_2016.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Randa%2C_Djibouti"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-bankouale",
+   "type": "landmark",
+   "name": "بانكوالي",
+   "nameEn": "Bankouale",
+   "region": "تاجورة",
+   "regionEn": "Tadjoura",
+   "city": "بانكوالي",
+   "cityEn": "Bankouale",
+   "category": "طبيعي",
+   "lat": 11.8,
+   "lng": 42.6,
+   "summary": "واحة نخيل وفاكهة في وادٍ جبلي قرب تاجورة.",
+   "summaryEn": "Palm and fruit oasis in a mountain valley near Tadjoura.",
+   "description": "بانكوالي واحة في وادي جبلي جنوب تاجورة، تزرع فيها النخيل والمانجو والذرة حول ينابيع دائمة. تشتهر بعسلها وفاكهتها التي تباع في أسواق تاجورة والعاصمة.",
+   "history": "من أقدم قرى الزراعة الجبلية عند العفر.",
+   "importance": "مثال على زراعة الواحات الجبلية في القرن الأفريقي.",
+   "facts": [
+    "نخيل ومانجو",
+    "ينابيع دائمة",
+    "عسل مشهور"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Bankouale_2015_Village_Entrance.jpg/1280px-Bankouale_2015_Village_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Albert Backer",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bankouale_2015_Village_Entrance.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Bankouale_2015_Corn_Field.jpg/1280px-Bankouale_2015_Corn_Field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Albert Backer",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bankouale_2015_Corn_Field.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bankouale"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-tadjoura-town",
+   "type": "landmark",
+   "name": "تاجورة البيضاء",
+   "nameEn": "Tadjoura Town",
+   "region": "تاجورة",
+   "regionEn": "Tadjoura",
+   "city": "تاجورة",
+   "cityEn": "Tadjoura",
+   "category": "تاريخي",
+   "lat": 11.783,
+   "lng": 42.883,
+   "summary": "أقدم مدن جيبوتي، بيضاء المساجد على خليج تاجورة.",
+   "summaryEn": "Djibouti's oldest town, white-mosqued on its gulf.",
+   "description": "تاجورة مدينة عفرية قديمة على الشاطئ الشمالي للخليج الذي يحمل اسمها، بيوتها ومساجدها البيضاء أكسبتها لقب المدينة البيضاء. كانت عاصمة سلطنة عفرية وميناء تجارة مع اليمن والحبشة، وما تزال مساجدها القديمة قائمة.",
+   "history": "ازدهرت سلطنة تاجورة في القرنين الثامن عشر والتاسع عشر بتجارة البحر الأحمر.",
+   "importance": "أقدم مدن البلاد ومركز السلطنة العفرية التاريخي.",
+   "facts": [
+    "لقبها المدينة البيضاء",
+    "سلطنة عفرية قديمة",
+    "مساجد تاريخية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Tadjoura_in_1887.jpg/1280px-Tadjoura_in_1887.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Skilla1st",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tadjoura_in_1887.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Tagore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Driss 19:28, 3. Jul. 2007 (CEST)",
+     "license": "CC BY-SA 2.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tagore.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tadjoura"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-ali-sabieh",
+   "type": "landmark",
+   "name": "علي صبيح",
+   "nameEn": "Ali Sabieh Town",
+   "region": "علي صبيح",
+   "regionEn": "Ali Sabieh",
+   "city": "علي صبيح",
+   "cityEn": "Ali Sabieh",
+   "category": "تاريخي",
+   "lat": 11.155,
+   "lng": 42.712,
+   "summary": "مدينة جنوبية على سكة حديد جيبوتي–أديس أبابا.",
+   "summaryEn": "Southern town on the Djibouti–Addis Ababa railway.",
+   "description": "علي صبيح ثاني مدن البلاد تقريباً، نشأت محطة على سكة الحديد الفرنسية إلى إثيوبيا قرب الحدود الصومالية. حولها سهول رعوية وجبال، وسوقها يجمع العيسى والعفر والتجار العابرين.",
+   "history": "وصلتها السكة الحديد في مطلع القرن العشرين فصارت مركزاً تجارياً جنوبياً.",
+   "importance": "عقدة النقل الجنوبية بين جيبوتي وإثيوبيا والصومال.",
+   "facts": [
+    "محطة سكة حديد تاريخية",
+    "قرب حدود الصومال",
+    "سوق رعوي كبير"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/View_of_Ali_Sabieh.JPG/1280px-View_of_Ali_Sabieh.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Skilla1st",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Ali_Sabieh.JPG"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ali_Sabieh_in_1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Skilla1st",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ali_Sabieh_in_1970.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ali_Sabieh"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-place-menelik",
+   "type": "landmark",
+   "name": "ساحة مينليك والمدينة القديمة",
+   "nameEn": "Place Menelik and Old Town",
+   "region": "مدينة جيبوتي",
+   "regionEn": "Djibouti City",
+   "city": "مدينة جيبوتي",
+   "cityEn": "Djibouti City",
+   "category": "تاريخي",
+   "lat": 11.595,
+   "lng": 43.145,
+   "summary": "قلب العاصمة القديم بمقاهيه ومبانيه الاستعمارية.",
+   "summaryEn": "The capital's old heart of cafés and colonial buildings.",
+   "description": "حول ساحة مينليك وشارع روما تنتشر مباني أواخر القرن التاسع عشر ذات الشرفات، ومقاهٍ ومحلات تخدم الميناء. المنطقة شاهد على نشأة مدينة جيبوتي ميناءً فرنسياً عام 1888 واختلاط العرب والصوماليين والعفر والفرنسيين.",
+   "history": "أُسست المدينة عام 1888 بديلاً عن أوبوك ميناءً رئيساً.",
+   "importance": "ذاكرة العاصمة المعمارية والاجتماعية.",
+   "facts": [
+    "مباني من 1888 وما بعدها",
+    "شارع روما التجاري",
+    "مقاهي الميناء القديمة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Place_Menelik_in_Djibouti_city_%2825058480721%29.jpg/1280px-Place_Menelik_in_Djibouti_city_%2825058480721%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Francisco Anzola",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Place_Menelik_in_Djibouti_city_(25058480721).jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Rue_de_Rome_%28Rome_Street%29_of_Djibouti_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Skilla1st",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Rue_de_Rome_(Rome_Street)_of_Djibouti_City.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Djibouti_City"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-port",
+   "type": "landmark",
+   "name": "ميناء جيبوتي",
+   "nameEn": "Port of Djibouti",
+   "region": "مدينة جيبوتي",
+   "regionEn": "Djibouti City",
+   "city": "مدينة جيبوتي",
+   "cityEn": "Djibouti City",
+   "category": "حديث",
+   "lat": 11.59,
+   "lng": 43.16,
+   "summary": "ميناء رئيس على باب المندب يخدم إثيوبيا الحبيسة.",
+   "summaryEn": "Major Bab el-Mandeb port serving landlocked Ethiopia.",
+   "description": "ميناء جيبوتي من أنشط موانئ البحر الأحمر، تمر عبره معظم تجارة إثيوبيا الخارجية، وفيه أرصفة حاويات ومحطات نفط وميناء دوراليه متعدد الأغراض. موقعه على باب المندب جعله محوراً لوجستياً وقاعدة لقوات دولية عدة.",
+   "history": "بدأ ميناءً فرنسياً صغيراً في تسعينيات القرن التاسع عشر ونما مع سكة حديد إثيوبيا.",
+   "importance": "شريان تجارة القرن الأفريقي الأول.",
+   "facts": [
+    "يخدم إثيوبيا الحبيسة",
+    "على باب المندب",
+    "محطات حاويات حديثة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/180504-N-FD185-7900_PORT_OF_DJIBOUTI%2C_Djibouti_%2842035449301%29.jpg/1280px-180504-N-FD185-7900_PORT_OF_DJIBOUTI%2C_Djibouti_%2842035449301%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Commander, U.S. Naval Forces Europe-Africa/U.S. 6th Fleet",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:180504-N-FD185-7900_PORT_OF_DJIBOUTI,_Djibouti_(42035449301).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Port_of_Djibouti.jpg/1280px-Port_of_Djibouti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Kao  Akana",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Port_of_Djibouti.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Port_of_Djibouti"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-assamo",
+   "type": "landmark",
+   "name": "أسامو وحصنها",
+   "nameEn": "Assamo and its Fort",
+   "region": "علي صبيح",
+   "regionEn": "Ali Sabieh",
+   "city": "أسامو",
+   "cityEn": "Assamo",
+   "category": "تاريخي",
+   "lat": 11.0,
+   "lng": 42.82,
+   "summary": "قرية حدودية بحصن فرنسي قديم يطل على السهول.",
+   "summaryEn": "Border village with an old French fort above the plains.",
+   "description": "أسامو قرية في جنوب إقليم علي صبيح قرب حدود الصومال، يطل عليها حصن فرنسي قديم من زمن الصومال الفرنسي. حولها سهول رعوية وآبار تجمع قطعان العيسى في مواسم المطر.",
+   "history": "بُني الحصن لمراقبة الحدود والطرق التجارية في العهد الاستعماري.",
+   "importance": "شاهد على تاريخ الحدود الجنوبية والقوافل.",
+   "facts": [
+    "حصن فرنسي قديم",
+    "قرب حدود الصومال",
+    "سهول رعوية"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/The_old_French_fort_overlooking_Assamo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Skilla1st",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_old_French_fort_overlooking_Assamo.png"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Assamo1967.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Skilla1st",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Assamo1967.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Assamo"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "dj-hotel-kempinski",
+   "type": "hotel",
+   "name": "جيبوتي بالاس كمبينسكي",
+   "nameEn": "Djibouti Palace Kempinski",
+   "region": "مدينة جيبوتي",
+   "regionEn": "Djibouti City",
+   "city": "مدينة جيبوتي",
+   "cityEn": "Djibouti City",
+   "category": "فندق",
+   "lat": 11.595,
+   "lng": 43.185,
+   "summary": "منتجع فاخر على جزيرة هيرون بخليج تاجورة.",
+   "summaryEn": "Luxury resort on the Heron peninsula in the Gulf of Tadjoura.",
+   "description": "يقع جيبوتي بالاس كمبينسكي في مدينة جيبوتي ضمن منطقة مدينة جيبوتي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. السعر عند التواصل: يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في مدينة جيبوتي يستقبل زوار منطقة مدينة جيبوتي.",
+   "importance": "خيار إقامة لزوار مدينة جيبوتي ومعالم مدينة جيبوتي.",
+   "facts": [
+    "يقع في مدينة جيبوتي",
+    "ضمن منطقة مدينة جيبوتي",
+    "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Djibouti_kempinski_plage_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Nassir Moxa",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Djibouti_kempinski_plage_-_panoramio.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Agence Nationale du Tourisme de Djibouti – Liste des Hôtels",
+     "url": "https://guide.visitdjibouti.dj/liste-des-hotels/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-hotel-sheraton",
+   "type": "hotel",
+   "name": "شيراتون جيبوتي",
+   "nameEn": "Sheraton Djibouti",
+   "region": "مدينة جيبوتي",
+   "regionEn": "Djibouti City",
+   "city": "مدينة جيبوتي",
+   "cityEn": "Djibouti City",
+   "category": "فندق",
+   "lat": 11.58,
+   "lng": 43.15,
+   "summary": "فندق دولي على هضبة الثعبان قرب السفارات.",
+   "summaryEn": "International hotel on the Plateau du Serpent near embassies.",
+   "description": "يقع شيراتون جيبوتي في مدينة جيبوتي ضمن منطقة مدينة جيبوتي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. السعر عند التواصل: يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في مدينة جيبوتي يستقبل زوار منطقة مدينة جيبوتي.",
+   "importance": "خيار إقامة لزوار مدينة جيبوتي ومعالم مدينة جيبوتي.",
+   "facts": [
+    "يقع في مدينة جيبوتي",
+    "ضمن منطقة مدينة جيبوتي",
+    "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Agence Nationale du Tourisme de Djibouti – Liste des Hôtels",
+     "url": "https://guide.visitdjibouti.dj/liste-des-hotels/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-hotel-acacias",
+   "type": "hotel",
+   "name": "فندق الأكاسيا",
+   "nameEn": "Acacias Hotel",
+   "region": "مدينة جيبوتي",
+   "regionEn": "Djibouti City",
+   "city": "مدينة جيبوتي",
+   "cityEn": "Djibouti City",
+   "category": "فندق",
+   "lat": 11.59,
+   "lng": 43.18,
+   "summary": "فندق ساحلي هادئ في حي هيرون.",
+   "summaryEn": "Quiet seafront hotel in the Heron district.",
+   "description": "يقع فندق الأكاسيا في مدينة جيبوتي ضمن منطقة مدينة جيبوتي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. السعر عند التواصل: يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في مدينة جيبوتي يستقبل زوار منطقة مدينة جيبوتي.",
+   "importance": "خيار إقامة لزوار مدينة جيبوتي ومعالم مدينة جيبوتي.",
+   "facts": [
+    "يقع في مدينة جيبوتي",
+    "ضمن منطقة مدينة جيبوتي",
+    "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Agence Nationale du Tourisme de Djibouti – Liste des Hôtels",
+     "url": "https://guide.visitdjibouti.dj/liste-des-hotels/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-hotel-atlantic",
+   "type": "hotel",
+   "name": "فندق أتلانتيك",
+   "nameEn": "Atlantic Hotel Djibouti",
+   "region": "مدينة جيبوتي",
+   "regionEn": "Djibouti City",
+   "city": "مدينة جيبوتي",
+   "cityEn": "Djibouti City",
+   "category": "فندق",
+   "lat": 11.594,
+   "lng": 43.147,
+   "summary": "فندق مركزي في شارع روما قرب السوق القديم.",
+   "summaryEn": "Central hotel on Rue de Rome near the old market.",
+   "description": "يقع فندق أتلانتيك في مدينة جيبوتي ضمن منطقة مدينة جيبوتي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. السعر عند التواصل: يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في مدينة جيبوتي يستقبل زوار منطقة مدينة جيبوتي.",
+   "importance": "خيار إقامة لزوار مدينة جيبوتي ومعالم مدينة جيبوتي.",
+   "facts": [
+    "يقع في مدينة جيبوتي",
+    "ضمن منطقة مدينة جيبوتي",
+    "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Agence Nationale du Tourisme de Djibouti – Liste des Hôtels",
+     "url": "https://guide.visitdjibouti.dj/liste-des-hotels/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-hotel-escale",
+   "type": "hotel",
+   "name": "إسكال إنترناشيونال",
+   "nameEn": "Escale International Hotel",
+   "region": "مدينة جيبوتي",
+   "regionEn": "Djibouti City",
+   "city": "مدينة جيبوتي",
+   "cityEn": "Djibouti City",
+   "category": "فندق",
+   "lat": 11.6,
+   "lng": 43.16,
+   "summary": "فندق على الكورنيش في شارع البندقية.",
+   "summaryEn": "Corniche hotel on Rue de Venise.",
+   "description": "يقع إسكال إنترناشيونال في مدينة جيبوتي ضمن منطقة مدينة جيبوتي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. السعر عند التواصل: يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في مدينة جيبوتي يستقبل زوار منطقة مدينة جيبوتي.",
+   "importance": "خيار إقامة لزوار مدينة جيبوتي ومعالم مدينة جيبوتي.",
+   "facts": [
+    "يقع في مدينة جيبوتي",
+    "ضمن منطقة مدينة جيبوتي",
+    "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Agence Nationale du Tourisme de Djibouti – Liste des Hôtels",
+     "url": "https://guide.visitdjibouti.dj/liste-des-hotels/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-hotel-ras-dika",
+   "type": "hotel",
+   "name": "فندق رأس ديكا",
+   "nameEn": "Ras Dika Hotel",
+   "region": "مدينة جيبوتي",
+   "regionEn": "Djibouti City",
+   "city": "مدينة جيبوتي",
+   "cityEn": "Djibouti City",
+   "category": "فندق",
+   "lat": 11.605,
+   "lng": 43.17,
+   "summary": "فندق صغير قرب رأس ديكا شمال العاصمة.",
+   "summaryEn": "Small hotel near Ras Dika north of the capital.",
+   "description": "يقع فندق رأس ديكا في مدينة جيبوتي ضمن منطقة مدينة جيبوتي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. السعر عند التواصل: يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في مدينة جيبوتي يستقبل زوار منطقة مدينة جيبوتي.",
+   "importance": "خيار إقامة لزوار مدينة جيبوتي ومعالم مدينة جيبوتي.",
+   "facts": [
+    "يقع في مدينة جيبوتي",
+    "ضمن منطقة مدينة جيبوتي",
+    "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Agence Nationale du Tourisme de Djibouti – Liste des Hôtels",
+     "url": "https://guide.visitdjibouti.dj/liste-des-hotels/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "dj-hotel-best-western",
+   "type": "hotel",
+   "name": "بست وسترن بريمير دي جي",
+   "nameEn": "Best Western Premier DJ Hotel",
+   "region": "مدينة جيبوتي",
+   "regionEn": "Djibouti City",
+   "city": "مدينة جيبوتي",
+   "cityEn": "Djibouti City",
+   "category": "فندق",
+   "lat": 11.57,
+   "lng": 43.16,
+   "summary": "فندق حديث قرب المطار وطريق أمبولي.",
+   "summaryEn": "Modern hotel near the airport and Ambouli road.",
+   "description": "يقع بست وسترن بريمير دي جي في مدينة جيبوتي ضمن منطقة مدينة جيبوتي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. السعر عند التواصل: يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في مدينة جيبوتي يستقبل زوار منطقة مدينة جيبوتي.",
+   "importance": "خيار إقامة لزوار مدينة جيبوتي ومعالم مدينة جيبوتي.",
+   "facts": [
+    "يقع في مدينة جيبوتي",
+    "ضمن منطقة مدينة جيبوتي",
+    "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Agence Nationale du Tourisme de Djibouti – Liste des Hôtels",
+     "url": "https://guide.visitdjibouti.dj/liste-des-hotels/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "dj-moukbasa-youssouf",
+   "type": "restaurant",
+   "name": "مقباصة يوسف المركزية",
+   "nameEn": "Moukbasa Central – Chez Youssouf",
+   "region": "مدينة جيبوتي",
+   "regionEn": "Djibouti City",
+   "city": "مدينة جيبوتي",
+   "cityEn": "Djibouti City",
+   "category": "يمني وجيبوتي",
+   "cuisine": "يمني وجيبوتي",
+   "cuisineEn": "Yemeni-Djiboutian",
+   "lat": 11.594,
+   "lng": 43.146,
+   "summary": "أشهر مقباصة سمك على الطريقة اليمنية في العاصمة.",
+   "summaryEn": "The capital's famous Yemeni-style fish mukbasa.",
+   "description": "يقع مقباصة يوسف المركزية في مدينة جيبوتي ضمن منطقة مدينة جيبوتي، ويقدم يمني وجيبوتي. اختير ضمن مختارات موثقة بالمصدر المذكور في المصادر، دون ادعاء ترتيب مطلق. السعر عند التواصل: يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في مدينة جيبوتي يستقبل زوار منطقة مدينة جيبوتي.",
+   "importance": "خيار طعام موثق لزوار مدينة جيبوتي ومعالم مدينة جيبوتي.",
+   "facts": [
+    "يقع في مدينة جيبوتي",
+    "المطبخ: يمني وجيبوتي",
+    "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "The Culture Trip – The 10 Best Restaurants In Djibouti City",
+     "url": "https://theculturetrip.com/africa/djibouti/articles/the-10-best-restaurants-in-djibouti-city"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "dj-tentazioni",
+   "type": "restaurant",
+   "name": "تينتاتسيوني",
+   "nameEn": "Tentazioni",
+   "region": "مدينة جيبوتي",
+   "regionEn": "Djibouti City",
+   "city": "مدينة جيبوتي",
+   "cityEn": "Djibouti City",
+   "category": "إيطالي",
+   "cuisine": "إيطالي",
+   "cuisineEn": "Italian",
+   "lat": 11.595,
+   "lng": 43.185,
+   "summary": "مطعم إيطالي راقٍ في كمبينسكي بإطلالة بحرية.",
+   "summaryEn": "Fine Italian restaurant at the Kempinski with sea views.",
+   "description": "يقع تينتاتسيوني في مدينة جيبوتي ضمن منطقة مدينة جيبوتي، ويقدم إيطالي. اختير ضمن مختارات موثقة بالمصدر المذكور في المصادر، دون ادعاء ترتيب مطلق. السعر عند التواصل: يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في مدينة جيبوتي يستقبل زوار منطقة مدينة جيبوتي.",
+   "importance": "خيار طعام موثق لزوار مدينة جيبوتي ومعالم مدينة جيبوتي.",
+   "facts": [
+    "يقع في مدينة جيبوتي",
+    "المطبخ: إيطالي",
+    "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "The Culture Trip – The 10 Best Restaurants In Djibouti City",
+     "url": "https://theculturetrip.com/africa/djibouti/articles/the-10-best-restaurants-in-djibouti-city"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "dj-cafe-de-la-gare",
+   "type": "restaurant",
+   "name": "كافيه دو لا غار",
+   "nameEn": "Café de la Gare",
+   "region": "مدينة جيبوتي",
+   "regionEn": "Djibouti City",
+   "city": "مدينة جيبوتي",
+   "cityEn": "Djibouti City",
+   "category": "فرنسي",
+   "cuisine": "فرنسي",
+   "cuisineEn": "French",
+   "lat": 11.593,
+   "lng": 43.143,
+   "summary": "مطعم فرنسي في مبنى محطة القطار التاريخية.",
+   "summaryEn": "French dining in the historic railway station building.",
+   "description": "يقع كافيه دو لا غار في مدينة جيبوتي ضمن منطقة مدينة جيبوتي، ويقدم فرنسي. اختير ضمن مختارات موثقة بالمصدر المذكور في المصادر، دون ادعاء ترتيب مطلق. السعر عند التواصل: يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في مدينة جيبوتي يستقبل زوار منطقة مدينة جيبوتي.",
+   "importance": "خيار طعام موثق لزوار مدينة جيبوتي ومعالم مدينة جيبوتي.",
+   "facts": [
+    "يقع في مدينة جيبوتي",
+    "المطبخ: فرنسي",
+    "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "The Culture Trip – The 10 Best Restaurants In Djibouti City",
+     "url": "https://theculturetrip.com/africa/djibouti/articles/the-10-best-restaurants-in-djibouti-city"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الفرنك الجيبوتي (DJF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
+}

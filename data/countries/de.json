@@ -165,6 +165,12 @@
      "title": "كاريفورست برلين",
      "text": "نقانق بالكاري اخترعت في برلين، ودونر كباب برليني شهير، وأسواق طعام عالمية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/de/region-berlin.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -208,6 +214,12 @@
     "food": {
      "title": "خيار شبريهفالد",
      "text": "مخلل خيار شبريهفالد الشهير، وبطاطا براندنبورغ، وأسماك بحيرات المنطقة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/de/region-brandenburg.opus",
+     "webFile": true
     }
    }
   },
@@ -260,6 +272,12 @@
      "title": "بريتزل ونقانق بيضاء",
      "text": "بريتزل مملح، ونقانق بيضاء بافارية، ولحم خنزير مشوي بزلابية بطاطا، وجبن أوباتسدا."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/de/region-bavaria.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -303,6 +321,12 @@
     "food": {
      "title": "كعكة الغابة السوداء",
      "text": "كعكة الكرز والشوكولاتة الشهيرة، وشنيتسل، ومكرونة شبايتزله، ونبيذ منحدرات الراين."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/de/region-baden-wuerttemberg.opus",
+     "webFile": true
     }
    }
   },
@@ -348,6 +372,12 @@
      "title": "راينيشر زاويربراتن",
      "text": "لحم متبل على طريقة الراين، ونقانق كولونيا، وخبز الجاودار، وحلويات آخن برينتن بالتوابل."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/de/region-north-rhine-westphalia.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -391,6 +421,12 @@
     "food": {
      "title": "أسماك الشمال",
      "text": "سمك الرنجة المخلل، وحساء السمك، ومرزبان لوبيك الشهير، وخبز أسمر شمالي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/de/region-northern-germany.opus",
+     "webFile": true
     }
    }
   },
@@ -436,6 +472,12 @@
      "title": "كعكة دريسدن شتولن",
      "text": "كعكة شتولن عيد الميلاد بالفواكه المجففة من دريسدن، وحلويات لايبزيغ، وبطاطا ساكسونية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/de/region-saxony.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -479,6 +521,12 @@
     "food": {
      "title": "مطبخ الراين",
      "text": "أطباق نهرية وكروم ريسلينغ على المنحدرات، وفطائر بصل موسمية، ولحم متبل رايني."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/de/region-rhineland-palatinate.opus",
+     "webFile": true
     }
    }
   }
@@ -535,7 +583,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-brandenburg-gate.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-brandenburg-gate.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-east-side-gallery",
@@ -588,7 +645,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-east-side-gallery.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-east-side-gallery.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-sanssouci-palace",
@@ -641,7 +707,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-sanssouci-palace.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-sanssouci-palace.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-neuschwanstein-castle",
@@ -694,7 +769,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-neuschwanstein-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-neuschwanstein-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-rothenburg-ob-der-tauber",
@@ -747,7 +831,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-rothenburg-ob-der-tauber.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-rothenburg-ob-der-tauber.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-nuremberg-castle",
@@ -800,7 +893,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-nuremberg-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-nuremberg-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-zugspitze",
@@ -853,7 +955,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-zugspitze.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-zugspitze.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-heidelberg-castle",
@@ -906,7 +1017,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-heidelberg-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-heidelberg-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-triberg-waterfalls",
@@ -959,7 +1079,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-triberg-waterfalls.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-triberg-waterfalls.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-cologne-cathedral",
@@ -1012,7 +1141,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-cologne-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-cologne-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-aachen-cathedral",
@@ -1065,7 +1203,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-aachen-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-aachen-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-speicherstadt-hamburg",
@@ -1118,7 +1265,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-speicherstadt-hamburg.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-speicherstadt-hamburg.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-holstentor-luebeck",
@@ -1171,7 +1327,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-holstentor-luebeck.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-holstentor-luebeck.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-frauenkirche-dresden",
@@ -1224,7 +1389,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-frauenkirche-dresden.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-frauenkirche-dresden.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-lorelei-rhine",
@@ -1277,7 +1451,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-lorelei-rhine.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-lorelei-rhine.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1326,7 +1509,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-hotel-adlon-berlin.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-hotel-adlon-berlin.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-bayerischer-hof-munich",
@@ -1373,7 +1565,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-bayerischer-hof-munich.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-bayerischer-hof-munich.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-vier-jahreszeiten-hamburg",
@@ -1420,7 +1621,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-vier-jahreszeiten-hamburg.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-vier-jahreszeiten-hamburg.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-brenners-park-hotel-baden-baden",
@@ -1467,7 +1677,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-brenners-park-hotel-baden-baden.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-brenners-park-hotel-baden-baden.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-taschenbergpalais-dresden",
@@ -1514,7 +1733,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-taschenbergpalais-dresden.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-taschenbergpalais-dresden.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-excelsior-hotel-ernst-cologne",
@@ -1561,7 +1789,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-excelsior-hotel-ernst-cologne.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-excelsior-hotel-ernst-cologne.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-steigenberger-bad-neuenahr",
@@ -1608,7 +1845,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-steigenberger-bad-neuenahr.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-steigenberger-bad-neuenahr.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1654,7 +1900,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-rutz-berlin.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-rutz-berlin.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-schwarzwaldstube-baiersbronn",
@@ -1698,7 +1953,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-schwarzwaldstube-baiersbronn.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-schwarzwaldstube-baiersbronn.opus"
+     }
+    }
+   }
   },
   {
    "id": "de-jan-munich",
@@ -1742,7 +2006,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/de/de-jan-munich.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/de/de-jan-munich.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/de/country.opus",
+   "webFile": true
+  }
+ }
 }
