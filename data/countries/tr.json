@@ -1941,5 +1941,139 @@
       "googleRating": null,
       "bookingStatus": null
     }
-  ]
+  ],
+ "restaurants": [
+  {
+   "id": "tr-turk-fatih-tutak-istanbul",
+   "type": "restaurant",
+   "name": "مطعم تورك فاتح توتاك",
+   "nameEn": "TURK Fatih Tutak",
+   "region": "إسطنبول",
+   "regionEn": "Istanbul",
+   "city": "إسطنبول",
+   "cityEn": "Istanbul",
+   "category": "مطبخ تركي معاصر",
+   "cuisine": "مطبخ تركي معاصر",
+   "cuisineEn": "Contemporary Turkish",
+   "lat": 41.06,
+   "lng": 28.982,
+   "summary": "مطبخ تركي معاصر في حي بومونتي بإسطنبول، مدرج في دليل ميشلان.",
+   "summaryEn": "Contemporary Turkish kitchen in Bomonti, Istanbul, listed in the MICHELIN Guide.",
+   "description": "يقع مطعم تورك فاتح توتاك في إسطنبول ضمن منطقة إسطنبول، ويقدم مطبخ تركي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في إسطنبول يستقبل زوار منطقة إسطنبول.",
+   "importance": "خيار طعام موثق لزوار إسطنبول ومعالم إسطنبول.",
+   "facts": [
+    "يقع في إسطنبول",
+    "المطبخ: مطبخ تركي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Türkiye — starred restaurants list",
+     "url": "https://travelatelier.com/destination/turkey/michelin-restaurants/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "tr-mikla-istanbul",
+   "type": "restaurant",
+   "name": "مطعم ميكلا",
+   "nameEn": "Mikla",
+   "region": "إسطنبول",
+   "regionEn": "Istanbul",
+   "city": "إسطنبول",
+   "cityEn": "Istanbul",
+   "category": "مطبخ أناضولي جديد",
+   "cuisine": "مطبخ أناضولي جديد",
+   "cuisineEn": "New Anatolian",
+   "lat": 41.031,
+   "lng": 28.975,
+   "summary": "مطبخ أناضولي جديد في بيوغلو بإسطنبول، مدرج في دليل ميشلان.",
+   "summaryEn": "New Anatolian kitchen in Beyoğlu, Istanbul, listed in the MICHELIN Guide.",
+   "description": "يقع مطعم ميكلا في إسطنبول ضمن منطقة إسطنبول، ويقدم مطبخ أناضولي جديد. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في إسطنبول يستقبل زوار منطقة إسطنبول.",
+   "importance": "خيار طعام موثق لزوار إسطنبول ومعالم إسطنبول.",
+   "facts": [
+    "يقع في إسطنبول",
+    "المطبخ: مطبخ أناضولي جديد",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Türkiye — starred restaurants list",
+     "url": "https://travelatelier.com/destination/turkey/michelin-restaurants/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "tr-neolokal-istanbul",
+   "type": "restaurant",
+   "name": "مطعم نيولوكل",
+   "nameEn": "Neolokal",
+   "region": "إسطنبول",
+   "regionEn": "Istanbul",
+   "city": "إسطنبول",
+   "cityEn": "Istanbul",
+   "category": "مطبخ أناضولي معاصر",
+   "cuisine": "مطبخ أناضولي معاصر",
+   "cuisineEn": "Contemporary Anatolian",
+   "lat": 41.025,
+   "lng": 28.974,
+   "summary": "مطبخ أناضولي معاصر في كاراكوي بإسطنبول، مدرج في دليل ميشلان.",
+   "summaryEn": "Contemporary Anatolian kitchen in Karaköy, Istanbul, listed in the MICHELIN Guide.",
+   "description": "يقع مطعم نيولوكل في إسطنبول ضمن منطقة إسطنبول، ويقدم مطبخ أناضولي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في إسطنبول يستقبل زوار منطقة إسطنبول.",
+   "importance": "خيار طعام موثق لزوار إسطنبول ومعالم إسطنبول.",
+   "facts": [
+    "يقع في إسطنبول",
+    "المطبخ: مطبخ أناضولي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Türkiye — starred restaurants list",
+     "url": "https://travelatelier.com/destination/turkey/michelin-restaurants/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
 }

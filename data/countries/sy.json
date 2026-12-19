@@ -1732,5 +1732,139 @@
    "googleRating": null,
    "bookingStatus": null
   }
+ ],
+ "restaurants": [
+  {
+   "id": "sy-naranj",
+   "type": "restaurant",
+   "name": "نارنج",
+   "nameEn": "Naranj",
+   "region": "دمشق",
+   "regionEn": "Damascus",
+   "city": "دمشق",
+   "cityEn": "Damascus",
+   "category": "مطبخ شامي دمشقي",
+   "lat": 33.51,
+   "lng": 36.31,
+   "summary": "من أشهر مطاعم دمشق القديمة، مطبخ دمشقي راقٍ في القيمرية.",
+   "summaryEn": "One of Old Damascus's best-known restaurants, refined Damascene cuisine in Al-Qaymariya.",
+   "description": "يقدم نارنج في حي القيمرية بدمشق القديمة أطباقاً دمشقية مثل الكبة والكباب بالكرز واليبرق في أجواء تقليدية بفناء داخلي.",
+   "history": "تذكره أدلة مطاعم سوريا باستمرار ضمن عناوين دمشق القديمة المعروفة للطعام الشامي.",
+   "importance": "واجهة للمطبخ الدمشقي في المدينة القديمة.",
+   "facts": [
+    "في القيمرية بدمشق القديمة",
+    "مشهور بالكبة والكباب بالكرز",
+    "مذكور في أدلة مطاعم سوريا"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Syria Scope Travel — Restaurants in Syria",
+     "url": "https://syriascopetravel.com/syria-travel-guide/syria-places/restaurants-in-syria-bars-and-cafe/"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "SYP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "sy-beit-jabri",
+   "type": "restaurant",
+   "name": "بيت جبري",
+   "nameEn": "Beit Jabri",
+   "region": "دمشق",
+   "regionEn": "Damascus",
+   "city": "دمشق",
+   "cityEn": "Damascus",
+   "category": "مطبخ شامي تقليدي",
+   "lat": 33.507,
+   "lng": 36.305,
+   "summary": "مطعم في بيت دمشقي قديم بفناء وأشجار نارنج، من أبرز عناوين دمشق القديمة.",
+   "summaryEn": "A restaurant in an old Damascene house with a courtyard and bitter-orange trees, a landmark of Old Damascus.",
+   "description": "يقع بيت جبري خلف قصر العظم في دمشق القديمة، ويقدم مازة ومشويات وحلويات شامية في فناء بيت دمشقي تقليدي بنافورة وأشجار نارنج.",
+   "history": "افتتح المطعم في التسعينيات داخل بيت يعود عمره إلى نحو ثلاثة قرون وتملكه عائلة جبري، بحسب تغطية صحفية حديثة.",
+   "importance": "يجمع بين العمارة الدمشقية التقليدية والطعام الشامي.",
+   "facts": [
+    "بيت دمشقي قديم بفناء داخلي",
+    "خلف قصر العظم",
+    "افتتح في التسعينيات"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "The Irish Times — dining in Damascus",
+     "url": "https://irishtimes-irishtimes-staging.cdn.arcpublishing.com/food/2025/12/29/whats-the-best-meal-sally-hayden-can-get-for-120-in-damascus-syria/"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "SYP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "sy-al-khawali",
+   "type": "restaurant",
+   "name": "الخوالي",
+   "nameEn": "Al-Khawali",
+   "region": "دمشق",
+   "regionEn": "Damascus",
+   "city": "دمشق",
+   "cityEn": "Damascus",
+   "category": "مطبخ شامي تقليدي",
+   "lat": 33.5,
+   "lng": 36.27,
+   "summary": "من مطاعم دمشق المعروفة في أدلة السفر، مشهور بالفتة والأطباق الشامية.",
+   "summaryEn": "A Damascus restaurant known in travel guides, famed for fatteh and Levantine dishes.",
+   "description": "يقدم الخوالي في دمشق أطباقاً شامية تقليدية تشتهر منها الفتة والمجدرة، ويذكر في أدلة المدينة ضمن عناوين الطعام المحلي المعروفة.",
+   "history": "تدرجه أدلة دمشق الحديثة ضمن مطاعم المدينة التقليدية المعروفة بأجوائها التاريخية.",
+   "importance": "يمثل مطاعم دمشق الشعبية التقليدية خارج المدينة القديمة.",
+   "facts": [
+    "مشهور بالفتة",
+    "مطبخ شامي تقليدي",
+    "مذكور في أدلة مطاعم دمشق"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Koryo Tours — Damascus travel guide",
+     "url": "https://koryogroup.com/travel-guide/damascus-syria"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "SYP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  }
  ]
 }

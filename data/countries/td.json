@@ -2048,5 +2048,139 @@
    "bookingStatus": null
   }
  ],
- "lettersImage": "icons/chad-letters.svg"
+ "lettersImage": "icons/chad-letters.svg",
+ "restaurants": [
+  {
+   "id": "td-le-carnivore",
+   "type": "restaurant",
+   "name": "لو كارنيفور",
+   "nameEn": "Le Carnivore",
+   "region": "نجامينا",
+   "regionEn": "N'Djamena",
+   "city": "نجامينا",
+   "cityEn": "N'Djamena",
+   "category": "مشويات ومطبخ فرنسي-تشادي",
+   "lat": 12.11,
+   "lng": 15.04,
+   "summary": "من أبرز مطاعم نجامينا في أدلة الطعام، متخصص في اللحوم المشوية.",
+   "summaryEn": "A documented N'Djamena standout specialising in grilled meats.",
+   "description": "يقدم لو كارنيفور في نجامينا أطباق لحوم مشوية وأسماكاً وأطباقاً فرنسية وإيطالية، ويوصف في أدلة السفر بأنه خيار معروف للستيك والمشويات في العاصمة.",
+   "history": "تذكره أدلة طعام تشاد القديمة والحديثة ضمن مطاعم نجامينا المعروفة، مع خدمة عشاء متأخرة.",
+   "importance": "يمثل مشهد المطاعم المستقلة في العاصمة التشادية.",
+   "facts": [
+    "متخصص في اللحوم المشوية",
+    "مذكور في أدلة طعام تشاد",
+    "في نجامينا"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "iExplore — Chad Food and Restaurants",
+     "url": "https://www.iexplore.com/travel-guides/africa/chad/food-and-restaurants"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "XAF",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "td-la-promenade",
+   "type": "restaurant",
+   "name": "لا بروميناد — راديسون بلو",
+   "nameEn": "La Promenade — Radisson Blu",
+   "region": "نجامينا",
+   "regionEn": "N'Djamena",
+   "city": "نجامينا",
+   "cityEn": "N'Djamena",
+   "category": "مطبخ عالمي ومحلي",
+   "lat": 12.086,
+   "lng": 15.032,
+   "summary": "المطعم الرئيسي في راديسون بلو نجامينا على ضفة نهر شاري، بوفيه وقائمة عالمية ومحلية.",
+   "summaryEn": "The main restaurant of Radisson Blu N'Djamena on the Chari River, with buffet and local/international menus.",
+   "description": "يقدم لا بروميناد وجبات طوال اليوم ببوفيهات وقائمة انتقائية تجمع نكهات محلية وعالمية، داخل فندق راديسون بلو في حي سابانغالي على ضفة نهر شاري.",
+   "history": "افتتح فندق راديسون بلو نجامينا عام 2017 كأول فندق للعلامة في تشاد، وكان لا بروميناد مطعمه الرئيسي منذ الافتتاح.",
+   "importance": "من أبرز خيارات الطعام الفندقي الموثقة رسمياً في العاصمة.",
+   "facts": [
+    "افتتح مع الفندق عام 2017",
+    "على ضفة نهر شاري في سابانغالي",
+    "بوفيه وقائمة محلية وعالمية"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Radisson Blu N'Djamena opening (Hotel News Resource)",
+     "url": "https://www.hotelnewsresource.com/article95397.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "XAF",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "td-merkato",
+   "type": "restaurant",
+   "name": "ميركاتو — هيلتون نجامينا",
+   "nameEn": "Merkato — Hilton N'Djamena",
+   "region": "نجامينا",
+   "regionEn": "N'Djamena",
+   "city": "نجامينا",
+   "cityEn": "N'Djamena",
+   "category": "مطبخ عالمي طوال اليوم",
+   "lat": 12.09,
+   "lng": 15.03,
+   "summary": "مطعم الطعام طوال اليوم في هيلتون نجامينا بإطلالة على نهر شاري.",
+   "summaryEn": "The all-day dining restaurant at Hilton N'Djamena facing the Chari River.",
+   "description": "يقدم ميركاتو في هيلتون نجامينا طعاماً طوال اليوم في مواجهة نهر شاري، ضمن خيارات طعام الفندق في حي سابانغالي.",
+   "history": "افتتح هيلتون نجامينا عام 2016 كأول فندق لهيلتون في تشاد، وذكر إعلان الافتتاح الرسمي ميركاتو ضمن مطاعمه.",
+   "importance": "خيار فندقي موثق رسمياً في عاصمة تقل فيها أدلة المطاعم الدولية.",
+   "facts": [
+    "افتتح مع أول هيلتون في تشاد عام 2016",
+    "إطلالة على نهر شاري",
+    "طعام طوال اليوم"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Hilton N'Djamena opening (Hospitality Net)",
+     "url": "https://www.hospitalitynet.org/news/4073791/hilton-worldwide-announces-first-hotel-opening-in-chad"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "XAF",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  }
+ ]
 }

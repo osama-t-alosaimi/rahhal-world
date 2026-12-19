@@ -1,0 +1,1798 @@
+{
+ "code": "se",
+ "name": "السويد",
+ "nameEn": "Sweden",
+ "capital": "ستوكهولم",
+ "capitalEn": "Stockholm",
+ "currency": "الكرونة السويدية (SEK)",
+ "language": "السويدية",
+ "tagline": "جزر ستوكهولم وغابات الشمال والشفق",
+ "taglineEn": "Stockholm islands, northern forests and aurora",
+ "about": "السويد دولة اسكندنافية في شمال أوروبا عاصمتها ستوكهولم، عملتها الكرونة السويدية ولغتها السويدية. تمتد من سهول سكونه الزراعية جنوباً إلى لابلاند القطبية شمالاً، وتجمع جزراً وبحيرات وغابات صنوبر ومدناً هانزية وقرى حمراء، وفي شمالها شفق قطبي شتاءً وشمس منتصف ليل صيفاً.",
+ "aboutEn": "Sweden is a Scandinavian country in northern Europe whose capital is Stockholm, currency the Swedish krona and language Swedish. From Skane farmland to Arctic Lapland it combines islands, lakes, pine forests and Hanseatic towns, with northern lights in winter and midnight sun in summer.",
+ "heritage": [
+  {
+   "title": "الفيكينغ والمدن الهانزية",
+   "text": "آثار عصر الفيكينغ في بيركا، ومدينة فيسبي الهانزية المسورة في غوتلاند، وموانئ البلطيق التجارية."
+  },
+  {
+   "title": "البيوت الحمراء والغابات",
+   "text": "بيوت خشبية مطلية بالأحمر الفالوني وسط غابات الصنوبر والبحيرات، وحق التجوال الحر في الطبيعة (أليمانسراتن)."
+  },
+  {
+   "title": "لابلاند وشعب السامي",
+   "text": "رعي الرنة وزي الغاكتي الملون وغناء اليويك، وبراري لابونيا التراث العالمي وشفق قطبي فوق الثلوج."
+  },
+  {
+   "title": "منتصف الصيف والفيكا",
+   "text": "مهرجان منتصف الصيف حول عمود المايبول بالرقص والأزياء الشعبية، واستراحة الفيكا اليومية بالقهوة وكعكة القرفة."
+  },
+  {
+   "title": "الزي التقليدي",
+   "text": "أزياء شعبية إقليمية مطرزة، أشهرها زي دالارنا بمآزر مخططة، وزي السامي الملون، والتصميم الاسكندنافي البسيط في الحياة اليومية."
+  },
+  {
+   "title": "الأكلات: كرات اللحم والرنجة",
+   "text": "كرات لحم سويدية بمربى التوت البري، وبوفيه سمورغاسبورد، ورنجة مخللة، وخبز مقرمش، وحلوى سملا وكعكة القرفة."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Sweden",
+   "url": "https://whc.unesco.org/en/statesparties/se"
+  },
+  {
+   "name": "Visit Sweden – UNESCO sites",
+   "url": "https://visitsweden.com/what-to-do/sights-landmarks/swedens-unesco-world-heritage-sites/"
+  },
+  {
+   "name": "Wikipedia – Sweden",
+   "url": "https://en.wikipedia.org/wiki/Sweden"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Alley_in_Gamla_Stan%2C_Stockholm.jpg/1280px-Alley_in_Gamla_Stan%2C_Stockholm.jpg",
+   "author": "OleNeitzel",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Alley_in_Gamla_Stan%2C_Stockholm.jpg",
+   "placeName": "المدينة القديمة غاملا ستان"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Stockholm_August_2020_-_Kastellet%2C_Vasa_Museum%2C_and_Nordic_Museum.jpg/1280px-Stockholm_August_2020_-_Kastellet%2C_Vasa_Museum%2C_and_Nordic_Museum.jpg",
+   "author": "Martin Falbisoner",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Stockholm_August_2020_-_Kastellet%2C_Vasa_Museum%2C_and_Nordic_Museum.jpg",
+   "placeName": "متحف فاسا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/MJK_54041_Barocktr%C3%A4dg%C3%A5rden_%28Drottningholm%29.jpg/1280px-MJK_54041_Barocktr%C3%A4dg%C3%A5rden_%28Drottningholm%29.jpg",
+   "author": "Martin Kraft",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:MJK_54041_Barocktr%C3%A4dg%C3%A5rden_%28Drottningholm%29.jpg",
+   "placeName": "قصر دروتنينغهولم"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Stockholms_Stadshuset_City_Hall_Stockholm_2016_02.jpg/1280px-Stockholms_Stadshuset_City_Hall_Stockholm_2016_02.jpg",
+   "author": "Julian Herzog (Website)",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Stockholms_Stadshuset_City_Hall_Stockholm_2016_02.jpg",
+   "placeName": "قاعة مدينة ستوكهولم"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Rock_carving_Vitlycke_Tanum.JPG/1280px-Rock_carving_Vitlycke_Tanum.JPG",
+   "author": "Boberger",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Rock_carving_Vitlycke_Tanum.JPG",
+   "placeName": "نقوش تانوم الصخرية"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Mechanica%2C_Liseberg_2015-04-26%2C_06.jpg/1280px-Mechanica%2C_Liseberg_2015-04-26%2C_06.jpg",
+   "author": "Albin Olsson",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Mechanica%2C_Liseberg_2015-04-26%2C_06.jpg",
+   "placeName": "مدينة ملاهي ليسيبيرغ"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Lund_Cathedral.jpg/1280px-Lund_Cathedral.jpg",
+   "author": "Forea.shakil",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Lund_Cathedral.jpg",
+   "placeName": "كاتدرائية لُند"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Turning_Torso_2.jpg/1280px-Turning_Torso_2.jpg",
+   "author": "Väsk",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Turning_Torso_2.jpg",
+   "placeName": "برج تورنينغ تورسو"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Copper_Mine_Museum_in_Falun.JPG/1280px-Copper_Mine_Museum_in_Falun.JPG",
+   "author": "Pudelek",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Copper_Mine_Museum_in_Falun.JPG",
+   "placeName": "منجم فالون للنحاس"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Visby%2C_Gotland%2C_Sweden_%286126619340%29.jpg/1280px-Visby%2C_Gotland%2C_Sweden_%286126619340%29.jpg",
+   "author": "Berit from Redhill/Surrey, UK",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Visby%2C_Gotland%2C_Sweden_%286126619340%29.jpg",
+   "placeName": "مدينة فيسبي المسورة"
+  }
+ ],
+ "regions": [
+  {
+   "name": "ستوكهولم",
+   "nameEn": "Stockholm",
+   "capital": "ستوكهولم",
+   "capitalEn": "Stockholm",
+   "about": "منطقة العاصمة على بحيرة مالارين وبحر البلطيق، مدينة مبنية على جزر تصلها جسور، فيها المدينة القديمة غاملا ستان والقصر الملكي ومتحف فاسا وقصر دروتنينغهولم.",
+   "lat": 59.3293,
+   "lng": 18.0686,
+   "tagline": "عاصمة على الجزر",
+   "taglineEn": "Capital on islands",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Alley_in_Gamla_Stan%2C_Stockholm.jpg/1280px-Alley_in_Gamla_Stan%2C_Stockholm.jpg",
+     "author": "OleNeitzel",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Alley_in_Gamla_Stan%2C_Stockholm.jpg",
+     "placeName": "المدينة القديمة غاملا ستان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Row_of_houses_behind_a_pedestrian_tunnel_in_Gamla_Stan.jpg/1280px-Row_of_houses_behind_a_pedestrian_tunnel_in_Gamla_Stan.jpg",
+     "author": "OleNeitzel",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Row_of_houses_behind_a_pedestrian_tunnel_in_Gamla_Stan.jpg",
+     "placeName": "المدينة القديمة غاملا ستان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Multistorey_house_in_Gamla_Stan%2C_Stockholm.jpg/1280px-Multistorey_house_in_Gamla_Stan%2C_Stockholm.jpg",
+     "author": "OleNeitzel",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Multistorey_house_in_Gamla_Stan%2C_Stockholm.jpg",
+     "placeName": "المدينة القديمة غاملا ستان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Gamla_stan%2C_Stockholm.jpg/1280px-Gamla_stan%2C_Stockholm.jpg",
+     "author": "Andy Eick",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gamla_stan%2C_Stockholm.jpg",
+     "placeName": "المدينة القديمة غاملا ستان"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أناقة شمالية بسيطة",
+     "text": "ملابس عملية دافئة بألوان هادئة وتصميم اسكندنافي بسيط، ومعاطف شتوية ثقيلة في البرد القارس."
+    },
+    "food": {
+     "title": "كرات اللحم والسمورغاسبورد",
+     "text": "كرات لحم سويدية مع بطاطس مهروسة ومربى التوت البري، وبوفيه سمورغاسبورد، وقهوة مع كعكة القرفة في استراحة الفيكا."
+    }
+   }
+  },
+  {
+   "name": "فاسترا يوتالاند",
+   "nameEn": "Vastra Gotaland",
+   "capital": "غوتنبرغ",
+   "capitalEn": "Gothenburg",
+   "about": "غرب السويد على الساحل، عاصمته غوتنبرغ ثاني مدن البلاد وميناؤها الرئيسي، وفيه نقوش تانوم الصخرية من العصر البرونزي وساحل بوهوسلان الصخري.",
+   "lat": 57.7089,
+   "lng": 11.9746,
+   "tagline": "ميناء الغرب ونقوش برونزية",
+   "taglineEn": "Western port and Bronze Age carvings",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Rock_carving_Vitlycke_Tanum.JPG/1280px-Rock_carving_Vitlycke_Tanum.JPG",
+     "author": "Boberger",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Rock_carving_Vitlycke_Tanum.JPG",
+     "placeName": "نقوش تانوم الصخرية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Tanumshede_2005_rock_carvings_Vitlycke.jpg/1280px-Tanumshede_2005_rock_carvings_Vitlycke.jpg",
+     "author": "Fred J",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tanumshede_2005_rock_carvings_Vitlycke.jpg",
+     "placeName": "نقوش تانوم الصخرية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/H%C3%A4llristningar_Tanum_9.1_%C3%B6versikt.jpg/1280px-H%C3%A4llristningar_Tanum_9.1_%C3%B6versikt.jpg",
+     "author": "Tulipasylvestris",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%A4llristningar_Tanum_9.1_%C3%B6versikt.jpg",
+     "placeName": "نقوش تانوم الصخرية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/H%C3%A4llristningar_Tanum_9.1_informationstavla.jpg/1280px-H%C3%A4llristningar_Tanum_9.1_informationstavla.jpg",
+     "author": "Tulipasylvestris",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%A4llristningar_Tanum_9.1_informationstavla.jpg",
+     "placeName": "نقوش تانوم الصخرية"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس ساحلية عملية",
+     "text": "سترات مقاومة للمطر والرياح على ساحل بوهوسلان، وملابس صوفية في الشتاء."
+    },
+    "food": {
+     "title": "المأكولات البحرية",
+     "text": "روبيان وسرطان ومحار من ساحل بوهوسلان، وسندويش الروبيان الشهير في غوتنبرغ."
+    }
+   }
+  },
+  {
+   "name": "سكونه",
+   "nameEn": "Skane",
+   "capital": "مالمو",
+   "capitalEn": "Malmo",
+   "about": "أقصى جنوب السويد، سهول زراعية ومدن كمالمو ولاندسكرونا ولُند الجامعية العريقة، ويربط جسر أوريسوند مالمو بكوبنهاغن الدنماركية.",
+   "lat": 55.605,
+   "lng": 13.0038,
+   "tagline": "جنوب السويد وجسر أوريسوند",
+   "taglineEn": "Sweden's south and the Oresund Bridge",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Lund_Cathedral.jpg/1280px-Lund_Cathedral.jpg",
+     "author": "Forea.shakil",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lund_Cathedral.jpg",
+     "placeName": "كاتدرائية لُند"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Eastern_end_of_the_cathedral_of_Lund%2C_Sweden._-_panoramio.jpg/1280px-Eastern_end_of_the_cathedral_of_Lund%2C_Sweden._-_panoramio.jpg",
+     "author": "Francois Polito",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Eastern_end_of_the_cathedral_of_Lund%2C_Sweden._-_panoramio.jpg",
+     "placeName": "كاتدرائية لُند"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Northeastern_end_of_the_cathedral_of_Lund%2C_Sweden._-_panoramio.jpg/1280px-Northeastern_end_of_the_cathedral_of_Lund%2C_Sweden._-_panoramio.jpg",
+     "author": "Francois Polito",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Northeastern_end_of_the_cathedral_of_Lund%2C_Sweden._-_panoramio.jpg",
+     "placeName": "كاتدرائية لُند"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Lund_cathedral_northeastern.jpg/1280px-Lund_cathedral_northeastern.jpg",
+     "author": "Francois Polito",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lund_cathedral_northeastern.jpg",
+     "placeName": "كاتدرائية لُند"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس جنوبية أخف",
+     "text": "شتاء ألطف من الشمال، وملابس عملية مع سترة مطر لقرب البحر."
+    },
+    "food": {
+     "title": "أوز سكونه وحلوى البيض",
+     "text": "وليمة الأوز التقليدية في سكونه، وكعكة البيض (سبيتاكا) الاحتفالية، وبطاطس وأسماك الرنجة."
+    }
+   }
+  },
+  {
+   "name": "دالارنا",
+   "nameEn": "Dalarna",
+   "capital": "فالون",
+   "capitalEn": "Falun",
+   "about": "قلب السويد الريفي حول بحيرة سيليان، مشهور بحصان دالا الخشبي الأحمر والبيوت الحمراء ومنجم فالون للنحاس وغابات الصنوبر.",
+   "lat": 60.6065,
+   "lng": 15.6355,
+   "tagline": "حصان دالا الأحمر والمناجم",
+   "taglineEn": "Red Dala horse and mines",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Copper_Mine_Museum_in_Falun.JPG/1280px-Copper_Mine_Museum_in_Falun.JPG",
+     "author": "Pudelek",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Copper_Mine_Museum_in_Falun.JPG",
+     "placeName": "منجم فالون للنحاس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Falun_Copper_Mine_27.jpg/1280px-Falun_Copper_Mine_27.jpg",
+     "author": "Hans Lindqvist",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Falun_Copper_Mine_27.jpg",
+     "placeName": "منجم فالون للنحاس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Falun_Copper_Mine_21.jpg/1280px-Falun_Copper_Mine_21.jpg",
+     "author": "Hans Lindqvist",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Falun_Copper_Mine_21.jpg",
+     "placeName": "منجم فالون للنحاس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Falun_Copper_Mine_17.jpg/1280px-Falun_Copper_Mine_17.jpg",
+     "author": "Hans Lindqvist",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Falun_Copper_Mine_17.jpg",
+     "placeName": "منجم فالون للنحاس"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الزي التقليدي لدالارنا",
+     "text": "أزياء شعبية مطرزة بألوان زاهية ومآزر مخططة تلبس في مهرجان منتصف الصيف حول عمود المايبول."
+    },
+    "food": {
+     "title": "خبز مقرمش وتوت الغابات",
+     "text": "خبز كناكه المقرمش، وفطر وتوت الغابات، وسمك البحيرات، وحلوى دالارنا التقليدية."
+    }
+   }
+  },
+  {
+   "name": "غوتلاند",
+   "nameEn": "Gotland",
+   "capital": "فيسبي",
+   "capitalEn": "Visby",
+   "about": "أكبر جزر السويد في بحر البلطيق، عاصمتها فيسبي مدينة هانزية مسورة من العصور الوسطى، وسواحلها فيها صخور راوكار الجيرية المنحوتة بالرياح.",
+   "lat": 57.6348,
+   "lng": 18.2948,
+   "tagline": "جزيرة فيسبي الهانزية",
+   "taglineEn": "Hanseatic Visby island",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Visby%2C_Gotland%2C_Sweden_%286126619340%29.jpg/1280px-Visby%2C_Gotland%2C_Sweden_%286126619340%29.jpg",
+     "author": "Berit from Redhill/Surrey, UK",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Visby%2C_Gotland%2C_Sweden_%286126619340%29.jpg",
+     "placeName": "مدينة فيسبي المسورة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Visby%2C_Gotland%2C_Sweden_%286633333065%29.jpg/1280px-Visby%2C_Gotland%2C_Sweden_%286633333065%29.jpg",
+     "author": "Berit from Redhill/Surrey, UK",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Visby%2C_Gotland%2C_Sweden_%286633333065%29.jpg",
+     "placeName": "مدينة فيسبي المسورة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Visby%2C_Gotland%2C_Sweden_%286633336083%29.jpg/1280px-Visby%2C_Gotland%2C_Sweden_%286633336083%29.jpg",
+     "author": "Berit from Redhill/Surrey, UK",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Visby%2C_Gotland%2C_Sweden_%286633336083%29.jpg",
+     "placeName": "مدينة فيسبي المسورة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sunset_Visby%2C_Gotland%2C_Sweden_%286204733532%29.jpg/1280px-Sunset_Visby%2C_Gotland%2C_Sweden_%286204733532%29.jpg",
+     "author": "Berit from Redhill/Surrey, UK",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunset_Visby%2C_Gotland%2C_Sweden_%286204733532%29.jpg",
+     "placeName": "مدينة فيسبي المسورة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس جزيرة صيفية",
+     "text": "ملابس خفيفة صيفاً مع سترة لنسيم البلطيق، وصوف غوتلاند المشهور في الشتاء."
+    },
+    "food": {
+     "title": "فطيرة الزعفران ولحم الضأن",
+     "text": "فطيرة زعفران غوتلاندية بالتوت، ولحم ضأن الجزيرة، وأسماك البلطيق."
+    }
+   }
+  },
+  {
+   "name": "نوربوتن",
+   "nameEn": "Norrbotten",
+   "capital": "لوليو",
+   "capitalEn": "Lulea",
+   "about": "أقصى شمال السويد في لابلاند، فيه منطقة لابونيا البرية وقرية غاملستاد الكنسية وأبينيسكو للشفق القطبي وشمس منتصف الليل ومدينة كيرونا المنجمية.",
+   "lat": 65.5848,
+   "lng": 22.1567,
+   "tagline": "لابلاند والشفق القطبي",
+   "taglineEn": "Lapland and northern lights",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Street_in_Gammelstad_Church_Town%2C_Lulea.JPG/1280px-Street_in_Gammelstad_Church_Town%2C_Lulea.JPG",
+     "author": "Kola Adebayo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Street_in_Gammelstad_Church_Town%2C_Lulea.JPG",
+     "placeName": "قرية غاملستاد الكنسية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gammelstad_Gammelstad_06.JPG/1280px-Gammelstad_Gammelstad_06.JPG",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gammelstad_Gammelstad_06.JPG",
+     "placeName": "قرية غاملستاد الكنسية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Gammelstad_Gammelstad_29.JPG/1280px-Gammelstad_Gammelstad_29.JPG",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gammelstad_Gammelstad_29.JPG",
+     "placeName": "قرية غاملستاد الكنسية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Gammelstad_Gammelstad_17.JPG/1280px-Gammelstad_Gammelstad_17.JPG",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gammelstad_Gammelstad_17.JPG",
+     "placeName": "قرية غاملستاد الكنسية"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس قطبية وزي السامي",
+     "text": "طبقات صوفية وملابس قطبية في الشتاء، ولشعب السامي زي ملون تقليدي (غاكتي) بأحزمة فضية."
+    },
+    "food": {
+     "title": "لحم الرنة والتوت السحابي",
+     "text": "لحم رنة مدخن، وسمك السلمون، وتوت سحابي برتقالي، وخبز مسطح شمالي."
+    }
+   }
+  },
+  {
+   "name": "فاسترنورلاند",
+   "nameEn": "Vasternorrland",
+   "capital": "هارنوساند",
+   "capitalEn": "Harnosand",
+   "about": "ساحل خليج بوثنيا الأوسط، فيه الساحل العالي (هوغا كوستن) حيث ترتفع الأرض بعد ذوبان الجليد، وجزر وغابات ومنحدرات على البحر.",
+   "lat": 62.6323,
+   "lng": 17.9389,
+   "tagline": "الساحل العالي المرتفع",
+   "taglineEn": "The rising High Coast",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek.jpg/1280px-High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek.jpg",
+     "author": "Pudelek",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek.jpg",
+     "placeName": "الساحل العالي هوغا كوستن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek_4.jpg/1280px-High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek_4.jpg",
+     "author": "Pudelek",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek_4.jpg",
+     "placeName": "الساحل العالي هوغا كوستن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek_3.jpg/1280px-High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek_3.jpg",
+     "author": "Pudelek",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek_3.jpg",
+     "placeName": "الساحل العالي هوغا كوستن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek_2.JPG/1280px-High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek_2.JPG",
+     "author": "Pudelek",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek_2.JPG",
+     "placeName": "الساحل العالي هوغا كوستن"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس غابات وساحل",
+     "text": "ملابس مشي مقاومة للماء في الغابات والجزر، وطبقات دافئة قرب خليج بوثنيا."
+    },
+    "food": {
+     "title": "سمك السورسترومينغ",
+     "text": "سمك رنجة مخمر (سورسترومينغ) من تقاليد الساحل، وأسماك خليج بوثنيا وبطاطس محلية."
+    }
+   }
+  },
+  {
+   "name": "كالمار",
+   "nameEn": "Kalmar",
+   "capital": "كالمار",
+   "capitalEn": "Kalmar",
+   "about": "جنوب شرق السويد وجزيرة أولاند الطويلة في البلطيق، فيها قلعة بورغهولم وسهل ستورا ألفاريت الجيري وطواحين هواء ومنتجعات صيفية.",
+   "lat": 56.6634,
+   "lng": 16.3568,
+   "tagline": "أولاند وطواحين الهواء",
+   "taglineEn": "Oland and windmills",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/13009862-borgholm-castle-borgholm-slott.jpg/1280px-13009862-borgholm-castle-borgholm-slott.jpg",
+     "author": "Kevin Cho",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:13009862-borgholm-castle-borgholm-slott.jpg",
+     "placeName": "قلعة بورغهولم"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ch%C3%A2teau_de_Borgholm_%C3%AEle_%C3%96land_Su%C3%A8de_-_Borgholm_castle_sweden_island_-_photo_picture_image_photography_%289671248531%29.jpg/1280px-Ch%C3%A2teau_de_Borgholm_%C3%AEle_%C3%96land_Su%C3%A8de_-_Borgholm_castle_sweden_island_-_photo_picture_image_photography_%289671248531%29.jpg",
+     "author": "Grand Parc - Bordeaux, France from France",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Borgholm_%C3%AEle_%C3%96land_Su%C3%A8de_-_Borgholm_castle_sweden_island_-_photo_picture_image_photography_%289671248531%29.jpg",
+     "placeName": "قلعة بورغهولم"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Interior_arches_of_the_Borgholm_Castle.jpg/1280px-Interior_arches_of_the_Borgholm_Castle.jpg",
+     "author": "Netha Hussain",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Interior_arches_of_the_Borgholm_Castle.jpg",
+     "placeName": "قلعة بورغهولم"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Borgholm_castle_ruin.jpg/1280px-Borgholm_castle_ruin.jpg",
+     "author": "Håkan Dahlström",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Borgholm_castle_ruin.jpg",
+     "placeName": "قلعة بورغهولم"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس صيف البلطيق",
+     "text": "ملابس صيفية خفيفة في منتجعات أولاند، وسترات لنسيم البحر مساءً."
+    },
+    "food": {
+     "title": "زلابية أولاند",
+     "text": "زلابية بطاطس محشوة بلحم (كروبكاكور) من أولاند، وأسماك مدخنة من موانئ الجزيرة."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "se-gamla-stan",
+   "type": "landmark",
+   "name": "المدينة القديمة غاملا ستان",
+   "nameEn": "Gamla Stan",
+   "region": "ستوكهولم",
+   "regionEn": "Stockholm",
+   "city": "ستوكهولم",
+   "cityEn": "Stockholm",
+   "category": "ثقافي",
+   "lat": 59.3251,
+   "lng": 18.0711,
+   "summary": "أزقة مرصوفة وبيوت ملونة في قلب ستوكهولم التاريخي.",
+   "summaryEn": "Cobbled lanes and coloured houses in historic Stockholm.",
+   "description": "تتكدس بيوت صفراء وحمراء من القرنين السابع عشر والثامن عشر في أزقة ضيقة حول ساحة ستورتوريت، ويجاورها القصر الملكي وكاتدرائية ستوكهولم. الجزيرة هي نواة المدينة منذ تأسيسها في القرن الثالث عشر.",
+   "history": "تأسست ستوكهولم نحو عام 1252 على هذه الجزيرة بين بحيرة مالارين والبلطيق.",
+   "importance": "أقدم أحياء العاصمة وقلبها السياحي والتاريخي.",
+   "facts": [
+    "تأسست المدينة نحو 1252",
+    "ساحتها المركزية ستورتوريت",
+    "فيها القصر الملكي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Alley_in_Gamla_Stan%2C_Stockholm.jpg/1280px-Alley_in_Gamla_Stan%2C_Stockholm.jpg",
+     "author": "OleNeitzel",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Alley_in_Gamla_Stan%2C_Stockholm.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Row_of_houses_behind_a_pedestrian_tunnel_in_Gamla_Stan.jpg/1280px-Row_of_houses_behind_a_pedestrian_tunnel_in_Gamla_Stan.jpg",
+     "author": "OleNeitzel",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Row_of_houses_behind_a_pedestrian_tunnel_in_Gamla_Stan.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gamla_Stan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-vasa-museum",
+   "type": "landmark",
+   "name": "متحف فاسا",
+   "nameEn": "Vasa Museum",
+   "region": "ستوكهولم",
+   "regionEn": "Stockholm",
+   "city": "ستوكهولم",
+   "cityEn": "Stockholm",
+   "category": "ثقافي",
+   "lat": 59.328,
+   "lng": 18.0914,
+   "summary": "سفينة حربية من القرن السابع عشر محفوظة شبه كاملة.",
+   "summaryEn": "A 17th-century warship preserved almost intact.",
+   "description": "تعرض قاعة المتحف في جزيرة يورغوردن سفينة فاسا الخشبية المزخرفة التي غرقت في رحلتها الأولى عام 1628 وانتُشلت من قاع الميناء عام 1961. منحوتاتها الملونة تحكي طموح السويد البحري في عصرها الإمبراطوري.",
+   "history": "غرقت السفينة عام 1628 وانتُشلت عام 1961 بعد 333 عاماً تحت الماء.",
+   "importance": "أشهر متاحف السويد وشاهد نادر على بناء السفن في القرن السابع عشر.",
+   "facts": [
+    "غرقت عام 1628",
+    "انتُشلت عام 1961",
+    "طولها نحو 69 متراً"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Stockholm_August_2020_-_Kastellet%2C_Vasa_Museum%2C_and_Nordic_Museum.jpg/1280px-Stockholm_August_2020_-_Kastellet%2C_Vasa_Museum%2C_and_Nordic_Museum.jpg",
+     "author": "Martin Falbisoner",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Stockholm_August_2020_-_Kastellet%2C_Vasa_Museum%2C_and_Nordic_Museum.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Shrouds_on_the_Vasa_ship%2C_Vasa_Museum%2C_Stockholm%2C_Sweden_julesvernex2.jpg/1280px-Shrouds_on_the_Vasa_ship%2C_Vasa_Museum%2C_Stockholm%2C_Sweden_julesvernex2.jpg",
+     "author": "Jules Verne Times Two",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shrouds_on_the_Vasa_ship%2C_Vasa_Museum%2C_Stockholm%2C_Sweden_julesvernex2.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vasa_Museum"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-drottningholm-palace",
+   "type": "landmark",
+   "name": "قصر دروتنينغهولم",
+   "nameEn": "Drottningholm Palace",
+   "region": "ستوكهولم",
+   "regionEn": "Stockholm",
+   "city": "ستوكهولم",
+   "cityEn": "Stockholm",
+   "category": "أثري",
+   "lat": 59.3217,
+   "lng": 17.8868,
+   "summary": "قصر ملكي وحدائق على جزيرة في بحيرة مالارين.",
+   "summaryEn": "Royal palace and gardens on a Lake Malaren island.",
+   "description": "يقف القصر الأصفر بواجهاته الكلاسيكية على ضفة بحيرة مالارين تحيط به حدائق باروكية ومسرح بلاط من القرن الثامن عشر وجناح صيني. هو مقر إقامة العائلة الملكية السويدية ومفتوح جزئياً للزوار.",
+   "history": "بُني في أواخر القرن السابع عشر للملكة هيدفيغ إليونورا.",
+   "importance": "أول مواقع السويد في قائمة التراث العالمي عام 1991.",
+   "facts": [
+    "تراث عالمي منذ 1991",
+    "مقر العائلة الملكية",
+    "فيه مسرح بلاط تاريخي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/MJK_54041_Barocktr%C3%A4dg%C3%A5rden_%28Drottningholm%29.jpg/1280px-MJK_54041_Barocktr%C3%A4dg%C3%A5rden_%28Drottningholm%29.jpg",
+     "author": "Martin Kraft",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:MJK_54041_Barocktr%C3%A4dg%C3%A5rden_%28Drottningholm%29.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Drottningholm_Palace_%28by_Pudelek%29_1.jpg/1280px-Drottningholm_Palace_%28by_Pudelek%29_1.jpg",
+     "author": "Pudelek",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Drottningholm_Palace_%28by_Pudelek%29_1.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Drottningholm_Palace"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-stockholm-city-hall",
+   "type": "landmark",
+   "name": "قاعة مدينة ستوكهولم",
+   "nameEn": "Stockholm City Hall",
+   "region": "ستوكهولم",
+   "regionEn": "Stockholm",
+   "city": "ستوكهولم",
+   "cityEn": "Stockholm",
+   "category": "ثقافي",
+   "lat": 59.3275,
+   "lng": 18.0543,
+   "summary": "برج طوبي تعلوه التيجان الثلاثة ومقر حفل نوبل.",
+   "summaryEn": "Brick tower crowned by three crowns, Nobel banquet venue.",
+   "description": "يرتفع برج القاعة الطوبي الأحمر فوق بحيرة مالارين تعلوه التيجان الثلاثة رمز السويد، وداخلها القاعة الزرقاء التي تستضيف مأدبة جائزة نوبل كل ديسمبر وقاعة ذهبية بفسيفساء بيزنطية الطراز.",
+   "history": "افتُتحت عام 1923 بتصميم المعماري راغنار أوستبيرغ.",
+   "importance": "رمز ستوكهولم ومسرح مأدبة نوبل السنوية.",
+   "facts": [
+    "افتُتحت عام 1923",
+    "مأدبة نوبل في قاعتها الزرقاء",
+    "برجها تعلوه التيجان الثلاثة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Stockholms_Stadshuset_City_Hall_Stockholm_2016_02.jpg/1280px-Stockholms_Stadshuset_City_Hall_Stockholm_2016_02.jpg",
+     "author": "Julian Herzog (Website)",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Stockholms_Stadshuset_City_Hall_Stockholm_2016_02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Stockholms_Stadshuset_City_Hall_Stockholm_2016_01.jpg/1280px-Stockholms_Stadshuset_City_Hall_Stockholm_2016_01.jpg",
+     "author": "Julian Herzog (Website)",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Stockholms_Stadshuset_City_Hall_Stockholm_2016_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Stockholm_City_Hall"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-tanum-rock-carvings",
+   "type": "landmark",
+   "name": "نقوش تانوم الصخرية",
+   "nameEn": "Tanum Rock Carvings",
+   "region": "فاسترا يوتالاند",
+   "regionEn": "Vastra Gotaland",
+   "city": "تانوم",
+   "cityEn": "Tanum",
+   "category": "أثري",
+   "lat": 58.7019,
+   "lng": 11.3408,
+   "summary": "نقوش برونزية لسفن وصيادين على صخور بوهوسلان.",
+   "summaryEn": "Bronze Age carvings of ships and hunters on Bohuslan rocks.",
+   "description": "تنتشر آلاف النقوش المحفورة في الصخر الأملس تصور سفناً ومحاربين وحيوانات وشمساً من العصر البرونزي، أشهرها صخرة فيتليكه بسفينتها الكبيرة. كانت الصخور يوماً على شاطئ البحر قبل ارتفاع الأرض.",
+   "history": "نُقشت بين نحو 1700 و500 قبل الميلاد في العصر البرونزي.",
+   "importance": "تراث عالمي منذ 1994 وأكبر تجمع نقوش برونزية في شمال أوروبا.",
+   "facts": [
+    "من العصر البرونزي",
+    "تراث عالمي منذ 1994",
+    "أشهرها صخرة فيتليكه"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Rock_carving_Vitlycke_Tanum.JPG/1280px-Rock_carving_Vitlycke_Tanum.JPG",
+     "author": "Boberger",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Rock_carving_Vitlycke_Tanum.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Tanumshede_2005_rock_carvings_Vitlycke.jpg/1280px-Tanumshede_2005_rock_carvings_Vitlycke.jpg",
+     "author": "Fred J",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tanumshede_2005_rock_carvings_Vitlycke.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rock_Carvings_in_Tanum"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-liseberg",
+   "type": "landmark",
+   "name": "مدينة ملاهي ليسيبيرغ",
+   "nameEn": "Liseberg",
+   "region": "فاسترا يوتالاند",
+   "regionEn": "Vastra Gotaland",
+   "city": "غوتنبرغ",
+   "cityEn": "Gothenburg",
+   "category": "ترفيهي",
+   "lat": 57.6947,
+   "lng": 11.9922,
+   "summary": "حديقة ملاهٍ عريقة في قلب غوتنبرغ.",
+   "summaryEn": "Historic amusement park in central Gothenburg.",
+   "description": "تمتد الحديقة الخضراء بألعابها وأفعوانياتها ومسرحها وسوق عيد الميلاد الشتوي المضيء قرب وسط غوتنبرغ، وهي من أشهر وجهات الترفيه العائلية في اسكندنافيا منذ قرن.",
+   "history": "افتُتحت عام 1923 بمناسبة معرض غوتنبرغ اليوبيلي.",
+   "importance": "أشهر مدن الملاهي في السويد ووجهة عائلية أولى.",
+   "facts": [
+    "افتُتحت عام 1923",
+    "في قلب غوتنبرغ",
+    "سوقها الشتوي مشهور"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Mechanica%2C_Liseberg_2015-04-26%2C_06.jpg/1280px-Mechanica%2C_Liseberg_2015-04-26%2C_06.jpg",
+     "author": "Albin Olsson",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mechanica%2C_Liseberg_2015-04-26%2C_06.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Liseberg_gothenburg_IMG_6705.JPG/1280px-Liseberg_gothenburg_IMG_6705.JPG",
+     "author": "Bjoertvedt",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Liseberg_gothenburg_IMG_6705.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Liseberg"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-lund-cathedral",
+   "type": "landmark",
+   "name": "كاتدرائية لُند",
+   "nameEn": "Lund Cathedral",
+   "region": "سكونه",
+   "regionEn": "Skane",
+   "city": "لُند",
+   "cityEn": "Lund",
+   "category": "ديني",
+   "lat": 55.704,
+   "lng": 13.1934,
+   "summary": "كاتدرائية رومانسكية بساعة فلكية من العصور الوسطى.",
+   "summaryEn": "Romanesque cathedral with a medieval astronomical clock.",
+   "description": "تقف الكاتدرائية الحجرية ببرجيها في مدينة لُند الجامعية، وداخلها ساعة فلكية من القرن الخامس عشر تعزف وتتحرك تماثيلها، وقبو رومانسكي بأعمدة منحوتة. كانت مركزاً كنسياً لاسكندنافيا كلها في العصور الوسطى.",
+   "history": "دُشن مذبحها عام 1145 في العصر الرومانسكي.",
+   "importance": "أهم كنائس السويد التاريخية وقلب لُند الجامعية.",
+   "facts": [
+    "دُشنت عام 1145",
+    "ساعتها الفلكية من القرن 15",
+    "طرازها رومانسكي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Lund_Cathedral.jpg/1280px-Lund_Cathedral.jpg",
+     "author": "Forea.shakil",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lund_Cathedral.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Eastern_end_of_the_cathedral_of_Lund%2C_Sweden._-_panoramio.jpg/1280px-Eastern_end_of_the_cathedral_of_Lund%2C_Sweden._-_panoramio.jpg",
+     "author": "Francois Polito",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Eastern_end_of_the_cathedral_of_Lund%2C_Sweden._-_panoramio.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lund_Cathedral"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-turning-torso",
+   "type": "landmark",
+   "name": "برج تورنينغ تورسو",
+   "nameEn": "Turning Torso",
+   "region": "سكونه",
+   "regionEn": "Skane",
+   "city": "مالمو",
+   "cityEn": "Malmo",
+   "category": "ثقافي",
+   "lat": 55.6133,
+   "lng": 12.9764,
+   "summary": "ناطحة سكنية ملتوية تطل على مضيق أوريسوند.",
+   "summaryEn": "Twisting residential tower above the Oresund strait.",
+   "description": "يلتوي البرج الأبيض تسعين درجة من قاعدته إلى قمته في حي فاسترا هامنن الحديث على البحر، وهو أعلى مبنى في السويد. صممه المعماري الإسباني سانتياغو كالاترافا مستلهماً جسم إنسان يلتفت.",
+   "history": "اكتمل عام 2005 بتصميم سانتياغو كالاترافا.",
+   "importance": "أيقونة مالمو الحديثة وأعلى مباني السويد.",
+   "facts": [
+    "اكتمل عام 2005",
+    "يلتوي 90 درجة",
+    "ارتفاعه 190 متراً"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Turning_Torso_2.jpg/1280px-Turning_Torso_2.jpg",
+     "author": "Väsk",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Turning_Torso_2.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Malm%C3%B6_%28S%29%2C_Sekundarschule_ProCivitas_und_Turning_Torso_--_2017_--_1662.jpg/1280px-Malm%C3%B6_%28S%29%2C_Sekundarschule_ProCivitas_und_Turning_Torso_--_2017_--_1662.jpg",
+     "author": "Dietmar Rabich",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Malm%C3%B6_%28S%29%2C_Sekundarschule_ProCivitas_und_Turning_Torso_--_2017_--_1662.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Turning_Torso"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-falun-mine",
+   "type": "landmark",
+   "name": "منجم فالون للنحاس",
+   "nameEn": "Falun Mine",
+   "region": "دالارنا",
+   "regionEn": "Dalarna",
+   "city": "فالون",
+   "cityEn": "Falun",
+   "category": "أثري",
+   "lat": 60.5975,
+   "lng": 15.6178,
+   "summary": "حفرة منجم نحاس عظيمة صبغت بيوت السويد بالأحمر.",
+   "summaryEn": "Great copper mine pit that painted Swedish houses red.",
+   "description": "تتوسط فالون حفرة منجم مفتوحة ضخمة بجدران حمراء، ومنها خرج النحاس الذي موّل إمبراطورية السويد قروناً وخرج الطلاء الأحمر الفالوني الذي يغطي بيوت الريف السويدي حتى اليوم. جولات تنزل بالزوار إلى الأنفاق.",
+   "history": "عمل المنجم قروناً وأُغلق عام 1992 بعد نحو ألف عام من التعدين.",
+   "importance": "تراث عالمي منذ 2001 ومصدر الطلاء الأحمر السويدي الشهير.",
+   "facts": [
+    "أُغلق عام 1992",
+    "تراث عالمي منذ 2001",
+    "مصدر الطلاء الأحمر الفالوني"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Copper_Mine_Museum_in_Falun.JPG/1280px-Copper_Mine_Museum_in_Falun.JPG",
+     "author": "Pudelek",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Copper_Mine_Museum_in_Falun.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Falun_Copper_Mine_27.jpg/1280px-Falun_Copper_Mine_27.jpg",
+     "author": "Hans Lindqvist",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Falun_Copper_Mine_27.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Falun_Mine"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-visby",
+   "type": "landmark",
+   "name": "مدينة فيسبي المسورة",
+   "nameEn": "Visby",
+   "region": "غوتلاند",
+   "regionEn": "Gotland",
+   "city": "فيسبي",
+   "cityEn": "Visby",
+   "category": "أثري",
+   "lat": 57.6414,
+   "lng": 18.2986,
+   "summary": "مدينة هانزية بسور حجري وأطلال كنائس قوطية.",
+   "summaryEn": "Hanseatic town with stone wall and Gothic church ruins.",
+   "description": "يحيط سور حجري بأبراج بمدينة فيسبي القديمة وبيوتها الحجرية وأطلال كنائسها القوطية وشوارعها المرصوفة المزهرة بالورد. كانت ميناءً هانزياً غنياً في بحر البلطيق في العصور الوسطى.",
+   "history": "ازدهرت في القرنين الثاني عشر والثالث عشر ضمن الرابطة الهانزية.",
+   "importance": "تراث عالمي منذ 1995 وأفضل مدن البلطيق الهانزية حفظاً.",
+   "facts": [
+    "تراث عالمي منذ 1995",
+    "سورها من العصور الوسطى",
+    "مدينة الورد والأطلال"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Visby%2C_Gotland%2C_Sweden_%286126619340%29.jpg/1280px-Visby%2C_Gotland%2C_Sweden_%286126619340%29.jpg",
+     "author": "Berit from Redhill/Surrey, UK",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Visby%2C_Gotland%2C_Sweden_%286126619340%29.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Visby%2C_Gotland%2C_Sweden_%286633333065%29.jpg/1280px-Visby%2C_Gotland%2C_Sweden_%286633333065%29.jpg",
+     "author": "Berit from Redhill/Surrey, UK",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Visby%2C_Gotland%2C_Sweden_%286633333065%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Visby"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-gammelstad",
+   "type": "landmark",
+   "name": "قرية غاملستاد الكنسية",
+   "nameEn": "Gammelstad Church Town",
+   "region": "نوربوتن",
+   "regionEn": "Norrbotten",
+   "city": "لوليو",
+   "cityEn": "Lulea",
+   "category": "ديني",
+   "lat": 65.645,
+   "lng": 22.028,
+   "summary": "أكواخ خشبية حمراء حول كنيسة حجرية في الشمال.",
+   "summaryEn": "Red wooden cottages around a stone church in the north.",
+   "description": "تتجمع مئات الأكواخ الخشبية الحمراء الصغيرة حول كنيسة حجرية من القرن الخامس عشر، كانت تأوي المصلين القادمين من قرى بعيدة في الأعياد حين كانت المسافات طويلة والطرق شتوية.",
+   "history": "نشأت القرية الكنسية في القرن السابع عشر حول كنيسة أقدم.",
+   "importance": "تراث عالمي منذ 1996 ونموذج فريد لقرى الكنائس الشمالية.",
+   "facts": [
+    "تراث عالمي منذ 1996",
+    "نحو 400 كوخ خشبي",
+    "كنيستها من القرن 15"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Street_in_Gammelstad_Church_Town%2C_Lulea.JPG/1280px-Street_in_Gammelstad_Church_Town%2C_Lulea.JPG",
+     "author": "Kola Adebayo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Street_in_Gammelstad_Church_Town%2C_Lulea.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gammelstad_Gammelstad_06.JPG/1280px-Gammelstad_Gammelstad_06.JPG",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gammelstad_Gammelstad_06.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gammelstad_Church_Town"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-sarek-national-park",
+   "type": "landmark",
+   "name": "منتزه ساريك الوطني",
+   "nameEn": "Sarek National Park",
+   "region": "نوربوتن",
+   "regionEn": "Norrbotten",
+   "city": "يوكموك",
+   "cityEn": "Jokkmokk",
+   "category": "طبيعي",
+   "lat": 67.2833,
+   "lng": 17.7,
+   "summary": "برية جبلية بأنهار جليدية في لابونيا السويدية.",
+   "summaryEn": "Mountain wilderness with glaciers in Swedish Lapland.",
+   "description": "تضم ساريك قمماً حادة وأنهاراً جليدية ودلتا نهر رابا المتفرعة في قلب منطقة لابونيا، وهي من آخر البراري الكبيرة في أوروبا الغربية بلا طرق ولا أكواخ، وموطن رعي الرنة لشعب السامي.",
+   "history": "أُسس المنتزه عام 1909 من أوائل منتزهات أوروبا الوطنية.",
+   "importance": "قلب تراث لابونيا العالمي منذ 1996 وبرية أوروبا الكبرى.",
+   "facts": [
+    "أُسس عام 1909",
+    "ضمن لابونيا التراث العالمي",
+    "بلا طرق ولا أكواخ"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Sarek_Rapadalen_%2824878991964%29.jpg/1280px-Sarek_Rapadalen_%2824878991964%29.jpg",
+     "author": "Tero Laakso from Hyvinkää, Finland",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sarek_Rapadalen_%2824878991964%29.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Sarek_Skierffe_Rapadelta.jpg/1280px-Sarek_Skierffe_Rapadelta.jpg",
+     "author": "Photographer: Mg-k.",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sarek_Skierffe_Rapadelta.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sarek_National_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-abisko-national-park",
+   "type": "landmark",
+   "name": "منتزه أبينيسكو الوطني",
+   "nameEn": "Abisko National Park",
+   "region": "نوربوتن",
+   "regionEn": "Norrbotten",
+   "city": "كيرونا",
+   "cityEn": "Kiruna",
+   "category": "طبيعي",
+   "lat": 68.35,
+   "lng": 18.8333,
+   "summary": "وادٍ قطبي وبوابة الشفق القطبي وشمس منتصف الليل.",
+   "summaryEn": "Arctic valley, gateway to aurora and midnight sun.",
+   "description": "يقع المنتزه على بحيرة تورنيتراسك شمال الدائرة القطبية، سماؤه الصافية جعلته من أفضل أماكن العالم لمشاهدة الشفق القطبي، وفي الصيف لا تغرب الشمس أسابيع. منه يبدأ درب كونغسليدن الطويل.",
+   "history": "أُسس عام 1909 لحماية طبيعة لابلاند القطبية.",
+   "importance": "وجهة عالمية للشفق القطبي شمال الدائرة القطبية.",
+   "facts": [
+    "أُسس عام 1909",
+    "شمال الدائرة القطبية",
+    "بداية درب كونغسليدن"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Aurora_in_Abisko_near_Tornetr%C3%A4sk.jpg/1280px-Aurora_in_Abisko_near_Tornetr%C3%A4sk.jpg",
+     "author": "Pavel.shyshkouski",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aurora_in_Abisko_near_Tornetr%C3%A4sk.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Aurora_in_Abisko_National_Park.jpg/1280px-Aurora_in_Abisko_National_Park.jpg",
+     "author": "ClaudiaTen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aurora_in_Abisko_National_Park.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Abisko_National_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-high-coast",
+   "type": "landmark",
+   "name": "الساحل العالي هوغا كوستن",
+   "nameEn": "High Coast",
+   "region": "فاسترنورلاند",
+   "regionEn": "Vasternorrland",
+   "city": "كرامفورس",
+   "cityEn": "Kramfors",
+   "category": "طبيعي",
+   "lat": 62.8833,
+   "lng": 18.5167,
+   "summary": "منحدرات وجزر ترتفع أرضها بعد ذوبان الجليد.",
+   "summaryEn": "Cliffs and islands where land still rises after the ice age.",
+   "description": "تنحدر تلال غابات حمراء الصخر إلى خليج بوثنيا بجزر وخلجان، والأرض هنا ترتفع نحو سنتيمتر سنوياً بعد انحسار جليد العصر الجليدي، وهو أعلى معدل ارتفاع أرض في العالم. جبل سكوليبيريت يطل على المشهد كله.",
+   "history": "تشكل المشهد بارتداد الأرض بعد ذوبان الغطاء الجليدي قبل آلاف السنين.",
+   "importance": "تراث عالمي طبيعي منذ 2000 ومختبر حي لارتداد الأرض.",
+   "facts": [
+    "تراث عالمي منذ 2000",
+    "الأرض ترتفع نحو 1 سم سنوياً",
+    "على خليج بوثنيا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek.jpg/1280px-High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek.jpg",
+     "author": "Pudelek",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek_4.jpg/1280px-High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek_4.jpg",
+     "author": "Pudelek",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:High_Coast_%28H%C3%B6ga_kusten%29_-_by_Pudelek_4.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/High_Coast"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-borgholm-castle",
+   "type": "landmark",
+   "name": "قلعة بورغهولم",
+   "nameEn": "Borgholm Castle",
+   "region": "كالمار",
+   "regionEn": "Kalmar",
+   "city": "بورغهولم",
+   "cityEn": "Borgholm",
+   "category": "أثري",
+   "lat": 56.87,
+   "lng": 16.645,
+   "summary": "أطلال قلعة ملكية ضخمة على جزيرة أولاند.",
+   "summaryEn": "Vast royal castle ruins on Oland island.",
+   "description": "تقف جدران القلعة الرملية الضخمة بلا سقف على مرتفع فوق مضيق كالمار، وكانت حصناً ملكياً ثم قصراً باروكياً قبل أن يحرقها حريق عام 1806. اليوم مسرح للحفلات الصيفية ومطل على سهل ألفاريت.",
+   "history": "بُنيت قلعة في القرن الثالث عشر ووسعها ملوك السويد قروناً.",
+   "importance": "أيقونة أولاند التاريخية وأكبر أطلال قلاع السويد.",
+   "facts": [
+    "من القرن 13",
+    "احترقت عام 1806",
+    "على جزيرة أولاند"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/13009862-borgholm-castle-borgholm-slott.jpg/1280px-13009862-borgholm-castle-borgholm-slott.jpg",
+     "author": "Kevin Cho",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:13009862-borgholm-castle-borgholm-slott.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ch%C3%A2teau_de_Borgholm_%C3%AEle_%C3%96land_Su%C3%A8de_-_Borgholm_castle_sweden_island_-_photo_picture_image_photography_%289671248531%29.jpg/1280px-Ch%C3%A2teau_de_Borgholm_%C3%AEle_%C3%96land_Su%C3%A8de_-_Borgholm_castle_sweden_island_-_photo_picture_image_photography_%289671248531%29.jpg",
+     "author": "Grand Parc - Bordeaux, France from France",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Borgholm_%C3%AEle_%C3%96land_Su%C3%A8de_-_Borgholm_castle_sweden_island_-_photo_picture_image_photography_%289671248531%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Borgholm_Castle"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "se-grand-hotel-stockholm",
+   "type": "hotel",
+   "name": "فندق غراند هوتيل ستوكهولم",
+   "nameEn": "Grand Hotel Stockholm",
+   "region": "ستوكهولم",
+   "regionEn": "Stockholm",
+   "city": "ستوكهولم",
+   "cityEn": "Stockholm",
+   "category": "فندق",
+   "lat": 59.3296,
+   "lng": 18.0773,
+   "summary": "فندق تاريخي على الواجهة البحرية قبالة القصر الملكي.",
+   "summaryEn": "Historic waterfront hotel facing the Royal Palace.",
+   "description": "يقع فندق غراند هوتيل ستوكهولم في ستوكهولم ضمن منطقة ستوكهولم، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في ستوكهولم يستقبل زوار منطقة ستوكهولم.",
+   "importance": "خيار إقامة لزوار ستوكهولم ومعالم ستوكهولم.",
+   "facts": [
+    "يقع في ستوكهولم",
+    "ضمن منطقة ستوكهولم",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Grand_hotel_November_2011.jpg/1280px-Grand_hotel_November_2011.jpg",
+     "author": "ArildV",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_hotel_November_2011.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel website",
+     "url": "https://grandhotel.se/en"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": "https://grandhotel.se/en",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-hotel-diplomat-stockholm",
+   "type": "hotel",
+   "name": "فندق ديبلومات ستوكهولم",
+   "nameEn": "Hotel Diplomat Stockholm",
+   "region": "ستوكهولم",
+   "regionEn": "Stockholm",
+   "city": "ستوكهولم",
+   "cityEn": "Stockholm",
+   "category": "فندق",
+   "lat": 59.3316,
+   "lng": 18.0806,
+   "summary": "فندق أنيق على شارع ستراندفاغن البحري منذ 1911.",
+   "summaryEn": "Elegant hotel on Strandvagen waterfront since 1911.",
+   "description": "يقع فندق ديبلومات ستوكهولم في ستوكهولم ضمن منطقة ستوكهولم، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في ستوكهولم يستقبل زوار منطقة ستوكهولم.",
+   "importance": "خيار إقامة لزوار ستوكهولم ومعالم ستوكهولم.",
+   "facts": [
+    "يقع في ستوكهولم",
+    "ضمن منطقة ستوكهولم",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Hotels_Esplanade_and_Diplomat%2C_Strandv%C3%A4gen_7%2C_seen_from_Nybrokajen%2C_Stockholm%2C_2012.jpg/1280px-Hotels_Esplanade_and_Diplomat%2C_Strandv%C3%A4gen_7%2C_seen_from_Nybrokajen%2C_Stockholm%2C_2012.jpg",
+     "author": "DimiTalen",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotels_Esplanade_and_Diplomat%2C_Strandv%C3%A4gen_7%2C_seen_from_Nybrokajen%2C_Stockholm%2C_2012.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel website",
+     "url": "https://www.diplomathotel.com/en/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": "https://www.diplomathotel.com/en/",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-hotel-rival-stockholm",
+   "type": "hotel",
+   "name": "فندق ريفال ستوكهولم",
+   "nameEn": "Hotel Rival Stockholm",
+   "region": "ستوكهولم",
+   "regionEn": "Stockholm",
+   "city": "ستوكهولم",
+   "cityEn": "Stockholm",
+   "category": "فندق",
+   "lat": 59.3181,
+   "lng": 18.0636,
+   "summary": "فندق في مبنى سينما تاريخي بحي سودرمالم.",
+   "summaryEn": "Hotel in a historic cinema building in Sodermalm.",
+   "description": "يقع فندق ريفال ستوكهولم في ستوكهولم ضمن منطقة ستوكهولم، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في ستوكهولم يستقبل زوار منطقة ستوكهولم.",
+   "importance": "خيار إقامة لزوار ستوكهولم ومعالم ستوكهولم.",
+   "facts": [
+    "يقع في ستوكهولم",
+    "ضمن منطقة ستوكهولم",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hotell_Rival_2009.jpg/1280px-Hotell_Rival_2009.jpg",
+     "author": "Holger.Ellgaard",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotell_Rival_2009.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hotel_Rival"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": "https://en.wikipedia.org/wiki/Hotel_Rival",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-gothia-towers",
+   "type": "hotel",
+   "name": "فندق غوثيا تاورز",
+   "nameEn": "Gothia Towers",
+   "region": "فاسترا يوتالاند",
+   "regionEn": "Vastra Gotaland",
+   "city": "غوتنبرغ",
+   "cityEn": "Gothenburg",
+   "category": "فندق",
+   "lat": 57.6972,
+   "lng": 11.9886,
+   "summary": "أبراج فندقية في حي الفعاليات بوسط غوتنبرغ.",
+   "summaryEn": "Hotel towers in Gothenburg's event district.",
+   "description": "يقع فندق غوثيا تاورز في غوتنبرغ ضمن منطقة فاسترا يوتالاند، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في غوتنبرغ يستقبل زوار منطقة فاسترا يوتالاند.",
+   "importance": "خيار إقامة لزوار غوتنبرغ ومعالم فاسترا يوتالاند.",
+   "facts": [
+    "يقع في غوتنبرغ",
+    "ضمن منطقة فاسترا يوتالاند",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Gothia_East_Tower%2C_Gothenburg_June_25_2013.jpg/1280px-Gothia_East_Tower%2C_Gothenburg_June_25_2013.jpg",
+     "author": "Eskil Malmberg",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gothia_East_Tower%2C_Gothenburg_June_25_2013.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel website",
+     "url": "https://en.gothiatowers.com/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": "https://en.gothiatowers.com/",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-clarion-hotel-malmo-live",
+   "type": "hotel",
+   "name": "فندق كلاريون مالمو لايف",
+   "nameEn": "Clarion Hotel Malmo Live",
+   "region": "سكونه",
+   "regionEn": "Skane",
+   "city": "مالمو",
+   "cityEn": "Malmo",
+   "category": "فندق",
+   "lat": 55.6075,
+   "lng": 12.9936,
+   "summary": "فندق برجي بجوار قاعة مالمو لايف للحفلات والمحطة.",
+   "summaryEn": "Tower hotel beside Malmo Live concert hall and station.",
+   "description": "يقع فندق كلاريون مالمو لايف في مالمو ضمن منطقة سكونه، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في مالمو يستقبل زوار منطقة سكونه.",
+   "importance": "خيار إقامة لزوار مالمو ومعالم سكونه.",
+   "facts": [
+    "يقع في مالمو",
+    "ضمن منطقة سكونه",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Clarion_Hotel_%26_Congress_Malm%C3%B6_Live.jpg/1280px-Clarion_Hotel_%26_Congress_Malm%C3%B6_Live.jpg",
+     "author": "Agentakt",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Clarion_Hotel_%26_Congress_Malm%C3%B6_Live.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Strawberry Hotels (official)",
+     "url": "https://www.strawberryhotels.com/hotels/sweden/malmo/clarion-hotel-malmo-live/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": "https://www.strawberryhotels.com/hotels/sweden/malmo/clarion-hotel-malmo-live/",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-clarion-hotel-wisby",
+   "type": "hotel",
+   "name": "فندق كلاريون ويسبي",
+   "nameEn": "Clarion Hotel Wisby",
+   "region": "غوتلاند",
+   "regionEn": "Gotland",
+   "city": "فيسبي",
+   "cityEn": "Visby",
+   "category": "فندق",
+   "lat": 57.6395,
+   "lng": 18.2925,
+   "summary": "فندق داخل سور فيسبي الوسيط قرب الميناء.",
+   "summaryEn": "Hotel inside Visby's medieval wall near the harbour.",
+   "description": "يقع فندق كلاريون ويسبي في فيسبي ضمن منطقة غوتلاند، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في فيسبي يستقبل زوار منطقة غوتلاند.",
+   "importance": "خيار إقامة لزوار فيسبي ومعالم غوتلاند.",
+   "facts": [
+    "يقع في فيسبي",
+    "ضمن منطقة غوتلاند",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Clarion_Hotel_Wisby_January_2024_01.jpg/1280px-Clarion_Hotel_Wisby_January_2024_01.jpg",
+     "author": "ArildV",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Clarion_Hotel_Wisby_January_2024_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Strawberry Hotels (official)",
+     "url": "https://www.strawberryhotels.com/hotels/sweden/visby/clarion-hotel-wisby/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": "https://www.strawberryhotels.com/hotels/sweden/visby/clarion-hotel-wisby/",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "se-icehotel-jukkasjarvi",
+   "type": "hotel",
+   "name": "فندق الجليد آيس هوتيل",
+   "nameEn": "Icehotel Jukkasjarvi",
+   "region": "نوربوتن",
+   "regionEn": "Norrbotten",
+   "city": "يوكاسيارفي",
+   "cityEn": "Jukkasjarvi",
+   "category": "فندق",
+   "lat": 67.8507,
+   "lng": 20.5989,
+   "summary": "فندق يُبنى كل شتاء من جليد نهر تورني في لابلاند.",
+   "summaryEn": "Hotel rebuilt each winter from Torne River ice in Lapland.",
+   "description": "يقع فندق الجليد آيس هوتيل في يوكاسيارفي ضمن منطقة نوربوتن، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في يوكاسيارفي يستقبل زوار منطقة نوربوتن.",
+   "importance": "خيار إقامة لزوار يوكاسيارفي ومعالم نوربوتن.",
+   "facts": [
+    "يقع في يوكاسيارفي",
+    "ضمن منطقة نوربوتن",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/ICEHOTEL_Main_Hall_%282014%29_by_Alessandro_Falca_%26_AnnaSofia_M%C3%A5%C3%A5g.jpg",
+     "author": "Lars Thulin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:ICEHOTEL_Main_Hall_%282014%29_by_Alessandro_Falca_%26_AnnaSofia_M%C3%A5%C3%A5g.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel website",
+     "url": "https://www.icehotel.com/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": "https://www.icehotel.com/",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ]
+,
+ "restaurants": [
+  {
+   "id": "se-frantzen-stockholm",
+   "type": "restaurant",
+   "name": "مطعم فرانتزين",
+   "nameEn": "Frantzén",
+   "region": "ستوكهولم",
+   "regionEn": "Stockholm",
+   "city": "ستوكهولم",
+   "cityEn": "Stockholm",
+   "category": "مطبخ نوردي معاصر بتأثير ياباني",
+   "cuisine": "مطبخ نوردي معاصر بتأثير ياباني",
+   "cuisineEn": "Contemporary Nordic with Japanese influences",
+   "lat": 59.335,
+   "lng": 18.058,
+   "summary": "مطبخ نوردي معاصر بتأثير ياباني في ستوكهولم، من الأبرز موثقاً في دليل ميشلان لبلدان الشمال 2026.",
+   "summaryEn": "Contemporary Nordic with Japanese influences restaurant in Stockholm, among the most prominently documented in the MICHELIN Guide Nordic Countries 2026.",
+   "description": "يقع مطعم فرانتزين في ستوكهولم ضمن منطقة ستوكهولم، ويقدم مطبخ نوردي معاصر بتأثير ياباني. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر بوصفه من الأبرز موثقاً، دون ادعاء أنه الأفضل مطلقاً أو ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في ستوكهولم يستقبل زوار منطقة ستوكهولم.",
+   "importance": "خيار طعام موثق لزوار ستوكهولم ومعالم ستوكهولم.",
+   "facts": [
+    "يقع في ستوكهولم",
+    "المطبخ: مطبخ نوردي معاصر بتأثير ياباني",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Nordic Countries 2026 (Standard Abroad — Michelin Stockholm)",
+     "url": "https://www.standardabroad.com/city/stockholm/articles/michelin-restaurants-stockholm"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "se-aira-stockholm",
+   "type": "restaurant",
+   "name": "مطعم آيرا",
+   "nameEn": "AIRA",
+   "region": "ستوكهولم",
+   "regionEn": "Stockholm",
+   "city": "ستوكهولم",
+   "cityEn": "Stockholm",
+   "category": "مطبخ نوردي معاصر",
+   "cuisine": "مطبخ نوردي معاصر",
+   "cuisineEn": "Contemporary Nordic",
+   "lat": 59.325,
+   "lng": 18.115,
+   "summary": "مطبخ نوردي معاصر في ستوكهولم، من الأبرز موثقاً في دليل ميشلان لبلدان الشمال 2026.",
+   "summaryEn": "Contemporary Nordic restaurant in Stockholm, among the most prominently documented in the MICHELIN Guide Nordic Countries 2026.",
+   "description": "يقع مطعم آيرا في ستوكهولم ضمن منطقة ستوكهولم، ويقدم مطبخ نوردي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر بوصفه من الأبرز موثقاً، دون ادعاء أنه الأفضل مطلقاً أو ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في ستوكهولم يستقبل زوار منطقة ستوكهولم.",
+   "importance": "خيار طعام موثق لزوار ستوكهولم ومعالم ستوكهولم.",
+   "facts": [
+    "يقع في ستوكهولم",
+    "المطبخ: مطبخ نوردي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Nordic Countries 2026 (Standard Abroad — Michelin Stockholm)",
+     "url": "https://www.standardabroad.com/city/stockholm/articles/michelin-restaurants-stockholm"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "se-ekstedt-stockholm",
+   "type": "restaurant",
+   "name": "مطعم إكستيدت",
+   "nameEn": "Ekstedt",
+   "region": "ستوكهولم",
+   "regionEn": "Stockholm",
+   "city": "ستوكهولم",
+   "cityEn": "Stockholm",
+   "category": "مطبخ نوردي على النار المكشوفة",
+   "cuisine": "مطبخ نوردي على النار المكشوفة",
+   "cuisineEn": "Nordic open-fire",
+   "lat": 59.338,
+   "lng": 18.072,
+   "summary": "مطبخ نوردي على النار المكشوفة في ستوكهولم، من الأبرز موثقاً في دليل ميشلان لبلدان الشمال 2026.",
+   "summaryEn": "Nordic open-fire restaurant in Stockholm, among the most prominently documented in the MICHELIN Guide Nordic Countries 2026.",
+   "description": "يقع مطعم إكستيدت في ستوكهولم ضمن منطقة ستوكهولم، ويقدم مطبخ نوردي على النار المكشوفة. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر بوصفه من الأبرز موثقاً، دون ادعاء أنه الأفضل مطلقاً أو ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في ستوكهولم يستقبل زوار منطقة ستوكهولم.",
+   "importance": "خيار طعام موثق لزوار ستوكهولم ومعالم ستوكهولم.",
+   "facts": [
+    "يقع في ستوكهولم",
+    "المطبخ: مطبخ نوردي على النار المكشوفة",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Nordic Countries 2026 (Standard Abroad — Michelin Stockholm)",
+     "url": "https://www.standardabroad.com/city/stockholm/articles/michelin-restaurants-stockholm"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الكرونة السويدية (SEK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
+}
