@@ -164,6 +164,12 @@
      "title": "مائدة بيروت",
      "text": "تشتهر بيروت بالمازة اللبنانية كالتبولة والحمص والفتوش، وبالمأكولات البحرية على الكورنيش وحلويات مثل الكنافة والبقلاوة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/lb/region-beirut.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -214,6 +220,12 @@
     "food": {
      "title": "مائدة الجبل",
      "text": "تقدم قرى جبل لبنان الكبة والمناقيش على الصاج واللبنة البلدية، مع زيت الزيتون الجبلي والمونة الريفية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/lb/region-mount-lebanon.opus",
+     "webFile": true
     }
    }
   },
@@ -266,6 +278,12 @@
      "title": "مائدة الشمال",
      "text": "تشتهر طرابلس بحلاوة الجبن والحلويات العربية والكبة، وتقدم قرى بشري أطباقاً جبلية كالكبة النية واللبنة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/lb/region-north-lebanon.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -316,6 +334,12 @@
     "food": {
      "title": "مائدة البقاع",
      "text": "يشتهر البقاع بالكبة البعلبكية والصفيحة، وبمنتجات الكروم والألبان، ومطاعم زحلة على ضفاف البردوني."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/lb/region-bekaa.opus",
+     "webFile": true
     }
    }
   },
@@ -368,6 +392,12 @@
      "title": "مائدة الجنوب",
      "text": "تشتهر صيدا وصور بالصيادية والمأكولات البحرية، وبالحلويات الصيداوية وحمضيات البساتين الساحلية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/lb/region-south-lebanon.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -418,6 +448,12 @@
     "food": {
      "title": "مائدة النبطية",
      "text": "تقدم المنطقة أطباقاً ريفية كالكبة والمناقيش وزيت الزيتون الجنوبي، مع حلويات محلية في أسواق النبطية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/lb/region-nabatieh.opus",
+     "webFile": true
     }
    }
   }
@@ -480,7 +516,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-raouche-rocks.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-raouche-rocks.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-national-museum-beirut",
@@ -539,7 +584,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-national-museum-beirut.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-national-museum-beirut.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-byblos",
@@ -598,7 +652,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-byblos.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-byblos.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-jeita-grotto",
@@ -657,7 +720,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-jeita-grotto.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-jeita-grotto.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-beiteddine-palace",
@@ -716,7 +788,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-beiteddine-palace.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-beiteddine-palace.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-harissa",
@@ -775,7 +856,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-harissa.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-harissa.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-tripoli-citadel",
@@ -834,7 +924,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-tripoli-citadel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-tripoli-citadel.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-cedars-of-god",
@@ -893,7 +992,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-cedars-of-god.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-cedars-of-god.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-qadisha-valley",
@@ -952,7 +1060,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-qadisha-valley.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-qadisha-valley.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-baalbek",
@@ -1011,7 +1128,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-baalbek.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-baalbek.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-anjar",
@@ -1070,7 +1196,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-anjar.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-anjar.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-tyre",
@@ -1129,7 +1264,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-tyre.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-tyre.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-sidon-sea-castle",
@@ -1188,7 +1332,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-sidon-sea-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-sidon-sea-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-beaufort-castle",
@@ -1253,7 +1406,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-beaufort-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-beaufort-castle.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1302,7 +1464,16 @@
    "officialUrl": "https://en.wikipedia.org/wiki/Phoenicia_Hotel_Beirut",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-phoenicia-hotel-beirut.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-phoenicia-hotel-beirut.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-four-seasons-beirut",
@@ -1342,7 +1513,16 @@
    "officialUrl": "https://en.wikipedia.org/wiki/Four_Seasons_Hotel_Beirut",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-four-seasons-beirut.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-four-seasons-beirut.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-le-gray-beirut",
@@ -1382,7 +1562,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-le-gray-beirut.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-le-gray-beirut.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-movenpick-beirut",
@@ -1422,7 +1611,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-movenpick-beirut.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-movenpick-beirut.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-le-bristol-beirut",
@@ -1475,7 +1673,16 @@
    "officialUrl": "https://en.wikipedia.org/wiki/Le_Bristol_Beirut",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-le-bristol-beirut.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-le-bristol-beirut.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-palmyra-hotel-baalbek",
@@ -1528,7 +1735,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-palmyra-hotel-baalbek.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-palmyra-hotel-baalbek.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1578,7 +1794,16 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-em-sherif.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-em-sherif.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-baron",
@@ -1626,7 +1851,16 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-baron.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-baron.opus"
+     }
+    }
+   }
   },
   {
    "id": "lb-tawlet",
@@ -1670,7 +1904,22 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/lb/lb-tawlet.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/lb/lb-tawlet.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/lb/country.opus",
+   "webFile": true
+  }
+ }
 }

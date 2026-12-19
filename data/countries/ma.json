@@ -164,6 +164,12 @@
      "title": "الكسكس والطاجين",
      "text": "يُقدَّم الكسكس يوم الجمعة مع الخضار واللحم، وتتنوع الطواجن بالسمك والخضار."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ma/region-rabat-sal-k-nitra.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -214,6 +220,12 @@
     "food": {
      "title": "الحريرة والسمك",
      "text": "تشتهر بالحريرة وأسماك الأطلسي المشوية والمقليات في أسواق المدينة القديمة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ma/region-casablanca-settat.opus",
+     "webFile": true
     }
    }
   },
@@ -266,6 +278,12 @@
      "title": "الطنجية المراكشية",
      "text": "الطنجية لحم يُطهى ببطء في جرة فخارية، وهي أشهر أطباق مراكش مع المشويات في جامع الفنا."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ma/region-marrakech-safi.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -316,6 +334,12 @@
     "food": {
      "title": "البسطيلة والحريرة",
      "text": "البسطيلة بالحمام أو الدجاج واللوز والقرفة من رموز المطبخ الفاسي الراقي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ma/region-f-s-mekn-s.opus",
+     "webFile": true
     }
    }
   },
@@ -368,6 +392,12 @@
      "title": "البيصارة والسمك",
      "text": "البيصارة حساء الفول أو البازلاء الشمالي، وتشتهر السواحل بالسردين والسمك المشوي."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ma/region-tanger-t-touan-al-hoceima.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -418,6 +448,12 @@
     "food": {
      "title": "أملو وطاجين السمك",
      "text": "أملو خليط اللوز وزيت الأركان والعسل، ويُقدَّم مع الخبز، إلى جانب طواجن سمك أكادير."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ma/region-souss-massa.opus",
+     "webFile": true
     }
    }
   },
@@ -470,6 +506,12 @@
      "title": "التمر والطاجين",
      "text": "تمر المجهول من تافيلالت مشهور عالمياً، ويُقدَّم مع الحليب، وتتنوع طواجن الواحات بالخضار."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ma/region-dr-a-tafilalet.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -520,6 +562,12 @@
     "food": {
      "title": "الكاران وسمك السعيدية",
      "text": "الكاران أكلة وجدة الشعبية من دقيق الحمص، وتشتهر السعيدية بأسماك المتوسط."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ma/region-oriental.opus",
+     "webFile": true
     }
    }
   }
@@ -576,7 +624,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-hassan-tower.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-hassan-tower.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-kasbah-udayas",
@@ -629,7 +686,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-kasbah-udayas.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-kasbah-udayas.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-hassan-ii-mosque",
@@ -682,7 +748,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-hassan-ii-mosque.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-hassan-ii-mosque.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-el-jadida-portuguese-city",
@@ -735,7 +810,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-el-jadida-portuguese-city.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-el-jadida-portuguese-city.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-jemaa-el-fnaa",
@@ -788,7 +872,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-jemaa-el-fnaa.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-jemaa-el-fnaa.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-bahia-palace",
@@ -841,7 +934,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-bahia-palace.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-bahia-palace.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-al-qarawiyyin",
@@ -894,7 +996,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-al-qarawiyyin.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-al-qarawiyyin.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-volubilis",
@@ -947,7 +1058,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-volubilis.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-volubilis.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-chefchaouen",
@@ -1000,7 +1120,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-chefchaouen.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-chefchaouen.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-hercules-cave",
@@ -1053,7 +1182,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-hercules-cave.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-hercules-cave.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-agadir-oufella",
@@ -1106,7 +1244,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-agadir-oufella.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-agadir-oufella.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-souss-massa-park",
@@ -1159,7 +1306,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-souss-massa-park.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-souss-massa-park.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-ait-benhaddou",
@@ -1212,7 +1368,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-ait-benhaddou.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-ait-benhaddou.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-todra-gorge",
@@ -1265,7 +1430,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-todra-gorge.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-todra-gorge.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-saidia-beach",
@@ -1318,7 +1492,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-saidia-beach.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-saidia-beach.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-oujda-medina",
@@ -1371,7 +1554,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-oujda-medina.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-oujda-medina.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1432,7 +1624,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-sofitel-rabat.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-sofitel-rabat.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-four-seasons-casablanca",
@@ -1472,7 +1673,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-four-seasons-casablanca.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-four-seasons-casablanca.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-la-mamounia",
@@ -1525,7 +1735,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-la-mamounia.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-la-mamounia.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-palais-faraj-fes",
@@ -1565,7 +1784,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-palais-faraj-fes.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-palais-faraj-fes.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-fairmont-tazi-tangier",
@@ -1605,7 +1833,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-fairmont-tazi-tangier.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-fairmont-tazi-tangier.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-sofitel-agadir-thalassa",
@@ -1658,7 +1895,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-sofitel-agadir-thalassa.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-sofitel-agadir-thalassa.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-xaluca-arfoud",
@@ -1705,7 +1951,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-xaluca-arfoud.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-xaluca-arfoud.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-atlas-orient-oujda",
@@ -1745,7 +2000,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-atlas-orient-oujda.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-atlas-orient-oujda.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1795,7 +2059,16 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-la-grande-table-marocaine.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-la-grande-table-marocaine.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-sesamo",
@@ -1843,7 +2116,16 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-sesamo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-sesamo.opus"
+     }
+    }
+   }
   },
   {
    "id": "ma-plus61",
@@ -1891,7 +2173,22 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ma/ma-plus61.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ma/ma-plus61.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/ma/country.opus",
+   "webFile": true
+  }
+ }
 }

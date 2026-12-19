@@ -168,6 +168,12 @@
      "title": "البازين الطرابلسي",
      "text": "البازين بعجينة الشعير والمرق واللحم طبق المناسبات الأول في طرابلس وغرب ليبيا."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ly/region-tripoli.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -211,6 +217,12 @@
     "food": {
      "title": "كسكسي بالحوت",
      "text": "الكسكسي بالسمك من أطباق الساحل الغربي، مع زيت الزيتون والفلفل الحار."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ly/region-western-coast.opus",
+     "webFile": true
     }
    }
   },
@@ -263,6 +275,12 @@
      "title": "عصيدة مصراتة",
      "text": "العصيدة بالرب والسمن في الأفراح، والكسكسي باللحم في الولائم."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ly/region-al-khums-leptis.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -314,6 +332,12 @@
      "title": "زيت الزيتون الجبلي",
      "text": "زيت زيتون الجبل الغربي مشهور بجودته، ويُقدَّم مع البازين والخبز التنوري."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ly/region-western-mountain.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -357,6 +381,12 @@
     "food": {
      "title": "المكرونة المبكبكة",
      "text": "المبكبكة بالمكرونة واللحم والمرق الحار طبق شرق ليبيا الأشهر في الرحلات والمناسبات."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ly/region-benghazi-cyrenaica.opus",
+     "webFile": true
     }
    }
   },
@@ -409,6 +439,12 @@
      "title": "عسل الجبل",
      "text": "عسل الجبل الأخضر ومنتجات الألبان والفواكه الجبلية من خيرات المنطقة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ly/region-jebel-akhdar.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -452,6 +488,12 @@
     "food": {
      "title": "تمر غدامس",
      "text": "تمر الواحة والكسكسي بالتمر من أغذية غدامس وقوافلها القديمة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ly/region-ghadames-hamada.opus",
+     "webFile": true
     }
    }
   },
@@ -503,6 +545,12 @@
     "food": {
      "title": "شاي الصحراء",
      "text": "الشاي الأخضر بالرغوة يُقدَّم على دفعات في مجالس فزان، مع تمر الواحات وخبز الرمل."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ly/region-fezzan-acacus.opus",
+     "webFile": true
     }
    }
   }
@@ -565,7 +613,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-red-castle-tripoli.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-red-castle-tripoli.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-tripoli-old-city",
@@ -618,7 +675,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-tripoli-old-city.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-tripoli-old-city.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-sabratha",
@@ -677,7 +743,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-sabratha.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-sabratha.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-leptis-magna",
@@ -736,7 +811,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-leptis-magna.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-leptis-magna.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-misrata",
@@ -789,7 +873,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-misrata.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-misrata.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-gharyan-houses",
@@ -848,7 +941,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-gharyan-houses.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-gharyan-houses.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-nalut-ksar",
@@ -907,7 +1009,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-nalut-ksar.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-nalut-ksar.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-benghazi-corniche",
@@ -966,7 +1077,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-benghazi-corniche.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-benghazi-corniche.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-cyrene",
@@ -1025,7 +1145,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-cyrene.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-cyrene.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-apollonia-susa",
@@ -1084,7 +1213,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-apollonia-susa.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-apollonia-susa.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-wadi-kuf",
@@ -1143,7 +1281,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-wadi-kuf.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-wadi-kuf.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-derna",
@@ -1196,7 +1343,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-derna.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-derna.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-ghadames-old",
@@ -1255,7 +1411,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-ghadames-old.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-ghadames-old.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-acacus",
@@ -1314,7 +1479,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-acacus.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-acacus.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-ubari-lakes",
@@ -1373,7 +1547,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-ubari-lakes.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-ubari-lakes.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-ghat-old",
@@ -1432,7 +1615,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-ghat-old.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-ghat-old.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-sebha-fort",
@@ -1491,7 +1683,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-sebha-fort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-sebha-fort.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1540,7 +1741,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-corinthia-tripoli.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-corinthia-tripoli.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-radisson-tripoli",
@@ -1587,7 +1797,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-radisson-tripoli.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-radisson-tripoli.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-waddan-tripoli",
@@ -1611,7 +1830,20 @@
     "ضمن منطقة طرابلس",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Waddan_Hotel_Tripoli.JPG/1280px-Waddan_Hotel_Tripoli.JPG",
+     "author": "Abdul-Jawad Elhusuni (عبدالجواد الحسوني)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Waddan_Hotel_Tripoli.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Sidi_Isa_Street_Tripoli_Libya_Waddan_Intercontinental_Hotel.JPG/1280px-Sidi_Isa_Street_Tripoli_Libya_Waddan_Intercontinental_Hotel.JPG",
+     "author": "Abdul-Jawad Elhusuni (عبدالجواد الحسوني)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sidi_Isa_Street_Tripoli_Libya_Waddan_Intercontinental_Hotel.JPG"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Tripoli",
@@ -1627,7 +1859,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-waddan-tripoli.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-waddan-tripoli.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-tibesti-benghazi",
@@ -1651,7 +1892,14 @@
     "ضمن منطقة بنغازي وبرقة",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Tibesti_Hotel_in_Benghazi.jpg",
+     "author": "ismail soytekınoglu",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tibesti_Hotel_in_Benghazi.jpg"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Benghazi",
@@ -1667,7 +1915,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-tibesti-benghazi.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-tibesti-benghazi.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-ouzo-benghazi",
@@ -1707,7 +1964,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-ouzo-benghazi.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-ouzo-benghazi.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-dar-ghadames",
@@ -1747,7 +2013,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-dar-ghadames.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-dar-ghadames.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-grand-hotel-tripoli",
@@ -1771,7 +2046,14 @@
     "ضمن منطقة طرابلس",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Grand_Kabir_Hotel_Tripoli_Libya_2012.jpg/1280px-Grand_Kabir_Hotel_Tripoli_Libya_2012.jpg",
+     "author": "Abdul-Jawad Elhusuni (عبدالجواد الحسوني)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Kabir_Hotel_Tripoli_Libya_2012.jpg"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Tripoli",
@@ -1787,7 +2069,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-grand-hotel-tripoli.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-grand-hotel-tripoli.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1833,7 +2124,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-as-saraya-tripoli.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-as-saraya-tripoli.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-zumit-tripoli",
@@ -1877,7 +2177,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-zumit-tripoli.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-zumit-tripoli.opus"
+     }
+    }
+   }
   },
   {
    "id": "ly-rubian-tripoli",
@@ -1921,7 +2230,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ly/ly-rubian-tripoli.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ly/ly-rubian-tripoli.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/ly/country.opus",
+   "webFile": true
+  }
+ }
 }

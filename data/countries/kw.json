@@ -168,6 +168,12 @@
      "title": "المأكولات",
      "text": "من أكلاتها المجبوس والمطبق والهريس والجريش، والحلويات مثل قرص عقيلي واللقيمات مع القهوة العربية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/kw/region-al-asimah.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -218,6 +224,12 @@
     "food": {
      "title": "المأكولات",
      "text": "مطاعم السالمية تقدم المأكولات الكويتية والعالمية، ويشتهر ساحلها بالمقاهي والمأكولات البحرية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/kw/region-hawalli.opus",
+     "webFile": true
     }
    }
   },
@@ -270,6 +282,12 @@
      "title": "المأكولات",
      "text": "تتنوع مطاعمها بين الكويتية والآسيوية والعربية بحكم تنوع سكانها وقربها من المطار."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/kw/region-al-farwaniyah.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -320,6 +338,12 @@
     "food": {
      "title": "المأكولات",
      "text": "تشتهر بالقهوة العربية والتمر وأكلات البادية مثل المجبوس باللحم والهريس في المناسبات."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/kw/region-al-jahra.opus",
+     "webFile": true
     }
    }
   },
@@ -372,6 +396,12 @@
      "title": "المأكولات",
      "text": "المأكولات البحرية في الفحيحيل والمجبوس بالسمك من علامات مطبخ الساحل الجنوبي."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/kw/region-al-ahmadi.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -422,6 +452,12 @@
     "food": {
      "title": "المأكولات",
      "text": "مطاعمها ومقاهيها حديثة، وتشتهر شاليهات المسيلة بالمأكولات البحرية والمشويات."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/kw/region-mubarak-al-kabeer.opus",
+     "webFile": true
     }
    }
   }
@@ -484,7 +520,16 @@
      "license": "CC BY-SA 2.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kuwait_Towers_(4730605035).jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-kuwait-towers.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-kuwait-towers.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-grand-mosque",
@@ -543,7 +588,16 @@
      "license": "CC BY 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kuwait_City_Grand_Mosque_Exterior_Doors.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-grand-mosque.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-grand-mosque.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-souk-al-mubarakiya",
@@ -602,7 +656,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bakery_in_Mubarakiya_Souq.7.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-souk-al-mubarakiya.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-souk-al-mubarakiya.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-failaka-island",
@@ -661,7 +724,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:An_old_mosque_on_Failaka_Island,_Kuwait_10.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-failaka-island.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-failaka-island.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-scientific-centre",
@@ -720,7 +792,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kuwait_Scientific_Centre,_Salmiya,_Kuwait_04.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-scientific-centre.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-scientific-centre.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-tareq-rajab-museum",
@@ -779,7 +860,16 @@
      "license": "CC BY 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Jabriya_Tareq_Rajab_Museum_of_Calligraphy_Entrance_1.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-tareq-rajab-museum.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-tareq-rajab-museum.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-360-mall",
@@ -838,7 +928,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunset_view_from_in_360_Mall.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-360-mall.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-360-mall.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-the-avenues",
@@ -897,7 +996,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Avenue_in_Kuwait.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-the-avenues.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-the-avenues.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-ardiya-walkway",
@@ -950,7 +1058,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Ardiya_City_Roads.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-ardiya-walkway.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-ardiya-walkway.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-jahra-nature-reserve",
@@ -1009,7 +1126,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Jahra_Nature_Reserve_in_Kuwait.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-jahra-nature-reserve.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-jahra-nature-reserve.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-doha-beach",
@@ -1062,7 +1188,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Doha_beach_with_flamingos_at_sunset_in_Kuwait_02.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-doha-beach.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-doha-beach.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-al-kout-fahaheel",
@@ -1121,7 +1256,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Alkout_beach_sunrise.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-al-kout-fahaheel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-al-kout-fahaheel.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-mangaf-beach",
@@ -1174,7 +1318,16 @@
      "license": "CC BY 2.5",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Beach_Mangaf.JPG"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-mangaf-beach.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-mangaf-beach.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-fintas-park",
@@ -1233,7 +1386,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Fintas_park_3.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-fintas-park.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-fintas-park.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-qurain-martyrs-museum",
@@ -1292,7 +1454,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Iraqi_Tank1991_in_Al-Qurain_House.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-qurain-martyrs-museum.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-qurain-martyrs-museum.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-messila-beach",
@@ -1345,7 +1516,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:A_boy_and_a_golden_retriever_at_low_tide_Messila_beach_Kuwait.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-messila-beach.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-messila-beach.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1387,7 +1567,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "images": []
+   "images": [],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-four-seasons-burj-alshaya.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-four-seasons-burj-alshaya.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-jw-marriott-kuwait-city",
@@ -1427,7 +1616,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "images": []
+   "images": [],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-jw-marriott-kuwait-city.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-jw-marriott-kuwait-city.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-sheraton-kuwait",
@@ -1467,7 +1665,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "images": []
+   "images": [],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-sheraton-kuwait.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-sheraton-kuwait.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-jumeirah-messilah-beach",
@@ -1507,7 +1714,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "images": []
+   "images": [],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-jumeirah-messilah-beach.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-jumeirah-messilah-beach.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-hilton-kuwait-resort",
@@ -1547,7 +1763,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "images": []
+   "images": [],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-hilton-kuwait-resort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-hilton-kuwait-resort.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-crowne-plaza-al-thuraya",
@@ -1587,7 +1812,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "images": []
+   "images": [],
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-crowne-plaza-al-thuraya.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-crowne-plaza-al-thuraya.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1613,7 +1847,14 @@
     "داخل مركز الشيخ جابر الأحمد الثقافي",
     "مطبخ ياباني على مشواة الروباتا"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cpmagazine.net/wp-content/uploads/2022/02/White-Robata_10jpg.jpg",
+     "author": "CP Magazine — White Robata, MENA's 50 Best 2022",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://cpmagazine.net/white-robata/"
+    }
+   ],
    "sources": [
     {
      "name": "CP Magazine — White Robata, MENA's 50 Best 2022",
@@ -1633,7 +1874,16 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-white-robata.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-white-robata.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-dar-hamad",
@@ -1677,7 +1927,16 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-dar-hamad.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-dar-hamad.opus"
+     }
+    }
+   }
   },
   {
    "id": "kw-mais-alghanim",
@@ -1721,7 +1980,22 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/kw/kw-mais-alghanim.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/kw/kw-mais-alghanim.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/kw/country.opus",
+   "webFile": true
+  }
+ }
 }

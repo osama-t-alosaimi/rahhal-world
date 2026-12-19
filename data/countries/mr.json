@@ -1,1736 +1,1991 @@
 {
-  "code": "mr",
-  "name": "موريتانيا",
-  "nameEn": "Mauritania",
-  "capital": "نواكشوط",
-  "capitalEn": "Nouakchott",
-  "currency": "الأوقية الموريتانية (MRU)",
-  "language": "العربية (رسمية)، والفرنسية واسعة الاستعمال",
-  "tagline": "مدن القوافل والمخطوطات وعين الصحراء",
-  "taglineEn": "Caravan cities, manuscripts and the Eye of the Sahara",
-  "about": "موريتانيا دولة صحراوية واسعة في غرب أفريقيا عاصمتها نواكشوط على الأطلسي، عملتها الأوقية ولغتها الرسمية العربية مع انتشار الفرنسية. كانت مدنها القديمة شنقيط ووادان وتيشيت وولاتة محطات قوافل الذهب والملح ومراكز مخطوطات وعلم، وفي آدرار عين الصحراء (الريشات) وواحات النخيل، وعلى الساحل محمية حوض آرغين للطيور المهاجرة وقوارب الصيد الملونة، وفي الجنوب نهر السنغال ومحمية دياولينغ.",
-  "aboutEn": "Mauritania is a vast Saharan country in West Africa whose capital, Nouakchott, lies on the Atlantic; its currency is the ouguiya and Arabic is official with French widely used. Chinguetti, Ouadane, Tichit and Oualata were gold-and-salt caravan cities of manuscripts and learning; Adrar holds the Richat Eye of the Sahara and palm oases, the coast the Banc d’Arguin bird reserve, and the south the Senegal River and Diawling.",
-  "heritage": [
+ "code": "mr",
+ "name": "موريتانيا",
+ "nameEn": "Mauritania",
+ "capital": "نواكشوط",
+ "capitalEn": "Nouakchott",
+ "currency": "الأوقية الموريتانية (MRU)",
+ "language": "العربية (رسمية)، والفرنسية واسعة الاستعمال",
+ "tagline": "مدن القوافل والمخطوطات وعين الصحراء",
+ "taglineEn": "Caravan cities, manuscripts and the Eye of the Sahara",
+ "about": "موريتانيا دولة صحراوية واسعة في غرب أفريقيا عاصمتها نواكشوط على الأطلسي، عملتها الأوقية ولغتها الرسمية العربية مع انتشار الفرنسية. كانت مدنها القديمة شنقيط ووادان وتيشيت وولاتة محطات قوافل الذهب والملح ومراكز مخطوطات وعلم، وفي آدرار عين الصحراء (الريشات) وواحات النخيل، وعلى الساحل محمية حوض آرغين للطيور المهاجرة وقوارب الصيد الملونة، وفي الجنوب نهر السنغال ومحمية دياولينغ.",
+ "aboutEn": "Mauritania is a vast Saharan country in West Africa whose capital, Nouakchott, lies on the Atlantic; its currency is the ouguiya and Arabic is official with French widely used. Chinguetti, Ouadane, Tichit and Oualata were gold-and-salt caravan cities of manuscripts and learning; Adrar holds the Richat Eye of the Sahara and palm oases, the coast the Banc d’Arguin bird reserve, and the south the Senegal River and Diawling.",
+ "heritage": [
+  {
+   "title": "مدن القوافل القديمة",
+   "text": "شنقيط ووادان وتيشيت وولاتة: مدن حجرية وطينية بمآذن مربعة ومكتبات مخطوطات، تراث عالمي منذ عام 1996."
+  },
+  {
+   "title": "المخطوطات والشناقطة",
+   "text": "علماء شنقيط ومحاظرها حفظوا آلاف المخطوطات في الفقه واللغة والفلك، ونشروا العلم في غرب أفريقيا."
+  },
+  {
+   "title": "عين الصحراء والواحات",
+   "text": "تكوين الريشات الدائري في آدرار يُرى من الفضاء، وواحات ترجيت وآدرار بنخيلها وينابيعها بين الكثبان."
+  },
+  {
+   "title": "الزي الموريتاني",
+   "text": "الدراعة الواسعة المطرزة للرجال مع اللثام، والملحفة الملونة للنساء، زي صحراوي أنيق يحمي من الشمس والرمل."
+  },
+  {
+   "title": "الأكلات الموريتانية",
+   "text": "الكسكس باللحم، والأرز بالسمك (تشيبوديين) في الجنوب والساحل، والمشوي، وشاي الأتاي بثلاث كؤوس على مهل."
+  },
+  {
+   "title": "حوض آرغين والطيور",
+   "text": "محمية بحرية عالمية لملايين الطيور المهاجرة وصيادين تقليديين بقوارب شراعية في مياه ضحلة غنية."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Mauritania",
+   "url": "https://whc.unesco.org/en/statesparties/mr"
+  },
+  {
+   "name": "UNESCO – Ancient Ksour",
+   "url": "https://whc.unesco.org/en/list/750"
+  },
+  {
+   "name": "UNESCO – Banc d’Arguin",
+   "url": "https://whc.unesco.org/en/list/506"
+  },
+  {
+   "name": "Wikipedia – Mauritania",
+   "url": "https://en.wikipedia.org/wiki/Mauritania"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg/1280px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg",
+   "author": "Mohamed Natti",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg",
+   "placeName": "شنقيط"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Richat_Structure_ISS030-E-12516.jpg/1280px-Richat_Structure_ISS030-E-12516.jpg",
+   "author": "NASA",
+   "license": "Public domain",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Richat_Structure_ISS030-E-12516.jpg",
+   "placeName": "عين الصحراء"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Port_de_peche_Nouakchott.jpg/1280px-Port_de_peche_Nouakchott.jpg",
+   "author": "Hugues",
+   "license": "CC BY-SA 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Port_de_peche_Nouakchott.jpg",
+   "placeName": "ميناء الصيد بنواكشوط"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tichit.jpg/1280px-Tichit.jpg",
+   "author": "Wilson McMakin",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Tichit.jpg",
+   "placeName": "تيشيت"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Oualata_02.jpg/1280px-Oualata_02.jpg",
+   "author": "c.hug",
+   "license": "CC BY-SA 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Oualata_02.jpg",
+   "placeName": "ولاتة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Terjit-1.jpg/1280px-Terjit-1.jpg",
+   "author": "Mhaibaa",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Terjit-1.jpg",
+   "placeName": "واحة ترجيت"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/PNBA_43.JPG/1280px-PNBA_43.JPG",
+   "author": "Kokopelado",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:PNBA_43.JPG",
+   "placeName": "حوض آرغين"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/OuadaneOldTown1.jpg/1280px-OuadaneOldTown1.jpg",
+   "author": "Clemens Schmillen",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:OuadaneOldTown1.jpg",
+   "placeName": "وادان"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Saudi_Mosque_Nouakchott.jpg/1280px-Saudi_Mosque_Nouakchott.jpg",
+   "author": "Magharebia",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Saudi_Mosque_Nouakchott.jpg",
+   "placeName": "الجامع السعودي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Cap_Blanc_Mauritania.jpg/1280px-Cap_Blanc_Mauritania.jpg",
+   "author": "Ammar Hassan",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Cap_Blanc_Mauritania.jpg",
+   "placeName": "رأس نواذيبو"
+  }
+ ],
+ "regions": [
+  {
+   "name": "نواكشوط",
+   "nameEn": "Nouakchott",
+   "capital": "نواكشوط",
+   "capitalEn": "Nouakchott",
+   "about": "العاصمة وأكبر المدن على ساحل الأطلسي، فيها ميناء الصيد التقليدي بقواربه الملونة والجامع السعودي وأسواق العاصمة ومتحفها الوطني.",
+   "lat": 18.086,
+   "lng": -15.978,
+   "tagline": "عاصمة بين الصحراء والمحيط",
+   "taglineEn": "Capital between desert and ocean",
+   "images": [
     {
-      "title": "مدن القوافل القديمة",
-      "text": "شنقيط ووادان وتيشيت وولاتة: مدن حجرية وطينية بمآذن مربعة ومكتبات مخطوطات، تراث عالمي منذ عام 1996."
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Port_de_peche_Nouakchott.jpg/1280px-Port_de_peche_Nouakchott.jpg",
+     "author": "Hugues",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Port_de_peche_Nouakchott.jpg",
+     "placeName": "ميناء الصيد بنواكشوط"
     },
     {
-      "title": "المخطوطات والشناقطة",
-      "text": "علماء شنقيط ومحاظرها حفظوا آلاف المخطوطات في الفقه واللغة والفلك، ونشروا العلم في غرب أفريقيا."
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Saudi_Mosque_Nouakchott.jpg/1280px-Saudi_Mosque_Nouakchott.jpg",
+     "author": "Magharebia",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Saudi_Mosque_Nouakchott.jpg",
+     "placeName": "الجامع السعودي"
     },
     {
-      "title": "عين الصحراء والواحات",
-      "text": "تكوين الريشات الدائري في آدرار يُرى من الفضاء، وواحات ترجيت وآدرار بنخيلها وينابيعها بين الكثبان."
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Fish_market_in_Nouakchott_-_Mauritania.jpg/1280px-Fish_market_in_Nouakchott_-_Mauritania.jpg",
+     "author": "Uzabiaga",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fish_market_in_Nouakchott_-_Mauritania.jpg",
+     "placeName": "سوق السمك"
     },
     {
-      "title": "الزي الموريتاني",
-      "text": "الدراعة الواسعة المطرزة للرجال مع اللثام، والملحفة الملونة للنساء، زي صحراوي أنيق يحمي من الشمس والرمل."
-    },
-    {
-      "title": "الأكلات الموريتانية",
-      "text": "الكسكس باللحم، والأرز بالسمك (تشيبوديين) في الجنوب والساحل، والمشوي، وشاي الأتاي بثلاث كؤوس على مهل."
-    },
-    {
-      "title": "حوض آرغين والطيور",
-      "text": "محمية بحرية عالمية لملايين الطيور المهاجرة وصيادين تقليديين بقوارب شراعية في مياه ضحلة غنية."
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Nouakchott_Mauritania.jpg/1280px-Nouakchott_Mauritania.jpg",
+     "author": "Meddou.abdou",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nouakchott_Mauritania.jpg",
+     "placeName": "نواكشوط"
     }
-  ],
-  "sources": [
-    {
-      "name": "UNESCO – Mauritania",
-      "url": "https://whc.unesco.org/en/statesparties/mr"
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الدراعة والملحفة",
+     "text": "الدراعة المطرزة واللثام للرجال والملحفة الملونة للنساء، زي الصحراء الأنيق."
     },
-    {
-      "name": "UNESCO – Ancient Ksour",
-      "url": "https://whc.unesco.org/en/list/750"
-    },
-    {
-      "name": "UNESCO – Banc d’Arguin",
-      "url": "https://whc.unesco.org/en/list/506"
-    },
-    {
-      "name": "Wikipedia – Mauritania",
-      "url": "https://en.wikipedia.org/wiki/Mauritania"
+    "food": {
+     "title": "الأرز بالسمك",
+     "text": "تشيبوديين الأرز بالسمك والخضار، وسمك مشوي من صيد الميناء التقليدي."
     }
-  ],
-  "gallery": [
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg/1280px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg",
-      "author": "Mohamed Natti",
-      "license": "CC BY-SA 4.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg",
-      "placeName": "شنقيط"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Richat_Structure_ISS030-E-12516.jpg/1280px-Richat_Structure_ISS030-E-12516.jpg",
-      "author": "NASA",
-      "license": "Public domain",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Richat_Structure_ISS030-E-12516.jpg",
-      "placeName": "عين الصحراء"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Port_de_peche_Nouakchott.jpg/1280px-Port_de_peche_Nouakchott.jpg",
-      "author": "Hugues",
-      "license": "CC BY-SA 2.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Port_de_peche_Nouakchott.jpg",
-      "placeName": "ميناء الصيد بنواكشوط"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tichit.jpg/1280px-Tichit.jpg",
-      "author": "Wilson McMakin",
-      "license": "CC BY-SA 4.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tichit.jpg",
-      "placeName": "تيشيت"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Oualata_02.jpg/1280px-Oualata_02.jpg",
-      "author": "c.hug",
-      "license": "CC BY-SA 2.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Oualata_02.jpg",
-      "placeName": "ولاتة"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Terjit-1.jpg/1280px-Terjit-1.jpg",
-      "author": "Mhaibaa",
-      "license": "CC BY-SA 4.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Terjit-1.jpg",
-      "placeName": "واحة ترجيت"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/PNBA_43.JPG/1280px-PNBA_43.JPG",
-      "author": "Kokopelado",
-      "license": "CC BY-SA 3.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:PNBA_43.JPG",
-      "placeName": "حوض آرغين"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/OuadaneOldTown1.jpg/1280px-OuadaneOldTown1.jpg",
-      "author": "Clemens Schmillen",
-      "license": "CC BY-SA 4.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:OuadaneOldTown1.jpg",
-      "placeName": "وادان"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Saudi_Mosque_Nouakchott.jpg/1280px-Saudi_Mosque_Nouakchott.jpg",
-      "author": "Magharebia",
-      "license": "CC BY 2.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Saudi_Mosque_Nouakchott.jpg",
-      "placeName": "الجامع السعودي"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Cap_Blanc_Mauritania.jpg/1280px-Cap_Blanc_Mauritania.jpg",
-      "author": "Ammar Hassan",
-      "license": "CC BY 2.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cap_Blanc_Mauritania.jpg",
-      "placeName": "رأس نواذيبو"
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/mr/region-nouakchott.opus",
+     "webFile": true
     }
-  ],
-  "regions": [
+   }
+  },
+  {
+   "name": "آدرار",
+   "nameEn": "Adrar",
+   "capital": "أطار",
+   "capitalEn": "Atar",
+   "about": "هضبة صحراوية فيها شنقيط ووادان وأزوكي وعين الصحراء وواحة ترجيت، قلب موريتانيا التاريخي ومدن القوافل والمخطوطات.",
+   "lat": 20.5,
+   "lng": -13.0,
+   "tagline": "مدن القوافل وعين الصحراء",
+   "taglineEn": "Caravan cities and the Eye of the Sahara",
+   "images": [
     {
-      "name": "نواكشوط",
-      "nameEn": "Nouakchott",
-      "capital": "نواكشوط",
-      "capitalEn": "Nouakchott",
-      "about": "العاصمة وأكبر المدن على ساحل الأطلسي، فيها ميناء الصيد التقليدي بقواربه الملونة والجامع السعودي وأسواق العاصمة ومتحفها الوطني.",
-      "lat": 18.086,
-      "lng": -15.978,
-      "tagline": "عاصمة بين الصحراء والمحيط",
-      "taglineEn": "Capital between desert and ocean",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Port_de_peche_Nouakchott.jpg/1280px-Port_de_peche_Nouakchott.jpg",
-          "author": "Hugues",
-          "license": "CC BY-SA 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Port_de_peche_Nouakchott.jpg",
-          "placeName": "ميناء الصيد بنواكشوط"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Saudi_Mosque_Nouakchott.jpg/1280px-Saudi_Mosque_Nouakchott.jpg",
-          "author": "Magharebia",
-          "license": "CC BY 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Saudi_Mosque_Nouakchott.jpg",
-          "placeName": "الجامع السعودي"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Fish_market_in_Nouakchott_-_Mauritania.jpg/1280px-Fish_market_in_Nouakchott_-_Mauritania.jpg",
-          "author": "Uzabiaga",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Fish_market_in_Nouakchott_-_Mauritania.jpg",
-          "placeName": "سوق السمك"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Nouakchott_Mauritania.jpg/1280px-Nouakchott_Mauritania.jpg",
-          "author": "Meddou.abdou",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Nouakchott_Mauritania.jpg",
-          "placeName": "نواكشوط"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "الدراعة والملحفة",
-          "text": "الدراعة المطرزة واللثام للرجال والملحفة الملونة للنساء، زي الصحراء الأنيق."
-        },
-        "food": {
-          "title": "الأرز بالسمك",
-          "text": "تشيبوديين الأرز بالسمك والخضار، وسمك مشوي من صيد الميناء التقليدي."
-        }
-      }
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg/1280px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg",
+     "author": "Mohamed Natti",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg",
+     "placeName": "مسجد شنقيط"
     },
     {
-      "name": "آدرار",
-      "nameEn": "Adrar",
-      "capital": "أطار",
-      "capitalEn": "Atar",
-      "about": "هضبة صحراوية فيها شنقيط ووادان وأزوكي وعين الصحراء وواحة ترجيت، قلب موريتانيا التاريخي ومدن القوافل والمخطوطات.",
-      "lat": 20.5,
-      "lng": -13.0,
-      "tagline": "مدن القوافل وعين الصحراء",
-      "taglineEn": "Caravan cities and the Eye of the Sahara",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg/1280px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg",
-          "author": "Mohamed Natti",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg",
-          "placeName": "مسجد شنقيط"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/OuadaneOldTown1.jpg/1280px-OuadaneOldTown1.jpg",
-          "author": "Clemens Schmillen",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:OuadaneOldTown1.jpg",
-          "placeName": "وادان القديمة"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Richat_Structure_ISS030-E-12516.jpg/1280px-Richat_Structure_ISS030-E-12516.jpg",
-          "author": "NASA",
-          "license": "Public domain",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Richat_Structure_ISS030-E-12516.jpg",
-          "placeName": "عين الصحراء"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Terjit-1.jpg/1280px-Terjit-1.jpg",
-          "author": "Mhaibaa",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Terjit-1.jpg",
-          "placeName": "واحة ترجيت"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "الدراعة والملحفة",
-          "text": "الدراعة المطرزة واللثام للرجال والملحفة الملونة للنساء، زي الصحراء الأنيق."
-        },
-        "food": {
-          "title": "الكسكس والأتاي",
-          "text": "الكسكس باللحم أو السمك، وشاي الأتاي الأخضر بثلاث كؤوس متتابعة."
-        }
-      }
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/OuadaneOldTown1.jpg/1280px-OuadaneOldTown1.jpg",
+     "author": "Clemens Schmillen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:OuadaneOldTown1.jpg",
+     "placeName": "وادان القديمة"
     },
     {
-      "name": "تكانت",
-      "nameEn": "Tagant",
-      "capital": "تجكجة",
-      "capitalEn": "Tidjikja",
-      "about": "هضبة وواحات نخيل فيها تجكجة وتيشيت الحجرية، محطة قوافل قديمة بين الشمال والجنوب وموسم تمور شهير.",
-      "lat": 18.55,
-      "lng": -11.42,
-      "tagline": "واحات النخيل وتيشيت",
-      "taglineEn": "Palm oases and Tichit",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tichit.jpg/1280px-Tichit.jpg",
-          "author": "Wilson McMakin",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tichit.jpg",
-          "placeName": "تيشيت"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Tidjikja%2Cmarketstreet.jpg/1280px-Tidjikja%2Cmarketstreet.jpg",
-          "author": "Bertramz",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tidjikja%2Cmarketstreet.jpg",
-          "placeName": "سوق تجكجة"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tichit_Architecture.jpg/1280px-Tichit_Architecture.jpg",
-          "author": "Wilson McMakin",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tichit_Architecture.jpg",
-          "placeName": "عمارة تيشيت"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Tidjikja-Dates_market.jpg/1280px-Tidjikja-Dates_market.jpg",
-          "author": "Magharebia",
-          "license": "CC BY 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tidjikja-Dates_market.jpg",
-          "placeName": "سوق التمور بتجكجة"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "الدراعة والملحفة",
-          "text": "الدراعة المطرزة واللثام للرجال والملحفة الملونة للنساء، زي الصحراء الأنيق."
-        },
-        "food": {
-          "title": "التمر والكسكس",
-          "text": "تمور تكانت في موسم الكيطنة، وكسكس باللحم في المناسبات."
-        }
-      }
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Richat_Structure_ISS030-E-12516.jpg/1280px-Richat_Structure_ISS030-E-12516.jpg",
+     "author": "NASA",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Richat_Structure_ISS030-E-12516.jpg",
+     "placeName": "عين الصحراء"
     },
     {
-      "name": "الحوض الشرقي",
-      "nameEn": "Hodh Ech Chargui",
-      "capital": "النعمة",
-      "capitalEn": "Nema",
-      "about": "أقصى شرق البلاد على حدود مالي، فيه ولاتة المزخرفة وأطلال كومبي صالح عاصمة غانا القديمة وطريق الأمل.",
-      "lat": 16.62,
-      "lng": -7.25,
-      "tagline": "ولاتة وكومبي صالح",
-      "taglineEn": "Oualata and Koumbi Saleh",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Oualata_02.jpg/1280px-Oualata_02.jpg",
-          "author": "c.hug",
-          "license": "CC BY-SA 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Oualata_02.jpg",
-          "placeName": "ولاتة"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Oualata_Mosque.jpg/1280px-Oualata_Mosque.jpg",
-          "author": "Kurt Dundy",
-          "license": "CC BY 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Oualata_Mosque.jpg",
-          "placeName": "مسجد ولاتة"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/View_of_Oualata_1.jpg/1280px-View_of_Oualata_1.jpg",
-          "author": "Kurt Dundy",
-          "license": "CC BY 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Oualata_1.jpg",
-          "placeName": "ولاتة من الأعلى"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Archaeological_site_of_Koumbi_Saleh.jpg/1280px-Archaeological_site_of_Koumbi_Saleh.jpg",
-          "author": "Chloé Capel",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Archaeological_site_of_Koumbi_Saleh.jpg",
-          "placeName": "كومبي صالح"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "الدراعة والملحفة",
-          "text": "الدراعة المطرزة واللثام للرجال والملحفة الملونة للنساء، زي الصحراء الأنيق."
-        },
-        "food": {
-          "title": "الكسكس والأتاي",
-          "text": "الكسكس باللحم أو السمك، وشاي الأتاي الأخضر بثلاث كؤوس متتابعة."
-        }
-      }
-    },
-    {
-      "name": "دخلة نواذيبو",
-      "nameEn": "Dakhlet Nouadhibou",
-      "capital": "نواذيبو",
-      "capitalEn": "Nouadhibou",
-      "about": "شبه جزيرة على الأطلسي فيها العاصمة الاقتصادية وميناء الصيد والحديد، وقربها محمية حوض آرغين ورأس نواذيبو وكلاب البحر.",
-      "lat": 20.93,
-      "lng": -17.03,
-      "tagline": "ميناء الحديد والصيد",
-      "taglineEn": "Iron and fishing port",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Nouadhibou_port.jpg/1280px-Nouadhibou_port.jpg",
-          "author": "Tinga more",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Nouadhibou_port.jpg",
-          "placeName": "ميناء نواذيبو"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/PNBA_43.JPG/1280px-PNBA_43.JPG",
-          "author": "Kokopelado",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:PNBA_43.JPG",
-          "placeName": "حوض آرغين"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Cap_Blanc_Mauritania.jpg/1280px-Cap_Blanc_Mauritania.jpg",
-          "author": "Ammar Hassan",
-          "license": "CC BY 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Cap_Blanc_Mauritania.jpg",
-          "placeName": "رأس نواذيبو"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Iwik._Village_du_Banc_d%27Arguin_en_Mauritanie.jpg/1280px-Iwik._Village_du_Banc_d%27Arguin_en_Mauritanie.jpg",
-          "author": "Boada549",
-          "license": "CC BY 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Iwik._Village_du_Banc_d%27Arguin_en_Mauritanie.jpg",
-          "placeName": "قرية إويك"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "الدراعة والملحفة",
-          "text": "الدراعة المطرزة واللثام للرجال والملحفة الملونة للنساء، زي الصحراء الأنيق."
-        },
-        "food": {
-          "title": "سمك نواذيبو",
-          "text": "أسماك الأطلسي الغنية: مشوية ومقلية مع الأرز، من أغنى مصايد العالم."
-        }
-      }
-    },
-    {
-      "name": "لعصابة",
-      "nameEn": "Assaba",
-      "capital": "كيفة",
-      "capitalEn": "Kiffa",
-      "about": "وسط جنوبي فيه كيفة، مدينة الخرز الزجاجي الشهير ومحطة على طريق الأمل بين نواكشوط والشرق.",
-      "lat": 16.62,
-      "lng": -11.4,
-      "tagline": "كيفة وخرزها الزجاجي",
-      "taglineEn": "Kiffa and its glass beads",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Kiffa_mauritania.jpg/1280px-Kiffa_mauritania.jpg",
-          "author": "Toksave",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kiffa_mauritania.jpg",
-          "placeName": "كيفة"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kiffa_market.jpg/1280px-Kiffa_market.jpg",
-          "author": "bob rayner",
-          "license": "CC BY 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kiffa_market.jpg",
-          "placeName": "سوق كيفة"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kiffa_beads%2C_contemporary.jpg/1280px-Kiffa_beads%2C_contemporary.jpg",
-          "author": "EvelynS",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kiffa_beads%2C_contemporary.jpg",
-          "placeName": "خرز كيفة"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "الدراعة والملحفة",
-          "text": "الدراعة المطرزة واللثام للرجال والملحفة الملونة للنساء، زي الصحراء الأنيق."
-        },
-        "food": {
-          "title": "الكسكس والأتاي",
-          "text": "الكسكس باللحم أو السمك، وشاي الأتاي الأخضر بثلاث كؤوس متتابعة."
-        }
-      }
-    },
-    {
-      "name": "لبراكنة",
-      "nameEn": "Brakna",
-      "capital": "ألاك",
-      "capitalEn": "Aleg",
-      "about": "ولاية على طريق الأمل ونهر السنغال جزئياً، عاصمتها ألاك محطة مسافرين وأسواق مواشي بين العاصمة والجنوب.",
-      "lat": 17.05,
-      "lng": -13.91,
-      "tagline": "محطة طريق الأمل",
-      "taglineEn": "Stop on the Road of Hope",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Aleg_mauritania.jpg/1280px-Aleg_mauritania.jpg",
-          "author": "Toksave",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Aleg_mauritania.jpg",
-          "placeName": "ألاك"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Aleg%2Cmain-street.jpg/1280px-Aleg%2Cmain-street.jpg",
-          "author": "Bertramz",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Aleg%2Cmain-street.jpg",
-          "placeName": "شارع ألاك الرئيس"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aleg%2Cmeat-restaurant.jpg/1280px-Aleg%2Cmeat-restaurant.jpg",
-          "author": "Bertramz",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Aleg%2Cmeat-restaurant.jpg",
-          "placeName": "مطعم لحوم بألاك"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "الدراعة والملحفة",
-          "text": "الدراعة المطرزة واللثام للرجال والملحفة الملونة للنساء، زي الصحراء الأنيق."
-        },
-        "food": {
-          "title": "الكسكس والأتاي",
-          "text": "الكسكس باللحم أو السمك، وشاي الأتاي الأخضر بثلاث كؤوس متتابعة."
-        }
-      }
-    },
-    {
-      "name": "اترارزة",
-      "nameEn": "Trarza",
-      "capital": "روصو",
-      "capitalEn": "Rosso",
-      "about": "ضفة نهر السنغال الخضراء: روصو المعبر إلى السنغال، ومحمية دياولينغ للأراضي الرطبة والطيور، وأرز الجنوب.",
-      "lat": 16.51,
-      "lng": -15.81,
-      "tagline": "نهر السنغال ودياولينغ",
-      "taglineEn": "Senegal River and Diawling",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Bell_Sud-Ouest_PND.jpg/1280px-Bell_Sud-Ouest_PND.jpg",
-          "author": "En haut",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Bell_Sud-Ouest_PND.jpg",
-          "placeName": "محمية دياولينغ"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mauritanian_Ship_on_the_Senegal%27s_River-_Rosso.jpg/1280px-Mauritanian_Ship_on_the_Senegal%27s_River-_Rosso.jpg",
-          "author": "Isselmou Sidi",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mauritanian_Ship_on_the_Senegal%27s_River-_Rosso.jpg",
-          "placeName": "نهر السنغال بروصو"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/P%C3%AAcheur_Taghr%C3%A9dient.jpg/1280px-P%C3%AAcheur_Taghr%C3%A9dient.jpg",
-          "author": "PND",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:P%C3%AAcheur_Taghr%C3%A9dient.jpg",
-          "placeName": "صيادو دياولينغ"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "الدراعة والملحفة",
-          "text": "الدراعة المطرزة واللثام للرجال والملحفة الملونة للنساء، زي الصحراء الأنيق."
-        },
-        "food": {
-          "title": "أرز الجنوب",
-          "text": "تشيبوديين والأرز المحلي من حقول النهر مع السمك النهري."
-        }
-      }
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Terjit-1.jpg/1280px-Terjit-1.jpg",
+     "author": "Mhaibaa",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Terjit-1.jpg",
+     "placeName": "واحة ترجيت"
     }
-  ],
-  "landmarks": [
-    {
-      "id": "mr-nouakchott-fish-port",
-      "type": "landmark",
-      "name": "ميناء الصيد التقليدي بنواكشوط",
-      "nameEn": "Nouakchott Fish Port",
-      "region": "نواكشوط",
-      "regionEn": "Nouakchott",
-      "city": "نواكشوط",
-      "cityEn": "Nouakchott",
-      "category": "ثقافي",
-      "lat": 18.09,
-      "lng": -16.03,
-      "summary": "مئات القوارب الملونة تعود بصيد الأطلسي.",
-      "summaryEn": "Hundreds of colourful pirogues landing Atlantic fish.",
-      "description": "عند الغروب تعود قوارب الصيد الخشبية الملونة بأسماك الأطلسي إلى الشاطئ، فيحملها العمال إلى سوق السمك الصاخب، مشهد من أنشط موانئ الصيد التقليدي في غرب أفريقيا.",
-      "history": "نواكشوط أُسست عاصمة عام 1958 قرية صيد صغيرة، وبقي ميناؤها التقليدي قلبها البحري.",
-      "importance": "أشهر مشهد حي في العاصمة الموريتانية.",
-      "facts": [
-        "قوارب خشبية ملونة بالمئات",
-        "سوق سمك على الشاطئ مباشرة",
-        "أفضل وقت عند عودة القوارب عصراً"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Port_de_peche_Nouakchott.jpg/1280px-Port_de_peche_Nouakchott.jpg",
-          "author": "Hugues",
-          "license": "CC BY-SA 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Port_de_peche_Nouakchott.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Fish_market_in_Nouakchott_-_Mauritania.jpg/1280px-Fish_market_in_Nouakchott_-_Mauritania.jpg",
-          "author": "Uzabiaga",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Fish_market_in_Nouakchott_-_Mauritania.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Nouakchott%2Cfish2.jpg/1280px-Nouakchott%2Cfish2.jpg",
-          "author": "Bertramz",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Nouakchott%2Cfish2.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Nouakchott Fish Port",
-          "url": "https://en.wikipedia.org/wiki/Nouakchott"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الدراعة والملحفة",
+     "text": "الدراعة المطرزة واللثام للرجال والملحفة الملونة للنساء، زي الصحراء الأنيق."
     },
-    {
-      "id": "mr-saudi-mosque",
-      "type": "landmark",
-      "name": "الجامع السعودي بنواكشوط",
-      "nameEn": "Saudi Mosque, Nouakchott",
-      "region": "نواكشوط",
-      "regionEn": "Nouakchott",
-      "city": "نواكشوط",
-      "cityEn": "Nouakchott",
-      "category": "ديني",
-      "lat": 18.083,
-      "lng": -15.98,
-      "summary": "أكبر مساجد العاصمة بمئذنته الشاهقة.",
-      "summaryEn": "The capital’s largest mosque with its tall minaret.",
-      "description": "مسجد كبير في وسط نواكشوط بمئذنة ترى من بعيد، مركز صلاة وعلم في العاصمة وملتقى أهلها في رمضان والجمع.",
-      "history": "بُني بتمويل سعودي في السبعينيات وصار معلماً للعاصمة الفتية.",
-      "importance": "المعلم الديني الأبرز في نواكشوط.",
-      "facts": [
-        "من أكبر مساجد موريتانيا",
-        "مئذنة شاهقة في وسط العاصمة",
-        "مركز علم وصلاة"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Saudi_Mosque_Nouakchott.jpg/1280px-Saudi_Mosque_Nouakchott.jpg",
-          "author": "Magharebia",
-          "license": "CC BY 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Saudi_Mosque_Nouakchott.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Grand_Saudi_Mosque_%2815143368306%29.jpg/1280px-Grand_Saudi_Mosque_%2815143368306%29.jpg",
-          "author": "Ammar Hassan",
-          "license": "CC BY 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Saudi_Mosque_%2815143368306%29.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Saudi_mosque_in_Nouakchott.jpg/1280px-Saudi_mosque_in_Nouakchott.jpg",
-          "author": "Initsogan",
-          "license": "Public domain",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Saudi_mosque_in_Nouakchott.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Saudi Mosque, Nouakchott",
-          "url": "https://en.wikipedia.org/wiki/Nouakchott"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-chinguetti",
-      "type": "landmark",
-      "name": "شنقيط",
-      "nameEn": "Chinguetti",
-      "region": "آدرار",
-      "regionEn": "Adrar",
-      "city": "شنقيط",
-      "cityEn": "Chinguetti",
-      "category": "أثري",
-      "lat": 20.46,
-      "lng": -12.36,
-      "summary": "مدينة المخطوطات والمئذنة الحجرية.",
-      "summaryEn": "City of manuscripts and the stone minaret.",
-      "description": "مدينة حجرية تزحف عليها الكثبان، مسجدها بمئذنة مربعة من القرن الثالث عشر، ومكتبات عائلية تحفظ آلاف المخطوطات في الفقه والفلك واللغة، وكانت محطة قوافل وحجاج إلى مكة.",
-      "history": "أسستها قبائل صنهاجة وازدهرت من القرن الثالث عشر مركزاً تجارياً وعلمياً سمّى البلاد كلها باسمه قديماً: بلاد شنقيط.",
-      "importance": "تراث عالمي ورمز الهوية العلمية الموريتانية.",
-      "facts": [
-        "مئذنة حجرية مربعة قديمة",
-        "مكتبات مخطوطات عائلية",
-        "كانت تسمى البلاد بلاد شنقيط"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg/1280px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg",
-          "author": "Mohamed Natti",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Quran_in_Chinguetti.jpg/1280px-Quran_in_Chinguetti.jpg",
-          "author": "Dr. Ondřej Havelka (cestovatel)",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Quran_in_Chinguetti.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Men_with_camels_at_the_Moorish_Chinguetti.jpg/1280px-Men_with_camels_at_the_Moorish_Chinguetti.jpg",
-          "author": "Dr. Ondřej Havelka (cestovatel)",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Men_with_camels_at_the_Moorish_Chinguetti.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Chinguetti",
-          "url": "https://en.wikipedia.org/wiki/Chinguetti"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-ouadane",
-      "type": "landmark",
-      "name": "وادان",
-      "nameEn": "Ouadane",
-      "region": "آدرار",
-      "regionEn": "Adrar",
-      "city": "وادان",
-      "cityEn": "Ouadane",
-      "category": "أثري",
-      "lat": 20.93,
-      "lng": -11.62,
-      "summary": "مدينة حجرية على حافة الهضبة.",
-      "summaryEn": "Stone city on the plateau edge.",
-      "description": "أطلال مدينة حجرية متدرجة على سفح هضبة آدرار بمسجد ومئذنة، كانت مركز تجارة الذهب والملح والتمر ومحطة قوافل بين الشمال والجنوب.",
-      "history": "تأسست في القرن الثاني عشر وازدهرت حتى القرن السادس عشر، وزارها رحالة أوروبيون مبكرون.",
-      "importance": "إحدى مدن القوافل الأربع في التراث العالمي.",
-      "facts": [
-        "مدينة حجرية متدرجة على الهضبة",
-        "تجارة ذهب وملح وتمر",
-        "تراث عالمي منذ 1996"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/OuadaneOldTown1.jpg/1280px-OuadaneOldTown1.jpg",
-          "author": "Clemens Schmillen",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:OuadaneOldTown1.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Ouadane_1997_11.jpg/1280px-Ouadane_1997_11.jpg",
-          "author": "LBM1948",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ouadane_1997_11.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/OuadaneNewTown.jpg/1280px-OuadaneNewTown.jpg",
-          "author": "Clemens Schmillen",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:OuadaneNewTown.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Ouadane",
-          "url": "https://en.wikipedia.org/wiki/Ouadane"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-azougui",
-      "type": "landmark",
-      "name": "أزوكي",
-      "nameEn": "Azougui",
-      "region": "آدرار",
-      "regionEn": "Adrar",
-      "city": "أطار",
-      "cityEn": "Atar",
-      "category": "أثري",
-      "lat": 20.42,
-      "lng": -13.11,
-      "summary": "عاصمة المرابطين الأولى قرب أطار.",
-      "summaryEn": "First Almoravid capital near Atar.",
-      "description": "أطلال مدينة ومسجد وضريح قرب أطار في وادٍ نخيلي، عاصمة المرابطين الذين أسسوا دولة امتدت إلى المغرب والأندلس.",
-      "history": "من أزوكي انطلق المرابطون في القرن الحادي عشر بقيادة يوسف بن تاشفين.",
-      "importance": "مهد دولة المرابطين في التاريخ المغاربي والأندلسي.",
-      "facts": [
-        "عاصمة المرابطين الأولى",
-        "قرب أطار في وادي نخيل",
-        "ضريح ومسجد قديم"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/AzouguiArchaeologicalSite.jpg/1280px-AzouguiArchaeologicalSite.jpg",
-          "author": "Clemens Schmillen",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:AzouguiArchaeologicalSite.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/AzouguiMausoleumHadrami.jpg/1280px-AzouguiMausoleumHadrami.jpg",
-          "author": "Clemens Schmillen",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:AzouguiMausoleumHadrami.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Azougui_1997_03.jpg/1280px-Azougui_1997_03.jpg",
-          "author": "LBM1948",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Azougui_1997_03.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Azougui",
-          "url": "https://en.wikipedia.org/wiki/Azougui"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-richat",
-      "type": "landmark",
-      "name": "عين الصحراء (الريشات)",
-      "nameEn": "Richat Structure (Eye of the Sahara)",
-      "region": "آدرار",
-      "regionEn": "Adrar",
-      "city": "وادان",
-      "cityEn": "Ouadane",
-      "category": "طبيعي",
-      "lat": 21.12,
-      "lng": -11.4,
-      "summary": "دوائر صخرية عملاقة تُرى من الفضاء.",
-      "summaryEn": "Giant rock rings visible from space.",
-      "description": "تكوين جيولوجي دائري قطره نحو 40 كيلومتراً في صحراء آدرار، حلقات صخرية متحدة المركز صارت علامة لرواد الفضاء، ويُزار برحلات صحراوية من وادان أو أطار.",
-      "history": "ظنّه العلماء فوهة نيزك ثم تبين أنه قبة صخرية نحتتها التعرية عبر ملايين السنين.",
-      "importance": "أشهر معلم جيولوجي في الصحراء الكبرى.",
-      "facts": [
-        "قطرها نحو 40 كيلومتراً",
-        "تُرى من محطة الفضاء",
-        "قبة صخرية نحتتها التعرية"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Richat_Structure_ISS030-E-12516.jpg/1280px-Richat_Structure_ISS030-E-12516.jpg",
-          "author": "NASA",
-          "license": "Public domain",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Richat_Structure_ISS030-E-12516.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Richat_Structure_-_SRTM.jpg/1280px-Richat_Structure_-_SRTM.jpg",
-          "author": "NASA/JPL/NIMA",
-          "license": "Public domain",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Richat_Structure_-_SRTM.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/AS09-19-3050_Richat_Structure.jpg/1280px-AS09-19-3050_Richat_Structure.jpg",
-          "author": "James Stuby based on NASA image",
-          "license": "Public domain",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:AS09-19-3050_Richat_Structure.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Richat Structure (Eye of the Sahara)",
-          "url": "https://en.wikipedia.org/wiki/Richat_Structure"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-terjit",
-      "type": "landmark",
-      "name": "واحة ترجيت",
-      "nameEn": "Terjit Oasis",
-      "region": "آدرار",
-      "regionEn": "Adrar",
-      "city": "أطار",
-      "cityEn": "Atar",
-      "category": "طبيعي",
-      "lat": 20.26,
-      "lng": -13.1,
-      "summary": "نخيل وينبوع بين جدران صخرية.",
-      "summaryEn": "Palms and a spring between rock walls.",
-      "description": "وادٍ ضيق مظلل بالنخيل فيه ينبوع دائم وبرك صغيرة بين صخور آدرار، استراحة القوافل والمسافرين على طريق أطار.",
-      "history": "واحة قديمة على طرق آدرار، بيوتها حجرية وطينية بين النخيل.",
-      "importance": "أجمل واحات آدرار وأشهرها للاستراحة.",
-      "facts": [
-        "ينبوع دائم في وادٍ صخري",
-        "نخيل وبيوت حجرية",
-        "على طريق أطار"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Terjit-1.jpg/1280px-Terjit-1.jpg",
-          "author": "Mhaibaa",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Terjit-1.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Oasis_de_Tergit_%2802%29.jpg/1280px-Oasis_de_Tergit_%2802%29.jpg",
-          "author": "Ji-Elle",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Oasis_de_Tergit_%2802%29.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Terjit_oasis%2C_Mauritania_%2846714828272%29.jpg/1280px-Terjit_oasis%2C_Mauritania_%2846714828272%29.jpg",
-          "author": "Valerian Guillot",
-          "license": "CC BY 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Terjit_oasis%2C_Mauritania_%2846714828272%29.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Terjit Oasis",
-          "url": "https://en.wikipedia.org/wiki/Terjit"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-tichit",
-      "type": "landmark",
-      "name": "تيشيت",
-      "nameEn": "Tichit",
-      "region": "تكانت",
-      "regionEn": "Tagant",
-      "city": "تيشيت",
-      "cityEn": "Tichit",
-      "category": "أثري",
-      "lat": 18.44,
-      "lng": -9.49,
-      "summary": "مدينة حجرية بزخارف هندسية على الهضبة.",
-      "summaryEn": "Stone city with geometric carvings on the plateau.",
-      "description": "بيوت حجرية بأبواب مزخرفة بنقوش هندسية ومسجد بمئذنة مربعة، على حافة هضبة تكانت فوق سهل رملي وواحات نخيل.",
-      "history": "تأسست في القرن الثاني عشر محطة قوافل وعلم، وبقيت من أكمل مدن القوافل حفظاً.",
-      "importance": "تراث عالمي ونموذج العمارة الحجرية الموريتانية.",
-      "facts": [
-        "أبواب حجرية مزخرفة",
-        "مئذنة مربعة قديمة",
-        "تراث عالمي منذ 1996"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tichit.jpg/1280px-Tichit.jpg",
-          "author": "Wilson McMakin",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tichit.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tichit_Architecture.jpg/1280px-Tichit_Architecture.jpg",
-          "author": "Wilson McMakin",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tichit_Architecture.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Tichit_date_palms_2.jpg/1280px-Tichit_date_palms_2.jpg",
-          "author": "Wilson McMakin",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tichit_date_palms_2.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Tichit",
-          "url": "https://en.wikipedia.org/wiki/Tichit"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-tidjikja",
-      "type": "landmark",
-      "name": "تجكجة وواحاتها",
-      "nameEn": "Tidjikja and its Oases",
-      "region": "تكانت",
-      "regionEn": "Tagant",
-      "city": "تجكجة",
-      "cityEn": "Tidjikja",
-      "category": "مدينة",
-      "lat": 18.55,
-      "lng": -11.42,
-      "summary": "عاصمة تكانت وسوق التمور والكيطنة.",
-      "summaryEn": "Tagant’s capital, date market and guetna season.",
-      "description": "مدينة واحات على الهضبة بأسواق وأحياء قديمة، وفي الصيف موسم الكيطنة حين تنضج التمور وتجتمع العائلات في الواحات.",
-      "history": "أسسها إدوعلي في القرن السابع عشر مركزاً علمياً وتجارياً في تكانت.",
-      "importance": "قلب تكانت وموسم التمور الموريتاني.",
-      "facts": [
-        "موسم الكيطنة للتمور صيفاً",
-        "واحات نخيل حولها",
-        "مركز علمي قديم"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Tidjikja%2Cmarketstreet.jpg/1280px-Tidjikja%2Cmarketstreet.jpg",
-          "author": "Bertramz",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tidjikja%2Cmarketstreet.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Tidjikja%2Chill1.jpg/1280px-Tidjikja%2Chill1.jpg",
-          "author": "Bertramz",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tidjikja%2Chill1.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Tidjikja-Dates_market.jpg/1280px-Tidjikja-Dates_market.jpg",
-          "author": "Magharebia",
-          "license": "CC BY 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tidjikja-Dates_market.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Tidjikja and its Oases",
-          "url": "https://en.wikipedia.org/wiki/Tidjikja"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-oualata",
-      "type": "landmark",
-      "name": "ولاتة",
-      "nameEn": "Oualata",
-      "region": "الحوض الشرقي",
-      "regionEn": "Hodh Ech Chargui",
-      "city": "ولاتة",
-      "cityEn": "Oualata",
-      "category": "أثري",
-      "lat": 17.3,
-      "lng": -7.02,
-      "summary": "مدينة طينية مزخرفة بالألوان في الشرق.",
-      "summaryEn": "Painted mud-brick city in the east.",
-      "description": "بيوت طينية بواجهات مزخرفة برسوم هندسية ملونة ترسمها النساء، ومسجد بمئذنة، في أقصى الشرق على طرق القوافل إلى تمبكتو.",
-      "history": "ازدهرت من القرن الثالث عشر وريثة لكومبي صالح ومركز علم وتجارة.",
-      "importance": "تراث عالمي وأجمل زخارف الطين في موريتانيا.",
-      "facts": [
-        "واجهات طينية مزخرفة ملونة",
-        "على طريق تمبكتو القديم",
-        "تراث عالمي منذ 1996"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Oualata_02.jpg/1280px-Oualata_02.jpg",
-          "author": "c.hug",
-          "license": "CC BY-SA 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Oualata_02.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Oualata_Mosque.jpg/1280px-Oualata_Mosque.jpg",
-          "author": "Kurt Dundy",
-          "license": "CC BY 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Oualata_Mosque.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/View_of_Oualata_1.jpg/1280px-View_of_Oualata_1.jpg",
-          "author": "Kurt Dundy",
-          "license": "CC BY 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Oualata_1.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Oualata",
-          "url": "https://en.wikipedia.org/wiki/Oualata"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-koumbi-saleh",
-      "type": "landmark",
-      "name": "كومبي صالح",
-      "nameEn": "Koumbi Saleh",
-      "region": "الحوض الشرقي",
-      "regionEn": "Hodh Ech Chargui",
-      "city": "النعمة",
-      "cityEn": "Nema",
-      "category": "أثري",
-      "lat": 15.77,
-      "lng": -7.97,
-      "summary": "أطلال عاصمة إمبراطورية غانا القديمة.",
-      "summaryEn": "Ruins of the ancient Ghana Empire capital.",
-      "description": "تلال أطلال مدينة حجرية واسعة بمسجد ومقابر في سهل شرقي، يُعتقد أنها عاصمة إمبراطورية غانا (واغادو) التي سيطرت على تجارة ذهب غرب أفريقيا.",
-      "history": "ازدهرت بين القرنين التاسع والحادي عشر ثم تراجعت مع صعود المرابطين ومدن جديدة كولاتة.",
-      "importance": "شاهد أقدم إمبراطوريات غرب أفريقيا.",
-      "facts": [
-        "عاصمة غانا القديمة على الأرجح",
-        "أطلال مدينة ومسجد واسعة",
-        "تجارة ذهب غرب أفريقيا"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Archaeological_site_of_Koumbi_Saleh.jpg/1280px-Archaeological_site_of_Koumbi_Saleh.jpg",
-          "author": "Chloé Capel",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Archaeological_site_of_Koumbi_Saleh.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Satellite_view_of_part_of_the_western_necropolis_of_Koumbi_Saleh_showing_the_density_of_funerary_structures.jpg/1280px-Satellite_view_of_part_of_the_western_necropolis_of_Koumbi_Saleh_showing_the_density_of_funerary_structures.jpg",
-          "author": "Chloé Capel",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Satellite_view_of_part_of_the_western_necropolis_of_Koumbi_Saleh_showing_the_density_of_funerary_structures.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Koumbi Saleh",
-          "url": "https://en.wikipedia.org/wiki/Koumbi_Saleh"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-banc-arguin",
-      "type": "landmark",
-      "name": "محمية حوض آرغين",
-      "nameEn": "Banc d’Arguin National Park",
-      "region": "دخلة نواذيبو",
-      "regionEn": "Dakhlet Nouadhibou",
-      "city": "نواذيبو",
-      "cityEn": "Nouadhibou",
-      "category": "طبيعي",
-      "lat": 20.2,
-      "lng": -16.5,
-      "summary": "ملايين الطيور المهاجرة وقوارب الإمراغن.",
-      "summaryEn": "Millions of migrant birds and Imraguen sailboats.",
-      "description": "مياه ضحلة وجزر رملية وأعشاب بحرية تستقبل ملايين الطيور المهاجرة من أوروبا، وصيادو الإمراغن بقوارب شراعية تقليدية، وقرى كإويك على الشاطئ.",
-      "history": "أُنشئت المحمية عام 1976 وأُدرجت تراثاً عالمياً عام 1989.",
-      "importance": "من أهم محميات الطيور الساحلية في العالم.",
-      "facts": [
-        "تراث عالمي منذ 1989",
-        "ملايين الطيور المهاجرة شتاءً",
-        "صيد تقليدي بقوارب شراعية"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/PNBA_43.JPG/1280px-PNBA_43.JPG",
-          "author": "Kokopelado",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:PNBA_43.JPG"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Banc_d%27Arguin_National_Park_banner.jpg/1280px-Banc_d%27Arguin_National_Park_banner.jpg",
-          "author": "Kokopelado",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Banc_d%27Arguin_National_Park_banner.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Iwik._Village_du_Banc_d%27Arguin_en_Mauritanie.jpg/1280px-Iwik._Village_du_Banc_d%27Arguin_en_Mauritanie.jpg",
-          "author": "Boada549",
-          "license": "CC BY 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Iwik._Village_du_Banc_d%27Arguin_en_Mauritanie.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Banc d’Arguin National Park",
-          "url": "https://en.wikipedia.org/wiki/Banc_d%27Arguin_National_Park"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-nouadhibou",
-      "type": "landmark",
-      "name": "نواذيبو ورأس نواذيبو",
-      "nameEn": "Nouadhibou and Cap Blanc",
-      "region": "دخلة نواذيبو",
-      "regionEn": "Dakhlet Nouadhibou",
-      "city": "نواذيبو",
-      "cityEn": "Nouadhibou",
-      "category": "مدينة",
-      "lat": 20.93,
-      "lng": -17.03,
-      "summary": "ميناء الحديد والصيد وكلاب البحر.",
-      "summaryEn": "Iron and fishing port with monk seals.",
-      "description": "العاصمة الاقتصادية على شبه جزيرة أطلسية: ميناء حديد يصل إليه أطول قطار في العالم من الزويرات، وميناء صيد، وعند رأس نواذيبو كهوف كلاب البحر المتوسطية النادرة.",
-      "history": "نشأت مستعمرة صيد فرنسية ثم صارت منفذ حديد موريتانيا إلى العالم.",
-      "importance": "بوابة موريتانيا الاقتصادية والبحرية.",
-      "facts": [
-        "قطار الحديد من الزويرات من أطول قطارات العالم",
-        "كلاب بحر نادرة عند الرأس",
-        "ميناء صيد وحديد"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Nouadhibou_port.jpg/1280px-Nouadhibou_port.jpg",
-          "author": "Tinga more",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Nouadhibou_port.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nouadhibou%2CPortArtisanal1.jpg/1280px-Nouadhibou%2CPortArtisanal1.jpg",
-          "author": "Bertramz",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Nouadhibou%2CPortArtisanal1.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Cap_Blanc_Mauritania.jpg/1280px-Cap_Blanc_Mauritania.jpg",
-          "author": "Ammar Hassan",
-          "license": "CC BY 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Cap_Blanc_Mauritania.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Nouadhibou and Cap Blanc",
-          "url": "https://en.wikipedia.org/wiki/Nouadhibou"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-kiffa",
-      "type": "landmark",
-      "name": "كيفة وخرزها",
-      "nameEn": "Kiffa and its Beads",
-      "region": "لعصابة",
-      "regionEn": "Assaba",
-      "city": "كيفة",
-      "cityEn": "Kiffa",
-      "category": "ثقافي",
-      "lat": 16.62,
-      "lng": -11.4,
-      "summary": "مدينة الخرز الزجاجي على طريق الأمل.",
-      "summaryEn": "Glass-bead city on the Road of Hope.",
-      "description": "مدينة وسطى بأسواق نابضة تشتهر بخرز كيفة الزجاجي الملون الذي تصنعه النساء بزخارف تقليدية ويُقتنى في غرب أفريقيا.",
-      "history": "كيفة محطة قديمة على طريق الأمل الرابط العاصمة بالشرق.",
-      "importance": "حرفة خرز فريدة ومدينة محورية في الوسط.",
-      "facts": [
-        "خرز زجاجي ملون تقليدي",
-        "على طريق الأمل",
-        "أسواق مواشي وحبوب"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Kiffa_mauritania.jpg/1280px-Kiffa_mauritania.jpg",
-          "author": "Toksave",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kiffa_mauritania.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kiffa_market.jpg/1280px-Kiffa_market.jpg",
-          "author": "bob rayner",
-          "license": "CC BY 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kiffa_market.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kiffa_beads%2C_contemporary.jpg/1280px-Kiffa_beads%2C_contemporary.jpg",
-          "author": "EvelynS",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kiffa_beads%2C_contemporary.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Kiffa and its Beads",
-          "url": "https://en.wikipedia.org/wiki/Kiffa"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-aleg",
-      "type": "landmark",
-      "name": "ألاك",
-      "nameEn": "Aleg",
-      "region": "لبراكنة",
-      "regionEn": "Brakna",
-      "city": "ألاك",
-      "cityEn": "Aleg",
-      "category": "مدينة",
-      "lat": 17.05,
-      "lng": -13.91,
-      "summary": "محطة مسافرين وأسواق على طريق الأمل.",
-      "summaryEn": "Travellers’ stop and markets on the Road of Hope.",
-      "description": "عاصمة لبراكنة مدينة محطة بين نواكشوط والجنوب والشرق، بأسواق ومطاعم لحوم مشوية تستقبل المسافرين على طريق الأمل.",
-      "history": "نشأت محطة إدارية وتجارية في منطقة رعوية وزراعية قرب النهر.",
-      "importance": "بوابة الجنوب الموريتاني على الطريق الرئيس.",
-      "facts": [
-        "عاصمة ولاية لبراكنة",
-        "محطة على طريق الأمل",
-        "أسواق مواشي"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Aleg_mauritania.jpg/1280px-Aleg_mauritania.jpg",
-          "author": "Toksave",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Aleg_mauritania.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Aleg%2Cmain-street.jpg/1280px-Aleg%2Cmain-street.jpg",
-          "author": "Bertramz",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Aleg%2Cmain-street.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aleg%2Cmeat-restaurant.jpg/1280px-Aleg%2Cmeat-restaurant.jpg",
-          "author": "Bertramz",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Aleg%2Cmeat-restaurant.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Aleg",
-          "url": "https://en.wikipedia.org/wiki/Aleg,_Mauritania"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-diawling",
-      "type": "landmark",
-      "name": "محمية دياولينغ",
-      "nameEn": "Diawling National Park",
-      "region": "اترارزة",
-      "regionEn": "Trarza",
-      "city": "روصو",
-      "cityEn": "Rosso",
-      "category": "طبيعي",
-      "lat": 16.35,
-      "lng": -16.3,
-      "summary": "أراضي نهر السنغال الرطبة والطيور.",
-      "summaryEn": "Senegal River wetlands and birds.",
-      "description": "دلتا نهر السنغال بمستنقعات ومانغروف وبحيرات تستقبل طيوراً مهاجرة وخنازير برية وتماسيح، وصيادون تقليديون في أحواض بيل ودياولينغ قرب روصو.",
-      "history": "أُنشئت عام 1991 لتعويض آثار سد دياما على بيئة الدلتا.",
-      "importance": "وجه موريتانيا الأخضر النهري مقابل صحرائها.",
-      "facts": [
-        "دلتا نهر السنغال",
-        "طيور مهاجرة ومانغروف",
-        "قرب روصو معبر السنغال"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Bell_Sud-Ouest_PND.jpg/1280px-Bell_Sud-Ouest_PND.jpg",
-          "author": "En haut",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Bell_Sud-Ouest_PND.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/P%C3%AAcheur_Taghr%C3%A9dient.jpg/1280px-P%C3%AAcheur_Taghr%C3%A9dient.jpg",
-          "author": "PND",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:P%C3%AAcheur_Taghr%C3%A9dient.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Diawling National Park",
-          "url": "https://en.wikipedia.org/wiki/Diawling_National_Park"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
+    "food": {
+     "title": "الكسكس والأتاي",
+     "text": "الكسكس باللحم أو السمك، وشاي الأتاي الأخضر بثلاث كؤوس متتابعة."
     }
-  ],
-  "hotels": [
-    {
-      "id": "mr-sheraton-nouakchott",
-      "type": "hotel",
-      "name": "فندق شيراتون نواكشوط",
-      "nameEn": "Sheraton Nouakchott Hotel",
-      "region": "نواكشوط",
-      "regionEn": "Nouakchott",
-      "city": "نواكشوط",
-      "cityEn": "Nouakchott",
-      "category": "فندق",
-      "lat": 18.09,
-      "lng": -15.99,
-      "summary": "فندق دولي في حي تفرغ زينة الدبلوماسي.",
-      "summaryEn": "International hotel in Tevragh Zeina diplomatic district.",
-      "description": "يقع فندق شيراتون نواكشوط في نواكشوط ضمن منطقة نواكشوط. من أحدث فنادق العاصمة الدولية قرب السفارات والوزارات. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في نواكشوط يستقبل زوار منطقة نواكشوط.",
-      "importance": "خيار إقامة لزوار نواكشوط ومعالم نواكشوط.",
-      "facts": [
-        "يقع في نواكشوط",
-        "ضمن منطقة نواكشوط",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Wikipedia – Nouakchott",
-          "url": "https://en.wikipedia.org/wiki/Nouakchott"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-fasq-nouakchott",
-      "type": "hotel",
-      "name": "فندق فاسق نواكشوط",
-      "nameEn": "FASQ Hotel Nouakchott",
-      "region": "نواكشوط",
-      "regionEn": "Nouakchott",
-      "city": "نواكشوط",
-      "cityEn": "Nouakchott",
-      "category": "فندق",
-      "lat": 18.095,
-      "lng": -15.995,
-      "summary": "فندق فاخر في تفرغ زينة.",
-      "summaryEn": "Luxury hotel in Tevragh Zeina.",
-      "description": "يقع فندق فاسق نواكشوط في نواكشوط ضمن منطقة نواكشوط. يُوصف بأنه من أفخم فنادق العاصمة بخدمات راقية وحمام تقليدي. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في نواكشوط يستقبل زوار منطقة نواكشوط.",
-      "importance": "خيار إقامة لزوار نواكشوط ومعالم نواكشوط.",
-      "facts": [
-        "يقع في نواكشوط",
-        "ضمن منطقة نواكشوط",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Wikipedia – Nouakchott",
-          "url": "https://en.wikipedia.org/wiki/Nouakchott"
-        }
-      ],
-      "stars": 5,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-azalai-nouakchott",
-      "type": "hotel",
-      "name": "فندق أزلاي نواكشوط",
-      "nameEn": "Azalaï Hotel Nouakchott",
-      "region": "نواكشوط",
-      "regionEn": "Nouakchott",
-      "city": "نواكشوط",
-      "cityEn": "Nouakchott",
-      "category": "فندق",
-      "lat": 18.086,
-      "lng": -15.976,
-      "summary": "فندق وسط المدينة على شارع جمال عبد الناصر.",
-      "summaryEn": "Downtown hotel on Gamal Abdel Nasser Avenue.",
-      "description": "يقع فندق أزلاي نواكشوط في نواكشوط ضمن منطقة نواكشوط. فندق سلسلة أزلاي الأفريقية بحديقة ومسبح قرب البريد المركزي والأسواق. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في نواكشوط يستقبل زوار منطقة نواكشوط.",
-      "importance": "خيار إقامة لزوار نواكشوط ومعالم نواكشوط.",
-      "facts": [
-        "يقع في نواكشوط",
-        "ضمن منطقة نواكشوط",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Wikipedia – Nouakchott",
-          "url": "https://en.wikipedia.org/wiki/Nouakchott"
-        }
-      ],
-      "stars": 4,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-tfeila-nouakchott",
-      "type": "hotel",
-      "name": "فندق طفيلة نواكشوط",
-      "nameEn": "Hotel Tfeila Nouakchott",
-      "region": "نواكشوط",
-      "regionEn": "Nouakchott",
-      "city": "نواكشوط",
-      "cityEn": "Nouakchott",
-      "category": "فندق",
-      "lat": 18.1,
-      "lng": -15.99,
-      "summary": "فندق أعمال في تفرغ زينة.",
-      "summaryEn": "Business hotel in Tevragh Zeina.",
-      "description": "يقع فندق طفيلة نواكشوط في نواكشوط ضمن منطقة نواكشوط. فندق أعمال بمسبح ونخيل قرب السفارات، كان نوفوتيل سابقاً. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في نواكشوط يستقبل زوار منطقة نواكشوط.",
-      "importance": "خيار إقامة لزوار نواكشوط ومعالم نواكشوط.",
-      "facts": [
-        "يقع في نواكشوط",
-        "ضمن منطقة نواكشوط",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Wikipedia – Nouakchott",
-          "url": "https://en.wikipedia.org/wiki/Nouakchott"
-        }
-      ],
-      "stars": 4,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-halima-nouakchott",
-      "type": "hotel",
-      "name": "فندق حليمة نواكشوط",
-      "nameEn": "Hotel Halima Nouakchott",
-      "region": "نواكشوط",
-      "regionEn": "Nouakchott",
-      "city": "نواكشوط",
-      "cityEn": "Nouakchott",
-      "category": "فندق",
-      "lat": 18.088,
-      "lng": -15.985,
-      "summary": "فندق معروف في تفرغ زينة.",
-      "summaryEn": "Well-known hotel in Tevragh Zeina.",
-      "description": "يقع فندق حليمة نواكشوط في نواكشوط ضمن منطقة نواكشوط. فندق راقٍ بغرف واسعة ومطعم، من خيارات العاصمة المعروفة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في نواكشوط يستقبل زوار منطقة نواكشوط.",
-      "importance": "خيار إقامة لزوار نواكشوط ومعالم نواكشوط.",
-      "facts": [
-        "يقع في نواكشوط",
-        "ضمن منطقة نواكشوط",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Wikipedia – Nouakchott",
-          "url": "https://en.wikipedia.org/wiki/Nouakchott"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-azalai-nouadhibou",
-      "type": "hotel",
-      "name": "فندق أزلاي نواذيبو",
-      "nameEn": "Azalaï Hotel Nouadhibou",
-      "region": "دخلة نواذيبو",
-      "regionEn": "Dakhlet Nouadhibou",
-      "city": "نواذيبو",
-      "cityEn": "Nouadhibou",
-      "category": "فندق",
-      "lat": 20.93,
-      "lng": -17.02,
-      "summary": "فندق على خليج نواذيبو.",
-      "summaryEn": "Hotel on Nouadhibou bay.",
-      "description": "يقع فندق أزلاي نواذيبو في نواذيبو ضمن منطقة دخلة نواذيبو. من أبرز فنادق المدينة الاقتصادية بإطلالة بحرية وخدمات أعمال. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في نواذيبو يستقبل زوار منطقة دخلة نواذيبو.",
-      "importance": "خيار إقامة لزوار نواذيبو ومعالم دخلة نواذيبو.",
-      "facts": [
-        "يقع في نواذيبو",
-        "ضمن منطقة دخلة نواذيبو",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Wikipedia – Nouadhibou",
-          "url": "https://en.wikipedia.org/wiki/Nouadhibou"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "mr-monotel-nouadhibou",
-      "type": "hotel",
-      "name": "فندق مونوتيل نواذيبو",
-      "nameEn": "Monotel Nouadhibou",
-      "region": "دخلة نواذيبو",
-      "regionEn": "Dakhlet Nouadhibou",
-      "city": "نواذيبو",
-      "cityEn": "Nouadhibou",
-      "category": "فندق",
-      "lat": 20.9,
-      "lng": -17.05,
-      "summary": "فندق في كانصادو على الخليج.",
-      "summaryEn": "Hotel in Cansado on the bay.",
-      "description": "يقع فندق مونوتيل نواذيبو في نواذيبو ضمن منطقة دخلة نواذيبو. فندق معروف في حي كانصادو قرب الشاطئ والميناء. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في نواذيبو يستقبل زوار منطقة دخلة نواذيبو.",
-      "importance": "خيار إقامة لزوار نواذيبو ومعالم دخلة نواذيبو.",
-      "facts": [
-        "يقع في نواذيبو",
-        "ضمن منطقة دخلة نواذيبو",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Wikipedia – Nouadhibou",
-          "url": "https://en.wikipedia.org/wiki/Nouadhibou"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الأوقية الموريتانية (MRU)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/mr/region-adrar.opus",
+     "webFile": true
     }
-  ],
+   }
+  },
+  {
+   "name": "تكانت",
+   "nameEn": "Tagant",
+   "capital": "تجكجة",
+   "capitalEn": "Tidjikja",
+   "about": "هضبة وواحات نخيل فيها تجكجة وتيشيت الحجرية، محطة قوافل قديمة بين الشمال والجنوب وموسم تمور شهير.",
+   "lat": 18.55,
+   "lng": -11.42,
+   "tagline": "واحات النخيل وتيشيت",
+   "taglineEn": "Palm oases and Tichit",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tichit.jpg/1280px-Tichit.jpg",
+     "author": "Wilson McMakin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tichit.jpg",
+     "placeName": "تيشيت"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Tidjikja%2Cmarketstreet.jpg/1280px-Tidjikja%2Cmarketstreet.jpg",
+     "author": "Bertramz",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tidjikja%2Cmarketstreet.jpg",
+     "placeName": "سوق تجكجة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tichit_Architecture.jpg/1280px-Tichit_Architecture.jpg",
+     "author": "Wilson McMakin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tichit_Architecture.jpg",
+     "placeName": "عمارة تيشيت"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Tidjikja-Dates_market.jpg/1280px-Tidjikja-Dates_market.jpg",
+     "author": "Magharebia",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tidjikja-Dates_market.jpg",
+     "placeName": "سوق التمور بتجكجة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الدراعة والملحفة",
+     "text": "الدراعة المطرزة واللثام للرجال والملحفة الملونة للنساء، زي الصحراء الأنيق."
+    },
+    "food": {
+     "title": "التمر والكسكس",
+     "text": "تمور تكانت في موسم الكيطنة، وكسكس باللحم في المناسبات."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/mr/region-tagant.opus",
+     "webFile": true
+    }
+   }
+  },
+  {
+   "name": "الحوض الشرقي",
+   "nameEn": "Hodh Ech Chargui",
+   "capital": "النعمة",
+   "capitalEn": "Nema",
+   "about": "أقصى شرق البلاد على حدود مالي، فيه ولاتة المزخرفة وأطلال كومبي صالح عاصمة غانا القديمة وطريق الأمل.",
+   "lat": 16.62,
+   "lng": -7.25,
+   "tagline": "ولاتة وكومبي صالح",
+   "taglineEn": "Oualata and Koumbi Saleh",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Oualata_02.jpg/1280px-Oualata_02.jpg",
+     "author": "c.hug",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Oualata_02.jpg",
+     "placeName": "ولاتة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Oualata_Mosque.jpg/1280px-Oualata_Mosque.jpg",
+     "author": "Kurt Dundy",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Oualata_Mosque.jpg",
+     "placeName": "مسجد ولاتة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/View_of_Oualata_1.jpg/1280px-View_of_Oualata_1.jpg",
+     "author": "Kurt Dundy",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Oualata_1.jpg",
+     "placeName": "ولاتة من الأعلى"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Archaeological_site_of_Koumbi_Saleh.jpg/1280px-Archaeological_site_of_Koumbi_Saleh.jpg",
+     "author": "Chloé Capel",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Archaeological_site_of_Koumbi_Saleh.jpg",
+     "placeName": "كومبي صالح"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الدراعة والملحفة",
+     "text": "الدراعة المطرزة واللثام للرجال والملحفة الملونة للنساء، زي الصحراء الأنيق."
+    },
+    "food": {
+     "title": "الكسكس والأتاي",
+     "text": "الكسكس باللحم أو السمك، وشاي الأتاي الأخضر بثلاث كؤوس متتابعة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/mr/region-hodh-ech-chargui.opus",
+     "webFile": true
+    }
+   }
+  },
+  {
+   "name": "دخلة نواذيبو",
+   "nameEn": "Dakhlet Nouadhibou",
+   "capital": "نواذيبو",
+   "capitalEn": "Nouadhibou",
+   "about": "شبه جزيرة على الأطلسي فيها العاصمة الاقتصادية وميناء الصيد والحديد، وقربها محمية حوض آرغين ورأس نواذيبو وكلاب البحر.",
+   "lat": 20.93,
+   "lng": -17.03,
+   "tagline": "ميناء الحديد والصيد",
+   "taglineEn": "Iron and fishing port",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Nouadhibou_port.jpg/1280px-Nouadhibou_port.jpg",
+     "author": "Tinga more",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nouadhibou_port.jpg",
+     "placeName": "ميناء نواذيبو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/PNBA_43.JPG/1280px-PNBA_43.JPG",
+     "author": "Kokopelado",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:PNBA_43.JPG",
+     "placeName": "حوض آرغين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Cap_Blanc_Mauritania.jpg/1280px-Cap_Blanc_Mauritania.jpg",
+     "author": "Ammar Hassan",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cap_Blanc_Mauritania.jpg",
+     "placeName": "رأس نواذيبو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Iwik._Village_du_Banc_d%27Arguin_en_Mauritanie.jpg/1280px-Iwik._Village_du_Banc_d%27Arguin_en_Mauritanie.jpg",
+     "author": "Boada549",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Iwik._Village_du_Banc_d%27Arguin_en_Mauritanie.jpg",
+     "placeName": "قرية إويك"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الدراعة والملحفة",
+     "text": "الدراعة المطرزة واللثام للرجال والملحفة الملونة للنساء، زي الصحراء الأنيق."
+    },
+    "food": {
+     "title": "سمك نواذيبو",
+     "text": "أسماك الأطلسي الغنية: مشوية ومقلية مع الأرز، من أغنى مصايد العالم."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/mr/region-dakhlet-nouadhibou.opus",
+     "webFile": true
+    }
+   }
+  },
+  {
+   "name": "لعصابة",
+   "nameEn": "Assaba",
+   "capital": "كيفة",
+   "capitalEn": "Kiffa",
+   "about": "وسط جنوبي فيه كيفة، مدينة الخرز الزجاجي الشهير ومحطة على طريق الأمل بين نواكشوط والشرق.",
+   "lat": 16.62,
+   "lng": -11.4,
+   "tagline": "كيفة وخرزها الزجاجي",
+   "taglineEn": "Kiffa and its glass beads",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Kiffa_mauritania.jpg/1280px-Kiffa_mauritania.jpg",
+     "author": "Toksave",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kiffa_mauritania.jpg",
+     "placeName": "كيفة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kiffa_market.jpg/1280px-Kiffa_market.jpg",
+     "author": "bob rayner",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kiffa_market.jpg",
+     "placeName": "سوق كيفة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kiffa_beads%2C_contemporary.jpg/1280px-Kiffa_beads%2C_contemporary.jpg",
+     "author": "EvelynS",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kiffa_beads%2C_contemporary.jpg",
+     "placeName": "خرز كيفة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الدراعة والملحفة",
+     "text": "الدراعة المطرزة واللثام للرجال والملحفة الملونة للنساء، زي الصحراء الأنيق."
+    },
+    "food": {
+     "title": "الكسكس والأتاي",
+     "text": "الكسكس باللحم أو السمك، وشاي الأتاي الأخضر بثلاث كؤوس متتابعة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/mr/region-assaba.opus",
+     "webFile": true
+    }
+   }
+  },
+  {
+   "name": "لبراكنة",
+   "nameEn": "Brakna",
+   "capital": "ألاك",
+   "capitalEn": "Aleg",
+   "about": "ولاية على طريق الأمل ونهر السنغال جزئياً، عاصمتها ألاك محطة مسافرين وأسواق مواشي بين العاصمة والجنوب.",
+   "lat": 17.05,
+   "lng": -13.91,
+   "tagline": "محطة طريق الأمل",
+   "taglineEn": "Stop on the Road of Hope",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Aleg_mauritania.jpg/1280px-Aleg_mauritania.jpg",
+     "author": "Toksave",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aleg_mauritania.jpg",
+     "placeName": "ألاك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Aleg%2Cmain-street.jpg/1280px-Aleg%2Cmain-street.jpg",
+     "author": "Bertramz",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aleg%2Cmain-street.jpg",
+     "placeName": "شارع ألاك الرئيس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aleg%2Cmeat-restaurant.jpg/1280px-Aleg%2Cmeat-restaurant.jpg",
+     "author": "Bertramz",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aleg%2Cmeat-restaurant.jpg",
+     "placeName": "مطعم لحوم بألاك"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الدراعة والملحفة",
+     "text": "الدراعة المطرزة واللثام للرجال والملحفة الملونة للنساء، زي الصحراء الأنيق."
+    },
+    "food": {
+     "title": "الكسكس والأتاي",
+     "text": "الكسكس باللحم أو السمك، وشاي الأتاي الأخضر بثلاث كؤوس متتابعة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/mr/region-brakna.opus",
+     "webFile": true
+    }
+   }
+  },
+  {
+   "name": "اترارزة",
+   "nameEn": "Trarza",
+   "capital": "روصو",
+   "capitalEn": "Rosso",
+   "about": "ضفة نهر السنغال الخضراء: روصو المعبر إلى السنغال، ومحمية دياولينغ للأراضي الرطبة والطيور، وأرز الجنوب.",
+   "lat": 16.51,
+   "lng": -15.81,
+   "tagline": "نهر السنغال ودياولينغ",
+   "taglineEn": "Senegal River and Diawling",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Bell_Sud-Ouest_PND.jpg/1280px-Bell_Sud-Ouest_PND.jpg",
+     "author": "En haut",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bell_Sud-Ouest_PND.jpg",
+     "placeName": "محمية دياولينغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mauritanian_Ship_on_the_Senegal%27s_River-_Rosso.jpg/1280px-Mauritanian_Ship_on_the_Senegal%27s_River-_Rosso.jpg",
+     "author": "Isselmou Sidi",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mauritanian_Ship_on_the_Senegal%27s_River-_Rosso.jpg",
+     "placeName": "نهر السنغال بروصو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/P%C3%AAcheur_Taghr%C3%A9dient.jpg/1280px-P%C3%AAcheur_Taghr%C3%A9dient.jpg",
+     "author": "PND",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:P%C3%AAcheur_Taghr%C3%A9dient.jpg",
+     "placeName": "صيادو دياولينغ"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الدراعة والملحفة",
+     "text": "الدراعة المطرزة واللثام للرجال والملحفة الملونة للنساء، زي الصحراء الأنيق."
+    },
+    "food": {
+     "title": "أرز الجنوب",
+     "text": "تشيبوديين والأرز المحلي من حقول النهر مع السمك النهري."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/mr/region-trarza.opus",
+     "webFile": true
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "mr-nouakchott-fish-port",
+   "type": "landmark",
+   "name": "ميناء الصيد التقليدي بنواكشوط",
+   "nameEn": "Nouakchott Fish Port",
+   "region": "نواكشوط",
+   "regionEn": "Nouakchott",
+   "city": "نواكشوط",
+   "cityEn": "Nouakchott",
+   "category": "ثقافي",
+   "lat": 18.09,
+   "lng": -16.03,
+   "summary": "مئات القوارب الملونة تعود بصيد الأطلسي.",
+   "summaryEn": "Hundreds of colourful pirogues landing Atlantic fish.",
+   "description": "عند الغروب تعود قوارب الصيد الخشبية الملونة بأسماك الأطلسي إلى الشاطئ، فيحملها العمال إلى سوق السمك الصاخب، مشهد من أنشط موانئ الصيد التقليدي في غرب أفريقيا.",
+   "history": "نواكشوط أُسست عاصمة عام 1958 قرية صيد صغيرة، وبقي ميناؤها التقليدي قلبها البحري.",
+   "importance": "أشهر مشهد حي في العاصمة الموريتانية.",
+   "facts": [
+    "قوارب خشبية ملونة بالمئات",
+    "سوق سمك على الشاطئ مباشرة",
+    "أفضل وقت عند عودة القوارب عصراً"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Port_de_peche_Nouakchott.jpg/1280px-Port_de_peche_Nouakchott.jpg",
+     "author": "Hugues",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Port_de_peche_Nouakchott.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Fish_market_in_Nouakchott_-_Mauritania.jpg/1280px-Fish_market_in_Nouakchott_-_Mauritania.jpg",
+     "author": "Uzabiaga",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fish_market_in_Nouakchott_-_Mauritania.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Nouakchott%2Cfish2.jpg/1280px-Nouakchott%2Cfish2.jpg",
+     "author": "Bertramz",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nouakchott%2Cfish2.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Nouakchott Fish Port",
+     "url": "https://en.wikipedia.org/wiki/Nouakchott"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-nouakchott-fish-port.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-nouakchott-fish-port.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-saudi-mosque",
+   "type": "landmark",
+   "name": "الجامع السعودي بنواكشوط",
+   "nameEn": "Saudi Mosque, Nouakchott",
+   "region": "نواكشوط",
+   "regionEn": "Nouakchott",
+   "city": "نواكشوط",
+   "cityEn": "Nouakchott",
+   "category": "ديني",
+   "lat": 18.083,
+   "lng": -15.98,
+   "summary": "أكبر مساجد العاصمة بمئذنته الشاهقة.",
+   "summaryEn": "The capital’s largest mosque with its tall minaret.",
+   "description": "مسجد كبير في وسط نواكشوط بمئذنة ترى من بعيد، مركز صلاة وعلم في العاصمة وملتقى أهلها في رمضان والجمع.",
+   "history": "بُني بتمويل سعودي في السبعينيات وصار معلماً للعاصمة الفتية.",
+   "importance": "المعلم الديني الأبرز في نواكشوط.",
+   "facts": [
+    "من أكبر مساجد موريتانيا",
+    "مئذنة شاهقة في وسط العاصمة",
+    "مركز علم وصلاة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Saudi_Mosque_Nouakchott.jpg/1280px-Saudi_Mosque_Nouakchott.jpg",
+     "author": "Magharebia",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Saudi_Mosque_Nouakchott.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Grand_Saudi_Mosque_%2815143368306%29.jpg/1280px-Grand_Saudi_Mosque_%2815143368306%29.jpg",
+     "author": "Ammar Hassan",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Saudi_Mosque_%2815143368306%29.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Saudi_mosque_in_Nouakchott.jpg/1280px-Saudi_mosque_in_Nouakchott.jpg",
+     "author": "Initsogan",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Saudi_mosque_in_Nouakchott.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Saudi Mosque, Nouakchott",
+     "url": "https://en.wikipedia.org/wiki/Nouakchott"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-saudi-mosque.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-saudi-mosque.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-chinguetti",
+   "type": "landmark",
+   "name": "شنقيط",
+   "nameEn": "Chinguetti",
+   "region": "آدرار",
+   "regionEn": "Adrar",
+   "city": "شنقيط",
+   "cityEn": "Chinguetti",
+   "category": "أثري",
+   "lat": 20.46,
+   "lng": -12.36,
+   "summary": "مدينة المخطوطات والمئذنة الحجرية.",
+   "summaryEn": "City of manuscripts and the stone minaret.",
+   "description": "مدينة حجرية تزحف عليها الكثبان، مسجدها بمئذنة مربعة من القرن الثالث عشر، ومكتبات عائلية تحفظ آلاف المخطوطات في الفقه والفلك واللغة، وكانت محطة قوافل وحجاج إلى مكة.",
+   "history": "أسستها قبائل صنهاجة وازدهرت من القرن الثالث عشر مركزاً تجارياً وعلمياً سمّى البلاد كلها باسمه قديماً: بلاد شنقيط.",
+   "importance": "تراث عالمي ورمز الهوية العلمية الموريتانية.",
+   "facts": [
+    "مئذنة حجرية مربعة قديمة",
+    "مكتبات مخطوطات عائلية",
+    "كانت تسمى البلاد بلاد شنقيط"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg/1280px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg",
+     "author": "Mohamed Natti",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Quran_in_Chinguetti.jpg/1280px-Quran_in_Chinguetti.jpg",
+     "author": "Dr. Ondřej Havelka (cestovatel)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Quran_in_Chinguetti.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Men_with_camels_at_the_Moorish_Chinguetti.jpg/1280px-Men_with_camels_at_the_Moorish_Chinguetti.jpg",
+     "author": "Dr. Ondřej Havelka (cestovatel)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Men_with_camels_at_the_Moorish_Chinguetti.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Chinguetti",
+     "url": "https://en.wikipedia.org/wiki/Chinguetti"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-chinguetti.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-chinguetti.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-ouadane",
+   "type": "landmark",
+   "name": "وادان",
+   "nameEn": "Ouadane",
+   "region": "آدرار",
+   "regionEn": "Adrar",
+   "city": "وادان",
+   "cityEn": "Ouadane",
+   "category": "أثري",
+   "lat": 20.93,
+   "lng": -11.62,
+   "summary": "مدينة حجرية على حافة الهضبة.",
+   "summaryEn": "Stone city on the plateau edge.",
+   "description": "أطلال مدينة حجرية متدرجة على سفح هضبة آدرار بمسجد ومئذنة، كانت مركز تجارة الذهب والملح والتمر ومحطة قوافل بين الشمال والجنوب.",
+   "history": "تأسست في القرن الثاني عشر وازدهرت حتى القرن السادس عشر، وزارها رحالة أوروبيون مبكرون.",
+   "importance": "إحدى مدن القوافل الأربع في التراث العالمي.",
+   "facts": [
+    "مدينة حجرية متدرجة على الهضبة",
+    "تجارة ذهب وملح وتمر",
+    "تراث عالمي منذ 1996"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/OuadaneOldTown1.jpg/1280px-OuadaneOldTown1.jpg",
+     "author": "Clemens Schmillen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:OuadaneOldTown1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Ouadane_1997_11.jpg/1280px-Ouadane_1997_11.jpg",
+     "author": "LBM1948",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ouadane_1997_11.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/OuadaneNewTown.jpg/1280px-OuadaneNewTown.jpg",
+     "author": "Clemens Schmillen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:OuadaneNewTown.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Ouadane",
+     "url": "https://en.wikipedia.org/wiki/Ouadane"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-ouadane.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-ouadane.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-azougui",
+   "type": "landmark",
+   "name": "أزوكي",
+   "nameEn": "Azougui",
+   "region": "آدرار",
+   "regionEn": "Adrar",
+   "city": "أطار",
+   "cityEn": "Atar",
+   "category": "أثري",
+   "lat": 20.42,
+   "lng": -13.11,
+   "summary": "عاصمة المرابطين الأولى قرب أطار.",
+   "summaryEn": "First Almoravid capital near Atar.",
+   "description": "أطلال مدينة ومسجد وضريح قرب أطار في وادٍ نخيلي، عاصمة المرابطين الذين أسسوا دولة امتدت إلى المغرب والأندلس.",
+   "history": "من أزوكي انطلق المرابطون في القرن الحادي عشر بقيادة يوسف بن تاشفين.",
+   "importance": "مهد دولة المرابطين في التاريخ المغاربي والأندلسي.",
+   "facts": [
+    "عاصمة المرابطين الأولى",
+    "قرب أطار في وادي نخيل",
+    "ضريح ومسجد قديم"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/AzouguiArchaeologicalSite.jpg/1280px-AzouguiArchaeologicalSite.jpg",
+     "author": "Clemens Schmillen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:AzouguiArchaeologicalSite.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/AzouguiMausoleumHadrami.jpg/1280px-AzouguiMausoleumHadrami.jpg",
+     "author": "Clemens Schmillen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:AzouguiMausoleumHadrami.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Azougui_1997_03.jpg/1280px-Azougui_1997_03.jpg",
+     "author": "LBM1948",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Azougui_1997_03.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Azougui",
+     "url": "https://en.wikipedia.org/wiki/Azougui"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-azougui.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-azougui.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-richat",
+   "type": "landmark",
+   "name": "عين الصحراء (الريشات)",
+   "nameEn": "Richat Structure (Eye of the Sahara)",
+   "region": "آدرار",
+   "regionEn": "Adrar",
+   "city": "وادان",
+   "cityEn": "Ouadane",
+   "category": "طبيعي",
+   "lat": 21.12,
+   "lng": -11.4,
+   "summary": "دوائر صخرية عملاقة تُرى من الفضاء.",
+   "summaryEn": "Giant rock rings visible from space.",
+   "description": "تكوين جيولوجي دائري قطره نحو 40 كيلومتراً في صحراء آدرار، حلقات صخرية متحدة المركز صارت علامة لرواد الفضاء، ويُزار برحلات صحراوية من وادان أو أطار.",
+   "history": "ظنّه العلماء فوهة نيزك ثم تبين أنه قبة صخرية نحتتها التعرية عبر ملايين السنين.",
+   "importance": "أشهر معلم جيولوجي في الصحراء الكبرى.",
+   "facts": [
+    "قطرها نحو 40 كيلومتراً",
+    "تُرى من محطة الفضاء",
+    "قبة صخرية نحتتها التعرية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Richat_Structure_ISS030-E-12516.jpg/1280px-Richat_Structure_ISS030-E-12516.jpg",
+     "author": "NASA",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Richat_Structure_ISS030-E-12516.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Richat_Structure_-_SRTM.jpg/1280px-Richat_Structure_-_SRTM.jpg",
+     "author": "NASA/JPL/NIMA",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Richat_Structure_-_SRTM.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/AS09-19-3050_Richat_Structure.jpg/1280px-AS09-19-3050_Richat_Structure.jpg",
+     "author": "James Stuby based on NASA image",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:AS09-19-3050_Richat_Structure.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Richat Structure (Eye of the Sahara)",
+     "url": "https://en.wikipedia.org/wiki/Richat_Structure"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-richat.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-richat.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-terjit",
+   "type": "landmark",
+   "name": "واحة ترجيت",
+   "nameEn": "Terjit Oasis",
+   "region": "آدرار",
+   "regionEn": "Adrar",
+   "city": "أطار",
+   "cityEn": "Atar",
+   "category": "طبيعي",
+   "lat": 20.26,
+   "lng": -13.1,
+   "summary": "نخيل وينبوع بين جدران صخرية.",
+   "summaryEn": "Palms and a spring between rock walls.",
+   "description": "وادٍ ضيق مظلل بالنخيل فيه ينبوع دائم وبرك صغيرة بين صخور آدرار، استراحة القوافل والمسافرين على طريق أطار.",
+   "history": "واحة قديمة على طرق آدرار، بيوتها حجرية وطينية بين النخيل.",
+   "importance": "أجمل واحات آدرار وأشهرها للاستراحة.",
+   "facts": [
+    "ينبوع دائم في وادٍ صخري",
+    "نخيل وبيوت حجرية",
+    "على طريق أطار"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Terjit-1.jpg/1280px-Terjit-1.jpg",
+     "author": "Mhaibaa",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Terjit-1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Oasis_de_Tergit_%2802%29.jpg/1280px-Oasis_de_Tergit_%2802%29.jpg",
+     "author": "Ji-Elle",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Oasis_de_Tergit_%2802%29.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Terjit_oasis%2C_Mauritania_%2846714828272%29.jpg/1280px-Terjit_oasis%2C_Mauritania_%2846714828272%29.jpg",
+     "author": "Valerian Guillot",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Terjit_oasis%2C_Mauritania_%2846714828272%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Terjit Oasis",
+     "url": "https://en.wikipedia.org/wiki/Terjit"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-terjit.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-terjit.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-tichit",
+   "type": "landmark",
+   "name": "تيشيت",
+   "nameEn": "Tichit",
+   "region": "تكانت",
+   "regionEn": "Tagant",
+   "city": "تيشيت",
+   "cityEn": "Tichit",
+   "category": "أثري",
+   "lat": 18.44,
+   "lng": -9.49,
+   "summary": "مدينة حجرية بزخارف هندسية على الهضبة.",
+   "summaryEn": "Stone city with geometric carvings on the plateau.",
+   "description": "بيوت حجرية بأبواب مزخرفة بنقوش هندسية ومسجد بمئذنة مربعة، على حافة هضبة تكانت فوق سهل رملي وواحات نخيل.",
+   "history": "تأسست في القرن الثاني عشر محطة قوافل وعلم، وبقيت من أكمل مدن القوافل حفظاً.",
+   "importance": "تراث عالمي ونموذج العمارة الحجرية الموريتانية.",
+   "facts": [
+    "أبواب حجرية مزخرفة",
+    "مئذنة مربعة قديمة",
+    "تراث عالمي منذ 1996"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tichit.jpg/1280px-Tichit.jpg",
+     "author": "Wilson McMakin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tichit.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tichit_Architecture.jpg/1280px-Tichit_Architecture.jpg",
+     "author": "Wilson McMakin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tichit_Architecture.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Tichit_date_palms_2.jpg/1280px-Tichit_date_palms_2.jpg",
+     "author": "Wilson McMakin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tichit_date_palms_2.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Tichit",
+     "url": "https://en.wikipedia.org/wiki/Tichit"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-tichit.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-tichit.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-tidjikja",
+   "type": "landmark",
+   "name": "تجكجة وواحاتها",
+   "nameEn": "Tidjikja and its Oases",
+   "region": "تكانت",
+   "regionEn": "Tagant",
+   "city": "تجكجة",
+   "cityEn": "Tidjikja",
+   "category": "مدينة",
+   "lat": 18.55,
+   "lng": -11.42,
+   "summary": "عاصمة تكانت وسوق التمور والكيطنة.",
+   "summaryEn": "Tagant’s capital, date market and guetna season.",
+   "description": "مدينة واحات على الهضبة بأسواق وأحياء قديمة، وفي الصيف موسم الكيطنة حين تنضج التمور وتجتمع العائلات في الواحات.",
+   "history": "أسسها إدوعلي في القرن السابع عشر مركزاً علمياً وتجارياً في تكانت.",
+   "importance": "قلب تكانت وموسم التمور الموريتاني.",
+   "facts": [
+    "موسم الكيطنة للتمور صيفاً",
+    "واحات نخيل حولها",
+    "مركز علمي قديم"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Tidjikja%2Cmarketstreet.jpg/1280px-Tidjikja%2Cmarketstreet.jpg",
+     "author": "Bertramz",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tidjikja%2Cmarketstreet.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Tidjikja%2Chill1.jpg/1280px-Tidjikja%2Chill1.jpg",
+     "author": "Bertramz",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tidjikja%2Chill1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Tidjikja-Dates_market.jpg/1280px-Tidjikja-Dates_market.jpg",
+     "author": "Magharebia",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tidjikja-Dates_market.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Tidjikja and its Oases",
+     "url": "https://en.wikipedia.org/wiki/Tidjikja"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-tidjikja.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-tidjikja.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-oualata",
+   "type": "landmark",
+   "name": "ولاتة",
+   "nameEn": "Oualata",
+   "region": "الحوض الشرقي",
+   "regionEn": "Hodh Ech Chargui",
+   "city": "ولاتة",
+   "cityEn": "Oualata",
+   "category": "أثري",
+   "lat": 17.3,
+   "lng": -7.02,
+   "summary": "مدينة طينية مزخرفة بالألوان في الشرق.",
+   "summaryEn": "Painted mud-brick city in the east.",
+   "description": "بيوت طينية بواجهات مزخرفة برسوم هندسية ملونة ترسمها النساء، ومسجد بمئذنة، في أقصى الشرق على طرق القوافل إلى تمبكتو.",
+   "history": "ازدهرت من القرن الثالث عشر وريثة لكومبي صالح ومركز علم وتجارة.",
+   "importance": "تراث عالمي وأجمل زخارف الطين في موريتانيا.",
+   "facts": [
+    "واجهات طينية مزخرفة ملونة",
+    "على طريق تمبكتو القديم",
+    "تراث عالمي منذ 1996"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Oualata_02.jpg/1280px-Oualata_02.jpg",
+     "author": "c.hug",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Oualata_02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Oualata_Mosque.jpg/1280px-Oualata_Mosque.jpg",
+     "author": "Kurt Dundy",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Oualata_Mosque.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/View_of_Oualata_1.jpg/1280px-View_of_Oualata_1.jpg",
+     "author": "Kurt Dundy",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Oualata_1.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Oualata",
+     "url": "https://en.wikipedia.org/wiki/Oualata"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-oualata.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-oualata.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-koumbi-saleh",
+   "type": "landmark",
+   "name": "كومبي صالح",
+   "nameEn": "Koumbi Saleh",
+   "region": "الحوض الشرقي",
+   "regionEn": "Hodh Ech Chargui",
+   "city": "النعمة",
+   "cityEn": "Nema",
+   "category": "أثري",
+   "lat": 15.77,
+   "lng": -7.97,
+   "summary": "أطلال عاصمة إمبراطورية غانا القديمة.",
+   "summaryEn": "Ruins of the ancient Ghana Empire capital.",
+   "description": "تلال أطلال مدينة حجرية واسعة بمسجد ومقابر في سهل شرقي، يُعتقد أنها عاصمة إمبراطورية غانا (واغادو) التي سيطرت على تجارة ذهب غرب أفريقيا.",
+   "history": "ازدهرت بين القرنين التاسع والحادي عشر ثم تراجعت مع صعود المرابطين ومدن جديدة كولاتة.",
+   "importance": "شاهد أقدم إمبراطوريات غرب أفريقيا.",
+   "facts": [
+    "عاصمة غانا القديمة على الأرجح",
+    "أطلال مدينة ومسجد واسعة",
+    "تجارة ذهب غرب أفريقيا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Archaeological_site_of_Koumbi_Saleh.jpg/1280px-Archaeological_site_of_Koumbi_Saleh.jpg",
+     "author": "Chloé Capel",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Archaeological_site_of_Koumbi_Saleh.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Satellite_view_of_part_of_the_western_necropolis_of_Koumbi_Saleh_showing_the_density_of_funerary_structures.jpg/1280px-Satellite_view_of_part_of_the_western_necropolis_of_Koumbi_Saleh_showing_the_density_of_funerary_structures.jpg",
+     "author": "Chloé Capel",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Satellite_view_of_part_of_the_western_necropolis_of_Koumbi_Saleh_showing_the_density_of_funerary_structures.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Koumbi Saleh",
+     "url": "https://en.wikipedia.org/wiki/Koumbi_Saleh"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-koumbi-saleh.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-koumbi-saleh.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-banc-arguin",
+   "type": "landmark",
+   "name": "محمية حوض آرغين",
+   "nameEn": "Banc d’Arguin National Park",
+   "region": "دخلة نواذيبو",
+   "regionEn": "Dakhlet Nouadhibou",
+   "city": "نواذيبو",
+   "cityEn": "Nouadhibou",
+   "category": "طبيعي",
+   "lat": 20.2,
+   "lng": -16.5,
+   "summary": "ملايين الطيور المهاجرة وقوارب الإمراغن.",
+   "summaryEn": "Millions of migrant birds and Imraguen sailboats.",
+   "description": "مياه ضحلة وجزر رملية وأعشاب بحرية تستقبل ملايين الطيور المهاجرة من أوروبا، وصيادو الإمراغن بقوارب شراعية تقليدية، وقرى كإويك على الشاطئ.",
+   "history": "أُنشئت المحمية عام 1976 وأُدرجت تراثاً عالمياً عام 1989.",
+   "importance": "من أهم محميات الطيور الساحلية في العالم.",
+   "facts": [
+    "تراث عالمي منذ 1989",
+    "ملايين الطيور المهاجرة شتاءً",
+    "صيد تقليدي بقوارب شراعية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/PNBA_43.JPG/1280px-PNBA_43.JPG",
+     "author": "Kokopelado",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:PNBA_43.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Banc_d%27Arguin_National_Park_banner.jpg/1280px-Banc_d%27Arguin_National_Park_banner.jpg",
+     "author": "Kokopelado",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Banc_d%27Arguin_National_Park_banner.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Iwik._Village_du_Banc_d%27Arguin_en_Mauritanie.jpg/1280px-Iwik._Village_du_Banc_d%27Arguin_en_Mauritanie.jpg",
+     "author": "Boada549",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Iwik._Village_du_Banc_d%27Arguin_en_Mauritanie.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Banc d’Arguin National Park",
+     "url": "https://en.wikipedia.org/wiki/Banc_d%27Arguin_National_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-banc-arguin.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-banc-arguin.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-nouadhibou",
+   "type": "landmark",
+   "name": "نواذيبو ورأس نواذيبو",
+   "nameEn": "Nouadhibou and Cap Blanc",
+   "region": "دخلة نواذيبو",
+   "regionEn": "Dakhlet Nouadhibou",
+   "city": "نواذيبو",
+   "cityEn": "Nouadhibou",
+   "category": "مدينة",
+   "lat": 20.93,
+   "lng": -17.03,
+   "summary": "ميناء الحديد والصيد وكلاب البحر.",
+   "summaryEn": "Iron and fishing port with monk seals.",
+   "description": "العاصمة الاقتصادية على شبه جزيرة أطلسية: ميناء حديد يصل إليه أطول قطار في العالم من الزويرات، وميناء صيد، وعند رأس نواذيبو كهوف كلاب البحر المتوسطية النادرة.",
+   "history": "نشأت مستعمرة صيد فرنسية ثم صارت منفذ حديد موريتانيا إلى العالم.",
+   "importance": "بوابة موريتانيا الاقتصادية والبحرية.",
+   "facts": [
+    "قطار الحديد من الزويرات من أطول قطارات العالم",
+    "كلاب بحر نادرة عند الرأس",
+    "ميناء صيد وحديد"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Nouadhibou_port.jpg/1280px-Nouadhibou_port.jpg",
+     "author": "Tinga more",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nouadhibou_port.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nouadhibou%2CPortArtisanal1.jpg/1280px-Nouadhibou%2CPortArtisanal1.jpg",
+     "author": "Bertramz",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nouadhibou%2CPortArtisanal1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Cap_Blanc_Mauritania.jpg/1280px-Cap_Blanc_Mauritania.jpg",
+     "author": "Ammar Hassan",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cap_Blanc_Mauritania.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Nouadhibou and Cap Blanc",
+     "url": "https://en.wikipedia.org/wiki/Nouadhibou"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-nouadhibou.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-nouadhibou.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-kiffa",
+   "type": "landmark",
+   "name": "كيفة وخرزها",
+   "nameEn": "Kiffa and its Beads",
+   "region": "لعصابة",
+   "regionEn": "Assaba",
+   "city": "كيفة",
+   "cityEn": "Kiffa",
+   "category": "ثقافي",
+   "lat": 16.62,
+   "lng": -11.4,
+   "summary": "مدينة الخرز الزجاجي على طريق الأمل.",
+   "summaryEn": "Glass-bead city on the Road of Hope.",
+   "description": "مدينة وسطى بأسواق نابضة تشتهر بخرز كيفة الزجاجي الملون الذي تصنعه النساء بزخارف تقليدية ويُقتنى في غرب أفريقيا.",
+   "history": "كيفة محطة قديمة على طريق الأمل الرابط العاصمة بالشرق.",
+   "importance": "حرفة خرز فريدة ومدينة محورية في الوسط.",
+   "facts": [
+    "خرز زجاجي ملون تقليدي",
+    "على طريق الأمل",
+    "أسواق مواشي وحبوب"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Kiffa_mauritania.jpg/1280px-Kiffa_mauritania.jpg",
+     "author": "Toksave",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kiffa_mauritania.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kiffa_market.jpg/1280px-Kiffa_market.jpg",
+     "author": "bob rayner",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kiffa_market.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kiffa_beads%2C_contemporary.jpg/1280px-Kiffa_beads%2C_contemporary.jpg",
+     "author": "EvelynS",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kiffa_beads%2C_contemporary.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Kiffa and its Beads",
+     "url": "https://en.wikipedia.org/wiki/Kiffa"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-kiffa.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-kiffa.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-aleg",
+   "type": "landmark",
+   "name": "ألاك",
+   "nameEn": "Aleg",
+   "region": "لبراكنة",
+   "regionEn": "Brakna",
+   "city": "ألاك",
+   "cityEn": "Aleg",
+   "category": "مدينة",
+   "lat": 17.05,
+   "lng": -13.91,
+   "summary": "محطة مسافرين وأسواق على طريق الأمل.",
+   "summaryEn": "Travellers’ stop and markets on the Road of Hope.",
+   "description": "عاصمة لبراكنة مدينة محطة بين نواكشوط والجنوب والشرق، بأسواق ومطاعم لحوم مشوية تستقبل المسافرين على طريق الأمل.",
+   "history": "نشأت محطة إدارية وتجارية في منطقة رعوية وزراعية قرب النهر.",
+   "importance": "بوابة الجنوب الموريتاني على الطريق الرئيس.",
+   "facts": [
+    "عاصمة ولاية لبراكنة",
+    "محطة على طريق الأمل",
+    "أسواق مواشي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Aleg_mauritania.jpg/1280px-Aleg_mauritania.jpg",
+     "author": "Toksave",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aleg_mauritania.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Aleg%2Cmain-street.jpg/1280px-Aleg%2Cmain-street.jpg",
+     "author": "Bertramz",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aleg%2Cmain-street.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aleg%2Cmeat-restaurant.jpg/1280px-Aleg%2Cmeat-restaurant.jpg",
+     "author": "Bertramz",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aleg%2Cmeat-restaurant.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Aleg",
+     "url": "https://en.wikipedia.org/wiki/Aleg,_Mauritania"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-aleg.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-aleg.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-diawling",
+   "type": "landmark",
+   "name": "محمية دياولينغ",
+   "nameEn": "Diawling National Park",
+   "region": "اترارزة",
+   "regionEn": "Trarza",
+   "city": "روصو",
+   "cityEn": "Rosso",
+   "category": "طبيعي",
+   "lat": 16.35,
+   "lng": -16.3,
+   "summary": "أراضي نهر السنغال الرطبة والطيور.",
+   "summaryEn": "Senegal River wetlands and birds.",
+   "description": "دلتا نهر السنغال بمستنقعات ومانغروف وبحيرات تستقبل طيوراً مهاجرة وخنازير برية وتماسيح، وصيادون تقليديون في أحواض بيل ودياولينغ قرب روصو.",
+   "history": "أُنشئت عام 1991 لتعويض آثار سد دياما على بيئة الدلتا.",
+   "importance": "وجه موريتانيا الأخضر النهري مقابل صحرائها.",
+   "facts": [
+    "دلتا نهر السنغال",
+    "طيور مهاجرة ومانغروف",
+    "قرب روصو معبر السنغال"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Bell_Sud-Ouest_PND.jpg/1280px-Bell_Sud-Ouest_PND.jpg",
+     "author": "En haut",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bell_Sud-Ouest_PND.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/P%C3%AAcheur_Taghr%C3%A9dient.jpg/1280px-P%C3%AAcheur_Taghr%C3%A9dient.jpg",
+     "author": "PND",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:P%C3%AAcheur_Taghr%C3%A9dient.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Diawling National Park",
+     "url": "https://en.wikipedia.org/wiki/Diawling_National_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-diawling.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-diawling.opus"
+     }
+    }
+   }
+  }
+ ],
+ "hotels": [
+  {
+   "id": "mr-sheraton-nouakchott",
+   "type": "hotel",
+   "name": "فندق شيراتون نواكشوط",
+   "nameEn": "Sheraton Nouakchott Hotel",
+   "region": "نواكشوط",
+   "regionEn": "Nouakchott",
+   "city": "نواكشوط",
+   "cityEn": "Nouakchott",
+   "category": "فندق",
+   "lat": 18.09,
+   "lng": -15.99,
+   "summary": "فندق دولي في حي تفرغ زينة الدبلوماسي.",
+   "summaryEn": "International hotel in Tevragh Zeina diplomatic district.",
+   "description": "يقع فندق شيراتون نواكشوط في نواكشوط ضمن منطقة نواكشوط. من أحدث فنادق العاصمة الدولية قرب السفارات والوزارات. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في نواكشوط يستقبل زوار منطقة نواكشوط.",
+   "importance": "خيار إقامة لزوار نواكشوط ومعالم نواكشوط.",
+   "facts": [
+    "يقع في نواكشوط",
+    "ضمن منطقة نواكشوط",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Nouakchott",
+     "url": "https://en.wikipedia.org/wiki/Nouakchott"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-sheraton-nouakchott.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-sheraton-nouakchott.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-fasq-nouakchott",
+   "type": "hotel",
+   "name": "فندق فاسق نواكشوط",
+   "nameEn": "FASQ Hotel Nouakchott",
+   "region": "نواكشوط",
+   "regionEn": "Nouakchott",
+   "city": "نواكشوط",
+   "cityEn": "Nouakchott",
+   "category": "فندق",
+   "lat": 18.095,
+   "lng": -15.995,
+   "summary": "فندق فاخر في تفرغ زينة.",
+   "summaryEn": "Luxury hotel in Tevragh Zeina.",
+   "description": "يقع فندق فاسق نواكشوط في نواكشوط ضمن منطقة نواكشوط. يُوصف بأنه من أفخم فنادق العاصمة بخدمات راقية وحمام تقليدي. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في نواكشوط يستقبل زوار منطقة نواكشوط.",
+   "importance": "خيار إقامة لزوار نواكشوط ومعالم نواكشوط.",
+   "facts": [
+    "يقع في نواكشوط",
+    "ضمن منطقة نواكشوط",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Nouakchott",
+     "url": "https://en.wikipedia.org/wiki/Nouakchott"
+    }
+   ],
+   "stars": 5,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-fasq-nouakchott.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-fasq-nouakchott.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-azalai-nouakchott",
+   "type": "hotel",
+   "name": "فندق أزلاي نواكشوط",
+   "nameEn": "Azalaï Hotel Nouakchott",
+   "region": "نواكشوط",
+   "regionEn": "Nouakchott",
+   "city": "نواكشوط",
+   "cityEn": "Nouakchott",
+   "category": "فندق",
+   "lat": 18.086,
+   "lng": -15.976,
+   "summary": "فندق وسط المدينة على شارع جمال عبد الناصر.",
+   "summaryEn": "Downtown hotel on Gamal Abdel Nasser Avenue.",
+   "description": "يقع فندق أزلاي نواكشوط في نواكشوط ضمن منطقة نواكشوط. فندق سلسلة أزلاي الأفريقية بحديقة ومسبح قرب البريد المركزي والأسواق. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في نواكشوط يستقبل زوار منطقة نواكشوط.",
+   "importance": "خيار إقامة لزوار نواكشوط ومعالم نواكشوط.",
+   "facts": [
+    "يقع في نواكشوط",
+    "ضمن منطقة نواكشوط",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Nouakchott",
+     "url": "https://en.wikipedia.org/wiki/Nouakchott"
+    }
+   ],
+   "stars": 4,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-azalai-nouakchott.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-azalai-nouakchott.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-tfeila-nouakchott",
+   "type": "hotel",
+   "name": "فندق طفيلة نواكشوط",
+   "nameEn": "Hotel Tfeila Nouakchott",
+   "region": "نواكشوط",
+   "regionEn": "Nouakchott",
+   "city": "نواكشوط",
+   "cityEn": "Nouakchott",
+   "category": "فندق",
+   "lat": 18.1,
+   "lng": -15.99,
+   "summary": "فندق أعمال في تفرغ زينة.",
+   "summaryEn": "Business hotel in Tevragh Zeina.",
+   "description": "يقع فندق طفيلة نواكشوط في نواكشوط ضمن منطقة نواكشوط. فندق أعمال بمسبح ونخيل قرب السفارات، كان نوفوتيل سابقاً. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في نواكشوط يستقبل زوار منطقة نواكشوط.",
+   "importance": "خيار إقامة لزوار نواكشوط ومعالم نواكشوط.",
+   "facts": [
+    "يقع في نواكشوط",
+    "ضمن منطقة نواكشوط",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Nouakchott",
+     "url": "https://en.wikipedia.org/wiki/Nouakchott"
+    }
+   ],
+   "stars": 4,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-tfeila-nouakchott.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-tfeila-nouakchott.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-halima-nouakchott",
+   "type": "hotel",
+   "name": "فندق حليمة نواكشوط",
+   "nameEn": "Hotel Halima Nouakchott",
+   "region": "نواكشوط",
+   "regionEn": "Nouakchott",
+   "city": "نواكشوط",
+   "cityEn": "Nouakchott",
+   "category": "فندق",
+   "lat": 18.088,
+   "lng": -15.985,
+   "summary": "فندق معروف في تفرغ زينة.",
+   "summaryEn": "Well-known hotel in Tevragh Zeina.",
+   "description": "يقع فندق حليمة نواكشوط في نواكشوط ضمن منطقة نواكشوط. فندق راقٍ بغرف واسعة ومطعم، من خيارات العاصمة المعروفة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في نواكشوط يستقبل زوار منطقة نواكشوط.",
+   "importance": "خيار إقامة لزوار نواكشوط ومعالم نواكشوط.",
+   "facts": [
+    "يقع في نواكشوط",
+    "ضمن منطقة نواكشوط",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Nouakchott",
+     "url": "https://en.wikipedia.org/wiki/Nouakchott"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-halima-nouakchott.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-halima-nouakchott.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-azalai-nouadhibou",
+   "type": "hotel",
+   "name": "فندق أزلاي نواذيبو",
+   "nameEn": "Azalaï Hotel Nouadhibou",
+   "region": "دخلة نواذيبو",
+   "regionEn": "Dakhlet Nouadhibou",
+   "city": "نواذيبو",
+   "cityEn": "Nouadhibou",
+   "category": "فندق",
+   "lat": 20.93,
+   "lng": -17.02,
+   "summary": "فندق على خليج نواذيبو.",
+   "summaryEn": "Hotel on Nouadhibou bay.",
+   "description": "يقع فندق أزلاي نواذيبو في نواذيبو ضمن منطقة دخلة نواذيبو. من أبرز فنادق المدينة الاقتصادية بإطلالة بحرية وخدمات أعمال. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في نواذيبو يستقبل زوار منطقة دخلة نواذيبو.",
+   "importance": "خيار إقامة لزوار نواذيبو ومعالم دخلة نواذيبو.",
+   "facts": [
+    "يقع في نواذيبو",
+    "ضمن منطقة دخلة نواذيبو",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Nouadhibou",
+     "url": "https://en.wikipedia.org/wiki/Nouadhibou"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-azalai-nouadhibou.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-azalai-nouadhibou.opus"
+     }
+    }
+   }
+  },
+  {
+   "id": "mr-monotel-nouadhibou",
+   "type": "hotel",
+   "name": "فندق مونوتيل نواذيبو",
+   "nameEn": "Monotel Nouadhibou",
+   "region": "دخلة نواذيبو",
+   "regionEn": "Dakhlet Nouadhibou",
+   "city": "نواذيبو",
+   "cityEn": "Nouadhibou",
+   "category": "فندق",
+   "lat": 20.9,
+   "lng": -17.05,
+   "summary": "فندق في كانصادو على الخليج.",
+   "summaryEn": "Hotel in Cansado on the bay.",
+   "description": "يقع فندق مونوتيل نواذيبو في نواذيبو ضمن منطقة دخلة نواذيبو. فندق معروف في حي كانصادو قرب الشاطئ والميناء. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في نواذيبو يستقبل زوار منطقة دخلة نواذيبو.",
+   "importance": "خيار إقامة لزوار نواذيبو ومعالم دخلة نواذيبو.",
+   "facts": [
+    "يقع في نواذيبو",
+    "ضمن منطقة دخلة نواذيبو",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Nouadhibou",
+     "url": "https://en.wikipedia.org/wiki/Nouadhibou"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-monotel-nouadhibou.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-monotel-nouadhibou.opus"
+     }
+    }
+   }
+  }
+ ],
  "restaurants": [
   {
    "id": "mr-la-palmeraie-nouakchott",
@@ -1774,7 +2029,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-la-palmeraie-nouakchott.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-la-palmeraie-nouakchott.opus"
+     }
+    }
+   }
   },
   {
    "id": "mr-les-sultanes-nouakchott",
@@ -1818,7 +2082,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-les-sultanes-nouakchott.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-les-sultanes-nouakchott.opus"
+     }
+    }
+   }
   },
   {
    "id": "mr-bab-marrakech-nouakchott",
@@ -1862,7 +2135,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/mr/mr-bab-marrakech-nouakchott.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/mr/mr-bab-marrakech-nouakchott.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/mr/country.opus",
+   "webFile": true
+  }
+ }
 }

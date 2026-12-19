@@ -1,0 +1,1745 @@
+{
+ "code": "kr",
+ "name": "كوريا الجنوبية",
+ "nameEn": "South Korea",
+ "capital": "سيول",
+ "capitalEn": "Seoul",
+ "currency": "الوون الكوري (KRW)",
+ "language": "الكورية",
+ "tagline": "قصور ملكية وجبال وجزر ومدن لا تنام",
+ "taglineEn": "Royal palaces, mountains, islands and sleepless cities",
+ "about": "كوريا الجنوبية دولة في شرق آسيا عاصمتها سيول، عملتها الوون ولغتها الرسمية الكورية. تجمع قصور سلالة جوسون والمعابد البوذية القديمة وقلاعاً ومدناً تراثية مع مدن حديثة عالمية كسيول وبوسان، وجزيرة جيجو البركانية في الجنوب. تشتهر بثقافتها الشعبية ومطبخها الحار المخمّر وجبالها الخضراء وسواحلها الطويلة.",
+ "aboutEn": "South Korea is an East Asian country whose capital is Seoul, currency the won and official language Korean. It combines Joseon-dynasty palaces, ancient Buddhist temples, fortresses and heritage villages with global modern cities such as Seoul and Busan, and volcanic Jeju Island in the south. It is known for its popular culture, spicy fermented cuisine, green mountains and long coastlines.",
+ "heritage": [
+  {
+   "title": "قصور جوسون والهانوك",
+   "text": "قصور ملكية خشبية ملوّنة في سيول وقرى هانوك تقليدية بأسقف قرميدية منحنية، منها بوكتشون وجيونجو وهاهوي المدرجة تراثاً عالمياً."
+  },
+  {
+   "title": "المعابد البوذية",
+   "text": "معابد جبلية عريقة كبولغوكسا وسوكغورام في غيونغجو، عاصمة مملكة شيلا القديمة، وهي مواقع تراث عالمي لليونسكو."
+  },
+  {
+   "title": "الزي التقليدي: الهانبوك",
+   "text": "ثوب تقليدي بألوان زاهية وخطوط انسيابية، يُرتدى في الأعياد والمناسبات، ويستأجره الزوار قرب القصور الملكية."
+  },
+  {
+   "title": "الأكلات: الكيمتشي والباربكيو",
+   "text": "الكيمتشي المخمّر الحار ركن المائدة، مع البولغوغي والسامغيوبسال المشوي والبيبيمباب وحساءات حارة، وثقافة الكيمتشي مدرجة في تراث اليونسكو غير المادي."
+  },
+  {
+   "title": "الجبال والجزر",
+   "text": "جبال تغطي معظم البلاد، وجزيرة جيجو البركانية بقمة هالاسان وأنابيب الحمم، وسواحل بوسان وشواطئها."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Republic of Korea",
+   "url": "https://whc.unesco.org/en/statesparties/kr"
+  },
+  {
+   "name": "Visit Korea – Official tourism",
+   "url": "https://english.visitkorea.or.kr/"
+  },
+  {
+   "name": "Wikipedia – South Korea",
+   "url": "https://en.wikipedia.org/wiki/South_Korea"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Gyeonghoeru_%28Royal_Banquet_Hall%29_at_Gyeongbokgung_Palace%2C_Seoul.jpg/1280px-Gyeonghoeru_%28Royal_Banquet_Hall%29_at_Gyeongbokgung_Palace%2C_Seoul.jpg",
+   "author": "Frank Schulenburg",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Gyeonghoeru_%28Royal_Banquet_Hall%29_at_Gyeongbokgung_Palace%2C_Seoul.jpg",
+   "placeName": "قصر غيونغبوكغونغ"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Exterior_view_of_Seongjeonggak_with_blue_sky_at_Changdeokgung_Palace_in_Seoul.jpg/1280px-Exterior_view_of_Seongjeonggak_with_blue_sky_at_Changdeokgung_Palace_in_Seoul.jpg",
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_Seongjeonggak_with_blue_sky_at_Changdeokgung_Palace_in_Seoul.jpg",
+   "placeName": "قصر تشانغدوكغونغ"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Bukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg/1280px-Bukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg",
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Bukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg",
+   "placeName": "قرية بوكتشون هانوك"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/N_Seoul_Tower_complex_staircase.jpg/1280px-N_Seoul_Tower_complex_staircase.jpg",
+   "author": "Kanishk0001",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:N_Seoul_Tower_complex_staircase.jpg",
+   "placeName": "برج إن سيول"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Dongdaemun_Design_Plaza_at_night%2C_Seoul%2C_Korea.jpg/1280px-Dongdaemun_Design_Plaza_at_night%2C_Seoul%2C_Korea.jpg",
+   "author": "Eugene Lim",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Design_Plaza_at_night%2C_Seoul%2C_Korea.jpg",
+   "placeName": "دونغدايمون ديزاين بلازا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%282%29.jpg/1280px-Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%282%29.jpg",
+   "author": "Lance Vanlewen",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%282%29.jpg",
+   "placeName": "قلعة هواسونغ"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/20240602_075300_DMZ_Imjingak_09.jpg/1280px-20240602_075300_DMZ_Imjingak_09.jpg",
+   "author": "Dwxn",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:20240602_075300_DMZ_Imjingak_09.jpg",
+   "placeName": "إيمجينغاك والمنطقة منزوعة السلاح"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Many_colorful_flowerpots_in_front_of_Bulguksa_temple_in_Gyeongju_South_Korea.jpg/1280px-Many_colorful_flowerpots_in_front_of_Bulguksa_temple_in_Gyeongju_South_Korea.jpg",
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Many_colorful_flowerpots_in_front_of_Bulguksa_temple_in_Gyeongju_South_Korea.jpg",
+   "placeName": "معبد بولغوكسا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Interior_view_of_the_Buddhist_temple_near_Seokguram_Grotto_in_Gyeongju_South_Korea.jpg/1280px-Interior_view_of_the_Buddhist_temple_near_Seokguram_Grotto_in_Gyeongju_South_Korea.jpg",
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Interior_view_of_the_Buddhist_temple_near_Seokguram_Grotto_in_Gyeongju_South_Korea.jpg",
+   "placeName": "مغارة سوكغورام"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Hahoe_Folk_Village%2C_Andong_2018-08-31-08.jpg/1280px-Hahoe_Folk_Village%2C_Andong_2018-08-31-08.jpg",
+   "author": "De-Shao Liu (Terry850324)",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Hahoe_Folk_Village%2C_Andong_2018-08-31-08.jpg",
+   "placeName": "قرية هاهوي التراثية"
+  }
+ ],
+ "regions": [
+  {
+   "name": "سيول",
+   "nameEn": "Seoul",
+   "capital": "سيول",
+   "capitalEn": "Seoul",
+   "about": "عاصمة البلاد على نهر هان، فيها قصور جوسون الملكية وأحياء الهانوك وأسواق ميونغدونغ وناطحات حديثة وبرج نامسان.",
+   "lat": 37.5665,
+   "lng": 126.978,
+   "tagline": "عاصمة القصور والمدينة التي لا تنام",
+   "taglineEn": "Capital of palaces and sleepless nights",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Gyeonghoeru_%28Royal_Banquet_Hall%29_at_Gyeongbokgung_Palace%2C_Seoul.jpg/1280px-Gyeonghoeru_%28Royal_Banquet_Hall%29_at_Gyeongbokgung_Palace%2C_Seoul.jpg",
+     "author": "Frank Schulenburg",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gyeonghoeru_%28Royal_Banquet_Hall%29_at_Gyeongbokgung_Palace%2C_Seoul.jpg",
+     "placeName": "قصر غيونغبوكغونغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Exterior_view_of_Seongjeonggak_with_blue_sky_at_Changdeokgung_Palace_in_Seoul.jpg/1280px-Exterior_view_of_Seongjeonggak_with_blue_sky_at_Changdeokgung_Palace_in_Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_Seongjeonggak_with_blue_sky_at_Changdeokgung_Palace_in_Seoul.jpg",
+     "placeName": "قصر تشانغدوكغونغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Bukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg/1280px-Bukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg",
+     "placeName": "قرية بوكتشون هانوك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/N_Seoul_Tower_complex_staircase.jpg/1280px-N_Seoul_Tower_complex_staircase.jpg",
+     "author": "Kanishk0001",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:N_Seoul_Tower_complex_staircase.jpg",
+     "placeName": "برج إن سيول"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الهانبوك في القصور",
+     "text": "يستأجر الزوار الهانبوك الملوّن للتجول في القصور، ويلبس الأهالي ملابس عصرية في أحياء التسوق."
+    },
+    "food": {
+     "title": "الباربكيو وأسواق الليل",
+     "text": "لحم مشوي على الطاولة وكيمتشي، وأطعمة شوارع في ميونغدونغ وغوانغجانغ كالتوكبوكي والهوتوك."
+    }
+   }
+  },
+  {
+   "name": "غيونغي",
+   "nameEn": "Gyeonggi",
+   "capital": "سوون",
+   "capitalEn": "Suwon",
+   "about": "الإقليم المحيط بسيول، فيه قلعة هواسونغ في سوون والمنطقة منزوعة السلاح قرب باجو وجبال وبحيرات.",
+   "lat": 37.4138,
+   "lng": 127.5183,
+   "tagline": "قلاع وحدود وتاريخ حي",
+   "taglineEn": "Fortresses, border and living history",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%282%29.jpg/1280px-Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%282%29.jpg",
+     "author": "Lance Vanlewen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%282%29.jpg",
+     "placeName": "قلعة هواسونغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/20240602_075300_DMZ_Imjingak_09.jpg/1280px-20240602_075300_DMZ_Imjingak_09.jpg",
+     "author": "Dwxn",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20240602_075300_DMZ_Imjingak_09.jpg",
+     "placeName": "إيمجينغاك والمنطقة منزوعة السلاح"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%283%29.jpg/1280px-Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%283%29.jpg",
+     "author": "Lance Vanlewen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%283%29.jpg",
+     "placeName": "غيونغي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%284%29.jpg/1280px-Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%284%29.jpg",
+     "author": "Lance Vanlewen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%284%29.jpg",
+     "placeName": "غيونغي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس مدينية عملية",
+     "text": "ملابس عصرية عملية، ومعاطف ثقيلة في شتاء بارد قرب الحدود الشمالية."
+    },
+    "food": {
+     "title": "أضلاع سوون المشهورة",
+     "text": "تشتهر سوون بأضلاع لحم البقر المتبلة المشوية (غالبي) وأسواقها التقليدية."
+    }
+   }
+  },
+  {
+   "name": "غيونغسانغ الشمالية",
+   "nameEn": "North Gyeongsang",
+   "capital": "أندونغ",
+   "capitalEn": "Andong",
+   "about": "إقليم تاريخي فيه غيونغجو عاصمة شيلا بمعابدها ومقابرها الملكية، وقرية هاهوي التراثية في أندونغ.",
+   "lat": 36.4919,
+   "lng": 128.8889,
+   "tagline": "عاصمة شيلا وقرى التراث",
+   "taglineEn": "Silla capital and heritage villages",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Many_colorful_flowerpots_in_front_of_Bulguksa_temple_in_Gyeongju_South_Korea.jpg/1280px-Many_colorful_flowerpots_in_front_of_Bulguksa_temple_in_Gyeongju_South_Korea.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Many_colorful_flowerpots_in_front_of_Bulguksa_temple_in_Gyeongju_South_Korea.jpg",
+     "placeName": "معبد بولغوكسا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Interior_view_of_the_Buddhist_temple_near_Seokguram_Grotto_in_Gyeongju_South_Korea.jpg/1280px-Interior_view_of_the_Buddhist_temple_near_Seokguram_Grotto_in_Gyeongju_South_Korea.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Interior_view_of_the_Buddhist_temple_near_Seokguram_Grotto_in_Gyeongju_South_Korea.jpg",
+     "placeName": "مغارة سوكغورام"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Hahoe_Folk_Village%2C_Andong_2018-08-31-08.jpg/1280px-Hahoe_Folk_Village%2C_Andong_2018-08-31-08.jpg",
+     "author": "De-Shao Liu (Terry850324)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hahoe_Folk_Village%2C_Andong_2018-08-31-08.jpg",
+     "placeName": "قرية هاهوي التراثية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Bulguksa_temple_entrance_gate_stairs_flower_bed_and_blue_sky_in_Gyeongju_South_Korea.jpg/1280px-Bulguksa_temple_entrance_gate_stairs_flower_bed_and_blue_sky_in_Gyeongju_South_Korea.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bulguksa_temple_entrance_gate_stairs_flower_bed_and_blue_sky_in_Gyeongju_South_Korea.jpg",
+     "placeName": "غيونغسانغ الشمالية"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "هانبوك الأعياد",
+     "text": "في مهرجان أندونغ للأقنعة تُرتدى أزياء تقليدية وأقنعة هاهوي الخشبية الشهيرة."
+    },
+    "food": {
+     "title": "خبز غيونغجو وأندونغ جيمداك",
+     "text": "خبز غيونغجو المحشو بمعجون الفاصوليا الحمراء، ودجاج أندونغ المطهو بالصويا والخضار."
+    }
+   }
+  },
+  {
+   "name": "بوسان",
+   "nameEn": "Busan",
+   "capital": "بوسان",
+   "capitalEn": "Busan",
+   "about": "ثاني مدن البلاد وميناؤها الأكبر على الساحل الجنوبي الشرقي، بشواطئ هايونداي وقرية غامتشون الملوّنة وأسواق السمك.",
+   "lat": 35.1796,
+   "lng": 129.0756,
+   "tagline": "ميناء وشواطئ وقرى ملوّنة",
+   "taglineEn": "Port, beaches and colourful villages",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Haeundae_Beach_in_Busan.jpg/1280px-Haeundae_Beach_in_Busan.jpg",
+     "author": "StephNurnberg",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Haeundae_Beach_in_Busan.jpg",
+     "placeName": "شاطئ هايونداي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Colorful_houses_in_Gamcheon_Culture_Village_at_sunset_in_Busan_South_Korea.jpg/1280px-Colorful_houses_in_Gamcheon_Culture_Village_at_sunset_in_Busan_South_Korea.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Colorful_houses_in_Gamcheon_Culture_Village_at_sunset_in_Busan_South_Korea.jpg",
+     "placeName": "قرية غامتشون الثقافية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Korea-Busan-Haeundae-Beach-04.jpg/1280px-Korea-Busan-Haeundae-Beach-04.jpg",
+     "author": "by frakorea",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Korea-Busan-Haeundae-Beach-04.jpg",
+     "placeName": "بوسان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Korea-Busan-Haeundae-Beach-08.jpg/1280px-Korea-Busan-Haeundae-Beach-08.jpg",
+     "author": "by frakorea",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Korea-Busan-Haeundae-Beach-08.jpg",
+     "placeName": "بوسان"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس ساحلية خفيفة",
+     "text": "ملابس خفيفة للشاطئ صيفاً وسترات خفيفة لنسيم البحر بقية العام."
+    },
+    "food": {
+     "title": "حساء لحم الخنزير والمأكولات البحرية",
+     "text": "دوايجي غوكباب حساء بوسان الأشهر، وسمك نيئ ومشوي في سوق جاغالتشي."
+    }
+   }
+  },
+  {
+   "name": "جيجو",
+   "nameEn": "Jeju",
+   "capital": "مدينة جيجو",
+   "capitalEn": "Jeju City",
+   "about": "جزيرة بركانية جنوب البلاد، فيها قمة هالاسان الأعلى كورياً وفوهة سونغسان وشلالات وحقول حمم سوداء.",
+   "lat": 33.489,
+   "lng": 126.4983,
+   "tagline": "جزيرة بركانية خضراء",
+   "taglineEn": "A green volcanic island",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Hallasan_2_%282%29.jpg",
+     "author": "Korea Heritage Service",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hallasan_2_%282%29.jpg",
+     "placeName": "جبل هالاسان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Hydrangea_macrophylla_in_front_of_Seongsan_Ilchulbong_volcano_at_blue_hour_in_Jeju_Island_South_Korea.jpg/1280px-Hydrangea_macrophylla_in_front_of_Seongsan_Ilchulbong_volcano_at_blue_hour_in_Jeju_Island_South_Korea.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hydrangea_macrophylla_in_front_of_Seongsan_Ilchulbong_volcano_at_blue_hour_in_Jeju_Island_South_Korea.jpg",
+     "placeName": "قمة سونغسان إيلتشولبونغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/USCGC_Midgett_%28WMSL_757%29_and_Korea_Coast_Guard_attend_Welcoming_Ceremony_on_Jeju_Island%2C_South_Korea_%289827864%29.jpg/1280px-USCGC_Midgett_%28WMSL_757%29_and_Korea_Coast_Guard_attend_Welcoming_Ceremony_on_Jeju_Island%2C_South_Korea_%289827864%29.jpg",
+     "author": "U.S. Coast Guard photo by Petty Officer 3rd Class Austin Wiley",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:USCGC_Midgett_%28WMSL_757%29_and_Korea_Coast_Guard_attend_Welcoming_Ceremony_on_Jeju_Island%2C_South_Korea_%289827864%29.jpg",
+     "placeName": "جيجو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/USCGC_Midgett_%28WMSL_757%29_participates_in_a_sports_event_with_Korea_Coast_Guard_on_Jeju_Island%2C_South_Korea_%289828173%29.jpg/1280px-USCGC_Midgett_%28WMSL_757%29_participates_in_a_sports_event_with_Korea_Coast_Guard_on_Jeju_Island%2C_South_Korea_%289828173%29.jpg",
+     "author": "U.S. Coast Guard photo by Petty Officer 3rd Class Austin Wiley",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:USCGC_Midgett_%28WMSL_757%29_participates_in_a_sports_event_with_Korea_Coast_Guard_on_Jeju_Island%2C_South_Korea_%289828173%29.jpg",
+     "placeName": "جيجو"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس الغواصات الهانيو",
+     "text": "غواصات الهانيو التقليديات يرتدين بدلات غوص لجمع المحار دون أجهزة تنفس، وهن تراث يونسكو."
+    },
+    "food": {
+     "title": "لحم خنزير جيجو الأسود واليوسفي",
+     "text": "لحم الخنزير الأسود المشوي، وحساء أذن البحر، ويوسفي هالابونغ الشهير."
+    }
+   }
+  },
+  {
+   "name": "جيونلا الشمالية",
+   "nameEn": "North Jeolla",
+   "capital": "جيونجو",
+   "capitalEn": "Jeonju",
+   "about": "إقليم غربي تشتهر عاصمته جيونجو بقرية الهانوك الكبيرة وبكونها مدينة اليونسكو لفن الطهي وموطن البيبيمباب.",
+   "lat": 35.8242,
+   "lng": 127.148,
+   "tagline": "موطن البيبيمباب والهانوك",
+   "taglineEn": "Home of bibimbap and hanok",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Jeonju_Hanok_Village_20230408_007.jpg/1280px-Jeonju_Hanok_Village_20230408_007.jpg",
+     "author": "Mobius6",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jeonju_Hanok_Village_20230408_007.jpg",
+     "placeName": "قرية جيونجو هانوك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Jeonju_Hanok_Village_20230408_014.jpg/1280px-Jeonju_Hanok_Village_20230408_014.jpg",
+     "author": "Mobius6",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jeonju_Hanok_Village_20230408_014.jpg",
+     "placeName": "جيونلا الشمالية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Jeonju_Hanok_Village_20230408_006.jpg/1280px-Jeonju_Hanok_Village_20230408_006.jpg",
+     "author": "Mobius6",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jeonju_Hanok_Village_20230408_006.jpg",
+     "placeName": "جيونلا الشمالية"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "هانبوك قرية جيونجو",
+     "text": "زوار قرية الهانوك يرتدون الهانبوك الملوّن بين البيوت التقليدية والمقاهي."
+    },
+    "food": {
+     "title": "بيبيمباب جيونجو",
+     "text": "أرز مخلوط بالخضار واللحم والبيض في وعاء ساخن، وجيونجو أشهر مدنه، مع نبيذ الأرز المحلي."
+    }
+   }
+  },
+  {
+   "name": "غانغوون",
+   "nameEn": "Gangwon",
+   "capital": "تشونتشون",
+   "capitalEn": "Chuncheon",
+   "about": "إقليم جبلي شمالي شرقي بجبال سولاكسان وشواطئ البحر الشرقي ومعابد جبلية ورياضات شتوية في بيونغتشانغ.",
+   "lat": 37.8228,
+   "lng": 128.1555,
+   "tagline": "جبال وشواطئ وثلج",
+   "taglineEn": "Mountains, beaches and snow",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Footbridge_at_Seoraksan_National_Park.jpg/1280px-Footbridge_at_Seoraksan_National_Park.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Footbridge_at_Seoraksan_National_Park.jpg",
+     "placeName": "متنزه سولاكسان الوطني"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Seoraksan_National_Park_03.jpg/1280px-Seoraksan_National_Park_03.jpg",
+     "author": "Douglas Perkins",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Seoraksan_National_Park_03.jpg",
+     "placeName": "غانغوون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Seoraksan_National_Park%2C_Korea_-_panoramio_-_gary4now.jpg/1280px-Seoraksan_National_Park%2C_Korea_-_panoramio_-_gary4now.jpg",
+     "author": "gary4now",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Seoraksan_National_Park%2C_Korea_-_panoramio_-_gary4now.jpg",
+     "placeName": "غانغوون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Seoraksan_National_Park%2C_Korea_-_panoramio_-_gary4now_%281%29.jpg/1280px-Seoraksan_National_Park%2C_Korea_-_panoramio_-_gary4now_%281%29.jpg",
+     "author": "gary4now",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Seoraksan_National_Park%2C_Korea_-_panoramio_-_gary4now_%281%29.jpg",
+     "placeName": "غانغوون"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس جبلية وشتوية",
+     "text": "ملابس تسلق للجبال وبدلات تزلج في منتجعات بيونغتشانغ شتاءً."
+    },
+    "food": {
+     "title": "داكغالبي تشونتشون",
+     "text": "دجاج حار مقلي مع الملفوف وكعك الأرز، طبق تشونتشون الأشهر."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "kr-gyeongbokgung",
+   "type": "landmark",
+   "name": "قصر غيونغبوكغونغ",
+   "nameEn": "Gyeongbokgung Palace",
+   "region": "سيول",
+   "regionEn": "Seoul",
+   "city": "سيول",
+   "cityEn": "Seoul",
+   "category": "تاريخي",
+   "lat": 37.5796,
+   "lng": 126.977,
+   "summary": "القصر الملكي الرئيس لسلالة جوسون في قلب سيول.",
+   "summaryEn": "Main royal palace of the Joseon dynasty in central Seoul.",
+   "description": "قصر واسع بساحات حجرية وبوابات ملوّنة وقاعة عرش وبحيرة وجناح غيونغهويرو، تحرسه جبال بوغاكسان، وتُقام عند بوابته مراسم تبديل الحرس بالأزياء التقليدية.",
+   "history": "بُني عام 1395 بعد تأسيس سلالة جوسون، ودُمّر وأُعيد بناؤه مراراً، وآخر ترميم واسع أعاده إلى صورته الملكية.",
+   "importance": "أشهر قصور سيول ورمز تاريخها الملكي.",
+   "facts": [
+    "بُني عام 1395",
+    "أكبر قصور جوسون الخمسة في سيول",
+    "مراسم تبديل الحرس عند بوابته"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Gyeonghoeru_%28Royal_Banquet_Hall%29_at_Gyeongbokgung_Palace%2C_Seoul.jpg/1280px-Gyeonghoeru_%28Royal_Banquet_Hall%29_at_Gyeongbokgung_Palace%2C_Seoul.jpg",
+     "author": "Frank Schulenburg",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gyeonghoeru_%28Royal_Banquet_Hall%29_at_Gyeongbokgung_Palace%2C_Seoul.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Front_view_of_Jibokjae_Hall_under_blue_sky_at_Gyeongbokgung_Palace_in_Seoul.jpg/1280px-Front_view_of_Jibokjae_Hall_under_blue_sky_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Front_view_of_Jibokjae_Hall_under_blue_sky_at_Gyeongbokgung_Palace_in_Seoul.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gyeongbokgung"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-changdeokgung",
+   "type": "landmark",
+   "name": "قصر تشانغدوكغونغ",
+   "nameEn": "Changdeokgung Palace",
+   "region": "سيول",
+   "regionEn": "Seoul",
+   "city": "سيول",
+   "cityEn": "Seoul",
+   "category": "تاريخي",
+   "lat": 37.5794,
+   "lng": 126.991,
+   "summary": "قصر ملكي بحديقة سرية مدرج تراثاً عالمياً.",
+   "summaryEn": "Royal palace with a secret garden, a World Heritage site.",
+   "description": "قصر ينسجم مع تضاريس التلال، بأجنحة خشبية وحديقة خلفية سرية فيها برك وأشجار عمرها قرون، وهو أفضل قصور جوسون حفظاً.",
+   "history": "بُني عام 1405 وأصبح مقر إقامة ملوك جوسون الرئيس لقرون.",
+   "importance": "مثال رائد على عمارة القصور الكورية المتناغمة مع الطبيعة، وتراث عالمي منذ 1997.",
+   "facts": [
+    "بُني عام 1405",
+    "حديقته السرية تُزار بجولات منظمة",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Exterior_view_of_Seongjeonggak_with_blue_sky_at_Changdeokgung_Palace_in_Seoul.jpg/1280px-Exterior_view_of_Seongjeonggak_with_blue_sky_at_Changdeokgung_Palace_in_Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_Seongjeonggak_with_blue_sky_at_Changdeokgung_Palace_in_Seoul.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Exterior_front_view_of_the_pavilion_Samsamwa_with_blue_sky_at_Changdeokgung_Palace_in_Seoul.jpg/1280px-Exterior_front_view_of_the_pavilion_Samsamwa_with_blue_sky_at_Changdeokgung_Palace_in_Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Exterior_front_view_of_the_pavilion_Samsamwa_with_blue_sky_at_Changdeokgung_Palace_in_Seoul.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Changdeokgung"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-bukchon",
+   "type": "landmark",
+   "name": "قرية بوكتشون هانوك",
+   "nameEn": "Bukchon Hanok Village",
+   "region": "سيول",
+   "regionEn": "Seoul",
+   "city": "سيول",
+   "cityEn": "Seoul",
+   "category": "تراثي",
+   "lat": 37.5826,
+   "lng": 126.9831,
+   "summary": "أزقة بيوت هانوك تقليدية بين القصرين الملكيين.",
+   "summaryEn": "Alleys of traditional hanok houses between the two palaces.",
+   "description": "حي سكني تاريخي ببيوت هانوك ذات أسقف قرميدية منحنية وأزقة حجرية صاعدة، فيه ورش حرفية ومقاهٍ وإطلالات على سيول الحديثة.",
+   "history": "سكنه نبلاء جوسون وموظفو البلاط لقربه من القصور، وحُفظت بيوته التقليدية حتى اليوم.",
+   "importance": "أوضح صورة لحياة سيول التقليدية وسط العاصمة الحديثة.",
+   "facts": [
+    "بين قصرَي غيونغبوكغونغ وتشانغدوكغونغ",
+    "بيوت هانوك مسكونة حتى اليوم",
+    "أزقة حجرية وإطلالات على المدينة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Bukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg/1280px-Bukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Traditional_hanok_house_with_wooden_doors_along_a_steeply_sloping_street_in_Bukchon_Hanok_Village_Seoul.jpg/1280px-Traditional_hanok_house_with_wooden_doors_along_a_steeply_sloping_street_in_Bukchon_Hanok_Village_Seoul.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Traditional_hanok_house_with_wooden_doors_along_a_steeply_sloping_street_in_Bukchon_Hanok_Village_Seoul.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bukchon_Hanok_Village"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-n-seoul-tower",
+   "type": "landmark",
+   "name": "برج إن سيول",
+   "nameEn": "N Seoul Tower",
+   "region": "سيول",
+   "regionEn": "Seoul",
+   "city": "سيول",
+   "cityEn": "Seoul",
+   "category": "حديث",
+   "lat": 37.5512,
+   "lng": 126.9882,
+   "summary": "برج اتصالات ومراقبة على قمة جبل نامسان.",
+   "summaryEn": "Communications and observation tower atop Mount Namsan.",
+   "description": "برج يطل على سيول كلها من جبل نامسان الأخضر، بمنصات مراقبة ومطاعم وأقفال حب يعلقها الزوار على الأسوار.",
+   "history": "افتُتح عام 1980 وكان أول برج اتصالات عام في كوريا.",
+   "importance": "أشهر نقطة لمشاهدة سيول من الأعلى ورمز لخط أفقها.",
+   "facts": [
+    "افتُتح عام 1980",
+    "على جبل نامسان وسط سيول",
+    "أقفال الحب على أسواره"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/N_Seoul_Tower_complex_staircase.jpg/1280px-N_Seoul_Tower_complex_staircase.jpg",
+     "author": "Kanishk0001",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:N_Seoul_Tower_complex_staircase.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/N_Seoul_Tower_view_2.jpg/1280px-N_Seoul_Tower_view_2.jpg",
+     "author": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:N_Seoul_Tower_view_2.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/N_Seoul_Tower"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-ddp",
+   "type": "landmark",
+   "name": "دونغدايمون ديزاين بلازا",
+   "nameEn": "Dongdaemun Design Plaza",
+   "region": "سيول",
+   "regionEn": "Seoul",
+   "city": "سيول",
+   "cityEn": "Seoul",
+   "category": "حديث",
+   "lat": 37.5665,
+   "lng": 127.0092,
+   "summary": "مبنى مستقبلي منحني من تصميم زها حديد.",
+   "summaryEn": "Futuristic curving building designed by Zaha Hadid.",
+   "description": "مبنى فضي بانحناءات انسيابية بلا زوايا حادة، يستضيف معارض تصميم وأزياء، ويحيط به متنزه تاريخي وسوق دونغدايمون الليلي.",
+   "history": "افتُتح عام 2014 على موقع ملعب قديم وبجوار أسوار سيول التاريخية.",
+   "importance": "أيقونة سيول المعمارية الحديثة ومركزها للتصميم والأزياء.",
+   "facts": [
+    "افتُتح عام 2014",
+    "من تصميم زها حديد",
+    "بجوار سوق دونغدايمون"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Dongdaemun_Design_Plaza_at_night%2C_Seoul%2C_Korea.jpg/1280px-Dongdaemun_Design_Plaza_at_night%2C_Seoul%2C_Korea.jpg",
+     "author": "Eugene Lim",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Design_Plaza_at_night%2C_Seoul%2C_Korea.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/20240601_144028_Dongdaemun_Design_Plaza%2C_Seoul_08.jpg/1280px-20240601_144028_Dongdaemun_Design_Plaza%2C_Seoul_08.jpg",
+     "author": "Dwxn",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20240601_144028_Dongdaemun_Design_Plaza%2C_Seoul_08.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dongdaemun_Design_Plaza"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-hwaseong",
+   "type": "landmark",
+   "name": "قلعة هواسونغ",
+   "nameEn": "Hwaseong Fortress",
+   "region": "غيونغي",
+   "regionEn": "Gyeonggi",
+   "city": "سوون",
+   "cityEn": "Suwon",
+   "category": "تاريخي",
+   "lat": 37.2876,
+   "lng": 127.0116,
+   "summary": "أسوار قلعة من القرن الثامن عشر تحيط بسوون القديمة.",
+   "summaryEn": "18th-century fortress walls encircling old Suwon.",
+   "description": "أسوار حجرية بطول نحو ستة كيلومترات بأبراج وبوابات مهيبة وقصر مؤقت، يمكن المشي عليها حول المدينة القديمة.",
+   "history": "بناها الملك جونغجو بين 1794 و1796 تكريماً لوالده ونقلاً لعاصمة مخططة.",
+   "importance": "تحفة العمارة العسكرية الكورية وتراث عالمي منذ 1997.",
+   "facts": [
+    "بُنيت 1794–1796",
+    "أسوارها نحو 6 كيلومترات",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%282%29.jpg/1280px-Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%282%29.jpg",
+     "author": "Lance Vanlewen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%282%29.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%283%29.jpg/1280px-Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%283%29.jpg",
+     "author": "Lance Vanlewen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%283%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hwaseong_Fortress"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-imjingak",
+   "type": "landmark",
+   "name": "إيمجينغاك والمنطقة منزوعة السلاح",
+   "nameEn": "Imjingak and the DMZ",
+   "region": "غيونغي",
+   "regionEn": "Gyeonggi",
+   "city": "باجو",
+   "cityEn": "Paju",
+   "category": "تاريخي",
+   "lat": 37.8896,
+   "lng": 126.7403,
+   "summary": "نصب وحديقة عند حدود الكوريتين قرب نهر إيمجين.",
+   "summaryEn": "Memorial park at the inter-Korean border by the Imjin River.",
+   "description": "حديقة تذكارية فيها جسر الحرية وقاطرة صدئة من الحرب وبرج مراقبة يطل على المنطقة منزوعة السلاح وكوريا الشمالية.",
+   "history": "أُنشئت عام 1972 لتذكّر العائلات المنفصلة وضحايا الحرب الكورية.",
+   "importance": "أقرب نقطة مدنية لحدود الكوريتين وشاهد على انقسام شبه الجزيرة.",
+   "facts": [
+    "أُنشئت عام 1972",
+    "فيها جسر الحرية",
+    "تطل على المنطقة منزوعة السلاح"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/20240602_075300_DMZ_Imjingak_09.jpg/1280px-20240602_075300_DMZ_Imjingak_09.jpg",
+     "author": "Dwxn",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20240602_075300_DMZ_Imjingak_09.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/20240602_075300_DMZ_Imjingak_08.jpg/1280px-20240602_075300_DMZ_Imjingak_08.jpg",
+     "author": "Dwxn",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20240602_075300_DMZ_Imjingak_08.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Imjingak"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-bulguksa",
+   "type": "landmark",
+   "name": "معبد بولغوكسا",
+   "nameEn": "Bulguksa Temple",
+   "region": "غيونغسانغ الشمالية",
+   "regionEn": "North Gyeongsang",
+   "city": "غيونغجو",
+   "cityEn": "Gyeongju",
+   "category": "ديني",
+   "lat": 35.7903,
+   "lng": 129.3319,
+   "summary": "معبد بوذي من القرن الثامن في غيونغجو.",
+   "summaryEn": "8th-century Buddhist temple in Gyeongju.",
+   "description": "معبد على سفح جبل توهامسان بسلالم حجرية وباغودتين شهيرتين وقاعات خشبية ملوّنة، يجسد صورة أرض بوذا النقية.",
+   "history": "أُسس بصورته الكبرى عام 751 في عهد مملكة شيلا الموحدة.",
+   "importance": "ذروة الفن البوذي الكوري وتراث عالمي منذ 1995.",
+   "facts": [
+    "أُسس عام 751",
+    "فيه باغودا دابوتاب وسوكغاتاب",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Many_colorful_flowerpots_in_front_of_Bulguksa_temple_in_Gyeongju_South_Korea.jpg/1280px-Many_colorful_flowerpots_in_front_of_Bulguksa_temple_in_Gyeongju_South_Korea.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Many_colorful_flowerpots_in_front_of_Bulguksa_temple_in_Gyeongju_South_Korea.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Courtyard_of_colorful_paper_lanterns_and_shadow_patterns_at_Bulguksa_temple_Gyeongju_South_Korea.jpg/1280px-Courtyard_of_colorful_paper_lanterns_and_shadow_patterns_at_Bulguksa_temple_Gyeongju_South_Korea.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Courtyard_of_colorful_paper_lanterns_and_shadow_patterns_at_Bulguksa_temple_Gyeongju_South_Korea.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bulguksa"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-seokguram",
+   "type": "landmark",
+   "name": "مغارة سوكغورام",
+   "nameEn": "Seokguram Grotto",
+   "region": "غيونغسانغ الشمالية",
+   "regionEn": "North Gyeongsang",
+   "city": "غيونغجو",
+   "cityEn": "Gyeongju",
+   "category": "ديني",
+   "lat": 35.7948,
+   "lng": 129.349,
+   "summary": "مغارة حجرية فيها تمثال بوذا من الغرانيت يطل على البحر.",
+   "summaryEn": "Stone grotto with a granite Buddha facing the sea.",
+   "description": "مغارة صناعية من الغرانيت فيها تمثال بوذا جالس بارتفاع أكثر من ثلاثة أمتار، تحيط به تماثيل آلهة وتلاميذ، وتطل على بحر الشرق.",
+   "history": "بُنيت في القرن الثامن مع معبد بولغوكسا في عهد شيلا.",
+   "importance": "من أرقى منحوتات شرق آسيا البوذية وتراث عالمي.",
+   "facts": [
+    "من القرن الثامن",
+    "تمثال بوذا من الغرانيت",
+    "تطل على بحر الشرق"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Interior_view_of_the_Buddhist_temple_near_Seokguram_Grotto_in_Gyeongju_South_Korea.jpg/1280px-Interior_view_of_the_Buddhist_temple_near_Seokguram_Grotto_in_Gyeongju_South_Korea.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Interior_view_of_the_Buddhist_temple_near_Seokguram_Grotto_in_Gyeongju_South_Korea.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Seokguram_Grotto_01.jpg/1280px-Seokguram_Grotto_01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Seokguram_Grotto_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seokguram"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-hahoe",
+   "type": "landmark",
+   "name": "قرية هاهوي التراثية",
+   "nameEn": "Hahoe Folk Village",
+   "region": "غيونغسانغ الشمالية",
+   "regionEn": "North Gyeongsang",
+   "city": "أندونغ",
+   "cityEn": "Andong",
+   "category": "تراثي",
+   "lat": 36.5389,
+   "lng": 128.5186,
+   "summary": "قرية تقليدية مسكونة على منعطف نهر ناكدونغ.",
+   "summaryEn": "Living traditional village on a bend of the Nakdong River.",
+   "description": "قرية ببيوت هانوك وقش من عصر جوسون، تحيط بها منحدرات وجرف بويونغداي، وتشتهر برقصة الأقنعة التقليدية.",
+   "history": "عمرها أكثر من ستمئة عام وحافظت على بنيتها العشائرية وطقوسها.",
+   "importance": "تراث عالمي منذ 2010 ونموذج حي لقرى جوسون.",
+   "facts": [
+    "تراث عالمي منذ 2010",
+    "على نهر ناكدونغ",
+    "موطن رقصة أقنعة هاهوي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Hahoe_Folk_Village%2C_Andong_2018-08-31-08.jpg/1280px-Hahoe_Folk_Village%2C_Andong_2018-08-31-08.jpg",
+     "author": "De-Shao Liu (Terry850324)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hahoe_Folk_Village%2C_Andong_2018-08-31-08.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Korea-Andong_Hahoe_Folk_Village_cropped.jpg",
+     "author": "by david&alina at Flickr",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Korea-Andong_Hahoe_Folk_Village_cropped.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hahoe_Folk_Village"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-haeundae",
+   "type": "landmark",
+   "name": "شاطئ هايونداي",
+   "nameEn": "Haeundae Beach",
+   "region": "بوسان",
+   "regionEn": "Busan",
+   "city": "بوسان",
+   "cityEn": "Busan",
+   "category": "طبيعي",
+   "lat": 35.1587,
+   "lng": 129.1604,
+   "summary": "أشهر شواطئ بوسان برماله الذهبية وأبراجه.",
+   "summaryEn": "Busan most famous beach with golden sand and towers.",
+   "description": "شاطئ رملي واسع تحده فنادق وأبراج سكنية وشارع مقاهٍ، ويمتد بممشى ساحلي نحو جزيرة دونغبايك ومنارةها.",
+   "history": "كان قرية صيد حتى أصبح منتجع بوسان الأول في القرن العشرين.",
+   "importance": "رمز صيف بوسان وأشهر شواطئ كوريا الحضرية.",
+   "facts": [
+    "رماله ذهبية واسعة",
+    "بجوار جزيرة دونغبايك",
+    "قلب منتجعات بوسان"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Haeundae_Beach_in_Busan.jpg/1280px-Haeundae_Beach_in_Busan.jpg",
+     "author": "StephNurnberg",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Haeundae_Beach_in_Busan.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Busan_City_Haeundae_Beach.jpg",
+     "author": "부산광역시",
+     "license": "KOGL Type 1",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Busan_City_Haeundae_Beach.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Haeundae_Beach"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-gamcheon",
+   "type": "landmark",
+   "name": "قرية غامتشون الثقافية",
+   "nameEn": "Gamcheon Culture Village",
+   "region": "بوسان",
+   "regionEn": "Busan",
+   "city": "بوسان",
+   "cityEn": "Busan",
+   "category": "تراثي",
+   "lat": 35.0975,
+   "lng": 129.0106,
+   "summary": "بيوت ملوّنة متدرجة على سفح تل في بوسان.",
+   "summaryEn": "Colourful terraced houses on a Busan hillside.",
+   "description": "حي بيوت صغيرة ملوّنة بألوان الباستيل تصعد التل كلوحة، بأزقة ضيقة وجداريات ومقاهٍ تطل على الميناء.",
+   "history": "نشأ مسكناً للاجئي الحرب الكورية في الخمسينيات، وحُوّل بمشروع فني عام 2009 إلى قرية ثقافية.",
+   "importance": "أشهر أحياء بوسان المصوّرة ونموذج تجديد حضري بالفن.",
+   "facts": [
+    "نشأ في الخمسينيات",
+    "مشروع فني منذ 2009",
+    "يُلقب بسانتوريني بوسان"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Colorful_houses_in_Gamcheon_Culture_Village_at_sunset_in_Busan_South_Korea.jpg/1280px-Colorful_houses_in_Gamcheon_Culture_Village_at_sunset_in_Busan_South_Korea.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Colorful_houses_in_Gamcheon_Culture_Village_at_sunset_in_Busan_South_Korea.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Gamcheon_Culture_Village.jpg/1280px-Gamcheon_Culture_Village.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gamcheon_Culture_Village.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gamcheon_Culture_Village"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-hallasan",
+   "type": "landmark",
+   "name": "جبل هالاسان",
+   "nameEn": "Hallasan",
+   "region": "جيجو",
+   "regionEn": "Jeju",
+   "city": "جيجو",
+   "cityEn": "Jeju",
+   "category": "طبيعي",
+   "lat": 33.3617,
+   "lng": 126.5292,
+   "summary": "أعلى قمم كوريا الجنوبية بركان خامد في قلب جيجو.",
+   "summaryEn": "South Korea highest peak, a dormant volcano in Jeju heart.",
+   "description": "بركان درعي تعلوه بحيرة فوهة، تحيط به غابات ومروج ومسارات صعود منظمة، وهو متنزه وطني ومحمية محيط حيوي.",
+   "history": "تشكل من ثورانات بركانية، وآخر نشاطه قبل قرون، وارتفاعه 1947 متراً.",
+   "importance": "أعلى نقطة في البلاد وقلب طبيعة جيجو التراثية.",
+   "facts": [
+    "ارتفاعه 1947 متراً",
+    "في قمته بحيرة فوهة",
+    "متنزه وطني ومحمية يونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Hallasan_2_%282%29.jpg",
+     "author": "Korea Heritage Service",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hallasan_2_%282%29.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Baengnokdam_on_top_of_Hallasan.jpg/1280px-Baengnokdam_on_top_of_Hallasan.jpg",
+     "author": "Yoo Chung",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Baengnokdam_on_top_of_Hallasan.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hallasan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-seongsan",
+   "type": "landmark",
+   "name": "قمة سونغسان إيلتشولبونغ",
+   "nameEn": "Seongsan Ilchulbong",
+   "region": "جيجو",
+   "regionEn": "Jeju",
+   "city": "سوسيبّو",
+   "cityEn": "Seogwipo",
+   "category": "طبيعي",
+   "lat": 33.4581,
+   "lng": 126.9425,
+   "summary": "فوهة بركانية ساحلية تشرق منها الشمس على جيجو.",
+   "summaryEn": "Coastal volcanic crater famed for sunrise over Jeju.",
+   "description": "مخروط بركاني ينهض من البحر بفوهة خضراء واسعة، يُصعد إليه بدرج لمشاهدة شروق الشمس فوق المحيط.",
+   "history": "تشكل من ثوران تحت الماء قبل نحو خمسة آلاف عام.",
+   "importance": "أيقونة جيجو الطبيعية وجزء من تراثها العالمي البركاني.",
+   "facts": [
+    "تشكل قبل نحو 5000 عام",
+    "مشهور بشروق الشمس",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Hydrangea_macrophylla_in_front_of_Seongsan_Ilchulbong_volcano_at_blue_hour_in_Jeju_Island_South_Korea.jpg/1280px-Hydrangea_macrophylla_in_front_of_Seongsan_Ilchulbong_volcano_at_blue_hour_in_Jeju_Island_South_Korea.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hydrangea_macrophylla_in_front_of_Seongsan_Ilchulbong_volcano_at_blue_hour_in_Jeju_Island_South_Korea.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Seongsan-ri_town_at_blue_hour_seen_from_Seongsan_Ilchulbong_volcano_Jeju_Island_South_Korea.jpg/1280px-Seongsan-ri_town_at_blue_hour_seen_from_Seongsan_Ilchulbong_volcano_Jeju_Island_South_Korea.jpg",
+     "author": "Basile Morin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Seongsan-ri_town_at_blue_hour_seen_from_Seongsan_Ilchulbong_volcano_Jeju_Island_South_Korea.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seongsan_Ilchulbong"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-jeonju-hanok",
+   "type": "landmark",
+   "name": "قرية جيونجو هانوك",
+   "nameEn": "Jeonju Hanok Village",
+   "region": "جيونلا الشمالية",
+   "regionEn": "North Jeolla",
+   "city": "جيونجو",
+   "cityEn": "Jeonju",
+   "category": "تراثي",
+   "lat": 35.815,
+   "lng": 127.153,
+   "summary": "أكثر من سبعمئة بيت هانوك في قلب جيونجو.",
+   "summaryEn": "Over seven hundred hanok houses in central Jeonju.",
+   "description": "حي واسع ببيوت هانوك وأسقف منحنية وأزقة، فيه ضريح غيونغيجيون وكنيسة كاثوليكية قديمة ومطاعم بيبيمباب شهيرة.",
+   "history": "نشأت في عهد جوسون وكانت جيونجو عاصمة روحية لسلالة يي الملكية.",
+   "importance": "أكبر تجمع هانوك حضري في كوريا ومدينة يونسكو لفن الطهي.",
+   "facts": [
+    "أكثر من 700 بيت هانوك",
+    "جيونجو مدينة طهي لليونسكو",
+    "فيها ضريح غيونغيجيون"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Jeonju_Hanok_Village_20230408_007.jpg/1280px-Jeonju_Hanok_Village_20230408_007.jpg",
+     "author": "Mobius6",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jeonju_Hanok_Village_20230408_007.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Jeonju_Hanok_Village_20230408_014.jpg/1280px-Jeonju_Hanok_Village_20230408_014.jpg",
+     "author": "Mobius6",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jeonju_Hanok_Village_20230408_014.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jeonju_Hanok_Village"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-seoraksan",
+   "type": "landmark",
+   "name": "متنزه سولاكسان الوطني",
+   "nameEn": "Seoraksan National Park",
+   "region": "غانغوون",
+   "regionEn": "Gangwon",
+   "city": "سوكتشو",
+   "cityEn": "Sokcho",
+   "category": "طبيعي",
+   "lat": 38.1194,
+   "lng": 128.4656,
+   "summary": "قمم غرانيتية ووديان ومعابد في جبال غانغوون.",
+   "summaryEn": "Granite peaks, valleys and temples in Gangwon mountains.",
+   "description": "متنزه جبلي بقمم صخرية حادة وشلالات ومعبد سينهونغسا وتلفريك يصعد إلى قلعة غوونغومسونغ، يتلون خريفاً بالأحمر والذهبي.",
+   "history": "أُعلن متنزهاً وطنياً عام 1970 ومحمية محيط حيوي لليونسكو.",
+   "importance": "أشهر جبال كوريا البرية ووجهة التسلق الأولى.",
+   "facts": [
+    "متنزه وطني منذ 1970",
+    "محمية محيط حيوي لليونسكو",
+    "قمته دايتشونغبونغ 1708 أمتار"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Footbridge_at_Seoraksan_National_Park.jpg/1280px-Footbridge_at_Seoraksan_National_Park.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Footbridge_at_Seoraksan_National_Park.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Seoraksan_National_Park_panorama_3.jpg/1280px-Seoraksan_National_Park_panorama_3.jpg",
+     "author": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Seoraksan_National_Park_panorama_3.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seoraksan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "kr-hotel-shilla",
+   "type": "hotel",
+   "name": "فندق شيلا سيول",
+   "nameEn": "The Shilla Seoul",
+   "region": "سيول",
+   "regionEn": "Seoul",
+   "city": "سيول",
+   "cityEn": "Seoul",
+   "category": "فندق",
+   "lat": 37.556,
+   "lng": 127.005,
+   "summary": "فندق فاخر على سفح نامسان بحدائق واسعة.",
+   "summaryEn": "Luxury hotel on Namsan slopes with wide gardens.",
+   "description": "يقع فندق شيلا سيول في سيول ضمن منطقة سيول، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سيول يستقبل زوار منطقة سيول.",
+   "importance": "خيار إقامة لزوار سيول ومعالم سيول.",
+   "facts": [
+    "يقع في سيول",
+    "ضمن منطقة سيول",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/The_Shilla_Seoul_%282009%29.jpg/1280px-The_Shilla_Seoul_%282009%29.jpg",
+     "author": "Seoul Institute",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Shilla_Seoul_%282009%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Shilla_Seoul"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-hotel-lotte-seoul",
+   "type": "hotel",
+   "name": "فندق لوتّه سيول",
+   "nameEn": "Lotte Hotel Seoul",
+   "region": "سيول",
+   "regionEn": "Seoul",
+   "city": "سيول",
+   "cityEn": "Seoul",
+   "category": "فندق",
+   "lat": 37.565,
+   "lng": 126.981,
+   "summary": "فندق كبير في ميونغدونغ قلب التسوق.",
+   "summaryEn": "Large hotel in Myeongdong shopping heart.",
+   "description": "يقع فندق لوتّه سيول في سيول ضمن منطقة سيول، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سيول يستقبل زوار منطقة سيول.",
+   "importance": "خيار إقامة لزوار سيول ومعالم سيول.",
+   "facts": [
+    "يقع في سيول",
+    "ضمن منطقة سيول",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Seoul_CBD_along_Euljiro_near_Lotte_Hotel_Seoul.jpg/1280px-Seoul_CBD_along_Euljiro_near_Lotte_Hotel_Seoul.jpg",
+     "author": "DtSeoul",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Seoul_CBD_along_Euljiro_near_Lotte_Hotel_Seoul.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lotte_Hotel_Seoul"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-hotel-signiel",
+   "type": "hotel",
+   "name": "سيغنييل سيول",
+   "nameEn": "Signiel Seoul",
+   "region": "سيول",
+   "regionEn": "Seoul",
+   "city": "سيول",
+   "cityEn": "Seoul",
+   "category": "فندق",
+   "lat": 37.5125,
+   "lng": 127.1025,
+   "summary": "فندق في أعلى برج لوتّه وورلد تاور.",
+   "summaryEn": "Hotel atop the Lotte World Tower.",
+   "description": "يقع سيغنييل سيول في سيول ضمن منطقة سيول، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سيول يستقبل زوار منطقة سيول.",
+   "importance": "خيار إقامة لزوار سيول ومعالم سيول.",
+   "facts": [
+    "يقع في سيول",
+    "ضمن منطقة سيول",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Signiel_Seoul"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-hotel-four-seasons",
+   "type": "hotel",
+   "name": "فور سيزونز سيول",
+   "nameEn": "Four Seasons Hotel Seoul",
+   "region": "سيول",
+   "regionEn": "Seoul",
+   "city": "سيول",
+   "cityEn": "Seoul",
+   "category": "فندق",
+   "lat": 37.5708,
+   "lng": 126.9769,
+   "summary": "فندق فاخر قرب قصر غيونغبوكغونغ.",
+   "summaryEn": "Luxury hotel near Gyeongbokgung Palace.",
+   "description": "يقع فور سيزونز سيول في سيول ضمن منطقة سيول، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سيول يستقبل زوار منطقة سيول.",
+   "importance": "خيار إقامة لزوار سيول ومعالم سيول.",
+   "facts": [
+    "يقع في سيول",
+    "ضمن منطقة سيول",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Four_Seasons_Hotel_Seoul"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-hotel-park-hyatt-busan",
+   "type": "hotel",
+   "name": "بارك حياة بوسان",
+   "nameEn": "Park Hyatt Busan",
+   "region": "بوسان",
+   "regionEn": "Busan",
+   "city": "بوسان",
+   "cityEn": "Busan",
+   "category": "فندق",
+   "lat": 35.156,
+   "lng": 129.143,
+   "summary": "فندق يطل على جسر غوانغان وشاطئ هايونداي.",
+   "summaryEn": "Hotel overlooking Gwangan Bridge and Haeundae.",
+   "description": "يقع بارك حياة بوسان في بوسان ضمن منطقة بوسان، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بوسان يستقبل زوار منطقة بوسان.",
+   "importance": "خيار إقامة لزوار بوسان ومعالم بوسان.",
+   "facts": [
+    "يقع في بوسان",
+    "ضمن منطقة بوسان",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-hotel-paradise-busan",
+   "type": "hotel",
+   "name": "بارادايس هوتيل بوسان",
+   "nameEn": "Paradise Hotel Busan",
+   "region": "بوسان",
+   "regionEn": "Busan",
+   "city": "بوسان",
+   "cityEn": "Busan",
+   "category": "فندق",
+   "lat": 35.1597,
+   "lng": 129.163,
+   "summary": "منتجع على شاطئ هايونداي مباشرة.",
+   "summaryEn": "Resort directly on Haeundae Beach.",
+   "description": "يقع بارادايس هوتيل بوسان في بوسان ضمن منطقة بوسان، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بوسان يستقبل زوار منطقة بوسان.",
+   "importance": "خيار إقامة لزوار بوسان ومعالم بوسان.",
+   "facts": [
+    "يقع في بوسان",
+    "ضمن منطقة بوسان",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Korea-Busan-Paradise_Busan_Hotel-02.jpg/1280px-Korea-Busan-Paradise_Busan_Hotel-02.jpg",
+     "author": "by Junho Jung at Flickr from South Korea",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Korea-Busan-Paradise_Busan_Hotel-02.jpg"
+    }
+   ],
+   "sources": [],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "kr-hotel-lotte-jeju",
+   "type": "hotel",
+   "name": "فندق لوتّه جيجو",
+   "nameEn": "Lotte Hotel Jeju",
+   "region": "جيجو",
+   "regionEn": "Jeju",
+   "city": "سوسيبّو",
+   "cityEn": "Seogwipo",
+   "category": "فندق",
+   "lat": 33.248,
+   "lng": 126.407,
+   "summary": "منتجع في مجمع جونغمون السياحي بجيجو.",
+   "summaryEn": "Resort in Jeju Jungmun tourist complex.",
+   "description": "يقع فندق لوتّه جيجو في سوسيبّو ضمن منطقة جيجو، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سوسيبّو يستقبل زوار منطقة جيجو.",
+   "importance": "خيار إقامة لزوار سوسيبّو ومعالم جيجو.",
+   "facts": [
+    "يقع في سوسيبّو",
+    "ضمن منطقة جيجو",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "kr-mingles",
+   "type": "restaurant",
+   "name": "مطعم مينغلز",
+   "nameEn": "Mingles",
+   "region": "سيول",
+   "regionEn": "Seoul",
+   "city": "سيول",
+   "cityEn": "Seoul",
+   "category": "مطبخ كوري حديث",
+   "cuisine": "مطبخ كوري حديث",
+   "cuisineEn": "Modern Korean",
+   "lat": 37.525,
+   "lng": 127.04,
+   "summary": "مطبخ كوري حديث في سيول مدرج في دليل ميشلان.",
+   "summaryEn": "Modern Korean restaurant in Seoul listed in the MICHELIN Guide.",
+   "description": "يقع مطعم مينغلز في سيول ضمن منطقة سيول، ويقدم مطبخ كوري حديث. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في سيول يستقبل زوار منطقة سيول.",
+   "importance": "خيار طعام موثق لزوار سيول ومعالم سيول.",
+   "facts": [
+    "يقع في سيول",
+    "المطبخ: مطبخ كوري حديث",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide – Seoul",
+     "url": "https://guide.michelin.com/kr/en"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "kr-jungsik",
+   "type": "restaurant",
+   "name": "مطعم جونغسيك",
+   "nameEn": "Jungsik",
+   "region": "سيول",
+   "regionEn": "Seoul",
+   "city": "سيول",
+   "cityEn": "Seoul",
+   "category": "مطبخ كوري حديث",
+   "cuisine": "مطبخ كوري حديث",
+   "cuisineEn": "Modern Korean",
+   "lat": 37.5255,
+   "lng": 127.039,
+   "summary": "مطبخ كوري معاصر في حي تشونغدام مدرج في دليل ميشلان.",
+   "summaryEn": "Contemporary Korean restaurant in Cheongdam listed in the MICHELIN Guide.",
+   "description": "يقع مطعم جونغسيك في سيول ضمن منطقة سيول، ويقدم مطبخ كوري حديث. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في سيول يستقبل زوار منطقة سيول.",
+   "importance": "خيار طعام موثق لزوار سيول ومعالم سيول.",
+   "facts": [
+    "يقع في سيول",
+    "المطبخ: مطبخ كوري حديث",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide – Seoul",
+     "url": "https://guide.michelin.com/kr/en"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "kr-mosu",
+   "type": "restaurant",
+   "name": "مطعم موسو سيول",
+   "nameEn": "Mosu Seoul",
+   "region": "سيول",
+   "regionEn": "Seoul",
+   "city": "سيول",
+   "cityEn": "Seoul",
+   "category": "مطبخ مبتكر",
+   "cuisine": "مطبخ مبتكر",
+   "cuisineEn": "Innovative",
+   "lat": 37.536,
+   "lng": 126.999,
+   "summary": "مطبخ مبتكر في سيول مدرج في دليل ميشلان.",
+   "summaryEn": "Innovative restaurant in Seoul listed in the MICHELIN Guide.",
+   "description": "يقع مطعم موسو سيول في سيول ضمن منطقة سيول، ويقدم مطبخ مبتكر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في سيول يستقبل زوار منطقة سيول.",
+   "importance": "خيار طعام موثق لزوار سيول ومعالم سيول.",
+   "facts": [
+    "يقع في سيول",
+    "المطبخ: مطبخ مبتكر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide – Seoul",
+     "url": "https://guide.michelin.com/kr/en"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الوون الكوري (KRW)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
+}
