@@ -76,41 +76,27 @@
     </nav>
     <div class="side-foot">
       <a class="side-app" href="index.html">فتح التطبيق كزائر</a>
-      <span class="side-ver">إصدار اللوحة <b dir="ltr">v1.4.1</b></span>
+      <span class="side-ver">إصدار اللوحة <b dir="ltr">v1.4.2</b></span>
     </div>
   </aside>
 
   <div class="admin-wrap">
-    <div class="statusbar">
-      <button class="side-toggle" id="sideToggle" type="button" aria-label="فتح القائمة الجانبية">☰</button><span class="brand-mini"><img src="icons/icon.svg" alt=""><span>إدارة رحّال العالم</span></span>
-      <span class="save-status" id="saveStatus" data-state="clean" role="status" aria-live="polite">
-        <span class="dot" aria-hidden="true"></span><span id="saveStatusText">جارٍ التحميل…</span>
-      </span>
-    </div>
-
-    <header class="hero">
-      <svg class="hero-globe" viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="currentColor">
-        <circle cx="100" cy="100" r="86" stroke-width="1.4" opacity=".55"/>
-        <circle cx="100" cy="100" r="62" stroke-width="1" opacity=".35"/>
-        <ellipse cx="100" cy="100" rx="38" ry="86" stroke-width="1.2" opacity=".5"/>
-        <ellipse cx="100" cy="100" rx="70" ry="86" stroke-width="1" opacity=".3"/>
-        <path d="M14 100h172M28 58h144M28 142h144" stroke-width="1.1" opacity=".45"/>
-      </svg>
-      <div class="hero-top">
+    <header class="hero hero-v2">
+      <div class="hero-row">
         <img class="logo" src="icons/icon.svg" alt="شعار رحّال العالم">
         <div class="hero-txt">
-          <span class="hero-chip">لوحة قيادة رقمية · <span dir="ltr">v1.4.1</span></span>
           <h1>أهلاً اسامه 👋</h1>
-          <p class="sub">لوحة رحّال العالم بين يديك.</p>
-          <div class="gold-line" aria-hidden="true"></div>
+          <p class="sub">رحّال العالم · لوحة المسؤول <span dir="ltr">v1.4.2</span></p>
         </div>
+        <span class="save-status" id="saveStatus" data-state="clean" role="status" aria-label="حالة الحفظ"><span class="dot" aria-hidden="true"></span><span id="saveStatusText">جارٍ التحميل…</span></span>
+        <button class="side-toggle" id="sideToggle" type="button" aria-label="فتح القائمة الجانبية">☰</button>
       </div>
-      <div class="hero-actions">
-        <button class="btn" id="installAdmin" type="button" hidden>ثبّت لوحة الإدارة</button>
-        <a class="btn secondary" href="index.html">فتح التطبيق</a>
-        <button class="btn secondary" type="button" data-open-admin-offers aria-haspopup="dialog"><svg class="btn-ico" aria-hidden="true"><use href="#i-offer"/></svg>العروض</button>
-        <button class="btn secondary" id="refreshStats" type="button">
-          <svg class="btn-ico" aria-hidden="true"><use href="#i-refresh"/></svg>تحديث الأعداد الحية</button>
+      <div class="quick-actions">
+        <button class="qa qa-gold" type="button" data-open-branch aria-haspopup="dialog"><span class="qa-ico">＋</span>إضافة فرع</button>
+        <button class="qa" type="button" data-open-admin-offers aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-offer"/></svg>العروض</button>
+        <a class="qa" href="index.html"><svg aria-hidden="true"><use href="#i-globe"/></svg>التطبيق</a>
+        <button class="qa" id="refreshStats" type="button"><svg aria-hidden="true"><use href="#i-refresh"/></svg>تحديث الأعداد</button>
+        <button class="qa" id="installAdmin" type="button" hidden>ثبّت اللوحة</button>
       </div>
     </header>
 
@@ -119,7 +105,7 @@
       <p>لوحة مستقلة غير ظاهرة للزوار. تعديلاتك ومسوداتك تُحفظ <b>محلياً على هذا الجهاز تلقائياً</b>
       وتظهر في التطبيق عليه للمعاينة؛ <b>لا نشر مباشر من هنا</b>: للنشر على جميع الزوار صدّر حزمة الدولة JSON ثم ارفعها إلى مستودع المشروع
       (<span dir="ltr">data/countries/&lt;code&gt;.json</span> وحدّث <span dir="ltr">data/index.json</span>).
-      مؤشر الحالة أعلى الصفحة يخبرك دائماً: محفوظ، جارٍ الحفظ، أو غير منشور بعد.
+      نقطة الحالة في بطاقة الترحيب تخبرك دائماً: محفوظ، جارٍ الحفظ، أو غير منشور بعد.
       لا تضف صورة إلا مرخصة أو بإذن موثق مع اسم المصور، ولا سعراً أو رقماً إلا موثقاً.</p>
     </details>
 
@@ -235,7 +221,7 @@
 </section></div>
 <details class="sec" id="sec-ads"><summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-offer"/></svg></span>الإعلانات المدفوعة<span class="count-badge" id="badgeAds">—</span><span class="chev">▾</span></summary><div class="det-body"><p class="muted small">إعلانات مباشرة لا عشوائية: لا يظهر إعلان إلا بعد اعتمادك وتأكيد الدفع، ويختفي عند الإيقاف أو انتهاء المدة. بيانات الشركة البنكية محلية في اللوحة فقط ولا تُصدّر للزوار. الأسعار تجريبية قابلة للتعديل وليست نهائية.</p><form class="adm-form" id="adForm"></form><div class="place-grid" id="adList"></div><div class="row-btns"><button class="btn" id="exportAdsBtn" type="button">تصدير الإعلانات المعتمدة للنشر JSON</button></div></div></details>
 <details class="sec" id="sec-invoices"><summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-invoice"/></svg></span>الفواتير والاشتراكات<span class="count-badge" id="badgeInvoices">—</span><span class="chev">▾</span></summary><div class="det-body"><p class="muted small">فواتير جميلة قابلة للطباعة والحفظ PDF وإرسالها لصاحب الفرع. لا تُعد مدفوعة إلا بعد تأكيدك الدفع. الآيبان محلي في اللوحة فقط ولا يُنشر للزوار.</p><div class="place-grid" id="invoiceList"></div></div></details>
-<details class="sec" id="sec-settings"><summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-gear"/></svg></span>الإعدادات<span class="count-badge">v1.4.1</span><span class="chev">▾</span></summary><div class="det-body"><form class="adm-form" id="settingsForm"></form></div></details>
+<details class="sec" id="sec-settings"><summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-gear"/></svg></span>الإعدادات<span class="count-badge">v1.4.2</span><span class="chev">▾</span></summary><div class="det-body"><form class="adm-form" id="settingsForm"></form></div></details>
 <details class="sec" id="sec-export">
       <summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-export"/></svg></span>تصدير / استيراد / إعادة تعيين
         <span class="count-badge">JSON</span><span class="chev" aria-hidden="true">▾</span></summary>
@@ -253,9 +239,66 @@
       </div>
     </details>
 
-    <p class="footer-note">رحّال العالم — لوحة المسؤول <span dir="ltr">v1.4.1</span> · الحفظ محلي على هذا الجهاز، والنشر بتصدير JSON ورفعه للمستودع.</p>
+    <p class="footer-note">رحّال العالم — لوحة المسؤول <span dir="ltr">v1.4.2</span> · الحفظ محلي على هذا الجهاز، والنشر بتصدير JSON ورفعه للمستودع.</p>
   </div>
 </div>
+
+
+<!-- إضافة فرع: معالج بصري قصير باختيارات ومعاينة حية -->
+<div class="branch-wrap" id="branchWrap" hidden>
+<div class="offers-modal-scrim" data-close-branch></div>
+<section class="branch-modal" role="dialog" aria-modal="true" aria-labelledby="branchTitle">
+  <div class="branch-head">
+    <div><h2 id="branchTitle">إضافة فرع جديد</h2><p id="branchStepLabel">خطوة ١ من ٣ · الفرع</p></div>
+    <button class="offers-close" id="branchClose" type="button" aria-label="إغلاق">✕</button>
+  </div>
+  <div class="branch-progress" aria-hidden="true"><i id="branchBar"></i></div>
+  <form id="branchForm" novalidate>
+    <div class="branch-step" data-step="1">
+      <div class="choice-cards" role="radiogroup" aria-label="نوع الفرع">
+        <button type="button" class="choice-card selected" data-kind="hotel"><span class="cc-ico">🏨</span><b>فندق</b><small>إقامة وحجز</small></button>
+        <button type="button" class="choice-card" data-kind="restaurant"><span class="cc-ico">🍽️</span><b>مطعم</b><small>مطبخ وتجربة</small></button>
+      </div>
+      <label class="bw-field">اسم الفرع *<input name="name" required placeholder="مثال: فندق النخبة"></label>
+      <div class="bw-grid">
+        <label class="bw-field">المدينة<input name="city" placeholder="الرياض"></label>
+        <label class="bw-field">المنطقة<select name="region" id="branchRegion"></select></label>
+      </div>
+      <label class="bw-field">رابط الفرع<input name="branchUrl" type="url" dir="ltr" placeholder="https://… أو رابط واتساب"></label>
+    </div>
+    <div class="branch-step" data-step="2" hidden>
+      <p class="bw-label">أين يظهر فرعك؟</p>
+      <div class="choice-cards three" role="radiogroup" aria-label="ترتيب الظهور">
+        <button type="button" class="choice-card" data-placement="first"><span class="pos-mock"><i class="on"></i><i></i><i></i></span><b>الأول</b><small>مميز في المقدمة</small></button>
+        <button type="button" class="choice-card" data-placement="middle"><span class="pos-mock"><i></i><i class="on"></i><i></i></span><b>الأوسط</b><small>مميز في المنتصف</small></button>
+        <button type="button" class="choice-card selected" data-placement="normal"><span class="pos-mock"><i></i><i></i><i class="on"></i></span><b>عادي</b><small>ظهور طبيعي</small></button>
+      </div>
+      <div class="bw-grid">
+        <label class="bw-field">المبلغ المقترح سنوياً<input name="annualAmount" type="number" min="0" step="any" placeholder="1200"></label>
+        <label class="bw-field">العملة<input name="currencyBiz" value="SAR"></label>
+      </div>
+      <p class="bw-label">حالة الدفع</p>
+      <div class="choice-cards three" role="radiogroup" aria-label="حالة الدفع">
+        <button type="button" class="choice-card selected" data-pay="pending"><b>بانتظار الدفع</b></button>
+        <button type="button" class="choice-card" data-pay="paid"><b>مدفوع ✓</b></button>
+        <button type="button" class="choice-card" data-pay="overdue"><b>متأخر</b></button>
+      </div>
+    </div>
+    <div class="branch-step" data-step="3" hidden>
+      <div class="bw-grid">
+        <label class="bw-field">صاحب الفرع<input name="ownerName" placeholder="الاسم"></label>
+        <label class="bw-field">جوال صاحب الفرع<input name="ownerPhone" type="tel" dir="ltr" placeholder="+966…"></label>
+      </div>
+      <label class="bw-field">رقم الحساب البنكي / الآيبان <small>(محلي في اللوحة فقط، لا يُنشر)</small><input name="iban" dir="ltr" autocomplete="off" placeholder="SA…"></label>
+      <div id="branchPreview" aria-live="polite"></div>
+    </div>
+    <div class="branch-nav">
+      <button class="btn secondary" type="button" id="branchBack" hidden>رجوع</button>
+      <button class="btn branch-next" type="button" id="branchNext">التالي ←</button>
+      <button class="btn branch-save" type="submit" id="branchSave" hidden>حفظ الفرع ✓</button>
+    </div>
+  </form>
+</section></div>
 
 <!-- تنقل سفلي: جوال -->
 <nav class="bottomnav" aria-label="تنقل اللوحة">

@@ -997,7 +997,82 @@ function loadCountry(newCode) {
     toast("تعذّر تحميل حزمة الدولة من الشبكة — بدأت بحزمة فارغة محلية.");
   });
 }
+
+/* ===== معالج إضافة فرع بصري: ٣ خطوات باختيارات ومعاينة حية ===== */
+var branchState={kind:"hotel",placement:"normal",pay:"pending",step:1};
+function branchField(n){var f=$("#branchForm");return f?String((new FormData(f)).get(n)||"").trim():"";}
+function branchPreview(){
+ var name=branchField("name")||"اسم الفرع",city=branchField("city"),region=branchField("region");
+ var amt=branchField("annualAmount"),cur=branchField("currencyBiz")||"SAR";
+ var kindLbl=branchState.kind==="hotel"?"فندق":"مطعم",ico=branchState.kind==="hotel"?"🏨":"🍽️";
+ var payLbl=branchState.pay==="paid"?"مدفوعة ✓":branchState.pay==="overdue"?"متأخرة":"بانتظار الدفع";
+ $("#branchPreview").innerHTML=
+  '<div class="preview-card"><div class="pc-top"><span class="pc-ico">'+ico+'</span><span><b>'+esc(name)+'</b><small>'+
+  esc([kindLbl,city,region].filter(Boolean).join(" · "))+'</small></span>'+
+  (branchState.placement!=="normal"?'<span class="pc-badge">مميز · '+esc(placementLabel(branchState.placement))+'</span>':"")+'</div></div>'+
+  '<div class="preview-invoice"><div class="row"><span>فاتورة اشتراك سنوي</span><b>'+esc(name)+'</b></div>'+
+  '<div class="row"><span>ترتيب الظهور</span><b>'+esc(placementLabel(branchState.placement))+'</b></div>'+
+  '<div class="row"><span>المبلغ المقترح</span><b>'+(amt?esc(fmt(+amt))+" "+esc(cur):"—")+'</b></div>'+
+  '<div class="row"><span>حالة الدفع</span><b>'+payLbl+'</b></div></div>';
+}
+function branchGo(step){
+ branchState.step=step;
+ document.querySelectorAll(".branch-step").forEach(function(el){el.hidden=+el.dataset.step!==step;});
+ $("#branchBar").style.width=(step/3*100)+"%";
+ $("#branchStepLabel").textContent="خطوة "+["١","٢","٣"][step-1]+" من ٣ · "+["الفرع","الظهور والاشتراك","المالك والمعاينة"][step-1];
+ $("#branchBack").hidden=step===1; $("#branchNext").hidden=step===3; $("#branchSave").hidden=step!==3;
+ if(step===3)branchPreview();
+}
+function openBranch(){
+ var sel=$("#branchRegion");
+ sel.innerHTML='<option value="">— اختر المنطقة —</option>'+((pack&&pack.regions)||[]).map(function(r){
+   return '<option value="'+esc(r.name)+'">'+esc(r.name)+'</option>';}).join("");
+ $("#branchWrap").hidden=false; branchGo(1);
+ var n=$('#branchForm [name="name"]'); if(n)n.focus();
+}
+function closeBranch(){$("#branchWrap").hidden=true;}
+function bindBranch(){
+ if(location.hash==="#branch")setTimeout(openBranch,900);
+ if(location.hash==="#offers")setTimeout(openAdminOffers,900);
+ document.querySelectorAll("[data-open-branch]").forEach(function(b){b.addEventListener("click",openBranch);});
+ $("#branchClose").addEventListener("click",closeBranch);
+ document.querySelectorAll("[data-close-branch]").forEach(function(el){el.addEventListener("click",closeBranch);});
+ document.addEventListener("keydown",function(e){if(e.key==="Escape")closeBranch();});
+ function pick(attr,key){document.querySelectorAll("[data-"+attr+"]").forEach(function(b){
+   b.addEventListener("click",function(){branchState[key]=b.dataset[attr];
+     document.querySelectorAll("[data-"+attr+"]").forEach(function(x){x.classList.toggle("selected",x===b);});
+     if(branchState.step===3)branchPreview();});});}
+ pick("kind","kind"); pick("placement","placement"); pick("pay","pay");
+ $("#branchForm").addEventListener("input",function(){if(branchState.step===3)branchPreview();});
+ $("#branchNext").addEventListener("click",function(){
+   if(branchState.step===1&&!branchField("name")){toast("اكتب اسم الفرع أولاً.");$('#branchForm [name="name"]').focus();return;}
+   branchGo(Math.min(3,branchState.step+1));});
+ $("#branchBack").addEventListener("click",function(){branchGo(Math.max(1,branchState.step-1));});
+ $("#branchForm").addEventListener("submit",function(e){
+   e.preventDefault();
+   var kind=branchState.kind, name=branchField("name");
+   if(!name){branchGo(1);toast("اكتب اسم الفرع أولاً.");return;}
+   var list=kind==="hotel"?pack.hotels:(pack.restaurants=pack.restaurants||[]);
+   var id=slug(branchField("nameEn")||name), base=id, i=2;
+   while(list.some(function(x){return x.id===id;}))id=base+"-"+(i++);
+   var place={id:id,type:kind,name:name,nameEn:"",region:branchField("region"),city:branchField("city"),
+     category:kind==="hotel"?"فندق":"مطعم",lat:null,lng:null,summary:"",description:"",images:[],sources:[],
+     branchUrl:branchField("branchUrl")||null,placement:branchState.placement,stars:null,pricePerNight:null,
+     currency:null,contact:branchField("ownerPhone")||null,officialUrl:branchField("branchUrl")||null,amenities:[],rooms:[]};
+   list.push(place);
+   var biz={ownerName:branchField("ownerName"),ownerPhone:branchField("ownerPhone"),ownerEmail:"",
+     iban:branchField("iban").replace(/\s+/g,""),annualAmount:num(branchField("annualAmount")),
+     currency:branchField("currencyBiz")||"SAR",payStatus:branchState.pay,subStart:"",subEnd:""};
+   store.set(bizKey(kind,place.id),biz);
+   if(biz.annualAmount)upsertInvoice(kind,place,biz);
+   closeBranch(); e.target.reset();
+   saveAll("أُضيف الفرع «"+name+"» محلياً — صدّر JSON للنشر على الجميع.");
+   showWindow(kind==="hotel"?"sec-hotels":"sec-restaurants");
+ });
+}
+
 function init() {
+  bindBranch();
   bindForms();
   bindExportImport();
   refreshStatus();

@@ -504,11 +504,6 @@ function drawerItem(icon, label, sub, action, extra) {
   return '<button class="drawer-item" data-action="' + action + '">' + icon +
     '<span class="grow">' + esc(label) + (sub ? "<small>" + esc(sub) + "</small>" : "") + "</span>" + (extra || "") + "</button>";
 }
-function signatureHTML(){
- return '<div class="signature"><span class="sig-name" dir="ltr">Osama Tawfiq Al-Osaimi</span>'+
- '<span class="sig-links"><a href="mailto:osama.t.alosaimi@gmail.com" aria-label="Email">✉ osama.t.alosaimi@gmail.com</a>'+
- '<a href="https://www.linkedin.com/in/osama-tawfiq-alosaimi" target="_blank" rel="noopener" aria-label="LinkedIn">in LinkedIn</a></span></div>';
-}
 function renderDrawer() {
   var notif = store.get("notifications", false);
   var cur = state.country && countryMeta(state.country);
@@ -535,7 +530,7 @@ function renderDrawer() {
     drawerItem(ICON.sun, t("appearance"), state.theme === "dark" ? t("dark") : t("light"), "theme") +
     drawerItem(ICON.gear, t("settings"), "", "settings") +
     drawerItem(ICON.bell, t("advertise"), "", "advertise") +
-    drawerItem(ICON.help, t("support"), "", "support") + signatureHTML();
+    drawerItem(ICON.help, t("support"), "", "support");
   $("#drawer").querySelectorAll("[data-action]").forEach(function (b) {
     b.addEventListener("click", function () { drawerAction(b.dataset.action); });
   });
@@ -1085,7 +1080,7 @@ function renderHome(app) {
                    : '<div class="empty"><p>' + (state.tab === "restaurants" && !(pack.restaurants || []).length ? t("noRestaurants") : t("noResults")) + "</p></div>") +
       (state.query.trim() ? '<p style="margin-top:14px;text-align:center"><button class="action-btn" id="suggestBtn">' + ICON.plus + t("suggestPlace") + "</button></p>" : "") +
       '<p class="footer-note">' + t("app") + " · " + t("version") + " " + esc(CFG.version || "1.0.0") +
-      ' · <a href="privacy.html">' + t("privacy") + "</a></p>" + signatureHTML();
+      ' · <a href="privacy.html">' + t("privacy") + "</a></p>";
     startHero(slides);
     loadAds().then(function (data) {
       var slot = $("#adSlot", app);
@@ -2156,7 +2151,7 @@ function renderSettings(app) {
 function renderSupport(app) {
   app.innerHTML = '<div class="page-head"><h1>' + t("support") + "</h1></div>" +
     '<section class="panel"><p>' + t("supportText") + "</p>" +
-    '<p style="margin-top:12px"><a class="action-btn" href="privacy.html">' + t("privacy") + "</a></p></section>";
+    '<p style="margin-top:12px"><a class="action-btn" href="privacy.html">' + t("privacy") + "</a></p>" + "</section>";
 }
 
 /* ---------- الموجّه ---------- */
@@ -2195,6 +2190,7 @@ function init() {
   document.querySelector("[data-close-sheet]").addEventListener("click", closeSheet);
   document.querySelector("[data-close-offers]").addEventListener("click", closeOffers);
   $("#offersClose").addEventListener("click", closeOffers);
+  if (location.hash === "#offers") setTimeout(openOffers, 1500);
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") { if (isLightboxOpen()) closeLightbox(); else { closeDrawer(); closeSheet(); closeOffers(); } }
   });
