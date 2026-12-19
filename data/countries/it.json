@@ -165,6 +165,12 @@
      "title": "كربونارا وكاتشو إي بيبي",
      "text": "باستا الكربونارا وأماتريتشانا وكاتشو إي بيبي بالفلفل والجبن، وخرشوف على الطريقة الرومانية، وباستا طازجة في تراتوريات الأحياء القديمة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/it/region-lazio.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -208,6 +214,12 @@
     "food": {
      "title": "ريزوتو وثمار البحر",
      "text": "ريزوتو بثمار البحر وحبر الحبار، وسيكيتي البندقية الصغيرة على الحانات، وتيراميسو من إقليم فينيتو."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/it/region-veneto.opus",
+     "webFile": true
     }
    }
   },
@@ -253,6 +265,12 @@
      "title": "بيستيكا وريبوليتا",
      "text": "شريحة لحم فلورنسا المشوية (بيستيكا ألا فيورنتينا)، وحساء ريبوليتا بالخضار والخبز، وكروم كيانتي على التلال."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/it/region-tuscany.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -296,6 +314,12 @@
     "food": {
      "title": "ريزوتو ميلانو وأوسوبوكو",
      "text": "ريزوتو بالزعفران على طريقة ميلانو، وأوسوبوكو بلحم العجل، وبانيتوني عيد الميلاد من ميلانو."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/it/region-lombardy.opus",
+     "webFile": true
     }
    }
   },
@@ -341,6 +365,12 @@
      "title": "بيتزا نابولي",
      "text": "بيتزا مارغريتا الأصلية من نابولي بخبزها المنتفخ، وموتزاريلا الجاموس، وليمون أمالفي الكبير وحلوياته."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/it/region-campania.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -384,6 +414,12 @@
     "food": {
      "title": "بيستو جنوة وفوكاتشا",
      "text": "صلصة بيستو الريحان من جنوة مع باستا تروفي، وفوكاتشا ليغورية بزيت الزيتون، وثمار بحر الساحل."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/it/region-liguria.opus",
+     "webFile": true
     }
    }
   },
@@ -429,6 +465,12 @@
      "title": "كنودل وشترودل",
      "text": "زلابية كنودل بالخبز والجبن، وشترودل التفاح، وأجبان جبلية ولحوم مقددة من وديان الألب."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/it/region-trentino-south-tyrol.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -472,6 +514,12 @@
     "food": {
      "title": "أرانتشيني وكانولي",
      "text": "كرات أرز مقلية (أرانتشيني)، وحلوى كانولي بالريكوتا، وباستا ألا نورما بالباذنجان، وبرتقال صقلية الدموي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/it/region-sicily.opus",
+     "webFile": true
     }
    }
   }
@@ -528,7 +576,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-colosseum.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-colosseum.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-roman-forum",
@@ -581,7 +638,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-roman-forum.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-roman-forum.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-pantheon",
@@ -634,7 +700,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-pantheon.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-pantheon.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-st-marks-basilica",
@@ -687,7 +762,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-st-marks-basilica.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-st-marks-basilica.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-grand-canal-venice",
@@ -740,7 +824,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-grand-canal-venice.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-grand-canal-venice.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-florence-cathedral",
@@ -793,7 +886,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-florence-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-florence-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-leaning-tower-pisa",
@@ -846,7 +948,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-leaning-tower-pisa.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-leaning-tower-pisa.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-piazza-del-campo",
@@ -899,7 +1010,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-piazza-del-campo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-piazza-del-campo.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-milan-cathedral",
@@ -952,7 +1072,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-milan-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-milan-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-lake-como",
@@ -1005,7 +1134,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-lake-como.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-lake-como.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-pompeii",
@@ -1058,7 +1196,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-pompeii.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-pompeii.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-positano",
@@ -1111,7 +1258,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-positano.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-positano.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-manarola",
@@ -1164,7 +1320,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-manarola.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-manarola.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-tre-cime",
@@ -1217,7 +1382,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-tre-cime.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-tre-cime.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-valley-of-temples",
@@ -1270,7 +1444,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-valley-of-temples.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-valley-of-temples.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1319,7 +1502,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-hotel-danieli.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-hotel-danieli.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-hotel-cipriani",
@@ -1366,7 +1558,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-hotel-cipriani.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-hotel-cipriani.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-hotel-hassler",
@@ -1413,7 +1614,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-hotel-hassler.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-hotel-hassler.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-grand-hotel-milan",
@@ -1460,7 +1670,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-grand-hotel-milan.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-grand-hotel-milan.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-grand-hotel-vesuvio",
@@ -1507,7 +1726,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-grand-hotel-vesuvio.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-grand-hotel-vesuvio.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-excelsior-vittoria",
@@ -1554,7 +1782,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-excelsior-vittoria.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-excelsior-vittoria.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-grand-hotel-tremezzo",
@@ -1601,7 +1838,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-grand-hotel-tremezzo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-grand-hotel-tremezzo.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1647,7 +1893,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-enrico-bartolini-al-mudec-milan.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-enrico-bartolini-al-mudec-milan.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-le-calandre-rubano",
@@ -1698,7 +1953,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-le-calandre-rubano.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-le-calandre-rubano.opus"
+     }
+    }
+   }
   },
   {
    "id": "it-la-pergola-rome",
@@ -1742,7 +2006,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/it/it-la-pergola-rome.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/it/it-la-pergola-rome.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/it/country.opus",
+   "webFile": true
+  }
+ }
 }

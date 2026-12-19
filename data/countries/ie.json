@@ -172,6 +172,12 @@
      "title": "يخنة دبلن والفطور الأيرلندي",
      "text": "يخنة لحم وبطاطس، وفطور أيرلندي كامل، وخبز صودا بالزبدة في مقاهي المدينة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ie/region-county-dublin.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -215,6 +221,12 @@
     "food": {
      "title": "منتجات مزارع ميث",
      "text": "لحوم وأجبان مزارع الوادي، وخبز صودا ريفي، وشاي في بيوت المزارع."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ie/region-county-meath.opus",
+     "webFile": true
     }
    }
   },
@@ -260,6 +272,12 @@
      "title": "أسماك ويكلو المدخنة",
      "text": "سلمون مدخن وسمك تراوت من الأنهار، وعسل جبلي في أسواق القرى."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ie/region-county-wicklow.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -303,6 +321,12 @@
     "food": {
      "title": "أجبان وادي نور",
      "text": "أجبان مزارع محلية ولحوم وادي النور، وحلويات مقاهي الأزقة القديمة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ie/region-county-kilkenny.opus",
+     "webFile": true
     }
    }
   },
@@ -355,6 +379,12 @@
      "title": "سوق كورك الإنجليزي",
      "text": "أجبان وسمك مدخن ولحوم من السوق الإنجليزي التاريخي في قلب كورك."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ie/region-county-cork.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -405,6 +435,12 @@
     "food": {
      "title": "محار وسمك كيري",
      "text": "محار وسمك أطلسي طازج في موانئ دينغل وكينمير، ولحم ضأن جبلي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ie/region-county-kerry.opus",
+     "webFile": true
     }
    }
   },
@@ -457,6 +493,12 @@
      "title": "حساء مأكولات بحرية",
      "text": "حساء سمك كريمي ومحار خليج غالواي في قرى الساحل، وخبز صودا بني."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ie/region-county-clare.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -508,6 +550,12 @@
      "title": "محار غالواي",
      "text": "محار خليج غالواي الشهير بمهرجانه السنوي، وسمك ميناء المدينة الطازج."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ie/region-county-galway.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -551,6 +599,12 @@
     "food": {
      "title": "سمك شمال غربي",
      "text": "سمك ومحار سواحل دونيغال، وحساء سمك في موانئ الصيد الصغيرة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ie/region-county-donegal.opus",
+     "webFile": true
     }
    }
   }
@@ -607,7 +661,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-trinity-college-dublin.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-trinity-college-dublin.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-st-patricks-cathedral-dublin",
@@ -660,7 +723,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-st-patricks-cathedral-dublin.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-st-patricks-cathedral-dublin.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-kilmainham-gaol",
@@ -713,7 +785,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-kilmainham-gaol.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-kilmainham-gaol.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-newgrange",
@@ -766,7 +847,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-newgrange.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-newgrange.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-glendalough",
@@ -819,7 +909,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-glendalough.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-glendalough.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-kilkenny-castle",
@@ -872,7 +971,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-kilkenny-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-kilkenny-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-blarney-castle",
@@ -925,7 +1033,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-blarney-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-blarney-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-st-colmans-cathedral-cobh",
@@ -978,7 +1095,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-st-colmans-cathedral-cobh.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-st-colmans-cathedral-cobh.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-killarney-national-park",
@@ -1031,7 +1157,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-killarney-national-park.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-killarney-national-park.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-skellig-michael",
@@ -1084,7 +1219,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-skellig-michael.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-skellig-michael.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-cliffs-of-moher",
@@ -1137,7 +1281,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-cliffs-of-moher.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-cliffs-of-moher.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-the-burren",
@@ -1190,7 +1343,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-the-burren.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-the-burren.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-spanish-arch-galway",
@@ -1243,7 +1405,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-spanish-arch-galway.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-spanish-arch-galway.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-kylemore-abbey",
@@ -1296,7 +1467,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-kylemore-abbey.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-kylemore-abbey.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-slieve-league",
@@ -1349,7 +1529,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-slieve-league.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-slieve-league.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1398,7 +1587,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-the-shelbourne.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-the-shelbourne.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-the-merrion",
@@ -1445,7 +1643,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-the-merrion.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-the-merrion.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-mount-juliet-estate",
@@ -1469,7 +1676,14 @@
     "ضمن منطقة مقاطعة كيلكيني",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.mountjuliet.ie/wp-content/uploads/2025/02/MH027-1-scaled.jpg",
+     "author": "Official hotel",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.mountjuliet.ie/"
+    }
+   ],
    "sources": [
     {
      "name": "Official hotel",
@@ -1485,7 +1699,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-mount-juliet-estate.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-mount-juliet-estate.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-hayfield-manor",
@@ -1525,7 +1748,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-hayfield-manor.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-hayfield-manor.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-muckross-park-hotel",
@@ -1572,7 +1804,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-muckross-park-hotel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-muckross-park-hotel.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-dromoland-castle",
@@ -1619,7 +1860,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-dromoland-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-dromoland-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-glenlo-abbey",
@@ -1666,7 +1916,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-glenlo-abbey.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-glenlo-abbey.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1712,7 +1971,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-chapter-one-dublin.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-chapter-one-dublin.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-liath-blackrock",
@@ -1756,7 +2024,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-liath-blackrock.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-liath-blackrock.opus"
+     }
+    }
+   }
   },
   {
    "id": "ie-dede-baltimore",
@@ -1800,7 +2077,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ie/ie-dede-baltimore.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ie/ie-dede-baltimore.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/ie/country.opus",
+   "webFile": true
+  }
+ }
 }

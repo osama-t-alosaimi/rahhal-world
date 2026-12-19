@@ -168,6 +168,12 @@
      "title": "تشلو كباب وديزي",
      "text": "التشلو كباب (أرز بالزعفران مع كباب) طبق إيران الوطني، والديزي حساء لحم وحمص يُهرس ويؤكل بالخبز."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ir/region-tehran.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -218,6 +224,12 @@
     "food": {
      "title": "برياني أصفهاني وغاز",
      "text": "البرياني الأصفهاني باللحم والرئة، وحلوى الغاز بالنوجا والفستق هدية المدينة الشهيرة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ir/region-isfahan.opus",
+     "webFile": true
     }
    }
   },
@@ -270,6 +282,12 @@
      "title": "كلم بولو وفالوده",
      "text": "الكلم بولو أرز بالملفوف واللحم طبق شيرازي، والفالوده الشيرازية حلوى نشا بماء الورد والليمون."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ir/region-fars.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -320,6 +338,12 @@
     "food": {
      "title": "آش شولي وحلويات يزد",
      "text": "آش شولي حساء خضار وحبوب، وحلويات يزد كالبقلاوة وقطاب وحاجي بادام مشهورة في إيران كلها."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ir/region-yazd.opus",
+     "webFile": true
     }
    }
   },
@@ -372,6 +396,12 @@
      "title": "شيشليك مشهدي وزعفران",
      "text": "شيشليك لحم الضأن المشوي طبق مشهد الأشهر، وخراسان أرض الزعفران والزرشك (البرباريس)."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ir/region-razavi-khorasan.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -422,6 +452,12 @@
     "food": {
      "title": "قليه ماهي وتمر",
      "text": "قليه ماهي حساء سمك حار بالأعشاب طبق الجنوب، وتمر خوزستان وفلفله مشهوران."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ir/region-khuzestan.opus",
+     "webFile": true
     }
    }
   },
@@ -474,6 +510,12 @@
      "title": "فستق وتمر بم وكشك",
      "text": "فستق كرمان وتمر بم المضغوط مشهوران عالمياً، وطبق بزقورمه باللحم والكشك."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ir/region-kerman.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -524,6 +566,12 @@
     "food": {
      "title": "كوفته تبريزي",
      "text": "الكوفته التبريزية كرة لحم عملاقة محشوة بالبيض والمكسرات، وجبن ليقوان مشهور."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ir/region-east-azerbaijan.opus",
+     "webFile": true
     }
    }
   }
@@ -580,7 +628,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-azadi-tower.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-azadi-tower.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-golestan-palace",
@@ -633,7 +690,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-golestan-palace.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-golestan-palace.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-naqsh-e-jahan",
@@ -686,7 +752,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-naqsh-e-jahan.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-naqsh-e-jahan.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-si-o-se-pol",
@@ -739,7 +814,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-si-o-se-pol.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-si-o-se-pol.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-persepolis",
@@ -792,7 +876,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-persepolis.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-persepolis.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-pasargadae",
@@ -845,7 +938,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-pasargadae.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-pasargadae.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-nasir-al-mulk",
@@ -898,7 +1000,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-nasir-al-mulk.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-nasir-al-mulk.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-hafez-tomb",
@@ -951,7 +1062,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-hafez-tomb.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-hafez-tomb.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-amir-chakhmaq",
@@ -1004,7 +1124,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-amir-chakhmaq.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-amir-chakhmaq.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-dowlat-abad",
@@ -1057,7 +1186,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-dowlat-abad.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-dowlat-abad.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-imam-reza-shrine",
@@ -1110,7 +1248,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-imam-reza-shrine.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-imam-reza-shrine.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-ferdowsi-tomb",
@@ -1163,7 +1310,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-ferdowsi-tomb.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-ferdowsi-tomb.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-chogha-zanbil",
@@ -1216,7 +1372,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-chogha-zanbil.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-chogha-zanbil.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-shushtar",
@@ -1269,7 +1434,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-shushtar.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-shushtar.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-arg-e-bam",
@@ -1322,7 +1496,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-arg-e-bam.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-arg-e-bam.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-mahan-shrine",
@@ -1375,7 +1558,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-mahan-shrine.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-mahan-shrine.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-tabriz-bazaar",
@@ -1428,7 +1620,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-tabriz-bazaar.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-tabriz-bazaar.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-kandovan",
@@ -1481,7 +1682,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-kandovan.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-kandovan.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1530,7 +1740,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-espinas-palace.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-espinas-palace.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-parsian-azadi",
@@ -1577,7 +1796,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-parsian-azadi.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-parsian-azadi.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-abbasi-isfahan",
@@ -1624,7 +1852,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-abbasi-isfahan.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-abbasi-isfahan.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-homa-shiraz",
@@ -1664,7 +1901,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-homa-shiraz.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-homa-shiraz.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-darvish-mashhad",
@@ -1704,7 +1950,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-darvish-mashhad.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-darvish-mashhad.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-safaiyeh-yazd",
@@ -1751,7 +2006,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-safaiyeh-yazd.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-safaiyeh-yazd.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-pars-tabriz",
@@ -1798,7 +2062,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-pars-tabriz.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-pars-tabriz.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1844,7 +2117,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-moslem-tehran.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-moslem-tehran.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-nayeb-saei-tehran",
@@ -1888,7 +2170,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-nayeb-saei-tehran.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-nayeb-saei-tehran.opus"
+     }
+    }
+   }
   },
   {
    "id": "ir-shandiz-jordan-tehran",
@@ -1932,7 +2223,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ir/ir-shandiz-jordan-tehran.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/ir/ir-shandiz-jordan-tehran.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/ir/country.opus",
+   "webFile": true
+  }
+ }
 }

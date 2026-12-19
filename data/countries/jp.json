@@ -172,6 +172,12 @@
      "title": "سوشي إيدو والتمبورا",
      "text": "اشتهرت طوكيو (إيدو قديماً) بالسوشي على طريقة النيغيري والتمبورا والسوبا، وأسواق السمك في تويوسو."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/jp/region-kanto.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -215,6 +221,12 @@
     "food": {
      "title": "الهوتو والميسو",
      "text": "نودلز الهوتو بالخضار في ياماناشي قرب فوجي، وأطباق ميسو ناغويا الداكن مثل الميسو كاتسو."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/jp/region-chubu.opus",
+     "webFile": true
     }
    }
   },
@@ -267,6 +279,12 @@
      "title": "تاكوياكي أوساكا وكايسيكي كيوتو",
      "text": "أوساكا عاصمة أكل الشارع بالتاكوياكي والأوكونومياكي، وكيوتو بمطبخ الكايسيكي والشاي الأخضر الماتشا."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/jp/region-kansai.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -310,6 +328,12 @@
     "food": {
      "title": "المحار والأوكونومياكي",
      "text": "تشتهر هيروشيما بمحار بحر سيتو وبنسختها الطبقية من الأوكونومياكي بالنودلز."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/jp/region-chugoku.opus",
+     "webFile": true
     }
    }
   },
@@ -355,6 +379,12 @@
      "title": "رامن سابورو والمأكولات البحرية",
      "text": "رامن الميسو بالذرة والزبدة من سابورو، وسلطعون وقنافذ بحر وحليب وجبن من مزارع الجزيرة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/jp/region-hokkaido.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -399,6 +429,12 @@
      "title": "رامن هاكاتا",
      "text": "رامن التونكوتسو بمرق عظام الخنزير من هاكاتا في فوكوكا، وأكشاك الياتاي الليلية على النهر."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/jp/region-kyushu.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -442,6 +478,12 @@
     "food": {
      "title": "تشامبورو والبطاطا البنفسجية",
      "text": "غويا تشامبورو بالقرع المر والتوفو، وبطاطا بنفسجية حلوة، وينعكس غذاء أوكيناوا في طول أعمار أهلها."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/jp/region-okinawa.opus",
+     "webFile": true
     }
    }
   }
@@ -498,7 +540,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-senso-ji-temple.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-senso-ji-temple.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-tokyo-skytree",
@@ -551,7 +602,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-tokyo-skytree.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-tokyo-skytree.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-meiji-shrine",
@@ -604,7 +664,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-meiji-shrine.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-meiji-shrine.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-nikko-toshogu",
@@ -657,7 +726,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-nikko-toshogu.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-nikko-toshogu.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-mount-fuji",
@@ -710,7 +788,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-mount-fuji.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-mount-fuji.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-shirakawa-go",
@@ -763,7 +850,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-shirakawa-go.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-shirakawa-go.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-fushimi-inari",
@@ -816,7 +912,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-fushimi-inari.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-fushimi-inari.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-kinkaku-ji",
@@ -869,7 +974,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-kinkaku-ji.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-kinkaku-ji.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-himeji-castle",
@@ -922,7 +1036,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-himeji-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-himeji-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-todai-ji",
@@ -975,7 +1098,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-todai-ji.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-todai-ji.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-osaka-castle",
@@ -1028,7 +1160,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-osaka-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-osaka-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-itsukushima-shrine",
@@ -1081,7 +1222,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-itsukushima-shrine.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-itsukushima-shrine.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-sapporo-clock-tower",
@@ -1134,7 +1284,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-sapporo-clock-tower.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-sapporo-clock-tower.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-nagasaki-peace-park",
@@ -1187,7 +1346,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-nagasaki-peace-park.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-nagasaki-peace-park.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-shuri-castle",
@@ -1240,7 +1408,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-shuri-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-shuri-castle.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1289,7 +1466,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-imperial-hotel-tokyo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-imperial-hotel-tokyo.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-hotel-new-otani-tokyo",
@@ -1336,7 +1522,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-hotel-new-otani-tokyo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-hotel-new-otani-tokyo.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-hotel-granvia-kyoto",
@@ -1383,7 +1578,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-hotel-granvia-kyoto.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-hotel-granvia-kyoto.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-swissotel-nankai-osaka",
@@ -1430,7 +1634,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-swissotel-nankai-osaka.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-swissotel-nankai-osaka.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-hotel-nikko-fukuoka",
@@ -1477,7 +1690,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-hotel-nikko-fukuoka.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-hotel-nikko-fukuoka.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-jr-tower-hotel-nikko-sapporo",
@@ -1501,7 +1723,14 @@
     "ضمن منطقة هوكايدو",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/JR_Sapporo_Sta07s3s2790.jpg/1280px-JR_Sapporo_Sta07s3s2790.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:JR_Sapporo_Sta07s3s2790.jpg"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1517,7 +1746,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-jr-tower-hotel-nikko-sapporo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-jr-tower-hotel-nikko-sapporo.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-hyatt-regency-naha-okinawa",
@@ -1541,7 +1779,20 @@
     "ضمن منطقة أوكيناوا",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Hyatt_Regency_Naha_Okinawa.JPG/1280px-Hyatt_Regency_Naha_Okinawa.JPG",
+     "author": "Abasaa",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hyatt_Regency_Naha_Okinawa.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/JP_%E6%B2%96%E7%B9%A9_Okinawa_%E9%82%A3%E9%9C%B8_Naha_Hyatt_Regency_Hotel_February_2026_N13P_01.jpg/1280px-JP_%E6%B2%96%E7%B9%A9_Okinawa_%E9%82%A3%E9%9C%B8_Naha_Hyatt_Regency_Hotel_February_2026_N13P_01.jpg",
+     "author": "NORTLAUKAU 26088 JP",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:JP_%E6%B2%96%E7%B9%A9_Okinawa_%E9%82%A3%E9%9C%B8_Naha_Hyatt_Regency_Hotel_February_2026_N13P_01.jpg"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1557,7 +1808,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-hyatt-regency-naha-okinawa.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-hyatt-regency-naha-okinawa.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1603,7 +1863,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-sezanne-tokyo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-sezanne-tokyo.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-narisawa-tokyo",
@@ -1647,7 +1916,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-narisawa-tokyo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-narisawa-tokyo.opus"
+     }
+    }
+   }
   },
   {
    "id": "jp-den-tokyo",
@@ -1691,7 +1969,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/jp/jp-den-tokyo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/jp/jp-den-tokyo.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/jp/country.opus",
+   "webFile": true
+  }
+ }
 }

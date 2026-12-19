@@ -168,6 +168,12 @@
      "title": "تشات وبتر تشيكن",
      "text": "تشات الشوارع الحار، وبتر تشيكن (دجاج بالزبدة) وُلد في دلهي، وباراثا تشاندني تشوك."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/in/region-delhi.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -218,6 +224,12 @@
     "food": {
      "title": "كباب لكناو وبيدا أغرا",
      "text": "تونـده كباب لكناو الذائب، وبيثا أغرا الحلوى، وشات فاراناسي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/in/region-uttar-pradesh.opus",
+     "webFile": true
     }
    }
   },
@@ -270,6 +282,12 @@
      "title": "دال باتي تشورما",
      "text": "دال باتي كرات قمح مخبوزة بالسمن مع العدس، ولال ماس لحم حار بالفلفل الأحمر."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/in/region-rajasthan.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -320,6 +338,12 @@
     "food": {
      "title": "فادا باف وباف بهاجي",
      "text": "فادا باف برغر مومباي الشعبي، وباف بهاجي خضار مهروسة بالزبدة، ومأكولات بحرية كونكانية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/in/region-maharashtra.opus",
+     "webFile": true
     }
    }
   },
@@ -372,6 +396,12 @@
      "title": "ميسالا دوسا وبيسي بيلي باث",
      "text": "دوسا ميسور بالميسالا، وبيسي بيلي باث أرز بالعدس والخضار، وقهوة مرشحة جنوبية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/in/region-karnataka.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -422,6 +452,12 @@
     "food": {
      "title": "إدلي ودوسا وسامبار",
      "text": "إدلي ودوسا مع سامبار وجوز الهند، ووجبة على ورق الموز في المناسبات."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/in/region-tamil-nadu.opus",
+     "webFile": true
     }
    }
   },
@@ -474,6 +510,12 @@
      "title": "ساديا وكاري السمك",
      "text": "ساديا وليمة على ورق الموز، وكاري سمك بجوز الهند والتمر الهندي، وأبام مع حساء."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/in/region-kerala.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -524,6 +566,12 @@
     "food": {
      "title": "روغولا وكاري السمك",
      "text": "روغولا وميشتي دوي حلويات بنغالية، وكاري سمك الخردل وأرز."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/in/region-west-bengal.opus",
+     "webFile": true
     }
    }
   }
@@ -580,7 +628,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-taj-mahal.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-taj-mahal.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-varanasi-ghats",
@@ -633,7 +690,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-varanasi-ghats.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-varanasi-ghats.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-red-fort-delhi",
@@ -686,7 +752,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-red-fort-delhi.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-red-fort-delhi.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-qutub-minar",
@@ -739,7 +814,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-qutub-minar.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-qutub-minar.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-india-gate",
@@ -792,7 +876,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-india-gate.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-india-gate.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-hawa-mahal",
@@ -845,7 +938,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-hawa-mahal.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-hawa-mahal.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-amber-fort",
@@ -898,7 +1000,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-amber-fort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-amber-fort.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-gateway-of-india",
@@ -951,7 +1062,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-gateway-of-india.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-gateway-of-india.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-ajanta-caves",
@@ -1004,7 +1124,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-ajanta-caves.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-ajanta-caves.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-hampi",
@@ -1057,7 +1186,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-hampi.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-hampi.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-mysore-palace",
@@ -1110,7 +1248,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-mysore-palace.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-mysore-palace.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-meenakshi-temple",
@@ -1163,7 +1310,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-meenakshi-temple.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-meenakshi-temple.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-brihadeeswarar",
@@ -1216,7 +1372,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-brihadeeswarar.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-brihadeeswarar.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-alleppey",
@@ -1269,7 +1434,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-alleppey.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-alleppey.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-fort-kochi",
@@ -1322,7 +1496,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-fort-kochi.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-fort-kochi.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-victoria-memorial",
@@ -1375,7 +1558,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-victoria-memorial.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-victoria-memorial.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-howrah-bridge",
@@ -1428,7 +1620,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-howrah-bridge.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-howrah-bridge.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1470,7 +1671,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-itc-maurya.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-itc-maurya.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-oberoi-amarvilas",
@@ -1510,7 +1720,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-oberoi-amarvilas.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-oberoi-amarvilas.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-taj-lake-palace",
@@ -1557,7 +1776,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-taj-lake-palace.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-taj-lake-palace.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-taj-mahal-palace-mumbai",
@@ -1604,7 +1832,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-taj-mahal-palace-mumbai.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-taj-mahal-palace-mumbai.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-taj-west-end",
@@ -1651,7 +1888,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-taj-west-end.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-taj-west-end.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-leela-palace-chennai",
@@ -1698,7 +1944,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-leela-palace-chennai.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-leela-palace-chennai.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-kumarakom-lake-resort",
@@ -1745,7 +2000,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-kumarakom-lake-resort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-kumarakom-lake-resort.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-taj-bengal",
@@ -1792,7 +2056,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-taj-bengal.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-taj-bengal.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1838,7 +2111,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-masque-mumbai.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-masque-mumbai.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-indian-accent-delhi",
@@ -1889,7 +2171,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-indian-accent-delhi.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-indian-accent-delhi.opus"
+     }
+    }
+   }
   },
   {
    "id": "in-avartana-chennai",
@@ -1933,7 +2224,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/in/in-avartana-chennai.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/in/in-avartana-chennai.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/in/country.opus",
+   "webFile": true
+  }
+ }
 }

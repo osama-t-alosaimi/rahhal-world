@@ -160,6 +160,12 @@
      "title": "المسكوف والتشريب",
      "text": "المسكوف سمك نهري يشوى على الحطب وهو طبق بغداد الأشهر، ويحضر التشريب والقوزي والدولمة في الولائم والمناسبات."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/iq/region-baghdad.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -210,6 +216,12 @@
     "food": {
      "title": "التمر والراشي",
      "text": "تشتهر بابل بتمورها وبساتينها، ويقدم التمر مع الراشي والدبس، وتحضر أطباق الرز والسمك النهري."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/iq/region-babylon.opus",
+     "webFile": true
     }
    }
   },
@@ -262,6 +274,12 @@
      "title": "الكبة الموصلية",
      "text": "الكبة الموصلية الكبيرة المحشوة باللحم والبرغل أشهر أطباق الموصل، إلى جانب الباجة والتشريب والبرغل."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/iq/region-nineveh.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -312,6 +330,12 @@
     "food": {
      "title": "الدولمة والكباب",
      "text": "تحضر الدولمة والكباب والبرغل واللبن، وتشتهر أسواق أربيل بالحلويات والمكسرات والعسل الجبلي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/iq/region-erbil.opus",
+     "webFile": true
     }
    }
   },
@@ -364,6 +388,12 @@
      "title": "المطبق والصبور",
      "text": "تشتهر البصرة بأسماك شط العرب والخليج مثل الصبور والزبيدي، ويحضر المطبق والرز المحمر والتمر بأنواعه."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/iq/region-basra.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -415,6 +445,12 @@
      "title": "الدهين والزلابية",
      "text": "تشتهر كربلاء بحلوى الدهين والزلابية والبقلاوة، وتقدم موائد الضيافة للزوار في مواسم الزيارة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/iq/region-karbala.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -465,6 +501,12 @@
     "food": {
      "title": "القيمة النجفية",
      "text": "القيمة باللحم والحمص مع الرز طبق نجفي شهير يقدم في المناسبات، إلى جانب الدهين والطرشي النجفي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/iq/region-najaf.opus",
+     "webFile": true
     }
    }
   }
@@ -527,7 +569,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-iraq-museum.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-iraq-museum.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-mustansiriya-madrasa",
@@ -586,7 +637,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-mustansiriya-madrasa.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-mustansiriya-madrasa.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-babylon",
@@ -649,7 +709,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-babylon.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-babylon.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-borsippa",
@@ -708,7 +777,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-borsippa.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-borsippa.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-hatra",
@@ -771,7 +849,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-hatra.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-hatra.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-al-hadba-minaret",
@@ -830,7 +917,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-al-hadba-minaret.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-al-hadba-minaret.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-erbil-citadel",
@@ -893,7 +989,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-erbil-citadel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-erbil-citadel.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-mudhafaria-minaret",
@@ -952,7 +1057,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-mudhafaria-minaret.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-mudhafaria-minaret.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-shatt-al-arab",
@@ -1011,7 +1125,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-shatt-al-arab.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-shatt-al-arab.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-basra-shanasheel",
@@ -1070,7 +1193,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-basra-shanasheel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-basra-shanasheel.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-imam-husayn-shrine",
@@ -1123,7 +1255,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-imam-husayn-shrine.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-imam-husayn-shrine.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-al-abbas-shrine",
@@ -1182,7 +1323,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-al-abbas-shrine.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-al-abbas-shrine.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-imam-ali-shrine",
@@ -1241,7 +1391,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-imam-ali-shrine.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-imam-ali-shrine.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-wadi-al-salam",
@@ -1300,7 +1459,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-wadi-al-salam.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-wadi-al-salam.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1338,7 +1506,16 @@
    "officialUrl": "https://www.rotana.com/babylonrotana",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-babylon-rotana.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-babylon-rotana.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-baghdad-hotel",
@@ -1381,7 +1558,16 @@
    "officialUrl": "https://en.wikipedia.org/wiki/Baghdad_Hotel",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-baghdad-hotel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-baghdad-hotel.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-erbil-rotana",
@@ -1424,7 +1610,16 @@
    "officialUrl": "https://www.rotana.com/erbilrotana",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-erbil-rotana.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-erbil-rotana.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-grand-millennium-basra",
@@ -1455,7 +1650,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-grand-millennium-basra.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-grand-millennium-basra.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-karbala-rayhaan-rotana",
@@ -1491,7 +1695,16 @@
    "officialUrl": "https://www.rotana.com/rayhaanbyrotana/karbalarayhaanbyrotana",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-karbala-rayhaan-rotana.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-karbala-rayhaan-rotana.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-qasr-al-dur-najaf",
@@ -1522,7 +1735,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-qasr-al-dur-najaf.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-qasr-al-dur-najaf.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1572,7 +1794,16 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-basilico.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-basilico.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-onyx",
@@ -1616,7 +1847,16 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-onyx.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-onyx.opus"
+     }
+    }
+   }
   },
   {
    "id": "iq-samad",
@@ -1660,7 +1900,22 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/iq/iq-samad.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/iq/iq-samad.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/iq/country.opus",
+   "webFile": true
+  }
+ }
 }
