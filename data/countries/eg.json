@@ -168,7 +168,14 @@
    "audio": {
     "ar": {
      "file": "audio/eg/region-cairo.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-1.opus.b64",
+      "spriteStartSec": 30.4,
+      "spriteEndSec": 43.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -225,7 +232,14 @@
    "audio": {
     "ar": {
      "file": "audio/eg/region-giza.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-1.opus.b64",
+      "spriteStartSec": 43.6,
+      "spriteEndSec": 54.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -282,7 +296,14 @@
    "audio": {
     "ar": {
      "file": "audio/eg/region-alexandria.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 14.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-1.opus.b64",
+      "spriteStartSec": 54.8,
+      "spriteEndSec": 68.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -339,7 +360,14 @@
    "audio": {
     "ar": {
      "file": "audio/eg/region-luxor.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-1.opus.b64",
+      "spriteStartSec": 68.9,
+      "spriteEndSec": 80.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -396,7 +424,14 @@
    "audio": {
     "ar": {
      "file": "audio/eg/region-aswan.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 9.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-1.opus.b64",
+      "spriteStartSec": 80.0,
+      "spriteEndSec": 89.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -453,7 +488,14 @@
    "audio": {
     "ar": {
      "file": "audio/eg/region-red-sea.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-1.opus.b64",
+      "spriteStartSec": 89.6,
+      "spriteEndSec": 101.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -510,7 +552,14 @@
    "audio": {
     "ar": {
      "file": "audio/eg/region-south-sinai.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-1.opus.b64",
+      "spriteStartSec": 101.8,
+      "spriteEndSec": 113.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -567,7 +616,14 @@
    "audio": {
     "ar": {
      "file": "audio/eg/region-minya.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-1.opus.b64",
+      "spriteStartSec": 113.7,
+      "spriteEndSec": 124.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -629,8 +685,12 @@
     "ar": {
      "file": "audio/eg/eg-cairo-citadel.opus",
      "webFile": true,
+     "duration": 29.0,
      "web": {
-      "url": "audio/eg/eg-cairo-citadel.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-1.opus.b64",
+      "spriteStartSec": 124.1,
+      "spriteEndSec": 153.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -691,8 +751,12 @@
     "ar": {
      "file": "audio/eg/eg-al-azhar-mosque.opus",
      "webFile": true,
+     "duration": 27.9,
      "web": {
-      "url": "audio/eg/eg-al-azhar-mosque.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-1.opus.b64",
+      "spriteStartSec": 153.1,
+      "spriteEndSec": 181.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -753,8 +817,12 @@
     "ar": {
      "file": "audio/eg/eg-pyramids-giza.opus",
      "webFile": true,
+     "duration": 27.6,
      "web": {
-      "url": "audio/eg/eg-pyramids-giza.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-1.opus.b64",
+      "spriteStartSec": 181.0,
+      "spriteEndSec": 208.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -815,8 +883,12 @@
     "ar": {
      "file": "audio/eg/eg-great-sphinx.opus",
      "webFile": true,
+     "duration": 29.3,
      "web": {
-      "url": "audio/eg/eg-great-sphinx.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 29.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -877,8 +949,12 @@
     "ar": {
      "file": "audio/eg/eg-qaitbay-citadel.opus",
      "webFile": true,
+     "duration": 25.4,
      "web": {
-      "url": "audio/eg/eg-qaitbay-citadel.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-2.opus.b64",
+      "spriteStartSec": 29.3,
+      "spriteEndSec": 54.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -939,8 +1015,12 @@
     "ar": {
      "file": "audio/eg/eg-bibliotheca-alexandrina.opus",
      "webFile": true,
+     "duration": 33.8,
      "web": {
-      "url": "audio/eg/eg-bibliotheca-alexandrina.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-2.opus.b64",
+      "spriteStartSec": 54.7,
+      "spriteEndSec": 88.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1001,8 +1081,12 @@
     "ar": {
      "file": "audio/eg/eg-karnak-temple.opus",
      "webFile": true,
+     "duration": 28.5,
      "web": {
-      "url": "audio/eg/eg-karnak-temple.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-2.opus.b64",
+      "spriteStartSec": 88.5,
+      "spriteEndSec": 117.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1063,8 +1147,12 @@
     "ar": {
      "file": "audio/eg/eg-valley-of-the-kings.opus",
      "webFile": true,
+     "duration": 32.8,
      "web": {
-      "url": "audio/eg/eg-valley-of-the-kings.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-2.opus.b64",
+      "spriteStartSec": 117.0,
+      "spriteEndSec": 149.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1125,8 +1213,12 @@
     "ar": {
      "file": "audio/eg/eg-philae-temple.opus",
      "webFile": true,
+     "duration": 26.2,
      "web": {
-      "url": "audio/eg/eg-philae-temple.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-2.opus.b64",
+      "spriteStartSec": 149.8,
+      "spriteEndSec": 176.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1187,8 +1279,12 @@
     "ar": {
      "file": "audio/eg/eg-aswan-high-dam.opus",
      "webFile": true,
+     "duration": 26.2,
      "web": {
-      "url": "audio/eg/eg-aswan-high-dam.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-2.opus.b64",
+      "spriteStartSec": 176.0,
+      "spriteEndSec": 202.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1249,8 +1345,12 @@
     "ar": {
      "file": "audio/eg/eg-giftun-island.opus",
      "webFile": true,
+     "duration": 27.6,
      "web": {
-      "url": "audio/eg/eg-giftun-island.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-2.opus.b64",
+      "spriteStartSec": 202.2,
+      "spriteEndSec": 229.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1311,8 +1411,12 @@
     "ar": {
      "file": "audio/eg/eg-wadi-el-gemal.opus",
      "webFile": true,
+     "duration": 26.7,
      "web": {
-      "url": "audio/eg/eg-wadi-el-gemal.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-2.opus.b64",
+      "spriteStartSec": 229.8,
+      "spriteEndSec": 256.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1373,8 +1477,12 @@
     "ar": {
      "file": "audio/eg/eg-st-catherine-monastery.opus",
      "webFile": true,
+     "duration": 27.5,
      "web": {
-      "url": "audio/eg/eg-st-catherine-monastery.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-2.opus.b64",
+      "spriteStartSec": 256.5,
+      "spriteEndSec": 284.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1435,8 +1543,12 @@
     "ar": {
      "file": "audio/eg/eg-ras-mohammed.opus",
      "webFile": true,
+     "duration": 25.4,
      "web": {
-      "url": "audio/eg/eg-ras-mohammed.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-2.opus.b64",
+      "spriteStartSec": 284.0,
+      "spriteEndSec": 309.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1497,8 +1609,12 @@
     "ar": {
      "file": "audio/eg/eg-beni-hasan.opus",
      "webFile": true,
+     "duration": 28.6,
      "web": {
-      "url": "audio/eg/eg-beni-hasan.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-2.opus.b64",
+      "spriteStartSec": 309.4,
+      "spriteEndSec": 338.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1559,8 +1675,12 @@
     "ar": {
      "file": "audio/eg/eg-tuna-el-gebel.opus",
      "webFile": true,
+     "duration": 31.0,
      "web": {
-      "url": "audio/eg/eg-tuna-el-gebel.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 31.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1617,8 +1737,12 @@
     "ar": {
      "file": "audio/eg/eg-four-seasons-nile-plaza.opus",
      "webFile": true,
+     "duration": 28.0,
      "web": {
-      "url": "audio/eg/eg-four-seasons-nile-plaza.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-3.opus.b64",
+      "spriteStartSec": 31.0,
+      "spriteEndSec": 59.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1685,8 +1809,12 @@
     "ar": {
      "file": "audio/eg/eg-marriott-mena-house.opus",
      "webFile": true,
+     "duration": 26.0,
      "web": {
-      "url": "audio/eg/eg-marriott-mena-house.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-3.opus.b64",
+      "spriteStartSec": 59.0,
+      "spriteEndSec": 85.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1753,8 +1881,12 @@
     "ar": {
      "file": "audio/eg/eg-steigenberger-cecil.opus",
      "webFile": true,
+     "duration": 32.8,
      "web": {
-      "url": "audio/eg/eg-steigenberger-cecil.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-3.opus.b64",
+      "spriteStartSec": 85.0,
+      "spriteEndSec": 117.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1815,8 +1947,12 @@
     "ar": {
      "file": "audio/eg/eg-sofitel-winter-palace.opus",
      "webFile": true,
+     "duration": 27.4,
      "web": {
-      "url": "audio/eg/eg-sofitel-winter-palace.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-3.opus.b64",
+      "spriteStartSec": 117.8,
+      "spriteEndSec": 145.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1883,8 +2019,12 @@
     "ar": {
      "file": "audio/eg/eg-old-cataract.opus",
      "webFile": true,
+     "duration": 27.7,
      "web": {
-      "url": "audio/eg/eg-old-cataract.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-3.opus.b64",
+      "spriteStartSec": 145.2,
+      "spriteEndSec": 172.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1939,8 +2079,12 @@
     "ar": {
      "file": "audio/eg/eg-steigenberger-aqua-magic.opus",
      "webFile": true,
+     "duration": 29.8,
      "web": {
-      "url": "audio/eg/eg-steigenberger-aqua-magic.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-3.opus.b64",
+      "spriteStartSec": 172.9,
+      "spriteEndSec": 202.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1995,8 +2139,12 @@
     "ar": {
      "file": "audio/eg/eg-four-seasons-sharm.opus",
      "webFile": true,
+     "duration": 29.3,
      "web": {
-      "url": "audio/eg/eg-four-seasons-sharm.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-3.opus.b64",
+      "spriteStartSec": 202.7,
+      "spriteEndSec": 232.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2051,8 +2199,12 @@
     "ar": {
      "file": "audio/eg/eg-grand-aton-minya.opus",
      "webFile": true,
+     "duration": 25.6,
      "web": {
-      "url": "audio/eg/eg-grand-aton-minya.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-3.opus.b64",
+      "spriteStartSec": 232.0,
+      "spriteEndSec": 257.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2081,7 +2233,14 @@
     "مطبخ مصري معاصر",
     "قرب أهرامات الجيزة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://scenenow.com/Content/Admin/Uploads/Articles/ArticlesMainPhoto/107600/b10cef8a-e4aa-4792-a776-476f1269e349.jpg",
+     "author": "scenenow.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://scenenow.com/Eats/La-Liste-Recognises-Egypt-s-Khufu-s-as-Best-Restaurant-in-Africa"
+    }
+   ],
    "sources": [
     {
      "name": "Middle East & North Africa's 50 Best Restaurants 2025",
@@ -2110,8 +2269,12 @@
     "ar": {
      "file": "audio/eg/eg-khufus.opus",
      "webFile": true,
+     "duration": 23.2,
      "web": {
-      "url": "audio/eg/eg-khufus.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-3.opus.b64",
+      "spriteStartSec": 257.6,
+      "spriteEndSec": 280.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2167,8 +2330,12 @@
     "ar": {
      "file": "audio/eg/eg-zooba.opus",
      "webFile": true,
+     "duration": 19.6,
      "web": {
-      "url": "audio/eg/eg-zooba.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-3.opus.b64",
+      "spriteStartSec": 280.8,
+      "spriteEndSec": 300.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2195,7 +2362,14 @@
     "مطبخ ياباني وعالمي",
     "في القاهرة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://niood-app.sfo3.cdn.digitaloceanspaces.com/world_top_venues/sachi-cairo-cairo-egypt.jpg",
+     "author": "www.niood.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.niood.com/entity/location/sachi-cairo-cairo-egypt"
+    }
+   ],
    "sources": [
     {
      "name": "Middle East & North Africa's 50 Best Restaurants 2025",
@@ -2224,8 +2398,12 @@
     "ar": {
      "file": "audio/eg/eg-sachi-cairo.opus",
      "webFile": true,
+     "duration": 19.0,
      "web": {
-      "url": "audio/eg/eg-sachi-cairo.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-3.opus.b64",
+      "spriteStartSec": 300.4,
+      "spriteEndSec": 319.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2234,7 +2412,14 @@
  "audio": {
   "ar": {
    "file": "audio/eg/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 30.4,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/eg-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 30.4,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

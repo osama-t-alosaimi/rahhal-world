@@ -169,7 +169,14 @@
    "audio": {
     "ar": {
      "file": "audio/at/region-vienna.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 33.7,
+      "spriteEndSec": 45.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -219,7 +226,14 @@
    "audio": {
     "ar": {
      "file": "audio/at/region-lower-austria.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 45.0,
+      "spriteEndSec": 56.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -269,7 +283,14 @@
    "audio": {
     "ar": {
      "file": "audio/at/region-burgenland.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 56.2,
+      "spriteEndSec": 66.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -319,7 +340,14 @@
    "audio": {
     "ar": {
      "file": "audio/at/region-styria.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 66.8,
+      "spriteEndSec": 77.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -369,7 +397,14 @@
    "audio": {
     "ar": {
      "file": "audio/at/region-carinthia.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 77.4,
+      "spriteEndSec": 87.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -419,7 +454,14 @@
    "audio": {
     "ar": {
      "file": "audio/at/region-upper-austria.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 9.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 87.6,
+      "spriteEndSec": 97.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -469,7 +511,14 @@
    "audio": {
     "ar": {
      "file": "audio/at/region-salzburg.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 97.2,
+      "spriteEndSec": 108.3,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -519,7 +568,14 @@
    "audio": {
     "ar": {
      "file": "audio/at/region-tyrol.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 9.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 108.3,
+      "spriteEndSec": 117.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -569,7 +625,14 @@
    "audio": {
     "ar": {
      "file": "audio/at/region-vorarlberg.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 117.7,
+      "spriteEndSec": 129.3,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -631,8 +694,12 @@
     "ar": {
      "file": "audio/at/at-st-stephens-cathedral.opus",
      "webFile": true,
+     "duration": 22.3,
      "web": {
-      "url": "audio/at/at-st-stephens-cathedral.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 129.3,
+      "spriteEndSec": 151.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -693,8 +760,12 @@
     "ar": {
      "file": "audio/at/at-schonbrunn-palace.opus",
      "webFile": true,
+     "duration": 22.4,
      "web": {
-      "url": "audio/at/at-schonbrunn-palace.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 151.6,
+      "spriteEndSec": 174.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -755,8 +826,12 @@
     "ar": {
      "file": "audio/at/at-hofburg-vienna.opus",
      "webFile": true,
+     "duration": 20.0,
      "web": {
-      "url": "audio/at/at-hofburg-vienna.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 20.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -817,8 +892,12 @@
     "ar": {
      "file": "audio/at/at-hohensalzburg-fortress.opus",
      "webFile": true,
+     "duration": 21.0,
      "web": {
-      "url": "audio/at/at-hohensalzburg-fortress.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 20.0,
+      "spriteEndSec": 41.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -879,8 +958,12 @@
     "ar": {
      "file": "audio/at/at-hallstatt.opus",
      "webFile": true,
+     "duration": 22.1,
      "web": {
-      "url": "audio/at/at-hallstatt.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 41.0,
+      "spriteEndSec": 63.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -941,8 +1024,12 @@
     "ar": {
      "file": "audio/at/at-melk-abbey.opus",
      "webFile": true,
+     "duration": 22.0,
      "web": {
-      "url": "audio/at/at-melk-abbey.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 63.1,
+      "spriteEndSec": 85.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1003,8 +1090,12 @@
     "ar": {
      "file": "audio/at/at-durnstein-wachau.opus",
      "webFile": true,
+     "duration": 20.2,
      "web": {
-      "url": "audio/at/at-durnstein-wachau.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 85.1,
+      "spriteEndSec": 105.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1065,8 +1156,12 @@
     "ar": {
      "file": "audio/at/at-graz-clock-tower.opus",
      "webFile": true,
+     "duration": 20.8,
      "web": {
-      "url": "audio/at/at-graz-clock-tower.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 105.3,
+      "spriteEndSec": 126.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1127,8 +1222,12 @@
     "ar": {
      "file": "audio/at/at-golden-roof-innsbruck.opus",
      "webFile": true,
+     "duration": 22.3,
      "web": {
-      "url": "audio/at/at-golden-roof-innsbruck.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 126.1,
+      "spriteEndSec": 148.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1189,8 +1288,12 @@
     "ar": {
      "file": "audio/at/at-grossglockner.opus",
      "webFile": true,
+     "duration": 22.4,
      "web": {
-      "url": "audio/at/at-grossglockner.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 148.4,
+      "spriteEndSec": 170.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1251,8 +1354,12 @@
     "ar": {
      "file": "audio/at/at-lake-neusiedl.opus",
      "webFile": true,
+     "duration": 21.4,
      "web": {
-      "url": "audio/at/at-lake-neusiedl.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 170.8,
+      "spriteEndSec": 192.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1313,8 +1420,12 @@
     "ar": {
      "file": "audio/at/at-worthersee.opus",
      "webFile": true,
+     "duration": 20.6,
      "web": {
-      "url": "audio/at/at-worthersee.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 192.2,
+      "spriteEndSec": 212.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1375,8 +1486,12 @@
     "ar": {
      "file": "audio/at/at-krimml-waterfalls.opus",
      "webFile": true,
+     "duration": 19.9,
      "web": {
-      "url": "audio/at/at-krimml-waterfalls.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 212.8,
+      "spriteEndSec": 232.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1437,8 +1552,12 @@
     "ar": {
      "file": "audio/at/at-bregenz-lake-constance.opus",
      "webFile": true,
+     "duration": 21.6,
      "web": {
-      "url": "audio/at/at-bregenz-lake-constance.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 232.7,
+      "spriteEndSec": 254.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1499,8 +1618,12 @@
     "ar": {
      "file": "audio/at/at-dachstein.opus",
      "webFile": true,
+     "duration": 24.1,
      "web": {
-      "url": "audio/at/at-dachstein.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 24.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1557,8 +1680,12 @@
     "ar": {
      "file": "audio/at/at-hotel-sacher-vienna.opus",
      "webFile": true,
+     "duration": 26.4,
      "web": {
-      "url": "audio/at/at-hotel-sacher-vienna.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 24.1,
+      "spriteEndSec": 50.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1613,8 +1740,12 @@
     "ar": {
      "file": "audio/at/at-hotel-imperial-vienna.opus",
      "webFile": true,
+     "duration": 25.4,
      "web": {
-      "url": "audio/at/at-hotel-imperial-vienna.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 50.5,
+      "spriteEndSec": 75.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1669,8 +1800,12 @@
     "ar": {
      "file": "audio/at/at-palais-coburg-vienna.opus",
      "webFile": true,
+     "duration": 25.3,
      "web": {
-      "url": "audio/at/at-palais-coburg-vienna.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 75.9,
+      "spriteEndSec": 101.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1725,8 +1860,12 @@
     "ar": {
      "file": "audio/at/at-hotel-goldener-hirsch-salzburg.opus",
      "webFile": true,
+     "duration": 30.6,
      "web": {
-      "url": "audio/at/at-hotel-goldener-hirsch-salzburg.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 101.2,
+      "spriteEndSec": 131.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1781,8 +1920,12 @@
     "ar": {
      "file": "audio/at/at-schloss-monchstein-salzburg.opus",
      "webFile": true,
+     "duration": 27.2,
      "web": {
-      "url": "audio/at/at-schloss-monchstein-salzburg.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 131.8,
+      "spriteEndSec": 159.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1837,8 +1980,12 @@
     "ar": {
      "file": "audio/at/at-adlers-hotel-innsbruck.opus",
      "webFile": true,
+     "duration": 26.3,
      "web": {
-      "url": "audio/at/at-adlers-hotel-innsbruck.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 159.0,
+      "spriteEndSec": 185.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1893,8 +2040,12 @@
     "ar": {
      "file": "audio/at/at-hotel-weitzer-graz.opus",
      "webFile": true,
+     "duration": 25.9,
      "web": {
-      "url": "audio/at/at-hotel-weitzer-graz.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 185.3,
+      "spriteEndSec": 211.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1955,8 +2106,12 @@
     "ar": {
      "file": "audio/at/at-steirereck-vienna.opus",
      "webFile": true,
+     "duration": 33.0,
      "web": {
-      "url": "audio/at/at-steirereck-vienna.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 211.2,
+      "spriteEndSec": 244.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1985,7 +2140,14 @@
     "المطبخ: مطبخ إبداعي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.americanexpress.com/de-de/amexcited/dam/asset/serve/id/10744/amador-titelbild.jpg?v=1779890302",
+     "author": "www.americanexpress.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.americanexpress.com/de-de/amexcited/benefits/restaurant/amador-wien-2309"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Austria 2026",
@@ -2008,8 +2170,12 @@
     "ar": {
      "file": "audio/at/at-amador-vienna.opus",
      "webFile": true,
+     "duration": 32.2,
      "web": {
-      "url": "audio/at/at-amador-vienna.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 244.2,
+      "spriteEndSec": 276.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2038,7 +2204,14 @@
     "المطبخ: مطبخ نمساوي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://backroadjournal.com/wp-content/uploads/2025/02/3411ded770b745c6992690422665575e.jpeg.jpeg",
+     "author": "backroadjournal.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://backroadjournal.com/2025/02/02/discover-werfen-austria-medieval-castle-ice-cave-and-restaurant-obauer/"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Austria 2026",
@@ -2061,8 +2234,12 @@
     "ar": {
      "file": "audio/at/at-obauer-werfen.opus",
      "webFile": true,
+     "duration": 33.2,
      "web": {
-      "url": "audio/at/at-obauer-werfen.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 276.4,
+      "spriteEndSec": 309.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2071,7 +2248,14 @@
  "audio": {
   "ar": {
    "file": "audio/at/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 33.7,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 33.7,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

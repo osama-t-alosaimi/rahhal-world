@@ -176,7 +176,14 @@
    "audio": {
     "ar": {
      "file": "audio/fr/region-ile-de-france.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 29.0,
+      "spriteEndSec": 41.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -226,7 +233,14 @@
    "audio": {
     "ar": {
      "file": "audio/fr/region-normandy.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 41.1,
+      "spriteEndSec": 52.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -276,7 +290,14 @@
    "audio": {
     "ar": {
      "file": "audio/fr/region-brittany.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 52.5,
+      "spriteEndSec": 63.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -326,7 +347,14 @@
    "audio": {
     "ar": {
      "file": "audio/fr/region-centre-val-de-loire.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 63.5,
+      "spriteEndSec": 74.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -376,7 +404,14 @@
    "audio": {
     "ar": {
      "file": "audio/fr/region-auvergne-rhone-alpes.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 74.4,
+      "spriteEndSec": 87.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -426,7 +461,14 @@
    "audio": {
     "ar": {
      "file": "audio/fr/region-provence-alpes-cote-d-azur.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 87.2,
+      "spriteEndSec": 99.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -476,7 +518,14 @@
    "audio": {
     "ar": {
      "file": "audio/fr/region-occitanie.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 99.2,
+      "spriteEndSec": 109.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -526,7 +575,14 @@
    "audio": {
     "ar": {
      "file": "audio/fr/region-nouvelle-aquitaine.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 109.8,
+      "spriteEndSec": 121.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -576,7 +632,14 @@
    "audio": {
     "ar": {
      "file": "audio/fr/region-grand-est.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 121.8,
+      "spriteEndSec": 133.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -638,8 +701,12 @@
     "ar": {
      "file": "audio/fr/fr-eiffel-tower.opus",
      "webFile": true,
+     "duration": 23.6,
      "web": {
-      "url": "audio/fr/fr-eiffel-tower.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 133.1,
+      "spriteEndSec": 156.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -700,8 +767,12 @@
     "ar": {
      "file": "audio/fr/fr-louvre-museum.opus",
      "webFile": true,
+     "duration": 23.8,
      "web": {
-      "url": "audio/fr/fr-louvre-museum.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 156.7,
+      "spriteEndSec": 180.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -762,8 +833,12 @@
     "ar": {
      "file": "audio/fr/fr-notre-dame-paris.opus",
      "webFile": true,
+     "duration": 27.8,
      "web": {
-      "url": "audio/fr/fr-notre-dame-paris.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 27.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -824,8 +899,12 @@
     "ar": {
      "file": "audio/fr/fr-palace-of-versailles.opus",
      "webFile": true,
+     "duration": 27.7,
      "web": {
-      "url": "audio/fr/fr-palace-of-versailles.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 27.8,
+      "spriteEndSec": 55.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -886,8 +965,12 @@
     "ar": {
      "file": "audio/fr/fr-mont-saint-michel.opus",
      "webFile": true,
+     "duration": 27.6,
      "web": {
-      "url": "audio/fr/fr-mont-saint-michel.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 55.5,
+      "spriteEndSec": 83.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -948,8 +1031,12 @@
     "ar": {
      "file": "audio/fr/fr-etretat-cliffs.opus",
      "webFile": true,
+     "duration": 24.0,
      "web": {
-      "url": "audio/fr/fr-etretat-cliffs.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 83.1,
+      "spriteEndSec": 107.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1010,8 +1097,12 @@
     "ar": {
      "file": "audio/fr/fr-saint-malo.opus",
      "webFile": true,
+     "duration": 23.0,
      "web": {
-      "url": "audio/fr/fr-saint-malo.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 107.1,
+      "spriteEndSec": 130.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1072,8 +1163,12 @@
     "ar": {
      "file": "audio/fr/fr-chateau-de-chambord.opus",
      "webFile": true,
+     "duration": 23.6,
      "web": {
-      "url": "audio/fr/fr-chateau-de-chambord.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 130.1,
+      "spriteEndSec": 153.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1134,8 +1229,12 @@
     "ar": {
      "file": "audio/fr/fr-fourviere-basilica-lyon.opus",
      "webFile": true,
+     "duration": 27.0,
      "web": {
-      "url": "audio/fr/fr-fourviere-basilica-lyon.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 153.7,
+      "spriteEndSec": 180.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1196,8 +1295,12 @@
     "ar": {
      "file": "audio/fr/fr-notre-dame-de-la-garde.opus",
      "webFile": true,
+     "duration": 26.4,
      "web": {
-      "url": "audio/fr/fr-notre-dame-de-la-garde.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 180.7,
+      "spriteEndSec": 207.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1258,8 +1361,12 @@
     "ar": {
      "file": "audio/fr/fr-promenade-des-anglais-nice.opus",
      "webFile": true,
+     "duration": 24.0,
      "web": {
-      "url": "audio/fr/fr-promenade-des-anglais-nice.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 207.1,
+      "spriteEndSec": 231.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1320,8 +1427,12 @@
     "ar": {
      "file": "audio/fr/fr-pont-du-gard.opus",
      "webFile": true,
+     "duration": 24.5,
      "web": {
-      "url": "audio/fr/fr-pont-du-gard.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 231.1,
+      "spriteEndSec": 255.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1382,8 +1493,12 @@
     "ar": {
      "file": "audio/fr/fr-carcassonne-citadel.opus",
      "webFile": true,
+     "duration": 27.2,
      "web": {
-      "url": "audio/fr/fr-carcassonne-citadel.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 255.6,
+      "spriteEndSec": 282.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1444,8 +1559,12 @@
     "ar": {
      "file": "audio/fr/fr-dune-of-pilat.opus",
      "webFile": true,
+     "duration": 25.4,
      "web": {
-      "url": "audio/fr/fr-dune-of-pilat.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 282.8,
+      "spriteEndSec": 308.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1506,8 +1625,12 @@
     "ar": {
      "file": "audio/fr/fr-strasbourg-cathedral.opus",
      "webFile": true,
+     "duration": 29.3,
      "web": {
-      "url": "audio/fr/fr-strasbourg-cathedral.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 29.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1564,8 +1687,12 @@
     "ar": {
      "file": "audio/fr/fr-le-bristol-paris.opus",
      "webFile": true,
+     "duration": 27.2,
      "web": {
-      "url": "audio/fr/fr-le-bristol-paris.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 29.3,
+      "spriteEndSec": 56.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1620,8 +1747,12 @@
     "ar": {
      "file": "audio/fr/fr-ritz-paris.opus",
      "webFile": true,
+     "duration": 24.8,
      "web": {
-      "url": "audio/fr/fr-ritz-paris.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 56.5,
+      "spriteEndSec": 81.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1676,8 +1807,12 @@
     "ar": {
      "file": "audio/fr/fr-intercontinental-marseille-hotel-dieu.opus",
      "webFile": true,
+     "duration": 31.1,
      "web": {
-      "url": "audio/fr/fr-intercontinental-marseille-hotel-dieu.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 81.3,
+      "spriteEndSec": 112.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1732,8 +1867,12 @@
     "ar": {
      "file": "audio/fr/fr-hotel-negresco-nice.opus",
      "webFile": true,
+     "duration": 28.1,
      "web": {
-      "url": "audio/fr/fr-hotel-negresco-nice.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 112.4,
+      "spriteEndSec": 140.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1788,8 +1927,12 @@
     "ar": {
      "file": "audio/fr/fr-hotel-barriere-le-majestic-cannes.opus",
      "webFile": true,
+     "duration": 28.7,
      "web": {
-      "url": "audio/fr/fr-hotel-barriere-le-majestic-cannes.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 140.5,
+      "spriteEndSec": 169.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1844,8 +1987,12 @@
     "ar": {
      "file": "audio/fr/fr-hotel-du-palais-biarritz.opus",
      "webFile": true,
+     "duration": 27.4,
      "web": {
-      "url": "audio/fr/fr-hotel-du-palais-biarritz.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 169.2,
+      "spriteEndSec": 196.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1900,8 +2047,12 @@
     "ar": {
      "file": "audio/fr/fr-sofitel-lyon-bellecour.opus",
      "webFile": true,
+     "duration": 28.8,
      "web": {
-      "url": "audio/fr/fr-sofitel-lyon-bellecour.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 196.6,
+      "spriteEndSec": 225.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1932,7 +2083,14 @@
     "المطبخ: مطبخ فرنسي معاصر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.lucianopignataro.it/wp-content/uploads/2024/04/Table-Ingresso-800x600.webp",
+     "author": "www.lucianopignataro.it",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.lucianopignataro.it/a/table-di-bruno-verjus-a-parigi-lo-chef-bistellato-dalla-vita-romanzata/252337/"
+    }
+   ],
    "sources": [
     {
      "name": "The World's 50 Best Restaurants 2025",
@@ -1955,8 +2113,12 @@
     "ar": {
      "file": "audio/fr/fr-table-bruno-verjus-paris.opus",
      "webFile": true,
+     "duration": 37.6,
      "web": {
-      "url": "audio/fr/fr-table-bruno-verjus-paris.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 225.4,
+      "spriteEndSec": 263.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1985,7 +2147,14 @@
     "المطبخ: مطبخ فرنسي راقٍ",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://i0.wp.com/www.theprochefme.com/wp-content/uploads/2022/03/Cheval-Blanc-Paris_Pl%E2%80%9Anitude_Mars-2022_Vincent-Leroux-4.jpg?fit=640%2C427&ssl=1",
+     "author": "www.theprochefme.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.theprochefme.com/chef-arnaud-donckele-plenitude-paris-three-michelin-stars/"
+    }
+   ],
    "sources": [
     {
      "name": "The World's 50 Best Restaurants 2025",
@@ -2008,8 +2177,12 @@
     "ar": {
      "file": "audio/fr/fr-plenitude-paris.opus",
      "webFile": true,
+     "duration": 34.4,
      "web": {
-      "url": "audio/fr/fr-plenitude-paris.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 263.0,
+      "spriteEndSec": 297.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2038,7 +2211,14 @@
     "المطبخ: مطبخ فرنسي معاصر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://images.prismic.io/ecotable/19bb7cd2-4185-4bee-bfda-4d1883e9f751_septime-salle-f.flohic.jpg?auto=compress,format&rect=50,0,1701,1191&w=4000&h=2800",
+     "author": "ecotable.fr",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://ecotable.fr/ecotables/septime-restaurant-etoile-michelin-paris"
+    }
+   ],
    "sources": [
     {
      "name": "The World's 50 Best Restaurants 2025",
@@ -2061,8 +2241,12 @@
     "ar": {
      "file": "audio/fr/fr-septime-paris.opus",
      "webFile": true,
+     "duration": 34.4,
      "web": {
-      "url": "audio/fr/fr-septime-paris.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 297.4,
+      "spriteEndSec": 331.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2071,7 +2255,14 @@
  "audio": {
   "ar": {
    "file": "audio/fr/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 29.0,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 29.0,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

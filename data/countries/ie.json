@@ -176,7 +176,14 @@
    "audio": {
     "ar": {
      "file": "audio/ie/region-county-dublin.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 31.8,
+      "spriteEndSec": 45.3,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -226,7 +233,14 @@
    "audio": {
     "ar": {
      "file": "audio/ie/region-county-meath.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 45.3,
+      "spriteEndSec": 57.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -276,7 +290,14 @@
    "audio": {
     "ar": {
      "file": "audio/ie/region-county-wicklow.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 57.2,
+      "spriteEndSec": 69.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -326,7 +347,14 @@
    "audio": {
     "ar": {
      "file": "audio/ie/region-county-kilkenny.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 69.1,
+      "spriteEndSec": 82.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -383,7 +411,14 @@
    "audio": {
     "ar": {
      "file": "audio/ie/region-county-cork.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 82.1,
+      "spriteEndSec": 93.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -440,7 +475,14 @@
    "audio": {
     "ar": {
      "file": "audio/ie/region-county-kerry.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 93.2,
+      "spriteEndSec": 105.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -497,7 +539,14 @@
    "audio": {
     "ar": {
      "file": "audio/ie/region-county-clare.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 105.4,
+      "spriteEndSec": 116.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -554,7 +603,14 @@
    "audio": {
     "ar": {
      "file": "audio/ie/region-county-galway.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 116.8,
+      "spriteEndSec": 127.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -604,7 +660,14 @@
    "audio": {
     "ar": {
      "file": "audio/ie/region-county-donegal.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 127.7,
+      "spriteEndSec": 140.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -666,8 +729,12 @@
     "ar": {
      "file": "audio/ie/ie-trinity-college-dublin.opus",
      "webFile": true,
+     "duration": 27.2,
      "web": {
-      "url": "audio/ie/ie-trinity-college-dublin.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 140.7,
+      "spriteEndSec": 167.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -728,8 +795,12 @@
     "ar": {
      "file": "audio/ie/ie-st-patricks-cathedral-dublin.opus",
      "webFile": true,
+     "duration": 24.4,
      "web": {
-      "url": "audio/ie/ie-st-patricks-cathedral-dublin.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 167.9,
+      "spriteEndSec": 192.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -790,8 +861,12 @@
     "ar": {
      "file": "audio/ie/ie-kilmainham-gaol.opus",
      "webFile": true,
+     "duration": 24.6,
      "web": {
-      "url": "audio/ie/ie-kilmainham-gaol.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 24.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -852,8 +927,12 @@
     "ar": {
      "file": "audio/ie/ie-newgrange.opus",
      "webFile": true,
+     "duration": 27.6,
      "web": {
-      "url": "audio/ie/ie-newgrange.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 24.6,
+      "spriteEndSec": 52.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -914,8 +993,12 @@
     "ar": {
      "file": "audio/ie/ie-glendalough.opus",
      "webFile": true,
+     "duration": 27.9,
      "web": {
-      "url": "audio/ie/ie-glendalough.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 52.2,
+      "spriteEndSec": 80.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -976,8 +1059,12 @@
     "ar": {
      "file": "audio/ie/ie-kilkenny-castle.opus",
      "webFile": true,
+     "duration": 22.7,
      "web": {
-      "url": "audio/ie/ie-kilkenny-castle.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 80.1,
+      "spriteEndSec": 102.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1038,8 +1125,12 @@
     "ar": {
      "file": "audio/ie/ie-blarney-castle.opus",
      "webFile": true,
+     "duration": 25.5,
      "web": {
-      "url": "audio/ie/ie-blarney-castle.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 102.8,
+      "spriteEndSec": 128.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1100,8 +1191,12 @@
     "ar": {
      "file": "audio/ie/ie-st-colmans-cathedral-cobh.opus",
      "webFile": true,
+     "duration": 25.9,
      "web": {
-      "url": "audio/ie/ie-st-colmans-cathedral-cobh.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 128.3,
+      "spriteEndSec": 154.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1162,8 +1257,12 @@
     "ar": {
      "file": "audio/ie/ie-killarney-national-park.opus",
      "webFile": true,
+     "duration": 22.7,
      "web": {
-      "url": "audio/ie/ie-killarney-national-park.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 154.2,
+      "spriteEndSec": 176.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1224,8 +1323,12 @@
     "ar": {
      "file": "audio/ie/ie-skellig-michael.opus",
      "webFile": true,
+     "duration": 27.8,
      "web": {
-      "url": "audio/ie/ie-skellig-michael.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 176.9,
+      "spriteEndSec": 204.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1286,8 +1389,12 @@
     "ar": {
      "file": "audio/ie/ie-cliffs-of-moher.opus",
      "webFile": true,
+     "duration": 26.0,
      "web": {
-      "url": "audio/ie/ie-cliffs-of-moher.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 204.7,
+      "spriteEndSec": 230.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1348,8 +1455,12 @@
     "ar": {
      "file": "audio/ie/ie-the-burren.opus",
      "webFile": true,
+     "duration": 30.7,
      "web": {
-      "url": "audio/ie/ie-the-burren.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 230.7,
+      "spriteEndSec": 261.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1410,8 +1521,12 @@
     "ar": {
      "file": "audio/ie/ie-spanish-arch-galway.opus",
      "webFile": true,
+     "duration": 24.0,
      "web": {
-      "url": "audio/ie/ie-spanish-arch-galway.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 261.4,
+      "spriteEndSec": 285.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1472,8 +1587,12 @@
     "ar": {
      "file": "audio/ie/ie-kylemore-abbey.opus",
      "webFile": true,
+     "duration": 23.7,
      "web": {
-      "url": "audio/ie/ie-kylemore-abbey.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 285.4,
+      "spriteEndSec": 309.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1534,8 +1653,12 @@
     "ar": {
      "file": "audio/ie/ie-slieve-league.opus",
      "webFile": true,
+     "duration": 25.8,
      "web": {
-      "url": "audio/ie/ie-slieve-league.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 25.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1592,8 +1715,12 @@
     "ar": {
      "file": "audio/ie/ie-the-shelbourne.opus",
      "webFile": true,
+     "duration": 24.6,
      "web": {
-      "url": "audio/ie/ie-the-shelbourne.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 25.8,
+      "spriteEndSec": 50.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1648,8 +1775,12 @@
     "ar": {
      "file": "audio/ie/ie-the-merrion.opus",
      "webFile": true,
+     "duration": 25.0,
      "web": {
-      "url": "audio/ie/ie-the-merrion.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 50.4,
+      "spriteEndSec": 75.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1704,8 +1835,12 @@
     "ar": {
      "file": "audio/ie/ie-mount-juliet-estate.opus",
      "webFile": true,
+     "duration": 27.7,
      "web": {
-      "url": "audio/ie/ie-mount-juliet-estate.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 75.4,
+      "spriteEndSec": 103.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1732,7 +1867,14 @@
     "ضمن منطقة مقاطعة كورك",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://scdn.aro.ie/Sites/50/hayfieldmanor2017/uploads/images/websiteoffers61/gridlargeimage31/Active-Exterior-edited_2_1.jpg",
+     "author": "www.hayfieldmanor.ie",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.hayfieldmanor.ie/about-us/awards-and-accolades"
+    }
+   ],
    "sources": [
     {
      "name": "Official hotel",
@@ -1753,8 +1895,12 @@
     "ar": {
      "file": "audio/ie/ie-hayfield-manor.opus",
      "webFile": true,
+     "duration": 26.1,
      "web": {
-      "url": "audio/ie/ie-hayfield-manor.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 103.1,
+      "spriteEndSec": 129.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1809,8 +1955,12 @@
     "ar": {
      "file": "audio/ie/ie-muckross-park-hotel.opus",
      "webFile": true,
+     "duration": 27.2,
      "web": {
-      "url": "audio/ie/ie-muckross-park-hotel.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 129.2,
+      "spriteEndSec": 156.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1865,8 +2015,12 @@
     "ar": {
      "file": "audio/ie/ie-dromoland-castle.opus",
      "webFile": true,
+     "duration": 26.7,
      "web": {
-      "url": "audio/ie/ie-dromoland-castle.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 156.4,
+      "spriteEndSec": 183.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1921,8 +2075,12 @@
     "ar": {
      "file": "audio/ie/ie-glenlo-abbey.opus",
      "webFile": true,
+     "duration": 25.0,
      "web": {
-      "url": "audio/ie/ie-glenlo-abbey.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 183.1,
+      "spriteEndSec": 208.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1976,8 +2134,12 @@
     "ar": {
      "file": "audio/ie/ie-chapter-one-dublin.opus",
      "webFile": true,
+     "duration": 31.4,
      "web": {
-      "url": "audio/ie/ie-chapter-one-dublin.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 208.1,
+      "spriteEndSec": 239.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2029,8 +2191,12 @@
     "ar": {
      "file": "audio/ie/ie-liath-blackrock.opus",
      "webFile": true,
+     "duration": 32.4,
      "web": {
-      "url": "audio/ie/ie-liath-blackrock.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 239.5,
+      "spriteEndSec": 271.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2059,7 +2225,14 @@
     "المطبخ: مطبخ معاصر بلمسة تركية",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://starwinelist.com/storage/images/venue/3796/980x541/5tSuOv41RGH0fObJa5xrbdX4vutwwOfIkLewjNcj.jpeg?signature=557746afce996a510b315b2ed11bf12a594b1ab8bc974f28b51e2edd8b2e5b19",
+     "author": "starwinelist.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://starwinelist.com/wine-place/dede-at-customs-house"
+    }
+   ],
    "sources": [
     {
      "name": "Ireland.com – Michelin's star restaurants in Ireland",
@@ -2082,8 +2255,12 @@
     "ar": {
      "file": "audio/ie/ie-dede-baltimore.opus",
      "webFile": true,
+     "duration": 34.4,
      "web": {
-      "url": "audio/ie/ie-dede-baltimore.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 271.9,
+      "spriteEndSec": 306.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2092,7 +2269,14 @@
  "audio": {
   "ar": {
    "file": "audio/ie/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 31.8,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 31.8,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

@@ -169,7 +169,14 @@
    "audio": {
     "ar": {
      "file": "audio/it/region-lazio.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 28.3,
+      "spriteEndSec": 40.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -219,7 +226,14 @@
    "audio": {
     "ar": {
      "file": "audio/it/region-veneto.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 40.1,
+      "spriteEndSec": 51.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -269,7 +283,14 @@
    "audio": {
     "ar": {
      "file": "audio/it/region-tuscany.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 51.5,
+      "spriteEndSec": 63.3,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -319,7 +340,14 @@
    "audio": {
     "ar": {
      "file": "audio/it/region-lombardy.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 63.3,
+      "spriteEndSec": 74.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -369,7 +397,14 @@
    "audio": {
     "ar": {
      "file": "audio/it/region-campania.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 9.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 74.4,
+      "spriteEndSec": 83.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -419,7 +454,14 @@
    "audio": {
     "ar": {
      "file": "audio/it/region-liguria.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 9.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 83.6,
+      "spriteEndSec": 93.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -469,7 +511,14 @@
    "audio": {
     "ar": {
      "file": "audio/it/region-trentino-south-tyrol.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 93.4,
+      "spriteEndSec": 106.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -519,7 +568,14 @@
    "audio": {
     "ar": {
      "file": "audio/it/region-sicily.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 106.9,
+      "spriteEndSec": 118.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -581,8 +637,12 @@
     "ar": {
      "file": "audio/it/it-colosseum.opus",
      "webFile": true,
+     "duration": 25.1,
      "web": {
-      "url": "audio/it/it-colosseum.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 118.6,
+      "spriteEndSec": 143.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -643,8 +703,12 @@
     "ar": {
      "file": "audio/it/it-roman-forum.opus",
      "webFile": true,
+     "duration": 22.5,
      "web": {
-      "url": "audio/it/it-roman-forum.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 143.7,
+      "spriteEndSec": 166.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -705,8 +769,12 @@
     "ar": {
      "file": "audio/it/it-pantheon.opus",
      "webFile": true,
+     "duration": 23.4,
      "web": {
-      "url": "audio/it/it-pantheon.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 166.2,
+      "spriteEndSec": 189.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -767,8 +835,12 @@
     "ar": {
      "file": "audio/it/it-st-marks-basilica.opus",
      "webFile": true,
+     "duration": 24.1,
      "web": {
-      "url": "audio/it/it-st-marks-basilica.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 24.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -829,8 +901,12 @@
     "ar": {
      "file": "audio/it/it-grand-canal-venice.opus",
      "webFile": true,
+     "duration": 20.8,
      "web": {
-      "url": "audio/it/it-grand-canal-venice.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 24.1,
+      "spriteEndSec": 44.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -891,8 +967,12 @@
     "ar": {
      "file": "audio/it/it-florence-cathedral.opus",
      "webFile": true,
+     "duration": 22.8,
      "web": {
-      "url": "audio/it/it-florence-cathedral.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 44.9,
+      "spriteEndSec": 67.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -953,8 +1033,12 @@
     "ar": {
      "file": "audio/it/it-leaning-tower-pisa.opus",
      "webFile": true,
+     "duration": 23.7,
      "web": {
-      "url": "audio/it/it-leaning-tower-pisa.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 67.7,
+      "spriteEndSec": 91.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1015,8 +1099,12 @@
     "ar": {
      "file": "audio/it/it-piazza-del-campo.opus",
      "webFile": true,
+     "duration": 23.3,
      "web": {
-      "url": "audio/it/it-piazza-del-campo.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 91.4,
+      "spriteEndSec": 114.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1077,8 +1165,12 @@
     "ar": {
      "file": "audio/it/it-milan-cathedral.opus",
      "webFile": true,
+     "duration": 22.4,
      "web": {
-      "url": "audio/it/it-milan-cathedral.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 114.7,
+      "spriteEndSec": 137.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1139,8 +1231,12 @@
     "ar": {
      "file": "audio/it/it-lake-como.opus",
      "webFile": true,
+     "duration": 21.2,
      "web": {
-      "url": "audio/it/it-lake-como.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 137.1,
+      "spriteEndSec": 158.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1201,8 +1297,12 @@
     "ar": {
      "file": "audio/it/it-pompeii.opus",
      "webFile": true,
+     "duration": 23.8,
      "web": {
-      "url": "audio/it/it-pompeii.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 158.3,
+      "spriteEndSec": 182.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1263,8 +1363,12 @@
     "ar": {
      "file": "audio/it/it-positano.opus",
      "webFile": true,
+     "duration": 24.1,
      "web": {
-      "url": "audio/it/it-positano.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 182.1,
+      "spriteEndSec": 206.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1325,8 +1429,12 @@
     "ar": {
      "file": "audio/it/it-manarola.opus",
      "webFile": true,
+     "duration": 23.1,
      "web": {
-      "url": "audio/it/it-manarola.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 206.2,
+      "spriteEndSec": 229.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1387,8 +1495,12 @@
     "ar": {
      "file": "audio/it/it-tre-cime.opus",
      "webFile": true,
+     "duration": 22.7,
      "web": {
-      "url": "audio/it/it-tre-cime.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 229.3,
+      "spriteEndSec": 252.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1449,8 +1561,12 @@
     "ar": {
      "file": "audio/it/it-valley-of-temples.opus",
      "webFile": true,
+     "duration": 22.2,
      "web": {
-      "url": "audio/it/it-valley-of-temples.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 252.0,
+      "spriteEndSec": 274.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1507,8 +1623,12 @@
     "ar": {
      "file": "audio/it/it-hotel-danieli.opus",
      "webFile": true,
+     "duration": 28.0,
      "web": {
-      "url": "audio/it/it-hotel-danieli.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 28.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1563,8 +1683,12 @@
     "ar": {
      "file": "audio/it/it-hotel-cipriani.opus",
      "webFile": true,
+     "duration": 27.4,
      "web": {
-      "url": "audio/it/it-hotel-cipriani.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 28.0,
+      "spriteEndSec": 55.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1619,8 +1743,12 @@
     "ar": {
      "file": "audio/it/it-hotel-hassler.opus",
      "webFile": true,
+     "duration": 26.3,
      "web": {
-      "url": "audio/it/it-hotel-hassler.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 55.4,
+      "spriteEndSec": 81.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1675,8 +1803,12 @@
     "ar": {
      "file": "audio/it/it-grand-hotel-milan.opus",
      "webFile": true,
+     "duration": 27.5,
      "web": {
-      "url": "audio/it/it-grand-hotel-milan.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 81.7,
+      "spriteEndSec": 109.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1731,8 +1863,12 @@
     "ar": {
      "file": "audio/it/it-grand-hotel-vesuvio.opus",
      "webFile": true,
+     "duration": 28.4,
      "web": {
-      "url": "audio/it/it-grand-hotel-vesuvio.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 109.2,
+      "spriteEndSec": 137.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1787,8 +1923,12 @@
     "ar": {
      "file": "audio/it/it-excelsior-vittoria.opus",
      "webFile": true,
+     "duration": 31.4,
      "web": {
-      "url": "audio/it/it-excelsior-vittoria.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 137.6,
+      "spriteEndSec": 169.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1843,8 +1983,12 @@
     "ar": {
      "file": "audio/it/it-grand-hotel-tremezzo.opus",
      "webFile": true,
+     "duration": 29.1,
      "web": {
-      "url": "audio/it/it-grand-hotel-tremezzo.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 169.0,
+      "spriteEndSec": 198.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1875,7 +2019,14 @@
     "المطبخ: مطبخ إيطالي إبداعي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.prod.website-files.com/69e6fa263db1c89635502a4c/6a8eae211117d5688e6004b9_2016.0150%20-%20ENRICO%20BARTOLINI%20AL%20MUDEC%20-%20MILAN%20(27)_low.jpg",
+     "author": "www.marrone.it",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.marrone.it/projects/enrico-bartolini-al-mudec"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Italy 2026",
@@ -1898,8 +2049,12 @@
     "ar": {
      "file": "audio/it/it-enrico-bartolini-al-mudec-milan.opus",
      "webFile": true,
+     "duration": 39.1,
      "web": {
-      "url": "audio/it/it-enrico-bartolini-al-mudec-milan.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 198.1,
+      "spriteEndSec": 237.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1958,8 +2113,12 @@
     "ar": {
      "file": "audio/it/it-le-calandre-rubano.opus",
      "webFile": true,
+     "duration": 32.4,
      "web": {
-      "url": "audio/it/it-le-calandre-rubano.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 237.2,
+      "spriteEndSec": 269.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2011,8 +2170,12 @@
     "ar": {
      "file": "audio/it/it-la-pergola-rome.opus",
      "webFile": true,
+     "duration": 32.4,
      "web": {
-      "url": "audio/it/it-la-pergola-rome.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 269.6,
+      "spriteEndSec": 302.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2021,7 +2184,14 @@
  "audio": {
   "ar": {
    "file": "audio/it/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 28.3,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 28.3,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

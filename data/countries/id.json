@@ -176,7 +176,14 @@
    "audio": {
     "ar": {
      "file": "audio/id/region-jakarta.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 14.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 31.2,
+      "spriteEndSec": 45.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -233,7 +240,14 @@
    "audio": {
     "ar": {
      "file": "audio/id/region-yogyakarta-central-java.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 45.7,
+      "spriteEndSec": 59.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -283,7 +297,14 @@
    "audio": {
     "ar": {
      "file": "audio/id/region-east-java.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 59.6,
+      "spriteEndSec": 70.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -340,7 +361,14 @@
    "audio": {
     "ar": {
      "file": "audio/id/region-bali.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 70.7,
+      "spriteEndSec": 82.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -390,7 +418,14 @@
    "audio": {
     "ar": {
      "file": "audio/id/region-north-sumatra.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 82.5,
+      "spriteEndSec": 96.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -440,7 +475,14 @@
    "audio": {
     "ar": {
      "file": "audio/id/region-east-nusa-tenggara.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 96.1,
+      "spriteEndSec": 108.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -490,7 +532,14 @@
    "audio": {
     "ar": {
      "file": "audio/id/region-west-nusa-tenggara.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 108.5,
+      "spriteEndSec": 119.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -540,7 +589,14 @@
    "audio": {
     "ar": {
      "file": "audio/id/region-south-sulawesi.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 119.2,
+      "spriteEndSec": 131.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -590,7 +646,14 @@
    "audio": {
     "ar": {
      "file": "audio/id/region-west-papua.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 131.8,
+      "spriteEndSec": 143.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -661,8 +724,12 @@
     "ar": {
      "file": "audio/id/id-monas.opus",
      "webFile": true,
+     "duration": 22.6,
      "web": {
-      "url": "audio/id/id-monas.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 143.8,
+      "spriteEndSec": 166.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -732,8 +799,12 @@
     "ar": {
      "file": "audio/id/id-istiqlal-mosque.opus",
      "webFile": true,
+     "duration": 19.4,
      "web": {
-      "url": "audio/id/id-istiqlal-mosque.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 166.4,
+      "spriteEndSec": 185.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -803,8 +874,12 @@
     "ar": {
      "file": "audio/id/id-borobudur.opus",
      "webFile": true,
+     "duration": 19.6,
      "web": {
-      "url": "audio/id/id-borobudur.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 19.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -874,8 +949,12 @@
     "ar": {
      "file": "audio/id/id-prambanan.opus",
      "webFile": true,
+     "duration": 20.6,
      "web": {
-      "url": "audio/id/id-prambanan.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 19.6,
+      "spriteEndSec": 40.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -945,8 +1024,12 @@
     "ar": {
      "file": "audio/id/id-mount-bromo.opus",
      "webFile": true,
+     "duration": 23.8,
      "web": {
-      "url": "audio/id/id-mount-bromo.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 40.2,
+      "spriteEndSec": 64.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1016,8 +1099,12 @@
     "ar": {
      "file": "audio/id/id-uluwatu-temple.opus",
      "webFile": true,
+     "duration": 20.3,
      "web": {
-      "url": "audio/id/id-uluwatu-temple.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 64.0,
+      "spriteEndSec": 84.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1087,8 +1174,12 @@
     "ar": {
      "file": "audio/id/id-tanah-lot.opus",
      "webFile": true,
+     "duration": 18.5,
      "web": {
-      "url": "audio/id/id-tanah-lot.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 84.3,
+      "spriteEndSec": 102.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1158,8 +1249,12 @@
     "ar": {
      "file": "audio/id/id-tegallalang.opus",
      "webFile": true,
+     "duration": 21.0,
      "web": {
-      "url": "audio/id/id-tegallalang.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 102.8,
+      "spriteEndSec": 123.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1229,8 +1324,12 @@
     "ar": {
      "file": "audio/id/id-lake-toba.opus",
      "webFile": true,
+     "duration": 21.9,
      "web": {
-      "url": "audio/id/id-lake-toba.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 123.8,
+      "spriteEndSec": 145.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1300,8 +1399,12 @@
     "ar": {
      "file": "audio/id/id-komodo-national-park.opus",
      "webFile": true,
+     "duration": 22.6,
      "web": {
-      "url": "audio/id/id-komodo-national-park.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 145.7,
+      "spriteEndSec": 168.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1371,8 +1474,12 @@
     "ar": {
      "file": "audio/id/id-mount-rinjani.opus",
      "webFile": true,
+     "duration": 21.0,
      "web": {
-      "url": "audio/id/id-mount-rinjani.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 168.3,
+      "spriteEndSec": 189.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1442,8 +1549,12 @@
     "ar": {
      "file": "audio/id/id-tana-toraja.opus",
      "webFile": true,
+     "duration": 22.6,
      "web": {
-      "url": "audio/id/id-tana-toraja.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 189.3,
+      "spriteEndSec": 211.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1513,8 +1624,12 @@
     "ar": {
      "file": "audio/id/id-raja-ampat.opus",
      "webFile": true,
+     "duration": 21.6,
      "web": {
-      "url": "audio/id/id-raja-ampat.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 211.9,
+      "spriteEndSec": 233.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1584,8 +1699,12 @@
     "ar": {
      "file": "audio/id/id-yogyakarta-kraton.opus",
      "webFile": true,
+     "duration": 21.4,
      "web": {
-      "url": "audio/id/id-yogyakarta-kraton.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 233.5,
+      "spriteEndSec": 254.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1642,8 +1761,12 @@
     "ar": {
      "file": "audio/id/id-hotel-indonesia-kempinski.opus",
      "webFile": true,
+     "duration": 27.8,
      "web": {
-      "url": "audio/id/id-hotel-indonesia-kempinski.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 27.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1704,8 +1827,12 @@
     "ar": {
      "file": "audio/id/id-mulia-bali.opus",
      "webFile": true,
+     "duration": 25.3,
      "web": {
-      "url": "audio/id/id-mulia-bali.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 27.8,
+      "spriteEndSec": 53.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1760,8 +1887,12 @@
     "ar": {
      "file": "audio/id/id-ayana-bali.opus",
      "webFile": true,
+     "duration": 26.0,
      "web": {
-      "url": "audio/id/id-ayana-bali.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 53.1,
+      "spriteEndSec": 79.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1809,8 +1940,12 @@
     "ar": {
      "file": "audio/id/id-padma-ubud.opus",
      "webFile": true,
+     "duration": 23.9,
      "web": {
-      "url": "audio/id/id-padma-ubud.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 79.1,
+      "spriteEndSec": 103.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1866,8 +2001,12 @@
     "ar": {
      "file": "audio/id/id-amanjiwo.opus",
      "webFile": true,
+     "duration": 27.9,
      "web": {
-      "url": "audio/id/id-amanjiwo.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 103.0,
+      "spriteEndSec": 130.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1894,7 +2033,14 @@
     "ضمن منطقة جاوة الشرقية",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://i.travelapi.com/lodging/23000000/23000000/22991700/22991611/513ea86f_z.jpg",
+     "author": "www.makemytrip.global",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.makemytrip.global/hotels-international/en-us/indonesia/pasuruan-hotels/villa_ana-details.html"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Pasuruan",
@@ -1915,8 +2061,12 @@
     "ar": {
      "file": "audio/id/id-plataran-bromo.opus",
      "webFile": true,
+     "duration": 29.4,
      "web": {
-      "url": "audio/id/id-plataran-bromo.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 130.9,
+      "spriteEndSec": 160.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1972,8 +2122,12 @@
     "ar": {
      "file": "audio/id/id-majapahit-surabaya.opus",
      "webFile": true,
+     "duration": 27.4,
      "web": {
-      "url": "audio/id/id-majapahit-surabaya.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 160.3,
+      "spriteEndSec": 187.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2021,8 +2175,12 @@
     "ar": {
      "file": "audio/id/id-niagara-parapat.opus",
      "webFile": true,
+     "duration": 28.0,
      "web": {
-      "url": "audio/id/id-niagara-parapat.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 187.7,
+      "spriteEndSec": 215.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2053,7 +2211,14 @@
     "المطبخ: مطبخ إندونيسي معاصر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.augustjakarta.com/themes/august/frontend/images/chefs-table.jpeg",
+     "author": "www.augustjakarta.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.augustjakarta.com/"
+    }
+   ],
    "sources": [
     {
      "name": "Asia's 50 Best Restaurants 2025",
@@ -2076,8 +2241,12 @@
     "ar": {
      "file": "audio/id/id-august-jakarta.opus",
      "webFile": true,
+     "duration": 34.4,
      "web": {
-      "url": "audio/id/id-august-jakarta.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 215.7,
+      "spriteEndSec": 250.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2136,8 +2305,12 @@
     "ar": {
      "file": "audio/id/id-locavore-nxt-ubud.opus",
      "webFile": true,
+     "duration": 37.9,
      "web": {
-      "url": "audio/id/id-locavore-nxt-ubud.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 250.1,
+      "spriteEndSec": 288.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2196,8 +2369,12 @@
     "ar": {
      "file": "audio/id/id-mozaic-ubud.opus",
      "webFile": true,
+     "duration": 34.5,
      "web": {
-      "url": "audio/id/id-mozaic-ubud.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 288.0,
+      "spriteEndSec": 322.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2206,7 +2383,14 @@
  "audio": {
   "ar": {
    "file": "audio/id/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 31.2,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 31.2,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

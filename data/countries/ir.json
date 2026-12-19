@@ -172,7 +172,14 @@
    "audio": {
     "ar": {
      "file": "audio/ir/region-tehran.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 33.5,
+      "spriteEndSec": 46.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -229,7 +236,14 @@
    "audio": {
     "ar": {
      "file": "audio/ir/region-isfahan.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 46.7,
+      "spriteEndSec": 60.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -286,7 +300,14 @@
    "audio": {
     "ar": {
      "file": "audio/ir/region-fars.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 60.0,
+      "spriteEndSec": 70.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -343,7 +364,14 @@
    "audio": {
     "ar": {
      "file": "audio/ir/region-yazd.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 70.7,
+      "spriteEndSec": 83.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -400,7 +428,14 @@
    "audio": {
     "ar": {
      "file": "audio/ir/region-razavi-khorasan.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 14.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 83.0,
+      "spriteEndSec": 97.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -457,7 +492,14 @@
    "audio": {
     "ar": {
      "file": "audio/ir/region-khuzestan.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 97.5,
+      "spriteEndSec": 109.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -514,7 +556,14 @@
    "audio": {
     "ar": {
      "file": "audio/ir/region-kerman.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 109.6,
+      "spriteEndSec": 120.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -571,7 +620,14 @@
    "audio": {
     "ar": {
      "file": "audio/ir/region-east-azerbaijan.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 120.7,
+      "spriteEndSec": 134.3,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -633,8 +689,12 @@
     "ar": {
      "file": "audio/ir/ir-azadi-tower.opus",
      "webFile": true,
+     "duration": 27.6,
      "web": {
-      "url": "audio/ir/ir-azadi-tower.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 134.3,
+      "spriteEndSec": 161.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -695,8 +755,12 @@
     "ar": {
      "file": "audio/ir/ir-golestan-palace.opus",
      "webFile": true,
+     "duration": 24.4,
      "web": {
-      "url": "audio/ir/ir-golestan-palace.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 161.9,
+      "spriteEndSec": 186.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -757,8 +821,12 @@
     "ar": {
      "file": "audio/ir/ir-naqsh-e-jahan.opus",
      "webFile": true,
+     "duration": 25.7,
      "web": {
-      "url": "audio/ir/ir-naqsh-e-jahan.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 186.3,
+      "spriteEndSec": 212.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -819,8 +887,12 @@
     "ar": {
      "file": "audio/ir/ir-si-o-se-pol.opus",
      "webFile": true,
+     "duration": 24.1,
      "web": {
-      "url": "audio/ir/ir-si-o-se-pol.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 24.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -881,8 +953,12 @@
     "ar": {
      "file": "audio/ir/ir-persepolis.opus",
      "webFile": true,
+     "duration": 25.9,
      "web": {
-      "url": "audio/ir/ir-persepolis.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 24.1,
+      "spriteEndSec": 50.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -943,8 +1019,12 @@
     "ar": {
      "file": "audio/ir/ir-pasargadae.opus",
      "webFile": true,
+     "duration": 22.8,
      "web": {
-      "url": "audio/ir/ir-pasargadae.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 50.0,
+      "spriteEndSec": 72.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1005,8 +1085,12 @@
     "ar": {
      "file": "audio/ir/ir-nasir-al-mulk.opus",
      "webFile": true,
+     "duration": 25.1,
      "web": {
-      "url": "audio/ir/ir-nasir-al-mulk.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 72.8,
+      "spriteEndSec": 97.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1067,8 +1151,12 @@
     "ar": {
      "file": "audio/ir/ir-hafez-tomb.opus",
      "webFile": true,
+     "duration": 25.7,
      "web": {
-      "url": "audio/ir/ir-hafez-tomb.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 97.9,
+      "spriteEndSec": 123.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1129,8 +1217,12 @@
     "ar": {
      "file": "audio/ir/ir-amir-chakhmaq.opus",
      "webFile": true,
+     "duration": 26.2,
      "web": {
-      "url": "audio/ir/ir-amir-chakhmaq.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 123.6,
+      "spriteEndSec": 149.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1191,8 +1283,12 @@
     "ar": {
      "file": "audio/ir/ir-dowlat-abad.opus",
      "webFile": true,
+     "duration": 20.4,
      "web": {
-      "url": "audio/ir/ir-dowlat-abad.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 149.8,
+      "spriteEndSec": 170.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1253,8 +1349,12 @@
     "ar": {
      "file": "audio/ir/ir-imam-reza-shrine.opus",
      "webFile": true,
+     "duration": 22.7,
      "web": {
-      "url": "audio/ir/ir-imam-reza-shrine.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 170.2,
+      "spriteEndSec": 192.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1315,8 +1415,12 @@
     "ar": {
      "file": "audio/ir/ir-ferdowsi-tomb.opus",
      "webFile": true,
+     "duration": 23.2,
      "web": {
-      "url": "audio/ir/ir-ferdowsi-tomb.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 192.9,
+      "spriteEndSec": 216.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1377,8 +1481,12 @@
     "ar": {
      "file": "audio/ir/ir-chogha-zanbil.opus",
      "webFile": true,
+     "duration": 22.4,
      "web": {
-      "url": "audio/ir/ir-chogha-zanbil.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 216.1,
+      "spriteEndSec": 238.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1439,8 +1547,12 @@
     "ar": {
      "file": "audio/ir/ir-shushtar.opus",
      "webFile": true,
+     "duration": 19.1,
      "web": {
-      "url": "audio/ir/ir-shushtar.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 238.5,
+      "spriteEndSec": 257.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1501,8 +1613,12 @@
     "ar": {
      "file": "audio/ir/ir-arg-e-bam.opus",
      "webFile": true,
+     "duration": 22.2,
      "web": {
-      "url": "audio/ir/ir-arg-e-bam.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 257.6,
+      "spriteEndSec": 279.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1563,8 +1679,12 @@
     "ar": {
      "file": "audio/ir/ir-mahan-shrine.opus",
      "webFile": true,
+     "duration": 21.2,
      "web": {
-      "url": "audio/ir/ir-mahan-shrine.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 21.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1625,8 +1745,12 @@
     "ar": {
      "file": "audio/ir/ir-tabriz-bazaar.opus",
      "webFile": true,
+     "duration": 21.4,
      "web": {
-      "url": "audio/ir/ir-tabriz-bazaar.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 21.2,
+      "spriteEndSec": 42.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1687,8 +1811,12 @@
     "ar": {
      "file": "audio/ir/ir-kandovan.opus",
      "webFile": true,
+     "duration": 21.4,
      "web": {
-      "url": "audio/ir/ir-kandovan.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 42.6,
+      "spriteEndSec": 64.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1745,8 +1873,12 @@
     "ar": {
      "file": "audio/ir/ir-espinas-palace.opus",
      "webFile": true,
+     "duration": 24.0,
      "web": {
-      "url": "audio/ir/ir-espinas-palace.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 64.0,
+      "spriteEndSec": 88.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1801,8 +1933,12 @@
     "ar": {
      "file": "audio/ir/ir-parsian-azadi.opus",
      "webFile": true,
+     "duration": 26.7,
      "web": {
-      "url": "audio/ir/ir-parsian-azadi.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 88.0,
+      "spriteEndSec": 114.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1857,8 +1993,12 @@
     "ar": {
      "file": "audio/ir/ir-abbasi-isfahan.opus",
      "webFile": true,
+     "duration": 26.8,
      "web": {
-      "url": "audio/ir/ir-abbasi-isfahan.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 114.7,
+      "spriteEndSec": 141.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1885,7 +2025,14 @@
     "ضمن منطقة فارس",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://incredibleiran.com/wp-content/uploads/2023/09/Homa-Hotel-Shiraz-2.jpg",
+     "author": "incredibleiran.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://incredibleiran.com/iran-hotels/shiraz-hotels/homa-hotel-shiraz/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Shiraz",
@@ -1906,8 +2053,12 @@
     "ar": {
      "file": "audio/ir/ir-homa-shiraz.opus",
      "webFile": true,
+     "duration": 25.5,
      "web": {
-      "url": "audio/ir/ir-homa-shiraz.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 141.5,
+      "spriteEndSec": 167.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1934,7 +2085,14 @@
     "ضمن منطقة خراسان رضوي",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://darvishihotel.com/assets/img/img.jpg",
+     "author": "www.darvishihotel.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.darvishihotel.com/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Mashhad",
@@ -1955,8 +2113,12 @@
     "ar": {
      "file": "audio/ir/ir-darvish-mashhad.opus",
      "webFile": true,
+     "duration": 26.7,
      "web": {
-      "url": "audio/ir/ir-darvish-mashhad.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 167.0,
+      "spriteEndSec": 193.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2011,8 +2173,12 @@
     "ar": {
      "file": "audio/ir/ir-safaiyeh-yazd.opus",
      "webFile": true,
+     "duration": 26.8,
      "web": {
-      "url": "audio/ir/ir-safaiyeh-yazd.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 193.7,
+      "spriteEndSec": 220.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2067,8 +2233,12 @@
     "ar": {
      "file": "audio/ir/ir-pars-tabriz.opus",
      "webFile": true,
+     "duration": 27.7,
      "web": {
-      "url": "audio/ir/ir-pars-tabriz.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 220.5,
+      "spriteEndSec": 248.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2122,8 +2292,12 @@
     "ar": {
      "file": "audio/ir/ir-moslem-tehran.opus",
      "webFile": true,
+     "duration": 30.3,
      "web": {
-      "url": "audio/ir/ir-moslem-tehran.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 248.2,
+      "spriteEndSec": 278.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2152,7 +2326,14 @@
     "المطبخ: كباب فارسي تقليدي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://files.toiran.com/photos/directories/8996/700x400/9796.jpg",
+     "author": "www.toiran.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.toiran.com/en/city-tehran/restaurants/Nayeb-(Saei)/8996"
+    }
+   ],
    "sources": [
     {
      "name": "Tehran culinary guide — top traditional restaurants",
@@ -2175,8 +2356,12 @@
     "ar": {
      "file": "audio/ir/ir-nayeb-saei-tehran.opus",
      "webFile": true,
+     "duration": 33.2,
      "web": {
-      "url": "audio/ir/ir-nayeb-saei-tehran.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 278.5,
+      "spriteEndSec": 311.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2228,8 +2413,12 @@
     "ar": {
      "file": "audio/ir/ir-shandiz-jordan-tehran.opus",
      "webFile": true,
+     "duration": 33.3,
      "web": {
-      "url": "audio/ir/ir-shandiz-jordan-tehran.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-4.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 33.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2238,7 +2427,14 @@
  "audio": {
   "ar": {
    "file": "audio/ir/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 33.5,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 33.5,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

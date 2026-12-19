@@ -172,6 +172,19 @@
      "title": "المقباصة والسمك",
      "text": "سمك مشوي بالمقباصة مع الموز والعسل، وأرز السكودهكاريس باللحم."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dj/region-djibouti-city.opus",
+     "webFile": true,
+     "duration": 10.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 32.4,
+      "spriteEndSec": 42.6,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -216,6 +229,19 @@
      "title": "لحم وأرز متبل",
      "text": "أرز متبل باللحم وحليب الإبل في المجتمعات الرعوية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dj/region-ali-sabieh.opus",
+     "webFile": true,
+     "duration": 11.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 42.6,
+      "spriteEndSec": 53.7,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -259,6 +285,19 @@
     "food": {
      "title": "سمك الشاطئ",
      "text": "أسماك خليج تاجورة المشوية في مطاعم الشاطئ."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dj/region-arta.opus",
+     "webFile": true,
+     "duration": 12.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 53.7,
+      "spriteEndSec": 65.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -311,6 +350,19 @@
      "title": "تمر وحليب",
      "text": "تمر الواحات وحليب الإبل والماعز في القرى."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dj/region-dikhil.opus",
+     "webFile": true,
+     "duration": 10.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 65.7,
+      "spriteEndSec": 76.4,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -362,6 +414,19 @@
      "title": "سمك باب المندب",
      "text": "سمك طازج من مضيق باب المندب مع الأرز."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dj/region-obock.opus",
+     "webFile": true,
+     "duration": 9.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 76.4,
+      "spriteEndSec": 85.9,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -412,6 +477,19 @@
     "food": {
      "title": "عسل بانكوالي",
      "text": "عسل وفاكهة واحات بانكوالي وراندا الجبلية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/dj/region-tadjoura.opus",
+     "webFile": true,
+     "duration": 10.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 85.9,
+      "spriteEndSec": 96.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -468,7 +546,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-lake-assal.opus",
+     "webFile": true,
+     "duration": 26.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 96.8,
+      "spriteEndSec": 123.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-lake-abhe",
@@ -521,7 +612,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-lake-abhe.opus",
+     "webFile": true,
+     "duration": 24.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 123.2,
+      "spriteEndSec": 148.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-day-forest",
@@ -574,7 +678,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-day-forest.opus",
+     "webFile": true,
+     "duration": 28.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 148.0,
+      "spriteEndSec": 176.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-hamoudi-mosque",
@@ -627,7 +744,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-hamoudi-mosque.opus",
+     "webFile": true,
+     "duration": 22.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 176.6,
+      "spriteEndSec": 198.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-ardoukoba",
@@ -680,7 +810,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-ardoukoba.opus",
+     "webFile": true,
+     "duration": 22.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 198.9,
+      "spriteEndSec": 221.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-obock",
@@ -733,7 +876,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-obock.opus",
+     "webFile": true,
+     "duration": 26.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 26.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-grand-bara",
@@ -786,7 +942,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-grand-bara.opus",
+     "webFile": true,
+     "duration": 26.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 26.6,
+      "spriteEndSec": 53.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-khor-ambado",
@@ -839,7 +1008,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-khor-ambado.opus",
+     "webFile": true,
+     "duration": 24.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 53.2,
+      "spriteEndSec": 77.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-randa",
@@ -892,7 +1074,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-randa.opus",
+     "webFile": true,
+     "duration": 23.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 77.3,
+      "spriteEndSec": 100.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-bankouale",
@@ -945,7 +1140,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-bankouale.opus",
+     "webFile": true,
+     "duration": 20.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 100.7,
+      "spriteEndSec": 121.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-tadjoura-town",
@@ -998,7 +1206,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-tadjoura-town.opus",
+     "webFile": true,
+     "duration": 26.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 121.2,
+      "spriteEndSec": 147.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-ali-sabieh",
@@ -1051,7 +1272,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-ali-sabieh.opus",
+     "webFile": true,
+     "duration": 22.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 147.6,
+      "spriteEndSec": 170.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-place-menelik",
@@ -1104,7 +1338,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-place-menelik.opus",
+     "webFile": true,
+     "duration": 27.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 170.0,
+      "spriteEndSec": 197.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-port",
@@ -1157,7 +1404,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-port.opus",
+     "webFile": true,
+     "duration": 24.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 197.8,
+      "spriteEndSec": 222.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-assamo",
@@ -1210,7 +1470,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-assamo.opus",
+     "webFile": true,
+     "duration": 21.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 222.6,
+      "spriteEndSec": 243.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1259,7 +1532,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-hotel-kempinski.opus",
+     "webFile": true,
+     "duration": 30.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 243.6,
+      "spriteEndSec": 273.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-hotel-sheraton",
@@ -1283,7 +1569,14 @@
     "ضمن منطقة مدينة جيبوتي",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ik.imgkit.net/3vlqs5axxjf/external/ik-seo/https://www.cfmedia.vfmleonardo.com/imageRepo/2/0/189/511/578/IbHXUZR8d0aC2il26lNfQ_jibsi-exterior-4802_O/Sheraton-Djibouti-Exterior.jpg?tr=w-780%2Ch-437%2Cfo-auto",
+     "author": "www.travelagewest.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.travelagewest.com/Hotels/Djibouti-Djibouti/Sheraton-Djibouti-p51090986"
+    }
+   ],
    "sources": [
     {
      "name": "Agence Nationale du Tourisme de Djibouti – Liste des Hôtels",
@@ -1299,7 +1592,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-hotel-sheraton.opus",
+     "webFile": true,
+     "duration": 28.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 273.7,
+      "spriteEndSec": 302.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-hotel-acacias",
@@ -1339,7 +1645,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-hotel-acacias.opus",
+     "webFile": true,
+     "duration": 27.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 27.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-hotel-atlantic",
@@ -1379,7 +1698,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-hotel-atlantic.opus",
+     "webFile": true,
+     "duration": 29.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-3.opus.b64",
+      "spriteStartSec": 27.7,
+      "spriteEndSec": 57.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-hotel-escale",
@@ -1403,7 +1735,14 @@
     "ضمن منطقة مدينة جيبوتي",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://photos.travelmyth.com/hotels/480/66/m1-6672485.jpg",
+     "author": "www.travelmyth.es",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.travelmyth.es/Yibuti-Yibuti-2/Hoteles/Escale-International-Hotel_tmid6672485"
+    }
+   ],
    "sources": [
     {
      "name": "Agence Nationale du Tourisme de Djibouti – Liste des Hôtels",
@@ -1419,7 +1758,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-hotel-escale.opus",
+     "webFile": true,
+     "duration": 31.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-3.opus.b64",
+      "spriteStartSec": 57.1,
+      "spriteEndSec": 88.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-hotel-ras-dika",
@@ -1459,7 +1811,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-hotel-ras-dika.opus",
+     "webFile": true,
+     "duration": 27.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-3.opus.b64",
+      "spriteStartSec": 88.1,
+      "spriteEndSec": 115.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-hotel-best-western",
@@ -1499,7 +1864,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-hotel-best-western.opus",
+     "webFile": true,
+     "duration": 29.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-3.opus.b64",
+      "spriteStartSec": 115.8,
+      "spriteEndSec": 145.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1545,7 +1923,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-moukbasa-youssouf.opus",
+     "webFile": true,
+     "duration": 34.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-3.opus.b64",
+      "spriteStartSec": 145.0,
+      "spriteEndSec": 179.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-tentazioni",
@@ -1571,7 +1962,14 @@
     "المطبخ: إيطالي",
     "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://storage.kempinski.com/cdn-cgi/image/w=1920,f=auto,fit=scale-down,g=auto/ki-cms-prod/images/8/2/5/7/147528-1-eng-GB/33fbf73c0c98-73669939_4K.jpg",
+     "author": "www.kempinski.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "http://www.kempinski.com/en/djibouti/djibouti-palace/dining/restaurants/tentazioni/"
+    }
+   ],
    "sources": [
     {
      "name": "The Culture Trip – The 10 Best Restaurants In Djibouti City",
@@ -1589,7 +1987,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-tentazioni.opus",
+     "webFile": true,
+     "duration": 30.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-3.opus.b64",
+      "spriteStartSec": 179.4,
+      "spriteEndSec": 210.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "dj-cafe-de-la-gare",
@@ -1633,7 +2044,33 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/dj/dj-cafe-de-la-gare.opus",
+     "webFile": true,
+     "duration": 31.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-3.opus.b64",
+      "spriteStartSec": 210.0,
+      "spriteEndSec": 241.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/dj/country.opus",
+   "webFile": true,
+   "duration": 32.4,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 32.4,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

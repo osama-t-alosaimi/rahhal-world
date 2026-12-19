@@ -169,7 +169,14 @@
    "audio": {
     "ar": {
      "file": "audio/cn/region-beijing.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-1.opus.b64",
+      "spriteStartSec": 33.6,
+      "spriteEndSec": 44.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -219,7 +226,14 @@
    "audio": {
     "ar": {
      "file": "audio/cn/region-shanghai.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-1.opus.b64",
+      "spriteStartSec": 44.8,
+      "spriteEndSec": 56.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -269,7 +283,14 @@
    "audio": {
     "ar": {
      "file": "audio/cn/region-shaanxi.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-1.opus.b64",
+      "spriteStartSec": 56.6,
+      "spriteEndSec": 69.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -319,7 +340,14 @@
    "audio": {
     "ar": {
      "file": "audio/cn/region-sichuan.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-1.opus.b64",
+      "spriteStartSec": 69.0,
+      "spriteEndSec": 80.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -369,7 +397,14 @@
    "audio": {
     "ar": {
      "file": "audio/cn/region-zhejiang.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-1.opus.b64",
+      "spriteStartSec": 80.0,
+      "spriteEndSec": 92.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -419,7 +454,14 @@
    "audio": {
     "ar": {
      "file": "audio/cn/region-guangdong.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-1.opus.b64",
+      "spriteStartSec": 92.1,
+      "spriteEndSec": 103.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -469,7 +511,14 @@
    "audio": {
     "ar": {
      "file": "audio/cn/region-yunnan.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-1.opus.b64",
+      "spriteStartSec": 103.5,
+      "spriteEndSec": 116.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -519,7 +568,14 @@
    "audio": {
     "ar": {
      "file": "audio/cn/region-guangxi.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-1.opus.b64",
+      "spriteStartSec": 116.9,
+      "spriteEndSec": 129.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -581,8 +637,12 @@
     "ar": {
      "file": "audio/cn/cn-great-wall.opus",
      "webFile": true,
+     "duration": 26.3,
      "web": {
-      "url": "audio/cn/cn-great-wall.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-1.opus.b64",
+      "spriteStartSec": 129.0,
+      "spriteEndSec": 155.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -643,8 +703,12 @@
     "ar": {
      "file": "audio/cn/cn-forbidden-city.opus",
      "webFile": true,
+     "duration": 28.8,
      "web": {
-      "url": "audio/cn/cn-forbidden-city.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-1.opus.b64",
+      "spriteStartSec": 155.3,
+      "spriteEndSec": 184.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -705,8 +769,12 @@
     "ar": {
      "file": "audio/cn/cn-temple-of-heaven.opus",
      "webFile": true,
+     "duration": 26.8,
      "web": {
-      "url": "audio/cn/cn-temple-of-heaven.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-1.opus.b64",
+      "spriteStartSec": 184.1,
+      "spriteEndSec": 210.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -767,8 +835,12 @@
     "ar": {
      "file": "audio/cn/cn-terracotta-army.opus",
      "webFile": true,
+     "duration": 28.6,
      "web": {
-      "url": "audio/cn/cn-terracotta-army.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 28.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -829,8 +901,12 @@
     "ar": {
      "file": "audio/cn/cn-giant-wild-goose-pagoda.opus",
      "webFile": true,
+     "duration": 25.1,
      "web": {
-      "url": "audio/cn/cn-giant-wild-goose-pagoda.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-2.opus.b64",
+      "spriteStartSec": 28.6,
+      "spriteEndSec": 53.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -891,8 +967,12 @@
     "ar": {
      "file": "audio/cn/cn-the-bund.opus",
      "webFile": true,
+     "duration": 25.0,
      "web": {
-      "url": "audio/cn/cn-the-bund.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-2.opus.b64",
+      "spriteStartSec": 53.7,
+      "spriteEndSec": 78.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -953,8 +1033,12 @@
     "ar": {
      "file": "audio/cn/cn-yu-garden.opus",
      "webFile": true,
+     "duration": 23.3,
      "web": {
-      "url": "audio/cn/cn-yu-garden.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-2.opus.b64",
+      "spriteStartSec": 78.7,
+      "spriteEndSec": 102.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1015,8 +1099,12 @@
     "ar": {
      "file": "audio/cn/cn-west-lake-hangzhou.opus",
      "webFile": true,
+     "duration": 27.3,
      "web": {
-      "url": "audio/cn/cn-west-lake-hangzhou.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-2.opus.b64",
+      "spriteStartSec": 102.0,
+      "spriteEndSec": 129.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1077,8 +1165,12 @@
     "ar": {
      "file": "audio/cn/cn-chengdu-panda-base.opus",
      "webFile": true,
+     "duration": 23.9,
      "web": {
-      "url": "audio/cn/cn-chengdu-panda-base.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-2.opus.b64",
+      "spriteStartSec": 129.3,
+      "spriteEndSec": 153.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1139,8 +1231,12 @@
     "ar": {
      "file": "audio/cn/cn-leshan-giant-buddha.opus",
      "webFile": true,
+     "duration": 27.4,
      "web": {
-      "url": "audio/cn/cn-leshan-giant-buddha.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-2.opus.b64",
+      "spriteStartSec": 153.2,
+      "spriteEndSec": 180.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1201,8 +1297,12 @@
     "ar": {
      "file": "audio/cn/cn-li-river-guilin.opus",
      "webFile": true,
+     "duration": 28.6,
      "web": {
-      "url": "audio/cn/cn-li-river-guilin.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-2.opus.b64",
+      "spriteStartSec": 180.6,
+      "spriteEndSec": 209.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1263,8 +1363,12 @@
     "ar": {
      "file": "audio/cn/cn-stone-forest-shilin.opus",
      "webFile": true,
+     "duration": 25.4,
      "web": {
-      "url": "audio/cn/cn-stone-forest-shilin.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-2.opus.b64",
+      "spriteStartSec": 209.2,
+      "spriteEndSec": 234.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1325,8 +1429,12 @@
     "ar": {
      "file": "audio/cn/cn-canton-tower.opus",
      "webFile": true,
+     "duration": 24.6,
      "web": {
-      "url": "audio/cn/cn-canton-tower.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-2.opus.b64",
+      "spriteStartSec": 234.6,
+      "spriteEndSec": 259.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1387,8 +1495,12 @@
     "ar": {
      "file": "audio/cn/cn-chen-clan-ancestral-hall.opus",
      "webFile": true,
+     "duration": 26.1,
      "web": {
-      "url": "audio/cn/cn-chen-clan-ancestral-hall.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-2.opus.b64",
+      "spriteStartSec": 259.2,
+      "spriteEndSec": 285.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1445,8 +1557,12 @@
     "ar": {
      "file": "audio/cn/cn-peninsula-beijing.opus",
      "webFile": true,
+     "duration": 25.9,
      "web": {
-      "url": "audio/cn/cn-peninsula-beijing.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-2.opus.b64",
+      "spriteStartSec": 285.3,
+      "spriteEndSec": 311.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1501,8 +1617,12 @@
     "ar": {
      "file": "audio/cn/cn-waldorf-astoria-shanghai-bund.opus",
      "webFile": true,
+     "duration": 30.0,
      "web": {
-      "url": "audio/cn/cn-waldorf-astoria-shanghai-bund.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 30.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1557,8 +1677,12 @@
     "ar": {
      "file": "audio/cn/cn-sofitel-legend-peoples-grand-xian.opus",
      "webFile": true,
+     "duration": 28.6,
      "web": {
-      "url": "audio/cn/cn-sofitel-legend-peoples-grand-xian.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-3.opus.b64",
+      "spriteStartSec": 30.0,
+      "spriteEndSec": 58.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1613,8 +1737,12 @@
     "ar": {
      "file": "audio/cn/cn-ritz-carlton-chengdu.opus",
      "webFile": true,
+     "duration": 27.7,
      "web": {
-      "url": "audio/cn/cn-ritz-carlton-chengdu.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-3.opus.b64",
+      "spriteStartSec": 58.6,
+      "spriteEndSec": 86.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1669,8 +1797,12 @@
     "ar": {
      "file": "audio/cn/cn-four-seasons-guangzhou.opus",
      "webFile": true,
+     "duration": 28.0,
      "web": {
-      "url": "audio/cn/cn-four-seasons-guangzhou.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-3.opus.b64",
+      "spriteStartSec": 86.3,
+      "spriteEndSec": 114.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1725,8 +1857,12 @@
     "ar": {
      "file": "audio/cn/cn-four-seasons-hangzhou-west-lake.opus",
      "webFile": true,
+     "duration": 29.4,
      "web": {
-      "url": "audio/cn/cn-four-seasons-hangzhou-west-lake.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-3.opus.b64",
+      "spriteStartSec": 114.3,
+      "spriteEndSec": 143.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1781,8 +1917,12 @@
     "ar": {
      "file": "audio/cn/cn-shangri-la-guilin.opus",
      "webFile": true,
+     "duration": 26.8,
      "web": {
-      "url": "audio/cn/cn-shangri-la-guilin.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-3.opus.b64",
+      "spriteStartSec": 143.7,
+      "spriteEndSec": 170.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1813,7 +1953,14 @@
     "المطبخ: مطبخ صيني معاصر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://images.smartshanghai.com.cn/uploads/repository/2020/11/12/13fbe7f8-f241-4737-961c-84e60bcea18b.jpeg",
+     "author": "www.smartshanghai.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.smartshanghai.com/venue/18968/meet_the_bund_zhongshan_dong_er_lu"
+    }
+   ],
    "sources": [
     {
      "name": "Asia's 50 Best Restaurants 2025",
@@ -1836,8 +1983,12 @@
     "ar": {
      "file": "audio/cn/cn-meet-the-bund-shanghai.opus",
      "webFile": true,
+     "duration": 35.2,
      "web": {
-      "url": "audio/cn/cn-meet-the-bund-shanghai.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-3.opus.b64",
+      "spriteStartSec": 170.5,
+      "spriteEndSec": 205.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1866,7 +2017,14 @@
     "المطبخ: مطبخ صيني نباتي راقٍ",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://passionegourmet.it/wp-content/uploads/2019/09/FHH02LS-1365x1024.jpg",
+     "author": "passionegourmet.it",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://passionegourmet.it/2019/10/28/fu-he-hui/"
+    }
+   ],
    "sources": [
     {
      "name": "Asia's 50 Best Restaurants 2025",
@@ -1889,8 +2047,12 @@
     "ar": {
      "file": "audio/cn/cn-fu-he-hui-shanghai.opus",
      "webFile": true,
+     "duration": 35.8,
      "web": {
-      "url": "audio/cn/cn-fu-he-hui-shanghai.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-3.opus.b64",
+      "spriteStartSec": 205.7,
+      "spriteEndSec": 241.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1919,7 +2081,14 @@
     "المطبخ: مطبخ صيني نباتي معاصر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://mma.prnewswire.com/media/2353516/50_Best.jpg?p=facebook",
+     "author": "www.prnewswire.co.uk",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.prnewswire.co.uk/news-releases/lamdre-in-beijing-wins-coveted-american-express-one-to-watch-award-2024-part-of-asias-50-best-restaurants-awards-programme-302078344.html"
+    }
+   ],
    "sources": [
     {
      "name": "Asia's 50 Best Restaurants 2025",
@@ -1942,8 +2111,12 @@
     "ar": {
      "file": "audio/cn/cn-lamdre-beijing.opus",
      "webFile": true,
+     "duration": 34.5,
      "web": {
-      "url": "audio/cn/cn-lamdre-beijing.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-3.opus.b64",
+      "spriteStartSec": 241.5,
+      "spriteEndSec": 276.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1952,7 +2125,14 @@
  "audio": {
   "ar": {
    "file": "audio/cn/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 33.6,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cn-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 33.6,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

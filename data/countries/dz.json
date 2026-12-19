@@ -172,7 +172,14 @@
    "audio": {
     "ar": {
      "file": "audio/dz/region-algiers.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-1.opus.b64",
+      "spriteStartSec": 45.5,
+      "spriteEndSec": 58.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -222,7 +229,14 @@
    "audio": {
     "ar": {
      "file": "audio/dz/region-oran-the-west.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-1.opus.b64",
+      "spriteStartSec": 58.5,
+      "spriteEndSec": 71.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -272,7 +286,14 @@
    "audio": {
     "ar": {
      "file": "audio/dz/region-tlemcen.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-1.opus.b64",
+      "spriteStartSec": 71.2,
+      "spriteEndSec": 82.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -329,7 +350,14 @@
    "audio": {
     "ar": {
      "file": "audio/dz/region-constantine-the-east.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-1.opus.b64",
+      "spriteStartSec": 82.9,
+      "spriteEndSec": 94.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -379,7 +407,14 @@
    "audio": {
     "ar": {
      "file": "audio/dz/region-b-ja-a-kabylie.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-1.opus.b64",
+      "spriteStartSec": 94.1,
+      "spriteEndSec": 105.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -436,7 +471,14 @@
    "audio": {
     "ar": {
      "file": "audio/dz/region-aur-s.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-1.opus.b64",
+      "spriteStartSec": 105.6,
+      "spriteEndSec": 115.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -493,7 +535,14 @@
    "audio": {
     "ar": {
      "file": "audio/dz/region-m-zab-gourara.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-1.opus.b64",
+      "spriteStartSec": 115.6,
+      "spriteEndSec": 126.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -543,7 +592,14 @@
    "audio": {
     "ar": {
      "file": "audio/dz/region-hoggar-tamanrasset.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-1.opus.b64",
+      "spriteStartSec": 126.7,
+      "spriteEndSec": 138.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -600,7 +656,14 @@
    "audio": {
     "ar": {
      "file": "audio/dz/region-tassili-djanet.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-1.opus.b64",
+      "spriteStartSec": 138.6,
+      "spriteEndSec": 150.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -668,8 +731,12 @@
     "ar": {
      "file": "audio/dz/dz-casbah-algiers.opus",
      "webFile": true,
+     "duration": 20.6,
      "web": {
-      "url": "audio/dz/dz-casbah-algiers.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-1.opus.b64",
+      "spriteStartSec": 150.4,
+      "spriteEndSec": 171.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -736,8 +803,12 @@
     "ar": {
      "file": "audio/dz/dz-martyrs-memorial.opus",
      "webFile": true,
+     "duration": 17.2,
      "web": {
-      "url": "audio/dz/dz-martyrs-memorial.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-1.opus.b64",
+      "spriteStartSec": 171.0,
+      "spriteEndSec": 188.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -804,8 +875,12 @@
     "ar": {
      "file": "audio/dz/dz-notre-dame-afrique.opus",
      "webFile": true,
+     "duration": 19.8,
      "web": {
-      "url": "audio/dz/dz-notre-dame-afrique.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 19.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -872,8 +947,12 @@
     "ar": {
      "file": "audio/dz/dz-tipaza.opus",
      "webFile": true,
+     "duration": 17.6,
      "web": {
-      "url": "audio/dz/dz-tipaza.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-2.opus.b64",
+      "spriteStartSec": 19.8,
+      "spriteEndSec": 37.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -940,8 +1019,12 @@
     "ar": {
      "file": "audio/dz/dz-santa-cruz-oran.opus",
      "webFile": true,
+     "duration": 17.8,
      "web": {
-      "url": "audio/dz/dz-santa-cruz-oran.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-2.opus.b64",
+      "spriteStartSec": 37.4,
+      "spriteEndSec": 55.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1008,8 +1091,12 @@
     "ar": {
      "file": "audio/dz/dz-mansourah-tlemcen.opus",
      "webFile": true,
+     "duration": 20.8,
      "web": {
-      "url": "audio/dz/dz-mansourah-tlemcen.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-2.opus.b64",
+      "spriteStartSec": 55.2,
+      "spriteEndSec": 76.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1076,8 +1163,12 @@
     "ar": {
      "file": "audio/dz/dz-constantine-bridges.opus",
      "webFile": true,
+     "duration": 17.8,
      "web": {
-      "url": "audio/dz/dz-constantine-bridges.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-2.opus.b64",
+      "spriteStartSec": 76.0,
+      "spriteEndSec": 93.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1144,8 +1235,12 @@
     "ar": {
      "file": "audio/dz/dz-djemila.opus",
      "webFile": true,
+     "duration": 18.8,
      "web": {
-      "url": "audio/dz/dz-djemila.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-2.opus.b64",
+      "spriteStartSec": 93.8,
+      "spriteEndSec": 112.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1212,8 +1307,12 @@
     "ar": {
      "file": "audio/dz/dz-hippo-annaba.opus",
      "webFile": true,
+     "duration": 17.1,
      "web": {
-      "url": "audio/dz/dz-hippo-annaba.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-2.opus.b64",
+      "spriteStartSec": 112.6,
+      "spriteEndSec": 129.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1280,8 +1379,12 @@
     "ar": {
      "file": "audio/dz/dz-bejaia-yemma.opus",
      "webFile": true,
+     "duration": 19.4,
      "web": {
-      "url": "audio/dz/dz-bejaia-yemma.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-2.opus.b64",
+      "spriteStartSec": 129.7,
+      "spriteEndSec": 149.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1348,8 +1451,12 @@
     "ar": {
      "file": "audio/dz/dz-timgad.opus",
      "webFile": true,
+     "duration": 17.0,
      "web": {
-      "url": "audio/dz/dz-timgad.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-2.opus.b64",
+      "spriteStartSec": 149.1,
+      "spriteEndSec": 166.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1416,8 +1523,12 @@
     "ar": {
      "file": "audio/dz/dz-ghoufi.opus",
      "webFile": true,
+     "duration": 15.2,
      "web": {
-      "url": "audio/dz/dz-ghoufi.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-2.opus.b64",
+      "spriteStartSec": 166.1,
+      "spriteEndSec": 181.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1484,8 +1595,12 @@
     "ar": {
      "file": "audio/dz/dz-ghardaia-mzab.opus",
      "webFile": true,
+     "duration": 18.4,
      "web": {
-      "url": "audio/dz/dz-ghardaia-mzab.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-2.opus.b64",
+      "spriteStartSec": 181.3,
+      "spriteEndSec": 199.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1552,8 +1667,12 @@
     "ar": {
      "file": "audio/dz/dz-timimoun.opus",
      "webFile": true,
+     "duration": 18.7,
      "web": {
-      "url": "audio/dz/dz-timimoun.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-2.opus.b64",
+      "spriteStartSec": 199.7,
+      "spriteEndSec": 218.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1620,8 +1739,12 @@
     "ar": {
      "file": "audio/dz/dz-assekrem.opus",
      "webFile": true,
+     "duration": 20.1,
      "web": {
-      "url": "audio/dz/dz-assekrem.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 20.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1688,8 +1811,12 @@
     "ar": {
      "file": "audio/dz/dz-tassili.opus",
      "webFile": true,
+     "duration": 19.0,
      "web": {
-      "url": "audio/dz/dz-tassili.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-3.opus.b64",
+      "spriteStartSec": 20.1,
+      "spriteEndSec": 39.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1756,8 +1883,12 @@
     "ar": {
      "file": "audio/dz/dz-djanet-oasis.opus",
      "webFile": true,
+     "duration": 16.4,
      "web": {
-      "url": "audio/dz/dz-djanet-oasis.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-3.opus.b64",
+      "spriteStartSec": 39.1,
+      "spriteEndSec": 55.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1814,8 +1945,12 @@
     "ar": {
      "file": "audio/dz/dz-el-aurassi.opus",
      "webFile": true,
+     "duration": 28.1,
      "web": {
-      "url": "audio/dz/dz-el-aurassi.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-3.opus.b64",
+      "spriteStartSec": 55.5,
+      "spriteEndSec": 83.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1870,8 +2005,12 @@
     "ar": {
      "file": "audio/dz/dz-sofitel-algiers.opus",
      "webFile": true,
+     "duration": 28.8,
      "web": {
-      "url": "audio/dz/dz-sofitel-algiers.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-3.opus.b64",
+      "spriteStartSec": 83.6,
+      "spriteEndSec": 112.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1926,8 +2065,12 @@
     "ar": {
      "file": "audio/dz/dz-marriott-algiers.opus",
      "webFile": true,
+     "duration": 32.8,
      "web": {
-      "url": "audio/dz/dz-marriott-algiers.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-3.opus.b64",
+      "spriteStartSec": 112.4,
+      "spriteEndSec": 145.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1982,8 +2125,12 @@
     "ar": {
      "file": "audio/dz/dz-sheraton-oran.opus",
      "webFile": true,
+     "duration": 28.1,
      "web": {
-      "url": "audio/dz/dz-sheraton-oran.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-3.opus.b64",
+      "spriteStartSec": 145.2,
+      "spriteEndSec": 173.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2038,8 +2185,12 @@
     "ar": {
      "file": "audio/dz/dz-royal-oran.opus",
      "webFile": true,
+     "duration": 25.0,
      "web": {
-      "url": "audio/dz/dz-royal-oran.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-3.opus.b64",
+      "spriteStartSec": 173.3,
+      "spriteEndSec": 198.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2094,8 +2245,12 @@
     "ar": {
      "file": "audio/dz/dz-marriott-constantine.opus",
      "webFile": true,
+     "duration": 29.4,
      "web": {
-      "url": "audio/dz/dz-marriott-constantine.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-3.opus.b64",
+      "spriteStartSec": 198.3,
+      "spriteEndSec": 227.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2150,8 +2305,12 @@
     "ar": {
      "file": "audio/dz/dz-sheraton-annaba.opus",
      "webFile": true,
+     "duration": 27.2,
      "web": {
-      "url": "audio/dz/dz-sheraton-annaba.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-3.opus.b64",
+      "spriteStartSec": 227.7,
+      "spriteEndSec": 254.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2206,8 +2365,12 @@
     "ar": {
      "file": "audio/dz/dz-tahat-tamanrasset.opus",
      "webFile": true,
+     "duration": 29.1,
      "web": {
-      "url": "audio/dz/dz-tahat-tamanrasset.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-3.opus.b64",
+      "spriteStartSec": 254.9,
+      "spriteEndSec": 284.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2268,8 +2431,12 @@
     "ar": {
      "file": "audio/dz/dz-el-djenina-algiers.opus",
      "webFile": true,
+     "duration": 34.0,
      "web": {
-      "url": "audio/dz/dz-el-djenina-algiers.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-3.opus.b64",
+      "spriteStartSec": 284.0,
+      "spriteEndSec": 318.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2321,8 +2488,12 @@
     "ar": {
      "file": "audio/dz/dz-dar-yemma-algiers.opus",
      "webFile": true,
+     "duration": 33.2,
      "web": {
-      "url": "audio/dz/dz-dar-yemma-algiers.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-4.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 33.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2351,7 +2522,14 @@
     "المطبخ: مطبخ جزائري وعالمي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://i0.wp.com/harba-dz.com/wp-content/uploads/2021/02/Le-Bardo-Restaurant-2.jpg?fit=1000%2C667&ssl=1",
+     "author": "harba-dz.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://harba-dz.com/annuaire-algerie/16-wilaya-dalger/le-bardo-restaurant/"
+    }
+   ],
    "sources": [
     {
      "name": "National Geographic — Algiers weekend guide",
@@ -2374,8 +2552,12 @@
     "ar": {
      "file": "audio/dz/dz-le-bardo-algiers.opus",
      "webFile": true,
+     "duration": 34.2,
      "web": {
-      "url": "audio/dz/dz-le-bardo-algiers.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-4.opus.b64",
+      "spriteStartSec": 33.2,
+      "spriteEndSec": 67.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2384,7 +2566,14 @@
  "audio": {
   "ar": {
    "file": "audio/dz/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 45.5,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dz-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 45.5,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

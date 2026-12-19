@@ -169,7 +169,14 @@
    "audio": {
     "ar": {
      "file": "audio/ch/region-valais.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 9.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-1.opus.b64",
+      "spriteStartSec": 27.2,
+      "spriteEndSec": 37.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -219,7 +226,14 @@
    "audio": {
     "ar": {
      "file": "audio/ch/region-bern.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-1.opus.b64",
+      "spriteStartSec": 37.0,
+      "spriteEndSec": 49.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -269,7 +283,14 @@
    "audio": {
     "ar": {
      "file": "audio/ch/region-lucerne.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-1.opus.b64",
+      "spriteStartSec": 49.1,
+      "spriteEndSec": 59.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -319,7 +340,14 @@
    "audio": {
     "ar": {
      "file": "audio/ch/region-zurich.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-1.opus.b64",
+      "spriteStartSec": 59.1,
+      "spriteEndSec": 69.3,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -369,7 +397,14 @@
    "audio": {
     "ar": {
      "file": "audio/ch/region-geneva.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-1.opus.b64",
+      "spriteStartSec": 69.3,
+      "spriteEndSec": 80.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -419,7 +454,14 @@
    "audio": {
     "ar": {
      "file": "audio/ch/region-vaud.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-1.opus.b64",
+      "spriteStartSec": 80.9,
+      "spriteEndSec": 91.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -469,7 +511,14 @@
    "audio": {
     "ar": {
      "file": "audio/ch/region-ticino.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-1.opus.b64",
+      "spriteStartSec": 91.9,
+      "spriteEndSec": 101.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -519,7 +568,14 @@
    "audio": {
     "ar": {
      "file": "audio/ch/region-graubunden.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-1.opus.b64",
+      "spriteStartSec": 101.9,
+      "spriteEndSec": 112.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -569,7 +625,14 @@
    "audio": {
     "ar": {
      "file": "audio/ch/region-schaffhausen.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-1.opus.b64",
+      "spriteStartSec": 112.2,
+      "spriteEndSec": 122.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -631,8 +694,12 @@
     "ar": {
      "file": "audio/ch/ch-matterhorn.opus",
      "webFile": true,
+     "duration": 23.8,
      "web": {
-      "url": "audio/ch/ch-matterhorn.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-1.opus.b64",
+      "spriteStartSec": 122.2,
+      "spriteEndSec": 146.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -693,8 +760,12 @@
     "ar": {
      "file": "audio/ch/ch-aletsch-glacier.opus",
      "webFile": true,
+     "duration": 22.8,
      "web": {
-      "url": "audio/ch/ch-aletsch-glacier.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-1.opus.b64",
+      "spriteStartSec": 146.0,
+      "spriteEndSec": 168.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -755,8 +826,12 @@
     "ar": {
      "file": "audio/ch/ch-zytglogge.opus",
      "webFile": true,
+     "duration": 22.8,
      "web": {
-      "url": "audio/ch/ch-zytglogge.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 22.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -817,8 +892,12 @@
     "ar": {
      "file": "audio/ch/ch-jungfraujoch.opus",
      "webFile": true,
+     "duration": 22.1,
      "web": {
-      "url": "audio/ch/ch-jungfraujoch.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-2.opus.b64",
+      "spriteStartSec": 22.8,
+      "spriteEndSec": 44.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -879,8 +958,12 @@
     "ar": {
      "file": "audio/ch/ch-staubbach-falls.opus",
      "webFile": true,
+     "duration": 22.6,
      "web": {
-      "url": "audio/ch/ch-staubbach-falls.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-2.opus.b64",
+      "spriteStartSec": 44.9,
+      "spriteEndSec": 67.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -941,8 +1024,12 @@
     "ar": {
      "file": "audio/ch/ch-chapel-bridge.opus",
      "webFile": true,
+     "duration": 24.4,
      "web": {
-      "url": "audio/ch/ch-chapel-bridge.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-2.opus.b64",
+      "spriteStartSec": 67.5,
+      "spriteEndSec": 91.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1003,8 +1090,12 @@
     "ar": {
      "file": "audio/ch/ch-mount-pilatus.opus",
      "webFile": true,
+     "duration": 21.4,
      "web": {
-      "url": "audio/ch/ch-mount-pilatus.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-2.opus.b64",
+      "spriteStartSec": 91.9,
+      "spriteEndSec": 113.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1065,8 +1156,12 @@
     "ar": {
      "file": "audio/ch/ch-grossmunster.opus",
      "webFile": true,
+     "duration": 20.0,
      "web": {
-      "url": "audio/ch/ch-grossmunster.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-2.opus.b64",
+      "spriteStartSec": 113.3,
+      "spriteEndSec": 133.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1127,8 +1222,12 @@
     "ar": {
      "file": "audio/ch/ch-jet-deau.opus",
      "webFile": true,
+     "duration": 22.0,
      "web": {
-      "url": "audio/ch/ch-jet-deau.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-2.opus.b64",
+      "spriteStartSec": 133.3,
+      "spriteEndSec": 155.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1189,8 +1288,12 @@
     "ar": {
      "file": "audio/ch/ch-chillon-castle.opus",
      "webFile": true,
+     "duration": 22.5,
      "web": {
-      "url": "audio/ch/ch-chillon-castle.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-2.opus.b64",
+      "spriteStartSec": 155.3,
+      "spriteEndSec": 177.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1251,8 +1354,12 @@
     "ar": {
      "file": "audio/ch/ch-lausanne-cathedral.opus",
      "webFile": true,
+     "duration": 20.5,
      "web": {
-      "url": "audio/ch/ch-lausanne-cathedral.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-2.opus.b64",
+      "spriteStartSec": 177.8,
+      "spriteEndSec": 198.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1313,8 +1420,12 @@
     "ar": {
      "file": "audio/ch/ch-lake-lugano.opus",
      "webFile": true,
+     "duration": 23.3,
      "web": {
-      "url": "audio/ch/ch-lake-lugano.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-2.opus.b64",
+      "spriteStartSec": 198.3,
+      "spriteEndSec": 221.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1375,8 +1486,12 @@
     "ar": {
      "file": "audio/ch/ch-landwasser-viaduct.opus",
      "webFile": true,
+     "duration": 22.2,
      "web": {
-      "url": "audio/ch/ch-landwasser-viaduct.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-2.opus.b64",
+      "spriteStartSec": 221.6,
+      "spriteEndSec": 243.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1437,8 +1552,12 @@
     "ar": {
      "file": "audio/ch/ch-lake-st-moritz.opus",
      "webFile": true,
+     "duration": 25.4,
      "web": {
-      "url": "audio/ch/ch-lake-st-moritz.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-2.opus.b64",
+      "spriteStartSec": 243.8,
+      "spriteEndSec": 269.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1499,8 +1618,12 @@
     "ar": {
      "file": "audio/ch/ch-rhine-falls.opus",
      "webFile": true,
+     "duration": 20.2,
      "web": {
-      "url": "audio/ch/ch-rhine-falls.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 20.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1557,8 +1680,12 @@
     "ar": {
      "file": "audio/ch/ch-baur-au-lac.opus",
      "webFile": true,
+     "duration": 28.0,
      "web": {
-      "url": "audio/ch/ch-baur-au-lac.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-3.opus.b64",
+      "spriteStartSec": 20.2,
+      "spriteEndSec": 48.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1613,8 +1740,12 @@
     "ar": {
      "file": "audio/ch/ch-beau-rivage-geneva.opus",
      "webFile": true,
+     "duration": 26.4,
      "web": {
-      "url": "audio/ch/ch-beau-rivage-geneva.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-3.opus.b64",
+      "spriteStartSec": 48.2,
+      "spriteEndSec": 74.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1669,8 +1800,12 @@
     "ar": {
      "file": "audio/ch/ch-victoria-jungfrau.opus",
      "webFile": true,
+     "duration": 27.8,
      "web": {
-      "url": "audio/ch/ch-victoria-jungfrau.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-3.opus.b64",
+      "spriteStartSec": 74.6,
+      "spriteEndSec": 102.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1725,8 +1860,12 @@
     "ar": {
      "file": "audio/ch/ch-montreux-palace.opus",
      "webFile": true,
+     "duration": 25.2,
      "web": {
-      "url": "audio/ch/ch-montreux-palace.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-3.opus.b64",
+      "spriteStartSec": 102.4,
+      "spriteEndSec": 127.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1781,8 +1920,12 @@
     "ar": {
      "file": "audio/ch/ch-kulm-st-moritz.opus",
      "webFile": true,
+     "duration": 27.7,
      "web": {
-      "url": "audio/ch/ch-kulm-st-moritz.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-3.opus.b64",
+      "spriteStartSec": 127.6,
+      "spriteEndSec": 155.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1837,8 +1980,12 @@
     "ar": {
      "file": "audio/ch/ch-gstaad-palace.opus",
      "webFile": true,
+     "duration": 25.3,
      "web": {
-      "url": "audio/ch/ch-gstaad-palace.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-3.opus.b64",
+      "spriteStartSec": 155.3,
+      "spriteEndSec": 180.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1893,8 +2040,12 @@
     "ar": {
      "file": "audio/ch/ch-schweizerhof-lucerne.opus",
      "webFile": true,
+     "duration": 26.1,
      "web": {
-      "url": "audio/ch/ch-schweizerhof-lucerne.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-3.opus.b64",
+      "spriteStartSec": 180.6,
+      "spriteEndSec": 206.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1961,8 +2112,12 @@
     "ar": {
      "file": "audio/ch/ch-schloss-schauenstein-furstenau.opus",
      "webFile": true,
+     "duration": 34.0,
      "web": {
-      "url": "audio/ch/ch-schloss-schauenstein-furstenau.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-3.opus.b64",
+      "spriteStartSec": 206.7,
+      "spriteEndSec": 240.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2021,8 +2176,12 @@
     "ar": {
      "file": "audio/ch/ch-hotel-de-ville-crissier.opus",
      "webFile": true,
+     "duration": 31.4,
      "web": {
-      "url": "audio/ch/ch-hotel-de-ville-crissier.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-3.opus.b64",
+      "spriteStartSec": 240.7,
+      "spriteEndSec": 272.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2051,7 +2210,14 @@
     "المطبخ: مطبخ إبداعي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://media.myswitzerland.com/image/fetch/c_lfill,g_auto,w_3200,h_1800/f_auto,q_80,fl_keep_iptc/https://www.myswitzerland.com/-/media/st/gadmin/images/cities/summer/bars-cafes-restaurants/ascona_restaurant_ecco_234880.jpg",
+     "author": "www.myswitzerland.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.myswitzerland.com/pt/interesses/comida-e-bebida/restaurant/hotel-giardino-ascona-restaurant-ecco/"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Switzerland 2026",
@@ -2074,8 +2240,12 @@
     "ar": {
      "file": "audio/ch/ch-ecco-ascona.opus",
      "webFile": true,
+     "duration": 32.4,
      "web": {
-      "url": "audio/ch/ch-ecco-ascona.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-3.opus.b64",
+      "spriteStartSec": 272.1,
+      "spriteEndSec": 304.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2084,7 +2254,14 @@
  "audio": {
   "ar": {
    "file": "audio/ch/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 27.2,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ch-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 27.2,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

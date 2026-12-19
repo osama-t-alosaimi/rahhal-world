@@ -172,6 +172,19 @@
      "title": "بلوف باكو",
      "text": "بلوف الزعفران بالكستناء والفواكه المجففة، وكباب سمك قزوين."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/az/region-baku.opus",
+     "webFile": true,
+     "duration": 10.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 34.1,
+      "spriteEndSec": 44.1,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -222,6 +235,19 @@
     "food": {
      "title": "سمك قزوين",
      "text": "سمك الحفش والكباب البحري على شواطئ أبشيرون."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/az/region-absheron-khizi.opus",
+     "webFile": true,
+     "duration": 9.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 44.1,
+      "spriteEndSec": 53.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -274,6 +300,19 @@
      "title": "بيتي شيكي",
      "text": "بيتي شيكي لحم الضأن بالحمص في قدر فخاري، وحلوى الحلوة الشبكية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/az/region-shaki-zaqatala.opus",
+     "webFile": true,
+     "duration": 9.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 53.5,
+      "spriteEndSec": 63.3,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -324,6 +363,19 @@
     "food": {
      "title": "تفاح قوبا",
      "text": "تفاح قوبا الشهير، وكباب الجبال وخبز التنور."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/az/region-quba-khachmaz.opus",
+     "webFile": true,
+     "duration": 9.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 63.3,
+      "spriteEndSec": 72.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -376,6 +428,19 @@
      "title": "دوفغا غنجة",
      "text": "حساء الدوفغا باللبن والأعشاب، وكباب غنجة المشهور."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/az/region-ganja-dashkasan.opus",
+     "webFile": true,
+     "duration": 8.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 72.4,
+      "spriteEndSec": 80.8,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -426,6 +491,19 @@
     "food": {
      "title": "شاي وسمك الجنوب",
      "text": "شاي لنقران الشهير، وسمك قزوين الجنوبي مع الأرز."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/az/region-lankaran-astara.opus",
+     "webFile": true,
+     "duration": 9.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 80.8,
+      "spriteEndSec": 90.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -478,6 +556,19 @@
      "title": "كباب قره باغ",
      "text": "كباب وخاش قره باغ، وخبز التنور الجبلي."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/az/region-karabakh.opus",
+     "webFile": true,
+     "duration": 7.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 90.2,
+      "spriteEndSec": 97.6,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -529,6 +620,19 @@
      "title": "بلوف ناختشيفان",
      "text": "بلوف ودولما ناختشيفان، ومشمش وادي أراز."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/az/region-nakhchivan.opus",
+     "webFile": true,
+     "duration": 8.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 97.6,
+      "spriteEndSec": 106.0,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -579,6 +683,19 @@
     "food": {
      "title": "قوتاب شماخي",
      "text": "فطائر القوتاب المحشوة بالأعشاب، وكباب سفوح القوقاز."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/az/region-mountainous-shirvan.opus",
+     "webFile": true,
+     "duration": 9.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 106.0,
+      "spriteEndSec": 115.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -635,7 +752,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-maiden-tower.opus",
+     "webFile": true,
+     "duration": 19.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 115.2,
+      "spriteEndSec": 134.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-palace-shirvanshahs",
@@ -688,7 +818,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-palace-shirvanshahs.opus",
+     "webFile": true,
+     "duration": 17.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 134.9,
+      "spriteEndSec": 152.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-flame-towers",
@@ -741,7 +884,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-flame-towers.opus",
+     "webFile": true,
+     "duration": 17.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 17.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-heydar-aliyev-center",
@@ -794,7 +950,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-heydar-aliyev-center.opus",
+     "webFile": true,
+     "duration": 18.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 17.7,
+      "spriteEndSec": 35.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-ateshgah",
@@ -847,7 +1016,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-ateshgah.opus",
+     "webFile": true,
+     "duration": 18.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 35.9,
+      "spriteEndSec": 54.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-yanar-dag",
@@ -900,7 +1082,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-yanar-dag.opus",
+     "webFile": true,
+     "duration": 17.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 54.7,
+      "spriteEndSec": 72.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-gobustan",
@@ -953,7 +1148,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-gobustan.opus",
+     "webFile": true,
+     "duration": 17.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 72.6,
+      "spriteEndSec": 89.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-sheki-khan-palace",
@@ -1006,7 +1214,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-sheki-khan-palace.opus",
+     "webFile": true,
+     "duration": 19.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 89.7,
+      "spriteEndSec": 109.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-khinalug",
@@ -1059,7 +1280,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-khinalug.opus",
+     "webFile": true,
+     "duration": 18.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 109.3,
+      "spriteEndSec": 128.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-lahij",
@@ -1112,7 +1346,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-lahij.opus",
+     "webFile": true,
+     "duration": 17.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 128.0,
+      "spriteEndSec": 145.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-shusha-fortress",
@@ -1165,7 +1412,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-shusha-fortress.opus",
+     "webFile": true,
+     "duration": 16.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 145.4,
+      "spriteEndSec": 162.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-momine-khatun",
@@ -1218,7 +1478,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-momine-khatun.opus",
+     "webFile": true,
+     "duration": 16.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 162.2,
+      "spriteEndSec": 178.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-alinja-castle",
@@ -1271,7 +1544,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-alinja-castle.opus",
+     "webFile": true,
+     "duration": 18.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 178.7,
+      "spriteEndSec": 196.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-lake-goygol",
@@ -1324,7 +1610,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-lake-goygol.opus",
+     "webFile": true,
+     "duration": 18.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 196.9,
+      "spriteEndSec": 215.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-kish-church",
@@ -1377,7 +1676,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-kish-church.opus",
+     "webFile": true,
+     "duration": 16.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 16.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1403,7 +1715,14 @@
     "ضمن منطقة باكو",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://gos3.ibcdn.com/08e46c23-8123-4c59-b907-f24ecdf146aa.png",
+     "author": "www.makemytrip.global",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.makemytrip.global/hotels-international/en-us/azerbaijan/baku-hotels/address-of-fairmont_baku_flame_towers-details.html"
+    }
+   ],
    "sources": [
     {
      "name": "Official hotel",
@@ -1419,7 +1738,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-fairmont-baku.opus",
+     "webFile": true,
+     "duration": 26.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 16.0,
+      "spriteEndSec": 42.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-four-seasons-baku",
@@ -1466,7 +1798,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-four-seasons-baku.opus",
+     "webFile": true,
+     "duration": 22.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 42.0,
+      "spriteEndSec": 64.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-jw-marriott-absheron",
@@ -1490,7 +1835,14 @@
     "ضمن منطقة باكو",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/JW_Marriott_Absheron.jpg/1280px-JW_Marriott_Absheron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Nemoralis",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:JW_Marriott_Absheron.jpg"
+    }
+   ],
    "sources": [
     {
      "name": "Official hotel",
@@ -1506,7 +1858,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-jw-marriott-absheron.opus",
+     "webFile": true,
+     "duration": 24.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 64.1,
+      "spriteEndSec": 88.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-hilton-baku",
@@ -1553,7 +1918,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-hilton-baku.opus",
+     "webFile": true,
+     "duration": 23.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 88.3,
+      "spriteEndSec": 111.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-boulevard-hotel-baku",
@@ -1600,7 +1978,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-boulevard-hotel-baku.opus",
+     "webFile": true,
+     "duration": 23.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 111.7,
+      "spriteEndSec": 135.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-marxal-sheki",
@@ -1647,7 +2038,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-marxal-sheki.opus",
+     "webFile": true,
+     "duration": 25.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 135.0,
+      "spriteEndSec": 160.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-pik-palace-shahdag",
@@ -1671,7 +2075,14 @@
     "ضمن منطقة قوبا-خاتشماز",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.shahdaghotels.com/resourcefiles/gallery-images/gydps-exterior-1.jpg",
+     "author": "www.shahdaghotels.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.shahdaghotels.com/gallery"
+    }
+   ],
    "sources": [
     {
      "name": "Official hotel",
@@ -1687,7 +2098,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-pik-palace-shahdag.opus",
+     "webFile": true,
+     "duration": 24.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 160.9,
+      "spriteEndSec": 185.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1733,7 +2157,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-shirvanshah-museum.opus",
+     "webFile": true,
+     "duration": 25.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 185.0,
+      "spriteEndSec": 210.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-firuze-baku",
@@ -1777,7 +2214,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-firuze-baku.opus",
+     "webFile": true,
+     "duration": 22.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 210.3,
+      "spriteEndSec": 233.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "az-sahil-baku",
@@ -1821,7 +2271,33 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/az/az-sahil-baku.opus",
+     "webFile": true,
+     "duration": 25.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 233.1,
+      "spriteEndSec": 258.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/az/country.opus",
+   "webFile": true,
+   "duration": 34.1,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 34.1,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

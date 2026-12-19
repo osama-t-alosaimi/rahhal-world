@@ -172,6 +172,19 @@
      "title": "مزة العاصمة",
      "text": "مزة قبرصية وحلومي مشوي في الحانات القديمة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/cy/region-nicosia.opus",
+     "webFile": true,
+     "duration": 9.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 38.0,
+      "spriteEndSec": 47.5,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -222,6 +235,19 @@
     "food": {
      "title": "سمك ومزة بحرية",
      "text": "سمك طازج ومزة في مطاعم الميناء القديم."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/cy/region-limassol.opus",
+     "webFile": true,
+     "duration": 9.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 47.5,
+      "spriteEndSec": 57.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -274,6 +300,19 @@
      "title": "سمك لارناكا",
      "text": "سمك مشوي على كورنيش فينيكوديس."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/cy/region-larnaca.opus",
+     "webFile": true,
+     "duration": 10.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 57.4,
+      "spriteEndSec": 67.9,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -324,6 +363,19 @@
     "food": {
      "title": "سمك الميناء",
      "text": "سمك ومزة في مطاعم ميناء بافوس."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/cy/region-paphos.opus",
+     "webFile": true,
+     "duration": 9.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 67.9,
+      "spriteEndSec": 77.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -376,6 +428,19 @@
      "title": "مأكولات شرقية",
      "text": "سمك ومزة قبرصية تركية في المدينة القديمة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/cy/region-famagusta.opus",
+     "webFile": true,
+     "duration": 9.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 77.7,
+      "spriteEndSec": 87.6,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -426,6 +491,19 @@
     "food": {
      "title": "سمك الميناء القديم",
      "text": "سمك طازج في مطاعم ميناء كيرينيا."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/cy/region-kyrenia.opus",
+     "webFile": true,
+     "duration": 12.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 87.6,
+      "spriteEndSec": 99.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -482,7 +560,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-paphos-archaeological-park.opus",
+     "webFile": true,
+     "duration": 23.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 99.8,
+      "spriteEndSec": 123.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-tombs-of-kings",
@@ -535,7 +626,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-tombs-of-kings.opus",
+     "webFile": true,
+     "duration": 21.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 123.7,
+      "spriteEndSec": 144.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-petra-tou-romiou",
@@ -588,7 +692,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-petra-tou-romiou.opus",
+     "webFile": true,
+     "duration": 21.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 144.8,
+      "spriteEndSec": 166.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-kourion",
@@ -641,7 +758,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-kourion.opus",
+     "webFile": true,
+     "duration": 19.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 166.2,
+      "spriteEndSec": 185.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-kolossi-castle",
@@ -694,7 +824,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-kolossi-castle.opus",
+     "webFile": true,
+     "duration": 21.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 185.7,
+      "spriteEndSec": 206.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-troodos-olympus",
@@ -747,7 +890,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-troodos-olympus.opus",
+     "webFile": true,
+     "duration": 23.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 23.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-kykkos-monastery",
@@ -800,7 +956,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-kykkos-monastery.opus",
+     "webFile": true,
+     "duration": 22.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 23.3,
+      "spriteEndSec": 46.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-lefkara",
@@ -853,7 +1022,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-lefkara.opus",
+     "webFile": true,
+     "duration": 24.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 46.2,
+      "spriteEndSec": 70.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-choirokoitia",
@@ -906,7 +1088,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-choirokoitia.opus",
+     "webFile": true,
+     "duration": 22.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 70.5,
+      "spriteEndSec": 93.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-nicosia-old-town",
@@ -959,7 +1154,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-nicosia-old-town.opus",
+     "webFile": true,
+     "duration": 25.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 93.1,
+      "spriteEndSec": 118.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-hala-sultan-tekke",
@@ -1012,7 +1220,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-hala-sultan-tekke.opus",
+     "webFile": true,
+     "duration": 25.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 118.5,
+      "spriteEndSec": 144.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-cape-greco",
@@ -1065,7 +1286,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-cape-greco.opus",
+     "webFile": true,
+     "duration": 22.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 144.4,
+      "spriteEndSec": 167.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-salamis",
@@ -1118,7 +1352,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-salamis.opus",
+     "webFile": true,
+     "duration": 24.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 167.2,
+      "spriteEndSec": 191.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-famagusta-old-town",
@@ -1171,7 +1418,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-famagusta-old-town.opus",
+     "webFile": true,
+     "duration": 24.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 191.4,
+      "spriteEndSec": 215.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-kyrenia-castle",
@@ -1224,7 +1484,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-kyrenia-castle.opus",
+     "webFile": true,
+     "duration": 24.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 215.4,
+      "spriteEndSec": 240.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-st-hilarion",
@@ -1277,7 +1550,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-st-hilarion.opus",
+     "webFile": true,
+     "duration": 25.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 240.3,
+      "spriteEndSec": 265.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1326,7 +1612,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-hotel-four-seasons.opus",
+     "webFile": true,
+     "duration": 29.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 265.5,
+      "spriteEndSec": 294.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-hotel-amara",
@@ -1350,7 +1649,14 @@
     "ضمن منطقة ليماسول",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.coraltravel.pl/_next/image?url=https%3A%2F%2Fcontent.coraltravel.pl%2Fresize%2F800x600%2Fmedia%2Fimage%2F216%2F27356%2F637175530884782603.jpg&w=1920&q=70",
+     "author": "www.coraltravel.pl",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.coraltravel.pl/hotel/cypr/amara-limassol/"
+    }
+   ],
    "sources": [
     {
      "name": "The Hotel Guru – Best Luxury Hotels in Cyprus",
@@ -1366,7 +1672,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-hotel-amara.opus",
+     "webFile": true,
+     "duration": 26.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 26.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-hotel-parklane",
@@ -1406,7 +1725,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-hotel-parklane.opus",
+     "webFile": true,
+     "duration": 26.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 26.7,
+      "spriteEndSec": 53.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-hotel-anassa",
@@ -1430,7 +1762,14 @@
     "ضمن منطقة بافوس",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.sunvil.co.uk/DynamicImage.ashx?image=5b911ddcd2f80975df3e5a9ad529f0c0_1920_800.jpg",
+     "author": "www.sunvil.co.uk",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.sunvil.co.uk/holidays/cyprus/northwest-polis-area/latchi/accommodation/anassa-hotel"
+    }
+   ],
    "sources": [
     {
      "name": "The Hotel Guru – Best Luxury Hotels in Cyprus",
@@ -1446,7 +1785,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-hotel-anassa.opus",
+     "webFile": true,
+     "duration": 25.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 53.4,
+      "spriteEndSec": 79.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-hotel-elysium",
@@ -1470,7 +1822,14 @@
     "ضمن منطقة بافوس",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://wr.content4travel.com/itk-lt/img/PFOELYG_13_38f74101f3.jpg?source=pim&width=1200&imgTag=1",
+     "author": "www.itaka.pl",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.itaka.pl/wczasy/cypr/pafos/hotel-elysium,PFOELYG/?id=CgVJdGFrYRIEVklUWBoDUExOIgdQRk9FTFlHKAQ6BDEzN0FCBgiAlfO6BkoGCID%252BgrsGUAJiBQoDS1JLagUKA1BGT3IICgZEUDcwMDd6BQoDUEZPggEFCgNLUkuKAQgKBkRQNzAwN5IBBgiAlfO6BpoBBgiA%252FoK7BqIBBQoDRkc0qgEDCgFG4gEJCgdBbWFkZXVz6gEJCgdBbWFkZXVz8gEJCgdSZXNhYmVl&participants%5B0%5D%5Badults%5D=2&participants%5B0%5D%5Bchildren%5D%5B0%5D=18.05.2021&participants%5B0%5D%5Bchildren%5D%5B1%5D=18.05.2010"
+    }
+   ],
    "sources": [
     {
      "name": "The Hotel Guru – Best Luxury Hotels in Cyprus",
@@ -1486,7 +1845,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-hotel-elysium.opus",
+     "webFile": true,
+     "duration": 27.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 79.3,
+      "spriteEndSec": 107.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-hotel-hilton-nicosia",
@@ -1533,7 +1905,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-hotel-hilton-nicosia.opus",
+     "webFile": true,
+     "duration": 26.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 107.0,
+      "spriteEndSec": 133.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-hotel-cap-st-georges",
@@ -1557,7 +1942,14 @@
     "ضمن منطقة بافوس",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ik.imgkit.net/3vlqs5axxjf/external/https://www.cfmedia.vfmleonardo.com/imageRepo/7/0/156/286/759/48942s_O.jpg?tr=w-922%2Ch-519%2Cfo-auto",
+     "author": "www.meetings-conventions.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.meetings-conventions.com/Meeting-Event-Venues/Peyia-Cyprus/Convention-Hotel/Cap-St-Georges-Hotel-Resort-p59210256"
+    }
+   ],
    "sources": [
     {
      "name": "The Hotel Guru – Best Luxury Hotels in Cyprus",
@@ -1573,7 +1965,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-hotel-cap-st-georges.opus",
+     "webFile": true,
+     "duration": 25.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 133.8,
+      "spriteEndSec": 158.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1601,7 +2006,14 @@
     "المطبخ: قبرصي حديث",
     "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.couscous.gr/wp-content/uploads/2025/12/cor_0002-1.jpg",
+     "author": "www.couscous.gr",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.couscous.gr/cook/gastronomiko-deipno-koryfis-me-ton-3astero-michelin-jacob-jan-boerma-sto-cor-gastronomy/"
+    }
+   ],
    "sources": [
     {
      "name": "Expatify – Fine Dining in Cyprus",
@@ -1619,7 +2031,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-cor-gastronomy.opus",
+     "webFile": true,
+     "duration": 31.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 158.8,
+      "spriteEndSec": 190.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-rous",
@@ -1645,7 +2070,14 @@
     "المطبخ: قبرصي حديث",
     "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://fineanddine.com.cy/wp-content/uploads/2026/10/rous-estiatorio-lefkosia.jpg",
+     "author": "fineanddine.com.cy",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://fineanddine.com.cy/rous-lefkosia-kritiki/"
+    }
+   ],
    "sources": [
     {
      "name": "Expatify – Fine Dining in Cyprus",
@@ -1663,7 +2095,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-rous.opus",
+     "webFile": true,
+     "duration": 35.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 190.3,
+      "spriteEndSec": 225.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "cy-to-patrikon",
@@ -1689,7 +2134,14 @@
     "المطبخ: قبرصي حديث",
     "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.cyprusalive.com/img/ckeditor/256889876-3008814929371886-4159317327739830429-njpg.jpg",
+     "author": "www.cyprusalive.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.cyprusalive.com/en/interview-stavros-fokou-to-patrikon-tersefanou"
+    }
+   ],
    "sources": [
     {
      "name": "Expatify – Fine Dining in Cyprus",
@@ -1707,7 +2159,33 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/cy/cy-to-patrikon.opus",
+     "webFile": true,
+     "duration": 31.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 225.6,
+      "spriteEndSec": 257.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/cy/country.opus",
+   "webFile": true,
+   "duration": 38.0,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 38.0,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

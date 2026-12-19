@@ -172,6 +172,19 @@
      "title": "برياني دكا",
      "text": "برياني دكا باللحم والبطاطس، وكباب الشارع القديم، وحلويات الميشتي دوي."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/bd/region-dhaka.opus",
+     "webFile": true,
+     "duration": 11.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 31.7,
+      "spriteEndSec": 42.7,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -222,6 +235,19 @@
     "food": {
      "title": "مأكولات بحرية",
      "text": "سمك وروبيان خليج البنغال، وكاري السمك الحار على طريقة تشاتغرام (ميزباني)."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/bd/region-chattogram.opus",
+     "webFile": true,
+     "duration": 10.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 42.7,
+      "spriteEndSec": 53.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -274,6 +300,19 @@
      "title": "سمك الأنهار والعسل",
      "text": "سمك الإليش وكاري الروبيان، وعسل غابات المانغروف البري."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/bd/region-khulna.opus",
+     "webFile": true,
+     "duration": 9.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 53.0,
+      "spriteEndSec": 62.1,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -324,6 +363,19 @@
     "food": {
      "title": "مانجو وحلويات",
      "text": "مانجو راجشاهي الشهير صيفاً، وحلويات الحليب وأرز بالكاري."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/bd/region-rajshahi.opus",
+     "webFile": true,
+     "duration": 9.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 62.1,
+      "spriteEndSec": 71.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -376,6 +428,19 @@
      "title": "سمك الإليش",
      "text": "سمك الإليش من الأنهار، وجوافة باريسال الشهيرة من البساتين النهرية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/bd/region-barishal.opus",
+     "webFile": true,
+     "duration": 9.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 71.5,
+      "spriteEndSec": 80.6,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -426,6 +491,19 @@
     "food": {
      "title": "شاي سيلهيت",
      "text": "شاي سيلهيت الشهير، وأطباق سمك الأنهار الجبلية والأرز."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/bd/region-sylhet.opus",
+     "webFile": true,
+     "duration": 8.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 80.6,
+      "spriteEndSec": 89.3,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -478,6 +556,19 @@
      "title": "أرز وحلويات الحليب",
      "text": "أطباق الأرز والعدس، وحلويات الحليب الريفية في الشمال."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/bd/region-rangpur.opus",
+     "webFile": true,
+     "duration": 8.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 89.3,
+      "spriteEndSec": 97.9,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -528,6 +619,19 @@
     "food": {
      "title": "سمك النهر",
      "text": "سمك براهمابوترا النهري مع الأرز والخضار الموسمية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/bd/region-mymensingh.opus",
+     "webFile": true,
+     "duration": 10.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 97.9,
+      "spriteEndSec": 108.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -584,7 +688,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-lalbagh-fort.opus",
+     "webFile": true,
+     "duration": 19.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 108.1,
+      "spriteEndSec": 127.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-ahsan-manzil",
@@ -637,7 +754,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-ahsan-manzil.opus",
+     "webFile": true,
+     "duration": 18.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 127.7,
+      "spriteEndSec": 145.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-national-parliament",
@@ -690,7 +820,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-national-parliament.opus",
+     "webFile": true,
+     "duration": 21.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 145.7,
+      "spriteEndSec": 167.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-star-mosque",
@@ -743,7 +886,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-star-mosque.opus",
+     "webFile": true,
+     "duration": 17.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 17.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-national-martyrs-memorial",
@@ -796,7 +952,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-national-martyrs-memorial.opus",
+     "webFile": true,
+     "duration": 19.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 17.3,
+      "spriteEndSec": 37.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-sixty-dome-mosque",
@@ -849,7 +1018,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-sixty-dome-mosque.opus",
+     "webFile": true,
+     "duration": 19.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 37.0,
+      "spriteEndSec": 56.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-sundarbans",
@@ -902,7 +1084,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-sundarbans.opus",
+     "webFile": true,
+     "duration": 21.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 56.9,
+      "spriteEndSec": 77.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-coxs-bazar",
@@ -955,7 +1150,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-coxs-bazar.opus",
+     "webFile": true,
+     "duration": 18.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 77.9,
+      "spriteEndSec": 96.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-saint-martin-island",
@@ -1008,7 +1216,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-saint-martin-island.opus",
+     "webFile": true,
+     "duration": 18.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 96.6,
+      "spriteEndSec": 114.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-sajek-valley",
@@ -1061,7 +1282,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-sajek-valley.opus",
+     "webFile": true,
+     "duration": 17.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 114.8,
+      "spriteEndSec": 131.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-somapura-mahavihara",
@@ -1114,7 +1348,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-somapura-mahavihara.opus",
+     "webFile": true,
+     "duration": 19.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 131.9,
+      "spriteEndSec": 151.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-mahasthangarh",
@@ -1167,7 +1414,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-mahasthangarh.opus",
+     "webFile": true,
+     "duration": 19.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 151.3,
+      "spriteEndSec": 171.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-kantajew-temple",
@@ -1220,7 +1480,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-kantajew-temple.opus",
+     "webFile": true,
+     "duration": 16.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 171.1,
+      "spriteEndSec": 187.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-jaflong",
@@ -1273,7 +1546,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-jaflong.opus",
+     "webFile": true,
+     "duration": 18.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 187.9,
+      "spriteEndSec": 206.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-ratargul-swamp-forest",
@@ -1326,7 +1612,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-ratargul-swamp-forest.opus",
+     "webFile": true,
+     "duration": 17.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 206.5,
+      "spriteEndSec": 223.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1375,7 +1674,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-pan-pacific-sonargaon.opus",
+     "webFile": true,
+     "duration": 25.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 25.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-intercontinental-dhaka",
@@ -1422,7 +1734,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-intercontinental-dhaka.opus",
+     "webFile": true,
+     "duration": 24.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 25.4,
+      "spriteEndSec": 49.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-radisson-blu-dhaka",
@@ -1469,7 +1794,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-radisson-blu-dhaka.opus",
+     "webFile": true,
+     "duration": 24.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 49.4,
+      "spriteEndSec": 73.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-westin-dhaka",
@@ -1516,7 +1854,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-westin-dhaka.opus",
+     "webFile": true,
+     "duration": 22.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 73.4,
+      "spriteEndSec": 96.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-hotel-sarina",
@@ -1563,7 +1914,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-hotel-sarina.opus",
+     "webFile": true,
+     "duration": 22.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 96.3,
+      "spriteEndSec": 118.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-sayeman-beach-resort",
@@ -1610,7 +1974,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-sayeman-beach-resort.opus",
+     "webFile": true,
+     "duration": 24.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 118.7,
+      "spriteEndSec": 142.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-long-beach-hotel",
@@ -1657,7 +2034,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-long-beach-hotel.opus",
+     "webFile": true,
+     "duration": 23.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 142.7,
+      "spriteEndSec": 166.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1685,7 +2075,14 @@
     "مطبخ عالمي",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://digital.ihg.com/is/image/ihg/intercontinental-dhaka-5970040884-1x1",
+     "author": "www.intercontinental.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.intercontinental.com/hotels/gb/en/dhaka/dachb/hoteldetail?fromRedirect=true&qSrt=sBR&qIta=99615773&icdv=99615773&qSlH=DACHB&setPMCookies=true&qSHBrC=IC&qDest=1+Minto+Road%2C+Dhaka%2C+BD&dp=true&gclid=Cj0KCQiAjbagBhD3ARIsANRrqEum1HT32mkpzFBRmZieYNR2RrInnt9ZCnATGts1Wcx_sva6y3I4GMQaAt8cEALw_wcB&cm_mmc=PDSEA-_-G_F-IMEA_FS-SWA_H-IMEA_HS-BGD_IC_BRI_EXM_HOTEL-DACHB&srb_u=1"
+    }
+   ],
    "sources": [
     {
      "name": "Bangladesh Monitor – Highest rated restaurants in Dhaka on Tripadvisor",
@@ -1703,7 +2100,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-elements-dhaka.opus",
+     "webFile": true,
+     "duration": 23.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 166.5,
+      "spriteEndSec": 190.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-seasonal-tastes-dhaka",
@@ -1747,7 +2157,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-seasonal-tastes-dhaka.opus",
+     "webFile": true,
+     "duration": 23.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 190.2,
+      "spriteEndSec": 213.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "bd-izumi-dhaka",
@@ -1773,7 +2196,14 @@
     "مطبخ ياباني",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://img.restaurantsforkings.com/venues/ChIJcchF6qLHVTcR2jXSwd5t-n8-1600.webp",
+     "author": "restaurantsforkings.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://restaurantsforkings.com/city/dhaka/izumi-dhaka"
+    }
+   ],
    "sources": [
     {
      "name": "World Tourism Forum – Top 20 Best Restaurants in Dhaka",
@@ -1791,7 +2221,33 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/bd/bd-izumi-dhaka.opus",
+     "webFile": true,
+     "duration": 21.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 213.9,
+      "spriteEndSec": 235.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/bd/country.opus",
+   "webFile": true,
+   "duration": 31.7,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 31.7,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

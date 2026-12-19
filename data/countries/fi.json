@@ -176,7 +176,14 @@
    "audio": {
     "ar": {
      "file": "audio/fi/region-uusimaa.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-1.opus.b64",
+      "spriteStartSec": 31.5,
+      "spriteEndSec": 43.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -233,7 +240,14 @@
    "audio": {
     "ar": {
      "file": "audio/fi/region-southwest-finland.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-1.opus.b64",
+      "spriteStartSec": 43.7,
+      "spriteEndSec": 55.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -283,7 +297,14 @@
    "audio": {
     "ar": {
      "file": "audio/fi/region-satakunta.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-1.opus.b64",
+      "spriteStartSec": 55.9,
+      "spriteEndSec": 68.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -333,7 +354,14 @@
    "audio": {
     "ar": {
      "file": "audio/fi/region-pirkanmaa.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-1.opus.b64",
+      "spriteStartSec": 68.1,
+      "spriteEndSec": 80.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -383,7 +411,14 @@
    "audio": {
     "ar": {
      "file": "audio/fi/region-central-finland.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-1.opus.b64",
+      "spriteStartSec": 80.5,
+      "spriteEndSec": 91.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -433,7 +468,14 @@
    "audio": {
     "ar": {
      "file": "audio/fi/region-south-savo.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-1.opus.b64",
+      "spriteStartSec": 91.6,
+      "spriteEndSec": 103.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -483,7 +525,14 @@
    "audio": {
     "ar": {
      "file": "audio/fi/region-north-karelia.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-1.opus.b64",
+      "spriteStartSec": 103.2,
+      "spriteEndSec": 115.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -540,7 +589,14 @@
    "audio": {
     "ar": {
      "file": "audio/fi/region-lapland.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-1.opus.b64",
+      "spriteStartSec": 115.8,
+      "spriteEndSec": 128.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -590,7 +646,14 @@
    "audio": {
     "ar": {
      "file": "audio/fi/region-land.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-1.opus.b64",
+      "spriteStartSec": 128.0,
+      "spriteEndSec": 140.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -652,8 +715,12 @@
     "ar": {
      "file": "audio/fi/fi-helsinki-cathedral.opus",
      "webFile": true,
+     "duration": 24.4,
      "web": {
-      "url": "audio/fi/fi-helsinki-cathedral.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-1.opus.b64",
+      "spriteStartSec": 140.2,
+      "spriteEndSec": 164.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -714,8 +781,12 @@
     "ar": {
      "file": "audio/fi/fi-suomenlinna.opus",
      "webFile": true,
+     "duration": 24.7,
      "web": {
-      "url": "audio/fi/fi-suomenlinna.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-1.opus.b64",
+      "spriteStartSec": 164.6,
+      "spriteEndSec": 189.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -776,8 +847,12 @@
     "ar": {
      "file": "audio/fi/fi-temppeliaukio-church.opus",
      "webFile": true,
+     "duration": 26.1,
      "web": {
-      "url": "audio/fi/fi-temppeliaukio-church.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 26.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -838,8 +913,12 @@
     "ar": {
      "file": "audio/fi/fi-sibelius-monument.opus",
      "webFile": true,
+     "duration": 23.6,
      "web": {
-      "url": "audio/fi/fi-sibelius-monument.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-2.opus.b64",
+      "spriteStartSec": 26.1,
+      "spriteEndSec": 49.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -900,8 +979,12 @@
     "ar": {
      "file": "audio/fi/fi-porvoo-old-town.opus",
      "webFile": true,
+     "duration": 23.6,
      "web": {
-      "url": "audio/fi/fi-porvoo-old-town.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-2.opus.b64",
+      "spriteStartSec": 49.7,
+      "spriteEndSec": 73.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -962,8 +1045,12 @@
     "ar": {
      "file": "audio/fi/fi-turku-castle.opus",
      "webFile": true,
+     "duration": 24.2,
      "web": {
-      "url": "audio/fi/fi-turku-castle.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-2.opus.b64",
+      "spriteStartSec": 73.3,
+      "spriteEndSec": 97.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1024,8 +1111,12 @@
     "ar": {
      "file": "audio/fi/fi-turku-cathedral.opus",
      "webFile": true,
+     "duration": 23.4,
      "web": {
-      "url": "audio/fi/fi-turku-cathedral.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-2.opus.b64",
+      "spriteStartSec": 97.5,
+      "spriteEndSec": 120.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1086,8 +1177,12 @@
     "ar": {
      "file": "audio/fi/fi-old-rauma.opus",
      "webFile": true,
+     "duration": 22.5,
      "web": {
-      "url": "audio/fi/fi-old-rauma.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-2.opus.b64",
+      "spriteStartSec": 120.9,
+      "spriteEndSec": 143.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1148,8 +1243,12 @@
     "ar": {
      "file": "audio/fi/fi-tampere-cathedral.opus",
      "webFile": true,
+     "duration": 27.8,
      "web": {
-      "url": "audio/fi/fi-tampere-cathedral.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-2.opus.b64",
+      "spriteStartSec": 143.4,
+      "spriteEndSec": 171.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1210,8 +1309,12 @@
     "ar": {
      "file": "audio/fi/fi-petajavesi-old-church.opus",
      "webFile": true,
+     "duration": 27.8,
      "web": {
-      "url": "audio/fi/fi-petajavesi-old-church.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-2.opus.b64",
+      "spriteStartSec": 171.2,
+      "spriteEndSec": 199.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1272,8 +1375,12 @@
     "ar": {
      "file": "audio/fi/fi-olavinlinna-castle.opus",
      "webFile": true,
+     "duration": 26.1,
      "web": {
-      "url": "audio/fi/fi-olavinlinna-castle.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-2.opus.b64",
+      "spriteStartSec": 199.0,
+      "spriteEndSec": 225.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1334,8 +1441,12 @@
     "ar": {
      "file": "audio/fi/fi-koli-national-park.opus",
      "webFile": true,
+     "duration": 23.6,
      "web": {
-      "url": "audio/fi/fi-koli-national-park.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-2.opus.b64",
+      "spriteStartSec": 225.1,
+      "spriteEndSec": 248.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1396,8 +1507,12 @@
     "ar": {
      "file": "audio/fi/fi-santa-claus-village.opus",
      "webFile": true,
+     "duration": 22.9,
      "web": {
-      "url": "audio/fi/fi-santa-claus-village.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-2.opus.b64",
+      "spriteStartSec": 248.7,
+      "spriteEndSec": 271.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1458,8 +1573,12 @@
     "ar": {
      "file": "audio/fi/fi-pallas-yllastunturi.opus",
      "webFile": true,
+     "duration": 26.4,
      "web": {
-      "url": "audio/fi/fi-pallas-yllastunturi.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-2.opus.b64",
+      "spriteStartSec": 271.6,
+      "spriteEndSec": 298.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1520,8 +1639,12 @@
     "ar": {
      "file": "audio/fi/fi-kastelholm-castle.opus",
      "webFile": true,
+     "duration": 24.6,
      "web": {
-      "url": "audio/fi/fi-kastelholm-castle.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 24.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1578,8 +1701,12 @@
     "ar": {
      "file": "audio/fi/fi-hotel-kamp.opus",
      "webFile": true,
+     "duration": 23.6,
      "web": {
-      "url": "audio/fi/fi-hotel-kamp.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-3.opus.b64",
+      "spriteStartSec": 24.6,
+      "spriteEndSec": 48.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1634,8 +1761,12 @@
     "ar": {
      "file": "audio/fi/fi-solo-sokos-hotel-torni.opus",
      "webFile": true,
+     "duration": 26.6,
      "web": {
-      "url": "audio/fi/fi-solo-sokos-hotel-torni.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-3.opus.b64",
+      "spriteStartSec": 48.2,
+      "spriteEndSec": 74.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1690,8 +1821,12 @@
     "ar": {
      "file": "audio/fi/fi-solo-sokos-turun-seurahuone.opus",
      "webFile": true,
+     "duration": 29.8,
      "web": {
-      "url": "audio/fi/fi-solo-sokos-turun-seurahuone.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-3.opus.b64",
+      "spriteStartSec": 74.8,
+      "spriteEndSec": 104.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1746,8 +1881,12 @@
     "ar": {
      "file": "audio/fi/fi-scandic-tampere-city.opus",
      "webFile": true,
+     "duration": 26.3,
      "web": {
-      "url": "audio/fi/fi-scandic-tampere-city.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-3.opus.b64",
+      "spriteStartSec": 104.6,
+      "spriteEndSec": 130.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1802,8 +1941,12 @@
     "ar": {
      "file": "audio/fi/fi-hotel-punkaharju.opus",
      "webFile": true,
+     "duration": 28.7,
      "web": {
-      "url": "audio/fi/fi-hotel-punkaharju.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-3.opus.b64",
+      "spriteStartSec": 130.9,
+      "spriteEndSec": 159.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1858,8 +2001,12 @@
     "ar": {
      "file": "audio/fi/fi-arctic-treehouse-hotel.opus",
      "webFile": true,
+     "duration": 29.5,
      "web": {
-      "url": "audio/fi/fi-arctic-treehouse-hotel.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-3.opus.b64",
+      "spriteStartSec": 159.6,
+      "spriteEndSec": 189.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1914,8 +2061,12 @@
     "ar": {
      "file": "audio/fi/fi-kakslauttanen-arctic-resort.opus",
      "webFile": true,
+     "duration": 29.4,
      "web": {
-      "url": "audio/fi/fi-kakslauttanen-arctic-resort.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-3.opus.b64",
+      "spriteStartSec": 189.1,
+      "spriteEndSec": 218.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1946,7 +2097,14 @@
     "المطبخ: مطبخ نوردي حديث",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://suomiguide.fi/media/images/Ravintola_Palace.original.format-avif.width-720.avif",
+     "author": "suomiguide.fi",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://suomiguide.fi/asiantuntija-arviot-suomen-kohteista/ravintola-arviot/palace-helsinki-2-michelin-arvio/"
+    }
+   ],
    "sources": [
     {
      "name": "SuomiGuide – Michelin stars in Finland 2026",
@@ -1969,8 +2127,12 @@
     "ar": {
      "file": "audio/fi/fi-palace-helsinki.opus",
      "webFile": true,
+     "duration": 32.3,
      "web": {
-      "url": "audio/fi/fi-palace-helsinki.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-3.opus.b64",
+      "spriteStartSec": 218.5,
+      "spriteEndSec": 250.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1999,7 +2161,14 @@
     "المطبخ: مطبخ فنلندي حديث",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://api.vinelier.com/images/restaurants/3709/1c31e01c6d71472cb04173715209495d.jpg",
+     "author": "vinelier.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://vinelier.com/en/fine-dining/kaskis-turku-3709"
+    }
+   ],
    "sources": [
     {
      "name": "SuomiGuide – Michelin stars in Finland 2026",
@@ -2022,8 +2191,12 @@
     "ar": {
      "file": "audio/fi/fi-kaskis-turku.opus",
      "webFile": true,
+     "duration": 33.1,
      "web": {
-      "url": "audio/fi/fi-kaskis-turku.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-3.opus.b64",
+      "spriteStartSec": 250.8,
+      "spriteEndSec": 283.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2052,7 +2225,14 @@
     "المطبخ: مطبخ نوردي موسمي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.restaurantvar.fi/wp-content/uploads/2026/04/2121_02_06_Runo_62675.jpg",
+     "author": "www.restaurantvar.fi",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.restaurantvar.fi/porvoo-signature/"
+    }
+   ],
    "sources": [
     {
      "name": "SuomiGuide – Michelin stars in Finland 2026",
@@ -2075,8 +2255,12 @@
     "ar": {
      "file": "audio/fi/fi-var-porvoo.opus",
      "webFile": true,
+     "duration": 34.1,
      "web": {
-      "url": "audio/fi/fi-var-porvoo.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-3.opus.b64",
+      "spriteStartSec": 283.9,
+      "spriteEndSec": 318.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2085,7 +2269,14 @@
  "audio": {
   "ar": {
    "file": "audio/fi/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 31.5,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fi-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 31.5,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

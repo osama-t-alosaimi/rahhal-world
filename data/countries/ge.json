@@ -172,6 +172,19 @@
      "title": "خينكالي تبليسي",
      "text": "خينكالي اللحم المتبل، وخاتشابوري الجبن في مقاهي المدينة القديمة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ge/region-tbilisi.opus",
+     "webFile": true,
+     "duration": 9.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 32.3,
+      "spriteEndSec": 41.7,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -222,6 +235,19 @@
     "food": {
      "title": "خينكالي الجبال",
      "text": "خينكالي جبلي الأصل من متيانيتي، وجبن الغودا المدخن."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ge/region-mtskheta-mtianeti.opus",
+     "webFile": true,
+     "duration": 9.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 41.7,
+      "spriteEndSec": 51.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -274,6 +300,19 @@
      "title": "مشوي كاخيتي",
      "text": "مشوي متسفادي على أغصان الكرم، وخبز الشوتي من التنور."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ge/region-kakheti.opus",
+     "webFile": true,
+     "duration": 9.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 51.6,
+      "spriteEndSec": 60.8,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -324,6 +363,19 @@
     "food": {
      "title": "جبن تينلي",
      "text": "جبن تينلي المجدول من ميسخيتي، وبطاطس المرتفعات."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ge/region-samtskhe-javakheti.opus",
+     "webFile": true,
+     "duration": 8.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 60.8,
+      "spriteEndSec": 69.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -376,6 +428,19 @@
      "title": "فاكهة كارتلي",
      "text": "تفاح وخوج كارتلي، وخاتشابوري الأوسيتي بالبطاطس."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ge/region-shida-kartli.opus",
+     "webFile": true,
+     "duration": 9.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 69.5,
+      "spriteEndSec": 78.8,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -426,6 +491,19 @@
     "food": {
      "title": "خاتشابوري إيميريتي",
      "text": "خاتشابوري إيميريتي المستدير بالجبن، وبخالي السبانخ بالجوز."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ge/region-imereti.opus",
+     "webFile": true,
+     "duration": 9.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 78.8,
+      "spriteEndSec": 88.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -478,6 +556,19 @@
      "title": "خاتشابوري أجاري",
      "text": "خاتشابوري أجاري على هيئة قارب ببيضة وزبدة، وسمك البحر الأسود."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ge/region-adjara.opus",
+     "webFile": true,
+     "duration": 8.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 88.1,
+      "spriteEndSec": 96.7,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -528,6 +619,19 @@
     "food": {
      "title": "كوبداري سفانيتي",
      "text": "فطيرة كوبداري باللحم والتوابل السفانية، وملح سفانيتي المتبل."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ge/region-samegrelo-zemo-svaneti.opus",
+     "webFile": true,
+     "duration": 9.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 96.7,
+      "spriteEndSec": 106.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -584,7 +688,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-narikala.opus",
+     "webFile": true,
+     "duration": 17.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 106.0,
+      "spriteEndSec": 123.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-abanotubani",
@@ -637,7 +754,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-abanotubani.opus",
+     "webFile": true,
+     "duration": 19.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 123.2,
+      "spriteEndSec": 143.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-sameba-cathedral",
@@ -690,7 +820,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-sameba-cathedral.opus",
+     "webFile": true,
+     "duration": 16.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 143.0,
+      "spriteEndSec": 159.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-svetitskhoveli",
@@ -743,7 +886,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-svetitskhoveli.opus",
+     "webFile": true,
+     "duration": 17.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 17.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-jvari-monastery",
@@ -796,7 +952,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-jvari-monastery.opus",
+     "webFile": true,
+     "duration": 18.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 17.0,
+      "spriteEndSec": 35.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-gergeti-trinity",
@@ -849,7 +1018,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-gergeti-trinity.opus",
+     "webFile": true,
+     "duration": 18.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 35.8,
+      "spriteEndSec": 53.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-ananuri",
@@ -902,7 +1084,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-ananuri.opus",
+     "webFile": true,
+     "duration": 17.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 53.9,
+      "spriteEndSec": 70.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-uplistsikhe",
@@ -955,7 +1150,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-uplistsikhe.opus",
+     "webFile": true,
+     "duration": 17.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 70.9,
+      "spriteEndSec": 88.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-vardzia",
@@ -1008,7 +1216,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-vardzia.opus",
+     "webFile": true,
+     "duration": 17.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 88.5,
+      "spriteEndSec": 105.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-rabati-castle",
@@ -1061,7 +1282,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-rabati-castle.opus",
+     "webFile": true,
+     "duration": 18.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 105.8,
+      "spriteEndSec": 124.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-prometheus-cave",
@@ -1114,7 +1348,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-prometheus-cave.opus",
+     "webFile": true,
+     "duration": 15.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 124.0,
+      "spriteEndSec": 139.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-batumi-boulevard",
@@ -1167,7 +1414,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-batumi-boulevard.opus",
+     "webFile": true,
+     "duration": 18.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 139.0,
+      "spriteEndSec": 157.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-ushguli",
@@ -1220,7 +1480,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-ushguli.opus",
+     "webFile": true,
+     "duration": 19.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 157.9,
+      "spriteEndSec": 177.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-sighnaghi",
@@ -1273,7 +1546,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-sighnaghi.opus",
+     "webFile": true,
+     "duration": 17.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 177.4,
+      "spriteEndSec": 195.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-david-gareja",
@@ -1326,7 +1612,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-david-gareja.opus",
+     "webFile": true,
+     "duration": 17.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 195.2,
+      "spriteEndSec": 212.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1375,7 +1674,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-rooms-tbilisi.opus",
+     "webFile": true,
+     "duration": 25.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 25.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-stamba-hotel",
@@ -1399,7 +1711,14 @@
     "ضمن منطقة تبليسي",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.archilovers.com/projects/5638633e-4728-4941-b807-e0537e1f2af6.jpg",
+     "author": "anodkatod.ru",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://anodkatod.ru/stamba/"
+    }
+   ],
    "sources": [
     {
      "name": "Official hotel",
@@ -1415,7 +1734,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-stamba-hotel.opus",
+     "webFile": true,
+     "duration": 24.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 25.0,
+      "spriteEndSec": 49.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-tbilisi-marriott",
@@ -1462,7 +1794,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-tbilisi-marriott.opus",
+     "webFile": true,
+     "duration": 22.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 49.0,
+      "spriteEndSec": 71.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-radisson-blu-iveria",
@@ -1509,7 +1854,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-radisson-blu-iveria.opus",
+     "webFile": true,
+     "duration": 24.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 71.8,
+      "spriteEndSec": 96.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-rooms-kazbegi",
@@ -1556,7 +1914,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-rooms-kazbegi.opus",
+     "webFile": true,
+     "duration": 26.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 96.4,
+      "spriteEndSec": 123.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-hilton-batumi",
@@ -1603,7 +1974,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-hilton-batumi.opus",
+     "webFile": true,
+     "duration": 22.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 123.2,
+      "spriteEndSec": 145.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-lopota-lake-resort",
@@ -1650,7 +2034,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-lopota-lake-resort.opus",
+     "webFile": true,
+     "duration": 24.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 145.2,
+      "spriteEndSec": 169.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1678,7 +2075,14 @@
     "مطبخ جورجي تاريخي",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://madloba.info/media/images/barbarestan-02.2e16d0ba.fill-720x405.format-avif.avif",
+     "author": "madloba.info",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://madloba.info/en/tbilisi/georgian-restaurants/barbarestan/"
+    }
+   ],
    "sources": [
     {
      "name": "Ryanair – Ultimate foodie guide to Tbilisi",
@@ -1696,7 +2100,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-barbarestan.opus",
+     "webFile": true,
+     "duration": 25.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 169.9,
+      "spriteEndSec": 195.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-shavi-lomi",
@@ -1722,7 +2139,14 @@
     "مطبخ جورجي حديث",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://uploaded-assets-production.thelemmon.ch/production/69/uploads/reservation_gallery/f0abe09d-866b-4785-b50a-79091497e04e",
+     "author": "javshani.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://javshani.com/restaurant/shavi-lomi/reserve/tables"
+    }
+   ],
    "sources": [
     {
      "name": "Ryanair – Ultimate foodie guide to Tbilisi",
@@ -1740,7 +2164,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-shavi-lomi.opus",
+     "webFile": true,
+     "duration": 24.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 195.0,
+      "spriteEndSec": 219.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ge-cafe-littera",
@@ -1766,7 +2203,14 @@
     "مطبخ جورجي حديث",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.the50.com/discovery/filestore/jpeg/Cafe_Littera_Interior%20(1).jpeg",
+     "author": "www.the50.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.the50.com/discovery/Establishments/Georgia/Tbilisi/Littera.html"
+    }
+   ],
    "sources": [
     {
      "name": "Premium Georgia – 5 Best Restaurants in Tbilisi",
@@ -1784,7 +2228,33 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ge/ge-cafe-littera.opus",
+     "webFile": true,
+     "duration": 24.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 219.0,
+      "spriteEndSec": 243.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/ge/country.opus",
+   "webFile": true,
+   "duration": 32.3,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 32.3,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

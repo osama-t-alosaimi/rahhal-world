@@ -172,7 +172,14 @@
    "audio": {
     "ar": {
      "file": "audio/kw/region-al-asimah.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 40.2,
+      "spriteEndSec": 50.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -229,7 +236,14 @@
    "audio": {
     "ar": {
      "file": "audio/kw/region-hawalli.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 50.5,
+      "spriteEndSec": 61.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -286,7 +300,14 @@
    "audio": {
     "ar": {
      "file": "audio/kw/region-al-farwaniyah.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 9.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 61.9,
+      "spriteEndSec": 71.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -343,7 +364,14 @@
    "audio": {
     "ar": {
      "file": "audio/kw/region-al-jahra.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 9.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 71.0,
+      "spriteEndSec": 80.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -400,7 +428,14 @@
    "audio": {
     "ar": {
      "file": "audio/kw/region-al-ahmadi.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 80.6,
+      "spriteEndSec": 91.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -457,7 +492,14 @@
    "audio": {
     "ar": {
      "file": "audio/kw/region-mubarak-al-kabeer.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 91.8,
+      "spriteEndSec": 102.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -525,8 +567,12 @@
     "ar": {
      "file": "audio/kw/kw-kuwait-towers.opus",
      "webFile": true,
+     "duration": 33.2,
      "web": {
-      "url": "audio/kw/kw-kuwait-towers.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 102.8,
+      "spriteEndSec": 136.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -593,8 +639,12 @@
     "ar": {
      "file": "audio/kw/kw-grand-mosque.opus",
      "webFile": true,
+     "duration": 29.0,
      "web": {
-      "url": "audio/kw/kw-grand-mosque.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 136.0,
+      "spriteEndSec": 165.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -661,8 +711,12 @@
     "ar": {
      "file": "audio/kw/kw-souk-al-mubarakiya.opus",
      "webFile": true,
+     "duration": 27.8,
      "web": {
-      "url": "audio/kw/kw-souk-al-mubarakiya.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 165.0,
+      "spriteEndSec": 192.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -729,8 +783,12 @@
     "ar": {
      "file": "audio/kw/kw-failaka-island.opus",
      "webFile": true,
+     "duration": 30.6,
      "web": {
-      "url": "audio/kw/kw-failaka-island.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 192.8,
+      "spriteEndSec": 223.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -797,8 +855,12 @@
     "ar": {
      "file": "audio/kw/kw-scientific-centre.opus",
      "webFile": true,
+     "duration": 31.6,
      "web": {
-      "url": "audio/kw/kw-scientific-centre.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 223.4,
+      "spriteEndSec": 255.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -865,8 +927,12 @@
     "ar": {
      "file": "audio/kw/kw-tareq-rajab-museum.opus",
      "webFile": true,
+     "duration": 30.1,
      "web": {
-      "url": "audio/kw/kw-tareq-rajab-museum.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 30.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -933,8 +999,12 @@
     "ar": {
      "file": "audio/kw/kw-360-mall.opus",
      "webFile": true,
+     "duration": 30.0,
      "web": {
-      "url": "audio/kw/kw-360-mall.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 30.1,
+      "spriteEndSec": 60.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1001,8 +1071,12 @@
     "ar": {
      "file": "audio/kw/kw-the-avenues.opus",
      "webFile": true,
+     "duration": 30.4,
      "web": {
-      "url": "audio/kw/kw-the-avenues.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 60.1,
+      "spriteEndSec": 90.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1063,8 +1137,12 @@
     "ar": {
      "file": "audio/kw/kw-ardiya-walkway.opus",
      "webFile": true,
+     "duration": 32.1,
      "web": {
-      "url": "audio/kw/kw-ardiya-walkway.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 90.5,
+      "spriteEndSec": 122.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1131,8 +1209,12 @@
     "ar": {
      "file": "audio/kw/kw-jahra-nature-reserve.opus",
      "webFile": true,
+     "duration": 32.8,
      "web": {
-      "url": "audio/kw/kw-jahra-nature-reserve.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 122.6,
+      "spriteEndSec": 155.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1193,8 +1275,12 @@
     "ar": {
      "file": "audio/kw/kw-doha-beach.opus",
      "webFile": true,
+     "duration": 29.7,
      "web": {
-      "url": "audio/kw/kw-doha-beach.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 155.4,
+      "spriteEndSec": 185.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1261,8 +1347,12 @@
     "ar": {
      "file": "audio/kw/kw-al-kout-fahaheel.opus",
      "webFile": true,
+     "duration": 29.2,
      "web": {
-      "url": "audio/kw/kw-al-kout-fahaheel.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 185.1,
+      "spriteEndSec": 214.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1323,8 +1413,12 @@
     "ar": {
      "file": "audio/kw/kw-mangaf-beach.opus",
      "webFile": true,
+     "duration": 27.4,
      "web": {
-      "url": "audio/kw/kw-mangaf-beach.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 214.3,
+      "spriteEndSec": 241.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1391,8 +1485,12 @@
     "ar": {
      "file": "audio/kw/kw-fintas-park.opus",
      "webFile": true,
+     "duration": 28.8,
      "web": {
-      "url": "audio/kw/kw-fintas-park.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 241.7,
+      "spriteEndSec": 270.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1459,8 +1557,12 @@
     "ar": {
      "file": "audio/kw/kw-qurain-martyrs-museum.opus",
      "webFile": true,
+     "duration": 28.5,
      "web": {
-      "url": "audio/kw/kw-qurain-martyrs-museum.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 270.5,
+      "spriteEndSec": 299.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1521,8 +1623,12 @@
     "ar": {
      "file": "audio/kw/kw-messila-beach.opus",
      "webFile": true,
+     "duration": 27.9,
      "web": {
-      "url": "audio/kw/kw-messila-beach.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 299.0,
+      "spriteEndSec": 326.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1567,13 +1673,24 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "images": [],
+   "images": [
+    {
+     "url": "https://ik.imgkit.net/3vlqs5axxjf/external/ik-seo/https://www.cfmedia.vfmleonardo.com/imageRepo/6/0/100/498/565/KUW_174_O/Four-Seasons-Kuwait-at-Burj-Alshaya-Exterior.jpg?tr=w-750%2Ch-420%2Cfo-auto",
+     "author": "www.businesstravelnews.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.businesstravelnews.com/Hotels/Kuwait-City-Kuwait/Four-Seasons-Kuwait-at-Burj-Alshaya/Images-p53822207"
+    }
+   ],
    "audio": {
     "ar": {
      "file": "audio/kw/kw-four-seasons-burj-alshaya.opus",
      "webFile": true,
+     "duration": 32.5,
      "web": {
-      "url": "audio/kw/kw-four-seasons-burj-alshaya.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 326.9,
+      "spriteEndSec": 359.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1616,13 +1733,24 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "images": [],
+   "images": [
+    {
+     "url": "https://cache.marriott.com/is/image/marriotts7prod/jw-kwijw-jw-kuwait-exterior-17628:Classic-Hor?wid=1336&fit=constrain",
+     "author": "www.marriott.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.marriott.com/en-us/hotels/kwijw-jw-marriott-hotel-kuwait-city/photos/"
+    }
+   ],
    "audio": {
     "ar": {
      "file": "audio/kw/kw-jw-marriott-kuwait-city.opus",
      "webFile": true,
+     "duration": 28.4,
      "web": {
-      "url": "audio/kw/kw-jw-marriott-kuwait-city.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 28.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1665,13 +1793,24 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "images": [],
+   "images": [
+    {
+     "url": "https://ik.imgkit.net/3vlqs5axxjf/external/https://www.cfmedia.vfmleonardo.com/imageRepo/2/0/189/14/203/FZKNkjUjNUONkDSGG8aVAA_kwilc-exterior-0290_O.jpg?tr=w-922%2Ch-519%2Cfo-auto",
+     "author": "www.northstarmeetingsgroup.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Kuwait-City-Kuwait/Convention-Hotel/Sheraton-Kuwait-Luxury-Collection-Hotel-p52613909"
+    }
+   ],
    "audio": {
     "ar": {
      "file": "audio/kw/kw-sheraton-kuwait.opus",
      "webFile": true,
+     "duration": 29.0,
      "web": {
-      "url": "audio/kw/kw-sheraton-kuwait.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-3.opus.b64",
+      "spriteStartSec": 28.4,
+      "spriteEndSec": 57.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1714,13 +1853,24 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "images": [],
+   "images": [
+    {
+     "url": "https://bazaar.town/wp-content/uploads/2024/06/Jumeirah-Messilah-Beach-Hotel-Spa-Swimming-Pool.jpg",
+     "author": "bazaar.town",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://bazaar.town/jumeirah-messilah-beach-wins-big-again/"
+    }
+   ],
    "audio": {
     "ar": {
      "file": "audio/kw/kw-jumeirah-messilah-beach.opus",
      "webFile": true,
+     "duration": 27.3,
      "web": {
-      "url": "audio/kw/kw-jumeirah-messilah-beach.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-3.opus.b64",
+      "spriteStartSec": 57.4,
+      "spriteEndSec": 84.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1763,13 +1913,24 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.hilton.com/im/en/KWIHIHI/4716068/hilton-54.jpg?impolicy=crop&cw=2448&ch=1632&gravity=NorthWest&xposition=8&yposition=0&rw=640&rh=427",
+     "author": "www.hilton.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.hilton.com/en/locations/kuwait/beach/hilton-hotels/"
+    }
+   ],
    "audio": {
     "ar": {
      "file": "audio/kw/kw-hilton-kuwait-resort.opus",
      "webFile": true,
+     "duration": 26.4,
      "web": {
-      "url": "audio/kw/kw-hilton-kuwait-resort.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-3.opus.b64",
+      "spriteStartSec": 84.7,
+      "spriteEndSec": 111.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1812,13 +1973,24 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "images": [],
+   "images": [
+    {
+     "url": "https://digital.ihg.com/is/image/ihg/crowne-plaza-kuwait-city-7287099763-2x1",
+     "author": "www.ihg.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.ihg.com/crowneplaza/hotels/gb/en/kuwait/kwikf/hoteldetail?Cm_mmc=FM-_-PS-_-B-_-Geo_KWIKF_21391848902&dp=true&gad_campaignid=21391848902&gad_source=1&gbraid=0AAAAAD4keY8a1n77WhcwrBlBy_dNRVeuE&trso=PSGoogle_KWIKF_NA_NA"
+    }
+   ],
    "audio": {
     "ar": {
      "file": "audio/kw/kw-crowne-plaza-al-thuraya.opus",
      "webFile": true,
+     "duration": 29.9,
      "web": {
-      "url": "audio/kw/kw-crowne-plaza-al-thuraya.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-3.opus.b64",
+      "spriteStartSec": 111.1,
+      "spriteEndSec": 141.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1879,8 +2051,12 @@
     "ar": {
      "file": "audio/kw/kw-white-robata.opus",
      "webFile": true,
+     "duration": 19.7,
      "web": {
-      "url": "audio/kw/kw-white-robata.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-3.opus.b64",
+      "spriteStartSec": 141.0,
+      "spriteEndSec": 160.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1907,7 +2083,14 @@
     "مطبخ كويتي تقليدي",
     "في السالمية"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.bestofkuwait.com/_next/image?url=https%3A%2F%2Fqcqxcffgfdsqfrwwvabh.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Frestaurants%2Fdar-hamad-salmiya%2Fimages%2Fdar-hamad-salmiya-grand-staircase-modern-dining-area.jpg&w=1920&q=75",
+     "author": "www.bestofkuwait.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.bestofkuwait.com/places-to-eat/restaurants/dar-hamad-salmiya"
+    }
+   ],
    "sources": [
     {
      "name": "World Culinary Awards — Winners 2025",
@@ -1932,8 +2115,12 @@
     "ar": {
      "file": "audio/kw/kw-dar-hamad.opus",
      "webFile": true,
+     "duration": 20.1,
      "web": {
-      "url": "audio/kw/kw-dar-hamad.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-3.opus.b64",
+      "spriteStartSec": 160.7,
+      "spriteEndSec": 180.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1985,8 +2172,12 @@
     "ar": {
      "file": "audio/kw/kw-mais-alghanim.opus",
      "webFile": true,
+     "duration": 23.2,
      "web": {
-      "url": "audio/kw/kw-mais-alghanim.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-3.opus.b64",
+      "spriteStartSec": 180.8,
+      "spriteEndSec": 204.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1995,7 +2186,14 @@
  "audio": {
   "ar": {
    "file": "audio/kw/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 40.2,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 40.2,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

@@ -168,6 +168,19 @@
      "title": "الباربكيو وأسواق الليل",
      "text": "لحم مشوي على الطاولة وكيمتشي، وأطعمة شوارع في ميونغدونغ وغوانغجانغ كالتوكبوكي والهوتوك."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/kr/region-seoul.opus",
+     "webFile": true,
+     "duration": 10.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 30.0,
+      "spriteEndSec": 40.8,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -218,6 +231,19 @@
     "food": {
      "title": "أضلاع سوون المشهورة",
      "text": "تشتهر سوون بأضلاع لحم البقر المتبلة المشوية (غالبي) وأسواقها التقليدية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/kr/region-gyeonggi.opus",
+     "webFile": true,
+     "duration": 9.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 40.8,
+      "spriteEndSec": 50.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -270,6 +296,19 @@
      "title": "خبز غيونغجو وأندونغ جيمداك",
      "text": "خبز غيونغجو المحشو بمعجون الفاصوليا الحمراء، ودجاج أندونغ المطهو بالصويا والخضار."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/kr/region-north-gyeongsang.opus",
+     "webFile": true,
+     "duration": 10.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 50.6,
+      "spriteEndSec": 61.4,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -320,6 +359,19 @@
     "food": {
      "title": "حساء لحم الخنزير والمأكولات البحرية",
      "text": "دوايجي غوكباب حساء بوسان الأشهر، وسمك نيئ ومشوي في سوق جاغالتشي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/kr/region-busan.opus",
+     "webFile": true,
+     "duration": 10.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 61.4,
+      "spriteEndSec": 72.3,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -372,6 +424,19 @@
      "title": "لحم خنزير جيجو الأسود واليوسفي",
      "text": "لحم الخنزير الأسود المشوي، وحساء أذن البحر، ويوسفي هالابونغ الشهير."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/kr/region-jeju.opus",
+     "webFile": true,
+     "duration": 10.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 72.3,
+      "spriteEndSec": 82.3,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -415,6 +480,19 @@
     "food": {
      "title": "بيبيمباب جيونجو",
      "text": "أرز مخلوط بالخضار واللحم والبيض في وعاء ساخن، وجيونجو أشهر مدنه، مع نبيذ الأرز المحلي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/kr/region-north-jeolla.opus",
+     "webFile": true,
+     "duration": 11.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 82.3,
+      "spriteEndSec": 93.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -466,6 +544,19 @@
     "food": {
      "title": "داكغالبي تشونتشون",
      "text": "دجاج حار مقلي مع الملفوف وكعك الأرز، طبق تشونتشون الأشهر."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/kr/region-gangwon.opus",
+     "webFile": true,
+     "duration": 10.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 93.4,
+      "spriteEndSec": 104.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -522,7 +613,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-gyeongbokgung.opus",
+     "webFile": true,
+     "duration": 21.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 104.0,
+      "spriteEndSec": 125.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-changdeokgung",
@@ -575,7 +679,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-changdeokgung.opus",
+     "webFile": true,
+     "duration": 17.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 125.2,
+      "spriteEndSec": 142.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-bukchon",
@@ -628,7 +745,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-bukchon.opus",
+     "webFile": true,
+     "duration": 18.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 142.8,
+      "spriteEndSec": 161.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-n-seoul-tower",
@@ -681,7 +811,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-n-seoul-tower.opus",
+     "webFile": true,
+     "duration": 15.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 161.4,
+      "spriteEndSec": 176.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-ddp",
@@ -734,7 +877,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-ddp.opus",
+     "webFile": true,
+     "duration": 16.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 16.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-hwaseong",
@@ -787,7 +943,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-hwaseong.opus",
+     "webFile": true,
+     "duration": 16.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 16.8,
+      "spriteEndSec": 32.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-imjingak",
@@ -840,7 +1009,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-imjingak.opus",
+     "webFile": true,
+     "duration": 18.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 32.8,
+      "spriteEndSec": 51.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-bulguksa",
@@ -893,7 +1075,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-bulguksa.opus",
+     "webFile": true,
+     "duration": 16.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 51.0,
+      "spriteEndSec": 67.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-seokguram",
@@ -946,7 +1141,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-seokguram.opus",
+     "webFile": true,
+     "duration": 18.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 67.2,
+      "spriteEndSec": 85.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-hahoe",
@@ -999,7 +1207,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-hahoe.opus",
+     "webFile": true,
+     "duration": 15.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 85.3,
+      "spriteEndSec": 101.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-haeundae",
@@ -1052,7 +1273,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-haeundae.opus",
+     "webFile": true,
+     "duration": 17.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 101.1,
+      "spriteEndSec": 118.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-gamcheon",
@@ -1105,7 +1339,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-gamcheon.opus",
+     "webFile": true,
+     "duration": 16.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 118.3,
+      "spriteEndSec": 134.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-hallasan",
@@ -1158,7 +1405,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-hallasan.opus",
+     "webFile": true,
+     "duration": 17.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 134.4,
+      "spriteEndSec": 151.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-seongsan",
@@ -1211,7 +1471,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-seongsan.opus",
+     "webFile": true,
+     "duration": 15.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 151.7,
+      "spriteEndSec": 167.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-jeonju-hanok",
@@ -1264,7 +1537,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-jeonju-hanok.opus",
+     "webFile": true,
+     "duration": 16.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 167.2,
+      "spriteEndSec": 184.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-seoraksan",
@@ -1317,7 +1603,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-seoraksan.opus",
+     "webFile": true,
+     "duration": 17.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 184.0,
+      "spriteEndSec": 201.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1366,7 +1665,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-hotel-shilla.opus",
+     "webFile": true,
+     "duration": 26.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 26.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-hotel-lotte-seoul",
@@ -1413,7 +1725,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-hotel-lotte-seoul.opus",
+     "webFile": true,
+     "duration": 26.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 26.3,
+      "spriteEndSec": 53.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-hotel-signiel",
@@ -1437,7 +1762,14 @@
     "ضمن منطقة سيول",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://img.lottehotel.com/cms/asset/2025/01/31/313/5548-2000-mai-LTSG.webp",
+     "author": "www.lottehotel.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.lottehotel.com/seoul-signiel/ko/offers/packages/260101/invitation-to-signiel"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1453,7 +1785,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-hotel-signiel.opus",
+     "webFile": true,
+     "duration": 25.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 53.1,
+      "spriteEndSec": 78.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-hotel-four-seasons",
@@ -1493,7 +1838,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-hotel-four-seasons.opus",
+     "webFile": true,
+     "duration": 23.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 78.5,
+      "spriteEndSec": 102.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-hotel-park-hyatt-busan",
@@ -1517,7 +1875,14 @@
     "ضمن منطقة بوسان",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://framerusercontent.com/images/oPqYHCvJn5vyBUW3xGcgjCPinA.png",
+     "author": "fast-method-148309.framer.app",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://fast-method-148309.framer.app/hotel/park-hyatt-busan"
+    }
+   ],
    "sources": [],
    "stars": null,
    "amenities": [],
@@ -1528,7 +1893,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-hotel-park-hyatt-busan.opus",
+     "webFile": true,
+     "duration": 24.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 102.3,
+      "spriteEndSec": 126.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-hotel-paradise-busan",
@@ -1570,7 +1948,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-hotel-paradise-busan.opus",
+     "webFile": true,
+     "duration": 25.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 126.4,
+      "spriteEndSec": 151.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-hotel-lotte-jeju",
@@ -1594,7 +1985,14 @@
     "ضمن منطقة جيجو",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://lotte-hotel-jeju.ibooked.ca/data/Photos/OriginalPhoto/17097/1709789/1709789429/Lotte-Hotel-Jeju-Seogwipo-Exterior.JPEG",
+     "author": "www.toseogwipo.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.toseogwipo.com/es/property/lottejeju/amenities.html"
+    }
+   ],
    "sources": [],
    "stars": null,
    "amenities": [],
@@ -1605,7 +2003,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-hotel-lotte-jeju.opus",
+     "webFile": true,
+     "duration": 26.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 151.5,
+      "spriteEndSec": 178.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1633,7 +2044,14 @@
     "المطبخ: مطبخ كوري حديث",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.restauranttimes.com/wp-content/uploads/2025/07/The-Bigger-Picture.webp",
+     "author": "www.restauranttimes.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.restauranttimes.com/resources/companies/mingles-seoul/"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide – Seoul",
@@ -1651,7 +2069,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-mingles.opus",
+     "webFile": true,
+     "duration": 32.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 178.2,
+      "spriteEndSec": 210.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-jungsik",
@@ -1695,7 +2126,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-jungsik.opus",
+     "webFile": true,
+     "duration": 31.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 210.7,
+      "spriteEndSec": 242.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "kr-mosu",
@@ -1721,7 +2165,14 @@
     "المطبخ: مطبخ مبتكر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://image.fnnews.com/resource/media/image/2026/04/24/202604241404016816_l.png",
+     "author": "en.fnnews.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://en.fnnews.com/news/202604241349178481"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide – Seoul",
@@ -1739,7 +2190,33 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/kr/kr-mosu.opus",
+     "webFile": true,
+     "duration": 31.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 242.6,
+      "spriteEndSec": 273.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/kr/country.opus",
+   "webFile": true,
+   "duration": 30.0,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 30.0,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

@@ -186,7 +186,14 @@
    "audio": {
     "ar": {
      "file": "audio/ae/region-abu-dhabi.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 9.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 36.7,
+      "spriteEndSec": 46.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -257,7 +264,14 @@
    "audio": {
     "ar": {
      "file": "audio/ae/region-dubai.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 8.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 46.5,
+      "spriteEndSec": 54.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -328,7 +342,14 @@
    "audio": {
     "ar": {
      "file": "audio/ae/region-sharjah.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 54.9,
+      "spriteEndSec": 65.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -385,7 +406,14 @@
    "audio": {
     "ar": {
      "file": "audio/ae/region-ajman.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 9.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 65.2,
+      "spriteEndSec": 74.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -442,7 +470,14 @@
    "audio": {
     "ar": {
      "file": "audio/ae/region-umm-al-quwain.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 9.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 74.2,
+      "spriteEndSec": 83.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -513,7 +548,14 @@
    "audio": {
     "ar": {
      "file": "audio/ae/region-ras-al-khaimah.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 9.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 83.7,
+      "spriteEndSec": 93.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -584,7 +626,14 @@
    "audio": {
     "ar": {
      "file": "audio/ae/region-fujairah.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 8.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 93.1,
+      "spriteEndSec": 101.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -656,8 +705,12 @@
     "ar": {
      "file": "audio/ae/ae-sheikh-zayed-mosque.opus",
      "webFile": true,
+     "duration": 45.7,
      "web": {
-      "url": "audio/ae/ae-sheikh-zayed-mosque.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 101.9,
+      "spriteEndSec": 147.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -734,8 +787,12 @@
     "ar": {
      "file": "audio/ae/ae-qasr-al-watan.opus",
      "webFile": true,
+     "duration": 40.3,
      "web": {
-      "url": "audio/ae/ae-qasr-al-watan.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 147.6,
+      "spriteEndSec": 187.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -812,8 +869,12 @@
     "ar": {
      "file": "audio/ae/ae-louvre-abu-dhabi.opus",
      "webFile": true,
+     "duration": 44.0,
      "web": {
-      "url": "audio/ae/ae-louvre-abu-dhabi.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 187.9,
+      "spriteEndSec": 231.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -894,8 +955,12 @@
     "ar": {
      "file": "audio/ae/ae-al-jahili-fort.opus",
      "webFile": true,
+     "duration": 40.0,
      "web": {
-      "url": "audio/ae/ae-al-jahili-fort.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 231.9,
+      "spriteEndSec": 271.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -972,8 +1037,12 @@
     "ar": {
      "file": "audio/ae/ae-burj-khalifa.opus",
      "webFile": true,
+     "duration": 42.0,
      "web": {
-      "url": "audio/ae/ae-burj-khalifa.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 42.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1050,8 +1119,12 @@
     "ar": {
      "file": "audio/ae/ae-palm-jumeirah.opus",
      "webFile": true,
+     "duration": 36.8,
      "web": {
-      "url": "audio/ae/ae-palm-jumeirah.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 42.0,
+      "spriteEndSec": 78.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1128,8 +1201,12 @@
     "ar": {
      "file": "audio/ae/ae-al-bastakiya.opus",
      "webFile": true,
+     "duration": 44.4,
      "web": {
-      "url": "audio/ae/ae-al-bastakiya.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 78.8,
+      "spriteEndSec": 123.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1206,8 +1283,12 @@
     "ar": {
      "file": "audio/ae/ae-sharjah-islamic-museum.opus",
      "webFile": true,
+     "duration": 43.4,
      "web": {
-      "url": "audio/ae/ae-sharjah-islamic-museum.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 123.2,
+      "spriteEndSec": 166.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1278,8 +1359,12 @@
     "ar": {
      "file": "audio/ae/ae-al-noor-mosque.opus",
      "webFile": true,
+     "duration": 40.5,
      "web": {
-      "url": "audio/ae/ae-al-noor-mosque.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 166.6,
+      "spriteEndSec": 207.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1356,8 +1441,12 @@
     "ar": {
      "file": "audio/ae/ae-ajman-museum.opus",
      "webFile": true,
+     "duration": 39.4,
      "web": {
-      "url": "audio/ae/ae-ajman-museum.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 207.1,
+      "spriteEndSec": 246.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1434,8 +1523,12 @@
     "ar": {
      "file": "audio/ae/ae-umm-al-quwain-fort.opus",
      "webFile": true,
+     "duration": 38.2,
      "web": {
-      "url": "audio/ae/ae-umm-al-quwain-fort.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 246.5,
+      "spriteEndSec": 284.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1512,8 +1605,12 @@
     "ar": {
      "file": "audio/ae/ae-dhayah-fort.opus",
      "webFile": true,
+     "duration": 40.6,
      "web": {
-      "url": "audio/ae/ae-dhayah-fort.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 284.7,
+      "spriteEndSec": 325.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1590,8 +1687,12 @@
     "ar": {
      "file": "audio/ae/ae-jebel-jais.opus",
      "webFile": true,
+     "duration": 40.8,
      "web": {
-      "url": "audio/ae/ae-jebel-jais.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 325.3,
+      "spriteEndSec": 366.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1668,8 +1769,12 @@
     "ar": {
      "file": "audio/ae/ae-al-bidyah-mosque.opus",
      "webFile": true,
+     "duration": 40.8,
      "web": {
-      "url": "audio/ae/ae-al-bidyah-mosque.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 366.1,
+      "spriteEndSec": 406.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1746,8 +1851,12 @@
     "ar": {
      "file": "audio/ae/ae-fujairah-fort.opus",
      "webFile": true,
+     "duration": 35.6,
      "web": {
-      "url": "audio/ae/ae-fujairah-fort.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 406.9,
+      "spriteEndSec": 442.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1825,8 +1934,12 @@
     "ar": {
      "file": "audio/ae/ae-emirates-palace.opus",
      "webFile": true,
+     "duration": 35.6,
      "web": {
-      "url": "audio/ae/ae-emirates-palace.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 442.5,
+      "spriteEndSec": 478.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1902,8 +2015,12 @@
     "ar": {
      "file": "audio/ae/ae-qasr-al-sarab.opus",
      "webFile": true,
+     "duration": 33.7,
      "web": {
-      "url": "audio/ae/ae-qasr-al-sarab.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 33.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1979,8 +2096,12 @@
     "ar": {
      "file": "audio/ae/ae-burj-al-arab.opus",
      "webFile": true,
+     "duration": 36.5,
      "web": {
-      "url": "audio/ae/ae-burj-al-arab.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 33.7,
+      "spriteEndSec": 70.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2056,8 +2177,12 @@
     "ar": {
      "file": "audio/ae/ae-atlantis-the-palm.opus",
      "webFile": true,
+     "duration": 34.6,
      "web": {
-      "url": "audio/ae/ae-atlantis-the-palm.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 70.2,
+      "spriteEndSec": 104.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2133,8 +2258,12 @@
     "ar": {
      "file": "audio/ae/ae-jumeirah-beach-hotel.opus",
      "webFile": true,
+     "duration": 31.6,
      "web": {
-      "url": "audio/ae/ae-jumeirah-beach-hotel.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 104.8,
+      "spriteEndSec": 136.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2210,8 +2339,12 @@
     "ar": {
      "file": "audio/ae/ae-address-downtown.opus",
      "webFile": true,
+     "duration": 29.9,
      "web": {
-      "url": "audio/ae/ae-address-downtown.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 136.4,
+      "spriteEndSec": 166.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2287,8 +2420,12 @@
     "ar": {
      "file": "audio/ae/ae-fairmont-the-palm.opus",
      "webFile": true,
+     "duration": 27.7,
      "web": {
-      "url": "audio/ae/ae-fairmont-the-palm.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 166.3,
+      "spriteEndSec": 194.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2317,7 +2454,14 @@
     "نجمة ميشلان في دليل دبي 2025",
     "يديره الإخوة أورفالي"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://thehuntr-prod.s3.me-central-1.amazonaws.com/places/510/gallery/orfali-bros-dubai-l-1-22812.jpg",
+     "author": "thehuntr.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://thehuntr.com/directory/orfali-bros-bistro-jumeirah"
+    }
+   ],
    "sources": [
     {
      "name": "Middle East & North Africa's 50 Best Restaurants 2025",
@@ -2346,8 +2490,12 @@
     "ar": {
      "file": "audio/ae/ae-orfali-bros.opus",
      "webFile": true,
+     "duration": 23.3,
      "web": {
-      "url": "audio/ae/ae-orfali-bros.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 194.0,
+      "spriteEndSec": 217.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2374,7 +2522,14 @@
     "المركز 2 في قائمة MENA's 50 Best Restaurants 2025",
     "في نخلة جميرا"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://greatlist.com/dubai/wp-content/uploads/2024/03/dining-room-interior-6-scaled.jpg",
+     "author": "greatlist.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://greatlist.com/dubai/ar/restaurant/tresind-studio/"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Dubai 2025 (Khaleej Times)",
@@ -2403,8 +2558,12 @@
     "ar": {
      "file": "audio/ae/ae-tresind-studio.opus",
      "webFile": true,
+     "duration": 16.9,
      "web": {
-      "url": "audio/ae/ae-tresind-studio.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 217.3,
+      "spriteEndSec": 234.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2431,7 +2590,14 @@
     "متخصص في الرامن",
     "بقيادة الشيف نيها ميشرا"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://niood-app.sfo3.cdn.digitaloceanspaces.com/world_top_venues/kinoya-dubai.jpg",
+     "author": "niood.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://niood.com/entity/location/kinoya-dubai"
+    }
+   ],
    "sources": [
     {
      "name": "Middle East & North Africa's 50 Best Restaurants 2025",
@@ -2460,8 +2626,12 @@
     "ar": {
      "file": "audio/ae/ae-kinoya.opus",
      "webFile": true,
+     "duration": 14.2,
      "web": {
-      "url": "audio/ae/ae-kinoya.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 234.2,
+      "spriteEndSec": 248.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2470,7 +2640,14 @@
  "audio": {
   "ar": {
    "file": "audio/ae/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 36.7,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 36.7,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }
