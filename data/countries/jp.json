@@ -1559,5 +1559,139 @@
    "googleRating": null,
    "bookingStatus": null
   }
+ ],
+ "restaurants": [
+  {
+   "id": "jp-sezanne-tokyo",
+   "type": "restaurant",
+   "name": "مطعم سيزان",
+   "nameEn": "Sézanne",
+   "region": "كانتو",
+   "regionEn": "Kanto",
+   "city": "طوكيو",
+   "cityEn": "Tokyo",
+   "category": "مطبخ فرنسي حديث بمكونات يابانية",
+   "cuisine": "مطبخ فرنسي حديث بمكونات يابانية",
+   "cuisineEn": "Neo-French with Japanese ingredients",
+   "lat": 35.68,
+   "lng": 139.765,
+   "summary": "مطعم فرنسي حديث في مارونوتشي بطوكيو مدرج في قائمة آسيا لأفضل 50 مطعماً.",
+   "summaryEn": "Neo-French restaurant in Marunouchi, Tokyo, listed in Asia's 50 Best Restaurants.",
+   "description": "يقع مطعم سيزان في طوكيو ضمن منطقة كانتو، ويقدم مطبخ فرنسي حديث بمكونات يابانية. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في طوكيو يستقبل زوار منطقة كانتو.",
+   "importance": "خيار طعام موثق لزوار طوكيو ومعالم كانتو.",
+   "facts": [
+    "يقع في طوكيو",
+    "المطبخ: مطبخ فرنسي حديث بمكونات يابانية",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Asia's 50 Best Restaurants 2025",
+     "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "jp-narisawa-tokyo",
+   "type": "restaurant",
+   "name": "مطعم ناريساوا",
+   "nameEn": "Narisawa",
+   "region": "كانتو",
+   "regionEn": "Kanto",
+   "city": "طوكيو",
+   "cityEn": "Tokyo",
+   "category": "مطبخ ياباني مبتكر",
+   "cuisine": "مطبخ ياباني مبتكر",
+   "cuisineEn": "Innovative Japanese",
+   "lat": 35.669,
+   "lng": 139.721,
+   "summary": "مطعم ياباني مبتكر في أوياما بطوكيو مدرج في قائمة آسيا لأفضل 50 مطعماً.",
+   "summaryEn": "Innovative Japanese restaurant in Aoyama, Tokyo, listed in Asia's 50 Best Restaurants.",
+   "description": "يقع مطعم ناريساوا في طوكيو ضمن منطقة كانتو، ويقدم مطبخ ياباني مبتكر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في طوكيو يستقبل زوار منطقة كانتو.",
+   "importance": "خيار طعام موثق لزوار طوكيو ومعالم كانتو.",
+   "facts": [
+    "يقع في طوكيو",
+    "المطبخ: مطبخ ياباني مبتكر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Asia's 50 Best Restaurants 2025",
+     "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "jp-den-tokyo",
+   "type": "restaurant",
+   "name": "مطعم دن",
+   "nameEn": "Den",
+   "region": "كانتو",
+   "regionEn": "Kanto",
+   "city": "طوكيو",
+   "cityEn": "Tokyo",
+   "category": "مطبخ ياباني معاصر",
+   "cuisine": "مطبخ ياباني معاصر",
+   "cuisineEn": "Contemporary Japanese",
+   "lat": 35.672,
+   "lng": 139.708,
+   "summary": "مطعم ياباني معاصر في جينغوماي بطوكيو مدرج في قائمة آسيا لأفضل 50 مطعماً.",
+   "summaryEn": "Contemporary Japanese restaurant in Jingumae, Tokyo, listed in Asia's 50 Best Restaurants.",
+   "description": "يقع مطعم دن في طوكيو ضمن منطقة كانتو، ويقدم مطبخ ياباني معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في طوكيو يستقبل زوار منطقة كانتو.",
+   "importance": "خيار طعام موثق لزوار طوكيو ومعالم كانتو.",
+   "facts": [
+    "يقع في طوكيو",
+    "المطبخ: مطبخ ياباني معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Asia's 50 Best Restaurants 2025",
+     "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الين الياباني (JPY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
  ]
 }

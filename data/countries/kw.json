@@ -1589,5 +1589,139 @@
    "bookingStatus": null,
    "images": []
   }
+ ],
+ "restaurants": [
+  {
+   "id": "kw-white-robata",
+   "type": "restaurant",
+   "name": "وايت روباتا",
+   "nameEn": "White Robata",
+   "region": "العاصمة",
+   "regionEn": "Al Asimah",
+   "city": "مدينة الكويت",
+   "cityEn": "Kuwait City",
+   "category": "مطبخ ياباني وروباتا",
+   "lat": 29.36,
+   "lng": 47.97,
+   "summary": "من أبرز مطاعم الكويت موثقاً في قوائم المنطقة، مطبخ ياباني على مشواة الروباتا.",
+   "summaryEn": "A documented Kuwait standout in regional lists, Japanese robata-grill cuisine.",
+   "description": "يقع وايت روباتا داخل مركز الشيخ جابر الأحمد الثقافي، ويقدم أطباقاً يابانية على نار الروباتا في مطبخ مفتوح بتصميم مستوحى من الأنمي.",
+   "history": "حل المطعم في المركز 43 في أول قائمة MENA's 50 Best Restaurants عام 2022 وفاز بلقب فئة الكويت فيها، ثم تقدم إلى المركز 42 عام 2023.",
+   "importance": "يمثل المطاعم الكويتية المستقلة في قوائم المنطقة.",
+   "facts": [
+    "حاضر في قائمة MENA's 50 Best Restaurants منذ 2022",
+    "داخل مركز الشيخ جابر الأحمد الثقافي",
+    "مطبخ ياباني على مشواة الروباتا"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "CP Magazine — White Robata, MENA's 50 Best 2022",
+     "url": "https://cpmagazine.net/white-robata/"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "KWD",
+   "contact": null,
+   "officialUrl": "https://www.whiterobata.com",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "kw-dar-hamad",
+   "type": "restaurant",
+   "name": "دار حمد",
+   "nameEn": "Dar Hamad",
+   "region": "حولي",
+   "regionEn": "Hawalli",
+   "city": "السالمية",
+   "cityEn": "Salmiya",
+   "category": "مطبخ كويتي تقليدي",
+   "lat": 29.34,
+   "lng": 48.09,
+   "summary": "من أبرز مطاعم الكويت موثقاً في تقديم المطبخ الكويتي التقليدي في السالمية.",
+   "summaryEn": "A documented Kuwait standout for traditional Kuwaiti cuisine in Salmiya.",
+   "description": "يقدم دار حمد في السالمية أطباقاً كويتية تقليدية مثل المجبوس والجريش والمأكولات البحرية في فيلا بأجواء مستوحاة من الكويت القديمة وإطلالة بحرية.",
+   "history": "فاز دار حمد في فئة مطعم الكويت ضمن World Culinary Awards عام 2025.",
+   "importance": "واجهة للمطبخ الكويتي المحلي للزوار.",
+   "facts": [
+    "فائز في فئة مطعم الكويت بجوائز World Culinary Awards 2025",
+    "مطبخ كويتي تقليدي",
+    "في السالمية"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "World Culinary Awards — Winners 2025",
+     "url": "https://worldculinaryawards.com/winners/2025"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "KWD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "kw-mais-alghanim",
+   "type": "restaurant",
+   "name": "ميس الغانم",
+   "nameEn": "Mais Alghanim",
+   "region": "العاصمة",
+   "regionEn": "Al Asimah",
+   "city": "مدينة الكويت",
+   "cityEn": "Kuwait City",
+   "category": "مطبخ لبناني ومشويات",
+   "lat": 29.38,
+   "lng": 47.99,
+   "summary": "من أقدم أسماء المطاعم في الكويت، يقدم مطبخاً لبنانياً ومشويات على شارع الخليج منذ 1953.",
+   "summaryEn": "One of Kuwait's oldest restaurant names, serving Lebanese cuisine and grills on Gulf Road since 1953.",
+   "description": "يقدم ميس الغانم على شارع الخليج العربي مازة لبنانية ومشويات على الفحم وعصائر طازجة في أجواء عائلية بإطلالة على البحر وأبراج الكويت.",
+   "history": "يعود تاريخ ميس الغانم إلى عام 1953، ويوصف في أدلة الكويت بأنه من أقدم مطاعم الخليج وأشهرها.",
+   "importance": "شاهد على تاريخ مشهد المطاعم الكويتي الحديث.",
+   "facts": [
+    "منذ عام 1953",
+    "على شارع الخليج العربي",
+    "مازة لبنانية ومشويات على الفحم"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Almatar — Best Restaurants in Kuwait",
+     "url": "https://almatar.com/blog/best-restaurants-in-kuwait-you-cant-miss/"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "KWD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  }
  ]
 }

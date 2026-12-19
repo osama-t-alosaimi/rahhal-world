@@ -1530,5 +1530,147 @@
    "googleRating": null,
    "bookingStatus": null
   }
+ ],
+ "restaurants": [
+  {
+   "id": "lb-em-sherif",
+   "type": "restaurant",
+   "name": "أم شريف",
+   "nameEn": "Em Sherif",
+   "region": "بيروت",
+   "regionEn": "Beirut",
+   "city": "بيروت",
+   "cityEn": "Beirut",
+   "category": "مطبخ لبناني تقليدي",
+   "lat": 33.89,
+   "lng": 35.52,
+   "summary": "من أبرز مطاعم لبنان موثقاً في قوائم المنطقة، وليمة لبنانية تقليدية في الأشرفية.",
+   "summaryEn": "A documented Lebanon standout in regional lists, a traditional Lebanese feast in Achrafieh.",
+   "description": "يقدم أم شريف في الأشرفية ببيروت قائمة ثابتة غنية بالمازة اللبنانية والمشويات والحلويات في قاعة مزخرفة، بقيادة الشيف ياسمينا حايك.",
+   "history": "حل أم شريف في المركز التاسع في قائمة MENA's 50 Best Restaurants 2025، وهو أعلى مطاعم لبنان فيها.",
+   "importance": "واجهة للوليمة اللبنانية التقليدية.",
+   "facts": [
+    "المركز 9 في قائمة MENA's 50 Best Restaurants 2025",
+    "بقيادة الشيف ياسمينا حايك",
+    "في الأشرفية ببيروت"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "lb-baron",
+   "type": "restaurant",
+   "name": "بارون",
+   "nameEn": "Baron",
+   "region": "بيروت",
+   "regionEn": "Beirut",
+   "city": "بيروت",
+   "cityEn": "Beirut",
+   "category": "مطبخ متوسطي معاصر",
+   "lat": 33.895,
+   "lng": 35.523,
+   "summary": "من أبرز مطاعم بيروت موثقاً في قوائم المنطقة، مطبخ متوسطي في مار مخايل.",
+   "summaryEn": "A documented Beirut standout in regional lists, Mediterranean cuisine in Mar Mikhael.",
+   "description": "يقدم بارون في حي مار مخايل ببيروت أطباقاً متوسطية معاصرة في أجواء مطعم حي ودود، وهو من أسماء لبنان المتكررة في قوائم المنطقة.",
+   "history": "حل بارون في المركز 16 في قائمة MENA's 50 Best Restaurants 2023 وفاز بلقب فئة لبنان فيها، وحضر في قائمة 2025 في المركز 42.",
+   "importance": "يمثل مطاعم الأحياء البيروتية المعاصرة.",
+   "facts": [
+    "حاضر في قائمة MENA's 50 Best Restaurants 2025",
+    "في مار مخايل ببيروت",
+    "مطبخ متوسطي معاصر"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "MENA's 50 Best Restaurants 2023",
+     "url": "https://www.sharecast.com/press_note/market_reports/orfali-bros-bistro-takes-no1-spot-as-the-middle-east-north-africas-50-best-restaurants-list-is-revealed-for-2023--12137146.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "lb-tawlet",
+   "type": "restaurant",
+   "name": "طاولة مار مخايل",
+   "nameEn": "Tawlet Mar Mikhael",
+   "region": "بيروت",
+   "regionEn": "Beirut",
+   "city": "بيروت",
+   "cityEn": "Beirut",
+   "category": "طبخ بيتي لبناني",
+   "lat": 33.896,
+   "lng": 35.524,
+   "summary": "من أبرز مطاعم بيروت موثقاً، طبخ بيتي لبناني بطهاة من مناطق مختلفة في مار مخايل.",
+   "summaryEn": "A documented Beirut standout, Lebanese home cooking by cooks from different regions in Mar Mikhael.",
+   "description": "تقدم طاولة في مار مخايل بوفيه طبخ بيتي لبناني يعدّه كل يوم طاهٍ من منطقة لبنانية مختلفة، ضمن مشروع سوق الطيب للمزارعين.",
+   "history": "حلّت طاولة مار مخايل في المركز 19 في قائمة MENA's 50 Best Restaurants 2023.",
+   "importance": "يحفظ تنوع الطبخ البيتي اللبناني من الشمال إلى الجنوب والبقاع.",
+   "facts": [
+    "المركز 19 في قائمة MENA's 50 Best Restaurants 2023",
+    "طهاة بيتيون من مناطق لبنانية مختلفة",
+    "ضمن مشروع سوق الطيب"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MENA's 50 Best Restaurants 2023",
+     "url": "https://www.sharecast.com/press_note/market_reports/orfali-bros-bistro-takes-no1-spot-as-the-middle-east-north-africas-50-best-restaurants-list-is-revealed-for-2023--12137146.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "LBP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  }
  ]
 }

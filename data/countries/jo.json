@@ -1792,5 +1792,151 @@
    "googleRating": null,
    "bookingStatus": null
   }
+ ],
+ "restaurants": [
+  {
+   "id": "jo-shams-el-balad",
+   "type": "restaurant",
+   "name": "شمس البلد",
+   "nameEn": "Shams El Balad",
+   "region": "عمّان",
+   "regionEn": "Amman",
+   "city": "عمّان",
+   "cityEn": "Amman",
+   "category": "مطبخ شامي ومحلي",
+   "lat": 31.95,
+   "lng": 35.93,
+   "summary": "من أبرز مطاعم الأردن موثقاً في قوائم المنطقة، مطبخ شامي بمكونات محلية في جبل عمّان.",
+   "summaryEn": "A documented Jordan standout in regional lists, Levantine cooking with local produce in Jabal Amman.",
+   "description": "يقدم شمس البلد في جبل عمّان أطباقاً شامية تعتمد على منتجات محلية وموسمية، في بيت قديم بأجواء هادئة.",
+   "history": "حل شمس البلد في المركز الثامن في قائمة MENA's 50 Best Restaurants 2025، وهو أعلى مطاعم الأردن فيها.",
+   "importance": "يمثل المطبخ الأردني المحلي في قوائم المنطقة.",
+   "facts": [
+    "المركز 8 في قائمة MENA's 50 Best Restaurants 2025",
+    "مكونات محلية موسمية",
+    "في جبل عمّان"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "jo-fakhreldin",
+   "type": "restaurant",
+   "name": "فخر الدين",
+   "nameEn": "Fakhreldin",
+   "region": "عمّان",
+   "regionEn": "Amman",
+   "city": "عمّان",
+   "cityEn": "Amman",
+   "category": "مطبخ لبناني وشامي",
+   "lat": 31.95,
+   "lng": 35.88,
+   "summary": "من أبرز مطاعم عمّان موثقاً في قوائم المنطقة، مطبخ لبناني وشامي راقٍ.",
+   "summaryEn": "A documented Amman standout in regional lists, refined Lebanese and Levantine cuisine.",
+   "description": "يقدم فخر الدين في عمّان مازة ومشويات لبنانية وشامية في أجواء راقية، وهو من أسماء الأردن الثابتة في قوائم المنطقة.",
+   "history": "حل فخر الدين في المركز 11 في قائمة MENA's 50 Best Restaurants 2025، بعد المركز الثامن عام 2023.",
+   "importance": "من عناوين الطعام الشامي المعروفة في العاصمة الأردنية.",
+   "facts": [
+    "المركز 11 في قائمة MENA's 50 Best Restaurants 2025",
+    "مطبخ لبناني وشامي",
+    "في عمّان"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "MENA's 50 Best Restaurants 2023",
+     "url": "https://www.sharecast.com/press_note/market_reports/orfali-bros-bistro-takes-no1-spot-as-the-middle-east-north-africas-50-best-restaurants-list-is-revealed-for-2023--12137146.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "jo-alee",
+   "type": "restaurant",
+   "name": "علي",
+   "nameEn": "Alee",
+   "region": "عمّان",
+   "regionEn": "Amman",
+   "city": "عمّان",
+   "cityEn": "Amman",
+   "category": "مطبخ شامي معاصر",
+   "lat": 31.96,
+   "lng": 35.87,
+   "summary": "من أبرز مطاعم عمّان موثقاً في قوائم المنطقة، مطبخ شامي معاصر.",
+   "summaryEn": "A documented Amman standout in regional lists, contemporary Levantine cuisine.",
+   "description": "يقدم علي في عمّان أطباقاً شامية بصياغة معاصرة تركز على النكهات المحلية وتقديم مبتكر.",
+   "history": "حل علي في المركز 13 في قائمة MENA's 50 Best Restaurants 2025.",
+   "importance": "يمثل جيل المطاعم الأردنية المعاصرة في قوائم المنطقة.",
+   "facts": [
+    "المركز 13 في قائمة MENA's 50 Best Restaurants 2025",
+    "مطبخ شامي معاصر",
+    "في عمّان"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "JOD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  }
  ]
 }
