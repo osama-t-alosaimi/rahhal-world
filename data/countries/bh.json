@@ -1660,5 +1660,147 @@
    "googleRating": null,
    "bookingStatus": null
   }
+ ],
+ "restaurants": [
+  {
+   "id": "bh-fusions-by-tala",
+   "type": "restaurant",
+   "name": "فيوجنز باي تالا",
+   "nameEn": "Fusions by Tala",
+   "region": "المنامة",
+   "regionEn": "Manama",
+   "city": "المنامة",
+   "cityEn": "Manama",
+   "category": "مطبخ بحريني معاصر",
+   "lat": 26.21,
+   "lng": 50.59,
+   "summary": "من أبرز مطاعم البحرين موثقاً في قوائم المنطقة، مطبخ بحريني معاصر بقيادة الشيف تالا بشمي.",
+   "summaryEn": "A documented Bahrain standout in regional lists, contemporary Bahraini cuisine by chef Tala Bashmi.",
+   "description": "يقدم فيوجنز باي تالا في فندق الخليج بالمنامة أطباقاً بحرينية تقليدية بصياغة معاصرة تعتمد على مكونات محلية موسمية.",
+   "history": "حل المطعم في المركز السادس في قائمة MENA's 50 Best Restaurants 2025، بعد المركز الثالث عام 2023.",
+   "importance": "واجهة للمطبخ البحريني المعاصر عالمياً.",
+   "facts": [
+    "المركز 6 في قائمة MENA's 50 Best Restaurants 2025",
+    "بقيادة الشيف تالا بشمي",
+    "في فندق الخليج بالمنامة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "bh-cut-wolfgang-puck",
+   "type": "restaurant",
+   "name": "كت باي وولفغانغ باك",
+   "nameEn": "CUT by Wolfgang Puck",
+   "region": "المنامة",
+   "regionEn": "Manama",
+   "city": "المنامة",
+   "cityEn": "Manama",
+   "category": "مطعم ستيك أمريكي",
+   "lat": 26.24,
+   "lng": 50.57,
+   "summary": "من أبرز مطاعم المنامة موثقاً في قوائم المنطقة، مطعم ستيك في فورسيزونز خليج البحرين.",
+   "summaryEn": "A documented Manama standout in regional lists, a steakhouse at Four Seasons Bahrain Bay.",
+   "description": "يقع كت في فندق فورسيزونز خليج البحرين، ويقدم قطع لحم فاخرة ومأكولات بحرية بإطلالة على أفق المنامة.",
+   "history": "دخل كت قائمة MENA's 50 Best Restaurants عام 2023 في المركز 25، وحضر مجدداً في قائمة 2025 في المركز 43.",
+   "importance": "يمثل مطاعم الفنادق العالمية في البحرين.",
+   "facts": [
+    "حاضر في قائمة MENA's 50 Best Restaurants 2025",
+    "في فورسيزونز خليج البحرين",
+    "مطعم ستيك للشيف وولفغانغ باك"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "Bahrain Confidential — MENA 50 Best 2023",
+     "url": "https://www.bahrain-confidential.com/bahrain-confidential-attends-the-mena-50-best-awards/"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "bh-rasoi-by-vineet",
+   "type": "restaurant",
+   "name": "راسوي باي فينيت",
+   "nameEn": "Rasoi by Vineet",
+   "region": "المنامة",
+   "regionEn": "Manama",
+   "city": "المنامة",
+   "cityEn": "Manama",
+   "category": "مطبخ هندي معاصر",
+   "lat": 26.21,
+   "lng": 50.59,
+   "summary": "من أبرز مطاعم المنامة، مطبخ هندي معاصر للشيف فينيت بهاتيا في فندق الخليج.",
+   "summaryEn": "A Manama standout for contemporary Indian cuisine by chef Vineet Bhatia at the Gulf Hotel.",
+   "description": "يقدم راسوي في فندق الخليج بالمنامة أطباقاً هندية معاصرة من مطبخ مفتوح، بقيادة الشيف فينيت بهاتيا الحاصل على نجوم ميشلان في مطاعم أخرى.",
+   "history": "أدرج راسوي ضمن اختيارات 50 Best Discovery وحصل على تقدير دليل La Liste بحسب أدلة المطاعم.",
+   "importance": "يمثل المطبخ الهندي الفاخر في البحرين.",
+   "facts": [
+    "بقيادة الشيف فينيت بهاتيا",
+    "في فندق الخليج بالمنامة",
+    "مدرج في 50 Best Discovery"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "The Atlas Index — Manama award-winning restaurants",
+     "url": "https://www.theatlasindex.com/cities/manama-bahrain/"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "BHD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  }
  ]
 }

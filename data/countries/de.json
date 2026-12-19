@@ -1,0 +1,1748 @@
+{
+ "code": "de",
+ "name": "ألمانيا",
+ "nameEn": "Germany",
+ "capital": "برلين",
+ "capitalEn": "Berlin",
+ "currency": "اليورو (EUR)",
+ "language": "الألمانية",
+ "tagline": "برلين والقلاع ونهر الراين والغابات",
+ "taglineEn": "Berlin, castles, the Rhine and forests",
+ "about": "ألمانيا دولة في وسط أوروبا عاصمتها برلين وعملتها اليورو ولغتها الألمانية، تتكون من ست عشرة ولاية. تجمع عاصمة تاريخية أعيد توحيدها وكاتدرائيات قوطية وقلاعاً على الراين وبلدات نصف خشبية وغابة سوداء وجبال ألب بافارية ومدن هانزية على بحر البلطيق، واقتصادها وصناعتها من الأقوى عالمياً.",
+ "aboutEn": "Germany is a Central European country whose capital is Berlin, currency the euro and language German, made up of sixteen states. It combines a reunified historic capital, Gothic cathedrals, Rhine castles, half-timbered towns, the Black Forest, Bavarian Alps and Hanseatic Baltic cities.",
+ "heritage": [
+  {
+   "title": "برلين والتاريخ الحديث",
+   "text": "بوابة براندنبورغ وجدار برلين وجزيرة المتاحف: مدينة قسمت الحرب الباردة ثم توحدت عام 1990."
+  },
+  {
+   "title": "الكاتدرائيات والقلاع",
+   "text": "كولونيا وآخن وفراونكيرشه دريسدن، وقلاع نويشفانشتاين وهايدلبرغ ونورنبرغ وقصور سانسوسي."
+  },
+  {
+   "title": "البلدات نصف الخشبية",
+   "text": "روتنبورغ أوب دير تاوبر وبلدات الطريق الرومانسي ببيوت ملونة وأسوار وأسواق عيد ميلاد شهيرة."
+  },
+  {
+   "title": "الأنهار والغابات والجبال",
+   "text": "وادي الراين الأوسط وصخرة لوريلاي والغابة السوداء وشلالات تريبرغ وقمة تسوغشبيتسه في الألب."
+  },
+  {
+   "title": "الزي التقليدي",
+   "text": "في بافاريا يلبس الرجال الليدرهوزن الجلدي القصير والنساء الديرندل بفستان ومئزر ملون، خاصة في مهرجان أكتوبرفست في ميونخ، ولكل منطقة زيها التقليدي."
+  },
+  {
+   "title": "الأكلات: النقانق والبريتزل",
+   "text": "نقانق براتفورست وكاريفورست برلين، وبريتزل بافاريا، وشنيتسل، وخبز أسمر بمئات الأنواع، وكعكة الغابة السوداء بالكرز، وبيتزا اللهب في الجنوب الغربي."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Germany",
+   "url": "https://whc.unesco.org/en/statesparties/de"
+  },
+  {
+   "name": "Germany Travel – Official tourism",
+   "url": "https://www.germany.travel/en/home.html"
+  },
+  {
+   "name": "Wikipedia – Germany",
+   "url": "https://en.wikipedia.org/wiki/Germany"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Brandenburger_Tor_abends.jpg/1280px-Brandenburger_Tor_abends.jpg",
+   "author": "Thomas Wolf",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg",
+   "placeName": "بوابة براندنبورغ"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Segment_with_Graffiti_of_the_Berlin_Wall_%283_of_4%29_%28cropped%29.jpg/1280px-Segment_with_Graffiti_of_the_Berlin_Wall_%283_of_4%29_%28cropped%29.jpg",
+   "author": "Lklundin",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Segment_with_Graffiti_of_the_Berlin_Wall_(3_of_4)_(cropped).jpg",
+   "placeName": "معرض الجانب الشرقي (جدار برلين)"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Schloss_Sanssouci_2014.jpg/1280px-Schloss_Sanssouci_2014.jpg",
+   "author": "ernstol",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Schloss_Sanssouci_2014.jpg",
+   "placeName": "قصر سانسوسي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Schloss_Neuschwanstein_%2845_mm%29.jpg/1280px-Schloss_Neuschwanstein_%2845_mm%29.jpg",
+   "author": "AuHaidhausen",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg",
+   "placeName": "قلعة نويشفانشتاين"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Rothenburg_BW_4.JPG/1280px-Rothenburg_BW_4.JPG",
+   "author": "Berthold Werner",
+   "license": "Public domain",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Rothenburg_BW_4.JPG",
+   "placeName": "روتنبورغ أوب دير تاوبر"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nuernberg_Burg_Panorama_PtGUI.jpg/1280px-Nuernberg_Burg_Panorama_PtGUI.jpg",
+   "author": "AlterVista",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Nuernberg_Burg_Panorama_PtGUI.jpg",
+   "placeName": "قلعة نورنبرغ"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Zugspitze_2.JPG/1280px-Zugspitze_2.JPG",
+   "author": "Octagon",
+   "license": "CC BY 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Zugspitze_2.JPG",
+   "placeName": "قمة تسوغشبيتسه"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Heidelberg-2726936.jpg/1280px-Heidelberg-2726936.jpg",
+   "author": "Motatcho",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Heidelberg-2726936.jpg",
+   "placeName": "قلعة هايدلبرغ"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Triberg_waterfall.jpg/1280px-Triberg_waterfall.jpg",
+   "author": "MargaritaGagina",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Triberg_waterfall.jpg",
+   "placeName": "شلالات تريبرغ والغابة السوداء"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg/1280px-K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg",
+   "author": "Raimond Spekking",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg",
+   "placeName": "كاتدرائية كولونيا"
+  }
+ ],
+ "regions": [
+  {
+   "name": "برلين",
+   "nameEn": "Berlin",
+   "capital": "برلين",
+   "capitalEn": "Berlin",
+   "about": "عاصمة ألمانيا وولاية بذاتها، فيها بوابة براندنبورغ وبقايا الجدار وجزيرة المتاحف ومبنى الرايخستاغ وأحياء نابضة بالفن والتاريخ.",
+   "lat": 52.52,
+   "lng": 13.405,
+   "tagline": "العاصمة الموحدة",
+   "taglineEn": "The reunified capital",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Brandenburger_Tor_abends.jpg/1280px-Brandenburger_Tor_abends.jpg",
+     "author": "Thomas Wolf",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg",
+     "placeName": "بوابة براندنبورغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Segment_with_Graffiti_of_the_Berlin_Wall_%283_of_4%29_%28cropped%29.jpg/1280px-Segment_with_Graffiti_of_the_Berlin_Wall_%283_of_4%29_%28cropped%29.jpg",
+     "author": "Lklundin",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Segment_with_Graffiti_of_the_Berlin_Wall_(3_of_4)_(cropped).jpg",
+     "placeName": "معرض الجانب الشرقي (جدار برلين)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Brandenburg_Gate_Quadriga_at_Night.jpg/1280px-Brandenburg_Gate_Quadriga_at_Night.jpg",
+     "author": "א (Aleph)",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Brandenburg_Gate_Quadriga_at_Night.jpg",
+     "placeName": "بوابة براندنبورغ"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أسلوب برلين الحر",
+     "text": "ملابس مدينية عملية وأسلوب شبابي حر يعكس تنوع العاصمة وأحيائها الفنية."
+    },
+    "food": {
+     "title": "كاريفورست برلين",
+     "text": "نقانق بالكاري اخترعت في برلين، ودونر كباب برليني شهير، وأسواق طعام عالمية."
+    }
+   }
+  },
+  {
+   "name": "براندنبورغ",
+   "nameEn": "Brandenburg",
+   "capital": "بوتسدام",
+   "capitalEn": "Potsdam",
+   "about": "الولاية المحيطة ببرلين عاصمتها بوتسدام، فيها قصر سانسوسي وحدائقه وبحيرات وغابات وقصور ملوك بروسيا.",
+   "lat": 52.4009,
+   "lng": 13.0591,
+   "tagline": "قصور بوتسدام وبحيراتها",
+   "taglineEn": "Potsdam palaces and lakes",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Schloss_Sanssouci_2014.jpg/1280px-Schloss_Sanssouci_2014.jpg",
+     "author": "ernstol",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Schloss_Sanssouci_2014.jpg",
+     "placeName": "قصر سانسوسي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Schloss_Sanssouci_Potsdam_-_Weinbergterrasse_01.jpg/1280px-Schloss_Sanssouci_Potsdam_-_Weinbergterrasse_01.jpg",
+     "author": "H. Zell",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Schloss_Sanssouci_Potsdam_-_Weinbergterrasse_01.jpg",
+     "placeName": "قصر سانسوسي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Sanssouci%2C_Orangerieschloss_%28November_2025%29.jpg/1280px-Sanssouci%2C_Orangerieschloss_%28November_2025%29.jpg",
+     "author": "Romzig",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sanssouci,_Orangerieschloss_(November_2025).jpg",
+     "placeName": "بوتسدام"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أناقة بروسية هادئة",
+     "text": "ملابس عملية للحدائق والبحيرات، وتستحضر المهرجانات أزياء البلاط البروسي."
+    },
+    "food": {
+     "title": "خيار شبريهفالد",
+     "text": "مخلل خيار شبريهفالد الشهير، وبطاطا براندنبورغ، وأسماك بحيرات المنطقة."
+    }
+   }
+  },
+  {
+   "name": "بافاريا",
+   "nameEn": "Bavaria",
+   "capital": "ميونخ",
+   "capitalEn": "Munich",
+   "about": "أكبر ولايات ألمانيا عاصمتها ميونخ، فيها قلعة نويشفانشتاين وروتنبورغ ونورنبرغ وقمة تسوغشبيتسه ومهرجان أكتوبرفست.",
+   "lat": 48.1372,
+   "lng": 11.5756,
+   "tagline": "ميونخ والقلاع والألب",
+   "taglineEn": "Munich, castles and the Alps",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Schloss_Neuschwanstein_%2845_mm%29.jpg/1280px-Schloss_Neuschwanstein_%2845_mm%29.jpg",
+     "author": "AuHaidhausen",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg",
+     "placeName": "قلعة نويشفانشتاين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Rothenburg_BW_4.JPG/1280px-Rothenburg_BW_4.JPG",
+     "author": "Berthold Werner",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Rothenburg_BW_4.JPG",
+     "placeName": "روتنبورغ أوب دير تاوبر"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nuernberg_Burg_Panorama_PtGUI.jpg/1280px-Nuernberg_Burg_Panorama_PtGUI.jpg",
+     "author": "AlterVista",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nuernberg_Burg_Panorama_PtGUI.jpg",
+     "placeName": "قلعة نورنبرغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Zugspitze_2.JPG/1280px-Zugspitze_2.JPG",
+     "author": "Octagon",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Zugspitze_2.JPG",
+     "placeName": "قمة تسوغشبيتسه"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ليدرهوزن وديرندل",
+     "text": "يلبس الرجال الليدرهوزن الجلدي والنساء الديرندل الملون في أكتوبرفست والمناسبات البافارية."
+    },
+    "food": {
+     "title": "بريتزل ونقانق بيضاء",
+     "text": "بريتزل مملح، ونقانق بيضاء بافارية، ولحم خنزير مشوي بزلابية بطاطا، وجبن أوباتسدا."
+    }
+   }
+  },
+  {
+   "name": "بادن فورتمبيرغ",
+   "nameEn": "Baden-Wuerttemberg",
+   "capital": "شتوتغارت",
+   "capitalEn": "Stuttgart",
+   "about": "جنوب غرب ألمانيا عاصمته شتوتغارت مدينة السيارات، فيه الغابة السوداء وشلالات تريبرغ وهايدلبرغ الجامعية وبادن بادن الحرارية.",
+   "lat": 48.7758,
+   "lng": 9.1829,
+   "tagline": "الغابة السوداء وهايدلبرغ",
+   "taglineEn": "Black Forest and Heidelberg",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Heidelberg-2726936.jpg/1280px-Heidelberg-2726936.jpg",
+     "author": "Motatcho",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Heidelberg-2726936.jpg",
+     "placeName": "قلعة هايدلبرغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Triberg_waterfall.jpg/1280px-Triberg_waterfall.jpg",
+     "author": "MargaritaGagina",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Triberg_waterfall.jpg",
+     "placeName": "شلالات تريبرغ والغابة السوداء"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Neckar-Remote_view_of_Heidelberg_Castle-Remote_view_of_Alte_Br%C3%BCcke_%28Heidelberg%29.jpg/1280px-Neckar-Remote_view_of_Heidelberg_Castle-Remote_view_of_Alte_Br%C3%BCcke_%28Heidelberg%29.jpg",
+     "author": "Yair-haklai",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Neckar-Remote_view_of_Heidelberg_Castle-Remote_view_of_Alte_Br%C3%BCcke_(Heidelberg).jpg",
+     "placeName": "قلعة هايدلبرغ"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "قبعة الغابة السوداء",
+     "text": "زي الغابة السوداء التقليدي بقبعة البولنهوت ذات الكرات الحمراء للنساء في الاحتفالات."
+    },
+    "food": {
+     "title": "كعكة الغابة السوداء",
+     "text": "كعكة الكرز والشوكولاتة الشهيرة، وشنيتسل، ومكرونة شبايتزله، ونبيذ منحدرات الراين."
+    }
+   }
+  },
+  {
+   "name": "شمال الراين وستفاليا",
+   "nameEn": "North Rhine-Westphalia",
+   "capital": "دوسلدورف",
+   "capitalEn": "Duesseldorf",
+   "about": "أكثر الولايات سكاناً عاصمتها دوسلدورف، فيها كاتدرائية كولونيا وآخن مدينة شارلمان ومنطقة الرور الصناعية ومدن جامعية.",
+   "lat": 51.2277,
+   "lng": 6.7735,
+   "tagline": "كولونيا وآخن على الراين",
+   "taglineEn": "Cologne and Aachen on the Rhine",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg/1280px-K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg",
+     "author": "Raimond Spekking",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg",
+     "placeName": "كاتدرائية كولونيا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Aachen_Germany_Imperial-Cathedral-01.jpg/1280px-Aachen_Germany_Imperial-Cathedral-01.jpg",
+     "author": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aachen_Germany_Imperial-Cathedral-01.jpg",
+     "placeName": "كاتدرائية آخن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/1280px-K%C3%B6lner_Dom_nachts_2013.jpg",
+     "author": "Thomas Wolf",
+     "license": "CC BY-SA 3.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg",
+     "placeName": "كاتدرائية كولونيا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء الكرنفال",
+     "text": "كرنفال كولونيا الشهير بأزياء تنكرية ملونة في الشوارع، وملابس مدينية أنيقة في دوسلدورف."
+    },
+    "food": {
+     "title": "راينيشر زاويربراتن",
+     "text": "لحم متبل على طريقة الراين، ونقانق كولونيا، وخبز الجاودار، وحلويات آخن برينتن بالتوابل."
+    }
+   }
+  },
+  {
+   "name": "شمال ألمانيا",
+   "nameEn": "Northern Germany",
+   "capital": "هامبورغ",
+   "capitalEn": "Hamburg",
+   "about": "شمال ألمانيا على بحري الشمال والبلطيق، فيه هامبورغ بمينائها ومخازن شبايشرشتات ولوبيك ببوابة هولستنتور ومدن هانزية عريقة.",
+   "lat": 53.5511,
+   "lng": 9.9937,
+   "tagline": "هامبورغ ولوبيك الهانزية",
+   "taglineEn": "Hamburg and Hanseatic Luebeck",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Speicherstadt_abends.jpg/1280px-Speicherstadt_abends.jpg",
+     "author": "Thomas Wolf",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Speicherstadt_abends.jpg",
+     "placeName": "شبايشرشتات هامبورغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Holstentor_in_L%C3%BCbeck_Frontseite_-_Zuschnitt.jpg/1280px-Holstentor_in_L%C3%BCbeck_Frontseite_-_Zuschnitt.jpg",
+     "author": "Christian Wolf ()",
+     "license": "CC BY-SA 3.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Holstentor_in_L%C3%BCbeck_Frontseite_-_Zuschnitt.jpg",
+     "placeName": "بوابة هولستنتور في لوبيك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Hamburg%2C_Speicherstadt%2C_Block_P_--_2016_--_3330-6.jpg/1280px-Hamburg%2C_Speicherstadt%2C_Block_P_--_2016_--_3330-6.jpg",
+     "author": "Dietmar Rabich",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_Block_P_--_2016_--_3330-6.jpg",
+     "placeName": "شبايشرشتات هامبورغ"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "قبعة البحارة",
+     "text": "ملابس بحرية وقبعات بحارة في الموانئ، ومعاطف مطر لرياح بحر الشمال."
+    },
+    "food": {
+     "title": "أسماك الشمال",
+     "text": "سمك الرنجة المخلل، وحساء السمك، ومرزبان لوبيك الشهير، وخبز أسمر شمالي."
+    }
+   }
+  },
+  {
+   "name": "ساكسونيا",
+   "nameEn": "Saxony",
+   "capital": "دريسدن",
+   "capitalEn": "Dresden",
+   "about": "شرق ألمانيا عاصمته دريسدن على نهر الإلبه بكنيسة فراونكيرشه وقصورها الباروكية، وفيه لايبزيغ وجبال ساكسونيا السويسرية الرملية.",
+   "lat": 51.0504,
+   "lng": 13.7373,
+   "tagline": "دريسدن فلورنسا الإلبه",
+   "taglineEn": "Dresden, Florence of the Elbe",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg/1280px-100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg",
+     "author": "Netopyr",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg",
+     "placeName": "كنيسة فراونكيرشه دريسدن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Frauenkirche_Dresden_Detail.jpg/1280px-Frauenkirche_Dresden_Detail.jpg",
+     "author": "J. Strauß",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Frauenkirche_Dresden_Detail.jpg",
+     "placeName": "كنيسة فراونكيرشه دريسدن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Dresden%2C_Elbe%2C_Schiff_%22August_der_Starke%22%2C_Frauenkirche_und_Kunstakademie.jpg/1280px-Dresden%2C_Elbe%2C_Schiff_%22August_der_Starke%22%2C_Frauenkirche_und_Kunstakademie.jpg",
+     "author": "Dguendel",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dresden,_Elbe,_Schiff_%22August_der_Starke%22,_Frauenkirche_und_Kunstakademie.jpg",
+     "placeName": "دريسدن"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء سوربية ملونة",
+     "text": "للسوربيين في شرق ساكسونيا أزياء تقليدية مطرزة ملونة تلبس في الأعياد."
+    },
+    "food": {
+     "title": "كعكة دريسدن شتولن",
+     "text": "كعكة شتولن عيد الميلاد بالفواكه المجففة من دريسدن، وحلويات لايبزيغ، وبطاطا ساكسونية."
+    }
+   }
+  },
+  {
+   "name": "راينلاند بالاتينات",
+   "nameEn": "Rhineland-Palatinate",
+   "capital": "ماينتس",
+   "capitalEn": "Mainz",
+   "about": "غرب ألمانيا عاصمته ماينتس، فيه وادي الراين الأوسط بقلاعه وكرومه وصخرة لوريلاي ومدينة ترير الرومانية ومناطق نبيذ شهيرة.",
+   "lat": 49.9929,
+   "lng": 8.2473,
+   "tagline": "وادي الراين والكروم",
+   "taglineEn": "Rhine valley and vineyards",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Loreley%2C_Rhine%2C_Castle_Katz.jpg/1280px-Loreley%2C_Rhine%2C_Castle_Katz.jpg",
+     "author": "imehling",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Loreley,_Rhine,_Castle_Katz.jpg",
+     "placeName": "صخرة لوريلاي ووادي الراين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Lorelei_-_1.jpg/1280px-Lorelei_-_1.jpg",
+     "author": "Ingo Mehling",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lorelei_-_1.jpg",
+     "placeName": "صخرة لوريلاي ووادي الراين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Aerial_image_of_the_Lorelei.jpg/1280px-Aerial_image_of_the_Lorelei.jpg",
+     "author": "Carsten Steger",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Lorelei.jpg",
+     "placeName": "ماينتس"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس الكروم والمهرجانات",
+     "text": "أزياء تقليدية في مهرجانات النبيذ والكرنفال في ماينتس، وملابس مشي في وادي الراين."
+    },
+    "food": {
+     "title": "مطبخ الراين",
+     "text": "أطباق نهرية وكروم ريسلينغ على المنحدرات، وفطائر بصل موسمية، ولحم متبل رايني."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "de-brandenburg-gate",
+   "type": "landmark",
+   "name": "بوابة براندنبورغ",
+   "nameEn": "Brandenburg Gate",
+   "region": "برلين",
+   "regionEn": "Berlin",
+   "city": "برلين",
+   "cityEn": "Berlin",
+   "category": "ثقافي",
+   "lat": 52.5163,
+   "lng": 13.3777,
+   "summary": "بوابة نيوكلاسيكية تعلوها عربة النصر في قلب برلين.",
+   "summaryEn": "Neoclassical gate crowned by the Quadriga.",
+   "description": "تقف البوابة بأعمدتها الدورية في نهاية شارع أونتر دن ليندن، وتعلوها عربة الكوادريغا بأربعة خيول. كانت في المنطقة المحرمة زمن الجدار، وصارت بعد التوحيد رمز ألمانيا الموحدة ومسرح احتفالاتها.",
+   "history": "بُنيت بين عامي 1788 و1791 في عهد فريدريك وليام الثاني.",
+   "importance": "رمز برلين وألمانيا الموحدة.",
+   "facts": [
+    "بُنيت 1788–1791",
+    "تعلوها الكوادريغا",
+    "رمز التوحيد الألماني"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Brandenburger_Tor_abends.jpg/1280px-Brandenburger_Tor_abends.jpg",
+     "author": "Thomas Wolf",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Brandenburg_Gate_Quadriga_at_Night.jpg/1280px-Brandenburg_Gate_Quadriga_at_Night.jpg",
+     "author": "א (Aleph)",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Brandenburg_Gate_Quadriga_at_Night.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Brandenburg_Gate"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-east-side-gallery",
+   "type": "landmark",
+   "name": "معرض الجانب الشرقي (جدار برلين)",
+   "nameEn": "East Side Gallery",
+   "region": "برلين",
+   "regionEn": "Berlin",
+   "city": "برلين",
+   "cityEn": "Berlin",
+   "category": "ثقافي",
+   "lat": 52.505,
+   "lng": 13.4397,
+   "summary": "أطول بقايا جدار برلين بلوحات فنانين عالميين.",
+   "summaryEn": "Longest surviving Berlin Wall stretch, painted by artists.",
+   "description": "يمتد مقطع من جدار برلين بطول أكثر من كيلومتر على ضفة شبريه، غطته لوحات جدارية لفنانين من العالم بعد سقوط الجدار، أشهرها قبلة بريجنيف وهونيكر. هو معرض مفتوح وذاكرة للحرب الباردة.",
+   "history": "رُسمت اللوحات عام 1990 بعد سقوط الجدار في 9 نوفمبر 1989.",
+   "importance": "شاهد على انقسام ألمانيا وتوحيدها.",
+   "facts": [
+    "طوله نحو 1.3 كيلومتر",
+    "رُسم عام 1990",
+    "أطول مقطع باقٍ من الجدار"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Segment_with_Graffiti_of_the_Berlin_Wall_%283_of_4%29_%28cropped%29.jpg/1280px-Segment_with_Graffiti_of_the_Berlin_Wall_%283_of_4%29_%28cropped%29.jpg",
+     "author": "Lklundin",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Segment_with_Graffiti_of_the_Berlin_Wall_(3_of_4)_(cropped).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Berlin%2C_East_Side_Gallery_%28Analog_Aufnahme%2C_Olympus_OM10%29_%288599846819%29.jpg/1280px-Berlin%2C_East_Side_Gallery_%28Analog_Aufnahme%2C_Olympus_OM10%29_%288599846819%29.jpg",
+     "author": "Heribert Pohl",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Berlin,_East_Side_Gallery_(Analog_Aufnahme,_Olympus_OM10)_(8599846819).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/East_Side_Gallery"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-sanssouci-palace",
+   "type": "landmark",
+   "name": "قصر سانسوسي",
+   "nameEn": "Sanssouci Palace",
+   "region": "براندنبورغ",
+   "regionEn": "Brandenburg",
+   "city": "بوتسدام",
+   "cityEn": "Potsdam",
+   "category": "أثري",
+   "lat": 52.4033,
+   "lng": 13.0386,
+   "summary": "قصر فريدريك الكبير الصيفي فوق مدرجات الكروم.",
+   "summaryEn": "Frederick the Great’s summer palace above vineyard terraces.",
+   "description": "يقف القصر الروكوكو الصغير فوق مدرجات كروم في حديقة واسعة ببوتسدام، وكان ملاذ فريدريك الكبير للموسيقى والفلسفة بلا هموم كما يعني اسمه الفرنسي. حوله قصور وحدائق تراث عالمي.",
+   "history": "بُني بين عامي 1745 و1747 بتصميم كنوبلسدورف.",
+   "importance": "جوهرة الروكوكو البروسي وتراث عالمي.",
+   "facts": [
+    "بُني 1745–1747",
+    "قصر فريدريك الكبير",
+    "تراث عالمي منذ 1990"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Schloss_Sanssouci_2014.jpg/1280px-Schloss_Sanssouci_2014.jpg",
+     "author": "ernstol",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Schloss_Sanssouci_2014.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Schloss_Sanssouci_Potsdam_-_Weinbergterrasse_01.jpg/1280px-Schloss_Sanssouci_Potsdam_-_Weinbergterrasse_01.jpg",
+     "author": "H. Zell",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Schloss_Sanssouci_Potsdam_-_Weinbergterrasse_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sanssouci"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-neuschwanstein-castle",
+   "type": "landmark",
+   "name": "قلعة نويشفانشتاين",
+   "nameEn": "Neuschwanstein Castle",
+   "region": "بافاريا",
+   "regionEn": "Bavaria",
+   "city": "شفانغاو",
+   "cityEn": "Schwangau",
+   "category": "أثري",
+   "lat": 47.5575,
+   "lng": 10.7494,
+   "summary": "قلعة لودفيغ الثاني الخيالية في جبال الألب البافارية.",
+   "summaryEn": "Ludwig II’s fairytale castle in the Bavarian Alps.",
+   "description": "تعلو أبراجها البيضاء غابات وبحيرات سفوح الألب قرب فوسن، وبناها الملك لودفيغ الثاني ملاذاً مستوحى من أوبرات فاغنر وأساطير العصور الوسطى. ألهمت قلعة ديزني الشهيرة وتستقبل ملايين الزوار.",
+   "history": "بدأ بناؤها عام 1869 ولم تكتمل قبل وفاة لودفيغ الثاني عام 1886.",
+   "importance": "أشهر قلاع ألمانيا الخيالية.",
+   "facts": [
+    "بدأت عام 1869",
+    "قلعة لودفيغ الثاني",
+    "ألهمت قلعة ديزني"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Schloss_Neuschwanstein_%2845_mm%29.jpg/1280px-Schloss_Neuschwanstein_%2845_mm%29.jpg",
+     "author": "AuHaidhausen",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Neuschwanstein_Castle_2024-02.jpg/1280px-Neuschwanstein_Castle_2024-02.jpg",
+     "author": "Wilfredo Rodríguez (Wilfredor)",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_2024-02.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Neuschwanstein_Castle"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-rothenburg-ob-der-tauber",
+   "type": "landmark",
+   "name": "روتنبورغ أوب دير تاوبر",
+   "nameEn": "Rothenburg ob der Tauber",
+   "region": "بافاريا",
+   "regionEn": "Bavaria",
+   "city": "روتنبورغ",
+   "cityEn": "Rothenburg ob der Tauber",
+   "category": "أثري",
+   "lat": 49.3833,
+   "lng": 10.1833,
+   "summary": "بلدة قروسطية مسورة ببيوت نصف خشبية ملونة.",
+   "summaryEn": "Walled medieval town of colourful half-timbered houses.",
+   "description": "تحيط الأسوار والأبراج ببلدة كاملة من العصور الوسطى ببيوت نصف خشبية وساحات مرصوفة وكنيسة القديس يعقوب. زاوية بلونلاين ببرجيها من أشهر صور ألمانيا، وأسواق عيد ميلادها ذائعة.",
+   "history": "ازدهرت مدينة إمبراطورية حرة في العصور الوسطى وتجمد نموها بعد حرب الثلاثين عاماً فحفظت طابعها.",
+   "importance": "أكمل بلدات ألمانيا القروسطية حفظاً.",
+   "facts": [
+    "أسوارها كاملة قابلة للمشي",
+    "على الطريق الرومانسي",
+    "بيوتها نصف خشبية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Rothenburg_BW_4.JPG/1280px-Rothenburg_BW_4.JPG",
+     "author": "Berthold Werner",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Rothenburg_BW_4.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ploenlein%2C_Rothenburg_%28i.e._ob_der_Tauber%29%2C_Bavaria%2C_Germany-LCCN2002696185.jpg/1280px-Ploenlein%2C_Rothenburg_%28i.e._ob_der_Tauber%29%2C_Bavaria%2C_Germany-LCCN2002696185.jpg",
+     "author": "Photochrom Print Collection",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ploenlein,_Rothenburg_(i.e._ob_der_Tauber),_Bavaria,_Germany-LCCN2002696185.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rothenburg_ob_der_Tauber"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-nuremberg-castle",
+   "type": "landmark",
+   "name": "قلعة نورنبرغ",
+   "nameEn": "Nuremberg Castle",
+   "region": "بافاريا",
+   "regionEn": "Bavaria",
+   "city": "نورنبرغ",
+   "cityEn": "Nuremberg",
+   "category": "أثري",
+   "lat": 49.4578,
+   "lng": 11.0758,
+   "summary": "قلعة إمبراطورية فوق مدينة نورنبرغ القديمة.",
+   "summaryEn": "Imperial castle above Nuremberg’s old town.",
+   "description": "تعلو القلعة الإمبراطورية ببرجها الدائري مدينة نورنبرغ القديمة وكنائسها وأسواق عيد الميلاد الشهيرة. كانت مقر أباطرة الإمبراطورية الرومانية المقدسة عند مرورهم، ومن شرفاتها منظر شامل للمدينة.",
+   "history": "بُنيت منذ القرن الحادي عشر وازدهرت في عهد الهوهنشتاوفن.",
+   "importance": "رمز نورنبرغ الإمبراطوري.",
+   "facts": [
+    "قلعة أباطرة قروسطية",
+    "تطل على المدينة القديمة",
+    "برجها دائري شهير"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nuernberg_Burg_Panorama_PtGUI.jpg/1280px-Nuernberg_Burg_Panorama_PtGUI.jpg",
+     "author": "AlterVista",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nuernberg_Burg_Panorama_PtGUI.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Nuremberg_Kaiserburg_0255.jpg/1280px-Nuremberg_Kaiserburg_0255.jpg",
+     "author": "AlexanderRahm",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nuremberg_Kaiserburg_0255.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nuremberg_Castle"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-zugspitze",
+   "type": "landmark",
+   "name": "قمة تسوغشبيتسه",
+   "nameEn": "Zugspitze",
+   "region": "بافاريا",
+   "regionEn": "Bavaria",
+   "city": "غارميش بارتنكيرشن",
+   "cityEn": "Garmisch-Partenkirchen",
+   "category": "طبيعي",
+   "lat": 47.4211,
+   "lng": 10.9853,
+   "summary": "أعلى قمة في ألمانيا على حدود النمسا.",
+   "summaryEn": "Germany’s highest peak on the Austrian border.",
+   "description": "ترتفع القمة فوق غارميش وبحيرة آيبسيه، ويصلها تلفريك وقطار مسنن إلى منصة منظر ترى أربع دول في الأيام الصافية. حولها أنهار جليدية ومنحدرات تزلج في الألب البافارية.",
+   "history": "أول صعود موثق لها كان عام 1820 في عهد مملكة بافاريا.",
+   "importance": "سقف ألمانيا الطبيعي.",
+   "facts": [
+    "ارتفاعها 2962 متراً",
+    "أعلى قمة ألمانية",
+    "يصلها تلفريك وقطار"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Zugspitze_2.JPG/1280px-Zugspitze_2.JPG",
+     "author": "Octagon",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Zugspitze_2.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Zugspitze_Overlook_%2852458529173%29.jpg/1280px-Zugspitze_Overlook_%2852458529173%29.jpg",
+     "author": "Andrew Parlette from Elkridge,MD, US",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Zugspitze_Overlook_(52458529173).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Zugspitze"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-heidelberg-castle",
+   "type": "landmark",
+   "name": "قلعة هايدلبرغ",
+   "nameEn": "Heidelberg Castle",
+   "region": "بادن فورتمبيرغ",
+   "regionEn": "Baden-Wuerttemberg",
+   "city": "هايدلبرغ",
+   "cityEn": "Heidelberg",
+   "category": "أثري",
+   "lat": 49.4106,
+   "lng": 8.7153,
+   "summary": "أطلال قلعة رومانسية فوق نهر نيكار والمدينة الجامعية.",
+   "summaryEn": "Romantic castle ruins above the Neckar.",
+   "description": "تقف أطلال القلعة الحجرية الحمراء على تل فوق هايدلبرغ القديمة وجسرها وجـامعتها العريقة، وفي أقبيتها برميل نبيذ عملاق. ألهمت شعراء الرومانسية وصارت رمز المدينة الأول.",
+   "history": "دُمرت جزئياً في حرب خلافة البالاتينات أواخر القرن السابع عشر وضربتها الصواعق.",
+   "importance": "أيقونة الرومانسية الألمانية.",
+   "facts": [
+    "فوق نهر نيكار",
+    "فيها برميل نبيذ عملاق",
+    "هايدلبرغ أقدم جامعات ألمانيا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Heidelberg-2726936.jpg/1280px-Heidelberg-2726936.jpg",
+     "author": "Motatcho",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Heidelberg-2726936.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Neckar-Remote_view_of_Heidelberg_Castle-Remote_view_of_Alte_Br%C3%BCcke_%28Heidelberg%29.jpg/1280px-Neckar-Remote_view_of_Heidelberg_Castle-Remote_view_of_Alte_Br%C3%BCcke_%28Heidelberg%29.jpg",
+     "author": "Yair-haklai",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Neckar-Remote_view_of_Heidelberg_Castle-Remote_view_of_Alte_Br%C3%BCcke_(Heidelberg).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Heidelberg_Castle"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-triberg-waterfalls",
+   "type": "landmark",
+   "name": "شلالات تريبرغ والغابة السوداء",
+   "nameEn": "Triberg Waterfalls, Black Forest",
+   "region": "بادن فورتمبيرغ",
+   "regionEn": "Baden-Wuerttemberg",
+   "city": "تريبرغ",
+   "cityEn": "Triberg",
+   "category": "طبيعي",
+   "lat": 48.1261,
+   "lng": 8.2275,
+   "summary": "شلالات متدرجة بين صنوبر الغابة السوداء.",
+   "summaryEn": "Tiered falls among Black Forest pines.",
+   "description": "ينحدر نهر غوتاخ بسبع درجات بين صخور جرانيتية وغابات صنوبر كثيفة في قلب الغابة السوداء، وتضيء الشلالات ليلاً. تريبرغ أيضاً موطن ساعات الوقواق وكعكة الغابة السوداء.",
+   "history": "تشكلت الشلالات بنحت النهر للجرانيت، وصارت مقصداً سياحياً منذ القرن التاسع عشر.",
+   "importance": "قلب الغابة السوداء الطبيعي.",
+   "facts": [
+    "هبوطها نحو 163 متراً",
+    "من أعلى شلالات ألمانيا",
+    "موطن ساعات الوقواق"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Triberg_waterfall.jpg/1280px-Triberg_waterfall.jpg",
+     "author": "MargaritaGagina",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Triberg_waterfall.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Triberg_Waterfall_Germany.jpg/1280px-Triberg_Waterfall_Germany.jpg",
+     "author": "Mrunal Sompura",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Triberg_Waterfall_Germany.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Triberg_Waterfalls"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-cologne-cathedral",
+   "type": "landmark",
+   "name": "كاتدرائية كولونيا",
+   "nameEn": "Cologne Cathedral",
+   "region": "شمال الراين وستفاليا",
+   "regionEn": "North Rhine-Westphalia",
+   "city": "كولونيا",
+   "cityEn": "Cologne",
+   "category": "ديني",
+   "lat": 50.9414,
+   "lng": 6.9583,
+   "summary": "كاتدرائية قوطية ببرجين توأمين على نهر الراين.",
+   "summaryEn": "Gothic cathedral with twin spires on the Rhine.",
+   "description": "يعلو برجاها التوأمان نهر الراين وجسر هوهنتسولرن، وداخلها ضريح الملوك المجوس المذهب وزجاج ملون ضخم. ظلت قروناً مشروعاً غير مكتمل حتى أُنهيت في القرن التاسع عشر بالمخططات القروسطية نفسها.",
+   "history": "بدأ بناؤها عام 1248 واكتملت عام 1880.",
+   "importance": "أشهر كاتدرائيات ألمانيا وتراث عالمي.",
+   "facts": [
+    "بدأت عام 1248",
+    "اكتملت عام 1880",
+    "ارتفاع برجيها 157 متراً"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg/1280px-K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg",
+     "author": "Raimond Spekking",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/1280px-K%C3%B6lner_Dom_nachts_2013.jpg",
+     "author": "Thomas Wolf",
+     "license": "CC BY-SA 3.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cologne_Cathedral"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-aachen-cathedral",
+   "type": "landmark",
+   "name": "كاتدرائية آخن",
+   "nameEn": "Aachen Cathedral",
+   "region": "شمال الراين وستفاليا",
+   "regionEn": "North Rhine-Westphalia",
+   "city": "آخن",
+   "cityEn": "Aachen",
+   "category": "ديني",
+   "lat": 50.7747,
+   "lng": 6.0839,
+   "summary": "كنيسة شارلمان البلاتينية وعاصمة إمبراطوريته.",
+   "summaryEn": "Charlemagne’s Palatine Chapel and imperial capital.",
+   "description": "تقف الكنيسة البلاتينية المثمنة بفسيفسائها الذهبية وثريا بربروسا في قلب آخن، وفيها قبر شارلمان وعرشه الحجري. تُوّج فيها ملوك ألمان لقرون، وهي أول موقع ألماني في قائمة التراث العالمي.",
+   "history": "بنى شارلمان الكنيسة البلاتينية نحو عامي 796 و805 وجعل آخن عاصمته.",
+   "importance": "مهد الإمبراطورية الكارولنجية وتراث عالمي.",
+   "facts": [
+    "كنيسة شارلمان من القرن الثامن",
+    "فيها قبر شارلمان",
+    "أول تراث عالمي ألماني 1978"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Aachen_Germany_Imperial-Cathedral-01.jpg/1280px-Aachen_Germany_Imperial-Cathedral-01.jpg",
+     "author": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aachen_Germany_Imperial-Cathedral-01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Detail_Ceiling_Cathedral%2C_Aachen%2C_Germany.jpg/1280px-Detail_Ceiling_Cathedral%2C_Aachen%2C_Germany.jpg",
+     "author": "Jebulon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Detail_Ceiling_Cathedral,_Aachen,_Germany.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Aachen_Cathedral"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-speicherstadt-hamburg",
+   "type": "landmark",
+   "name": "شبايشرشتات هامبورغ",
+   "nameEn": "Speicherstadt, Hamburg",
+   "region": "شمال ألمانيا",
+   "regionEn": "Northern Germany",
+   "city": "هامبورغ",
+   "cityEn": "Hamburg",
+   "category": "ثقافي",
+   "lat": 53.5433,
+   "lng": 9.9919,
+   "summary": "حي مخازن الطوب الأحمر والقنوات في ميناء هامبورغ.",
+   "summaryEn": "Red-brick warehouse district on Hamburg canals.",
+   "description": "تصطف مخازن قوطية جديدة من الطوب الأحمر على قنوات الميناء تصلها جسور حديدية، وكانت تخزن القهوة والتوابل والسجاد. اليوم فيها متاحف ومدينة مصغرة شهيرة، وهي أكبر مجمع مخازن تاريخي في العالم وتراث عالمي.",
+   "history": "بُني بين عامي 1883 و1927 في منطقة الميناء الحر.",
+   "importance": "قلب هامبورغ التجاري وتراث عالمي.",
+   "facts": [
+    "بُني 1883–1927",
+    "أكبر مجمع مخازن تاريخي",
+    "تراث عالمي منذ 2015"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Speicherstadt_abends.jpg/1280px-Speicherstadt_abends.jpg",
+     "author": "Thomas Wolf",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Speicherstadt_abends.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Hamburg%2C_Speicherstadt%2C_Block_P_--_2016_--_3330-6.jpg/1280px-Hamburg%2C_Speicherstadt%2C_Block_P_--_2016_--_3330-6.jpg",
+     "author": "Dietmar Rabich",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_Block_P_--_2016_--_3330-6.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Speicherstadt"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-holstentor-luebeck",
+   "type": "landmark",
+   "name": "بوابة هولستنتور في لوبيك",
+   "nameEn": "Holstentor, Luebeck",
+   "region": "شمال ألمانيا",
+   "regionEn": "Northern Germany",
+   "city": "لوبيك",
+   "cityEn": "Luebeck",
+   "category": "أثري",
+   "lat": 53.8662,
+   "lng": 10.6797,
+   "summary": "بوابة قوطية ببرجين لمدينة لوبيك الهانزية.",
+   "summaryEn": "Gothic twin-towered gate of Hanseatic Luebeck.",
+   "description": "تقف البوابة ببرجيها المخروطيين من الطوب المزخرف مدخلاً لمدينة لوبيك القديمة، ملكة الرابطة الهانزية ومدينة المرزبان. حولها كنائس قوطية وبيوت تجار وأزقة، والمدينة القديمة تراث عالمي.",
+   "history": "بُنيت بين عامي 1464 و1478 ضمن تحصينات لوبيك.",
+   "importance": "رمز لوبيك والهانزا.",
+   "facts": [
+    "بُنيت 1464–1478",
+    "بوابة مدينة هانزية",
+    "لوبيك مدينة المرزبان"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Holstentor_in_L%C3%BCbeck_Frontseite_-_Zuschnitt.jpg/1280px-Holstentor_in_L%C3%BCbeck_Frontseite_-_Zuschnitt.jpg",
+     "author": "Christian Wolf ()",
+     "license": "CC BY-SA 3.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Holstentor_in_L%C3%BCbeck_Frontseite_-_Zuschnitt.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Luebeck_Holstentor_33.jpg/1280px-Luebeck_Holstentor_33.jpg",
+     "author": "J.-H. Janßen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Luebeck_Holstentor_33.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Holsten_Gate"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-frauenkirche-dresden",
+   "type": "landmark",
+   "name": "كنيسة فراونكيرشه دريسدن",
+   "nameEn": "Frauenkirche, Dresden",
+   "region": "ساكسونيا",
+   "regionEn": "Saxony",
+   "city": "دريسدن",
+   "cityEn": "Dresden",
+   "category": "ديني",
+   "lat": 51.0519,
+   "lng": 13.7417,
+   "summary": "قبة باروكية أُعيد بناؤها بعد دمار الحرب العالمية.",
+   "summaryEn": "Baroque dome rebuilt after wartime destruction.",
+   "description": "تعلو قبّتها الحجرية ساحة نويماركت في دريسدن القديمة، وبُنيت بأحجار أصلية داكنة بين أحجار جديدة فاتحة شاهداً على الدمار والمصالحة. من قبّتها منظر لنهر الإلبه وقصور المدينة.",
+   "history": "بُنيت باروكية عام 1743، ودُمرت في قصف عام 1945، وأُعيد افتتاحها عام 2005.",
+   "importance": "رمز المصالحة وإعادة البناء في ألمانيا.",
+   "facts": [
+    "بُنيت عام 1743",
+    "دُمرت عام 1945",
+    "أُعيد افتتاحها عام 2005"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg/1280px-100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg",
+     "author": "Netopyr",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Frauenkirche_Dresden_Detail.jpg/1280px-Frauenkirche_Dresden_Detail.jpg",
+     "author": "J. Strauß",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Frauenkirche_Dresden_Detail.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Frauenkirche%2C_Dresden"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-lorelei-rhine",
+   "type": "landmark",
+   "name": "صخرة لوريلاي ووادي الراين",
+   "nameEn": "Lorelei and the Rhine Gorge",
+   "region": "راينلاند بالاتينات",
+   "regionEn": "Rhineland-Palatinate",
+   "city": "سانكت غوارسهاوزن",
+   "cityEn": "Sankt Goarshausen",
+   "category": "طبيعي",
+   "lat": 50.1394,
+   "lng": 7.7289,
+   "summary": "صخرة أسطورية فوق منعطف الراين بين القلاع والكروم.",
+   "summaryEn": "Legendary rock above a Rhine bend among castles and vines.",
+   "description": "ترتفع الصخرة فوق أضيق منعطفات الراين الأوسط حيث تحيط القلاع وكروم العنب بالضفاف والبلدات. أسطورة لوريلاي الحورية التي أغوت البحارة بصوتها خلدها شعر هاينه، والوادي كله تراث عالمي.",
+   "history": "نحت نهر الراين الوادي في صخور الأردواز عبر ملايين السنين، واشتهرت الأسطورة في القرن التاسع عشر.",
+   "importance": "قلب وادي الراين الرومانسي وتراث عالمي.",
+   "facts": [
+    "ترتفع نحو 132 متراً فوق النهر",
+    "أسطورة حورية لوريلاي",
+    "الوادي تراث عالمي منذ 2002"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Loreley%2C_Rhine%2C_Castle_Katz.jpg/1280px-Loreley%2C_Rhine%2C_Castle_Katz.jpg",
+     "author": "imehling",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Loreley,_Rhine,_Castle_Katz.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Lorelei_-_1.jpg/1280px-Lorelei_-_1.jpg",
+     "author": "Ingo Mehling",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lorelei_-_1.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lorelei"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "de-hotel-adlon-berlin",
+   "type": "hotel",
+   "name": "فندق أدلون برلين",
+   "nameEn": "Hotel Adlon Kempinski Berlin",
+   "region": "برلين",
+   "regionEn": "Berlin",
+   "city": "برلين",
+   "cityEn": "Berlin",
+   "category": "فندق",
+   "lat": 52.5158,
+   "lng": 13.3806,
+   "summary": "فندق تاريخي فاخر عند بوابة براندنبورغ.",
+   "summaryEn": "Historic luxury hotel by the Brandenburg Gate.",
+   "description": "يقع فندق أدلون برلين في برلين ضمن منطقة برلين، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في برلين يستقبل زوار منطقة برلين.",
+   "importance": "خيار إقامة لزوار برلين ومعالم برلين.",
+   "facts": [
+    "يقع في برلين",
+    "ضمن منطقة برلين",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Hotel_Adlon_%28Berlin%29.jpg/1280px-Hotel_Adlon_%28Berlin%29.jpg",
+     "author": "Raimond Spekking",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Adlon_(Berlin).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hotel_Adlon"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-bayerischer-hof-munich",
+   "type": "hotel",
+   "name": "فندق بايريشر هوف ميونخ",
+   "nameEn": "Hotel Bayerischer Hof",
+   "region": "بافاريا",
+   "regionEn": "Bavaria",
+   "city": "ميونخ",
+   "cityEn": "Munich",
+   "category": "فندق",
+   "lat": 48.1403,
+   "lng": 11.5731,
+   "summary": "فندق عريق فاخر في قلب ميونخ القديمة.",
+   "summaryEn": "Grand historic hotel in central Munich.",
+   "description": "يقع فندق بايريشر هوف ميونخ في ميونخ ضمن منطقة بافاريا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في ميونخ يستقبل زوار منطقة بافاريا.",
+   "importance": "خيار إقامة لزوار ميونخ ومعالم بافاريا.",
+   "facts": [
+    "يقع في ميونخ",
+    "ضمن منطقة بافاريا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Hotel_Bayerischer_Hof_0437.jpg/1280px-Hotel_Bayerischer_Hof_0437.jpg",
+     "author": "Henning Schlottmann (User: H-stt)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Bayerischer_Hof_0437.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hotel_Bayerischer_Hof"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-vier-jahreszeiten-hamburg",
+   "type": "hotel",
+   "name": "فندق الفصول الأربعة هامبورغ",
+   "nameEn": "Fairmont Hotel Vier Jahreszeiten",
+   "region": "شمال ألمانيا",
+   "regionEn": "Northern Germany",
+   "city": "هامبورغ",
+   "cityEn": "Hamburg",
+   "category": "فندق",
+   "lat": 53.556,
+   "lng": 9.992,
+   "summary": "فندق تاريخي على بحيرة ألستر في هامبورغ.",
+   "summaryEn": "Historic hotel on Hamburg’s Alster lake.",
+   "description": "يقع فندق الفصول الأربعة هامبورغ في هامبورغ ضمن منطقة شمال ألمانيا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في هامبورغ يستقبل زوار منطقة شمال ألمانيا.",
+   "importance": "خيار إقامة لزوار هامبورغ ومعالم شمال ألمانيا.",
+   "facts": [
+    "يقع في هامبورغ",
+    "ضمن منطقة شمال ألمانيا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Hamburg_Hotel_Vier_Jahreszeiten_01_KMJ.jpg",
+     "author": "User KMJ on de.wikipedia",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hamburg_Hotel_Vier_Jahreszeiten_01_KMJ.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hotel_Vier_Jahreszeiten_%28Hamburg%29"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-brenners-park-hotel-baden-baden",
+   "type": "hotel",
+   "name": "فندق برينرز بارك بادن بادن",
+   "nameEn": "Brenners Park-Hotel & Spa",
+   "region": "بادن فورتمبيرغ",
+   "regionEn": "Baden-Wuerttemberg",
+   "city": "بادن بادن",
+   "cityEn": "Baden-Baden",
+   "category": "فندق",
+   "lat": 48.76,
+   "lng": 8.237,
+   "summary": "فندق ومنتجع تاريخي في مدينة بادن بادن الحرارية.",
+   "summaryEn": "Historic spa hotel in Baden-Baden.",
+   "description": "يقع فندق برينرز بارك بادن بادن في بادن بادن ضمن منطقة بادن فورتمبيرغ، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بادن بادن يستقبل زوار منطقة بادن فورتمبيرغ.",
+   "importance": "خيار إقامة لزوار بادن بادن ومعالم بادن فورتمبيرغ.",
+   "facts": [
+    "يقع في بادن بادن",
+    "ضمن منطقة بادن فورتمبيرغ",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Baden-Baden-Brenners_Parkhotel-65-Schillerstr-2018-gje.jpg/1280px-Baden-Baden-Brenners_Parkhotel-65-Schillerstr-2018-gje.jpg",
+     "author": "Gerd Eichmann",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Baden-Baden-Brenners_Parkhotel-65-Schillerstr-2018-gje.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official / reference",
+     "url": "https://de.wikipedia.org/wiki/Brenners_Park-Hotel_%26_Spa"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-taschenbergpalais-dresden",
+   "type": "hotel",
+   "name": "فندق تاشنبرغ باليه دريسدن",
+   "nameEn": "Hotel Taschenbergpalais Kempinski",
+   "region": "ساكسونيا",
+   "regionEn": "Saxony",
+   "city": "دريسدن",
+   "cityEn": "Dresden",
+   "category": "فندق",
+   "lat": 51.0519,
+   "lng": 13.7358,
+   "summary": "قصر باروكي تحول فندقاً قرب قلعة دريسدن.",
+   "summaryEn": "Baroque palace hotel near Dresden Castle.",
+   "description": "يقع فندق تاشنبرغ باليه دريسدن في دريسدن ضمن منطقة ساكسونيا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في دريسدن يستقبل زوار منطقة ساكسونيا.",
+   "importance": "خيار إقامة لزوار دريسدن ومعالم ساكسونيا.",
+   "facts": [
+    "يقع في دريسدن",
+    "ضمن منطقة ساكسونيا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Dresden_Taschenbergpalais.jpg",
+     "author": "User:Mahlum",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dresden_Taschenbergpalais.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Taschenbergpalais"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-excelsior-hotel-ernst-cologne",
+   "type": "hotel",
+   "name": "فندق إكسلسيور إرنست كولونيا",
+   "nameEn": "Excelsior Hotel Ernst",
+   "region": "شمال الراين وستفاليا",
+   "regionEn": "North Rhine-Westphalia",
+   "city": "كولونيا",
+   "cityEn": "Cologne",
+   "category": "فندق",
+   "lat": 50.9418,
+   "lng": 6.9565,
+   "summary": "فندق تاريخي قبالة كاتدرائية كولونيا.",
+   "summaryEn": "Historic hotel opposite Cologne Cathedral.",
+   "description": "يقع فندق إكسلسيور إرنست كولونيا في كولونيا ضمن منطقة شمال الراين وستفاليا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في كولونيا يستقبل زوار منطقة شمال الراين وستفاليا.",
+   "importance": "خيار إقامة لزوار كولونيا ومعالم شمال الراين وستفاليا.",
+   "facts": [
+    "يقع في كولونيا",
+    "ضمن منطقة شمال الراين وستفاليا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Excelsior_Hotel_Ernst_K%C3%B6ln_%284973%29.jpg/1280px-Excelsior_Hotel_Ernst_K%C3%B6ln_%284973%29.jpg",
+     "author": "Raimond Spekking",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Excelsior_Hotel_Ernst_K%C3%B6ln_(4973).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Excelsior_Hotel_Ernst"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "de-steigenberger-bad-neuenahr",
+   "type": "hotel",
+   "name": "فندق شتايغنبرغر باد نوينار",
+   "nameEn": "Steigenberger Hotel Bad Neuenahr",
+   "region": "راينلاند بالاتينات",
+   "regionEn": "Rhineland-Palatinate",
+   "city": "باد نوينار",
+   "cityEn": "Bad Neuenahr",
+   "category": "فندق",
+   "lat": 50.544,
+   "lng": 7.117,
+   "summary": "فندق في مدينة باد نوينار الحرارية بوادي آر.",
+   "summaryEn": "Hotel in the spa town of Bad Neuenahr.",
+   "description": "يقع فندق شتايغنبرغر باد نوينار في باد نوينار ضمن منطقة راينلاند بالاتينات، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في باد نوينار يستقبل زوار منطقة راينلاند بالاتينات.",
+   "importance": "خيار إقامة لزوار باد نوينار ومعالم راينلاند بالاتينات.",
+   "facts": [
+    "يقع في باد نوينار",
+    "ضمن منطقة راينلاند بالاتينات",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Dominikanerinsel_Hotel_Steigenberger.jpg/1280px-Dominikanerinsel_Hotel_Steigenberger.jpg",
+     "author": "Harke",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dominikanerinsel_Hotel_Steigenberger.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official / reference",
+     "url": "https://www.steigenberger.com/en/hotels/all-hotels/germany/bad-neuenahr/steigenberger-hotel-bad-neuenahr"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "de-rutz-berlin",
+   "type": "restaurant",
+   "name": "مطعم روتس",
+   "nameEn": "Rutz",
+   "region": "برلين",
+   "regionEn": "Berlin",
+   "city": "برلين",
+   "cityEn": "Berlin",
+   "category": "مطبخ ألماني معاصر",
+   "cuisine": "مطبخ ألماني معاصر",
+   "cuisineEn": "Contemporary German",
+   "lat": 52.5289,
+   "lng": 13.3846,
+   "summary": "مطعم ألماني معاصر في برلين حاصل على ثلاث نجوم ميشلان.",
+   "summaryEn": "Contemporary German restaurant in Berlin with three Michelin stars.",
+   "description": "يقع مطعم روتس في برلين ضمن منطقة برلين، ويقدم مطبخ ألماني معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في برلين يستقبل زوار منطقة برلين.",
+   "importance": "خيار طعام موثق لزوار برلين ومعالم برلين.",
+   "facts": [
+    "يقع في برلين",
+    "المطبخ: مطبخ ألماني معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Guide Michelin Deutschland 2025",
+     "url": "https://home.1und1.de/magazine/ratgeber/essen-trinken/deutschland-sterne-restaurants-zuvor-41089704"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "de-schwarzwaldstube-baiersbronn",
+   "type": "restaurant",
+   "name": "مطعم شفارتسفالدشتوبه",
+   "nameEn": "Schwarzwaldstube",
+   "region": "بادن فورتمبيرغ",
+   "regionEn": "Baden-Wuerttemberg",
+   "city": "بايرسبرون",
+   "cityEn": "Baiersbronn",
+   "category": "مطبخ فرنسي كلاسيكي معاصر",
+   "cuisine": "مطبخ فرنسي كلاسيكي معاصر",
+   "cuisineEn": "Contemporary classic French",
+   "lat": 48.5375,
+   "lng": 8.3499,
+   "summary": "مطعم فرنسي كلاسيكي معاصر في بايرسبرون حاصل على ثلاث نجوم ميشلان.",
+   "summaryEn": "Contemporary classic French restaurant in Baiersbronn with three Michelin stars.",
+   "description": "يقع مطعم شفارتسفالدشتوبه في بايرسبرون ضمن منطقة بادن فورتمبيرغ، ويقدم مطبخ فرنسي كلاسيكي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في بايرسبرون يستقبل زوار منطقة بادن فورتمبيرغ.",
+   "importance": "خيار طعام موثق لزوار بايرسبرون ومعالم بادن فورتمبيرغ.",
+   "facts": [
+    "يقع في بايرسبرون",
+    "المطبخ: مطبخ فرنسي كلاسيكي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Guide Michelin Deutschland 2025",
+     "url": "https://home.1und1.de/magazine/ratgeber/essen-trinken/deutschland-sterne-restaurants-zuvor-41089704"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "de-jan-munich",
+   "type": "restaurant",
+   "name": "مطعم يان",
+   "nameEn": "JAN",
+   "region": "بافاريا",
+   "regionEn": "Bavaria",
+   "city": "ميونخ",
+   "cityEn": "Munich",
+   "category": "مطبخ معاصر إبداعي",
+   "cuisine": "مطبخ معاصر إبداعي",
+   "cuisineEn": "Creative contemporary",
+   "lat": 48.1454,
+   "lng": 11.5656,
+   "summary": "مطعم معاصر إبداعي في ميونخ حاصل على ثلاث نجوم ميشلان.",
+   "summaryEn": "Creative contemporary restaurant in Munich with three Michelin stars.",
+   "description": "يقع مطعم يان في ميونخ ضمن منطقة بافاريا، ويقدم مطبخ معاصر إبداعي. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في ميونخ يستقبل زوار منطقة بافاريا.",
+   "importance": "خيار طعام موثق لزوار ميونخ ومعالم بافاريا.",
+   "facts": [
+    "يقع في ميونخ",
+    "المطبخ: مطبخ معاصر إبداعي",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Guide Michelin Deutschland 2025",
+     "url": "https://home.1und1.de/magazine/ratgeber/essen-trinken/deutschland-sterne-restaurants-zuvor-41089704"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
+}

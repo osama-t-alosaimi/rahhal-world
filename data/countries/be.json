@@ -1,0 +1,1859 @@
+{
+ "code": "be",
+ "name": "بلجيكا",
+ "nameEn": "Belgium",
+ "capital": "بروكسل",
+ "capitalEn": "Brussels",
+ "currency": "اليورو (EUR)",
+ "language": "الهولندية والفرنسية والألمانية",
+ "tagline": "مدن وسيطة وشوكولاتة وأبراج أجراس",
+ "taglineEn": "Medieval cities, chocolate and belfries",
+ "about": "بلجيكا دولة في غرب أوروبا عاصمتها بروكسل مقر مؤسسات الاتحاد الأوروبي، عملتها اليورو ولغاتها الرسمية الهولندية والفرنسية والألمانية. تجمع مدن فلاندرز الوسيطة ك بروج وغنت وأنتويرب بقنواتها وأبراج أجراسها، وتلال والونيا الخضراء وقلاع نهر الميز، وتشتهر بشوكولاتتها وبطاطسها المقلية ودانتلها وفنها من فان آيك إلى ماغريت.",
+ "aboutEn": "Belgium is a Western European country whose capital Brussels hosts European Union institutions, currency the euro and official languages Dutch, French and German. It combines medieval Flemish cities such as Bruges, Ghent and Antwerp with their canals and belfries, and green Walloon hills and Meuse castles, famed for chocolate, fries, lace and art from Van Eyck to Magritte.",
+ "heritage": [
+  {
+   "title": "أبراج الأجراس والمدن الوسيطة",
+   "text": "أبراج أجراس بروج وغنت ومونس رموز حريات المدن، ومركز بروج التاريخي وساحة بروكسل الكبرى مواقع تراث عالمي."
+  },
+  {
+   "title": "القنوات والبيغيناجات",
+   "text": "قنوات بروج وغنت تحفها بيوت نقابات، وبيغيناجات فلاندرز أحياء نساء متدينات من العصور الوسطى مدرجة في التراث العالمي."
+  },
+  {
+   "title": "الفن الفلمنكي",
+   "text": "من مذبح غنت لفان آيك وروبنس في أنتويرب إلى سريالية ماغريت وقصص تان تان المصورة في بروكسل."
+  },
+  {
+   "title": "الشوكولاتة والحلوى",
+   "text": "برالين الشوكولاتة المحشو اختُرع في بروكسل، ووافل بروكسل ولييج، وبسكويت سبيكولوس المتبل على موائد الشاي."
+  },
+  {
+   "title": "الزي التقليدي والدانتل",
+   "text": "دانتل بروج وبروكسل اليدوي يزين الأزياء التقليدية، وأزياء كرنفال بينش ومواكب عمالقة المدن في الاحتفالات الشعبية."
+  },
+  {
+   "title": "الأكلات: البطاطس وبلح البحر",
+   "text": "بطاطس مقلية مرتين مع مايونيز، وبلح بحر مع بطاطس، ويخنة لحم بالبيرة الفلمنكية، ووافل بالسكر، وقهوة مع شوكولاتة."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Belgium",
+   "url": "https://whc.unesco.org/en/statesparties/be"
+  },
+  {
+   "name": "Belgium.be – Official portal",
+   "url": "https://www.belgium.be/en"
+  },
+  {
+   "name": "Wikipedia – Belgium",
+   "url": "https://en.wikipedia.org/wiki/Belgium"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg/1280px-Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg",
+   "author": "Celuici",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg",
+   "placeName": "الساحة الكبرى بروكسل"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg/1280px-The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg",
+   "author": "Trougnouf (Benoit Brummer)",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Atomium_during_civil_twilight_(DSCF1135).jpg",
+   "placeName": "الأتوميوم"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Exterior_of_Onze-Lieve-Vrouwekathedraal_%28Antwerp%29-.jpg/1280px-Exterior_of_Onze-Lieve-Vrouwekathedraal_%28Antwerp%29-.jpg",
+   "author": "Yair Haklai",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Exterior_of_Onze-Lieve-Vrouwekathedraal_(Antwerp)-.jpg",
+   "placeName": "كاتدرائية أنتويرب"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Gent_Gravensteen_R01.jpg/1280px-Gent_Gravensteen_R01.jpg",
+   "author": "Marc Ryckaert (MJJR)",
+   "license": "CC BY 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Gent_Gravensteen_R01.jpg",
+   "placeName": "قلعة غرافنستين غنت"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Gent-Sint-Baafskathedraal_vom_Belfried_aus_gesehen.jpg/1280px-Gent-Sint-Baafskathedraal_vom_Belfried_aus_gesehen.jpg",
+   "author": "Mylius",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Gent-Sint-Baafskathedraal_vom_Belfried_aus_gesehen.jpg",
+   "placeName": "كاتدرائية القديس بافو غنت"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Brugge_Belfort_HDR.jpg/1280px-Brugge_Belfort_HDR.jpg",
+   "author": "Adiel lo",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Brugge_Belfort_HDR.jpg",
+   "placeName": "برج جرس بروج"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Br%C3%BCgge_Blick_vom_Belfried_4.jpg/1280px-Br%C3%BCgge_Blick_vom_Belfried_4.jpg",
+   "author": "Zairon",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_Blick_vom_Belfried_4.jpg",
+   "placeName": "مركز بروج التاريخي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/42150_-_Belgi%C3%AB_-_Leuven_-_Stadhuis_-_00.jpg/1280px-42150_-_Belgi%C3%AB_-_Leuven_-_Stadhuis_-_00.jpg",
+   "author": "EmDee",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:42150_-_Belgi%C3%AB_-_Leuven_-_Stadhuis_-_00.jpg",
+   "placeName": "مبنى بلدية لوفين"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Namur_JPG07.jpg/1280px-Namur_JPG07.jpg",
+   "author": "Jean-Pol GRANDMONT",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Namur_JPG07.jpg",
+   "placeName": "قلعة نامور"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/La_ville_de_Bouillon_et_son_ch%C3%A2teau-fort.JPG/1280px-La_ville_de_Bouillon_et_son_ch%C3%A2teau-fort.JPG",
+   "author": "Momostardust",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:La_ville_de_Bouillon_et_son_ch%C3%A2teau-fort.JPG",
+   "placeName": "قلعة بويون"
+  }
+ ],
+ "regions": [
+  {
+   "name": "إقليم بروكسل العاصمة",
+   "nameEn": "Brussels-Capital Region",
+   "capital": "بروكسل",
+   "capitalEn": "Brussels",
+   "about": "عاصمة بلجيكا ومقر مؤسسات الاتحاد الأوروبي، فيها الساحة الكبرى الذهبية والأتوميوم ومتاحف ماغريت وحي أوروبي حديث.",
+   "lat": 50.8503,
+   "lng": 4.3517,
+   "tagline": "بروكسل قلب أوروبا",
+   "taglineEn": "Brussels, heart of Europe",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg/1280px-Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg",
+     "author": "Celuici",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg",
+     "placeName": "الساحة الكبرى بروكسل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Grand_Place_1-7_during_civil_twilight%2C_Brussels_%28DSCF1982%29.jpg/1280px-Grand_Place_1-7_during_civil_twilight%2C_Brussels_%28DSCF1982%29.jpg",
+     "author": "Trougnouf (Benoit Brummer)",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Place_1-7_during_civil_twilight%2C_Brussels_(DSCF1982).jpg",
+     "placeName": "الساحة الكبرى بروكسل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg/1280px-The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg",
+     "author": "Trougnouf (Benoit Brummer)",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Atomium_during_civil_twilight_(DSCF1135).jpg",
+     "placeName": "الأتوميوم"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/1_-2018-www_atomium_be-sofam-belgium.jpg/1280px-1_-2018-www_atomium_be-sofam-belgium.jpg",
+     "author": "Pieter.vandeweyer",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:1_-2018-www_atomium_be-sofam-belgium.jpg",
+     "placeName": "الأتوميوم"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أناقة العاصمة الأوروبية",
+     "text": "ملابس مدينية أنيقة ومعطف مطر لطقس بحري متقلب في شوارع العاصمة."
+    },
+    "food": {
+     "title": "وافل بروكسل والشوكولاتة",
+     "text": "وافل مستطيل بالسكر والفراولة، وبرالين شوكولاتة من متاجر الساحة الكبرى."
+    }
+   }
+  },
+  {
+   "name": "مقاطعة أنتويرب",
+   "nameEn": "Antwerp Province",
+   "capital": "أنتويرب",
+   "capitalEn": "Antwerp",
+   "about": "ميناء بلجيكا الأكبر ومدينة الألماس وروبنس على نهر سخيلدت، فيها كاتدرائية قوطية ومتحف بلانتين موريتوس للطباعة.",
+   "lat": 51.2194,
+   "lng": 4.4025,
+   "tagline": "أنتويرب مدينة الألماس وروبنس",
+   "taglineEn": "Antwerp, city of diamonds and Rubens",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Exterior_of_Onze-Lieve-Vrouwekathedraal_%28Antwerp%29-.jpg/1280px-Exterior_of_Onze-Lieve-Vrouwekathedraal_%28Antwerp%29-.jpg",
+     "author": "Yair Haklai",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Exterior_of_Onze-Lieve-Vrouwekathedraal_(Antwerp)-.jpg",
+     "placeName": "كاتدرائية أنتويرب"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Cathedral_Antwerp_July_2015-1.jpg/1280px-Cathedral_Antwerp_July_2015-1.jpg",
+     "author": "Alvesgaspar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cathedral_Antwerp_July_2015-1.jpg",
+     "placeName": "كاتدرائية تورناي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Lead_type_case_%2825598835882%29.jpg/1280px-Lead_type_case_%2825598835882%29.jpg",
+     "author": "Thomas Quine",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lead_type_case_(25598835882).jpg",
+     "placeName": "متحف بلانتين موريتوس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Antwerp_Belgium_Museum-Plantin-Moretus-05.jpg/1280px-Antwerp_Belgium_Museum-Plantin-Moretus-05.jpg",
+     "author": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Antwerp_Belgium_Museum-Plantin-Moretus-05.jpg",
+     "placeName": "متحف بلانتين موريتوس"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "موضة أنتويرب",
+     "text": "أنتويرب عاصمة موضة بلجيكية بمصممين عالميين، وملابسها المدينية جريئة التصميم."
+    },
+    "food": {
+     "title": "أسماك الميناء",
+     "text": "سمك نهر سخيلدت وبلح البحر، وحلوى يد أنتويرب الشوكولاتية على شكل كف."
+    }
+   }
+  },
+  {
+   "name": "فلاندرز الشرقية",
+   "nameEn": "East Flanders",
+   "capital": "غنت",
+   "capitalEn": "Ghent",
+   "about": "مدينة غنت الجامعية بقنواتها وأبراجها الثلاثة وقلعة غرافنستين ومذبح فان آيك، أجواء شبابية في مدينة وسيطة محفوظة.",
+   "lat": 51.0543,
+   "lng": 3.7174,
+   "tagline": "غنت أبراج القنوات الثلاثة",
+   "taglineEn": "Ghent, three towers over canals",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Gent_Gravensteen_R01.jpg/1280px-Gent_Gravensteen_R01.jpg",
+     "author": "Marc Ryckaert (MJJR)",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gent_Gravensteen_R01.jpg",
+     "placeName": "قلعة غرافنستين غنت"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Belgique_-_Gand_-_Ch%C3%A2teau_des_Comtes_de_Flandre_-_04.jpg/1280px-Belgique_-_Gand_-_Ch%C3%A2teau_des_Comtes_de_Flandre_-_04.jpg",
+     "author": "EmDee",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Belgique_-_Gand_-_Ch%C3%A2teau_des_Comtes_de_Flandre_-_04.jpg",
+     "placeName": "قلعة غرافنستين غنت"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Gent-Sint-Baafskathedraal_vom_Belfried_aus_gesehen.jpg/1280px-Gent-Sint-Baafskathedraal_vom_Belfried_aus_gesehen.jpg",
+     "author": "Mylius",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gent-Sint-Baafskathedraal_vom_Belfried_aus_gesehen.jpg",
+     "placeName": "كاتدرائية القديس بافو غنت"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/St_Bavo%27s_Cathedral%2C_Ghent_2.jpg/1280px-St_Bavo%27s_Cathedral%2C_Ghent_2.jpg",
+     "author": "Anton Raath",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:St_Bavo%27s_Cathedral%2C_Ghent_2.jpg",
+     "placeName": "كاتدرائية تورناي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس مدينة جامعية",
+     "text": "ملابس عملية لركوب الدراجات على قنوات غنت، وكنزات لطقس فلاندرز الرطب."
+    },
+    "food": {
+     "title": "يخنة غنت وحلوى الأنف",
+     "text": "يخنة لحم على الطريقة الفلمنكية، وحلوى كوبردون البنفسجية على شكل أنف."
+    }
+   }
+  },
+  {
+   "name": "فلاندرز الغربية",
+   "nameEn": "West Flanders",
+   "capital": "بروج",
+   "capitalEn": "Bruges",
+   "about": "بروج فينيسيا الشمال بقنواتها وبرج جرسها وبيوتها الوسيطة، وساحل بحر الشمال بمنتجعاته ومدينة يبرس التذكارية.",
+   "lat": 51.2093,
+   "lng": 3.2247,
+   "tagline": "بروج فينيسيا الشمال",
+   "taglineEn": "Bruges, Venice of the North",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Brugge_Belfort_HDR.jpg/1280px-Brugge_Belfort_HDR.jpg",
+     "author": "Adiel lo",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Brugge_Belfort_HDR.jpg",
+     "placeName": "برج جرس بروج"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Br%C3%BCgge_%28B%29%2C_Belfort_von_Br%C3%BCgge_--_2018_--_8611.jpg/1280px-Br%C3%BCgge_%28B%29%2C_Belfort_von_Br%C3%BCgge_--_2018_--_8611.jpg",
+     "author": "Dietmar Rabich",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_(B)%2C_Belfort_von_Br%C3%BCgge_--_2018_--_8611.jpg",
+     "placeName": "برج جرس بروج"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Br%C3%BCgge_Blick_vom_Belfried_4.jpg/1280px-Br%C3%BCgge_Blick_vom_Belfried_4.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_Blick_vom_Belfried_4.jpg",
+     "placeName": "مركز بروج التاريخي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Belgium-36_%2826598965719%29.jpg/1280px-Belgium-36_%2826598965719%29.jpg",
+     "author": "Ajay Suresh from New York, NY, USA",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Belgium-36_(26598965719).jpg",
+     "placeName": "مركز بروج التاريخي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "دانتل بروج",
+     "text": "دانتل يدوي تقليدي يباع في متاجر المركز التاريخي ويزين الأزياء الاحتفالية."
+    },
+    "food": {
+     "title": "بلح البحر والبطاطس",
+     "text": "بلح بحر مع بطاطس مقلية في مطاعم القنوات، وشوكولاتة حرفية في كل زقاق."
+    }
+   }
+  },
+  {
+   "name": "برابانت الفلمنكية",
+   "nameEn": "Flemish Brabant",
+   "capital": "لوفين",
+   "capitalEn": "Leuven",
+   "about": "تحيط ببروكسل، فيها لوفين الجامعية العريقة ومبنى بلديتها القوطي المزخرف وتلال خضراء وقرى هادئة.",
+   "lat": 50.8798,
+   "lng": 4.7005,
+   "tagline": "لوفين مدينة الجامعة والبلدية القوطية",
+   "taglineEn": "Leuven, university and Gothic town hall",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/42150_-_Belgi%C3%AB_-_Leuven_-_Stadhuis_-_00.jpg/1280px-42150_-_Belgi%C3%AB_-_Leuven_-_Stadhuis_-_00.jpg",
+     "author": "EmDee",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:42150_-_Belgi%C3%AB_-_Leuven_-_Stadhuis_-_00.jpg",
+     "placeName": "مبنى بلدية لوفين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Historic_Leuven_Town_Hall.jpg/1280px-Historic_Leuven_Town_Hall.jpg",
+     "author": "Thaler Tamas",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Historic_Leuven_Town_Hall.jpg",
+     "placeName": "مبنى بلدية لوفين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/2011-09-24_17.42_Leuven%2C_universiteitsbibliotheek_ceg74154_foto4.jpg/1280px-2011-09-24_17.42_Leuven%2C_universiteitsbibliotheek_ceg74154_foto4.jpg",
+     "author": "Michielverbeek",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:2011-09-24_17.42_Leuven%2C_universiteitsbibliotheek_ceg74154_foto4.jpg",
+     "placeName": "لوفين"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس جامعية",
+     "text": "ملابس طلابية عملية في مدينة جامعية عريقة، ودراجات في كل شارع."
+    },
+    "food": {
+     "title": "مطابخ لوفين الطلابية",
+     "text": "مطاعم عالمية بأسعار طلابية حول ساحة السوق القديمة، وبطاطس مقلية بلجيكية."
+    }
+   }
+  },
+  {
+   "name": "مقاطعة هينو",
+   "nameEn": "Hainaut Province",
+   "capital": "مونس",
+   "capitalEn": "Mons",
+   "about": "جنوب غرب والونيا، فيه برج جرس مونس وكاتدرائية تورناي الرومانية ومصاعد قناة الوسط الهيدروليكية التراثية.",
+   "lat": 50.4542,
+   "lng": 3.9567,
+   "tagline": "مونس وتورناي وقناة الوسط",
+   "taglineEn": "Mons, Tournai and the Canal du Centre",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Tournai_pan.jpg/1280px-Tournai_pan.jpg",
+     "author": "self-made composite, from photos taken by Jean-Pol Grandmont",
+     "license": "CC BY 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tournai_pan.jpg",
+     "placeName": "كاتدرائية تورناي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Cath%C3%A9rale_de_Tournai_vue_du_Beffroi.jpg/1280px-Cath%C3%A9rale_de_Tournai_vue_du_Beffroi.jpg",
+     "author": "JackyM59",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9rale_de_Tournai_vue_du_Beffroi.jpg",
+     "placeName": "كاتدرائية تورناي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mons_beffroi_JPG01B.jpg/1280px-Mons_beffroi_JPG01B.jpg",
+     "author": "Jean-Pol GRANDMONT",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mons_beffroi_JPG01B.jpg",
+     "placeName": "برج جرس مونس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mons_-_Beffroi_-_2020-07_-_01.jpg/1280px-Mons_-_Beffroi_-_2020-07_-_01.jpg",
+     "author": "Jmh2o",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mons_-_Beffroi_-_2020-07_-_01.jpg",
+     "placeName": "برج جرس مونس"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء كرنفال بينش",
+     "text": "أزياء غيل الملونة وقبعات الريش في كرنفال بينش الشهير بمقاطعة هينو."
+    },
+    "food": {
+     "title": "مأكولات هينو الريفية",
+     "text": "أجبان وتارت سكرية من تورناي، ويخنات ريفية والونية دسمة."
+    }
+   }
+  },
+  {
+   "name": "مقاطعة لييج",
+   "nameEn": "Liège Province",
+   "capital": "لييج",
+   "capitalEn": "Liège",
+   "about": "شرق والونيا على نهر الميز، مدينة لييج بمحطتها الزجاجية الحديثة وسلالم بورن الشهيرة وتلال أردين القريبة.",
+   "lat": 50.6326,
+   "lng": 5.5797,
+   "tagline": "لييج على نهر الميز",
+   "taglineEn": "Liège on the Meuse",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Li%C3%A8ge_Luik_L%C3%BCttich_%284411635751%29.jpg/1280px-Li%C3%A8ge_Luik_L%C3%BCttich_%284411635751%29.jpg",
+     "author": "Bert Kaufmann from Roermond, Netherlands",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge_Luik_L%C3%BCttich_(4411635751).jpg",
+     "placeName": "محطة لييج غييمان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/13-12-26-Gare_de_Li%C3%A8ge-Guillemins_de_Santiago_Calatrava-21.jpg/1280px-13-12-26-Gare_de_Li%C3%A8ge-Guillemins_de_Santiago_Calatrava-21.jpg",
+     "author": "Ralf Roletschek",
+     "license": "GFDL 1.2",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:13-12-26-Gare_de_Li%C3%A8ge-Guillemins_de_Santiago_Calatrava-21.jpg",
+     "placeName": "محطة لييج غييمان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/View_of_central_Li%C3%A8ge_from_the_Coteaux_de_la_Citadelle_viewpoint%2C_Li%C3%A8ge%2C_2026.jpg/1280px-View_of_central_Li%C3%A8ge_from_the_Coteaux_de_la_Citadelle_viewpoint%2C_Li%C3%A8ge%2C_2026.jpg",
+     "author": "DimiTalen",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_central_Li%C3%A8ge_from_the_Coteaux_de_la_Citadelle_viewpoint%2C_Li%C3%A8ge%2C_2026.jpg",
+     "placeName": "لييج"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس مدينة نهرية",
+     "text": "ملابس عملية لصعود سلالم المدينة، وكنزات لشتاء تلال الأردين."
+    },
+    "food": {
+     "title": "وافل لييج",
+     "text": "وافل لييج الكثيف بسكر اللؤلؤ المكرمل، وكرات لحم بصلصة حلوة حامضة."
+    }
+   }
+  },
+  {
+   "name": "مقاطعة نامور",
+   "nameEn": "Namur Province",
+   "capital": "نامور",
+   "capitalEn": "Namur",
+   "about": "قلب والونيا عند ملتقى نهري الميز وسامبر، فيه قلعة نامور ودينان بصخرتها وكنيستها على النهر وقرى الأردين.",
+   "lat": 50.4674,
+   "lng": 4.8719,
+   "tagline": "نامور ودينان على الميز",
+   "taglineEn": "Namur and Dinant on the Meuse",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Namur_JPG07.jpg/1280px-Namur_JPG07.jpg",
+     "author": "Jean-Pol GRANDMONT",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Namur_JPG07.jpg",
+     "placeName": "قلعة نامور"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Citadelle_de_Namur._24-11-2026._%28actm.%29_07.jpg/1280px-Citadelle_de_Namur._24-11-2026._%28actm.%29_07.jpg",
+     "author": "Agnes Monkelbaan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Citadelle_de_Namur._24-11-2026._(actm.)_07.jpg",
+     "placeName": "قلعة نامور"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/View_of_Dinant%2C_with_the_Coll%C3%A9giale_and_Citadelle%2C_from_Avenue_Colonel_Cadoux%2C_2025.jpg/1280px-View_of_Dinant%2C_with_the_Coll%C3%A9giale_and_Citadelle%2C_from_Avenue_Colonel_Cadoux%2C_2025.jpg",
+     "author": "DimiTalen",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Dinant%2C_with_the_Coll%C3%A9giale_and_Citadelle%2C_from_Avenue_Colonel_Cadoux%2C_2025.jpg",
+     "placeName": "قلعة دينان وكنيستها"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2021-10-01-Dinant-.jpg/1280px-2021-10-01-Dinant-.jpg",
+     "author": "Superbass",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:2021-10-01-Dinant-.jpg",
+     "placeName": "قلعة دينان وكنيستها"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس تلال الأردين",
+     "text": "سترات مشي لتلال الأردين الخضراء وأحذية لمسارات ضفاف الميز."
+    },
+    "food": {
+     "title": "بسكويت دينان الصلب",
+     "text": "بسكويت كويك الصلب المزخرف من دينان، وأسماك نهر الميز في مطاعم الضفاف."
+    }
+   }
+  },
+  {
+   "name": "مقاطعة لوكسمبورغ البلجيكية",
+   "nameEn": "Luxembourg Province",
+   "capital": "أرلون",
+   "capitalEn": "Arlon",
+   "about": "أقصى جنوب بلجيكا في غابات الأردين، فيه قلعة بويون على نهر سيموا وبلدات حجرية وطبيعة برية هادئة.",
+   "lat": 49.6833,
+   "lng": 5.8167,
+   "tagline": "أردين الجنوب وقلعة بويون",
+   "taglineEn": "Southern Ardennes and Bouillon Castle",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/La_ville_de_Bouillon_et_son_ch%C3%A2teau-fort.JPG/1280px-La_ville_de_Bouillon_et_son_ch%C3%A2teau-fort.JPG",
+     "author": "Momostardust",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:La_ville_de_Bouillon_et_son_ch%C3%A2teau-fort.JPG",
+     "placeName": "قلعة بويون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/0_Bouillon_-_Ch%C3%A2teau-fort_et_pont_sur_la_Semois_%281%29.JPG/1280px-0_Bouillon_-_Ch%C3%A2teau-fort_et_pont_sur_la_Semois_%281%29.JPG",
+     "author": "Jean-Pol GRANDMONT",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:0_Bouillon_-_Ch%C3%A2teau-fort_et_pont_sur_la_Semois_(1).JPG",
+     "placeName": "قلعة بويون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Arlon_E2aJPG.jpg/1280px-Arlon_E2aJPG.jpg",
+     "author": "Jean-Pol GRANDMONT",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Arlon_E2aJPG.jpg",
+     "placeName": "أرلون"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس غابات الأردين",
+     "text": "ملابس مشي دافئة لغابات الأردين، وقبعات صوف في شتاء الجنوب البارد."
+    },
+    "food": {
+     "title": "لحم أردين المدخن",
+     "text": "لحم خنزير أردين المدخن وأجبان ريفية، ويخنات غابات في نزل القرى."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "be-grand-place-brussels",
+   "type": "landmark",
+   "name": "الساحة الكبرى بروكسل",
+   "nameEn": "Grand Place, Brussels",
+   "region": "إقليم بروكسل العاصمة",
+   "regionEn": "Brussels-Capital Region",
+   "city": "بروكسل",
+   "cityEn": "Brussels",
+   "category": "أثري",
+   "lat": 50.8467,
+   "lng": 4.3525,
+   "summary": "ساحة ذهبية ببيوت نقابات ومبنى بلدية قوطي.",
+   "summaryEn": "Golden square of guild houses and a Gothic town hall.",
+   "description": "تحيط بالساحة المرصوفة بيوت نقابات مذهبة الواجهات ومبنى بلدية قوطي ببرج مدبب وبيت الملك، وتُضاء ليلاً بعروض ضوئية، وفي الصيف تُفرش بسجادة زهور عملاقة كل عامين. فيكتور هوغو وصفها أجمل ساحة في العالم.",
+   "history": "أعيد بناؤها بمعظمها بعد قصف فرنسي عام 1695.",
+   "importance": "موقع تراث عالمي منذ 1998 وقلب بروكسل التاريخي.",
+   "facts": [
+    "تراث عالمي منذ 1998",
+    "بيوتها لنقابات الحرفيين",
+    "سجادة زهور كل عامين"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg/1280px-Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg",
+     "author": "Celuici",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Grand_Place_1-7_during_civil_twilight%2C_Brussels_%28DSCF1982%29.jpg/1280px-Grand_Place_1-7_during_civil_twilight%2C_Brussels_%28DSCF1982%29.jpg",
+     "author": "Trougnouf (Benoit Brummer)",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Place_1-7_during_civil_twilight%2C_Brussels_(DSCF1982).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Grand-Place"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-atomium",
+   "type": "landmark",
+   "name": "الأتوميوم",
+   "nameEn": "Atomium",
+   "region": "إقليم بروكسل العاصمة",
+   "regionEn": "Brussels-Capital Region",
+   "city": "بروكسل",
+   "cityEn": "Brussels",
+   "category": "ثقافي",
+   "lat": 50.895,
+   "lng": 4.3415,
+   "summary": "نموذج ذرة حديد مكبرة من معرض 1958 العالمي.",
+   "summaryEn": "Enlarged iron crystal model from Expo 58.",
+   "description": "ترتفع كراته الفولاذية التسع المتصلة بأنابيب كبلورة حديد مكبرة مليارات المرات، وفي كراته معارض ومطعم بإطلالة على بروكسل وحدائق هيزل. بُني لمعرض بروكسل العالمي 1958 وكان مقرراً تفكيكه فصار رمز المدينة الحديث.",
+   "history": "افتُتح لمعرض إكسبو 58 عام 1958.",
+   "importance": "رمز بروكسل الحديث وأيقونة عمارة الخمسينيات.",
+   "facts": [
+    "بُني لمعرض 1958",
+    "كراته تسع فولاذية",
+    "يمثل بلورة حديد"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg/1280px-The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg",
+     "author": "Trougnouf (Benoit Brummer)",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Atomium_during_civil_twilight_(DSCF1135).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/1_-2018-www_atomium_be-sofam-belgium.jpg/1280px-1_-2018-www_atomium_be-sofam-belgium.jpg",
+     "author": "Pieter.vandeweyer",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:1_-2018-www_atomium_be-sofam-belgium.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Atomium"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-manneken-pis",
+   "type": "landmark",
+   "name": "مانيكن بيس",
+   "nameEn": "Manneken Pis",
+   "region": "إقليم بروكسل العاصمة",
+   "regionEn": "Brussels-Capital Region",
+   "city": "بروكسل",
+   "cityEn": "Brussels",
+   "category": "ثقافي",
+   "lat": 50.845,
+   "lng": 4.35,
+   "summary": "تمثال صغير شهير بملابس تتغير في المناسبات.",
+   "summaryEn": "Small famous statue dressed in changing costumes.",
+   "description": "يقف التمثال البرونزي الصغير عند نافورة في زقاق قرب الساحة الكبرى، ويلبسه أهل بروكسل أزياء مئات المناسبات والمهن والبلدان، وتُعرض خزانة ملابسه في متحف المدينة. أسطورته تحكي طفلاً أطفأ فتيل متفجرات أنقذ المدينة.",
+   "history": "يعود التمثال الأصلي إلى عام 1619.",
+   "importance": "أشهر رموز بروكسل الشعبية وروحها الساخرة.",
+   "facts": [
+    "يعود لعام 1619",
+    "له مئات الأزياء",
+    "قرب الساحة الكبرى"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Bruxelles_Manneken_Pis_cropped.jpg/1280px-Bruxelles_Manneken_Pis_cropped.jpg",
+     "author": "Bruxelles_Manneken_Pis.jpg: Myrabella derivative work: Myrabella (talk)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bruxelles_Manneken_Pis_cropped.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Bruxelles_Manneken_Pis.jpg/1280px-Bruxelles_Manneken_Pis.jpg",
+     "author": "Myrabella",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bruxelles_Manneken_Pis.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Manneken_Pis"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-antwerp-cathedral",
+   "type": "landmark",
+   "name": "كاتدرائية أنتويرب",
+   "nameEn": "Cathedral of Our Lady, Antwerp",
+   "region": "مقاطعة أنتويرب",
+   "regionEn": "Antwerp Province",
+   "city": "أنتويرب",
+   "cityEn": "Antwerp",
+   "category": "ديني",
+   "lat": 51.2203,
+   "lng": 4.4017,
+   "summary": "أكبر كنائس بلجيكا القوطية بلوحات روبنس.",
+   "summaryEn": "Belgium's largest Gothic church with Rubens paintings.",
+   "description": "يعلو برجها القوطي المخرم سماء أنتويرب كدانتيل حجري، وداخلها لوحات روبنس الضخمة كرفع الصليب وإنزاله، وأعمال فنية عبر قرون. أمامها تمثال نيلو وكلبه من قصة فلاندرز الشهيرة نائمين تحت رصف الساحة.",
+   "history": "بدأ بناؤها عام 1352 واستغرق نحو 170 عاماً.",
+   "importance": "تحفة القوطية البرابانتية وكنز روبنس الفني.",
+   "facts": [
+    "بدأت عام 1352",
+    "فيها لوحات روبنس",
+    "برجها كالدانتيل الحجري"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Exterior_of_Onze-Lieve-Vrouwekathedraal_%28Antwerp%29-.jpg/1280px-Exterior_of_Onze-Lieve-Vrouwekathedraal_%28Antwerp%29-.jpg",
+     "author": "Yair Haklai",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Exterior_of_Onze-Lieve-Vrouwekathedraal_(Antwerp)-.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Cathedral_Antwerp_July_2015-1.jpg/1280px-Cathedral_Antwerp_July_2015-1.jpg",
+     "author": "Alvesgaspar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cathedral_Antwerp_July_2015-1.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_%28Antwerp%29"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-plantin-moretus-museum",
+   "type": "landmark",
+   "name": "متحف بلانتين موريتوس",
+   "nameEn": "Plantin-Moretus Museum",
+   "region": "مقاطعة أنتويرب",
+   "regionEn": "Antwerp Province",
+   "city": "أنتويرب",
+   "cityEn": "Antwerp",
+   "category": "ثقافي",
+   "lat": 51.2186,
+   "lng": 4.3983,
+   "summary": "بيت وورشة طباعة من عصر النهضة بتراث عالمي.",
+   "summaryEn": "Renaissance printing house and workshop, a World Heritage site.",
+   "description": "يحفظ المتحف بيت الطابع كريستوف بلانتين وورشاته بمكابس طباعة من أقدم الباقية في العالم ومكتبة ومخطوطات ولوحات روبنس، في فناء داخلي هادئ. منه خرجت كتب علمية ودينية غيّرت أوروبا في القرن السادس عشر.",
+   "history": "أسس بلانتين مطبعته عام 1555.",
+   "importance": "موقع تراث عالمي منذ 2005 وأول متحف يدرج في القائمة.",
+   "facts": [
+    "تراث عالمي منذ 2005",
+    "مكابسه من الأقدم عالمياً",
+    "أسسها بلانتين عام 1555"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Antwerp_Belgium_Museum-Plantin-Moretus-05.jpg/1280px-Antwerp_Belgium_Museum-Plantin-Moretus-05.jpg",
+     "author": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Antwerp_Belgium_Museum-Plantin-Moretus-05.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Lead_type_case_%2825598835882%29.jpg/1280px-Lead_type_case_%2825598835882%29.jpg",
+     "author": "Thomas Quine",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lead_type_case_(25598835882).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Plantin%E2%80%93Moretus_Museum"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-gravensteen-ghent",
+   "type": "landmark",
+   "name": "قلعة غرافنستين غنت",
+   "nameEn": "Gravensteen",
+   "region": "فلاندرز الشرقية",
+   "regionEn": "East Flanders",
+   "city": "غنت",
+   "cityEn": "Ghent",
+   "category": "أثري",
+   "lat": 51.0573,
+   "lng": 3.7207,
+   "summary": "قلعة كونتات فلاندرز بحصن حجري في قلب غنت.",
+   "summaryEn": "Castle of the Counts of Flanders in central Ghent.",
+   "description": "تنهض أسوار القلعة وأبراجها فوق قنوات غنت كحصن صليبي في قلب مدينة جامعية، وداخلها قاعات ومتحف أسلحة وتعذيب تاريخي، ومن برجها إطلالة على أبراج غنت الثلاثة. بناها كونت فلاندرز لإظهار قوته أمام أهل المدينة.",
+   "history": "بُنيت عام 1180 على يد فيليب الألزاسي.",
+   "importance": "أشهر قلاع فلاندرز الوسيطة ورمز غنت.",
+   "facts": [
+    "بُنيت عام 1180",
+    "في قلب غنت",
+    "تطل على الأبراج الثلاثة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Gent_Gravensteen_R01.jpg/1280px-Gent_Gravensteen_R01.jpg",
+     "author": "Marc Ryckaert (MJJR)",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gent_Gravensteen_R01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Belgique_-_Gand_-_Ch%C3%A2teau_des_Comtes_de_Flandre_-_04.jpg/1280px-Belgique_-_Gand_-_Ch%C3%A2teau_des_Comtes_de_Flandre_-_04.jpg",
+     "author": "EmDee",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Belgique_-_Gand_-_Ch%C3%A2teau_des_Comtes_de_Flandre_-_04.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gravensteen"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-st-bavos-cathedral-ghent",
+   "type": "landmark",
+   "name": "كاتدرائية القديس بافو غنت",
+   "nameEn": "St Bavo's Cathedral, Ghent",
+   "region": "فلاندرز الشرقية",
+   "regionEn": "East Flanders",
+   "city": "غنت",
+   "cityEn": "Ghent",
+   "category": "ديني",
+   "lat": 51.053,
+   "lng": 3.727,
+   "summary": "كاتدرائية مذبح غنت الشهير للأخوين فان آيك.",
+   "summaryEn": "Cathedral of the famous Ghent Altarpiece by the Van Eyck brothers.",
+   "description": "تقف الكاتدرائية القوطية بين برجي غنت الآخرين، وداخلها مذبح غنت، تحفة الأخوين فان آيك من عام 1432 وأشهر لوحات الشمال، بألواحها المرسومة بدقة مجهرية. تحتها سرداب روماني وكنوز كنسية.",
+   "history": "اكتمل مذبح غنت عام 1432 ودُشن في الكاتدرائية.",
+   "importance": "موطن أعظم تحف الرسم الفلمنكي المبكر.",
+   "facts": [
+    "فيها مذبح غنت 1432",
+    "للأخوين فان آيك",
+    "من أبراج غنت الثلاثة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Gent-Sint-Baafskathedraal_vom_Belfried_aus_gesehen.jpg/1280px-Gent-Sint-Baafskathedraal_vom_Belfried_aus_gesehen.jpg",
+     "author": "Mylius",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gent-Sint-Baafskathedraal_vom_Belfried_aus_gesehen.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/St_Bavo%27s_Cathedral%2C_Ghent_2.jpg/1280px-St_Bavo%27s_Cathedral%2C_Ghent_2.jpg",
+     "author": "Anton Raath",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:St_Bavo%27s_Cathedral%2C_Ghent_2.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Saint_Bavo%27s_Cathedral%2C_Ghent"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-bruges-belfry",
+   "type": "landmark",
+   "name": "برج جرس بروج",
+   "nameEn": "Belfry of Bruges",
+   "region": "فلاندرز الغربية",
+   "regionEn": "West Flanders",
+   "city": "بروج",
+   "cityEn": "Bruges",
+   "category": "أثري",
+   "lat": 51.2083,
+   "lng": 3.2243,
+   "summary": "برج وسيط بأجراس يطل على ساحة سوق بروج.",
+   "summaryEn": "Medieval belfry with carillon above Bruges market square.",
+   "description": "يعلو البرج الطوبي ساحة السوق ببيوتها الملونة، ويصعد زواره مئات الدرجات إلى كاريلون من 47 جرساً يعزف ألحاناً فوق قنوات بروج وأسطحها القرميدية. كان رمز حرية المدينة وحارس ميثاقها وكنزها.",
+   "history": "بدأ بناؤه عام 1240 وأضيف قمته المثمنة لاحقاً.",
+   "importance": "موقع تراث عالمي ضمن أبراج بلجيكا وفرنسا ورمز بروج.",
+   "facts": [
+    "بدأ عام 1240",
+    "كاريلونه 47 جرساً",
+    "تراث عالمي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Brugge_Belfort_HDR.jpg/1280px-Brugge_Belfort_HDR.jpg",
+     "author": "Adiel lo",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Brugge_Belfort_HDR.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Br%C3%BCgge_%28B%29%2C_Belfort_von_Br%C3%BCgge_--_2018_--_8611.jpg/1280px-Br%C3%BCgge_%28B%29%2C_Belfort_von_Br%C3%BCgge_--_2018_--_8611.jpg",
+     "author": "Dietmar Rabich",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_(B)%2C_Belfort_von_Br%C3%BCgge_--_2018_--_8611.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Belfry_of_Bruges"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-historic-centre-bruges",
+   "type": "landmark",
+   "name": "مركز بروج التاريخي",
+   "nameEn": "Historic Centre of Brugge",
+   "region": "فلاندرز الغربية",
+   "regionEn": "West Flanders",
+   "city": "بروج",
+   "cityEn": "Bruges",
+   "category": "أثري",
+   "lat": 51.209,
+   "lng": 3.226,
+   "summary": "قنوات وبيوت وسيطة في فينيسيا الشمال.",
+   "summaryEn": "Canals and medieval houses in the Venice of the North.",
+   "description": "تتشابك قنوات بروج تحت جسور حجرية بين بيوت نقابات وكنائس قوطية وبيغيناج أبيض وبحيرة الحب، وتجوبها قوارب سياحية وعربات خيل. كانت بروج ميناء تجارة عالمية في العصور الوسطى ثم نامت قروناً فحفظت ملامحها.",
+   "history": "ازدهرت في القرنين الثالث عشر والرابع عشر ميناءً عالمياً.",
+   "importance": "موقع تراث عالمي منذ 2000 وأكمل مدينة وسيطة في الشمال.",
+   "facts": [
+    "تراث عالمي منذ 2000",
+    "قنواتها تجوبها القوارب",
+    "لقبها فينيسيا الشمال"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Br%C3%BCgge_Blick_vom_Belfried_4.jpg/1280px-Br%C3%BCgge_Blick_vom_Belfried_4.jpg",
+     "author": "Zairon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_Blick_vom_Belfried_4.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Belgium-36_%2826598965719%29.jpg/1280px-Belgium-36_%2826598965719%29.jpg",
+     "author": "Ajay Suresh from New York, NY, USA",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Belgium-36_(26598965719).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bruges"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-leuven-town-hall",
+   "type": "landmark",
+   "name": "مبنى بلدية لوفين",
+   "nameEn": "Leuven Town Hall",
+   "region": "برابانت الفلمنكية",
+   "regionEn": "Flemish Brabant",
+   "city": "لوفين",
+   "cityEn": "Leuven",
+   "category": "أثري",
+   "lat": 50.8789,
+   "lng": 4.7017,
+   "summary": "بلدية قوطية مخرمة بالتماثيل كالدانتيل الحجري.",
+   "summaryEn": "Gothic town hall laced with statues like stone lace.",
+   "description": "يقف مبنى البلدية بواجهات قوطية متأخرة تغطيها مئات التماثيل في محاريب حجرية، مقابل كنيسة القديس بطرس وساحة السوق القديمة النابضة بمقاهي الطلاب. يُعد من أجمل مباني البلديات القوطية في أوروبا.",
+   "history": "بُني بين 1448 و1469.",
+   "importance": "تحفة القوطية البرابانتية المتأخرة ورمز لوفين.",
+   "facts": [
+    "بُني في القرن الخامس عشر",
+    "واجهته مئات التماثيل",
+    "في ساحة السوق القديمة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/42150_-_Belgi%C3%AB_-_Leuven_-_Stadhuis_-_00.jpg/1280px-42150_-_Belgi%C3%AB_-_Leuven_-_Stadhuis_-_00.jpg",
+     "author": "EmDee",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:42150_-_Belgi%C3%AB_-_Leuven_-_Stadhuis_-_00.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Historic_Leuven_Town_Hall.jpg/1280px-Historic_Leuven_Town_Hall.jpg",
+     "author": "Thaler Tamas",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Historic_Leuven_Town_Hall.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Leuven_Town_Hall"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-tournai-cathedral",
+   "type": "landmark",
+   "name": "كاتدرائية تورناي",
+   "nameEn": "Tournai Cathedral",
+   "region": "مقاطعة هينو",
+   "regionEn": "Hainaut Province",
+   "city": "تورناي",
+   "cityEn": "Tournai",
+   "category": "ديني",
+   "lat": 50.6064,
+   "lng": 3.3889,
+   "summary": "كاتدرائية رومانية بخمسة أبراج على نهر سخيلدت.",
+   "summaryEn": "Romanesque cathedral with five towers on the Scheldt.",
+   "description": "ترتفع أبراج الكاتدرائية الخمسة فوق تورناي ونهر سخيلدت، صحنها روماني ضخم وخورسها قوطي مبكر، وفي خزانتها كنوز ذهبية ولوحات روبنس. من أقدم مدن بلجيكا وموطن الملك كلوفيس الفرنكي.",
+   "history": "بُنيت في القرن الثاني عشر على كنيسة أقدم.",
+   "importance": "موقع تراث عالمي منذ 2000 وتحفة رومانية شمالية.",
+   "facts": [
+    "تراث عالمي منذ 2000",
+    "أبراجها خمسة",
+    "من القرن الثاني عشر"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Tournai_pan.jpg/1280px-Tournai_pan.jpg",
+     "author": "self-made composite, from photos taken by Jean-Pol Grandmont",
+     "license": "CC BY 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tournai_pan.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Cath%C3%A9rale_de_Tournai_vue_du_Beffroi.jpg/1280px-Cath%C3%A9rale_de_Tournai_vue_du_Beffroi.jpg",
+     "author": "JackyM59",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9rale_de_Tournai_vue_du_Beffroi.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tournai_Cathedral"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-belfry-of-mons",
+   "type": "landmark",
+   "name": "برج جرس مونس",
+   "nameEn": "Belfry of Mons",
+   "region": "مقاطعة هينو",
+   "regionEn": "Hainaut Province",
+   "city": "مونس",
+   "cityEn": "Mons",
+   "category": "أثري",
+   "lat": 50.4547,
+   "lng": 3.949,
+   "summary": "البرج الباروكي الوحيد بين أبراج بلجيكا الوسيطة.",
+   "summaryEn": "The only Baroque belfry among Belgium's medieval belfries.",
+   "description": "يعلو البرج الحجري حديقة على تل في مونس بقبة باروكية وكاريلون يعزف فوق المدينة، وهو البرج الوحيد بطراز باروكي بين أبراج أجراس بلجيكا. قرب قاعدته تمثال قرد برونزي يلمسه الزوار لجلب الحظ.",
+   "history": "بُني بين 1661 و1672.",
+   "importance": "موقع تراث عالمي ضمن أبراج بلجيكا وفرنسا ورمز مونس.",
+   "facts": [
+    "بُني في القرن السابع عشر",
+    "طرازه باروكي وحيد",
+    "تراث عالمي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mons_beffroi_JPG01B.jpg/1280px-Mons_beffroi_JPG01B.jpg",
+     "author": "Jean-Pol GRANDMONT",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mons_beffroi_JPG01B.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mons_-_Beffroi_-_2020-07_-_01.jpg/1280px-Mons_-_Beffroi_-_2020-07_-_01.jpg",
+     "author": "Jmh2o",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mons_-_Beffroi_-_2020-07_-_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Belfry_of_Mons"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-liege-guillemins-station",
+   "type": "landmark",
+   "name": "محطة لييج غييمان",
+   "nameEn": "Liège-Guillemins railway station",
+   "region": "مقاطعة لييج",
+   "regionEn": "Liège Province",
+   "city": "لييج",
+   "cityEn": "Liège",
+   "category": "ثقافي",
+   "lat": 50.6247,
+   "lng": 5.5669,
+   "summary": "محطة زجاجية متموجة للمعماري سانتياغو كالاترافا.",
+   "summaryEn": "Undulating glass station by architect Santiago Calatrava.",
+   "description": "تتموج مظلة المحطة الزجاجية والفولاذية كجناح فوق الأرصفة بلا واجهة مغلقة، فيفتح بهوها على حي غييمان ونهر الميز، وصارت بوابة لييج الحديثة ومحطة قطارات سريعة دولية. أضواؤها الليلية تلوّن هيكلها.",
+   "history": "افتُتحت عام 2009 من تصميم كالاترافا.",
+   "importance": "أيقونة العمارة المعاصرة في والونيا.",
+   "facts": [
+    "افتُتحت عام 2009",
+    "صممها كالاترافا",
+    "سقفها زجاجي متموج"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Li%C3%A8ge_Luik_L%C3%BCttich_%284411635751%29.jpg/1280px-Li%C3%A8ge_Luik_L%C3%BCttich_%284411635751%29.jpg",
+     "author": "Bert Kaufmann from Roermond, Netherlands",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge_Luik_L%C3%BCttich_(4411635751).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/13-12-26-Gare_de_Li%C3%A8ge-Guillemins_de_Santiago_Calatrava-21.jpg/1280px-13-12-26-Gare_de_Li%C3%A8ge-Guillemins_de_Santiago_Calatrava-21.jpg",
+     "author": "Ralf Roletschek",
+     "license": "GFDL 1.2",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:13-12-26-Gare_de_Li%C3%A8ge-Guillemins_de_Santiago_Calatrava-21.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Li%C3%A8ge-Guillemins_railway_station"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-citadel-of-namur",
+   "type": "landmark",
+   "name": "قلعة نامور",
+   "nameEn": "Citadel of Namur",
+   "region": "مقاطعة نامور",
+   "regionEn": "Namur Province",
+   "city": "نامور",
+   "cityEn": "Namur",
+   "category": "أثري",
+   "lat": 50.4603,
+   "lng": 4.8647,
+   "summary": "حصن ضخم على تل عند ملتقى الميز وسامبر.",
+   "summaryEn": "Vast fortress on a hill at the Meuse and Sambre confluence.",
+   "description": "تتدرج أسوار الحصن وأنفاقه على تل صخري فوق ملتقى نهرين، ومن شرفاته إطلالة على نامور ووادي الميز، وفيه مركز زوار يروي قروناً من الحصارات الأوروبية. يصعده قطار سياحي صغير ومسارات غابات.",
+   "history": "حصّنه المهندس فوبان في القرن السابع عشر.",
+   "importance": "من أكبر حصون أوروبا ورمز نامور التاريخي.",
+   "facts": [
+    "حصّنه فوبان",
+    "عند ملتقى نهرين",
+    "من أكبر حصون أوروبا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Namur_JPG07.jpg/1280px-Namur_JPG07.jpg",
+     "author": "Jean-Pol GRANDMONT",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Namur_JPG07.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Citadelle_de_Namur._24-11-2026._%28actm.%29_07.jpg/1280px-Citadelle_de_Namur._24-11-2026._%28actm.%29_07.jpg",
+     "author": "Agnes Monkelbaan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Citadelle_de_Namur._24-11-2026._(actm.)_07.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Citadel_of_Namur"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-dinant-citadel",
+   "type": "landmark",
+   "name": "قلعة دينان وكنيستها",
+   "nameEn": "Dinant Citadel",
+   "region": "مقاطعة نامور",
+   "regionEn": "Namur Province",
+   "city": "دينان",
+   "cityEn": "Dinant",
+   "category": "أثري",
+   "lat": 50.262,
+   "lng": 4.912,
+   "summary": "صخرة وكنيسة بصلية القبة على نهر الميز.",
+   "summaryEn": "Rock and onion-domed church above the Meuse river.",
+   "description": "تقف كنيسة نوتردام بقبتها البصلية بين صخرة شاهقة ونهر الميز، وفوقها قلعة دينان يصلها تلفريك أو سلالم حجرية، وعلى الجسر ساكسوفونات ملونة تكريماً لمخترع الساكسوفون أدولف ساكس ابن المدينة. صورتها من أشهر صور والونيا.",
+   "history": "بُنيت القلعة الحالية عام 1821 على حصن أقدم.",
+   "importance": "أيقونة وادي الميز وموطن مخترع الساكسوفون.",
+   "facts": [
+    "قبة كنيستها بصلية",
+    "موطن أدولف ساكس",
+    "على نهر الميز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/View_of_Dinant%2C_with_the_Coll%C3%A9giale_and_Citadelle%2C_from_Avenue_Colonel_Cadoux%2C_2025.jpg/1280px-View_of_Dinant%2C_with_the_Coll%C3%A9giale_and_Citadelle%2C_from_Avenue_Colonel_Cadoux%2C_2025.jpg",
+     "author": "DimiTalen",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Dinant%2C_with_the_Coll%C3%A9giale_and_Citadelle%2C_from_Avenue_Colonel_Cadoux%2C_2025.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2021-10-01-Dinant-.jpg/1280px-2021-10-01-Dinant-.jpg",
+     "author": "Superbass",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:2021-10-01-Dinant-.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dinant_Citadel"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-bouillon-castle",
+   "type": "landmark",
+   "name": "قلعة بويون",
+   "nameEn": "Bouillon Castle",
+   "region": "مقاطعة لوكسمبورغ البلجيكية",
+   "regionEn": "Luxembourg Province",
+   "city": "بويون",
+   "cityEn": "Bouillon",
+   "category": "أثري",
+   "lat": 49.793,
+   "lng": 5.065,
+   "summary": "قلعة صليبية على منعطف نهر سيموا في الأردين.",
+   "summaryEn": "Crusader castle on a bend of the Semois in the Ardennes.",
+   "description": "تتوج القلعة الصخرية بلدة بويون ومنعطف نهر سيموا الأخضر، بقاعات محفورة في الصخر وعروض صقور، وارتبطت بغودفري البويوني قائد الحملة الصليبية الأولى الذي باعها لتمويل حملته. حولها غابات الأردين ومسارات مشي نهرية.",
+   "history": "ذُكرت أول مرة عام 988 وبيعت عام 1096.",
+   "importance": "أشهر قلاع الأردين البلجيكية وذاكرة الحروب الصليبية.",
+   "facts": [
+    "ذُكرت عام 988",
+    "ارتبطت بغودفري البويوني",
+    "على نهر سيموا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/La_ville_de_Bouillon_et_son_ch%C3%A2teau-fort.JPG/1280px-La_ville_de_Bouillon_et_son_ch%C3%A2teau-fort.JPG",
+     "author": "Momostardust",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:La_ville_de_Bouillon_et_son_ch%C3%A2teau-fort.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/0_Bouillon_-_Ch%C3%A2teau-fort_et_pont_sur_la_Semois_%281%29.JPG/1280px-0_Bouillon_-_Ch%C3%A2teau-fort_et_pont_sur_la_Semois_%281%29.JPG",
+     "author": "Jean-Pol GRANDMONT",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:0_Bouillon_-_Ch%C3%A2teau-fort_et_pont_sur_la_Semois_(1).JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bouillon_Castle"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "be-hotel-amigo",
+   "type": "hotel",
+   "name": "فندق أميغو",
+   "nameEn": "Hotel Amigo",
+   "region": "إقليم بروكسل العاصمة",
+   "regionEn": "Brussels-Capital Region",
+   "city": "بروكسل",
+   "cityEn": "Brussels",
+   "category": "فندق",
+   "lat": 50.8447,
+   "lng": 4.3519,
+   "summary": "فندق فاخر بين الساحة الكبرى ومانيكن بيس.",
+   "summaryEn": "Luxury hotel between the Grand Place and Manneken Pis.",
+   "description": "يقع فندق أميغو في بروكسل ضمن منطقة إقليم بروكسل العاصمة، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بروكسل يستقبل زوار منطقة إقليم بروكسل العاصمة.",
+   "importance": "خيار إقامة لزوار بروكسل ومعالم إقليم بروكسل العاصمة.",
+   "facts": [
+    "يقع في بروكسل",
+    "ضمن منطقة إقليم بروكسل العاصمة",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hotel_Amigo%2C_Brussels.jpg/1280px-Hotel_Amigo%2C_Brussels.jpg",
+     "author": "iMahesh",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Amigo%2C_Brussels.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://www.roccofortehotels.com/hotels-and-resorts/hotel-amigo/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-hotel-metropole-brussels",
+   "type": "hotel",
+   "name": "فندق متروبول بروكسل",
+   "nameEn": "Hotel Metropole Brussels",
+   "region": "إقليم بروكسل العاصمة",
+   "regionEn": "Brussels-Capital Region",
+   "city": "بروكسل",
+   "cityEn": "Brussels",
+   "category": "فندق",
+   "lat": 50.8517,
+   "lng": 4.3547,
+   "summary": "فندق تاريخي من 1895 قرب ساحة بروكير.",
+   "summaryEn": "Historic hotel from 1895 near Place de Brouckère.",
+   "description": "يقع فندق متروبول بروكسل في بروكسل ضمن منطقة إقليم بروكسل العاصمة، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بروكسل يستقبل زوار منطقة إقليم بروكسل العاصمة.",
+   "importance": "خيار إقامة لزوار بروكسل ومعالم إقليم بروكسل العاصمة.",
+   "facts": [
+    "يقع في بروكسل",
+    "ضمن منطقة إقليم بروكسل العاصمة",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Hotel_Metropole%2C_Brussels%2C_Belgium_1920s.jpg",
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Metropole%2C_Brussels%2C_Belgium_1920s.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hotel_M%C3%A9tropole"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-botanic-sanctuary-antwerp",
+   "type": "hotel",
+   "name": "فندق بوتانيك سانكتشواري أنتويرب",
+   "nameEn": "Botanic Sanctuary Antwerp",
+   "region": "مقاطعة أنتويرب",
+   "regionEn": "Antwerp Province",
+   "city": "أنتويرب",
+   "cityEn": "Antwerp",
+   "category": "فندق",
+   "lat": 51.215,
+   "lng": 4.411,
+   "summary": "فندق في دير من القرن الخامس عشر وحدائق نباتية.",
+   "summaryEn": "Hotel in a 15th-century monastery with botanical gardens.",
+   "description": "يقع فندق بوتانيك سانكتشواري أنتويرب في أنتويرب ضمن منطقة مقاطعة أنتويرب، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أنتويرب يستقبل زوار منطقة مقاطعة أنتويرب.",
+   "importance": "خيار إقامة لزوار أنتويرب ومعالم مقاطعة أنتويرب.",
+   "facts": [
+    "يقع في أنتويرب",
+    "ضمن منطقة مقاطعة أنتويرب",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Botanic_Sanctuary_Antwerp_gotische_bogen.jpg/1280px-Botanic_Sanctuary_Antwerp_gotische_bogen.jpg",
+     "author": "LouisCartier",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Botanic_Sanctuary_Antwerp_gotische_bogen.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://www.botanicsanctuaryantwerp.be/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-pillows-reylof-ghent",
+   "type": "hotel",
+   "name": "فندق بيلوز ريلوف غنت",
+   "nameEn": "Pillows Grand Boutique Hotel Reylof",
+   "region": "فلاندرز الشرقية",
+   "regionEn": "East Flanders",
+   "city": "غنت",
+   "cityEn": "Ghent",
+   "category": "فندق",
+   "lat": 51.0547,
+   "lng": 3.711,
+   "summary": "قصر تاريخي قرب مركز غنت القديم.",
+   "summaryEn": "Historic mansion near Ghent's old centre.",
+   "description": "يقع فندق بيلوز ريلوف غنت في غنت ضمن منطقة فلاندرز الشرقية، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في غنت يستقبل زوار منطقة فلاندرز الشرقية.",
+   "importance": "خيار إقامة لزوار غنت ومعالم فلاندرز الشرقية.",
+   "facts": [
+    "يقع في غنت",
+    "ضمن منطقة فلاندرز الشرقية",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://www.pillowshotels.com/ghent/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-hotel-dukes-palace-bruges",
+   "type": "hotel",
+   "name": "فندق ديوكس بالاس بروج",
+   "nameEn": "Hotel Dukes' Palace",
+   "region": "فلاندرز الغربية",
+   "regionEn": "West Flanders",
+   "city": "بروج",
+   "cityEn": "Bruges",
+   "category": "فندق",
+   "lat": 51.205,
+   "lng": 3.221,
+   "summary": "قصر بورغندي سابق في قلب بروج التاريخي.",
+   "summaryEn": "Former Burgundian palace in historic Bruges.",
+   "description": "يقع فندق ديوكس بالاس بروج في بروج ضمن منطقة فلاندرز الغربية، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بروج يستقبل زوار منطقة فلاندرز الغربية.",
+   "importance": "خيار إقامة لزوار بروج ومعالم فلاندرز الغربية.",
+   "facts": [
+    "يقع في بروج",
+    "ضمن منطقة فلاندرز الغربية",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://hoteldukespalace.com/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-hotel-de-orangerie-bruges",
+   "type": "hotel",
+   "name": "فندق دي أورانجري بروج",
+   "nameEn": "Hotel De Orangerie",
+   "region": "فلاندرز الغربية",
+   "regionEn": "West Flanders",
+   "city": "بروج",
+   "cityEn": "Bruges",
+   "category": "فندق",
+   "lat": 51.206,
+   "lng": 3.223,
+   "summary": "فندق بوتيك على قناة في مركز بروج.",
+   "summaryEn": "Boutique hotel on a canal in central Bruges.",
+   "description": "يقع فندق دي أورانجري بروج في بروج ضمن منطقة فلاندرز الغربية، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بروج يستقبل زوار منطقة فلاندرز الغربية.",
+   "importance": "خيار إقامة لزوار بروج ومعالم فلاندرز الغربية.",
+   "facts": [
+    "يقع في بروج",
+    "ضمن منطقة فلاندرز الغربية",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Hotel_de_Orangerie_in_Br%C3%BCgge_2019.jpg",
+     "author": "Olaf Meister",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_de_Orangerie_in_Br%C3%BCgge_2019.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://www.hoteldeorangerie.be/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "be-van-der-valk-liege-congres",
+   "type": "hotel",
+   "name": "فندق فان دير فالك لييج كونغريه",
+   "nameEn": "Van der Valk Hotel Liège Congrès",
+   "region": "مقاطعة لييج",
+   "regionEn": "Liège Province",
+   "city": "لييج",
+   "cityEn": "Liège",
+   "category": "فندق",
+   "lat": 50.626,
+   "lng": 5.577,
+   "summary": "فندق حديث على نهر الميز قرب حديقة بوفرية.",
+   "summaryEn": "Modern hotel on the Meuse near Parc de la Boverie.",
+   "description": "يقع فندق فان دير فالك لييج كونغريه في لييج ضمن منطقة مقاطعة لييج، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في لييج يستقبل زوار منطقة مقاطعة لييج.",
+   "importance": "خيار إقامة لزوار لييج ومعالم مقاطعة لييج.",
+   "facts": [
+    "يقع في لييج",
+    "ضمن منطقة مقاطعة لييج",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://www.congreshotelliege.be/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "be-zilte-antwerp",
+   "type": "restaurant",
+   "name": "مطعم زيلتي",
+   "nameEn": "Zilte",
+   "region": "مقاطعة أنتويرب",
+   "regionEn": "Antwerp Province",
+   "city": "أنتويرب",
+   "cityEn": "Antwerp",
+   "category": "مطبخ إبداعي معاصر",
+   "cuisine": "مطبخ إبداعي معاصر",
+   "cuisineEn": "Creative contemporary",
+   "lat": 51.22893,
+   "lng": 4.40471,
+   "summary": "مطبخ إبداعي معاصر في أنتويرب مدرج في دليل ميشلان.",
+   "summaryEn": "Creative contemporary restaurant in Antwerp listed in the MICHELIN Guide.",
+   "description": "يقع مطعم زيلتي في أنتويرب ضمن منطقة مقاطعة أنتويرب، ويقدم مطبخ إبداعي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في أنتويرب يستقبل زوار منطقة مقاطعة أنتويرب.",
+   "importance": "خيار طعام موثق لزوار أنتويرب ومعالم مقاطعة أنتويرب.",
+   "facts": [
+    "يقع في أنتويرب",
+    "المطبخ: مطبخ إبداعي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Belgium & Luxembourg 2025 – press release",
+     "url": "https://dgaddcosprod.blob.core.windows.net/cxf-corporate/attachments/mesrahyl88iydpq3etq91fc1-20250429-pr-michelin-guide-belux-2025-en.pdf"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "be-boury-roeselare",
+   "type": "restaurant",
+   "name": "مطعم بوري",
+   "nameEn": "Boury",
+   "region": "فلاندرز الغربية",
+   "regionEn": "West Flanders",
+   "city": "روسيلار",
+   "cityEn": "Roeselare",
+   "category": "مطبخ فلمنكي فرنسي إبداعي",
+   "cuisine": "مطبخ فلمنكي فرنسي إبداعي",
+   "cuisineEn": "Creative Flemish-French",
+   "lat": 50.93737,
+   "lng": 3.1403,
+   "summary": "مطبخ فلمنكي فرنسي إبداعي في روسيلار مدرج في دليل ميشلان.",
+   "summaryEn": "Creative Flemish-French restaurant in Roeselare listed in the MICHELIN Guide.",
+   "description": "يقع مطعم بوري في روسيلار ضمن منطقة فلاندرز الغربية، ويقدم مطبخ فلمنكي فرنسي إبداعي. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في روسيلار يستقبل زوار منطقة فلاندرز الغربية.",
+   "importance": "خيار طعام موثق لزوار روسيلار ومعالم فلاندرز الغربية.",
+   "facts": [
+    "يقع في روسيلار",
+    "المطبخ: مطبخ فلمنكي فرنسي إبداعي",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Belgium & Luxembourg 2025 – press release",
+     "url": "https://dgaddcosprod.blob.core.windows.net/cxf-corporate/attachments/mesrahyl88iydpq3etq91fc1-20250429-pr-michelin-guide-belux-2025-en.pdf"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "be-hof-van-cleve-kruisem",
+   "type": "restaurant",
+   "name": "مطعم هوف فان كليفي",
+   "nameEn": "Hof van Cleve",
+   "region": "فلاندرز الشرقية",
+   "regionEn": "East Flanders",
+   "city": "كرويسم",
+   "cityEn": "Kruisem",
+   "category": "مطبخ إبداعي معاصر",
+   "cuisine": "مطبخ إبداعي معاصر",
+   "cuisineEn": "Creative contemporary",
+   "lat": 50.90357,
+   "lng": 3.50957,
+   "summary": "مطبخ إبداعي معاصر في كرويسم مدرج في دليل ميشلان.",
+   "summaryEn": "Creative contemporary restaurant in Kruisem listed in the MICHELIN Guide.",
+   "description": "يقع مطعم هوف فان كليفي في كرويسم ضمن منطقة فلاندرز الشرقية، ويقدم مطبخ إبداعي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في كرويسم يستقبل زوار منطقة فلاندرز الشرقية.",
+   "importance": "خيار طعام موثق لزوار كرويسم ومعالم فلاندرز الشرقية.",
+   "facts": [
+    "يقع في كرويسم",
+    "المطبخ: مطبخ إبداعي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "En Primeur Club – Best Restaurants for Wine Lovers in Belgium (2026)",
+     "url": "https://www.enprimeurclub.com/rankings/best-restaurants-for-wine-lovers-in-belgium"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
+}

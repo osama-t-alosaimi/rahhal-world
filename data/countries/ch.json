@@ -1,0 +1,1785 @@
+{
+ "code": "ch",
+ "name": "سويسرا",
+ "nameEn": "Switzerland",
+ "capital": "برن",
+ "capitalEn": "Bern",
+ "currency": "الفرنك السويسري (CHF)",
+ "language": "الألمانية والفرنسية والإيطالية والرومانشية",
+ "tagline": "قمم الألب والبحيرات والقطارات",
+ "taglineEn": "Alpine peaks, lakes and trains",
+ "about": "سويسرا دولة جبلية في وسط أوروبا عاصمتها الفعلية برن، عملتها الفرنك السويسري ولغاتها الألمانية والفرنسية والإيطالية والرومانشية. تجمع قمم الألب كماترهورن وبحيرات جنيف ولوسرن وزيورخ وودياناً خضراء وقطارات جبلية شهيرة، وتشتهر بالساعات والشوكولاتة والجبن والحياد والدقة.",
+ "aboutEn": "Switzerland is a mountainous Central European country whose de facto capital is Bern, currency the Swiss franc and languages German, French, Italian and Romansh. It combines Alpine peaks such as the Matterhorn, Lakes Geneva, Lucerne and Zurich, green valleys and famous mountain railways, and is famed for watches, chocolate, cheese, neutrality and precision.",
+ "heritage": [
+  {
+   "title": "قمم الألب والأنهار الجليدية",
+   "text": "ماترهورن ويونغفراو ونهر أليتش الجليدي الأكبر في الألب، ومنتجعات تزلج كزيرمات وسانت موريتز وغشتاد."
+  },
+  {
+   "title": "البحيرات والمدن القديمة",
+   "text": "بحيرات جنيف ولوسرن وزيورخ ولوغانو، ومدن قديمة كبرن المصنفة تراثاً عالمياً وجسر تشابل الخشبي."
+  },
+  {
+   "title": "القطارات الجبلية",
+   "text": "قطار يونغفراو إلى أعلى محطة في أوروبا، وقطار برنينا وغلاسيير إكسبريس عبر الجسور والأنفاق الألبية."
+  },
+  {
+   "title": "الساعات والدقة",
+   "text": "صناعة ساعات سويسرية عالمية من جنيف ووادي جو، ودقة قطاراتها ومصارفها وحيادها التاريخي."
+  },
+  {
+   "title": "الزي التقليدي",
+   "text": "فساتين ديرندل مطرزة وقبعات في الكانتونات الألمانية، وزي أبنزل الاحتفالي بحليه، وملابس تزلج حديثة في المنتجعات."
+  },
+  {
+   "title": "الأكلات: الفوندو والشوكولاتة",
+   "text": "فوندو الجبن وراكليت وروستي البطاطس، وشوكولاتة سويسرية عالمية، وأجبان غرويير وإيمنتال."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Switzerland",
+   "url": "https://whc.unesco.org/en/statesparties/ch"
+  },
+  {
+   "name": "MySwitzerland – Official tourism",
+   "url": "https://www.myswitzerland.com/en/"
+  },
+  {
+   "name": "Wikipedia – Switzerland",
+   "url": "https://en.wikipedia.org/wiki/Switzerland"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterhorn%2C_March_2019_%2801%29.jpg/1280px-Matterhorn%2C_March_2019_%2801%29.jpg",
+   "author": "Liridon",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Matterhorn,_March_2019_(01).jpg",
+   "placeName": "جبل ماترهورن"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Kapellbruecke.JPG/1280px-Kapellbruecke.JPG",
+   "author": "Simon Koopmann",
+   "license": "CC BY-SA 2.5",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Kapellbruecke.JPG",
+   "placeName": "جسر تشابل في لوسرن"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Jet_d%27eau_de_Gen%C3%A8ve_%28swiss%29.jpg/1280px-Jet_d%27eau_de_Gen%C3%A8ve_%28swiss%29.jpg",
+   "author": "Wikibusters",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Jet_d%27eau_de_Gen%C3%A8ve_(swiss).jpg",
+   "placeName": "نافورة جيه دو في جنيف"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sphinx_et_Jungfrau_-_img_06980.jpg/1280px-Sphinx_et_Jungfrau_-_img_06980.jpg",
+   "author": "Pmau",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Sphinx_et_Jungfrau_-_img_06980.jpg",
+   "placeName": "يونغفراويخ"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg/1280px-001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg",
+   "placeName": "قلعة شيون"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Chutes_du_Rhin_-_Octobre_2021.jpg/1280px-Chutes_du_Rhin_-_Octobre_2021.jpg",
+   "author": "Christian David",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Chutes_du_Rhin_-_Octobre_2021.jpg",
+   "placeName": "شلالات الراين"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/The_Zytglogge_clock_tower.jpg/1280px-The_Zytglogge_clock_tower.jpg",
+   "author": "Dmitry A. Mottl",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Zytglogge_clock_tower.jpg",
+   "placeName": "برج الساعة زيتغلوغه في برن"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lake_Lugano_Switzerland.jpg/1280px-Lake_Lugano_Switzerland.jpg",
+   "author": "Amin",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Lugano_Switzerland.jpg",
+   "placeName": "بحيرة لوغانو"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/RhB_Ge_4-4_III_UNESCO_Weltkulturerbe_auf_Landwasserviadukt.jpg/1280px-RhB_Ge_4-4_III_UNESCO_Weltkulturerbe_auf_Landwasserviadukt.jpg",
+   "author": "Kabelleger / David Gubler (http://www.bahnbilder.ch)",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:RhB_Ge_4-4_III_UNESCO_Weltkulturerbe_auf_Landwasserviadukt.jpg",
+   "placeName": "جسر لاندفاسر"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Glacier_d%27Aletsch.jpg/1280px-Glacier_d%27Aletsch.jpg",
+   "author": "Gzzz",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Glacier_d%27Aletsch.jpg",
+   "placeName": "نهر أليتش الجليدي"
+  }
+ ],
+ "regions": [
+  {
+   "name": "فاليه",
+   "nameEn": "Valais",
+   "capital": "سيون",
+   "capitalEn": "Sion",
+   "about": "جنوب غرب سويسرا الألبي على نهر الرون، فيه ماترهورن وزرمات ونهر أليتش الجليدي وكروم منحدرات مشمسة.",
+   "lat": 46.2333,
+   "lng": 7.3667,
+   "tagline": "ماترهورن وزرمات",
+   "taglineEn": "Matterhorn and Zermatt",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterhorn%2C_March_2019_%2801%29.jpg/1280px-Matterhorn%2C_March_2019_%2801%29.jpg",
+     "author": "Liridon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Matterhorn,_March_2019_(01).jpg",
+     "placeName": "جبل ماترهورن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Glacier_d%27Aletsch.jpg/1280px-Glacier_d%27Aletsch.jpg",
+     "author": "Gzzz",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Glacier_d%27Aletsch.jpg",
+     "placeName": "نهر أليتش الجليدي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Aerial_image_of_Matterhorn_%28view_from_the_north%29.jpg/1280px-Aerial_image_of_Matterhorn_%28view_from_the_north%29.jpg",
+     "author": "Carsten Steger",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Matterhorn_(view_from_the_north).jpg",
+     "placeName": "جبل ماترهورن"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي فاليه التقليدي",
+     "text": "في قرى فاليه فساتين ديرندل وقبعات قش في الاحتفالات، وملابس تزلج وتسلق في زرمات وساس في."
+    },
+    "food": {
+     "title": "راكليت فاليه",
+     "text": "راكليت الجبن الذائب من فاليه أصلها، ولحوم مجففة هوائية، وكروم فندانت على منحدرات الرون."
+    }
+   }
+  },
+  {
+   "name": "برن",
+   "nameEn": "Bern",
+   "capital": "برن",
+   "capitalEn": "Bern",
+   "about": "وسط سويسرا، عاصمته برن مدينة الأروقة وبرج الساعة، وفيه أوبرلاند برن ويونغفراو وإنترلاكن ووادي لاوتربرونن وغشتاد.",
+   "lat": 46.948,
+   "lng": 7.4474,
+   "tagline": "برن ويونغفراو",
+   "taglineEn": "Bern and the Jungfrau",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/The_Zytglogge_clock_tower.jpg/1280px-The_Zytglogge_clock_tower.jpg",
+     "author": "Dmitry A. Mottl",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Zytglogge_clock_tower.jpg",
+     "placeName": "برج الساعة زيتغلوغه في برن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sphinx_et_Jungfrau_-_img_06980.jpg/1280px-Sphinx_et_Jungfrau_-_img_06980.jpg",
+     "author": "Pmau",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sphinx_et_Jungfrau_-_img_06980.jpg",
+     "placeName": "يونغفراويخ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Lauterbrunnen_Staubbach.jpg/1280px-Lauterbrunnen_Staubbach.jpg",
+     "author": "Adrian Michael",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lauterbrunnen_Staubbach.jpg",
+     "placeName": "شلال شتاوبباخ في لاوتربرونن"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي برن التقليدي",
+     "text": "زي برن الاحتفالي بفساتين داكنة ومآزر مطرزة، وملابس جبلية في أوبرلاند ومنتجعاته."
+    },
+    "food": {
+     "title": "روستي برن",
+     "text": "روستي البطاطس على طريقة برن، وطبق برنر بلاته اللحمي، وجبن إيمنتال من وديان الكانتون."
+    }
+   }
+  },
+  {
+   "name": "لوسرن",
+   "nameEn": "Lucerne",
+   "capital": "لوسرن",
+   "capitalEn": "Lucerne",
+   "about": "وسط سويسرا على بحيرة لوسرن، عاصمته لوسرن بجسر تشابل الخشبي وجبل بيلاتوس وقمم ريغي حول البحيرة.",
+   "lat": 47.0502,
+   "lng": 8.3093,
+   "tagline": "جسر تشابل وبحيرة لوسرن",
+   "taglineEn": "Chapel Bridge and Lake Lucerne",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Kapellbruecke.JPG/1280px-Kapellbruecke.JPG",
+     "author": "Simon Koopmann",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kapellbruecke.JPG",
+     "placeName": "جسر تشابل في لوسرن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Luzern_-_Mount_Pilatus_-_March_2019_%2801%29.jpg/1280px-Luzern_-_Mount_Pilatus_-_March_2019_%2801%29.jpg",
+     "author": "Liridon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Luzern_-_Mount_Pilatus_-_March_2019_(01).jpg",
+     "placeName": "جبل بيلاتوس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Luzern_Kapellbruecke.jpg/1280px-Luzern_Kapellbruecke.jpg",
+     "author": "Ikiwaner",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Luzern_Kapellbruecke.jpg",
+     "placeName": "جسر تشابل في لوسرن"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "كرنفال لوسرن",
+     "text": "كرنفال لوسرن بأزياء وأقنعة ملونة وفرق موسيقية من أكبر كرنفالات سويسرا."
+    },
+    "food": {
+     "title": "تشوغلي كعك لوسرن",
+     "text": "فطيرة تشوغلي باللوز، وأسماك بحيرة لوسرن، وأجبان وسط سويسرا الجبلية."
+    }
+   }
+  },
+  {
+   "name": "زيورخ",
+   "nameEn": "Zurich",
+   "capital": "زيورخ",
+   "capitalEn": "Zurich",
+   "about": "شمال سويسرا، عاصمته زيورخ أكبر مدنها ومركزها المالي على بحيرتها ونهر ليمات وكنيسة غروسمونستر.",
+   "lat": 47.3769,
+   "lng": 8.5417,
+   "tagline": "زيورخ على البحيرة",
+   "taglineEn": "Zurich on its lake",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Grossm%C3%BCnster_and_Limmat_River%2C_Zurich%2C_20250330_1239_7931.jpg/1280px-Grossm%C3%BCnster_and_Limmat_River%2C_Zurich%2C_20250330_1239_7931.jpg",
+     "author": "Jakub Hałun",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Grossm%C3%BCnster_and_Limmat_River,_Zurich,_20250330_1239_7931.jpg",
+     "placeName": "كنيسة غروسمونستر في زيورخ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Z%C3%BCrich_Switzerland-Grossm%C3%BCnster-01.jpg/1280px-Z%C3%BCrich_Switzerland-Grossm%C3%BCnster-01.jpg",
+     "author": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_Switzerland-Grossm%C3%BCnster-01.jpg",
+     "placeName": "كنيسة غروسمونستر في زيورخ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Z%C3%BCrich_%28CH%29%2C_Grossm%C3%BCnster_--_2011_--_1404.jpg/1280px-Z%C3%BCrich_%28CH%29%2C_Grossm%C3%BCnster_--_2011_--_1404.jpg",
+     "author": "Dietmar Rabich",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_(CH),_Grossm%C3%BCnster_--_2011_--_1404.jpg",
+     "placeName": "كنيسة غروسمونستر في زيورخ"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أناقة زيورخ",
+     "text": "لباس مديني أنيق عملي في مدينة مال وأعمال، وملابس بحيرة صيفية على ضفاف زيورخ."
+    },
+    "food": {
+     "title": "زيورخر غشنيتسلتس",
+     "text": "لحم عجل بشرائح بصلصة كريمية على طريقة زيورخ مع روستي، وشوكولاتة زيورخ الشهيرة."
+    }
+   }
+  },
+  {
+   "name": "جنيف",
+   "nameEn": "Geneva",
+   "capital": "جنيف",
+   "capitalEn": "Geneva",
+   "about": "غرب سويسرا الناطق بالفرنسية على بحيرة جنيف، عاصمته جنيف مدينة الأمم المتحدة والصليب الأحمر ونافورة جيه دو.",
+   "lat": 46.2044,
+   "lng": 6.1432,
+   "tagline": "جنيف الدولية وبحيرتها",
+   "taglineEn": "International Geneva and its lake",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Jet_d%27eau_de_Gen%C3%A8ve_%28swiss%29.jpg/1280px-Jet_d%27eau_de_Gen%C3%A8ve_%28swiss%29.jpg",
+     "author": "Wikibusters",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jet_d%27eau_de_Gen%C3%A8ve_(swiss).jpg",
+     "placeName": "نافورة جيه دو في جنيف"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Jet_d%27eau%2C_Geneva.jpg/1280px-Jet_d%27eau%2C_Geneva.jpg",
+     "author": "John Samuel",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jet_d%27eau,_Geneva.jpg",
+     "placeName": "نافورة جيه دو في جنيف"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Jet_d%27eau_Geneva.jpg/1280px-Jet_d%27eau_Geneva.jpg",
+     "author": "Choinowski",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jet_d%27eau_Geneva.jpg",
+     "placeName": "نافورة جيه دو في جنيف"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أناقة جنيف الفرنسية",
+     "text": "لباس أنيق متأثر بفرنسا في مدينة دبلوماسية، وساعات جنيف الفاخرة رمزها."
+    },
+    "food": {
+     "title": "فيليه الفرخ ببحيرة جنيف",
+     "text": "فيليه سمك فرخ بحيرة جنيف بالزبدة والليمون، وفوندو في مطاعم المدينة القديمة."
+    }
+   }
+  },
+  {
+   "name": "فو",
+   "nameEn": "Vaud",
+   "capital": "لوزان",
+   "capitalEn": "Lausanne",
+   "about": "غرب سويسرا على بحيرة جنيف، عاصمته لوزان عاصمة الأولمبياد بكاتدرائيتها، وفيه مونترو وقلعة شيون وكروم لافو المدرجة.",
+   "lat": 46.5197,
+   "lng": 6.6323,
+   "tagline": "مونترو وكروم لافو",
+   "taglineEn": "Montreux and Lavaux vineyards",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg/1280px-001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg",
+     "author": "Giles Laurent",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg",
+     "placeName": "قلعة شيون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Lausanne_Cathedral_%28february_2025%29.jpg/1280px-Lausanne_Cathedral_%28february_2025%29.jpg",
+     "author": "Jufu03",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lausanne_Cathedral_(february_2025).jpg",
+     "placeName": "كاتدرائية لوزان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Chillon_Castle_08.jpg/1280px-Chillon_Castle_08.jpg",
+     "author": "SimonWaldherr",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chillon_Castle_08.jpg",
+     "placeName": "قلعة شيون"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي كروم لافو",
+     "text": "في مهرجانات كروم لافو أزياء قطاف تقليدية، وملابس بحيرة أنيقة في مونترو ولوزان."
+    },
+    "food": {
+     "title": "سوسيسون فو وكروم لافو",
+     "text": "نقانق ملفوف فو، وأسماك بحيرة جنيف، وكروم شاسلا المدرجة على منحدرات لافو."
+    }
+   }
+  },
+  {
+   "name": "تيتشينو",
+   "nameEn": "Ticino",
+   "capital": "بيلينزونا",
+   "capitalEn": "Bellinzona",
+   "about": "جنوب سويسرا الناطق بالإيطالية، فيه بحيرة لوغانو ونخيلها ولوكارنو ووديان حجرية وقلاع بيلينزونا.",
+   "lat": 46.1954,
+   "lng": 9.0225,
+   "tagline": "لوغانو الإيطالية الروح",
+   "taglineEn": "Lugano with Italian spirit",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lake_Lugano_Switzerland.jpg/1280px-Lake_Lugano_Switzerland.jpg",
+     "author": "Amin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Lugano_Switzerland.jpg",
+     "placeName": "بحيرة لوغانو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Lake_Lugano_from_Monte_Bre_%283%29.jpg/1280px-Lake_Lugano_from_Monte_Bre_%283%29.jpg",
+     "author": "Armineaghayan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Lugano_from_Monte_Bre_(3).jpg",
+     "placeName": "بحيرة لوغانو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Lake_Lugano%2C_Switzerland_%2850888098982%29.jpg/1280px-Lake_Lugano%2C_Switzerland_%2850888098982%29.jpg",
+     "author": "Thomas Woodtli from Zürich, Switzerland",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Lugano,_Switzerland_(50888098982).jpg",
+     "placeName": "بحيرة لوغانو"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أسلوب إيطالي جنوبي",
+     "text": "لباس خفيف أنيق على الطراز الإيطالي في لوغانو، وملابس قرى حجرية في وديان تيتشينو."
+    },
+    "food": {
+     "title": "ريزوتو وغروتو تيتشينو",
+     "text": "ريزوتو وبولينتا ذرة في مطاعم غروتو الحجرية، وسلامي ونبيذ ميرلو تيتشينو."
+    }
+   }
+  },
+  {
+   "name": "غراوبوندن",
+   "nameEn": "Graubunden",
+   "capital": "خور",
+   "capitalEn": "Chur",
+   "about": "شرق سويسرا الأكبر كانتوناتها، فيه سانت موريتز وإنجادين وجسر لاندفاسر وقطار برنينا ووديان رومانشية.",
+   "lat": 46.8508,
+   "lng": 9.532,
+   "tagline": "إنجادين وسانت موريتز",
+   "taglineEn": "Engadine and St Moritz",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/RhB_Ge_4-4_III_UNESCO_Weltkulturerbe_auf_Landwasserviadukt.jpg/1280px-RhB_Ge_4-4_III_UNESCO_Weltkulturerbe_auf_Landwasserviadukt.jpg",
+     "author": "Kabelleger / David Gubler (http://www.bahnbilder.ch)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:RhB_Ge_4-4_III_UNESCO_Weltkulturerbe_auf_Landwasserviadukt.jpg",
+     "placeName": "جسر لاندفاسر"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Blick_%C3%BCber_den_Sankt_Moritzersee_auf_Sankt_Moritz.jpg/1280px-Blick_%C3%BCber_den_Sankt_Moritzersee_auf_Sankt_Moritz.jpg",
+     "author": "JoachimKohler-HB",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_den_Sankt_Moritzersee_auf_Sankt_Moritz.jpg",
+     "placeName": "بحيرة سانت موريتز"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/CH_Landwasser_2.jpg/1280px-CH_Landwasser_2.jpg",
+     "author": "Daniel Schwen",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:CH_Landwasser_2.jpg",
+     "placeName": "جسر لاندفاسر"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي إنجادين التقليدي",
+     "text": "أزياء وادي إنجادين المطرزة في الاحتفالات، وملابس تزلج فاخرة في سانت موريتز."
+    },
+    "food": {
+     "title": "كابونز وبيزوكيل",
+     "text": "زلابية كابونز بالسلق، وباستا بيزوكيل بالحليب والجبن، وكعكة جوز إنجادين."
+    }
+   }
+  },
+  {
+   "name": "شافهاوزن",
+   "nameEn": "Schaffhausen",
+   "capital": "شافهاوزن",
+   "capitalEn": "Schaffhausen",
+   "about": "شمال سويسرا على نهر الراين، فيه شلالات الراين الأقوى في أوروبا ومدينة شافهاوزن القديمة بأبراجها المزخرفة.",
+   "lat": 47.696,
+   "lng": 8.6349,
+   "tagline": "شلالات الراين",
+   "taglineEn": "Rhine Falls",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Chutes_du_Rhin_-_Octobre_2021.jpg/1280px-Chutes_du_Rhin_-_Octobre_2021.jpg",
+     "author": "Christian David",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chutes_du_Rhin_-_Octobre_2021.jpg",
+     "placeName": "شلالات الراين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Neuhausen_am_Rheinfall.jpg/1280px-Neuhausen_am_Rheinfall.jpg",
+     "author": "Jörg Braukmann",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Neuhausen_am_Rheinfall.jpg",
+     "placeName": "شلالات الراين"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/SBB_RABe_514_DTZ_Rheinfall.jpg/1280px-SBB_RABe_514_DTZ_Rheinfall.jpg",
+     "author": "Kabelleger / David Gubler",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:SBB_RABe_514_DTZ_Rheinfall.jpg",
+     "placeName": "شلالات الراين"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء شافهاوزن الاحتفالية",
+     "text": "أزياء تقليدية في مهرجانات الكانتون الشمالي، وملابس نهرية عملية حول الشلالات."
+    },
+    "food": {
+     "title": "سمك الراين وكروم الشمال",
+     "text": "أسماك نهر الراين، وكروم بينو نوار في كليتغاو، وفطائر بصل موسمية."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "ch-matterhorn",
+   "type": "landmark",
+   "name": "جبل ماترهورن",
+   "nameEn": "Matterhorn",
+   "region": "فاليه",
+   "regionEn": "Valais",
+   "city": "زرمات",
+   "cityEn": "Zermatt",
+   "category": "طبيعي",
+   "lat": 45.9764,
+   "lng": 7.6586,
+   "summary": "القمة الهرمية الأشهر في الألب فوق زرمات.",
+   "summaryEn": "Most famous pyramidal peak in the Alps above Zermatt.",
+   "description": "تنتصب القمة الهرمية الحادة على حدود إيطاليا فوق قرية زرمات الخالية من السيارات، تنعكس في بحيرات ريفلزيه وشتليزيه. أول صعود لها عام 1865 انتهى بمأساة، وصارت رمز سويسرا وغلاف شوكولاتة توبليرون.",
+   "history": "أول صعود ناجح عام 1865 بقيادة إدوارد ويمبر.",
+   "importance": "رمز سويسرا والألب عالمياً.",
+   "facts": [
+    "ارتفاعه نحو 4478 متراً",
+    "فوق زرمات",
+    "على حدود إيطاليا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterhorn%2C_March_2019_%2801%29.jpg/1280px-Matterhorn%2C_March_2019_%2801%29.jpg",
+     "author": "Liridon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Matterhorn,_March_2019_(01).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Aerial_image_of_Matterhorn_%28view_from_the_north%29.jpg/1280px-Aerial_image_of_Matterhorn_%28view_from_the_north%29.jpg",
+     "author": "Carsten Steger",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Matterhorn_(view_from_the_north).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Matterhorn"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-aletsch-glacier",
+   "type": "landmark",
+   "name": "نهر أليتش الجليدي",
+   "nameEn": "Aletsch Glacier",
+   "region": "فاليه",
+   "regionEn": "Valais",
+   "city": "بيتمرالب",
+   "cityEn": "Bettmeralp",
+   "category": "طبيعي",
+   "lat": 46.4422,
+   "lng": 8.0772,
+   "summary": "أكبر أنهار الألب الجليدية في منطقة يونغفراو أليتش.",
+   "summaryEn": "Largest glacier in the Alps in the Jungfrau-Aletsch area.",
+   "description": "يمتد لسان الجليد الطويل بخطوطه الداكنة بين قمم برن وفاليه، تطل عليه منصات بيتمرالب وإيغيشهورن. هو قلب موقع يونغفراو أليتش المصنف تراثاً عالمياً طبيعياً ويتراجع بفعل تغير المناخ.",
+   "history": "تشكل من تجمع أنهار جليدية في منطقة يونغفراو عبر آلاف السنين.",
+   "importance": "أكبر جليديات الألب وتراث عالمي.",
+   "facts": [
+    "طوله نحو 20 كيلومتراً",
+    "أكبر جليديات الألب",
+    "تراث عالمي طبيعي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Glacier_d%27Aletsch.jpg/1280px-Glacier_d%27Aletsch.jpg",
+     "author": "Gzzz",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Glacier_d%27Aletsch.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Aletsch_Glacier_by_Giles_Laurent.jpg/1280px-Aletsch_Glacier_by_Giles_Laurent.jpg",
+     "author": "Giles Laurent",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aletsch_Glacier_by_Giles_Laurent.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Aletsch_Glacier"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-zytglogge",
+   "type": "landmark",
+   "name": "برج الساعة زيتغلوغه في برن",
+   "nameEn": "Zytglogge",
+   "region": "برن",
+   "regionEn": "Bern",
+   "city": "برن",
+   "cityEn": "Bern",
+   "category": "أثري",
+   "lat": 46.9481,
+   "lng": 7.4478,
+   "summary": "برج ساعة برن الفلكي في مدينتها القديمة.",
+   "summaryEn": "Bern astronomical clock tower in its old town.",
+   "description": "يعلو البرج الحجري شارع كرامغاسه في برن القديمة، وكل ساعة تدور دمى ميكانيكية ويدق الديك وتظهر الساعة الفلكية أطوار القمر والأبراج. كان بوابة المدينة الغربية في العصور الوسطى.",
+   "history": "بُني في القرن الثالث عشر بوابة، وأضيفت ساعته الفلكية في القرن السادس عشر.",
+   "importance": "رمز برن وتراث عالمي ضمن مدينتها القديمة.",
+   "facts": [
+    "ساعته فلكية بدمى متحركة",
+    "كان بوابة برن الغربية",
+    "في المدينة القديمة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/The_Zytglogge_clock_tower.jpg/1280px-The_Zytglogge_clock_tower.jpg",
+     "author": "Dmitry A. Mottl",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Zytglogge_clock_tower.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Zytglogge_01.jpg/1280px-Zytglogge_01.jpg",
+     "author": "Mike Lehmann, Mike Switzerland 13:37, 2 July 2006 (UTC)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Zytglogge_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Zytglogge"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-jungfraujoch",
+   "type": "landmark",
+   "name": "يونغفراويخ",
+   "nameEn": "Jungfraujoch",
+   "region": "برن",
+   "regionEn": "Bern",
+   "city": "يونغفراويخ",
+   "cityEn": "Jungfraujoch",
+   "category": "طبيعي",
+   "lat": 46.5472,
+   "lng": 7.9806,
+   "summary": "أعلى محطة قطار في أوروبا بين يونغفراو ومونش.",
+   "summaryEn": "Highest railway station in Europe between Jungfrau and Monch.",
+   "description": "يصل قطار مسنن عبر نفق في جبل إيغر إلى سرج جليدي على ارتفاع 3454 متراً، فيه مرصد سفينكس وقصر جليد وإطلالة على نهر أليتش وقمم الألب. يلقب بقمة أوروبا.",
+   "history": "افتُتح خط قطار يونغفراو عام 1912 بعد ستة عشر عاماً من الحفر.",
+   "importance": "قمة أوروبا بالقطار وتراث عالمي.",
+   "facts": [
+    "ارتفاعه 3454 متراً",
+    "أعلى محطة قطار أوروبية",
+    "افتُتح خطه عام 1912"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sphinx_et_Jungfrau_-_img_06980.jpg/1280px-Sphinx_et_Jungfrau_-_img_06980.jpg",
+     "author": "Pmau",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sphinx_et_Jungfrau_-_img_06980.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Sphinx_Observatory_Jungfraujoch_03.jpg/1280px-Sphinx_Observatory_Jungfraujoch_03.jpg",
+     "author": "Xxlstier",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sphinx_Observatory_Jungfraujoch_03.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jungfraujoch"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-staubbach-falls",
+   "type": "landmark",
+   "name": "شلال شتاوبباخ في لاوتربرونن",
+   "nameEn": "Staubbach Falls",
+   "region": "برن",
+   "regionEn": "Bern",
+   "city": "لاوتربرونن",
+   "cityEn": "Lauterbrunnen",
+   "category": "طبيعي",
+   "lat": 46.5897,
+   "lng": 7.9055,
+   "summary": "شلال يهبط من جرف وادي لاوتربرونن كرذاذ.",
+   "summaryEn": "Waterfall dropping as spray from Lauterbrunnen valley cliff.",
+   "description": "يهبط الشلال نحو 300 متر من جرف صخري فوق قرية لاوتربرونن في وادٍ جليدي تحيط به 72 شلالاً وقمم يونغفراو. ألهم غوته قصيدته الشهيرة عن أغنية الأرواح فوق الماء.",
+   "history": "يغذيه ذوبان ثلوج جبال وادي لاوتربرونن الجليدي.",
+   "importance": "أشهر شلالات وادي الشلالات السويسري.",
+   "facts": [
+    "ارتفاعه نحو 300 متر",
+    "في وادي لاوتربرونن",
+    "ألهم غوته قصيدة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Lauterbrunnen_Staubbach.jpg/1280px-Lauterbrunnen_Staubbach.jpg",
+     "author": "Adrian Michael",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lauterbrunnen_Staubbach.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Staubbachfall_in_Lauterbrunnen_BE.jpg/1280px-Staubbachfall_in_Lauterbrunnen_BE.jpg",
+     "author": "JoachimKohler-HB",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Staubbachfall_in_Lauterbrunnen_BE.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Staubbach_Falls"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-chapel-bridge",
+   "type": "landmark",
+   "name": "جسر تشابل في لوسرن",
+   "nameEn": "Chapel Bridge",
+   "region": "لوسرن",
+   "regionEn": "Lucerne",
+   "city": "لوسرن",
+   "cityEn": "Lucerne",
+   "category": "أثري",
+   "lat": 47.0517,
+   "lng": 8.3075,
+   "summary": "جسر خشبي مسقوف بلوحات تاريخية على نهر رويس.",
+   "summaryEn": "Roofed wooden bridge with historic paintings over the Reuss.",
+   "description": "يمتد الجسر الخشبي المزهر قطرياً عبر نهر رويس ببرج الماء الحجري، وتحت سقفه لوحات مثلثة تحكي تاريخ لوسرن وسويسرا. احترق جزء منه عام 1993 وأُعيد بناؤه، وهو أقدم جسر خشبي مسقوف في أوروبا.",
+   "history": "بُني في القرن الرابع عشر جزءاً من تحصينات لوسرن.",
+   "importance": "رمز لوسرن وسويسرا.",
+   "facts": [
+    "من القرن الرابع عشر",
+    "لوحاته تحت سقفه",
+    "بجواره برج الماء"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Kapellbruecke.JPG/1280px-Kapellbruecke.JPG",
+     "author": "Simon Koopmann",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kapellbruecke.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Luzern_Kapellbruecke.jpg/1280px-Luzern_Kapellbruecke.jpg",
+     "author": "Ikiwaner",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Luzern_Kapellbruecke.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kapellbr%C3%BCcke"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-mount-pilatus",
+   "type": "landmark",
+   "name": "جبل بيلاتوس",
+   "nameEn": "Mount Pilatus",
+   "region": "لوسرن",
+   "regionEn": "Lucerne",
+   "city": "لوسرن",
+   "cityEn": "Lucerne",
+   "category": "طبيعي",
+   "lat": 46.9739,
+   "lng": 8.2411,
+   "summary": "جبل لوسرن بقطاره المسنن الأشد انحداراً.",
+   "summaryEn": "Lucerne mountain with the steepest cogwheel railway.",
+   "description": "يطل الجبل على بحيرة لوسرن وقمم الألب، يصعده أشد قطار مسنن انحداراً في العالم من ألبناخشتاد وتلفريك من كرينس. تحكي أسطورة محلية أن التنانين سكنت كهوفه.",
+   "history": "افتُتح قطاره المسنن عام 1889 بميل يصل إلى 48 بالمئة.",
+   "importance": "جبل لوسرن الأشهر.",
+   "facts": [
+    "قطاره الأشد انحداراً عالمياً",
+    "يطل على بحيرة لوسرن",
+    "افتُتح قطاره عام 1889"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Luzern_-_Mount_Pilatus_-_March_2019_%2801%29.jpg/1280px-Luzern_-_Mount_Pilatus_-_March_2019_%2801%29.jpg",
+     "author": "Liridon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Luzern_-_Mount_Pilatus_-_March_2019_(01).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Luzern_-_Mount_Pilatus_-_March_2019_%2802%29.jpg/1280px-Luzern_-_Mount_Pilatus_-_March_2019_%2802%29.jpg",
+     "author": "Liridon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Luzern_-_Mount_Pilatus_-_March_2019_(02).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pilatus_(mountain)"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-grossmunster",
+   "type": "landmark",
+   "name": "كنيسة غروسمونستر في زيورخ",
+   "nameEn": "Grossmunster",
+   "region": "زيورخ",
+   "regionEn": "Zurich",
+   "city": "زيورخ",
+   "cityEn": "Zurich",
+   "category": "ديني",
+   "lat": 47.3701,
+   "lng": 8.544,
+   "summary": "كنيسة زيورخ الرومانسكية ببرجيها التوأم.",
+   "summaryEn": "Zurich Romanesque church with twin towers.",
+   "description": "يعلو البرجان التوأم نهر ليمات ومدينة زيورخ القديمة، ومنها أطلق تسفينغلي الإصلاح البروتستانتي السويسري في القرن السادس عشر. نوافذها الزجاجية من أعمال شاغال وبولكه.",
+   "history": "بُنيت رومانسكية في القرنين الثاني عشر والثالث عشر على موقع كنيسة أقدم.",
+   "importance": "رمز زيورخ ومركز الإصلاح السويسري.",
+   "facts": [
+    "برجاها توأم على ليمات",
+    "منها بدأ إصلاح تسفينغلي",
+    "نوافذها لشاغال"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Grossm%C3%BCnster_and_Limmat_River%2C_Zurich%2C_20250330_1239_7931.jpg/1280px-Grossm%C3%BCnster_and_Limmat_River%2C_Zurich%2C_20250330_1239_7931.jpg",
+     "author": "Jakub Hałun",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Grossm%C3%BCnster_and_Limmat_River,_Zurich,_20250330_1239_7931.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Z%C3%BCrich_Switzerland-Grossm%C3%BCnster-01.jpg/1280px-Z%C3%BCrich_Switzerland-Grossm%C3%BCnster-01.jpg",
+     "author": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_Switzerland-Grossm%C3%BCnster-01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Grossm%C3%BCnster"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-jet-deau",
+   "type": "landmark",
+   "name": "نافورة جيه دو في جنيف",
+   "nameEn": "Jet d Eau",
+   "region": "جنيف",
+   "regionEn": "Geneva",
+   "city": "جنيف",
+   "cityEn": "Geneva",
+   "category": "ثقافي",
+   "lat": 46.2072,
+   "lng": 6.1561,
+   "summary": "نافورة بحيرة جنيف العملاقة ورمز المدينة.",
+   "summaryEn": "Geneva lake giant fountain and city symbol.",
+   "description": "تقذف النافورة الماء 140 متراً فوق بحيرة جنيف عند مصب نهر الرون، ترى من ضفتي المدينة وطائراتها. بدأت صمام أمان هيدروليكياً في القرن التاسع عشر وصارت رمز جنيف الأول.",
+   "history": "نشأت عام 1886 صماماً لمحطة هيدروليكية ونُقلت لموقعها الحالي عام 1951.",
+   "importance": "رمز جنيف على بحيرتها.",
+   "facts": [
+    "ارتفاع مائها 140 متراً",
+    "عند مصب الرون",
+    "نشأت عام 1886"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Jet_d%27eau_de_Gen%C3%A8ve_%28swiss%29.jpg/1280px-Jet_d%27eau_de_Gen%C3%A8ve_%28swiss%29.jpg",
+     "author": "Wikibusters",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jet_d%27eau_de_Gen%C3%A8ve_(swiss).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Jet_d%27eau%2C_Geneva.jpg/1280px-Jet_d%27eau%2C_Geneva.jpg",
+     "author": "John Samuel",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Jet_d%27eau,_Geneva.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jet_d%27Eau"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-chillon-castle",
+   "type": "landmark",
+   "name": "قلعة شيون",
+   "nameEn": "Chillon Castle",
+   "region": "فو",
+   "regionEn": "Vaud",
+   "city": "فيتو",
+   "cityEn": "Veytaux",
+   "category": "أثري",
+   "lat": 46.4142,
+   "lng": 6.9275,
+   "summary": "قلعة جزيرة على بحيرة جنيف قرب مونترو.",
+   "summaryEn": "Island castle on Lake Geneva near Montreux.",
+   "description": "تقف القلعة الحجرية على صخرة في بحيرة جنيف بين مونترو والجبال، بأبراجها وقاعاتها وسجنها الذي خلده بايرون في قصيدة سجين شيون. كانت حصن كونتات سافوي للتحكم بطريق البحيرة.",
+   "history": "بُنيت بصورتها الحالية في القرن الثالث عشر لكونتات سافوي.",
+   "importance": "أشهر قلاع سويسرا وملهمة بايرون.",
+   "facts": [
+    "على جزيرة ببحيرة جنيف",
+    "قرب مونترو",
+    "خلدها بايرون بقصيدة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg/1280px-001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg",
+     "author": "Giles Laurent",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Chillon_Castle_08.jpg/1280px-Chillon_Castle_08.jpg",
+     "author": "SimonWaldherr",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chillon_Castle_08.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chillon_Castle"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-lausanne-cathedral",
+   "type": "landmark",
+   "name": "كاتدرائية لوزان",
+   "nameEn": "Lausanne Cathedral",
+   "region": "فو",
+   "regionEn": "Vaud",
+   "city": "لوزان",
+   "cityEn": "Lausanne",
+   "category": "ديني",
+   "lat": 46.5225,
+   "lng": 6.6356,
+   "summary": "كاتدرائية قوطية تطل على لوزان وبحيرة جنيف.",
+   "summaryEn": "Gothic cathedral above Lausanne and Lake Geneva.",
+   "description": "تعلو الكاتدرائية القوطية تل المدينة القديمة في لوزان، بوابتها الملونة ونافذتها الوردية من أجمل عمارة سويسرا القوطية، وينادي حارس ليلي من برجها كل ساعة كما منذ قرون.",
+   "history": "بُنيت في القرنين الثاني عشر والثالث عشر وكُرست عام 1275.",
+   "importance": "أهم كاتدرائيات سويسرا القوطية.",
+   "facts": [
+    "كُرست عام 1275",
+    "فيها حارس ليلي ينادي الساعات",
+    "تطل على بحيرة جنيف"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Lausanne_Cathedral_%28february_2025%29.jpg/1280px-Lausanne_Cathedral_%28february_2025%29.jpg",
+     "author": "Jufu03",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lausanne_Cathedral_(february_2025).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Lausanne-Cathedral-2022-04-23.jpg/1280px-Lausanne-Cathedral-2022-04-23.jpg",
+     "author": "Zikai Liu",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lausanne-Cathedral-2022-04-23.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lausanne_Cathedral"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-lake-lugano",
+   "type": "landmark",
+   "name": "بحيرة لوغانو",
+   "nameEn": "Lake Lugano",
+   "region": "تيتشينو",
+   "regionEn": "Ticino",
+   "city": "لوغانو",
+   "cityEn": "Lugano",
+   "category": "طبيعي",
+   "lat": 45.9833,
+   "lng": 8.9667,
+   "summary": "بحيرة تيتشينو بين جبال ونخيل على حدود إيطاليا.",
+   "summaryEn": "Ticino lake between mountains and palms on the Italian border.",
+   "description": "تمتد البحيرة متعرجة بين جبال مونتي بري وسان سالفاتوري، على ضفافها لوغانو بأروقتها ونخيلها وقرى صيد إيطالية الروح. مناخها المتوسطي يجعلها ريفيرا سويسرا.",
+   "history": "نحتها جليديات الألب الجنوبية وتصب في بحيرة ماجوري عبر نهر تريزا.",
+   "importance": "ريفيرا سويسرا الإيطالية.",
+   "facts": [
+    "في كانتون تيتشينو",
+    "على حدود إيطاليا",
+    "مناخها متوسطي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lake_Lugano_Switzerland.jpg/1280px-Lake_Lugano_Switzerland.jpg",
+     "author": "Amin",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Lugano_Switzerland.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Lake_Lugano_from_Monte_Bre_%283%29.jpg/1280px-Lake_Lugano_from_Monte_Bre_%283%29.jpg",
+     "author": "Armineaghayan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Lugano_from_Monte_Bre_(3).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lake_Lugano"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-landwasser-viaduct",
+   "type": "landmark",
+   "name": "جسر لاندفاسر",
+   "nameEn": "Landwasser Viaduct",
+   "region": "غراوبوندن",
+   "regionEn": "Graubunden",
+   "city": "فيلسور",
+   "cityEn": "Filisur",
+   "category": "ثقافي",
+   "lat": 46.6808,
+   "lng": 9.6758,
+   "summary": "جسر سكة حديد حجري مقوس يدخل نفقاً في الجبل.",
+   "summaryEn": "Curved stone railway viaduct entering a mountain tunnel.",
+   "description": "يعبر قطار برنينا الجسر الحجري ذا الأقواس الستة فوق وادي لاندفاسر ويدخل مباشرة نفقاً في الجرف المقابل، في مشهد صار أيقونة سكك الألب. هو جزء من خط رايتيان المصنف تراثاً عالمياً.",
+   "history": "اكتمل عام 1902 وارتفاعه نحو 65 متراً فوق النهر.",
+   "importance": "أيقونة قطارات الألب وتراث عالمي.",
+   "facts": [
+    "اكتمل عام 1902",
+    "أقواسه ستة",
+    "يدخل نفقاً في الجرف"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/RhB_Ge_4-4_III_UNESCO_Weltkulturerbe_auf_Landwasserviadukt.jpg/1280px-RhB_Ge_4-4_III_UNESCO_Weltkulturerbe_auf_Landwasserviadukt.jpg",
+     "author": "Kabelleger / David Gubler (http://www.bahnbilder.ch)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:RhB_Ge_4-4_III_UNESCO_Weltkulturerbe_auf_Landwasserviadukt.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/CH_Landwasser_2.jpg/1280px-CH_Landwasser_2.jpg",
+     "author": "Daniel Schwen",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:CH_Landwasser_2.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Landwasser_Viaduct"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-lake-st-moritz",
+   "type": "landmark",
+   "name": "بحيرة سانت موريتز",
+   "nameEn": "Lake St Moritz",
+   "region": "غراوبوندن",
+   "regionEn": "Graubunden",
+   "city": "سانت موريتز",
+   "cityEn": "St Moritz",
+   "category": "طبيعي",
+   "lat": 46.4944,
+   "lng": 9.8458,
+   "summary": "بحيرة إنجادين الجبلية في منتجع سانت موريتز.",
+   "summaryEn": "Engadine mountain lake in St Moritz resort.",
+   "description": "تحيط الغابات والقمم ببحيرة سانت موريتز في وادي إنجادين العالي، تتجمد شتاءً فتقام عليها سباقات خيل وبولو على الجليد، وصيفاً تبحر فيها القوارب الشراعية. استضافت سانت موريتز الأولمبياد الشتوي مرتين.",
+   "history": "نشأت سانت موريتز منتجعاً شتوياً منذ سبعينيات القرن التاسع عشر.",
+   "importance": "قلب منتجع سانت موريتز الأولمبي.",
+   "facts": [
+    "تتجمد شتاءً للسباقات",
+    "في وادي إنجادين",
+    "استضافت الأولمبياد الشتوي مرتين"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Blick_%C3%BCber_den_Sankt_Moritzersee_auf_Sankt_Moritz.jpg/1280px-Blick_%C3%BCber_den_Sankt_Moritzersee_auf_Sankt_Moritz.jpg",
+     "author": "JoachimKohler-HB",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_den_Sankt_Moritzersee_auf_Sankt_Moritz.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/St._Moritzersee_2006.jpg/1280px-St._Moritzersee_2006.jpg",
+     "author": "Snowdog",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:St._Moritzersee_2006.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lake_St._Moritz"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-rhine-falls",
+   "type": "landmark",
+   "name": "شلالات الراين",
+   "nameEn": "Rhine Falls",
+   "region": "شافهاوزن",
+   "regionEn": "Schaffhausen",
+   "city": "نويهاوزن",
+   "cityEn": "Neuhausen am Rheinfall",
+   "category": "طبيعي",
+   "lat": 47.6772,
+   "lng": 8.6158,
+   "summary": "أقوى شلالات أوروبا على نهر الراين.",
+   "summaryEn": "Most powerful waterfall in Europe on the Rhine.",
+   "description": "يندفع نهر الراين بعرض 150 متراً فوق صخور جيرية قرب شافهاوزن، تقترب القوارب من رذاذه وتصعد منصات إلى صخرته الوسطى. تشكل في نهاية العصر الجليدي قبل نحو 15 ألف سنة.",
+   "history": "تشكلت الشلالات بعد ذوبان جليديات العصر الجليدي الأخير.",
+   "importance": "أقوى شلالات أوروبا.",
+   "facts": [
+    "عرضها نحو 150 متراً",
+    "على نهر الراين",
+    "قرب شافهاوزن"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Chutes_du_Rhin_-_Octobre_2021.jpg/1280px-Chutes_du_Rhin_-_Octobre_2021.jpg",
+     "author": "Christian David",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chutes_du_Rhin_-_Octobre_2021.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Neuhausen_am_Rheinfall.jpg/1280px-Neuhausen_am_Rheinfall.jpg",
+     "author": "Jörg Braukmann",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Neuhausen_am_Rheinfall.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rhine_Falls"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "ch-baur-au-lac",
+   "type": "hotel",
+   "name": "فندق بور أو لاك زيورخ",
+   "nameEn": "Baur au Lac",
+   "region": "زيورخ",
+   "regionEn": "Zurich",
+   "city": "زيورخ",
+   "cityEn": "Zurich",
+   "category": "فندق",
+   "lat": 47.3671,
+   "lng": 8.5393,
+   "summary": "فندق حدائق تاريخي على بحيرة زيورخ.",
+   "summaryEn": "Historic garden hotel on Lake Zurich.",
+   "description": "يقع فندق بور أو لاك زيورخ في زيورخ ضمن منطقة زيورخ، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في زيورخ يستقبل زوار منطقة زيورخ.",
+   "importance": "خيار إقامة لزوار زيورخ ومعالم زيورخ.",
+   "facts": [
+    "يقع في زيورخ",
+    "ضمن منطقة زيورخ",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Baur_au_Lac_ZH.JPG/1280px-Baur_au_Lac_ZH.JPG",
+     "author": "Adrian Michael",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Baur_au_Lac_ZH.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Baur_au_Lac"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-beau-rivage-geneva",
+   "type": "hotel",
+   "name": "فندق بو ريفاج جنيف",
+   "nameEn": "Beau-Rivage Geneva",
+   "region": "جنيف",
+   "regionEn": "Geneva",
+   "city": "جنيف",
+   "cityEn": "Geneva",
+   "category": "فندق",
+   "lat": 46.2092,
+   "lng": 6.1498,
+   "summary": "فندق قصر تاريخي على ضفة بحيرة جنيف.",
+   "summaryEn": "Historic palace hotel on Lake Geneva shore.",
+   "description": "يقع فندق بو ريفاج جنيف في جنيف ضمن منطقة جنيف، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في جنيف يستقبل زوار منطقة جنيف.",
+   "importance": "خيار إقامة لزوار جنيف ومعالم جنيف.",
+   "facts": [
+    "يقع في جنيف",
+    "ضمن منطقة جنيف",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/H%C3%B4tel_Beau-Rivage.jpg/1280px-H%C3%B4tel_Beau-Rivage.jpg",
+     "author": "Fanny Schertzer",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Beau-Rivage.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Beau-Rivage_Geneva"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-victoria-jungfrau",
+   "type": "hotel",
+   "name": "فندق فيكتوريا يونغفراو إنترلاكن",
+   "nameEn": "Victoria-Jungfrau Grand Hotel and Spa",
+   "region": "برن",
+   "regionEn": "Bern",
+   "city": "إنترلاكن",
+   "cityEn": "Interlaken",
+   "category": "فندق",
+   "lat": 46.6866,
+   "lng": 7.8575,
+   "summary": "فندق قصر في إنترلاكن يطل على يونغفراو.",
+   "summaryEn": "Palace hotel in Interlaken facing the Jungfrau.",
+   "description": "يقع فندق فيكتوريا يونغفراو إنترلاكن في إنترلاكن ضمن منطقة برن، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في إنترلاكن يستقبل زوار منطقة برن.",
+   "importance": "خيار إقامة لزوار إنترلاكن ومعالم برن.",
+   "facts": [
+    "يقع في إنترلاكن",
+    "ضمن منطقة برن",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Victoria_Jungfrau.jpg/1280px-Victoria_Jungfrau.jpg",
+     "author": "WWil619",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Victoria_Jungfrau.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Victoria-Jungfrau_Grand_Hotel_%26_Spa"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-montreux-palace",
+   "type": "hotel",
+   "name": "فيرمونت لو مونترو بالاس",
+   "nameEn": "Fairmont Le Montreux Palace",
+   "region": "فو",
+   "regionEn": "Vaud",
+   "city": "مونترو",
+   "cityEn": "Montreux",
+   "category": "فندق",
+   "lat": 46.4384,
+   "lng": 6.9074,
+   "summary": "فندق قصر على كورنيش بحيرة جنيف في مونترو.",
+   "summaryEn": "Palace hotel on Lake Geneva promenade in Montreux.",
+   "description": "يقع فيرمونت لو مونترو بالاس في مونترو ضمن منطقة فو، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في مونترو يستقبل زوار منطقة فو.",
+   "importance": "خيار إقامة لزوار مونترو ومعالم فو.",
+   "facts": [
+    "يقع في مونترو",
+    "ضمن منطقة فو",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/H%C3%B4tel_Fairmont_Le_Montreux_Palace_01.jpg/1280px-H%C3%B4tel_Fairmont_Le_Montreux_Palace_01.jpg",
+     "author": "Llez",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Fairmont_Le_Montreux_Palace_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Fairmont_Le_Montreux_Palace"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-kulm-st-moritz",
+   "type": "hotel",
+   "name": "فندق كولم سانت موريتز",
+   "nameEn": "Kulm Hotel St Moritz",
+   "region": "غراوبوندن",
+   "regionEn": "Graubunden",
+   "city": "سانت موريتز",
+   "cityEn": "St Moritz",
+   "category": "فندق",
+   "lat": 46.4991,
+   "lng": 9.8417,
+   "summary": "فندق سانت موريتز التاريخي فوق البحيرة.",
+   "summaryEn": "Historic St Moritz hotel above the lake.",
+   "description": "يقع فندق كولم سانت موريتز في سانت موريتز ضمن منطقة غراوبوندن، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سانت موريتز يستقبل زوار منطقة غراوبوندن.",
+   "importance": "خيار إقامة لزوار سانت موريتز ومعالم غراوبوندن.",
+   "facts": [
+    "يقع في سانت موريتز",
+    "ضمن منطقة غراوبوندن",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Kulm_Hotel_Sankt_Moritz_2022-09-25_01.jpg/1280px-Kulm_Hotel_Sankt_Moritz_2022-09-25_01.jpg",
+     "author": "Leonhard Lenz",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kulm_Hotel_Sankt_Moritz_2022-09-25_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kulm_Hotel_St._Moritz"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-gstaad-palace",
+   "type": "hotel",
+   "name": "فندق غشتاد بالاس",
+   "nameEn": "Gstaad Palace",
+   "region": "برن",
+   "regionEn": "Bern",
+   "city": "غشتاد",
+   "cityEn": "Gstaad",
+   "category": "فندق",
+   "lat": 46.4732,
+   "lng": 7.2897,
+   "summary": "فندق قلعة فوق قرية غشتاد الألبية.",
+   "summaryEn": "Castle-like hotel above the Alpine village of Gstaad.",
+   "description": "يقع فندق غشتاد بالاس في غشتاد ضمن منطقة برن، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في غشتاد يستقبل زوار منطقة برن.",
+   "importance": "خيار إقامة لزوار غشتاد ومعالم برن.",
+   "facts": [
+    "يقع في غشتاد",
+    "ضمن منطقة برن",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/The_Gstaad_Palace.jpg/1280px-The_Gstaad_Palace.jpg",
+     "author": "Samuel Barlow",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Gstaad_Palace.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gstaad_Palace"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ch-schweizerhof-lucerne",
+   "type": "hotel",
+   "name": "فندق شفايتسرهوف لوسرن",
+   "nameEn": "Hotel Schweizerhof Lucerne",
+   "region": "لوسرن",
+   "regionEn": "Lucerne",
+   "city": "لوسرن",
+   "cityEn": "Lucerne",
+   "category": "فندق",
+   "lat": 47.0543,
+   "lng": 8.3102,
+   "summary": "فندق تاريخي على كورنيش بحيرة لوسرن.",
+   "summaryEn": "Historic hotel on Lake Lucerne promenade.",
+   "description": "يقع فندق شفايتسرهوف لوسرن في لوسرن ضمن منطقة لوسرن، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في لوسرن يستقبل زوار منطقة لوسرن.",
+   "importance": "خيار إقامة لزوار لوسرن ومعالم لوسرن.",
+   "facts": [
+    "يقع في لوسرن",
+    "ضمن منطقة لوسرن",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Hotel_Schweizerhof_Lucerne_2014-10-10.jpg/1280px-Hotel_Schweizerhof_Lucerne_2014-10-10.jpg",
+     "author": "최광모",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Schweizerhof_Lucerne_2014-10-10.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hotel_Schweizerhof_Luzern"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "ch-schloss-schauenstein-furstenau",
+   "type": "restaurant",
+   "name": "مطعم شلوس شاوينشتاين",
+   "nameEn": "Schloss Schauenstein",
+   "region": "غراوبوندن",
+   "regionEn": "Graubunden",
+   "city": "فورستيناو",
+   "cityEn": "Fürstenau",
+   "category": "مطبخ إبداعي",
+   "cuisine": "مطبخ إبداعي",
+   "cuisineEn": "Creative",
+   "lat": 46.723,
+   "lng": 9.442,
+   "summary": "مطبخ إبداعي في فورستيناو، من الأبرز موثقاً في دليل ميشلان.",
+   "summaryEn": "Creative restaurant in Fürstenau, among the documented standouts in the MICHELIN Guide.",
+   "description": "يقع مطعم شلوس شاوينشتاين في فورستيناو ضمن منطقة غراوبوندن، ويقدم مطبخ إبداعي. يُعد من الأبرز موثقاً وفق المصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في فورستيناو يستقبل زوار منطقة غراوبوندن.",
+   "importance": "خيار طعام موثق لزوار فورستيناو ومعالم غراوبوندن.",
+   "facts": [
+    "يقع في فورستيناو",
+    "المطبخ: مطبخ إبداعي",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Switzerland 2026",
+     "url": "https://amuse-media.com/en/lists/michelin-guide-switzerland-2026-full-list"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "ch-hotel-de-ville-crissier",
+   "type": "restaurant",
+   "name": "مطعم أوتيل دو فيل",
+   "nameEn": "Restaurant de l'Hôtel de Ville",
+   "region": "فو",
+   "regionEn": "Vaud",
+   "city": "كريسييه",
+   "cityEn": "Crissier",
+   "category": "مطبخ فرنسي راقٍ",
+   "cuisine": "مطبخ فرنسي راقٍ",
+   "cuisineEn": "Fine French",
+   "lat": 46.553,
+   "lng": 6.582,
+   "summary": "مطبخ فرنسي راقٍ في كريسييه، من الأبرز موثقاً في دليل ميشلان.",
+   "summaryEn": "Fine French restaurant in Crissier, among the documented standouts in the MICHELIN Guide.",
+   "description": "يقع مطعم أوتيل دو فيل في كريسييه ضمن منطقة فو، ويقدم مطبخ فرنسي راقٍ. يُعد من الأبرز موثقاً وفق المصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في كريسييه يستقبل زوار منطقة فو.",
+   "importance": "خيار طعام موثق لزوار كريسييه ومعالم فو.",
+   "facts": [
+    "يقع في كريسييه",
+    "المطبخ: مطبخ فرنسي راقٍ",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Switzerland 2026",
+     "url": "https://amuse-media.com/en/lists/michelin-guide-switzerland-2026-full-list"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "ch-ecco-ascona",
+   "type": "restaurant",
+   "name": "مطعم إيكو أسكونا",
+   "nameEn": "Ecco Ascona",
+   "region": "تيتشينو",
+   "regionEn": "Ticino",
+   "city": "أسكونا",
+   "cityEn": "Ascona",
+   "category": "مطبخ إبداعي",
+   "cuisine": "مطبخ إبداعي",
+   "cuisineEn": "Creative",
+   "lat": 46.155,
+   "lng": 8.771,
+   "summary": "مطبخ إبداعي في أسكونا، من الأبرز موثقاً في دليل ميشلان.",
+   "summaryEn": "Creative restaurant in Ascona, among the documented standouts in the MICHELIN Guide.",
+   "description": "يقع مطعم إيكو أسكونا في أسكونا ضمن منطقة تيتشينو، ويقدم مطبخ إبداعي. يُعد من الأبرز موثقاً وفق المصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في أسكونا يستقبل زوار منطقة تيتشينو.",
+   "importance": "خيار طعام موثق لزوار أسكونا ومعالم تيتشينو.",
+   "facts": [
+    "يقع في أسكونا",
+    "المطبخ: مطبخ إبداعي",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Switzerland 2026",
+     "url": "https://amuse-media.com/en/lists/michelin-guide-switzerland-2026-full-list"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الفرنك السويسري (CHF)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
+}

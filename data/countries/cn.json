@@ -1522,5 +1522,139 @@
    "googleRating": null,
    "bookingStatus": null
   }
+ ],
+ "restaurants": [
+  {
+   "id": "cn-meet-the-bund-shanghai",
+   "type": "restaurant",
+   "name": "مطعم ميت ذا باند",
+   "nameEn": "Meet the Bund",
+   "region": "شنغهاي",
+   "regionEn": "Shanghai",
+   "city": "شنغهاي",
+   "cityEn": "Shanghai",
+   "category": "مطبخ صيني معاصر",
+   "cuisine": "مطبخ صيني معاصر",
+   "cuisineEn": "Contemporary Chinese",
+   "lat": 31.236,
+   "lng": 121.485,
+   "summary": "مطعم صيني معاصر عند باند شنغهاي مدرج في قائمة آسيا لأفضل 50 مطعماً.",
+   "summaryEn": "Contemporary Chinese restaurant at the Bund in Shanghai listed in Asia's 50 Best Restaurants.",
+   "description": "يقع مطعم ميت ذا باند في شنغهاي ضمن منطقة شنغهاي، ويقدم مطبخ صيني معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في شنغهاي يستقبل زوار منطقة شنغهاي.",
+   "importance": "خيار طعام موثق لزوار شنغهاي ومعالم شنغهاي.",
+   "facts": [
+    "يقع في شنغهاي",
+    "المطبخ: مطبخ صيني معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Asia's 50 Best Restaurants 2025",
+     "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "اليوان الصيني (CNY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "cn-fu-he-hui-shanghai",
+   "type": "restaurant",
+   "name": "مطعم فو هي هوي",
+   "nameEn": "Fu He Hui",
+   "region": "شنغهاي",
+   "regionEn": "Shanghai",
+   "city": "شنغهاي",
+   "cityEn": "Shanghai",
+   "category": "مطبخ صيني نباتي راقٍ",
+   "cuisine": "مطبخ صيني نباتي راقٍ",
+   "cuisineEn": "Refined vegetarian Chinese",
+   "lat": 31.219,
+   "lng": 121.442,
+   "summary": "مطعم صيني نباتي راقٍ في شنغهاي مدرج في قائمة آسيا لأفضل 50 مطعماً.",
+   "summaryEn": "Refined vegetarian Chinese restaurant in Shanghai listed in Asia's 50 Best Restaurants.",
+   "description": "يقع مطعم فو هي هوي في شنغهاي ضمن منطقة شنغهاي، ويقدم مطبخ صيني نباتي راقٍ. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في شنغهاي يستقبل زوار منطقة شنغهاي.",
+   "importance": "خيار طعام موثق لزوار شنغهاي ومعالم شنغهاي.",
+   "facts": [
+    "يقع في شنغهاي",
+    "المطبخ: مطبخ صيني نباتي راقٍ",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Asia's 50 Best Restaurants 2025",
+     "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "اليوان الصيني (CNY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "cn-lamdre-beijing",
+   "type": "restaurant",
+   "name": "مطعم لامدري",
+   "nameEn": "Lamdre",
+   "region": "بكين",
+   "regionEn": "Beijing",
+   "city": "بكين",
+   "cityEn": "Beijing",
+   "category": "مطبخ صيني نباتي معاصر",
+   "cuisine": "مطبخ صيني نباتي معاصر",
+   "cuisineEn": "Contemporary vegetarian Chinese",
+   "lat": 39.933,
+   "lng": 116.455,
+   "summary": "مطعم صيني نباتي معاصر في بكين مدرج في قائمة آسيا لأفضل 50 مطعماً.",
+   "summaryEn": "Contemporary vegetarian Chinese restaurant in Beijing listed in Asia's 50 Best Restaurants.",
+   "description": "يقع مطعم لامدري في بكين ضمن منطقة بكين، ويقدم مطبخ صيني نباتي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في بكين يستقبل زوار منطقة بكين.",
+   "importance": "خيار طعام موثق لزوار بكين ومعالم بكين.",
+   "facts": [
+    "يقع في بكين",
+    "المطبخ: مطبخ صيني نباتي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Asia's 50 Best Restaurants 2025",
+     "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "اليوان الصيني (CNY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
  ]
 }
