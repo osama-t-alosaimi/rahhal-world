@@ -1,0 +1,1704 @@
+{
+ "code": "gb",
+ "name": "بريطانيا",
+ "nameEn": "United Kingdom",
+ "capital": "لندن",
+ "capitalEn": "London",
+ "currency": "الجنيه الإسترليني (GBP)",
+ "language": "الإنجليزية",
+ "tagline": "لندن والقلاع والمرتفعات الخضراء",
+ "taglineEn": "London, castles and green highlands",
+ "about": "بريطانيا (المملكة المتحدة) دولة جزرية في شمال غرب أوروبا عاصمتها لندن وعملتها الجنيه الإسترليني ولغتها الإنجليزية، وتضم إنجلترا واسكتلندا وويلز وأيرلندا الشمالية. تجمع قصوراً وقلاعاً وكاتدرائيات عريقة ومتاحف عالمية وريفاً أخضر وبحيرات ومرتفعات اسكتلندية وسواحل صخرية، وتاريخها الملكي والبرلماني والصناعي ترك أثراً عالمياً.",
+ "aboutEn": "The United Kingdom is an island country in north-west Europe whose capital is London, currency the pound sterling and language English, comprising England, Scotland, Wales and Northern Ireland. It combines palaces, castles, cathedrals, world museums, green countryside, lakes, Scottish highlands and rocky coasts.",
+ "heritage": [
+  {
+   "title": "القصور والقلاع الملكية",
+   "text": "برج لندن وقصر باكنغهام وقلاع إدنبرة وكونوي وويلز: حصون وقصور تحكي ألف عام من الملكية."
+  },
+  {
+   "title": "الكاتدرائيات والمدن التاريخية",
+   "text": "كانتربري ويورك مينستر وويستمنستر وباث الرومانية، ومدن جامعية وبلدات حجرية في الريف."
+  },
+  {
+   "title": "الريف والبحيرات والمرتفعات",
+   "text": "منطقة البحيرات وسنودونيا ومرتفعات اسكتلندا وجزيرة سكاي وطريق العمالقة البازلتي في أيرلندا الشمالية."
+  },
+  {
+   "title": "المتاحف والثقافة",
+   "text": "المتحف البريطاني ومتاحف لندن المجانية، ومسرح شكسبير، وموسيقى وأدب أثرا في العالم."
+  },
+  {
+   "title": "الزي التقليدي",
+   "text": "في اسكتلندا الكيلت الترتان المخطط بنقوش العشائر مع مزمار القربة، وفي ويلز الزي التقليدي بقبعة سوداء عالية وشال، والحرس الملكي بقبعات الفراء السوداء في لندن."
+  },
+  {
+   "title": "الأكلات: السمك والبطاطا والشاي",
+   "text": "السمك والبطاطا المقلية، وفطور إنجليزي كامل، وشاي بعد الظهر بالسكونز والمربى، وفطائر اللحم، وهاغيس اسكتلندي، وجبن تشيدر وستيلتون."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – United Kingdom",
+   "url": "https://whc.unesco.org/en/statesparties/gb"
+  },
+  {
+   "name": "VisitBritain – Official tourism",
+   "url": "https://www.visitbritain.com/en"
+  },
+  {
+   "name": "Wikipedia – United Kingdom",
+   "url": "https://en.wikipedia.org/wiki/United_Kingdom"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tower_Bridge_at_Dawn.jpg/1280px-Tower_Bridge_at_Dawn.jpg",
+   "author": "Fuzzypiggy",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+   "placeName": "جسر البرج"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tower_of_London_from_the_Shard_%288515883950%29.jpg/1280px-Tower_of_London_from_the_Shard_%288515883950%29.jpg",
+   "author": "[Duncan] from Nottingham, UK",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Tower_of_London_from_the_Shard_(8515883950).jpg",
+   "placeName": "برج لندن"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg/1280px-Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+   "author": "ThatsTheBoss",
+   "license": "CC0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+   "placeName": "قصر وستمنستر وبيغ بن"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg/1280px-Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg",
+   "author": "Julian Herzog",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_London_Morning_2020_01_(cropped).jpg",
+   "placeName": "قصر باكنغهام"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/British_Museum_from_NE_2.JPG/1280px-British_Museum_from_NE_2.JPG",
+   "author": "Ham",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2.JPG",
+   "placeName": "المتحف البريطاني"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Canterbury_Cathedral_evening_%284902497028%29.jpg/1280px-Canterbury_Cathedral_evening_%284902497028%29.jpg",
+   "author": "Tony Hisgett from Birmingham, UK",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Canterbury_Cathedral_evening_(4902497028).jpg",
+   "placeName": "كاتدرائية كانتربري"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/1280px-Stonehenge2007_07_30.jpg",
+   "author": "garethwiscombe",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+   "placeName": "ستونهنج"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Roman_Baths_in_Bath_Spa%2C_England_-_July_2006.jpg/1280px-Roman_Baths_in_Bath_Spa%2C_England_-_July_2006.jpg",
+   "author": "Diliff",
+   "license": "CC BY 2.5",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Roman_Baths_in_Bath_Spa,_England_-_July_2006.jpg",
+   "placeName": "الحمامات الرومانية في باث"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/York_Minster_%282797690%29.jpg/1280px-York_Minster_%282797690%29.jpg",
+   "author": "FEGreene",
+   "license": "CC0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:York_Minster_(2797690).jpg",
+   "placeName": "كاتدرائية يورك مينستر"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Windermere_Lake_District_from_hill.JPG/1280px-Windermere_Lake_District_from_hill.JPG",
+   "author": "Abbasi1111",
+   "license": "CC BY 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Windermere_Lake_District_from_hill.JPG",
+   "placeName": "بحيرة ويندرمير ومنطقة البحيرات"
+  }
+ ],
+ "regions": [
+  {
+   "name": "لندن",
+   "nameEn": "London",
+   "capital": "لندن",
+   "capitalEn": "London",
+   "about": "عاصمة بريطانيا على نهر التايمز، فيها البرلمان وبيغ بن وقصر باكنغهام وبرج لندن وجسر البرج والمتحف البريطاني وأحياء وحدائق تاريخية.",
+   "lat": 51.5074,
+   "lng": -0.1278,
+   "tagline": "العاصمة على نهر التايمز",
+   "taglineEn": "The capital on the Thames",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tower_Bridge_at_Dawn.jpg/1280px-Tower_Bridge_at_Dawn.jpg",
+     "author": "Fuzzypiggy",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+     "placeName": "جسر البرج"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tower_of_London_from_the_Shard_%288515883950%29.jpg/1280px-Tower_of_London_from_the_Shard_%288515883950%29.jpg",
+     "author": "[Duncan] from Nottingham, UK",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tower_of_London_from_the_Shard_(8515883950).jpg",
+     "placeName": "برج لندن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg/1280px-Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+     "author": "ThatsTheBoss",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+     "placeName": "قصر وستمنستر وبيغ بن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg/1280px-Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg",
+     "author": "Julian Herzog",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_London_Morning_2020_01_(cropped).jpg",
+     "placeName": "قصر باكنغهام"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أناقة لندن والحرس الملكي",
+     "text": "معاطف وبدلات أنيقة في المدينة، وحرس الملك بمعاطف حمراء وقبعات فراء سوداء في مراسم تبديل الحرس."
+    },
+    "food": {
+     "title": "شاي بعد الظهر",
+     "text": "شاي بالحليب مع سكونز ومربى وكريمة، وسمك وبطاطا في الحانات، وأسواق طعام عالمية في كل حي."
+    }
+   }
+  },
+  {
+   "name": "جنوب شرق إنجلترا",
+   "nameEn": "South East England",
+   "capital": "كانتربري",
+   "capitalEn": "Canterbury",
+   "about": "جنوب شرق إنجلترا بين لندن وساحل المانش، فيه كانتربري ودوفر بجروفها البيضاء وبرايتون وبلدات تاريخية وريف كنت الأخضر.",
+   "lat": 51.2802,
+   "lng": 1.0789,
+   "tagline": "كاتدرائية كانتربري وساحل المانش",
+   "taglineEn": "Canterbury Cathedral and the Channel coast",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Canterbury_Cathedral_evening_%284902497028%29.jpg/1280px-Canterbury_Cathedral_evening_%284902497028%29.jpg",
+     "author": "Tony Hisgett from Birmingham, UK",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Canterbury_Cathedral_evening_(4902497028).jpg",
+     "placeName": "كاتدرائية كانتربري"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Canterbury_Cathedral_Choir_1%2C_Kent%2C_UK_-_Diliff.jpg/1280px-Canterbury_Cathedral_Choir_1%2C_Kent%2C_UK_-_Diliff.jpg",
+     "author": "Diliff",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Canterbury_Cathedral_Choir_1,_Kent,_UK_-_Diliff.jpg",
+     "placeName": "كاتدرائية كانتربري"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Canterbury_Cathedral_Rood_Screen%2C_Kent%2C_UK_-_Diliff.jpg/1280px-Canterbury_Cathedral_Rood_Screen%2C_Kent%2C_UK_-_Diliff.jpg",
+     "author": "Diliff",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Canterbury_Cathedral_Rood_Screen,_Kent,_UK_-_Diliff.jpg",
+     "placeName": "كانتربري"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس ساحلية خفيفة",
+     "text": "ملابس عملية للساحل والريف، ومعاطف مطر خفيفة لطقس المانش المتقلب."
+    },
+    "food": {
+     "title": "محار كنت وشاي الحدائق",
+     "text": "محار ويتستابل على الساحل، وفاكهة بساتين كنت الملقبة بحديقة إنجلترا، وشاي في بيوت ريفية."
+    }
+   }
+  },
+  {
+   "name": "جنوب غرب إنجلترا",
+   "nameEn": "South West England",
+   "capital": "باث",
+   "capitalEn": "Bath",
+   "about": "جنوب غرب إنجلترا فيه ستونهنج الغامض وباث بحماماتها الرومانية وكورنوال وساحلها الصخري وكوتسوولدز بقراها الحجرية العسلية.",
+   "lat": 51.3811,
+   "lng": -2.359,
+   "tagline": "ستونهنج وباث الرومانية",
+   "taglineEn": "Stonehenge and Roman Bath",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/1280px-Stonehenge2007_07_30.jpg",
+     "author": "garethwiscombe",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+     "placeName": "ستونهنج"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Roman_Baths_in_Bath_Spa%2C_England_-_July_2006.jpg/1280px-Roman_Baths_in_Bath_Spa%2C_England_-_July_2006.jpg",
+     "author": "Diliff",
+     "license": "CC BY 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Roman_Baths_in_Bath_Spa,_England_-_July_2006.jpg",
+     "placeName": "الحمامات الرومانية في باث"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Stonehenge%2C_Sarsen_Stones_-_geograph.org.uk_-_4520207.jpg/1280px-Stonehenge%2C_Sarsen_Stones_-_geograph.org.uk_-_4520207.jpg",
+     "author": "Alan Hunt",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Stonehenge,_Sarsen_Stones_-_geograph.org.uk_-_4520207.jpg",
+     "placeName": "ستونهنج"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس ريفية وساحلية",
+     "text": "صوف وملابس مشي في الريف، وملابس بحرية في كورنوال حيث ركوب الأمواج."
+    },
+    "food": {
+     "title": "كريم تي وفطيرة كورنوال",
+     "text": "شاي الكريمة بالسكونز في ديفون وكورنوال، وفطيرة باستي الكورنية باللحم والبطاطا، وعصير تفاح السيدر."
+    }
+   }
+  },
+  {
+   "name": "شمال إنجلترا",
+   "nameEn": "Northern England",
+   "capital": "يورك",
+   "capitalEn": "York",
+   "about": "شمال إنجلترا فيه يورك بكاتدرائيتها وأسوارها ومنطقة البحيرات ومانشستر وليفربول وليدز، وتلال ووديان خضراء ومورز واسعة.",
+   "lat": 53.959,
+   "lng": -1.0815,
+   "tagline": "يورك ومنطقة البحيرات",
+   "taglineEn": "York and the Lake District",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/York_Minster_%282797690%29.jpg/1280px-York_Minster_%282797690%29.jpg",
+     "author": "FEGreene",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:York_Minster_(2797690).jpg",
+     "placeName": "كاتدرائية يورك مينستر"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Windermere_Lake_District_from_hill.JPG/1280px-Windermere_Lake_District_from_hill.JPG",
+     "author": "Abbasi1111",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Windermere_Lake_District_from_hill.JPG",
+     "placeName": "بحيرة ويندرمير ومنطقة البحيرات"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/York_Minster_from_M%26S.JPG/1280px-York_Minster_from_M%26S.JPG",
+     "author": "MatzeTrier",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:York_Minster_from_M%26S.JPG",
+     "placeName": "كاتدرائية يورك مينستر"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "صوف الشمال",
+     "text": "سترات صوفية ومعاطف ثقيلة لطقس الشمال البارد، وملابس مشي في البحيرات والتلال."
+    },
+    "food": {
+     "title": "بودينغ يوركشير",
+     "text": "بودينغ يوركشير مع اللحم المشوي، وجبن وينسليديل، وشاي يوركشير القوي، وفطائر الشمال."
+    }
+   }
+  },
+  {
+   "name": "اسكتلندا",
+   "nameEn": "Scotland",
+   "capital": "إدنبرة",
+   "capitalEn": "Edinburgh",
+   "about": "شمال بريطانيا عاصمته إدنبرة بقلعتها على الصخرة، وفيه المرتفعات والبحيرات كلوخ نيس وجزيرة سكاي وغلاسكو وجزر هبريدس.",
+   "lat": 55.9533,
+   "lng": -3.1883,
+   "tagline": "قلعة إدنبرة والمرتفعات",
+   "taglineEn": "Edinburgh Castle and the Highlands",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Edinburgh_Castle_from_Esplanade_20211019.jpg/1280px-Edinburgh_Castle_from_Esplanade_20211019.jpg",
+     "author": "Daniel Kraft",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Esplanade_20211019.jpg",
+     "placeName": "قلعة إدنبرة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Storr_by_Grinner.jpg/1280px-The_Storr_by_Grinner.jpg",
+     "author": "Grinner",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Storr_by_Grinner.jpg",
+     "placeName": "رجل ستور العجوز في سكاي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Edinburgh_Castle_from_Grass_Market.jpg/1280px-Edinburgh_Castle_from_Grass_Market.jpg",
+     "author": "George Washington Wilson / Adam Cuerden",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Grass_Market.jpg",
+     "placeName": "قلعة إدنبرة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الكيلت الترتان",
+     "text": "يلبس الرجال الكيلت بنقوش الترتان الخاصة بالعشائر في المناسبات، مع مزمار القربة في الاحتفالات."
+    },
+    "food": {
+     "title": "الهاغيس والسلمون",
+     "text": "هاغيس تقليدي يقدم مع البطاطا واللفت، وسلمون اسكتلندي، وشوربة كولن سكينك، وكعك الشوفان."
+    }
+   }
+  },
+  {
+   "name": "ويلز",
+   "nameEn": "Wales",
+   "capital": "كارديف",
+   "capitalEn": "Cardiff",
+   "about": "غرب بريطانيا عاصمته كارديف، لغته الويلزية حية إلى جانب الإنجليزية، وفيه جبال سنودونيا وقلاع إدوارد الأول وكونوي وساحل بيمبروكشير.",
+   "lat": 51.4816,
+   "lng": -3.1791,
+   "tagline": "سنودونيا وقلاع ويلز",
+   "taglineEn": "Snowdonia and Welsh castles",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Yr_Wyddfa_towards_Llyn_Llydaw_Crib_Goch_2019_01.jpg/1280px-Yr_Wyddfa_towards_Llyn_Llydaw_Crib_Goch_2019_01.jpg",
+     "author": "Julian Herzog",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Yr_Wyddfa_towards_Llyn_Llydaw_Crib_Goch_2019_01.jpg",
+     "placeName": "جبل سنودون (ير ويدفا)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Conwy_Castle%2C_water_view1.jpg/1280px-Conwy_Castle%2C_water_view1.jpg",
+     "author": "Andrew Woodvine",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Conwy_Castle,_water_view1.jpg",
+     "placeName": "قلعة كونوي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Glaslyn_and_Paths_up_Yr_Wyddfa_2019_01.jpg/1280px-Glaslyn_and_Paths_up_Yr_Wyddfa_2019_01.jpg",
+     "author": "Julian Herzog",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Glaslyn_and_Paths_up_Yr_Wyddfa_2019_01.jpg",
+     "placeName": "جبل سنودون (ير ويدفا)"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "الزي الويلزي التقليدي",
+     "text": "تلبس النساء في الاحتفالات تنانير صوفية وشالاً وقبعة سوداء عالية مميزة، رمزاً للهوية الويلزية."
+    },
+    "food": {
+     "title": "جبن كيرفيلي ولحم ويلز",
+     "text": "لحم ضأن ويلزي، وجبن كيرفيلي، وكعك ويلزي على الصاج، وحساء كاول التقليدي باللحم والخضار."
+    }
+   }
+  },
+  {
+   "name": "أيرلندا الشمالية",
+   "nameEn": "Northern Ireland",
+   "capital": "بلفاست",
+   "capitalEn": "Belfast",
+   "about": "شمال شرق جزيرة أيرلندا عاصمته بلفاست، فيه طريق العمالقة البازلتي وساحل أنتريم وبحيرة لوخ ني وتلال خضراء ومتحف تايتانيك.",
+   "lat": 54.5973,
+   "lng": -5.9301,
+   "tagline": "طريق العمالقة وبلفاست",
+   "taglineEn": "Giant’s Causeway and Belfast",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Causeway-code_poet-4.jpg/1280px-Causeway-code_poet-4.jpg",
+     "author": "code poet on flickr.",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Causeway-code_poet-4.jpg",
+     "placeName": "طريق العمالقة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/County_Antrim_-_Giant%27s_Causeway_-_Tops_of_Basalt_Columns_-_geograph.org.uk_-_3987884.jpg/1280px-County_Antrim_-_Giant%27s_Causeway_-_Tops_of_Basalt_Columns_-_geograph.org.uk_-_3987884.jpg",
+     "author": "Suzanne Mischyshyn",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:County_Antrim_-_Giant%27s_Causeway_-_Tops_of_Basalt_Columns_-_geograph.org.uk_-_3987884.jpg",
+     "placeName": "طريق العمالقة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Belfast_City_Hall_-_Belfast%2C_Northern_Ireland%2C_UK_-_August_13%2C_2017_-_01.jpg/1280px-Belfast_City_Hall_-_Belfast%2C_Northern_Ireland%2C_UK_-_August_13%2C_2017_-_01.jpg",
+     "author": "Giorgio Galeotti",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Belfast_City_Hall_-_Belfast,_Northern_Ireland,_UK_-_August_13,_2017_-_01.jpg",
+     "placeName": "بلفاست"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "صوف وكتان أيرلندي",
+     "text": "سترات صوفية وقمصان كتان أيرلندي مشهور، وملابس مطر لساحل الأطلسي."
+    },
+    "food": {
+     "title": "فطور أولستر",
+     "text": "فطور أولستر المقلي بخبز الصودا والبطاطا، ويخنة أيرلندية، وخبز صودا يقدم مع الزبدة."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "gb-tower-bridge",
+   "type": "landmark",
+   "name": "جسر البرج",
+   "nameEn": "Tower Bridge",
+   "region": "لندن",
+   "regionEn": "London",
+   "city": "لندن",
+   "cityEn": "London",
+   "category": "ثقافي",
+   "lat": 51.5056,
+   "lng": -0.0753,
+   "summary": "جسر متحرك ببرجين على التايمز قرب برج لندن.",
+   "summaryEn": "Bascule bridge with two towers over the Thames.",
+   "description": "يربط الجسر ضفتي التايمز ببرجين حجريين على الطراز القوطي وممرات علوية زجاجية، ويرتفع وسطه لعبور السفن. من ممراته منظر للندن ونهرها وبرج لندن المجاور.",
+   "history": "افتُتح عام 1894 بعد ثماني سنوات من البناء لحل ازدحام ميناء لندن.",
+   "importance": "رمز لندن البصري الأول مع بيغ بن.",
+   "facts": [
+    "افتُتح عام 1894",
+    "جسر متحرك يرتفع للسفن",
+    "طوله نحو 244 متراً"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tower_Bridge_at_Dawn.jpg/1280px-Tower_Bridge_at_Dawn.jpg",
+     "author": "Fuzzypiggy",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Tower_Bridge_London_Dusk_Feb_2006.jpg/1280px-Tower_Bridge_London_Dusk_Feb_2006.jpg",
+     "author": "Diliff",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_London_Dusk_Feb_2006.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tower_Bridge"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-tower-of-london",
+   "type": "landmark",
+   "name": "برج لندن",
+   "nameEn": "Tower of London",
+   "region": "لندن",
+   "regionEn": "London",
+   "city": "لندن",
+   "cityEn": "London",
+   "category": "أثري",
+   "lat": 51.5081,
+   "lng": -0.0761,
+   "summary": "قلعة نورمانية تحفظ جواهر التاج على التايمز.",
+   "summaryEn": "Norman fortress guarding the Crown Jewels.",
+   "description": "تحيط الأسوار والأبراج بالبرج الأبيض في قلب القلعة، وتُعرض فيها جواهر التاج البريطاني ويحرسها حراس يومن بزيهم التقليدي. كانت قصراً وسجناً ودار سك ومسرح إعدامات ملكية عبر ألف عام.",
+   "history": "أسسها وليام الفاتح بعد عام 1066 وبُني البرج الأبيض في أواخر القرن الحادي عشر.",
+   "importance": "تراث عالمي وذاكرة الملكية البريطانية.",
+   "facts": [
+    "أُسست بعد 1066",
+    "تحفظ جواهر التاج",
+    "تراث عالمي منذ 1988"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tower_of_London_from_the_Shard_%288515883950%29.jpg/1280px-Tower_of_London_from_the_Shard_%288515883950%29.jpg",
+     "author": "[Duncan] from Nottingham, UK",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tower_of_London_from_the_Shard_(8515883950).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/London%2C_Tower_of_London_--_2016_--_4791.jpg/1280px-London%2C_Tower_of_London_--_2016_--_4791.jpg",
+     "author": "Dietmar Rabich",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:London,_Tower_of_London_--_2016_--_4791.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tower_of_London"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-palace-of-westminster",
+   "type": "landmark",
+   "name": "قصر وستمنستر وبيغ بن",
+   "nameEn": "Palace of Westminster and Big Ben",
+   "region": "لندن",
+   "regionEn": "London",
+   "city": "لندن",
+   "cityEn": "London",
+   "category": "ثقافي",
+   "lat": 51.4992,
+   "lng": -0.1247,
+   "summary": "مقر البرلمان البريطاني وبرج ساعته الشهير.",
+   "summaryEn": "Seat of Parliament with its famous clock tower.",
+   "description": "يمتد القصر القوطي الجديد على ضفة التايمز ببرج إليزابيث الذي يحمل ساعة بيغ بن، وقبالته عين لندن. داخله مجلسا العموم واللوردات وقاعات تحكي تاريخ الديمقراطية البرلمانية.",
+   "history": "أُعيد بناؤه في القرن التاسع عشر بتصميم باري وبوغين بعد حريق عام 1834.",
+   "importance": "قلب السياسة البريطانية وتراث عالمي.",
+   "facts": [
+    "برج الساعة ارتفاعه 96 متراً",
+    "بيغ بن اسم الجرس الكبير",
+    "تراث عالمي منذ 1987"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg/1280px-Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+     "author": "ThatsTheBoss",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Palace_of_Westminster%2C_London_-_Feb_2007.jpg/1280px-Palace_of_Westminster%2C_London_-_Feb_2007.jpg",
+     "author": "Diliff",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster,_London_-_Feb_2007.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Palace_of_Westminster"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-buckingham-palace",
+   "type": "landmark",
+   "name": "قصر باكنغهام",
+   "nameEn": "Buckingham Palace",
+   "region": "لندن",
+   "regionEn": "London",
+   "city": "لندن",
+   "cityEn": "London",
+   "category": "ثقافي",
+   "lat": 51.5008,
+   "lng": -0.1419,
+   "summary": "المقر الرسمي للملك في لندن ومراسم تبديل الحرس.",
+   "summaryEn": "Official London residence of the monarch.",
+   "description": "تطل واجهته على نصب فيكتوريا التذكاري وحدائق خضراء واسعة، وتجذب مراسم تبديل الحرس بمعاطف حمراء وموسيقى عسكرية آلاف الزوار. تُفتح قاعاته الرسمية للزوار في الصيف عادة.",
+   "history": "صار المقر الملكي الرئيسي في لندن منذ عهد الملكة فيكتوريا عام 1837.",
+   "importance": "واجهة الملكية البريطانية الحية.",
+   "facts": [
+    "مقر الملك في لندن",
+    "فيه 775 غرفة",
+    "تبديل الحرس مراسم شهيرة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg/1280px-Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg",
+     "author": "Julian Herzog",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_London_Morning_2020_01_(cropped).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Buckingham_Palace_from_gardens%2C_London%2C_UK_-_Diliff.jpg/1280px-Buckingham_Palace_from_gardens%2C_London%2C_UK_-_Diliff.jpg",
+     "author": "Diliff",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_from_gardens,_London,_UK_-_Diliff.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Buckingham_Palace"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-british-museum",
+   "type": "landmark",
+   "name": "المتحف البريطاني",
+   "nameEn": "British Museum",
+   "region": "لندن",
+   "regionEn": "London",
+   "city": "لندن",
+   "cityEn": "London",
+   "category": "ثقافي",
+   "lat": 51.5194,
+   "lng": -0.1269,
+   "summary": "متحف حضارات العالم وحجر رشيد تحت قبة زجاجية.",
+   "summaryEn": "Museum of world cultures, home of the Rosetta Stone.",
+   "description": "يضم ملايين القطع من مصر والعراق واليونان وحضارات العالم، بينها حجر رشيد ومنحوتات بارثينون ومومياوات مصرية. ساحته العظمى مغطاة بسقف زجاجي متموج، والدخول مجاني.",
+   "history": "أُسس عام 1753 وافتُتح للجمهور عام 1759.",
+   "importance": "من أعظم متاحف الحضارات في العالم.",
+   "facts": [
+    "أُسس عام 1753",
+    "فيه حجر رشيد",
+    "الدخول مجاني"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/British_Museum_from_NE_2.JPG/1280px-British_Museum_from_NE_2.JPG",
+     "author": "Ham",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/British_Museum_Dome.jpg/1280px-British_Museum_Dome.jpg",
+     "author": "Eric Pouhier",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:British_Museum_Dome.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/British_Museum"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-canterbury-cathedral",
+   "type": "landmark",
+   "name": "كاتدرائية كانتربري",
+   "nameEn": "Canterbury Cathedral",
+   "region": "جنوب شرق إنجلترا",
+   "regionEn": "South East England",
+   "city": "كانتربري",
+   "cityEn": "Canterbury",
+   "category": "ديني",
+   "lat": 51.2797,
+   "lng": 1.0831,
+   "summary": "مقر رئيس أساقفة كانتربري وكنيسة إنجلترا الأم.",
+   "summaryEn": "Mother church of the Church of England.",
+   "description": "تعلو أبراجها القوطية مدينة كانتربري القديمة، وداخلها زجاج ملون من العصور الوسطى وقبر الأمير الأسود. ارتبطت بمقتل توماس بيكيت عام 1170 فصارت مقصد حج ألهم تشوسر حكايات كانتربري.",
+   "history": "أسسها القديس أوغسطين عام 597 وأُعيد بناؤها قوطياً بعد حريق عام 1174.",
+   "importance": "قلب الكنيسة الأنجليكانية وتراث عالمي.",
+   "facts": [
+    "أُسست عام 597",
+    "قُتل فيها توماس بيكيت 1170",
+    "تراث عالمي منذ 1988"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Canterbury_Cathedral_evening_%284902497028%29.jpg/1280px-Canterbury_Cathedral_evening_%284902497028%29.jpg",
+     "author": "Tony Hisgett from Birmingham, UK",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Canterbury_Cathedral_evening_(4902497028).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Canterbury_Cathedral_Choir_1%2C_Kent%2C_UK_-_Diliff.jpg/1280px-Canterbury_Cathedral_Choir_1%2C_Kent%2C_UK_-_Diliff.jpg",
+     "author": "Diliff",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Canterbury_Cathedral_Choir_1,_Kent,_UK_-_Diliff.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Canterbury_Cathedral"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-stonehenge",
+   "type": "landmark",
+   "name": "ستونهنج",
+   "nameEn": "Stonehenge",
+   "region": "جنوب غرب إنجلترا",
+   "regionEn": "South West England",
+   "city": "أميسبري",
+   "cityEn": "Amesbury",
+   "category": "أثري",
+   "lat": 51.1789,
+   "lng": -1.8261,
+   "summary": "دائرة حجرية غامضة من عصور ما قبل التاريخ.",
+   "summaryEn": "Mysterious prehistoric stone circle.",
+   "description": "تقف أحجار ضخمة في دائرة على سهل سالزبوري، بعضها جُلب من ويلز البعيدة، وتصطف محاورها مع شروق الشمس في الانقلاب الصيفي. ما تزال وظيفتها الدقيقة بين المعبد والمرصد والمقبرة موضع بحث.",
+   "history": "بُنيت على مراحل بين نحو 3000 و2000 قبل الميلاد.",
+   "importance": "أشهر آثار ما قبل التاريخ في بريطانيا وتراث عالمي.",
+   "facts": [
+    "عمرها نحو خمسة آلاف عام",
+    "أحجارها جُلبت من ويلز",
+    "تراث عالمي منذ 1986"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/1280px-Stonehenge2007_07_30.jpg",
+     "author": "garethwiscombe",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Stonehenge%2C_Sarsen_Stones_-_geograph.org.uk_-_4520207.jpg/1280px-Stonehenge%2C_Sarsen_Stones_-_geograph.org.uk_-_4520207.jpg",
+     "author": "Alan Hunt",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Stonehenge,_Sarsen_Stones_-_geograph.org.uk_-_4520207.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Stonehenge"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-roman-baths-bath",
+   "type": "landmark",
+   "name": "الحمامات الرومانية في باث",
+   "nameEn": "Roman Baths, Bath",
+   "region": "جنوب غرب إنجلترا",
+   "regionEn": "South West England",
+   "city": "باث",
+   "cityEn": "Bath",
+   "category": "أثري",
+   "lat": 51.3809,
+   "lng": -2.3595,
+   "summary": "حمامات رومانية حول ينبوع حار في مدينة جورجية.",
+   "summaryEn": "Roman baths around a hot spring in Georgian Bath.",
+   "description": "يحيط رواق جورجي بالحوض الروماني الكبير الذي تصاعد منه أبخرة الينبوع الحار، وحوله معبد سوليس مينيرفا وقنوات ومتحف آثار. المدينة كلها بواجهات حجرية عسلية من القرن الثامن عشر وتراث عالمي.",
+   "history": "بنى الرومان الحمامات والمعبد منذ أواخر القرن الأول الميلادي حول ينبوع مقدس.",
+   "importance": "أفضل حمامات رومانية محفوظة في بريطانيا.",
+   "facts": [
+    "ينبوعها حار طبيعياً",
+    "رومانية من القرن الأول",
+    "مدينة باث تراث عالمي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Roman_Baths_in_Bath_Spa%2C_England_-_July_2006.jpg/1280px-Roman_Baths_in_Bath_Spa%2C_England_-_July_2006.jpg",
+     "author": "Diliff",
+     "license": "CC BY 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Roman_Baths_in_Bath_Spa,_England_-_July_2006.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/The_Roman_Baths.011_-_Bath.jpg/1280px-The_Roman_Baths.011_-_Bath.jpg",
+     "author": "Fernando Losada Rodríguez",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Roman_Baths.011_-_Bath.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Roman_Baths_%28Bath%29"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-york-minster",
+   "type": "landmark",
+   "name": "كاتدرائية يورك مينستر",
+   "nameEn": "York Minster",
+   "region": "شمال إنجلترا",
+   "regionEn": "Northern England",
+   "city": "يورك",
+   "cityEn": "York",
+   "category": "ديني",
+   "lat": 53.9619,
+   "lng": -1.0819,
+   "summary": "كاتدرائية قوطية عظمى في مدينة يورك المسورة.",
+   "summaryEn": "Great Gothic cathedral in walled York.",
+   "description": "تعلو أبراجها مدينة يورك القديمة وأسوارها، وداخلها أكبر نوافذ الزجاج الملون القروسطية في بريطانيا كالنافذة الشرقية العظمى. تحتها آثار رومانية ونورمانية تحكي طبقات المدينة.",
+   "history": "بُنيت بصورتها القوطية بين القرنين الثالث عشر والخامس عشر.",
+   "importance": "أعظم كاتدرائيات شمال إنجلترا.",
+   "facts": [
+    "زجاجها الملون قروسطي",
+    "بُنيت بين القرنين 13 و15",
+    "في مدينة يورك المسورة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/York_Minster_%282797690%29.jpg/1280px-York_Minster_%282797690%29.jpg",
+     "author": "FEGreene",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:York_Minster_(2797690).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/York_Minster_from_M%26S.JPG/1280px-York_Minster_from_M%26S.JPG",
+     "author": "MatzeTrier",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:York_Minster_from_M%26S.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/York_Minster"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-lake-windermere",
+   "type": "landmark",
+   "name": "بحيرة ويندرمير ومنطقة البحيرات",
+   "nameEn": "Lake Windermere, Lake District",
+   "region": "شمال إنجلترا",
+   "regionEn": "Northern England",
+   "city": "ويندرمير",
+   "cityEn": "Windermere",
+   "category": "طبيعي",
+   "lat": 54.3583,
+   "lng": -2.9361,
+   "summary": "أكبر بحيرات إنجلترا بين تلال منطقة البحيرات.",
+   "summaryEn": "England’s largest lake among Lakeland fells.",
+   "description": "تمتد البحيرة الطويلة بين بلدات وقرى وتلال خضراء، وتعبرها قوارب الرحلات إلى باونيس وأمبلسايد. منطقة البحيرات كلها مناظر جليدية ألهمت الشعراء الرومانسيين كووردزوورث، وهي تراث عالمي ثقافي.",
+   "history": "تشكلت البحيرات والوديان بنحت الجليد في العصر الجليدي الأخير.",
+   "importance": "أشهر مناظر إنجلترا الطبيعية وتراث عالمي.",
+   "facts": [
+    "أكبر بحيرة طبيعية في إنجلترا",
+    "منطقة البحيرات تراث عالمي 2017",
+    "ألهمت شعراء الرومانسية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Windermere_Lake_District_from_hill.JPG/1280px-Windermere_Lake_District_from_hill.JPG",
+     "author": "Abbasi1111",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Windermere_Lake_District_from_hill.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lake_Windermere_MMB_56.jpg/1280px-Lake_Windermere_MMB_56.jpg",
+     "author": "mattbuck",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Windermere_MMB_56.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Windermere"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-edinburgh-castle",
+   "type": "landmark",
+   "name": "قلعة إدنبرة",
+   "nameEn": "Edinburgh Castle",
+   "region": "اسكتلندا",
+   "regionEn": "Scotland",
+   "city": "إدنبرة",
+   "cityEn": "Edinburgh",
+   "category": "أثري",
+   "lat": 55.9486,
+   "lng": -3.2008,
+   "summary": "قلعة على صخرة بركانية تحرس عاصمة اسكتلندا.",
+   "summaryEn": "Castle on a volcanic rock above Scotland’s capital.",
+   "description": "تعلو القلعة صخرة بركانية في نهاية الطريق الملكي، وفيها جواهر تاج اسكتلندا وحجر القدر ومدفع مونس ميغ وكنيسة القديسة مارغريت. من أسوارها منظر شامل لإدنبرة القديمة والجديدة.",
+   "history": "حصن الموقع منذ عصور قديمة وصارت قلعة ملكية اسكتلندية في العصور الوسطى.",
+   "importance": "رمز اسكتلندا الوطني الأول.",
+   "facts": [
+    "على صخرة بركانية",
+    "فيها جواهر تاج اسكتلندا",
+    "فيها مدفع مونس ميغ"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Edinburgh_Castle_from_Esplanade_20211019.jpg/1280px-Edinburgh_Castle_from_Esplanade_20211019.jpg",
+     "author": "Daniel Kraft",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Esplanade_20211019.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Edinburgh_Castle_from_Grass_Market.jpg/1280px-Edinburgh_Castle_from_Grass_Market.jpg",
+     "author": "George Washington Wilson / Adam Cuerden",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Grass_Market.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Edinburgh_Castle"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-old-man-of-storr",
+   "type": "landmark",
+   "name": "رجل ستور العجوز في سكاي",
+   "nameEn": "Old Man of Storr, Isle of Skye",
+   "region": "اسكتلندا",
+   "regionEn": "Scotland",
+   "city": "جزيرة سكاي",
+   "cityEn": "Isle of Skye",
+   "category": "طبيعي",
+   "lat": 57.5067,
+   "lng": -6.1837,
+   "summary": "إبرة صخرية شاهقة فوق ساحل جزيرة سكاي.",
+   "summaryEn": "Towering rock pinnacle above Skye’s coast.",
+   "description": "تنتصب إبرة بازلتية ضخمة بين ركام صخري أخضر يطل على البحر وجزر اسكتلندا، ويصعد إليها مسار مشي شهير من الطريق الساحلي. مناظر سكاي البرية من أكثر مناظر بريطانيا تصويراً.",
+   "history": "تشكلت بانهيارات أرضية قديمة في صخور بركانية عمرها ملايين السنين.",
+   "importance": "أيقونة جزيرة سكاي والمرتفعات الاسكتلندية.",
+   "facts": [
+    "إبرة صخرية بازلتية",
+    "تطل على البحر",
+    "مسار مشي شهير"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Storr_by_Grinner.jpg/1280px-The_Storr_by_Grinner.jpg",
+     "author": "Grinner",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Storr_by_Grinner.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Old_Man_of_Storr%2C_Isle_of_Skye%2C_Scotland.jpg/1280px-Old_Man_of_Storr%2C_Isle_of_Skye%2C_Scotland.jpg",
+     "author": "rboed*",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_Man_of_Storr,_Isle_of_Skye,_Scotland.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Storr"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-yr-wyddfa-snowdon",
+   "type": "landmark",
+   "name": "جبل سنودون (ير ويدفا)",
+   "nameEn": "Yr Wyddfa (Snowdon)",
+   "region": "ويلز",
+   "regionEn": "Wales",
+   "city": "سنودونيا",
+   "cityEn": "Snowdonia",
+   "category": "طبيعي",
+   "lat": 53.0685,
+   "lng": -4.0762,
+   "summary": "أعلى قمم ويلز في متنزه سنودونيا الوطني.",
+   "summaryEn": "Highest peak in Wales, in Snowdonia National Park.",
+   "description": "ترتفع القمة فوق بحيرات جليدية ووديان خضراء، ويصلها قطار جبلي تاريخي ومسارات مشي متعددة أخطرها حافة كريب غوخ. اسمها الويلزي ير ويدفا هو الاسم الرسمي للمتنزه إريـري.",
+   "history": "نحتها الجليد في صخور بركانية قديمة، وبُني قطارها الجبلي عام 1896.",
+   "importance": "قمة ويلز ورمزها الطبيعي.",
+   "facts": [
+    "ارتفاعها 1085 متراً",
+    "أعلى قمة في ويلز",
+    "يصلها قطار جبلي منذ 1896"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Yr_Wyddfa_towards_Llyn_Llydaw_Crib_Goch_2019_01.jpg/1280px-Yr_Wyddfa_towards_Llyn_Llydaw_Crib_Goch_2019_01.jpg",
+     "author": "Julian Herzog",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Yr_Wyddfa_towards_Llyn_Llydaw_Crib_Goch_2019_01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Glaslyn_and_Paths_up_Yr_Wyddfa_2019_01.jpg/1280px-Glaslyn_and_Paths_up_Yr_Wyddfa_2019_01.jpg",
+     "author": "Julian Herzog",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Glaslyn_and_Paths_up_Yr_Wyddfa_2019_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Snowdon"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-conwy-castle",
+   "type": "landmark",
+   "name": "قلعة كونوي",
+   "nameEn": "Conwy Castle",
+   "region": "ويلز",
+   "regionEn": "Wales",
+   "city": "كونوي",
+   "cityEn": "Conwy",
+   "category": "أثري",
+   "lat": 53.28,
+   "lng": -3.8256,
+   "summary": "قلعة إدوارد الأول بأبراجها الثمانية على مصب كونوي.",
+   "summaryEn": "Edward I’s eight-towered castle on the Conwy estuary.",
+   "description": "تحرس أبراج القلعة الثمانية بلدة كونوي المسورة ومصب النهر، وهي من أكمل قلاع العصور الوسطى في أوروبا. بناها إدوارد الأول ضمن سلسلة قلاع لإخضاع ويلز، وهي اليوم تراث عالمي.",
+   "history": "بُنيت بين عامي 1283 و1287 في عهد إدوارد الأول.",
+   "importance": "من أعظم قلاع ويلز وتراث عالمي.",
+   "facts": [
+    "بُنيت 1283–1287",
+    "لها ثمانية أبراج",
+    "تراث عالمي منذ 1986"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Conwy_Castle%2C_water_view1.jpg/1280px-Conwy_Castle%2C_water_view1.jpg",
+     "author": "Andrew Woodvine",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Conwy_Castle,_water_view1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Conwy_Castle_%287989%29.jpg/1280px-Conwy_Castle_%287989%29.jpg",
+     "author": "Nilfanion",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Conwy_Castle_(7989).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Conwy_Castle"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-giants-causeway",
+   "type": "landmark",
+   "name": "طريق العمالقة",
+   "nameEn": "Giant’s Causeway",
+   "region": "أيرلندا الشمالية",
+   "regionEn": "Northern Ireland",
+   "city": "بوشميلز",
+   "cityEn": "Bushmills",
+   "category": "طبيعي",
+   "lat": 55.2408,
+   "lng": -6.5117,
+   "summary": "أعمدة بازلتية سداسية على ساحل أنتريم.",
+   "summaryEn": "Hexagonal basalt columns on the Antrim coast.",
+   "description": "تتدرج عشرات آلاف الأعمدة البازلتية السداسية إلى البحر كدرج عملاق، وتربطها الأسطورة بالعملاق فين ماكول. حولها جروف ومسارات ساحلية على طريق ساحل أنتريم الشهير.",
+   "history": "تشكلت بتبريد حمم بركانية قبل نحو 50 إلى 60 مليون سنة.",
+   "importance": "أشهر معالم أيرلندا الشمالية وتراث عالمي.",
+   "facts": [
+    "نحو 40 ألف عمود بازلتي",
+    "تشكلت قبل ملايين السنين",
+    "تراث عالمي منذ 1986"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Causeway-code_poet-4.jpg/1280px-Causeway-code_poet-4.jpg",
+     "author": "code poet on flickr.",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Causeway-code_poet-4.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/County_Antrim_-_Giant%27s_Causeway_-_Tops_of_Basalt_Columns_-_geograph.org.uk_-_3987884.jpg/1280px-County_Antrim_-_Giant%27s_Causeway_-_Tops_of_Basalt_Columns_-_geograph.org.uk_-_3987884.jpg",
+     "author": "Suzanne Mischyshyn",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:County_Antrim_-_Giant%27s_Causeway_-_Tops_of_Basalt_Columns_-_geograph.org.uk_-_3987884.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Giant%27s_Causeway"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "gb-the-ritz-london",
+   "type": "hotel",
+   "name": "فندق ريتز لندن",
+   "nameEn": "The Ritz London",
+   "region": "لندن",
+   "regionEn": "London",
+   "city": "لندن",
+   "cityEn": "London",
+   "category": "فندق",
+   "lat": 51.5072,
+   "lng": -0.1414,
+   "summary": "فندق تاريخي فاخر في بيكاديلي منذ عام 1906.",
+   "summaryEn": "Historic luxury hotel on Piccadilly since 1906.",
+   "description": "يقع فندق ريتز لندن في لندن ضمن منطقة لندن، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في لندن يستقبل زوار منطقة لندن.",
+   "importance": "خيار إقامة لزوار لندن ومعالم لندن.",
+   "facts": [
+    "يقع في لندن",
+    "ضمن منطقة لندن",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_Ritz_%286902790412%29.jpg/1280px-The_Ritz_%286902790412%29.jpg",
+     "author": "Tony Hisgett from Birmingham, UK",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Ritz_(6902790412).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Ritz_Hotel%2C_London"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-the-savoy-london",
+   "type": "hotel",
+   "name": "فندق سافوي لندن",
+   "nameEn": "The Savoy London",
+   "region": "لندن",
+   "regionEn": "London",
+   "city": "لندن",
+   "cityEn": "London",
+   "category": "فندق",
+   "lat": 51.5099,
+   "lng": -0.1202,
+   "summary": "فندق عريق على ضفة التايمز في ستراند.",
+   "summaryEn": "Grand hotel on the Strand by the Thames.",
+   "description": "يقع فندق سافوي لندن في لندن ضمن منطقة لندن، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في لندن يستقبل زوار منطقة لندن.",
+   "importance": "خيار إقامة لزوار لندن ومعالم لندن.",
+   "facts": [
+    "يقع في لندن",
+    "ضمن منطقة لندن",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/H%C3%B4tel_Savoy_The_Strand_Londres_-_edited.jpg/1280px-H%C3%B4tel_Savoy_The_Strand_Londres_-_edited.jpg",
+     "author": "Photo by CVB , edited and cropped by Cart",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Savoy_The_Strand_Londres_-_edited.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Savoy_Hotel"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-the-balmoral-edinburgh",
+   "type": "hotel",
+   "name": "فندق بالمورال إدنبرة",
+   "nameEn": "The Balmoral Edinburgh",
+   "region": "اسكتلندا",
+   "regionEn": "Scotland",
+   "city": "إدنبرة",
+   "cityEn": "Edinburgh",
+   "category": "فندق",
+   "lat": 55.953,
+   "lng": -3.1897,
+   "summary": "فندق برج الساعة الشهير في قلب إدنبرة.",
+   "summaryEn": "Famous clock-tower hotel in central Edinburgh.",
+   "description": "يقع فندق بالمورال إدنبرة في إدنبرة ضمن منطقة اسكتلندا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في إدنبرة يستقبل زوار منطقة اسكتلندا.",
+   "importance": "خيار إقامة لزوار إدنبرة ومعالم اسكتلندا.",
+   "facts": [
+    "يقع في إدنبرة",
+    "ضمن منطقة اسكتلندا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/00_103_0325_Balmoral_Hotel%2C_Edinburgh%2C_Schottland.jpg/1280px-00_103_0325_Balmoral_Hotel%2C_Edinburgh%2C_Schottland.jpg",
+     "author": "W. Bulach",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:00_103_0325_Balmoral_Hotel,_Edinburgh,_Schottland.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Balmoral_Hotel"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-the-midland-manchester",
+   "type": "hotel",
+   "name": "فندق ميدلاند مانشستر",
+   "nameEn": "The Midland Manchester",
+   "region": "شمال إنجلترا",
+   "regionEn": "Northern England",
+   "city": "مانشستر",
+   "cityEn": "Manchester",
+   "category": "فندق",
+   "lat": 53.4772,
+   "lng": -2.245,
+   "summary": "فندق تاريخي من الطوب الأحمر في مانشستر.",
+   "summaryEn": "Historic red-brick hotel in Manchester.",
+   "description": "يقع فندق ميدلاند مانشستر في مانشستر ضمن منطقة شمال إنجلترا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في مانشستر يستقبل زوار منطقة شمال إنجلترا.",
+   "importance": "خيار إقامة لزوار مانشستر ومعالم شمال إنجلترا.",
+   "facts": [
+    "يقع في مانشستر",
+    "ضمن منطقة شمال إنجلترا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Midland_Hotel_west%2C_Manchester.jpg/1280px-Midland_Hotel_west%2C_Manchester.jpg",
+     "author": "Tim Green from Bradford",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Midland_Hotel_west,_Manchester.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Midland_Hotel%2C_Manchester"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-grand-hotel-brighton",
+   "type": "hotel",
+   "name": "فندق غراند برايتون",
+   "nameEn": "The Grand Brighton",
+   "region": "جنوب شرق إنجلترا",
+   "regionEn": "South East England",
+   "city": "برايتون",
+   "cityEn": "Brighton",
+   "category": "فندق",
+   "lat": 50.8214,
+   "lng": -0.1472,
+   "summary": "فندق فيكتوري على كورنيش برايتون البحري.",
+   "summaryEn": "Victorian hotel on Brighton seafront.",
+   "description": "يقع فندق غراند برايتون في برايتون ضمن منطقة جنوب شرق إنجلترا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في برايتون يستقبل زوار منطقة جنوب شرق إنجلترا.",
+   "importance": "خيار إقامة لزوار برايتون ومعالم جنوب شرق إنجلترا.",
+   "facts": [
+    "يقع في برايتون",
+    "ضمن منطقة جنوب شرق إنجلترا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Grand_Hotel%2C_King%27s_Road%2C_Brighton_%28IoE_Code_482017%29.jpg/1280px-Grand_Hotel%2C_King%27s_Road%2C_Brighton_%28IoE_Code_482017%29.jpg",
+     "author": "The Voice of Hassocks",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Hotel,_King%27s_Road,_Brighton_(IoE_Code_482017).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Grand_Brighton_Hotel"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-royal-crescent-hotel-bath",
+   "type": "hotel",
+   "name": "فندق رويال كريسنت باث",
+   "nameEn": "The Royal Crescent Hotel & Spa",
+   "region": "جنوب غرب إنجلترا",
+   "regionEn": "South West England",
+   "city": "باث",
+   "cityEn": "Bath",
+   "category": "فندق",
+   "lat": 51.3869,
+   "lng": -2.3683,
+   "summary": "فندق في هلال باث الجورجي الشهير.",
+   "summaryEn": "Hotel in Bath’s famous Georgian crescent.",
+   "description": "يقع فندق رويال كريسنت باث في باث ضمن منطقة جنوب غرب إنجلترا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في باث يستقبل زوار منطقة جنوب غرب إنجلترا.",
+   "importance": "خيار إقامة لزوار باث ومعالم جنوب غرب إنجلترا.",
+   "facts": [
+    "يقع في باث",
+    "ضمن منطقة جنوب غرب إنجلترا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Royal_Crescent%2C_Bath_2014_10.jpg/1280px-Royal_Crescent%2C_Bath_2014_10.jpg",
+     "author": "Photograph by Mike Peel ().",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Royal_Crescent,_Bath_2014_10.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Royal_Crescent"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gb-celtic-manor-newport",
+   "type": "hotel",
+   "name": "منتجع سيلتيك مانور نيوبورت",
+   "nameEn": "Celtic Manor Resort",
+   "region": "ويلز",
+   "regionEn": "Wales",
+   "city": "نيوبورت",
+   "cityEn": "Newport",
+   "category": "فندق",
+   "lat": 51.6031,
+   "lng": -2.9325,
+   "summary": "منتجع ويلزي شهير بملاعب الغولف قرب نيوبورت.",
+   "summaryEn": "Welsh resort known for golf near Newport.",
+   "description": "يقع منتجع سيلتيك مانور نيوبورت في نيوبورت ضمن منطقة ويلز، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في نيوبورت يستقبل زوار منطقة ويلز.",
+   "importance": "خيار إقامة لزوار نيوبورت ومعالم ويلز.",
+   "facts": [
+    "يقع في نيوبورت",
+    "ضمن منطقة ويلز",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Celtic_Manor_Resort_Hotel_%28geograph_7343881%29_%28cropped%29.jpg/1280px-Celtic_Manor_Resort_Hotel_%28geograph_7343881%29_%28cropped%29.jpg",
+     "author": "Jonathan Hutchins",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Celtic_Manor_Resort_Hotel_(geograph_7343881)_(cropped).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Celtic_Manor_Resort"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "gb-the-ledbury-london",
+   "type": "restaurant",
+   "name": "مطعم ذا ليدبري",
+   "nameEn": "The Ledbury",
+   "region": "لندن",
+   "regionEn": "London",
+   "city": "لندن",
+   "cityEn": "London",
+   "category": "مطبخ بريطاني معاصر",
+   "cuisine": "مطبخ بريطاني معاصر",
+   "cuisineEn": "Contemporary British",
+   "lat": 51.5159,
+   "lng": -0.1997,
+   "summary": "مطعم بريطاني معاصر في لندن حاصل على ثلاث نجوم ميشلان.",
+   "summaryEn": "Contemporary British restaurant in London with three Michelin stars.",
+   "description": "يقع مطعم ذا ليدبري في لندن ضمن منطقة لندن، ويقدم مطبخ بريطاني معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في لندن يستقبل زوار منطقة لندن.",
+   "importance": "خيار طعام موثق لزوار لندن ومعالم لندن.",
+   "facts": [
+    "يقع في لندن",
+    "المطبخ: مطبخ بريطاني معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Visit London – Michelin-starred restaurants",
+     "url": "https://www.visitlondon.com/things-to-do/food-and-drink/restaurant/best-michelin-starred-restaurants"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "gb-alain-ducasse-at-the-dorchester-london",
+   "type": "restaurant",
+   "name": "مطعم آلان دوكاس في ذا دورشستر",
+   "nameEn": "Alain Ducasse at The Dorchester",
+   "region": "لندن",
+   "regionEn": "London",
+   "city": "لندن",
+   "cityEn": "London",
+   "category": "مطبخ فرنسي راقٍ",
+   "cuisine": "مطبخ فرنسي راقٍ",
+   "cuisineEn": "Fine French",
+   "lat": 51.5073,
+   "lng": -0.1524,
+   "summary": "مطعم فرنسي راقٍ في لندن حاصل على ثلاث نجوم ميشلان.",
+   "summaryEn": "Fine French restaurant in London with three Michelin stars.",
+   "description": "يقع مطعم آلان دوكاس في ذا دورشستر في لندن ضمن منطقة لندن، ويقدم مطبخ فرنسي راقٍ. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في لندن يستقبل زوار منطقة لندن.",
+   "importance": "خيار طعام موثق لزوار لندن ومعالم لندن.",
+   "facts": [
+    "يقع في لندن",
+    "المطبخ: مطبخ فرنسي راقٍ",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Visit London – Michelin-starred restaurants",
+     "url": "https://www.visitlondon.com/things-to-do/food-and-drink/restaurant/best-michelin-starred-restaurants"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "gb-helene-darroze-at-the-connaught-london",
+   "type": "restaurant",
+   "name": "مطعم هيلين داروز في ذا كونوت",
+   "nameEn": "Hélène Darroze at The Connaught",
+   "region": "لندن",
+   "regionEn": "London",
+   "city": "لندن",
+   "cityEn": "London",
+   "category": "مطبخ فرنسي راقٍ",
+   "cuisine": "مطبخ فرنسي راقٍ",
+   "cuisineEn": "Fine French",
+   "lat": 51.5101,
+   "lng": -0.1493,
+   "summary": "مطعم فرنسي راقٍ في لندن حاصل على ثلاث نجوم ميشلان.",
+   "summaryEn": "Fine French restaurant in London with three Michelin stars.",
+   "description": "يقع مطعم هيلين داروز في ذا كونوت في لندن ضمن منطقة لندن، ويقدم مطبخ فرنسي راقٍ. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في لندن يستقبل زوار منطقة لندن.",
+   "importance": "خيار طعام موثق لزوار لندن ومعالم لندن.",
+   "facts": [
+    "يقع في لندن",
+    "المطبخ: مطبخ فرنسي راقٍ",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Visit London – Michelin-starred restaurants",
+     "url": "https://www.visitlondon.com/things-to-do/food-and-drink/restaurant/best-michelin-starred-restaurants"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الجنيه الإسترليني (GBP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
+}

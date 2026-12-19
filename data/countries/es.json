@@ -1,0 +1,1792 @@
+{
+ "code": "es",
+ "name": "إسبانيا",
+ "nameEn": "Spain",
+ "capital": "مدريد",
+ "capitalEn": "Madrid",
+ "currency": "اليورو (EUR)",
+ "language": "الإسبانية",
+ "tagline": "الأندلس وبرشلونة والشواطئ المشمسة",
+ "taglineEn": "Andalusia, Barcelona and sunny coasts",
+ "about": "إسبانيا دولة في جنوب غرب أوروبا بشبه جزيرة أيبيريا عاصمتها مدريد وعملتها اليورو ولغتها الإسبانية، مع لغات إقليمية كالكتالانية والباسكية والغاليسية. تجمع آثار الأندلس الإسلامية في غرناطة وقرطبة وإشبيلية وعمارة غاودي في برشلونة وكاتدرائيات قوطية وشواطئ متوسطية وأطلسية وجزر البليار والكناري، وهي من أكثر دول العالم تراثاً عالمياً وزيارة.",
+ "aboutEn": "Spain is a south-west European country on the Iberian Peninsula whose capital is Madrid, currency the euro and language Spanish, with regional languages such as Catalan, Basque and Galician. It combines Andalusi heritage in Granada, Cordoba and Seville, Gaudi architecture in Barcelona, Gothic cathedrals, Mediterranean and Atlantic coasts and the Balearic and Canary Islands.",
+ "heritage": [
+  {
+   "title": "تراث الأندلس الإسلامي",
+   "text": "قصر الحمراء في غرناطة وجامع قرطبة ومئذنة الخيرالدة في إشبيلية: زخارف عربية وأفنية ونوافير وحدائق."
+  },
+  {
+   "title": "الكاتدرائيات والقصور",
+   "text": "كاتدرائيات إشبيلية وسانتياغو وبالما والقصر الملكي في مدريد وقصور قشتالة وقلاعها."
+  },
+  {
+   "title": "عمارة غاودي والحداثة",
+   "text": "ساغرادا فاميليا وبارك غويل في برشلونة، ومتحف غوغنهايم بلباو، ومدينة الفنون والعلوم في بلنسية."
+  },
+  {
+   "title": "السواحل والجزر",
+   "text": "شواطئ كوستا ديل سول وكوستا برافا وجزر البليار والكناري بركان تيدي، وجبال البيرينيه وسيرا نيفادا."
+  },
+  {
+   "title": "الزي التقليدي والفلامنكو",
+   "text": "فستان الفلامنكو المزخرف بكشكشة ملونة في الأندلس، وبدلة مصارع الثيران المطرزة، وأزياء إقليمية كالباسكية والغاليسية، وعباءة مدريد التقليدية."
+  },
+  {
+   "title": "الأكلات: الباييا والتاباس",
+   "text": "باييا بلنسية بالأرز، وتاباس متنوعة، وخامون مقدد، وتورتيّا البطاطا، وغازباتشو الأندلس البارد، وتشوروس بالشوكولاتة."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Spain",
+   "url": "https://whc.unesco.org/en/statesparties/es"
+  },
+  {
+   "name": "Spain.info – Official tourism",
+   "url": "https://www.spain.info/en/"
+  },
+  {
+   "name": "Wikipedia – Spain",
+   "url": "https://en.wikipedia.org/wiki/Spain"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Museo_del_Prado_2016_%2825185969599%29.jpg/1280px-Museo_del_Prado_2016_%2825185969599%29.jpg",
+   "author": "Emilio J. Rodríguez Posada",
+   "license": "CC BY-SA 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_2016_(25185969599).jpg",
+   "placeName": "متحف برادو"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg/1280px-Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg",
+   "author": "Tim Adams",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Madrid_Julio_2016_(cropped).jpg",
+   "placeName": "القصر الملكي في مدريد"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg/1280px-Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg",
+   "author": "ProtoplasmaKid",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg",
+   "placeName": "كنيسة ساغرادا فاميليا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Parc_guell_-_panoramio.jpg/1280px-Parc_guell_-_panoramio.jpg",
+   "author": "essetefano",
+   "license": "CC BY 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Parc_guell_-_panoramio.jpg",
+   "placeName": "بارك غويل"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg/1280px-Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg",
+   "placeName": "قصر الحمراء في غرناطة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg",
+   "author": "Toni Castillo Quero",
+   "license": "CC BY-SA 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg",
+   "placeName": "جامع قرطبة (المسجد الكاتدرائية)"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Sevilla_Cathedral_-_Southeast.jpg/1280px-Sevilla_Cathedral_-_Southeast.jpg",
+   "author": "Ingo Mehling",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Sevilla_Cathedral_-_Southeast.jpg",
+   "placeName": "كاتدرائية إشبيلية والخيرالدة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Punte_Nuevo_Bridge%2C_Ronda_-_Spain.jpg/1280px-Punte_Nuevo_Bridge%2C_Ronda_-_Spain.jpg",
+   "author": "Mark Gilbert",
+   "license": "CC BY 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Punte_Nuevo_Bridge,_Ronda_-_Spain.jpg",
+   "placeName": "جسر رندة الجديد"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/L%27Umbracle%2C_Valencia%2C_Spain_-_Jan_2007.jpg/1280px-L%27Umbracle%2C_Valencia%2C_Spain_-_Jan_2007.jpg",
+   "author": "Diliff",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:L%27Umbracle,_Valencia,_Spain_-_Jan_2007.jpg",
+   "placeName": "مدينة الفنون والعلوم في بلنسية"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg/1280px-Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg",
+   "author": "Naotake Murayama",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg",
+   "placeName": "متحف غوغنهايم بلباو"
+  }
+ ],
+ "regions": [
+  {
+   "name": "مدريد",
+   "nameEn": "Madrid",
+   "capital": "مدريد",
+   "capitalEn": "Madrid",
+   "about": "عاصمة إسبانيا في قلب شبه الجزيرة، فيها متحف برادو والقصر الملكي وساحة بلازا مايور وحديقة ريتيرو وأحياء نابضة.",
+   "lat": 40.4168,
+   "lng": -3.7038,
+   "tagline": "العاصمة ومتاحفها",
+   "taglineEn": "The capital and its museums",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Museo_del_Prado_2016_%2825185969599%29.jpg/1280px-Museo_del_Prado_2016_%2825185969599%29.jpg",
+     "author": "Emilio J. Rodríguez Posada",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_2016_(25185969599).jpg",
+     "placeName": "متحف برادو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg/1280px-Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg",
+     "author": "Tim Adams",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Madrid_Julio_2016_(cropped).jpg",
+     "placeName": "القصر الملكي في مدريد"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Museo_del_Prado_%28Madrid%29_21.jpg/1280px-Museo_del_Prado_%28Madrid%29_21.jpg",
+     "author": "Larry Wentzel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_(Madrid)_21.jpg",
+     "placeName": "متحف برادو"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "عباءة مدريد",
+     "text": "العباءة الإسبانية التقليدية وقبعة مدريد في الاحتفالات، وأناقة مدينية عصرية في العاصمة."
+    },
+    "food": {
+     "title": "كوكيدو مدريد",
+     "text": "يخنة الكوكيدو بالحمص واللحوم، وساندويتش الكالاماري، وتشوروس بالشوكولاتة في سان خينيس."
+    }
+   }
+  },
+  {
+   "name": "كتالونيا",
+   "nameEn": "Catalonia",
+   "capital": "برشلونة",
+   "capitalEn": "Barcelona",
+   "about": "شمال شرق إسبانيا عاصمته برشلونة ولغته الكتالانية إلى جانب الإسبانية، فيه عمارة غاودي والحي القوطي وكوستا برافا وجبال مونتسيرات.",
+   "lat": 41.3874,
+   "lng": 2.1686,
+   "tagline": "برشلونة وغاودي",
+   "taglineEn": "Barcelona and Gaudi",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg/1280px-Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg",
+     "author": "ProtoplasmaKid",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg",
+     "placeName": "كنيسة ساغرادا فاميليا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Parc_guell_-_panoramio.jpg/1280px-Parc_guell_-_panoramio.jpg",
+     "author": "essetefano",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Parc_guell_-_panoramio.jpg",
+     "placeName": "بارك غويل"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Sagrada_Familia_Barcelona_2.jpg/1280px-Sagrada_Familia_Barcelona_2.jpg",
+     "author": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sagrada_Familia_Barcelona_2.jpg",
+     "placeName": "كنيسة ساغرادا فاميليا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء كتالانية",
+     "text": "قبعة باريتينا الحمراء التقليدية في الاحتفالات، وأبراج بشرية كاستيلز بملابس موحدة."
+    },
+    "food": {
+     "title": "خبز بالطماطم",
+     "text": "بان كون توماكي بالطماطم وزيت الزيتون، وباييا بحرية، وكريما كتالانا بالكراميل."
+    }
+   }
+  },
+  {
+   "name": "الأندلس",
+   "nameEn": "Andalusia",
+   "capital": "إشبيلية",
+   "capitalEn": "Seville",
+   "about": "جنوب إسبانيا عاصمته إشبيلية، فيه الحمراء وجامع قرطبة وكاتدرائية إشبيلية ورندة وكوستا ديل سول وجبال سيرا نيفادا وموطن الفلامنكو.",
+   "lat": 37.3891,
+   "lng": -5.9845,
+   "tagline": "غرناطة وقرطبة وإشبيلية",
+   "taglineEn": "Granada, Cordoba and Seville",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg/1280px-Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg",
+     "placeName": "قصر الحمراء في غرناطة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg",
+     "author": "Toni Castillo Quero",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg",
+     "placeName": "جامع قرطبة (المسجد الكاتدرائية)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Sevilla_Cathedral_-_Southeast.jpg/1280px-Sevilla_Cathedral_-_Southeast.jpg",
+     "author": "Ingo Mehling",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sevilla_Cathedral_-_Southeast.jpg",
+     "placeName": "كاتدرائية إشبيلية والخيرالدة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Punte_Nuevo_Bridge%2C_Ronda_-_Spain.jpg/1280px-Punte_Nuevo_Bridge%2C_Ronda_-_Spain.jpg",
+     "author": "Mark Gilbert",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Punte_Nuevo_Bridge,_Ronda_-_Spain.jpg",
+     "placeName": "جسر رندة الجديد"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "فستان الفلامنكو",
+     "text": "فستان ملون بكشكشة ووردة في الشعر يلبس في معارض أبريل ورقص الفلامنكو، وبدلات قصيرة للرجال في الاحتفالات."
+    },
+    "food": {
+     "title": "غازباتشو وتاباس",
+     "text": "حساء الغازباتشو البارد، وتاباس إشبيلية، وسمك مقلي على طريقة مالقة، وزيت زيتون جيان."
+    }
+   }
+  },
+  {
+   "name": "بلنسية",
+   "nameEn": "Valencia",
+   "capital": "بلنسية",
+   "capitalEn": "Valencia",
+   "about": "شرق إسبانيا على المتوسط عاصمته بلنسية، فيه مدينة الفنون والعلوم وكاتدرائية تحمل كأساً مقدسة مزعومة وشواطئ وحقول أرز ألبوفيرا.",
+   "lat": 39.4699,
+   "lng": -0.3763,
+   "tagline": "الباييا ومدينة الفنون",
+   "taglineEn": "Paella and the City of Arts",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/L%27Umbracle%2C_Valencia%2C_Spain_-_Jan_2007.jpg/1280px-L%27Umbracle%2C_Valencia%2C_Spain_-_Jan_2007.jpg",
+     "author": "Diliff",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:L%27Umbracle,_Valencia,_Spain_-_Jan_2007.jpg",
+     "placeName": "مدينة الفنون والعلوم في بلنسية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/City_of_Arts_and_Sciences_Valencia_in_2014.jpg/1280px-City_of_Arts_and_Sciences_Valencia_in_2014.jpg",
+     "author": "Choinowski",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:City_of_Arts_and_Sciences_Valencia_in_2014.jpg",
+     "placeName": "مدينة الفنون والعلوم في بلنسية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/%C3%81gora%2C_Ciudad_de_las_Artes_y_las_Ciencias%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-29%2C_DD_58.jpg/1280px-%C3%81gora%2C_Ciudad_de_las_Artes_y_las_Ciencias%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-29%2C_DD_58.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%C3%81gora,_Ciudad_de_las_Artes_y_las_Ciencias,_Valencia,_Espa%C3%B1a,_2014-06-29,_DD_58.jpg",
+     "placeName": "بلنسية"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء فاياس بلنسية",
+     "text": "فساتين حريرية مطرزة فاخرة تلبس في مهرجان فاياس في مارس مع تماثيل ورقية عملاقة تحرق في ختامه."
+    },
+    "food": {
+     "title": "باييا بلنسية",
+     "text": "الباييا الأصلية بالأرز والدجاج والأرانب من حقول ألبوفيرا، وشراب الهورشاتا من حب العزيز."
+    }
+   }
+  },
+  {
+   "name": "الباسك",
+   "nameEn": "Basque Country",
+   "capital": "فيتوريا غاستيز",
+   "capitalEn": "Vitoria-Gasteiz",
+   "about": "شمال إسبانيا على خليج بسكاي لغته الباسكية العريقة، فيه متحف غوغنهايم بلباو وسان سيباستيان بشواطئها ومطبخها العالمي.",
+   "lat": 42.8467,
+   "lng": -2.6716,
+   "tagline": "بلباو وغوغنهايم",
+   "taglineEn": "Bilbao and the Guggenheim",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg/1280px-Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg",
+     "author": "Naotake Murayama",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg",
+     "placeName": "متحف غوغنهايم بلباو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Guggenheim_Museum_Bilbao_-_Titanium_walls_and_the_Nervi%C3%B3n_estuary_seen_from_a_bridge.jpg/1280px-Guggenheim_Museum_Bilbao_-_Titanium_walls_and_the_Nervi%C3%B3n_estuary_seen_from_a_bridge.jpg",
+     "author": "Ludovic Delot",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Guggenheim_Museum_Bilbao_-_Titanium_walls_and_the_Nervi%C3%B3n_estuary_seen_from_a_bridge.jpg",
+     "placeName": "متحف غوغنهايم بلباو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Detail_of_the_Guggenheim_Museum_titanium_fa%C3%A7ade%2C_Bilbao%2C_Spain_%28PPL1-Corrected%29_julesvernex2.jpg/1280px-Detail_of_the_Guggenheim_Museum_titanium_fa%C3%A7ade%2C_Bilbao%2C_Spain_%28PPL1-Corrected%29_julesvernex2.jpg",
+     "author": "Jules Verne Times Two",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Detail_of_the_Guggenheim_Museum_titanium_fa%C3%A7ade,_Bilbao,_Spain_(PPL1-Corrected)_julesvernex2.jpg",
+     "placeName": "فيتوريا غاستيز"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "قبعة البيريه الباسكية",
+     "text": "البيريه الأسود رمز باسكي، وأزياء تقليدية بيضاء وحمراء في الاحتفالات الشعبية."
+    },
+    "food": {
+     "title": "بينتشوس باسكية",
+     "text": "مقبلات بينتشوس على أعواد في حانات سان سيباستيان، وسمك القد بصلصة بيل بيل، وجبن إيدياثابال."
+    }
+   }
+  },
+  {
+   "name": "غاليسيا",
+   "nameEn": "Galicia",
+   "capital": "سانتياغو دي كومبوستيلا",
+   "capitalEn": "Santiago de Compostela",
+   "about": "شمال غرب إسبانيا الأخضر عاصمته سانتياغو دي كومبوستيلا مقصد حجاج طريق سانتياغو، وفيه سواحل أطلسية وعرة ومأكولات بحرية.",
+   "lat": 42.8782,
+   "lng": -8.5448,
+   "tagline": "طريق سانتياغو",
+   "taglineEn": "The Way of Saint James",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Santiago_cathedral_2021.jpg/1280px-Santiago_cathedral_2021.jpg",
+     "author": "Fernando",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Santiago_cathedral_2021.jpg",
+     "placeName": "كاتدرائية سانتياغو دي كومبوستيلا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2026._Camp%C3%A1s_do_Obradoiro._Santiago_de_Compostela._Galiza.jpg/1280px-2026._Camp%C3%A1s_do_Obradoiro._Santiago_de_Compostela._Galiza.jpg",
+     "author": "Luis Miguel Bugallo Sánchez",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:2026._Camp%C3%A1s_do_Obradoiro._Santiago_de_Compostela._Galiza.jpg",
+     "placeName": "كاتدرائية سانتياغو دي كومبوستيلا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2025_Ornamento_e_escudo_na_fachada_do_Obradoiro%2C_Catedral_de_Santiago_de_Conmpostela.jpg/1280px-2025_Ornamento_e_escudo_na_fachada_do_Obradoiro%2C_Catedral_de_Santiago_de_Conmpostela.jpg",
+     "author": "Lmbuga",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:2025_Ornamento_e_escudo_na_fachada_do_Obradoiro,_Catedral_de_Santiago_de_Conmpostela.jpg",
+     "placeName": "سانتياغو دي كومبوستيلا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء غاليسية",
+     "text": "تنانير وصدريات تقليدية في الاحتفالات، وملابس مطر لساحل الأطلسي الأخضر."
+    },
+    "food": {
+     "title": "أخطبوط غاليسيا",
+     "text": "أخطبوط على الطريقة الغاليسية بالبابريكا، ومحار رياس، وكعكة سانتياغو باللوز."
+    }
+   }
+  },
+  {
+   "name": "قشتالة",
+   "nameEn": "Castile",
+   "capital": "طليطلة",
+   "capitalEn": "Toledo",
+   "about": "هضبة إسبانيا الوسطى التاريخية فيها طليطلة مدينة الثقافات الثلاث وشقوبية بقناتها الرومانية وقصرها وقلاع وبلدات قروسطية.",
+   "lat": 39.8628,
+   "lng": -4.0273,
+   "tagline": "طليطلة وشقوبية",
+   "taglineEn": "Toledo and Segovia",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Segovia_-_Alc%C3%A1zar_de_Segovia_22_2017-10-24.jpg/1280px-Segovia_-_Alc%C3%A1zar_de_Segovia_22_2017-10-24.jpg",
+     "author": "Rafa Esteve",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Segovia_-_Alc%C3%A1zar_de_Segovia_22_2017-10-24.jpg",
+     "placeName": "قصر شقوبية (ألكازار سيغوفيا)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Toledo_%2837737041515%29.jpg/1280px-Toledo_%2837737041515%29.jpg",
+     "author": "Dmitry Dzhus from London",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Toledo_(37737041515).jpg",
+     "placeName": "مدينة طليطلة القديمة"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Segovia%2C_Alcazar-PM_16378.jpg",
+     "author": "PMRMaeyaert",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Segovia,_Alcazar-PM_16378.jpg",
+     "placeName": "قصر شقوبية (ألكازار سيغوفيا)"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء قشتالية",
+     "text": "تنانير وشالات مطرزة في الاحتفالات القروية، وعباءات صوفية لشتاء الهضبة البارد."
+    },
+    "food": {
+     "title": "خنزير شقوبية المشوي",
+     "text": "خنزير رضيع مشوي في شقوبية، ولحم ضأن قشتالي، وجبن مانشيغو من لا مانتشا."
+    }
+   }
+  },
+  {
+   "name": "جزر البليار",
+   "nameEn": "Balearic Islands",
+   "capital": "بالما دي مايوركا",
+   "capitalEn": "Palma de Mallorca",
+   "about": "جزر متوسطية شرق إسبانيا عاصمتها بالما في مايوركا، فيها كاتدرائية لا سيو وشواطئ وخلجان وجبال ترامونتانا وإيبيزا ومينوركا.",
+   "lat": 39.5696,
+   "lng": 2.6502,
+   "tagline": "مايوركا وكاتدرائية بالما",
+   "taglineEn": "Mallorca and Palma Cathedral",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kathedrale_von_Palma_II.jpg/1280px-Kathedrale_von_Palma_II.jpg",
+     "author": "Thomas Wolf",
+     "license": "CC BY-SA 3.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kathedrale_von_Palma_II.jpg",
+     "placeName": "كاتدرائية بالما (لا سيو)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Palma_Cathedral_%28La_Seu%29_and_reflection_at_Parc_de_la_Mar.jpg/1280px-Palma_Cathedral_%28La_Seu%29_and_reflection_at_Parc_de_la_Mar.jpg",
+     "author": "Arieleisenhammer",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palma_Cathedral_(La_Seu)_and_reflection_at_Parc_de_la_Mar.jpg",
+     "placeName": "كاتدرائية بالما (لا سيو)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Palma_de_Mallorca%2C_Kathedrale_La_Seu_--_2009_--_5.jpg/1280px-Palma_de_Mallorca%2C_Kathedrale_La_Seu_--_2009_--_5.jpg",
+     "author": "Dietmar Rabich",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palma_de_Mallorca,_Kathedrale_La_Seu_--_2009_--_5.jpg",
+     "placeName": "بالما دي مايوركا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء مايوركا",
+     "text": "فساتين وشالات تقليدية في احتفالات القرى، وملابس بحرية على شواطئ المتوسط."
+    },
+    "food": {
+     "title": "إنسايمادا مايوركا",
+     "text": "معجنات الإنسايمادا الحلزونية بالسكر، ونقانق سوبراسادا، وأطباق بحرية متوسطية."
+    }
+   }
+  },
+  {
+   "name": "جزر الكناري",
+   "nameEn": "Canary Islands",
+   "capital": "سانتا كروث دي تينيريفي",
+   "capitalEn": "Santa Cruz de Tenerife",
+   "about": "جزر بركانية في الأطلسي قرب سواحل أفريقيا، فيها بركان تيدي أعلى قمم إسبانيا وشواطئ وغابات غار ومناخ ربيعي طوال العام.",
+   "lat": 28.4636,
+   "lng": -16.2518,
+   "tagline": "بركان تيدي الأطلسي",
+   "taglineEn": "Atlantic Mount Teide",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Roque_Cinchado_und_Teide.jpg/1280px-Roque_Cinchado_und_Teide.jpg",
+     "author": "Thomas Wolf",
+     "license": "CC BY-SA 3.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Roque_Cinchado_und_Teide.jpg",
+     "placeName": "بركان تيدي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Teide_Canadas.jpg/1280px-Teide_Canadas.jpg",
+     "author": "Ingo Mehling",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Teide_Canadas.jpg",
+     "placeName": "بركان تيدي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/20250708_Teide_03.jpg/1280px-20250708_Teide_03.jpg",
+     "author": "Flocci Nivis",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20250708_Teide_03.jpg",
+     "placeName": "سانتا كروث دي تينيريفي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء كنارية",
+     "text": "أزياء تقليدية ملونة لكل جزيرة تلبس في احتفالات روميريا، وملابس صيفية طوال العام."
+    },
+    "food": {
+     "title": "بطاطا مجعدة وموخو",
+     "text": "بطاطا صغيرة بقشرها مع صلصة موخو الحمراء والخضراء، وأسماك أطلسية وموز الكناري."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "es-prado-museum",
+   "type": "landmark",
+   "name": "متحف برادو",
+   "nameEn": "Prado Museum",
+   "region": "مدريد",
+   "regionEn": "Madrid",
+   "city": "مدريد",
+   "cityEn": "Madrid",
+   "category": "ثقافي",
+   "lat": 40.4139,
+   "lng": -3.6922,
+   "summary": "متحف إسبانيا الوطني وروائع فيلاثكيث وغويا.",
+   "summaryEn": "Spain’s national museum of Velazquez and Goya.",
+   "description": "يضم المتحف أعظم مجموعات الرسم الإسباني والأوروبي: لاس مينيناس لفيلاثكيث ولوحات غويا السوداء وأعمال بوش وروبنز. يقع في مثلث مدريد الذهبي للمتاحف قرب حديقة ريتيرو.",
+   "history": "افتُتح عام 1819 في مبنى نيوكلاسيكي من عهد كارلوس الثالث.",
+   "importance": "أهم متاحف إسبانيا الفنية.",
+   "facts": [
+    "افتُتح عام 1819",
+    "فيه لاس مينيناس",
+    "في مثلث المتاحف الذهبي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Museo_del_Prado_2016_%2825185969599%29.jpg/1280px-Museo_del_Prado_2016_%2825185969599%29.jpg",
+     "author": "Emilio J. Rodríguez Posada",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_2016_(25185969599).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Museo_del_Prado_%28Madrid%29_21.jpg/1280px-Museo_del_Prado_%28Madrid%29_21.jpg",
+     "author": "Larry Wentzel",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_(Madrid)_21.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Museo_del_Prado"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-royal-palace-madrid",
+   "type": "landmark",
+   "name": "القصر الملكي في مدريد",
+   "nameEn": "Royal Palace of Madrid",
+   "region": "مدريد",
+   "regionEn": "Madrid",
+   "city": "مدريد",
+   "cityEn": "Madrid",
+   "category": "أثري",
+   "lat": 40.4181,
+   "lng": -3.7142,
+   "summary": "المقر الرسمي لملك إسبانيا وأكبر قصور أوروبا الغربية.",
+   "summaryEn": "Official residence of the Spanish monarch.",
+   "description": "يطل القصر الحجري الأبيض على حدائق ساباتيني وكاتدرائية ألمودينا، وداخله قاعات عرش ولوحات وساعات وأسلحة ملكية. يستخدم للمراسم الرسمية بينما يقيم الملك في قصر ثارثويلا.",
+   "history": "بُني في القرن الثامن عشر في عهد البوربون على موقع قصر آل هابسبورغ المحترق.",
+   "importance": "واجهة الملكية الإسبانية الرسمية.",
+   "facts": [
+    "من أكبر قصور أوروبا",
+    "فيه أكثر من 3000 غرفة",
+    "بُني في القرن الثامن عشر"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg/1280px-Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg",
+     "author": "Tim Adams",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Madrid_Julio_2016_(cropped).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/20210109_Royal_Palace_of_Madrid_after_snowstorm.jpg/1280px-20210109_Royal_Palace_of_Madrid_after_snowstorm.jpg",
+     "author": "Tim Adams",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20210109_Royal_Palace_of_Madrid_after_snowstorm.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Royal_Palace_of_Madrid"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-sagrada-familia",
+   "type": "landmark",
+   "name": "كنيسة ساغرادا فاميليا",
+   "nameEn": "Sagrada Familia",
+   "region": "كتالونيا",
+   "regionEn": "Catalonia",
+   "city": "برشلونة",
+   "cityEn": "Barcelona",
+   "category": "ديني",
+   "lat": 41.4037,
+   "lng": 2.1743,
+   "summary": "تحفة غاودي غير المكتملة بأبراجها الشاهقة.",
+   "summaryEn": "Gaudi’s unfinished masterpiece of soaring towers.",
+   "description": "ترتفع أبراج الكنيسة المزخرفة كقلاع رملية فوق برشلونة، وداخلها أعمدة تتفرع كغابة يغمرها ضوء زجاج ملون. صممها أنطوني غاودي ودفن في سردابها، وما يزال بناؤها مستمراً بالتبرعات منذ أكثر من قرن.",
+   "history": "بدأ بناؤها عام 1882 وتولاها غاودي حتى وفاته عام 1926.",
+   "importance": "رمز برشلونة وتراث عالمي.",
+   "facts": [
+    "بدأت عام 1882",
+    "من تصميم غاودي",
+    "ما تزال قيد البناء"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg/1280px-Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg",
+     "author": "ProtoplasmaKid",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Sagrada_Familia_Barcelona_2.jpg/1280px-Sagrada_Familia_Barcelona_2.jpg",
+     "author": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sagrada_Familia_Barcelona_2.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-park-guell",
+   "type": "landmark",
+   "name": "بارك غويل",
+   "nameEn": "Park Guell",
+   "region": "كتالونيا",
+   "regionEn": "Catalonia",
+   "city": "برشلونة",
+   "cityEn": "Barcelona",
+   "category": "ثقافي",
+   "lat": 41.4136,
+   "lng": 2.1528,
+   "summary": "حديقة غاودي المزخرفة بالفسيفساء فوق برشلونة.",
+   "summaryEn": "Gaudi’s mosaic park above Barcelona.",
+   "description": "تتدرج مصاطب وسلالم مزخرفة بفسيفساء ملونة وأعمدة مائلة وسحلية موزاييك شهيرة على تل يطل على برشلونة والبحر. صممها غاودي مدينة حدائق لم تكتمل فصارت حديقة عامة وتراثاً عالمياً.",
+   "history": "بُنيت بين عامي 1900 و1914 بتكليف من الصناعي أوزيبي غويل.",
+   "importance": "جوهرة الحداثة الكتالانية وتراث عالمي.",
+   "facts": [
+    "بُنيت 1900–1914",
+    "فيها سحلية الفسيفساء",
+    "تراث عالمي منذ 1984"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Parc_guell_-_panoramio.jpg/1280px-Parc_guell_-_panoramio.jpg",
+     "author": "essetefano",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Parc_guell_-_panoramio.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Park_Guell_Dragon_Fountain.JPG/1280px-Park_Guell_Dragon_Fountain.JPG",
+     "author": "Fiachs",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Park_Guell_Dragon_Fountain.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Park_G%C3%BCell"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-alhambra-granada",
+   "type": "landmark",
+   "name": "قصر الحمراء في غرناطة",
+   "nameEn": "Alhambra, Granada",
+   "region": "الأندلس",
+   "regionEn": "Andalusia",
+   "city": "غرناطة",
+   "cityEn": "Granada",
+   "category": "أثري",
+   "lat": 37.1775,
+   "lng": -3.59,
+   "summary": "قصر بني نصر وجنات العريف فوق غرناطة.",
+   "summaryEn": "Nasrid palace and Generalife above Granada.",
+   "description": "تتوج قصور الحمراء الحمراء تل السبيكة بفناء الأسود وقاعة السفراء وزخارف عربية ونقوش ولا غالب إلا الله، وتحيط بها جنات العريف ونوافيرها. كانت عاصمة مملكة غرناطة النصرية آخر ممالك الأندلس.",
+   "history": "بُنيت أساساً في القرنين الثالث عشر والرابع عشر في عهد بني نصر.",
+   "importance": "أعظم آثار الأندلس الإسلامية وتراث عالمي.",
+   "facts": [
+    "قصر بني نصر",
+    "فيه فناء الأسود",
+    "تراث عالمي منذ 1984"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg/1280px-Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Nasrid_Palaces_and_Palace_of_Charles_V._Alhambra%2C_Granada._Spain.jpg/1280px-Nasrid_Palaces_and_Palace_of_Charles_V._Alhambra%2C_Granada._Spain.jpg",
+     "author": "Ввласенко",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nasrid_Palaces_and_Palace_of_Charles_V._Alhambra,_Granada._Spain.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Alhambra"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-mezquita-cordoba",
+   "type": "landmark",
+   "name": "جامع قرطبة (المسجد الكاتدرائية)",
+   "nameEn": "Mosque-Cathedral of Cordoba",
+   "region": "الأندلس",
+   "regionEn": "Andalusia",
+   "city": "قرطبة",
+   "cityEn": "Cordoba",
+   "category": "أثري",
+   "lat": 37.8792,
+   "lng": -4.7797,
+   "summary": "غابة أقواس حمراء وبيضاء من عهد خلافة قرطبة.",
+   "summaryEn": "Forest of red-and-white arches from caliphal Cordoba.",
+   "description": "تمتد مئات الأعمدة والأقواس المزدوجة الحمراء والبيضاء في قاعة صلاة واسعة، وفي قلبها كاتدرائية قوطية نهضوية بنيت بعد الاسترداد. كان جامع قرطبة أعظم مساجد الأندلس وعاصمة خلافتها.",
+   "history": "بدأه عبد الرحمن الأول عام 785 وتوسع في عهد الخلفاء الأمويين بالأندلس.",
+   "importance": "أيقونة العمارة الأموية الأندلسية وتراث عالمي.",
+   "facts": [
+    "بدأ عام 785",
+    "أقواسه حمراء وبيضاء",
+    "تراث عالمي منذ 1984"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg",
+     "author": "Toni Castillo Quero",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Mezquita_cordoba_arcos_flotantes.jpg/1280px-Mezquita_cordoba_arcos_flotantes.jpg",
+     "author": "Alvaro.vinuela.carnicero",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mezquita_cordoba_arcos_flotantes.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-seville-cathedral-giralda",
+   "type": "landmark",
+   "name": "كاتدرائية إشبيلية والخيرالدة",
+   "nameEn": "Seville Cathedral and Giralda",
+   "region": "الأندلس",
+   "regionEn": "Andalusia",
+   "city": "إشبيلية",
+   "cityEn": "Seville",
+   "category": "ديني",
+   "lat": 37.3859,
+   "lng": -5.9931,
+   "summary": "أكبر كاتدرائية قوطية وبرج مئذنة موحدي.",
+   "summaryEn": "Largest Gothic cathedral with a Moorish minaret tower.",
+   "description": "تعلو الخيرالدة، مئذنة الجامع الموحدي القديم، كاتدرائية قوطية ضخمة تضم قبر كريستوفر كولومبوس ومذبحاً ذهبياً هائلاً. حولها حي سانتا كروز الأبيض وقصر المورق الملكي.",
+   "history": "بُنيت الكاتدرائية في القرنين الخامس عشر والسادس عشر على موقع الجامع الكبير، وبقيت مئذنته من القرن الثاني عشر.",
+   "importance": "قلب إشبيلية وتراث عالمي.",
+   "facts": [
+    "من أكبر كاتدرائيات العالم",
+    "الخيرالدة مئذنة موحدية",
+    "فيها قبر كولومبوس"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Sevilla_Cathedral_-_Southeast.jpg/1280px-Sevilla_Cathedral_-_Southeast.jpg",
+     "author": "Ingo Mehling",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sevilla_Cathedral_-_Southeast.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Giralda_cath%C3%A9drale_tour_Seville_Espagne.jpg/1280px-Giralda_cath%C3%A9drale_tour_Seville_Espagne.jpg",
+     "author": "Jebulon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Giralda_cath%C3%A9drale_tour_Seville_Espagne.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seville_Cathedral"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-ronda-puente-nuevo",
+   "type": "landmark",
+   "name": "جسر رندة الجديد",
+   "nameEn": "Puente Nuevo, Ronda",
+   "region": "الأندلس",
+   "regionEn": "Andalusia",
+   "city": "رندة",
+   "cityEn": "Ronda",
+   "category": "أثري",
+   "lat": 36.7407,
+   "lng": -5.1659,
+   "summary": "جسر حجري فوق خانق عميق يقسم مدينة رندة.",
+   "summaryEn": "Stone bridge over the deep gorge splitting Ronda.",
+   "description": "يربط الجسر الحجري بثلاثة أقواس شطري رندة فوق خانق نهر غواداليفين العميق، وتطل منه مناظر درامية للبيوت البيضاء على حافة الجرف. رندة من أقدم مدن إسبانيا وموطن مصارعة الثيران الحديثة.",
+   "history": "اكتمل الجسر عام 1793 بعد عقود من البناء.",
+   "importance": "رمز رندة ومناظر الأندلس الجبلية.",
+   "facts": [
+    "اكتمل عام 1793",
+    "فوق خانق عمقه نحو 120 متراً",
+    "رندة مدينة بيضاء جبلية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Punte_Nuevo_Bridge%2C_Ronda_-_Spain.jpg/1280px-Punte_Nuevo_Bridge%2C_Ronda_-_Spain.jpg",
+     "author": "Mark Gilbert",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Punte_Nuevo_Bridge,_Ronda_-_Spain.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Puente_Nuevo_and_the_El_Tajo_gorge%2C_Ronda%2C_at_night_%282026%29.jpg/1280px-Puente_Nuevo_and_the_El_Tajo_gorge%2C_Ronda%2C_at_night_%282026%29.jpg",
+     "author": "Paul Colin Hennig",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Puente_Nuevo_and_the_El_Tajo_gorge,_Ronda,_at_night_(2026).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Puente_Nuevo"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-city-of-arts-valencia",
+   "type": "landmark",
+   "name": "مدينة الفنون والعلوم في بلنسية",
+   "nameEn": "City of Arts and Sciences, Valencia",
+   "region": "بلنسية",
+   "regionEn": "Valencia",
+   "city": "بلنسية",
+   "cityEn": "Valencia",
+   "category": "ثقافي",
+   "lat": 39.4542,
+   "lng": -0.35,
+   "summary": "عمارة مستقبلية بيضاء لسانتياغو كالاترافا.",
+   "summaryEn": "Futuristic white architecture by Santiago Calatrava.",
+   "description": "تمتد مبانٍ بيضاء انسيابية كعين عملاقة وسفن فضائية على مجرى نهر توريا القديم، تضم متحف علوم وأكواريوم أوشيانوغرافيك ودار أوبرا. صارت واجهة بلنسية الحديثة إلى جانب مدينتها القديمة.",
+   "history": "افتُتحت مراحلها منذ عام 1998 بتصميم كالاترافا وكانديلا.",
+   "importance": "رمز بلنسية المعاصرة.",
+   "facts": [
+    "من تصميم كالاترافا",
+    "فيها أكبر أكواريوم أوروبي",
+    "في مجرى نهر توريا القديم"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/L%27Umbracle%2C_Valencia%2C_Spain_-_Jan_2007.jpg/1280px-L%27Umbracle%2C_Valencia%2C_Spain_-_Jan_2007.jpg",
+     "author": "Diliff",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:L%27Umbracle,_Valencia,_Spain_-_Jan_2007.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/City_of_Arts_and_Sciences_Valencia_in_2014.jpg/1280px-City_of_Arts_and_Sciences_Valencia_in_2014.jpg",
+     "author": "Choinowski",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:City_of_Arts_and_Sciences_Valencia_in_2014.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/City_of_Arts_and_Sciences"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-guggenheim-bilbao",
+   "type": "landmark",
+   "name": "متحف غوغنهايم بلباو",
+   "nameEn": "Guggenheim Museum Bilbao",
+   "region": "الباسك",
+   "regionEn": "Basque Country",
+   "city": "بلباو",
+   "cityEn": "Bilbao",
+   "category": "ثقافي",
+   "lat": 43.2686,
+   "lng": -2.9339,
+   "summary": "متحف التيتانيوم المتموج لفرانك غيري على نهر نيرفيون.",
+   "summaryEn": "Frank Gehry’s rippling titanium museum.",
+   "description": "تتموج صفائح التيتانيوم كحراشف سمكة على ضفة النهر، وأمام المتحف كلب الزهور العملاق لبابي وعنكبوت مامان. غيّر المتحف صورة بلباو الصناعية إلى مدينة فن وثقافة عالمية.",
+   "history": "افتُتح عام 1997 بتصميم فرانك غيري.",
+   "importance": "أيقونة العمارة المعاصرة في إسبانيا.",
+   "facts": [
+    "افتُتح عام 1997",
+    "مكسو بالتيتانيوم",
+    "من تصميم فرانك غيري"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg/1280px-Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg",
+     "author": "Naotake Murayama",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Guggenheim_Museum_Bilbao_-_Titanium_walls_and_the_Nervi%C3%B3n_estuary_seen_from_a_bridge.jpg/1280px-Guggenheim_Museum_Bilbao_-_Titanium_walls_and_the_Nervi%C3%B3n_estuary_seen_from_a_bridge.jpg",
+     "author": "Ludovic Delot",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Guggenheim_Museum_Bilbao_-_Titanium_walls_and_the_Nervi%C3%B3n_estuary_seen_from_a_bridge.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Guggenheim_Museum_Bilbao"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-santiago-cathedral",
+   "type": "landmark",
+   "name": "كاتدرائية سانتياغو دي كومبوستيلا",
+   "nameEn": "Santiago de Compostela Cathedral",
+   "region": "غاليسيا",
+   "regionEn": "Galicia",
+   "city": "سانتياغو دي كومبوستيلا",
+   "cityEn": "Santiago de Compostela",
+   "category": "ديني",
+   "lat": 42.8806,
+   "lng": -8.5444,
+   "summary": "نهاية طريق الحج الأوروبي وواجهة أوبرادويرو الباروكية.",
+   "summaryEn": "End of the pilgrim Way of Saint James.",
+   "description": "تطل واجهة أوبرادويرو الباروكية على ساحة الحجاج، وداخلها بوابة المجد الرومانسكية ومبخرة بوتافوميرو العملاقة وقبر يعتقد أنه للقديس يعقوب. يصلها آلاف الحجاج مشياً عبر طريق سانتياغو كل عام.",
+   "history": "بُنيت رومانسكية في القرنين الحادي عشر والثاني عشر وأضيفت واجهتها الباروكية في القرن الثامن عشر.",
+   "importance": "مقصد حج أوروبي وتراث عالمي.",
+   "facts": [
+    "نهاية طريق سانتياغو",
+    "فيها مبخرة عملاقة",
+    "تراث عالمي منذ 1985"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Santiago_cathedral_2021.jpg/1280px-Santiago_cathedral_2021.jpg",
+     "author": "Fernando",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Santiago_cathedral_2021.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2026._Camp%C3%A1s_do_Obradoiro._Santiago_de_Compostela._Galiza.jpg/1280px-2026._Camp%C3%A1s_do_Obradoiro._Santiago_de_Compostela._Galiza.jpg",
+     "author": "Luis Miguel Bugallo Sánchez",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:2026._Camp%C3%A1s_do_Obradoiro._Santiago_de_Compostela._Galiza.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Santiago_de_Compostela_Cathedral"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-segovia-alcazar",
+   "type": "landmark",
+   "name": "قصر شقوبية (ألكازار سيغوفيا)",
+   "nameEn": "Alcazar of Segovia",
+   "region": "قشتالة",
+   "regionEn": "Castile",
+   "city": "شقوبية",
+   "cityEn": "Segovia",
+   "category": "أثري",
+   "lat": 40.9525,
+   "lng": -4.1325,
+   "summary": "قصر قلعة بأبراج مخروطية فوق ملتقى نهرين.",
+   "summaryEn": "Castle-palace with conical turrets above two rivers.",
+   "description": "يقف القصر كسفينة حجرية بأبراج ذات قباب أردوازية مدببة على صخرة بين نهرين، وكان مقر ملوك قشتالة ومدرسة مدفعية. في المدينة نفسها قناة رومانية مائية شاهقة وكاتدرائية قوطية، وهي تراث عالمي.",
+   "history": "أُسس في العصور الوسطى وتوسع في عهد ملوك قشتالة والهابسبورغ.",
+   "importance": "رمز شقوبية وتراث عالمي.",
+   "facts": [
+    "أبراجه مخروطية أردوازية",
+    "مقر ملوك قشتالة",
+    "شقوبية تراث عالمي منذ 1985"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Segovia_-_Alc%C3%A1zar_de_Segovia_22_2017-10-24.jpg/1280px-Segovia_-_Alc%C3%A1zar_de_Segovia_22_2017-10-24.jpg",
+     "author": "Rafa Esteve",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Segovia_-_Alc%C3%A1zar_de_Segovia_22_2017-10-24.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Segovia%2C_Alcazar-PM_16378.jpg",
+     "author": "PMRMaeyaert",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Segovia,_Alcazar-PM_16378.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Alc%C3%A1zar_of_Segovia"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-toledo-old-city",
+   "type": "landmark",
+   "name": "مدينة طليطلة القديمة",
+   "nameEn": "Historic City of Toledo",
+   "region": "قشتالة",
+   "regionEn": "Castile",
+   "city": "طليطلة",
+   "cityEn": "Toledo",
+   "category": "أثري",
+   "lat": 39.8567,
+   "lng": -4.0244,
+   "summary": "مدينة الثقافات الثلاث على منعطف نهر تاجه.",
+   "summaryEn": "City of three cultures on a bend of the Tagus.",
+   "description": "تحيط أسوار وأزقة حجرية بكاتدرائية قوطية وكنس يهودية ومساجد صغيرة وقصر ألكازار على تل يحضنه نهر تاجه. عاشت فيها الثقافات المسيحية واليهودية والإسلامية وترجم فيها العلماء كتب العربية إلى اللاتينية.",
+   "history": "كانت عاصمة القوط الغربيين ثم مملكة طليطلة الإسلامية، واستردها ألفونسو السادس عام 1085.",
+   "importance": "ذاكرة التعايش الأندلسي وتراث عالمي.",
+   "facts": [
+    "مدينة الثقافات الثلاث",
+    "على نهر تاجه",
+    "تراث عالمي منذ 1986"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Toledo_%2837737041515%29.jpg/1280px-Toledo_%2837737041515%29.jpg",
+     "author": "Dmitry Dzhus from London",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Toledo_(37737041515).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/1_toledo_spain_evening_sunset_2014_DXR_edit.jpg/1280px-1_toledo_spain_evening_sunset_2014_DXR_edit.jpg",
+     "author": "Chensiyuan",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:1_toledo_spain_evening_sunset_2014_DXR_edit.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Toledo%2C_Spain"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-palma-cathedral",
+   "type": "landmark",
+   "name": "كاتدرائية بالما (لا سيو)",
+   "nameEn": "Palma Cathedral (La Seu)",
+   "region": "جزر البليار",
+   "regionEn": "Balearic Islands",
+   "city": "بالما دي مايوركا",
+   "cityEn": "Palma de Mallorca",
+   "category": "ديني",
+   "lat": 39.5674,
+   "lng": 2.6481,
+   "summary": "كاتدرائية قوطية ذهبية تطل على خليج بالما.",
+   "summaryEn": "Golden Gothic cathedral above Palma bay.",
+   "description": "يعلو الحجر الذهبي للكاتدرائية خليج بالما وبحيرتها الاصطناعية، وداخلها نافذة وردية ضخمة من أكبر نوافذ القوطية وتدخلات لغاودي وبارسيلو. بدأها خايمي الأول بعد استرداد مايوركا.",
+   "history": "بدأ بناؤها عام 1229 واستمر قروناً حتى اكتملت صورتها القوطية.",
+   "importance": "رمز مايوركا وجزر البليار.",
+   "facts": [
+    "بدأت عام 1229",
+    "نافذتها الوردية ضخمة",
+    "تطل على خليج بالما"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kathedrale_von_Palma_II.jpg/1280px-Kathedrale_von_Palma_II.jpg",
+     "author": "Thomas Wolf",
+     "license": "CC BY-SA 3.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kathedrale_von_Palma_II.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Palma_Cathedral_%28La_Seu%29_and_reflection_at_Parc_de_la_Mar.jpg/1280px-Palma_Cathedral_%28La_Seu%29_and_reflection_at_Parc_de_la_Mar.jpg",
+     "author": "Arieleisenhammer",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palma_Cathedral_(La_Seu)_and_reflection_at_Parc_de_la_Mar.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Palma_Cathedral"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-mount-teide",
+   "type": "landmark",
+   "name": "بركان تيدي",
+   "nameEn": "Mount Teide",
+   "region": "جزر الكناري",
+   "regionEn": "Canary Islands",
+   "city": "تينيريفي",
+   "cityEn": "Tenerife",
+   "category": "طبيعي",
+   "lat": 28.2731,
+   "lng": -16.6394,
+   "summary": "أعلى قمة في إسبانيا داخل كالديرا بركانية.",
+   "summaryEn": "Spain’s highest peak inside a volcanic caldera.",
+   "description": "يرتفع المخروط البركاني فوق كالديرا لاس كانياداس الصحراوية بصخور ملونة، ويصل تلفريك قرب قمته التي ترى جزر الكناري في الأيام الصافية. المتنزه الوطني حوله تراث عالمي ومناظره تشبه سطح القمر.",
+   "history": "تشكل البركان بنشاط بركاني عبر مئات آلاف السنين، وكان مقدساً عند الغوانش سكان تينيريفي الأصليين.",
+   "importance": "سقف إسبانيا وتراث عالمي طبيعي.",
+   "facts": [
+    "ارتفاعه 3718 متراً",
+    "أعلى قمة إسبانية",
+    "متنزهه تراث عالمي منذ 2007"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Roque_Cinchado_und_Teide.jpg/1280px-Roque_Cinchado_und_Teide.jpg",
+     "author": "Thomas Wolf",
+     "license": "CC BY-SA 3.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Roque_Cinchado_und_Teide.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Teide_Canadas.jpg/1280px-Teide_Canadas.jpg",
+     "author": "Ingo Mehling",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Teide_Canadas.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Teide"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "es-mandarin-oriental-ritz-madrid",
+   "type": "hotel",
+   "name": "فندق ماندارين أورينتال ريتز مدريد",
+   "nameEn": "Mandarin Oriental Ritz, Madrid",
+   "region": "مدريد",
+   "regionEn": "Madrid",
+   "city": "مدريد",
+   "cityEn": "Madrid",
+   "category": "فندق",
+   "lat": 40.4156,
+   "lng": -3.6928,
+   "summary": "فندق قصر تاريخي قرب متحف برادو في مدريد.",
+   "summaryEn": "Historic palace hotel near the Prado.",
+   "description": "يقع فندق ماندارين أورينتال ريتز مدريد في مدريد ضمن منطقة مدريد، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في مدريد يستقبل زوار منطقة مدريد.",
+   "importance": "خيار إقامة لزوار مدريد ومعالم مدريد.",
+   "facts": [
+    "يقع في مدريد",
+    "ضمن منطقة مدريد",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Hotel_Ritz_%28Madrid%29_03.jpg/1280px-Hotel_Ritz_%28Madrid%29_03.jpg",
+     "author": "Luis García (Zaqarbal)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Ritz_(Madrid)_03.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mandarin_Oriental_Ritz%2C_Madrid"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-hotel-alfonso-xiii-seville",
+   "type": "hotel",
+   "name": "فندق ألفونسو الثالث عشر إشبيلية",
+   "nameEn": "Hotel Alfonso XIII, Seville",
+   "region": "الأندلس",
+   "regionEn": "Andalusia",
+   "city": "إشبيلية",
+   "cityEn": "Seville",
+   "category": "فندق",
+   "lat": 37.3822,
+   "lng": -5.9922,
+   "summary": "فندق قصر أندلسي الطراز قرب جامعة إشبيلية.",
+   "summaryEn": "Andalusian palace hotel in Seville.",
+   "description": "يقع فندق ألفونسو الثالث عشر إشبيلية في إشبيلية ضمن منطقة الأندلس، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في إشبيلية يستقبل زوار منطقة الأندلس.",
+   "importance": "خيار إقامة لزوار إشبيلية ومعالم الأندلس.",
+   "facts": [
+    "يقع في إشبيلية",
+    "ضمن منطقة الأندلس",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Hotel_Alfonso_XIII%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_80.JPG/1280px-Hotel_Alfonso_XIII%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_80.JPG",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Alfonso_XIII,_Sevilla,_Espa%C3%B1a,_2015-12-06,_DD_80.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hotel_Alfonso_XIII"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-parador-de-granada",
+   "type": "hotel",
+   "name": "بارادور غرناطة",
+   "nameEn": "Parador de Granada",
+   "region": "الأندلس",
+   "regionEn": "Andalusia",
+   "city": "غرناطة",
+   "cityEn": "Granada",
+   "category": "فندق",
+   "lat": 37.176,
+   "lng": -3.587,
+   "summary": "فندق في دير تاريخي داخل مجمع الحمراء.",
+   "summaryEn": "Hotel in a historic convent within the Alhambra.",
+   "description": "يقع بارادور غرناطة في غرناطة ضمن منطقة الأندلس، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في غرناطة يستقبل زوار منطقة الأندلس.",
+   "importance": "خيار إقامة لزوار غرناطة ومعالم الأندلس.",
+   "facts": [
+    "يقع في غرناطة",
+    "ضمن منطقة الأندلس",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Parador_Alhambra_Granada_Spain.jpg/1280px-Parador_Alhambra_Granada_Spain.jpg",
+     "author": "Jebulon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Parador_Alhambra_Granada_Spain.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official / reference",
+     "url": "https://paradores.es/en/parador-de-granada"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-hotel-maria-cristina-san-sebastian",
+   "type": "hotel",
+   "name": "فندق ماريا كريستينا سان سيباستيان",
+   "nameEn": "Hotel Maria Cristina, San Sebastian",
+   "region": "الباسك",
+   "regionEn": "Basque Country",
+   "city": "سان سيباستيان",
+   "cityEn": "San Sebastian",
+   "category": "فندق",
+   "lat": 43.321,
+   "lng": -1.981,
+   "summary": "فندق تاريخي فاخر على نهر أوروميا في سان سيباستيان.",
+   "summaryEn": "Historic luxury hotel in San Sebastian.",
+   "description": "يقع فندق ماريا كريستينا سان سيباستيان في سان سيباستيان ضمن منطقة الباسك، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سان سيباستيان يستقبل زوار منطقة الباسك.",
+   "importance": "خيار إقامة لزوار سان سيباستيان ومعالم الباسك.",
+   "facts": [
+    "يقع في سان سيباستيان",
+    "ضمن منطقة الباسك",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Hotel_Maria_Cristina_-_April_2019.jpg/1280px-Hotel_Maria_Cristina_-_April_2019.jpg",
+     "author": "Rehman Abubakr",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Maria_Cristina_-_April_2019.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official / reference",
+     "url": "https://commons.wikimedia.org/wiki/File:Hotel_Maria_Cristina_-_April_2019.jpg"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-hotel-arts-barcelona",
+   "type": "hotel",
+   "name": "فندق آرتس برشلونة",
+   "nameEn": "Hotel Arts Barcelona",
+   "region": "كتالونيا",
+   "regionEn": "Catalonia",
+   "city": "برشلونة",
+   "cityEn": "Barcelona",
+   "category": "فندق",
+   "lat": 41.3867,
+   "lng": 2.1961,
+   "summary": "برج فندقي حديث على شاطئ برشلونة الأولمبي.",
+   "summaryEn": "Modern hotel tower on Barcelona’s Olympic beach.",
+   "description": "يقع فندق آرتس برشلونة في برشلونة ضمن منطقة كتالونيا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في برشلونة يستقبل زوار منطقة كتالونيا.",
+   "importance": "خيار إقامة لزوار برشلونة ومعالم كتالونيا.",
+   "facts": [
+    "يقع في برشلونة",
+    "ضمن منطقة كتالونيا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hotel_Arts_by_night.JPG/1280px-Hotel_Arts_by_night.JPG",
+     "author": "Sam Sailor",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Arts_by_night.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hotel_Arts"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-parador-de-santiago",
+   "type": "hotel",
+   "name": "بارادور سانتياغو (هوستال ريس كاتوليكوس)",
+   "nameEn": "Parador de Santiago de Compostela",
+   "region": "غاليسيا",
+   "regionEn": "Galicia",
+   "city": "سانتياغو دي كومبوستيلا",
+   "cityEn": "Santiago de Compostela",
+   "category": "فندق",
+   "lat": 42.8814,
+   "lng": -8.5458,
+   "summary": "مستشفى ملكي تاريخي صار فندقاً بساحة أوبرادويرو.",
+   "summaryEn": "Historic royal hospital turned hotel on Obradoiro square.",
+   "description": "يقع بارادور سانتياغو (هوستال ريس كاتوليكوس) في سانتياغو دي كومبوستيلا ضمن منطقة غاليسيا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سانتياغو دي كومبوستيلا يستقبل زوار منطقة غاليسيا.",
+   "importance": "خيار إقامة لزوار سانتياغو دي كومبوستيلا ومعالم غاليسيا.",
+   "facts": [
+    "يقع في سانتياغو دي كومبوستيلا",
+    "ضمن منطقة غاليسيا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Parador-de-Santiago-Entrance.jpg/1280px-Parador-de-Santiago-Entrance.jpg",
+     "author": "Bjørn Christian Tørrissen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Parador-de-Santiago-Entrance.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hostal_dos_Reis_Cat%C3%B3licos"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "es-hotel-las-arenas-valencia",
+   "type": "hotel",
+   "name": "فندق لاس أريناس بلنسية",
+   "nameEn": "Hotel Las Arenas Balneario Resort",
+   "region": "بلنسية",
+   "regionEn": "Valencia",
+   "city": "بلنسية",
+   "cityEn": "Valencia",
+   "category": "فندق",
+   "lat": 39.469,
+   "lng": -0.323,
+   "summary": "منتجع تاريخي على شاطئ لاس أريناس في بلنسية.",
+   "summaryEn": "Historic resort on Las Arenas beach, Valencia.",
+   "description": "يقع فندق لاس أريناس بلنسية في بلنسية ضمن منطقة بلنسية، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بلنسية يستقبل زوار منطقة بلنسية.",
+   "importance": "خيار إقامة لزوار بلنسية ومعالم بلنسية.",
+   "facts": [
+    "يقع في بلنسية",
+    "ضمن منطقة بلنسية",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Hotel_Las_Arenas_-_panoramio.jpg/1280px-Hotel_Las_Arenas_-_panoramio.jpg",
+     "author": "radwoc",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Las_Arenas_-_panoramio.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official / reference",
+     "url": "https://www.hotelvalencialasarenas.com/en/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "es-disfrutar-barcelona",
+   "type": "restaurant",
+   "name": "مطعم ديسفروتار",
+   "nameEn": "Disfrutar",
+   "region": "كتالونيا",
+   "regionEn": "Catalonia",
+   "city": "برشلونة",
+   "cityEn": "Barcelona",
+   "category": "مطبخ متوسطي إبداعي",
+   "cuisine": "مطبخ متوسطي إبداعي",
+   "cuisineEn": "Creative Mediterranean",
+   "lat": 41.3868,
+   "lng": 2.1535,
+   "summary": "مطعم متوسطي إبداعي في برشلونة مدرج في قائمة العالم لأفضل 50 مطعماً.",
+   "summaryEn": "Creative Mediterranean restaurant in Barcelona listed in The World's 50 Best Restaurants.",
+   "description": "يقع مطعم ديسفروتار في برشلونة ضمن منطقة كتالونيا، ويقدم مطبخ متوسطي إبداعي. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في برشلونة يستقبل زوار منطقة كتالونيا.",
+   "importance": "خيار طعام موثق لزوار برشلونة ومعالم كتالونيا.",
+   "facts": [
+    "يقع في برشلونة",
+    "المطبخ: مطبخ متوسطي إبداعي",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "The World's 50 Best Restaurants 2024",
+     "url": "https://www.prnewswire.com/news-releases/disfrutar-barcelona-is-named-no1-in-the-list-of-the-worlds-50-best-restaurants-2024-302165948.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "es-asador-etxebarri-atxondo",
+   "type": "restaurant",
+   "name": "مطعم أسادور إتشيبيري",
+   "nameEn": "Asador Etxebarri",
+   "region": "الباسك",
+   "regionEn": "Basque Country",
+   "city": "أتشوندو",
+   "cityEn": "Atxondo",
+   "category": "مطبخ باسكي على الحطب",
+   "cuisine": "مطبخ باسكي على الحطب",
+   "cuisineEn": "Wood-fire Basque",
+   "lat": 43.1094,
+   "lng": -2.6103,
+   "summary": "مطعم باسكي على الحطب في أتشوندو مدرج في قائمة العالم لأفضل 50 مطعماً.",
+   "summaryEn": "Wood-fire Basque restaurant in Atxondo listed in The World's 50 Best Restaurants.",
+   "description": "يقع مطعم أسادور إتشيبيري في أتشوندو ضمن منطقة الباسك، ويقدم مطبخ باسكي على الحطب. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في أتشوندو يستقبل زوار منطقة الباسك.",
+   "importance": "خيار طعام موثق لزوار أتشوندو ومعالم الباسك.",
+   "facts": [
+    "يقع في أتشوندو",
+    "المطبخ: مطبخ باسكي على الحطب",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "The World's 50 Best Restaurants 2024",
+     "url": "https://www.prnewswire.com/news-releases/disfrutar-barcelona-is-named-no1-in-the-list-of-the-worlds-50-best-restaurants-2024-302165948.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "es-diverxo-madrid",
+   "type": "restaurant",
+   "name": "مطعم دايفرشو",
+   "nameEn": "DiverXO",
+   "region": "مدريد",
+   "regionEn": "Madrid",
+   "city": "مدريد",
+   "cityEn": "Madrid",
+   "category": "مطبخ إبداعي معاصر",
+   "cuisine": "مطبخ إبداعي معاصر",
+   "cuisineEn": "Creative contemporary",
+   "lat": 40.4564,
+   "lng": -3.6898,
+   "summary": "مطعم إبداعي معاصر في مدريد مدرج في قائمة العالم لأفضل 50 مطعماً.",
+   "summaryEn": "Creative contemporary restaurant in Madrid listed in The World's 50 Best Restaurants.",
+   "description": "يقع مطعم دايفرشو في مدريد ضمن منطقة مدريد، ويقدم مطبخ إبداعي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في مدريد يستقبل زوار منطقة مدريد.",
+   "importance": "خيار طعام موثق لزوار مدريد ومعالم مدريد.",
+   "facts": [
+    "يقع في مدريد",
+    "المطبخ: مطبخ إبداعي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "The World's 50 Best Restaurants 2024",
+     "url": "https://www.prnewswire.com/news-releases/disfrutar-barcelona-is-named-no1-in-the-list-of-the-worlds-50-best-restaurants-2024-302165948.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
+}

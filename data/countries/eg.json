@@ -1765,5 +1765,151 @@
    "googleRating": null,
    "bookingStatus": null
   }
+ ],
+ "restaurants": [
+  {
+   "id": "eg-khufus",
+   "type": "restaurant",
+   "name": "خوفو",
+   "nameEn": "Khufu's",
+   "region": "الجيزة",
+   "regionEn": "Giza",
+   "city": "الجيزة",
+   "cityEn": "Giza",
+   "category": "مطبخ مصري معاصر",
+   "lat": 29.976,
+   "lng": 31.132,
+   "summary": "من أبرز مطاعم مصر موثقاً في قوائم المنطقة، يقدم مطبخاً مصرياً معاصراً قرب الأهرامات.",
+   "summaryEn": "A documented Egyptian standout serving contemporary Egyptian cuisine near the pyramids.",
+   "description": "يقدم خوفو قرب أهرامات الجيزة مطبخاً مصرياً معاصراً يعيد تقديم الأطباق المحلية بتقنيات حديثة، وهو أعلى مطاعم مصر ترتيباً في قائمة المنطقة لعام 2025.",
+   "history": "حل خوفو في المركز الرابع في قائمة MENA's 50 Best Restaurants 2025، وهو أعلى مركز لمطعم مصري في تلك القائمة.",
+   "importance": "يقدم المطبخ المصري المحلي في صدارة قوائم المنطقة.",
+   "facts": [
+    "المركز 4 في قائمة MENA's 50 Best Restaurants 2025",
+    "مطبخ مصري معاصر",
+    "قرب أهرامات الجيزة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "EGP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "eg-zooba",
+   "type": "restaurant",
+   "name": "زوبا — الزمالك",
+   "nameEn": "Zooba (Zamalek)",
+   "region": "القاهرة",
+   "regionEn": "Cairo",
+   "city": "القاهرة",
+   "cityEn": "Cairo",
+   "category": "طعام شارع مصري",
+   "lat": 30.06,
+   "lng": 31.22,
+   "summary": "من أبرز مطاعم القاهرة موثقاً، يقدم طعام الشارع المصري بصورة عصرية في الزمالك.",
+   "summaryEn": "A documented Cairo standout serving Egyptian street food in a modern format in Zamalek.",
+   "description": "يقدم زوبا في الزمالك أطباق طعام الشارع المصري مثل الفول والطعمية والكشري بتقديم عصري، وحضر في قوائم المنطقة لسنوات متتالية.",
+   "history": "حل زوبا في المركز 21 في قائمة MENA's 50 Best Restaurants 2025، بعد حضور سابق في قوائم المنطقة.",
+   "importance": "يمثل طعام الشارع المصري ضمن قوائم المنطقة إلى جانب المطاعم الفاخرة.",
+   "facts": [
+    "المركز 21 في قائمة MENA's 50 Best Restaurants 2025",
+    "طعام شارع مصري",
+    "فرع الزمالك بالقاهرة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "EGP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "eg-sachi-cairo",
+   "type": "restaurant",
+   "name": "ساتشي القاهرة",
+   "nameEn": "Sachi Cairo",
+   "region": "القاهرة",
+   "regionEn": "Cairo",
+   "city": "القاهرة",
+   "cityEn": "Cairo",
+   "category": "مطبخ ياباني وعالمي",
+   "lat": 30.09,
+   "lng": 31.32,
+   "summary": "من أبرز مطاعم القاهرة موثقاً في قوائم المنطقة، بمطبخ ياباني وعالمي.",
+   "summaryEn": "A documented Cairo standout in regional lists, with Japanese and international cuisine.",
+   "description": "يقدم ساتشي في القاهرة أطباقاً يابانية وعالمية في أجواء راقية، وهو من أسماء القاهرة الحاضرة في قائمة المنطقة لعام 2025.",
+   "history": "حل ساتشي القاهرة في المركز 27 في قائمة MENA's 50 Best Restaurants 2025.",
+   "importance": "يمثل تنوع مطاعم العاصمة المصرية العالمية.",
+   "facts": [
+    "المركز 27 في قائمة MENA's 50 Best Restaurants 2025",
+    "مطبخ ياباني وعالمي",
+    "في القاهرة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "EGP",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  }
  ]
 }
