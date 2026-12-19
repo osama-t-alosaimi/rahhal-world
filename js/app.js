@@ -1006,7 +1006,7 @@ function renderAdvertise(app){
   $("#advPanel").innerHTML=
   '<ol class="ad-steps"><li>اختر الباقة</li><li>اكتب إعلانك</li><li>أرسل الطلب</li></ol>'+
   '<h3>١ · الباقة</h3>'+chips("package",packs.map(function(pk){return [pk.id,pk.name+" · "+pk.price+" "+pk.currency+" / "+pk.days+" يوم"];}),packs[0].id)+
-  '<p class="muted small">أسعار تجريبية قابلة للتعديل، والدفع تحويل يدوي بعد اعتماد الإدارة.</p>'+
+  '<p class="muted small">أسعار تجريبية قابلة للتعديل، والدفع تحويل يدوي بعد الاعتماد.</p>'+
   '<h3>٢ · الموضع والمدة</h3>'+chips("slot",[["home-banner","الرئيسية"],["sponsored-card","بطاقة مموّلة"],["country","صفحة الدولة"],["offers","العروض"]],"home-banner")+
   chips("days",[["7","٧ أيام"],["30","٣٠ يوماً"],["90","٩٠ يوماً"],["365","سنة"]],"30")+
   '<form id="adRequestForm" class="comment-form"><h3>٣ · إعلانك</h3>'+
@@ -1019,7 +1019,7 @@ function renderAdvertise(app){
   '<input name="image" placeholder="رابط صورة/شعار" type="url"><textarea name="text" placeholder="نص الإعلان" rows="2"></textarea>'+
   '<input name="cta" placeholder="نص الزر"></details>'+
   '<button class="btn ad-submit" type="submit">إرسال طلب الإعلان</button>'+
-  '<p class="notice">لا يظهر الإعلان إلا بعد اعتماد الإدارة وتأكيد الدفع.</p></form>';
+  '<p class="notice">لا يظهر الإعلان إلا بعد الاعتماد وتأكيد الدفع.</p></form>';
   var chosen={package:packs[0].id,slot:"home-banner",days:"30"};
   document.querySelectorAll("[data-choice]").forEach(function(row){
    row.querySelectorAll(".choice").forEach(function(b){b.addEventListener("click",function(){
@@ -2343,7 +2343,6 @@ function renderSettings(app) {
     LANGS.map(function (l) {
       return '<button data-set-lang="' + l.code + '" class="' + (state.lang === l.code ? "selected" : "") + '">' + esc(l.label) + "</button>";
     }).join("") + "</div></div>" +
-    '<p style="margin-top:14px"><a class="action-btn" href="admin.html">' + ICON.gear + t("adminPanel") + "</a></p>" +
     '<div class="field"><label>' + t("appearance") + '</label><div class="lang-row">' +
     '<button data-set-theme="light" class="' + (state.theme === "light" ? "selected" : "") + '">' + t("light") + "</button>" +
     '<button data-set-theme="dark" class="' + (state.theme === "dark" ? "selected" : "") + '">' + t("dark") + "</button></div></div>" +

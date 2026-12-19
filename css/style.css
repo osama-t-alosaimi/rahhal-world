@@ -489,3 +489,20 @@ html[data-wallpaper="sand"] body{background:linear-gradient(180deg,#fbf3df,#fffa
 .social-row a:hover{transform:translateY(-3px) scale(1.06)}
 .footer-links{max-width:560px;margin:8px auto;color:var(--muted);font-size:.88rem}
 .footer-links summary{cursor:pointer;font-weight:700;color:var(--teal)}
+
+/* معايرة تباين الداكن والفاتح AA */
+html[data-theme="dark"]{--muted:#c7d3d9;--text:#fff7e6;--border:#416174;--teal:#35c4b5;--teal-dark:#9be8dd;--gold:#f2cd6b}
+html[data-theme="dark"] input,html[data-theme="dark"] textarea,html[data-theme="dark"] select{background:#12222e;color:#fff7e6;border-color:#416174}
+html[data-theme="dark"] input::placeholder,html[data-theme="dark"] textarea::placeholder{color:#b9c9d1;opacity:1}
+html[data-theme="dark"] .choice{background:#1b2b38;color:#fff7e6;border-color:#416174}
+html[data-theme="dark"] .ad-preview,html[data-theme="dark"] .offer-card{background:linear-gradient(145deg,#24384a,#173b42);color:#fff7e6}
+html[data-theme="dark"] .ad-steps li{background:#173b42;color:#9be8dd}
+html[data-theme="dark"] .ad-more summary{color:#9be8dd}
+html[data-theme="dark"] .sig-bar .sig-name,html[data-theme="dark"] .sig-name{color:#f2cd6b}
+html[data-theme="dark"] .sources,html[data-theme="dark"] .gallery figcaption{opacity:1;color:#c7d3d9}
+html[data-theme="dark"] .muted{color:#c7d3d9}
+html[data-theme="dark"] .btn:disabled{opacity:.75}
+html[data-wallpaper="night"] body{color:#fff7e6}
+.sources{opacity:1}
+html[data-theme="dark"] body{background:linear-gradient(180deg,#101d29,#14202a 45%)!important;color:#fff7e6}
+html[data-theme="dark"] .app-footer{background:linear-gradient(180deg,transparent,rgba(53,196,181,.10))}
