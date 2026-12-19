@@ -1707,5 +1707,139 @@
       "googleRating": null,
       "bookingStatus": null
     }
-  ]
+  ],
+ "restaurants": [
+  {
+   "id": "my-dewakan-kuala-lumpur",
+   "type": "restaurant",
+   "name": "مطعم ديواكان",
+   "nameEn": "Dewakan",
+   "region": "كوالالمبور",
+   "regionEn": "Kuala Lumpur",
+   "city": "كوالالمبور",
+   "cityEn": "Kuala Lumpur",
+   "category": "مطبخ ماليزي معاصر",
+   "cuisine": "مطبخ ماليزي معاصر",
+   "cuisineEn": "Contemporary Malaysian",
+   "lat": 3.158,
+   "lng": 101.719,
+   "summary": "مطعم ماليزي معاصر في كوالالمبور مدرج في دليل ميشلان.",
+   "summaryEn": "Contemporary Malaysian restaurant in Kuala Lumpur listed in the MICHELIN Guide.",
+   "description": "يقع مطعم ديواكان في كوالالمبور ضمن منطقة كوالالمبور، ويقدم مطبخ ماليزي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في كوالالمبور يستقبل زوار منطقة كوالالمبور.",
+   "importance": "خيار طعام موثق لزوار كوالالمبور ومعالم كوالالمبور.",
+   "facts": [
+    "يقع في كوالالمبور",
+    "المطبخ: مطبخ ماليزي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Kuala Lumpur & Penang",
+     "url": "https://www.pcb.my/newsroom/michelin-guide-malaysia-2025-dewakans-green-star-and-one-star-to-molina-and-chim-by-noom/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الرينغيت الماليزي (MYR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "my-beta-kuala-lumpur",
+   "type": "restaurant",
+   "name": "مطعم بيتا",
+   "nameEn": "Beta",
+   "region": "كوالالمبور",
+   "regionEn": "Kuala Lumpur",
+   "city": "كوالالمبور",
+   "cityEn": "Kuala Lumpur",
+   "category": "مطبخ ماليزي معاصر",
+   "cuisine": "مطبخ ماليزي معاصر",
+   "cuisineEn": "Contemporary Malaysian",
+   "lat": 3.153,
+   "lng": 101.708,
+   "summary": "مطعم ماليزي معاصر في كوالالمبور مدرج في دليل ميشلان.",
+   "summaryEn": "Contemporary Malaysian restaurant in Kuala Lumpur listed in the MICHELIN Guide.",
+   "description": "يقع مطعم بيتا في كوالالمبور ضمن منطقة كوالالمبور، ويقدم مطبخ ماليزي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في كوالالمبور يستقبل زوار منطقة كوالالمبور.",
+   "importance": "خيار طعام موثق لزوار كوالالمبور ومعالم كوالالمبور.",
+   "facts": [
+    "يقع في كوالالمبور",
+    "المطبخ: مطبخ ماليزي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Kuala Lumpur & Penang",
+     "url": "https://www.pcb.my/newsroom/michelin-guide-malaysia-2025-dewakans-green-star-and-one-star-to-molina-and-chim-by-noom/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الرينغيت الماليزي (MYR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "my-au-jardin-penang",
+   "type": "restaurant",
+   "name": "مطعم أو جاردان",
+   "nameEn": "Au Jardin",
+   "region": "بينانغ",
+   "regionEn": "Penang",
+   "city": "جورج تاون",
+   "cityEn": "George Town",
+   "category": "مطبخ أوروبي معاصر",
+   "cuisine": "مطبخ أوروبي معاصر",
+   "cuisineEn": "Contemporary European",
+   "lat": 5.414,
+   "lng": 100.33,
+   "summary": "مطعم أوروبي معاصر في بينانغ مدرج في دليل ميشلان.",
+   "summaryEn": "Contemporary European restaurant in Penang listed in the MICHELIN Guide.",
+   "description": "يقع مطعم أو جاردان في جورج تاون ضمن منطقة بينانغ، ويقدم مطبخ أوروبي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في جورج تاون يستقبل زوار منطقة بينانغ.",
+   "importance": "خيار طعام موثق لزوار جورج تاون ومعالم بينانغ.",
+   "facts": [
+    "يقع في جورج تاون",
+    "المطبخ: مطبخ أوروبي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Kuala Lumpur & Penang",
+     "url": "https://www.pcb.my/newsroom/michelin-guide-malaysia-2025-dewakans-green-star-and-one-star-to-molina-and-chim-by-noom/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الرينغيت الماليزي (MYR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
 }

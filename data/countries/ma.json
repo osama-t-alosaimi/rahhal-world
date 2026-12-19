@@ -1747,5 +1747,151 @@
    "googleRating": null,
    "bookingStatus": null
   }
+ ],
+ "restaurants": [
+  {
+   "id": "ma-la-grande-table-marocaine",
+   "type": "restaurant",
+   "name": "لا غراند طابل ماروكان",
+   "nameEn": "La Grande Table Marocaine",
+   "region": "مراكش-آسفي",
+   "regionEn": "Marrakech-Safi",
+   "city": "مراكش",
+   "cityEn": "Marrakech",
+   "category": "مطبخ مغربي فاخر",
+   "lat": 31.624,
+   "lng": -7.99,
+   "summary": "من أبرز مطاعم المغرب موثقاً في قوائم المنطقة، مطبخ مغربي فاخر في رويال منصور مراكش.",
+   "summaryEn": "A documented Morocco standout in regional lists, fine Moroccan cuisine at Royal Mansour Marrakech.",
+   "description": "يقدم لا غراند طابل ماروكان في رويال منصور مراكش أطباقاً مغربية تقليدية مثل الطواجن والكسكس بصياغة فاخرة بقيادة الشيف رشيد أغوراي.",
+   "history": "حل المطعم في المركز 22 في قائمة MENA's 50 Best Restaurants 2025، وهو أعلى مطاعم المغرب فيها.",
+   "importance": "واجهة للمطبخ المغربي الفاخر عالمياً.",
+   "facts": [
+    "المركز 22 في قائمة MENA's 50 Best Restaurants 2025",
+    "في رويال منصور مراكش",
+    "بقيادة الشيف رشيد أغوراي"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "MAD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "ma-sesamo",
+   "type": "restaurant",
+   "name": "سيزامو",
+   "nameEn": "Sesamo",
+   "region": "مراكش-آسفي",
+   "regionEn": "Marrakech-Safi",
+   "city": "مراكش",
+   "cityEn": "Marrakech",
+   "category": "مطبخ إيطالي فاخر",
+   "lat": 31.624,
+   "lng": -7.989,
+   "summary": "من أبرز مطاعم مراكش موثقاً في قوائم المنطقة، مطبخ إيطالي في رويال منصور.",
+   "summaryEn": "A documented Marrakech standout in regional lists, Italian cuisine at Royal Mansour.",
+   "description": "يقدم سيزامو في رويال منصور مراكش مطبخاً إيطالياً فاخراً بإشراف الشيف ماسيميليانو ألاجمو، في أجواء حدائق القصر.",
+   "history": "حل سيزامو في المركز 32 في قائمة MENA's 50 Best Restaurants 2025.",
+   "importance": "يمثل حضور المطابخ العالمية الفاخرة في مراكش.",
+   "facts": [
+    "المركز 32 في قائمة MENA's 50 Best Restaurants 2025",
+    "في رويال منصور مراكش",
+    "بإشراف الشيف ماسيميليانو ألاجمو"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "MAD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "ma-plus61",
+   "type": "restaurant",
+   "name": "بلس 61",
+   "nameEn": "Plus61 (+61)",
+   "region": "مراكش-آسفي",
+   "regionEn": "Marrakech-Safi",
+   "city": "مراكش",
+   "cityEn": "Marrakech",
+   "category": "مطبخ أسترالي معاصر",
+   "lat": 31.635,
+   "lng": -8.01,
+   "summary": "من أبرز مطاعم مراكش موثقاً في قوائم المنطقة، مطبخ أسترالي معاصر في غيليز.",
+   "summaryEn": "A documented Marrakech standout in regional lists, contemporary Australian cuisine in Guéliz.",
+   "description": "يقدم بلس 61 في حي غيليز بمراكش أطباقاً أسترالية معاصرة بمكونات مغربية موسمية بقيادة الشيف أندرو سيبيج.",
+   "history": "حل بلس 61 في المركز 35 في قائمة MENA's 50 Best Restaurants 2025 كوافد جديد.",
+   "importance": "يمثل المطاعم المستقلة المعاصرة في مراكش خارج الفنادق الكبرى.",
+   "facts": [
+    "المركز 35 في قائمة MENA's 50 Best Restaurants 2025",
+    "في حي غيليز بمراكش",
+    "بقيادة الشيف أندرو سيبيج"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "MAD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  }
  ]
 }

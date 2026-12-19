@@ -1,0 +1,1851 @@
+{
+ "code": "no",
+ "name": "النرويج",
+ "nameEn": "Norway",
+ "capital": "أوسلو",
+ "capitalEn": "Oslo",
+ "currency": "الكرونة النرويجية (NOK)",
+ "language": "النرويجية",
+ "tagline": "مضايق وشلالات وشفق قطبي",
+ "taglineEn": "Fjords, waterfalls and northern lights",
+ "about": "النرويج دولة اسكندنافية في شمال أوروبا عاصمتها أوسلو، عملتها الكرونة النرويجية ولغتها النرويجية. ساحلها الأطلسي الطويل محفور بالمضايق العميقة والشلالات والجزر، وداخلها جبال وهضاب وغابات، وشمالها قطبي بشفق شتوي وشمس منتصف ليل، وتراثها من كنائس خشبية ومدن هانزية وبلدات تعدين.",
+ "aboutEn": "Norway is a Scandinavian country in northern Europe whose capital is Oslo, currency the Norwegian krone and language Norwegian. Its long Atlantic coast is carved by deep fjords, waterfalls and islands, with mountains inland and an Arctic north of aurora and midnight sun.",
+ "heritage": [
+  {
+   "title": "المضايق والشلالات",
+   "text": "مضيقا غيرانغر ونيراي التراث العالمي، وشلالات تنحدر من جدران جبلية إلى مياه زرقاء عميقة."
+  },
+  {
+   "title": "الكنائس الخشبية",
+   "text": "كنائس ذات أعمدة من العصور الوسطى كبوابات أورنس المنحوتة، تمزج فن الفيكينغ بالعمارة المسيحية."
+  },
+  {
+   "title": "البوناد والاحتفالات",
+   "text": "زي البوناد المطرز بألوان المناطق يُلبس في يوم الدستور 17 مايو مع المسيرات والأعلام."
+  },
+  {
+   "title": "السامي والرنة",
+   "text": "ثقافة شعب السامي في الشمال: رعي الرنة وزي ملون وغناء اليويك وخيام اللافو."
+  },
+  {
+   "title": "الزي التقليدي",
+   "text": "البوناد المطرز يدوياً بمئات الطرز الإقليمية، وسترات صوفية بنقوش نجوم ومربعات، وملابس قطبية عملية في الشمال."
+  },
+  {
+   "title": "الأكلات: السلمون والجبن البني",
+   "text": "سلمون وسمك قد مجفف، وجبن بني كراميلي على الخبز، ويخنة فاركول، ووافل بالقشدة الحامضة والمربى."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Norway",
+   "url": "https://whc.unesco.org/en/statesparties/NO"
+  },
+  {
+   "name": "Visit Norway – UNESCO sites",
+   "url": "https://www.visitnorway.com/places-to-go/unesco-world-heritage-sites/"
+  },
+  {
+   "name": "Wikipedia – Norway",
+   "url": "https://en.wikipedia.org/wiki/Norway"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/The_Oslo_Opera_House_%28Operahuset%29_%2829844684136%29.jpg/1280px-The_Oslo_Opera_House_%28Operahuset%29_%2829844684136%29.jpg",
+   "author": "Jorge Láscar from Melbourne, Australia",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Oslo_Opera_House_%28Operahuset%29_%2829844684136%29.jpg",
+   "placeName": "دار أوبرا أوسلو"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Vigeland_Sculpture_Park_-_Granite_sculptures_on_the_staircase%2C_Oslo%2C_Norway.jpg/1280px-Vigeland_Sculpture_Park_-_Granite_sculptures_on_the_staircase%2C_Oslo%2C_Norway.jpg",
+   "author": "Christian David",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Vigeland_Sculpture_Park_-_Granite_sculptures_on_the_staircase%2C_Oslo%2C_Norway.jpg",
+   "placeName": "حديقة فيغلاند للنحت"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Akershus_festning.jpg/1280px-Akershus_festning.jpg",
+   "author": "Pudelek (Marcin Szala)",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Akershus_festning.jpg",
+   "placeName": "قلعة أكيرشوس"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Bryggen_Hanseatic_wharf_at_night_Bergen_Norway.jpg/1280px-Bryggen_Hanseatic_wharf_at_night_Bergen_Norway.jpg",
+   "author": "Smtunli",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Bryggen_Hanseatic_wharf_at_night_Bergen_Norway.jpg",
+   "placeName": "حي بريغن الهانزي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/N%C3%A6r%C3%B8yfjord-Norway-April-2011.jpg/1280px-N%C3%A6r%C3%B8yfjord-Norway-April-2011.jpg",
+   "author": "Acediscovery",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:N%C3%A6r%C3%B8yfjord-Norway-April-2011.jpg",
+   "placeName": "مضيق نيراي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/UrnesChurchRelief.jpg/1280px-UrnesChurchRelief.jpg",
+   "author": "Andreas Tille",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:UrnesChurchRelief.jpg",
+   "placeName": "كنيسة أورنس الخشبية"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/00_3584_The_Seven_Sisters_-_Geirangerfjord.jpg/1280px-00_3584_The_Seven_Sisters_-_Geirangerfjord.jpg",
+   "author": "W. Bulach",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:00_3584_The_Seven_Sisters_-_Geirangerfjord.jpg",
+   "placeName": "مضيق غيرانغر"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Trollstigen_Norway_2006.JPG/1280px-Trollstigen_Norway_2006.JPG",
+   "author": "Color probe",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Trollstigen_Norway_2006.JPG",
+   "placeName": "طريق ترولستيغن"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_103.jpg/1280px-Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_103.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_103.jpg",
+   "placeName": "كاتدرائية نيداروس"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/RorosViewFromSlagHeaps.jpg/1280px-RorosViewFromSlagHeaps.jpg",
+   "author": "User:China_Crisis",
+   "license": "CC BY-SA 2.5",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:RorosViewFromSlagHeaps.jpg",
+   "placeName": "بلدة روروس المنجمية"
+  }
+ ],
+ "regions": [
+  {
+   "name": "أوسلو",
+   "nameEn": "Oslo",
+   "capital": "أوسلو",
+   "capitalEn": "Oslo",
+   "about": "عاصمة النرويج على رأس مضيق أوسلو، فيها دار الأوبرا الرخامية وحديقة فيغلاند للنحت وقلعة أكيرشوس ومتاحف سفن الفيكينغ في شبه جزيرة بيغدوي.",
+   "lat": 59.9139,
+   "lng": 10.7522,
+   "tagline": "العاصمة على المضيق",
+   "taglineEn": "Capital on the fjord",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/The_Oslo_Opera_House_%28Operahuset%29_%2829844684136%29.jpg/1280px-The_Oslo_Opera_House_%28Operahuset%29_%2829844684136%29.jpg",
+     "author": "Jorge Láscar from Melbourne, Australia",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Oslo_Opera_House_%28Operahuset%29_%2829844684136%29.jpg",
+     "placeName": "دار أوبرا أوسلو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Climbing_the_Oslo_Opera_House_%28Operahuset%29_%2829796497621%29.jpg/1280px-Climbing_the_Oslo_Opera_House_%28Operahuset%29_%2829796497621%29.jpg",
+     "author": "Jorge Láscar from Melbourne, Australia",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Climbing_the_Oslo_Opera_House_%28Operahuset%29_%2829796497621%29.jpg",
+     "placeName": "دار أوبرا أوسلو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/The_Oslo_Opera_House_%28Operahuset%29_%2829585744210%29.jpg/1280px-The_Oslo_Opera_House_%28Operahuset%29_%2829585744210%29.jpg",
+     "author": "Jorge Láscar from Melbourne, Australia",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Oslo_Opera_House_%28Operahuset%29_%2829585744210%29.jpg",
+     "placeName": "دار أوبرا أوسلو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Oslo_Opera_House_design_%2829252390274%29.jpg/1280px-The_Oslo_Opera_House_design_%2829252390274%29.jpg",
+     "author": "Jorge Láscar from Melbourne, Australia",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Oslo_Opera_House_design_%2829252390274%29.jpg",
+     "placeName": "دار أوبرا أوسلو"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أناقة مدينية شمالية",
+     "text": "ملابس عملية أنيقة بطبقات صوفية، ومعاطف مطر لطقس المضيق المتقلب."
+    },
+    "food": {
+     "title": "السلمون وخبز الجاودار",
+     "text": "سلمون مدخن ومشوي، وجبن بني (برونوست) على خبز، وقهوة قوية طوال اليوم."
+    }
+   }
+  },
+  {
+   "name": "فيستلاند",
+   "nameEn": "Vestland",
+   "capital": "بيرغن",
+   "capitalEn": "Bergen",
+   "about": "غرب النرويج بلاد المضايق والأمطار، عاصمته بيرغن بحي بريغن الهانزي الخشبي، وفيه مضيق نيراي وكنيسة أورنس الخشبية وسواحل جزر.",
+   "lat": 60.3928,
+   "lng": 5.3221,
+   "tagline": "بريغن ومضايق الغرب",
+   "taglineEn": "Bryggen and western fjords",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Bryggen_Hanseatic_wharf_at_night_Bergen_Norway.jpg/1280px-Bryggen_Hanseatic_wharf_at_night_Bergen_Norway.jpg",
+     "author": "Smtunli",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bryggen_Hanseatic_wharf_at_night_Bergen_Norway.jpg",
+     "placeName": "حي بريغن الهانزي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Bryggen_Bergen_the_German_Wharf.JPG/1280px-Bryggen_Bergen_the_German_Wharf.JPG",
+     "author": "Svein-Magne Tunli",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bryggen_Bergen_the_German_Wharf.JPG",
+     "placeName": "حي بريغن الهانزي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Bryggen%2C_Old_Wharf_of_Bergen_-_2013.08_-_panoramio.jpg/1280px-Bryggen%2C_Old_Wharf_of_Bergen_-_2013.08_-_panoramio.jpg",
+     "author": "rheins",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bryggen%2C_Old_Wharf_of_Bergen_-_2013.08_-_panoramio.jpg",
+     "placeName": "حي بريغن الهانزي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Bryggen_waterfront_reflections_at_night_Bergen_Norway.jpg/1280px-Bryggen_waterfront_reflections_at_night_Bergen_Norway.jpg",
+     "author": "Smtunli",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bryggen_waterfront_reflections_at_night_Bergen_Norway.jpg",
+     "placeName": "حي بريغن الهانزي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس مطر المضايق",
+     "text": "سترات وأحذية مقاومة للماء ضرورة في بيرغن الممطرة، وصوف نرويجي مزخرف في الشتاء."
+    },
+    "food": {
+     "title": "سمك القد والمأكولات البحرية",
+     "text": "سوق سمك بيرغن، وسمك قد وروبيان ومحار، وحساء سمك كريمي من الساحل."
+    }
+   }
+  },
+  {
+   "name": "موره أوغ رومسدال",
+   "nameEn": "More og Romsdal",
+   "capital": "مولده",
+   "capitalEn": "Molde",
+   "about": "شمال غرب المضايق، فيه مضيق غيرانغر بشلالاته وطريق ترولستيغن المتعرج ومدينة أوليسوند بطراز الآرت نوفو على الجزر.",
+   "lat": 62.7375,
+   "lng": 7.1591,
+   "tagline": "غيرانغر وطريق الترول",
+   "taglineEn": "Geiranger and the Troll road",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/00_3584_The_Seven_Sisters_-_Geirangerfjord.jpg/1280px-00_3584_The_Seven_Sisters_-_Geirangerfjord.jpg",
+     "author": "W. Bulach",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:00_3584_The_Seven_Sisters_-_Geirangerfjord.jpg",
+     "placeName": "مضيق غيرانغر"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Friarfossen_-_the_suitor_waterfall_-_Geirangerfjord_3.jpg/1280px-Friarfossen_-_the_suitor_waterfall_-_Geirangerfjord_3.jpg",
+     "author": "Bouke ten Cate",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Friarfossen_-_the_suitor_waterfall_-_Geirangerfjord_3.jpg",
+     "placeName": "مضيق غيرانغر"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Friarfossen_-_the_suitor_waterfall_-_Geirangerfjord_2.jpg/1280px-Friarfossen_-_the_suitor_waterfall_-_Geirangerfjord_2.jpg",
+     "author": "Bouke ten Cate",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Friarfossen_-_the_suitor_waterfall_-_Geirangerfjord_2.jpg",
+     "placeName": "مضيق غيرانغر"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Seven_Sisters_Waterfall_-_Geirangerfjord%2C_Norway_-_panoramio.jpg/1280px-Seven_Sisters_Waterfall_-_Geirangerfjord%2C_Norway_-_panoramio.jpg",
+     "author": "Sergey Ashmarin",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Seven_Sisters_Waterfall_-_Geirangerfjord%2C_Norway_-_panoramio.jpg",
+     "placeName": "مضيق غيرانغر"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس جبال ومضايق",
+     "text": "طبقات دافئة وسترة مطر على قمم المضايق ومسارات الشلالات."
+    },
+    "food": {
+     "title": "سمك الباكالاو",
+     "text": "سمك قد مجفف مملح (باكالاو) من كريستيانسوند، وأسماك ساحل الأطلسي."
+    }
+   }
+  },
+  {
+   "name": "تروندلاغ",
+   "nameEn": "Trondelag",
+   "capital": "تروندهايم",
+   "capitalEn": "Trondheim",
+   "about": "وسط النرويج، عاصمته تروندهايم بكاتدرائية نيداروس القوطية وبيوت نهر نيدلفا الملونة، وفيه بلدة روروس المنجمية الخشبية في الجبال.",
+   "lat": 63.4305,
+   "lng": 10.3951,
+   "tagline": "كاتدرائية نيداروس وروروس",
+   "taglineEn": "Nidaros Cathedral and Roros",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_103.jpg/1280px-Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_103.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_103.jpg",
+     "placeName": "كاتدرائية نيداروس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_131.jpg/1280px-Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_131.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_131.jpg",
+     "placeName": "كاتدرائية نيداروس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_133.jpg/1280px-Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_133.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_133.jpg",
+     "placeName": "كاتدرائية نيداروس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_129.jpg/1280px-Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_129.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_129.jpg",
+     "placeName": "كاتدرائية نيداروس"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "صوف تروندلاغ",
+     "text": "سترات صوفية مزخرفة بنقوش نجوم، وملابس شتوية ثقيلة في جبال روروس."
+    },
+    "food": {
+     "title": "يخنة لحم الضأن",
+     "text": "يخنة فاركول بالضأن والملفوف، وخبز مسطح، وأجبان مزارع الوسط."
+    }
+   }
+  },
+  {
+   "name": "روغالاند",
+   "nameEn": "Rogaland",
+   "capital": "ستافانغر",
+   "capitalEn": "Stavanger",
+   "about": "جنوب غرب النرويج عاصمة النفط، فيه صخرة بريكستولن المعلقة فوق مضيق لوسه وبلدة ستافانغر القديمة ببيوتها الخشبية البيضاء.",
+   "lat": 58.97,
+   "lng": 5.7331,
+   "tagline": "بريكستولن فوق المضيق",
+   "taglineEn": "Pulpit Rock above the fjord",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Preikestolen_Norge.jpg/1280px-Preikestolen_Norge.jpg",
+     "author": "Stefan Krause, Germany",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Preikestolen_Norge.jpg",
+     "placeName": "صخرة بريكستولن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/00_0345_Norway_-_Preikestolen.jpg/1280px-00_0345_Norway_-_Preikestolen.jpg",
+     "author": "W. Bulach",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:00_0345_Norway_-_Preikestolen.jpg",
+     "placeName": "صخرة بريكستولن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Preikestolen_%28Pulpit_Rock%29_-_Norway_-_panoramio_-_Sergey_Ashmarin.jpg/1280px-Preikestolen_%28Pulpit_Rock%29_-_Norway_-_panoramio_-_Sergey_Ashmarin.jpg",
+     "author": "Sergey Ashmarin",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Preikestolen_%28Pulpit_Rock%29_-_Norway_-_panoramio_-_Sergey_Ashmarin.jpg",
+     "placeName": "صخرة بريكستولن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Preikestolen_%28Pulpit_Rock%29_-_Norway_-_panoramio.jpg/1280px-Preikestolen_%28Pulpit_Rock%29_-_Norway_-_panoramio.jpg",
+     "author": "Sergey Ashmarin",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Preikestolen_%28Pulpit_Rock%29_-_Norway_-_panoramio.jpg",
+     "placeName": "صخرة بريكستولن"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس مشي جبلي",
+     "text": "أحذية مشي متينة وطبقات مقاومة للرياح على صخرة بريكستولن والساحل."
+    },
+    "food": {
+     "title": "سمك الرنجة والسردين",
+     "text": "رنجة وسردين ستافانغر المعلب تاريخياً، وأسماك بحر الشمال."
+    }
+   }
+  },
+  {
+   "name": "نوردلاند",
+   "nameEn": "Nordland",
+   "capital": "بودو",
+   "capitalEn": "Bodo",
+   "about": "شمال النرويج الطويل على الأطلسي، فيه جزر لوفوتن بقممها الحمراء الأكواخ وأرخبيل فيغا ودائرة القطب الشمالي قرب بودو.",
+   "lat": 67.2804,
+   "lng": 14.4049,
+   "tagline": "لوفوتن وأكواخ الصيادين الحمراء",
+   "taglineEn": "Lofoten and red fishermen cabins",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Reine_i_Lofoten_LC0148.jpg/1280px-Reine_i_Lofoten_LC0148.jpg",
+     "author": "Jörg Hempel",
+     "license": "CC BY-SA 2.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Reine_i_Lofoten_LC0148.jpg",
+     "placeName": "قرية رينه في لوفوتن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Houses_of_Reine_by_Gravdalsbukta%2C_Moskenes%2C_Nordland%2C_Norway%2C_2022_June.jpg/1280px-Houses_of_Reine_by_Gravdalsbukta%2C_Moskenes%2C_Nordland%2C_Norway%2C_2022_June.jpg",
+     "author": "Ximonic (Simo Räsänen)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Houses_of_Reine_by_Gravdalsbukta%2C_Moskenes%2C_Nordland%2C_Norway%2C_2022_June.jpg",
+     "placeName": "قرية رينه في لوفوتن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hammarskaftet_at_Reine%2C_Lofoten%2C_Norway%2C_2015_September.jpg/1280px-Hammarskaftet_at_Reine%2C_Lofoten%2C_Norway%2C_2015_September.jpg",
+     "author": "Ximonic (Simo Räsänen)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hammarskaftet_at_Reine%2C_Lofoten%2C_Norway%2C_2015_September.jpg",
+     "placeName": "قرية رينه في لوفوتن"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Reine_at_Reinefjorden%2C_2010_September.jpg/1280px-Reine_at_Reinefjorden%2C_2010_September.jpg",
+     "author": "Ximonic (Simo Räsänen)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Reine_at_Reinefjorden%2C_2010_September.jpg",
+     "placeName": "قرية رينه في لوفوتن"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس صيادين قطبية",
+     "text": "ملابس عازلة مقاومة للرياح البحرية في لوفوتن، وقبعات صوفية طوال الشتاء."
+    },
+    "food": {
+     "title": "سمك القد المجفف",
+     "text": "سمك قد مجفف على رفوف خشبية في لوفوتن، وحساء سمك وكبد القد."
+    }
+   }
+  },
+  {
+   "name": "ترومس",
+   "nameEn": "Troms",
+   "capital": "ترومسو",
+   "capitalEn": "Tromso",
+   "about": "شمال قطبي حول مدينة ترومسو بوابة القطب، فيها الكاتدرائية القطبية وجزر وجبال وشفق قطبي وشمس منتصف ليل فوق المضايق.",
+   "lat": 69.6492,
+   "lng": 18.9553,
+   "tagline": "بوابة القطب والشفق",
+   "taglineEn": "Arctic gateway and aurora",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/NOR-2016-Troms%C3%B8-Arctic_Cathedral_%28Ishavskatedralen%29_01_front.jpg/1280px-NOR-2016-Troms%C3%B8-Arctic_Cathedral_%28Ishavskatedralen%29_01_front.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:NOR-2016-Troms%C3%B8-Arctic_Cathedral_%28Ishavskatedralen%29_01_front.jpg",
+     "placeName": "الكاتدرائية القطبية في ترومسو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Arctic_Cathedral.JPG/1280px-Arctic_Cathedral.JPG",
+     "author": "Jma",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Arctic_Cathedral.JPG",
+     "placeName": "الكاتدرائية القطبية في ترومسو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Arctic_Cathedral_%28July_2019%29_2.jpg/1280px-Arctic_Cathedral_%28July_2019%29_2.jpg",
+     "author": "Visem",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Arctic_Cathedral_%28July_2019%29_2.jpg",
+     "placeName": "الكاتدرائية القطبية في ترومسو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Arctic_Cathedral_%28July_2019%29_3.jpg/1280px-Arctic_Cathedral_%28July_2019%29_3.jpg",
+     "author": "Visem",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Arctic_Cathedral_%28July_2019%29_3.jpg",
+     "placeName": "الكاتدرائية القطبية في ترومسو"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس قطبية كاملة",
+     "text": "بدلات حرارية وقفازات وقبعات صوفية في ليالي الشفق، وملابس مشي صيفية خفيفة تحت شمس منتصف الليل."
+    },
+    "food": {
+     "title": "سمك وسرطان قطبي",
+     "text": "سرطان ملكي وروبيان قطبي، وسمك هلبوت، وتوت شمالي بري."
+    }
+   }
+  },
+  {
+   "name": "فينمارك",
+   "nameEn": "Finnmark",
+   "capital": "فادسو",
+   "capitalEn": "Vadso",
+   "about": "أقصى شمال النرويج وأوروبا، فيه رأس الشمال نوردكاب ونقوش ألتا الصخرية ومراعي رنة السامي وساحل بحر بارنتس القاسي.",
+   "lat": 70.0733,
+   "lng": 29.7497,
+   "tagline": "رأس الشمال ونهاية أوروبا",
+   "taglineEn": "North Cape, Europe's end",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Alta-Carvings-2012-07-17-12-15-018.jpg",
+     "author": "Karl Brodowsky",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Alta-Carvings-2012-07-17-12-15-018.jpg",
+     "placeName": "نقوش ألتا الصخرية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Alta_rock_carvings_01.jpg/1280px-Alta_rock_carvings_01.jpg",
+     "author": "Jensvins",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Alta_rock_carvings_01.jpg",
+     "placeName": "نقوش ألتا الصخرية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Alta_rock_carvings_05.jpg/1280px-Alta_rock_carvings_05.jpg",
+     "author": "Jensvins",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Alta_rock_carvings_05.jpg",
+     "placeName": "نقوش ألتا الصخرية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Alta_rock_carvings_06.jpg/1280px-Alta_rock_carvings_06.jpg",
+     "author": "Jensvins",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Alta_rock_carvings_06.jpg",
+     "placeName": "نقوش ألتا الصخرية"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي السامي والقطبي",
+     "text": "زي سامي ملون في كاوتكينو وكاراشوك، وملابس قطبية ثقيلة على ساحل بارنتس."
+    },
+    "food": {
+     "title": "لحم الرنة والسرطان الملكي",
+     "text": "لحم رنة سامي، وسرطان ملكي من كيركينيس، وسمك قد بارنتس."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "no-oslo-opera-house",
+   "type": "landmark",
+   "name": "دار أوبرا أوسلو",
+   "nameEn": "Oslo Opera House",
+   "region": "أوسلو",
+   "regionEn": "Oslo",
+   "city": "أوسلو",
+   "cityEn": "Oslo",
+   "category": "ثقافي",
+   "lat": 59.9075,
+   "lng": 10.7531,
+   "summary": "سقف رخامي أبيض ينحدر إلى مضيق أوسلو كجبل جليدي.",
+   "summaryEn": "White marble roof sloping into Oslo fjord like an iceberg.",
+   "description": "يبدو المبنى الزجاجي والرخامي كتلة جليد طافية على رأس المضيق، وسقفه المائل مفتوح للمشي حتى القمة بإطلالة على المدينة والميناء. داخله قاعات أوبرا وباليه بجدران بلوط منحنية.",
+   "history": "افتُتحت عام 2008 بتصميم مكتب سنوهيتا المعماري.",
+   "importance": "أيقونة أوسلو المعمارية الحديثة ودار الأوبرا والباليه الوطنية.",
+   "facts": [
+    "افتُتحت عام 2008",
+    "سقفها مفتوح للمشي",
+    "على مضيق أوسلو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/The_Oslo_Opera_House_%28Operahuset%29_%2829844684136%29.jpg/1280px-The_Oslo_Opera_House_%28Operahuset%29_%2829844684136%29.jpg",
+     "author": "Jorge Láscar from Melbourne, Australia",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Oslo_Opera_House_%28Operahuset%29_%2829844684136%29.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Climbing_the_Oslo_Opera_House_%28Operahuset%29_%2829796497621%29.jpg/1280px-Climbing_the_Oslo_Opera_House_%28Operahuset%29_%2829796497621%29.jpg",
+     "author": "Jorge Láscar from Melbourne, Australia",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Climbing_the_Oslo_Opera_House_%28Operahuset%29_%2829796497621%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Oslo_Opera_House"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-vigeland-park",
+   "type": "landmark",
+   "name": "حديقة فيغلاند للنحت",
+   "nameEn": "Vigeland Park",
+   "region": "أوسلو",
+   "regionEn": "Oslo",
+   "city": "أوسلو",
+   "cityEn": "Oslo",
+   "category": "ثقافي",
+   "lat": 59.927,
+   "lng": 10.7008,
+   "summary": "مئات التماثيل البرونزية والجرانيتية لدورة الحياة.",
+   "summaryEn": "Hundreds of bronze and granite statues of life's cycle.",
+   "description": "تمتد الحديقة في فروغنر بتماثيل غوستاف فيغلاند تصور الإنسان من الولادة إلى الشيخوخة، يتوسطها عمود مونوليت جرانيتي من أجساد متشابكة ونافورة وجسر بتماثيل برونزية أشهرها الطفل الغاضب.",
+   "history": "أُنجزت بين عشرينيات وأربعينيات القرن العشرين بعمل النحات غوستاف فيغلاند.",
+   "importance": "أكبر حديقة نحت لفنان واحد في العالم ووجهة أوسلو الأولى.",
+   "facts": [
+    "عمل نحات واحد",
+    "عمودها المونوليت 14 متراً",
+    "فيها الطفل الغاضب الشهير"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Vigeland_Sculpture_Park_-_Granite_sculptures_on_the_staircase%2C_Oslo%2C_Norway.jpg/1280px-Vigeland_Sculpture_Park_-_Granite_sculptures_on_the_staircase%2C_Oslo%2C_Norway.jpg",
+     "author": "Christian David",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Vigeland_Sculpture_Park_-_Granite_sculptures_on_the_staircase%2C_Oslo%2C_Norway.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Vigeland_Sculpture_Park_-_Panoramic_view_towards_the_Monolith%2C_Oslo%2C_Norway.jpg/1280px-Vigeland_Sculpture_Park_-_Panoramic_view_towards_the_Monolith%2C_Oslo%2C_Norway.jpg",
+     "author": "Christian David",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Vigeland_Sculpture_Park_-_Panoramic_view_towards_the_Monolith%2C_Oslo%2C_Norway.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Frogner_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-akershus-fortress",
+   "type": "landmark",
+   "name": "قلعة أكيرشوس",
+   "nameEn": "Akershus Fortress",
+   "region": "أوسلو",
+   "regionEn": "Oslo",
+   "city": "أوسلو",
+   "cityEn": "Oslo",
+   "category": "أثري",
+   "lat": 59.9078,
+   "lng": 10.7364,
+   "summary": "قلعة وسيطة تحرس ميناء أوسلو منذ سبعة قرون.",
+   "summaryEn": "Medieval fortress guarding Oslo harbour for seven centuries.",
+   "description": "تقف أسوار القلعة وأبراجها على نتوء صخري فوق الميناء، وداخلها قصر ملكي وكنيسة قلعة ومقابر ملوك النرويج ومتاحف عسكرية. صمدت أمام حصارات سويدية متكررة ولم تسقط بالقتال قط.",
+   "history": "بدأ بناؤها نحو عام 1299 في عهد الملك هاكون الخامس.",
+   "importance": "حصن العاصمة التاريخي ومقبرة ملوك النرويج.",
+   "facts": [
+    "من نحو 1299",
+    "لم تسقط بالقتال",
+    "فيها مقابر الملوك"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Akershus_festning.jpg/1280px-Akershus_festning.jpg",
+     "author": "Pudelek (Marcin Szala)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Akershus_festning.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Armour_Akershus_Fortress_Oslo.jpg/1280px-Armour_Akershus_Fortress_Oslo.jpg",
+     "author": "Alhill42",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Armour_Akershus_Fortress_Oslo.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Akershus_Fortress"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-bryggen-bergen",
+   "type": "landmark",
+   "name": "حي بريغن الهانزي",
+   "nameEn": "Bryggen Bergen",
+   "region": "فيستلاند",
+   "regionEn": "Vestland",
+   "city": "بيرغن",
+   "cityEn": "Bergen",
+   "category": "أثري",
+   "lat": 60.3973,
+   "lng": 5.3233,
+   "summary": "بيوت خشبية ملونة على رصيف ميناء بيرغن الهانزي.",
+   "summaryEn": "Coloured wooden houses on Bergen's Hanseatic wharf.",
+   "description": "تصطف واجهات خشبية مدببة بألوان حمراء وصفراء على رصيف الميناء، خلفها أزقة ضيقة ومخازن تجار الرابطة الهانزية الذين سيطروا على تجارة سمك القد المجفف قروناً. أعيد بناؤها مراراً بعد الحرائق بالطراز نفسه.",
+   "history": "تأسس المكتب الهانزي في بيرغن عام 1360.",
+   "importance": "تراث عالمي منذ 1979 وأول مواقع النرويج في القائمة.",
+   "facts": [
+    "تراث عالمي منذ 1979",
+    "مكتب هانزي منذ 1360",
+    "بيوت خشبية ملونة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Bryggen_Hanseatic_wharf_at_night_Bergen_Norway.jpg/1280px-Bryggen_Hanseatic_wharf_at_night_Bergen_Norway.jpg",
+     "author": "Smtunli",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bryggen_Hanseatic_wharf_at_night_Bergen_Norway.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Bryggen_Bergen_the_German_Wharf.JPG/1280px-Bryggen_Bergen_the_German_Wharf.JPG",
+     "author": "Svein-Magne Tunli",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bryggen_Bergen_the_German_Wharf.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bryggen"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-naeroyfjord",
+   "type": "landmark",
+   "name": "مضيق نيراي",
+   "nameEn": "Naeroyfjord",
+   "region": "فيستلاند",
+   "regionEn": "Vestland",
+   "city": "أورلاند",
+   "cityEn": "Aurland",
+   "category": "طبيعي",
+   "lat": 60.94,
+   "lng": 6.93,
+   "summary": "فرع ضيق من مضيق سوغنه بين جدران جبلية شاهقة.",
+   "summaryEn": "Narrow arm of Sognefjord between towering mountain walls.",
+   "description": "يضيق المضيق في أضيق نقاطه إلى نحو 250 متراً بين جدران ترتفع أكثر من ألف متر بشلالات ومزارع صغيرة على الشاطئ، وتمر به سفن وقوارب من غودفانغن إلى فلام. هو أضيق فروع أطول مضايق النرويج.",
+   "history": "نحته الجليد في العصور الجليدية وغمره البحر بعد ذوبانه.",
+   "importance": "ضمن مضايق غرب النرويج التراث العالمي منذ 2005.",
+   "facts": [
+    "تراث عالمي منذ 2005",
+    "عرضه الأدنى نحو 250 متراً",
+    "فرع من مضيق سوغنه"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/N%C3%A6r%C3%B8yfjord-Norway-April-2011.jpg/1280px-N%C3%A6r%C3%B8yfjord-Norway-April-2011.jpg",
+     "author": "Acediscovery",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:N%C3%A6r%C3%B8yfjord-Norway-April-2011.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Naeroyfjord_-_Norway_%2815169153322%29.jpg/1280px-Naeroyfjord_-_Norway_%2815169153322%29.jpg",
+     "author": "saw2th",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Naeroyfjord_-_Norway_%2815169153322%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/N%C3%A6r%C3%B8yfjord"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-urnes-stave-church",
+   "type": "landmark",
+   "name": "كنيسة أورنس الخشبية",
+   "nameEn": "Urnes Stave Church",
+   "region": "فيستلاند",
+   "regionEn": "Vestland",
+   "city": "لوستر",
+   "cityEn": "Luster",
+   "category": "ديني",
+   "lat": 61.2981,
+   "lng": 7.3225,
+   "summary": "أقدم كنائس النرويج الخشبية بنقوش نوردية وحيوانية.",
+   "summaryEn": "Norway's oldest stave church with Norse carvings.",
+   "description": "تقف الكنيسة الخشبية الداكنة فوق مضيق لوستر بأعمدة داخلية ضخمة وبوابة منحوتة بتشابكات حيوانات من فن الفيكينغ المتأخر يمزج الوثني بالمسيحي. هي أقدم الكنائس الخشبية ذات الأعمدة الباقية في النرويج.",
+   "history": "بُنيت نحو عام 1130 على موقع كنائس أقدم.",
+   "importance": "تراث عالمي منذ 1979 وذروة عمارة الكنائس الخشبية النوردية.",
+   "facts": [
+    "بُنيت نحو 1130",
+    "تراث عالمي منذ 1979",
+    "بوابتها منحوتة بنقوش نوردية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/UrnesChurchRelief.jpg/1280px-UrnesChurchRelief.jpg",
+     "author": "Andreas Tille",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:UrnesChurchRelief.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Urnes_Stave_Church_from_north.jpg/1280px-Urnes_Stave_Church_from_north.jpg",
+     "author": "Bjørn Erik Pedersen",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Urnes_Stave_Church_from_north.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Urnes_Stave_Church"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-geirangerfjord",
+   "type": "landmark",
+   "name": "مضيق غيرانغر",
+   "nameEn": "Geirangerfjord",
+   "region": "موره أوغ رومسدال",
+   "regionEn": "More og Romsdal",
+   "city": "غيرانغر",
+   "cityEn": "Geiranger",
+   "category": "طبيعي",
+   "lat": 62.1049,
+   "lng": 7.0749,
+   "summary": "مضيق أزرق بشلالات الأخوات السبع ومزارع معلقة.",
+   "summaryEn": "Blue fjord with Seven Sisters waterfalls and hanging farms.",
+   "description": "تنحدر شلالات الأخوات السبع والعريس والخمار في جدران المضيق الخضراء، ومزارع مهجورة على منحدرات لا تصلها إلا السلالم، وسفن سياحية تبدو صغيرة أمام الجبال. قرية غيرانغر في رأسه بوابة المشهد.",
+   "history": "نحته الجليد واشتهر سياحياً منذ القرن التاسع عشر.",
+   "importance": "ضمن مضايق غرب النرويج التراث العالمي منذ 2005 وأشهر مضايق البلاد.",
+   "facts": [
+    "تراث عالمي منذ 2005",
+    "فيه شلالات الأخوات السبع",
+    "مزارع معلقة على جدرانه"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/00_3584_The_Seven_Sisters_-_Geirangerfjord.jpg/1280px-00_3584_The_Seven_Sisters_-_Geirangerfjord.jpg",
+     "author": "W. Bulach",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:00_3584_The_Seven_Sisters_-_Geirangerfjord.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Friarfossen_-_the_suitor_waterfall_-_Geirangerfjord_3.jpg/1280px-Friarfossen_-_the_suitor_waterfall_-_Geirangerfjord_3.jpg",
+     "author": "Bouke ten Cate",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Friarfossen_-_the_suitor_waterfall_-_Geirangerfjord_3.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Geirangerfjord"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-trollstigen",
+   "type": "landmark",
+   "name": "طريق ترولستيغن",
+   "nameEn": "Trollstigen",
+   "region": "موره أوغ رومسدال",
+   "regionEn": "More og Romsdal",
+   "city": "روما",
+   "cityEn": "Rauma",
+   "category": "طبيعي",
+   "lat": 62.4569,
+   "lng": 7.6647,
+   "summary": "طريق جبلي بأحد عشر منعطفاً وشلال ستيغفوسن.",
+   "summaryEn": "Mountain road with eleven hairpins and Stigfossen waterfall.",
+   "description": "يتسلق الطريق جداراً جبلياً بأحد عشر منعطفاً حاداً يعبر جسراً حجرياً أمام شلال ستيغفوسن الهادر، ومن منصة المشاهدة في الأعلى تبدو السيارات ألعاباً في الوادي. يغلق شتاءً لثلوجه.",
+   "history": "افتُتح الطريق عام 1936 بعد ثماني سنوات من البناء اليدوي.",
+   "importance": "أشهر طرق النرويج الجبلية وطريق سياحي وطني.",
+   "facts": [
+    "افتُتح عام 1936",
+    "أحد عشر منعطفاً",
+    "يعبر شلال ستيغفوسن"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Trollstigen_Norway_2006.JPG/1280px-Trollstigen_Norway_2006.JPG",
+     "author": "Color probe",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Trollstigen_Norway_2006.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Trollstigen_Norway_2004.jpg/1280px-Trollstigen_Norway_2004.jpg",
+     "author": "Paweł Kuźniar (Jojo_1, Jojo)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Trollstigen_Norway_2004.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Trollstigen"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-nidaros-cathedral",
+   "type": "landmark",
+   "name": "كاتدرائية نيداروس",
+   "nameEn": "Nidaros Cathedral",
+   "region": "تروندلاغ",
+   "regionEn": "Trondelag",
+   "city": "تروندهايم",
+   "cityEn": "Trondheim",
+   "category": "ديني",
+   "lat": 63.4269,
+   "lng": 10.3969,
+   "summary": "أكبر كاتدرائيات اسكندنافيا القوطية وقبر القديس أولاف.",
+   "summaryEn": "Scandinavia's largest Gothic cathedral, St Olaf's shrine.",
+   "description": "ترتفع الواجهة الغربية بتماثيل ملوك وقديسين فوق تروندهايم، وداخلها قبر القديس أولاف الذي جعلها مقصد حج في العصور الوسطى ومكان تتويج ملوك النرويج. بنيت بالحجر الصابوني الأخضر الرمادي.",
+   "history": "بدأ بناؤها عام 1070 فوق قبر القديس أولاف.",
+   "importance": "الكنيسة الوطنية للنرويج ومقصد حج اسكندنافي تاريخي.",
+   "facts": [
+    "بدأت عام 1070",
+    "فيها قبر القديس أولاف",
+    "مكان تتويج الملوك"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_103.jpg/1280px-Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_103.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_103.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_131.jpg/1280px-Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_131.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Catedral_de_Nidaros%2C_Trondheim%2C_Noruega%2C_2019-09-06%2C_DD_131.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nidaros_Cathedral"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-roros",
+   "type": "landmark",
+   "name": "بلدة روروس المنجمية",
+   "nameEn": "Roros",
+   "region": "تروندلاغ",
+   "regionEn": "Trondelag",
+   "city": "روروس",
+   "cityEn": "Roros",
+   "category": "أثري",
+   "lat": 62.5747,
+   "lng": 11.3847,
+   "summary": "بيوت خشبية داكنة وبرج صهر في جبال النحاس.",
+   "summaryEn": "Dark wooden houses and smelter in copper mountains.",
+   "description": "تصطف بيوت عمال المناجم الخشبية الداكنة بمروجها العشبية على شارعين رئيسيين تنتهي بكنيسة وبرج مصهر النحاس، وشتاؤها من أبرد شتاءات النرويج. أعيد بناؤها بعد حرقها في حرب عام 1679 وبقيت كما هي.",
+   "history": "تأسست عام 1644 حول مناجم النحاس وعملت حتى 1977.",
+   "importance": "تراث عالمي منذ 1980 ونموذج بلدات التعدين الخشبية.",
+   "facts": [
+    "تأسست عام 1644",
+    "تراث عالمي منذ 1980",
+    "مناجم نحاس حتى 1977"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/RorosViewFromSlagHeaps.jpg/1280px-RorosViewFromSlagHeaps.jpg",
+     "author": "User:China_Crisis",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:RorosViewFromSlagHeaps.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Bergstaden_R%C3%B8ros_R%C3%B8ros_kirke_Bergstadens_Ziir_Slegghaugan_Smelthytta_Tr%C3%B8ndelag_Norway_%282022.08.04%29.jpg/1280px-Bergstaden_R%C3%B8ros_R%C3%B8ros_kirke_Bergstadens_Ziir_Slegghaugan_Smelthytta_Tr%C3%B8ndelag_Norway_%282022.08.04%29.jpg",
+     "author": "Geir Hval (www.MacWhale.eu)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bergstaden_R%C3%B8ros_R%C3%B8ros_kirke_Bergstadens_Ziir_Slegghaugan_Smelthytta_Tr%C3%B8ndelag_Norway_%282022.08.04%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/R%C3%B8ros"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-reine-lofoten",
+   "type": "landmark",
+   "name": "قرية رينه في لوفوتن",
+   "nameEn": "Reine Lofoten",
+   "region": "نوردلاند",
+   "regionEn": "Nordland",
+   "city": "رينه",
+   "cityEn": "Reine",
+   "category": "طبيعي",
+   "lat": 67.9333,
+   "lng": 13.0833,
+   "summary": "أكواخ صيادين حمراء تحت قمم لوفوتن الحادة.",
+   "summaryEn": "Red fishermen cabins beneath Lofoten's sharp peaks.",
+   "description": "تتجمع أكواخ روربو الحمراء على صخور قرية رينه فوق مياه صافية تعكس قمماً مسننة، ورفوف تجفيف سمك القد على الشاطئ. المشهد من أشهر صور النرويج، وشمس منتصف الليل تضيئه صيفاً والشفق شتاءً.",
+   "history": "قرية صيد قديمة ازدهرت بموسم سمك القد الشتوي قروناً.",
+   "importance": "أيقونة جزر لوفوتن وأشهر قرى الصيد النرويجية.",
+   "facts": [
+    "في جزر لوفوتن",
+    "أكواخ روربو حمراء",
+    "موسم سمك القد الشتوي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Reine_i_Lofoten_LC0148.jpg/1280px-Reine_i_Lofoten_LC0148.jpg",
+     "author": "Jörg Hempel",
+     "license": "CC BY-SA 2.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Reine_i_Lofoten_LC0148.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Houses_of_Reine_by_Gravdalsbukta%2C_Moskenes%2C_Nordland%2C_Norway%2C_2022_June.jpg/1280px-Houses_of_Reine_by_Gravdalsbukta%2C_Moskenes%2C_Nordland%2C_Norway%2C_2022_June.jpg",
+     "author": "Ximonic (Simo Räsänen)",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Houses_of_Reine_by_Gravdalsbukta%2C_Moskenes%2C_Nordland%2C_Norway%2C_2022_June.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Reine"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-vega-archipelago",
+   "type": "landmark",
+   "name": "أرخبيل فيغا",
+   "nameEn": "Vega Archipelago",
+   "region": "نوردلاند",
+   "regionEn": "Nordland",
+   "city": "فيغا",
+   "cityEn": "Vega",
+   "category": "طبيعي",
+   "lat": 65.6833,
+   "lng": 11.9167,
+   "summary": "جزر صيادين وطيور عيدر على ساحل هيلغلاند.",
+   "summaryEn": "Fisher islands and eider ducks on the Helgeland coast.",
+   "description": "تنتشر آلاف الجزر والجُزيرات المنخفضة حول فيغا، عاش أهلها قروناً على الصيد وجمع زغب بط العيدر الذي يعشش في بيوت صغيرة يبنيها السكان حماية له. مشهد ثقافي بحري فريد على حدود الدائرة القطبية.",
+   "history": "استوطنها الصيادون منذ العصر الحجري واستمر تقليد العيدر قروناً.",
+   "importance": "تراث عالمي منذ 2004 لثقافة صيد وجمع زغب العيدر.",
+   "facts": [
+    "تراث عالمي منذ 2004",
+    "نحو 6500 جزيرة وجُزيرة",
+    "تقليد زغب بط العيدر"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/From_the_Br%C3%B8nn%C3%B8y_-_Vega_archipelago%2C_Norway.jpg/1280px-From_the_Br%C3%B8nn%C3%B8y_-_Vega_archipelago%2C_Norway.jpg",
+     "author": "Finnbakk",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:From_the_Br%C3%B8nn%C3%B8y_-_Vega_archipelago%2C_Norway.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Muddv%C3%A6ret-Vega.JPG/1280px-Muddv%C3%A6ret-Vega.JPG",
+     "author": "ZorroIII",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Muddv%C3%A6ret-Vega.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vega%C3%B8yan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-arctic-cathedral",
+   "type": "landmark",
+   "name": "الكاتدرائية القطبية في ترومسو",
+   "nameEn": "Arctic Cathedral",
+   "region": "ترومس",
+   "regionEn": "Troms",
+   "city": "ترومسو",
+   "cityEn": "Tromso",
+   "category": "ديني",
+   "lat": 69.648,
+   "lng": 18.987,
+   "summary": "ألواح خرسانية مثلثة كجبال جليد فوق مضيق ترومسو.",
+   "summaryEn": "Triangular concrete slabs like icebergs over Tromso sound.",
+   "description": "ترتفع ألواح الكنيسة البيضاء المثلثة على الضفة المقابلة لوسط ترومسو عبر الجسر، ونافذتها الزجاجية الملونة من أكبر نوافذ أوروبا الكنسية. حفلات منتصف الليل الصيفية والشفق الشتوي حولها تجربة قطبية كاملة.",
+   "history": "افتُتحت عام 1965 بتصميم المعماري يان إنغه هوفيغ.",
+   "importance": "رمز ترومسو المعماري وبوابة القطب الشمالي.",
+   "facts": [
+    "افتُتحت عام 1965",
+    "نافذتها الزجاجية ضخمة",
+    "عبر جسر ترومسو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/NOR-2016-Troms%C3%B8-Arctic_Cathedral_%28Ishavskatedralen%29_01_front.jpg/1280px-NOR-2016-Troms%C3%B8-Arctic_Cathedral_%28Ishavskatedralen%29_01_front.jpg",
+     "author": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:NOR-2016-Troms%C3%B8-Arctic_Cathedral_%28Ishavskatedralen%29_01_front.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Arctic_Cathedral.JPG/1280px-Arctic_Cathedral.JPG",
+     "author": "Jma",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Arctic_Cathedral.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Arctic_Cathedral"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-alta-rock-art",
+   "type": "landmark",
+   "name": "نقوش ألتا الصخرية",
+   "nameEn": "Alta Rock Art",
+   "region": "فينمارك",
+   "regionEn": "Finnmark",
+   "city": "ألتا",
+   "cityEn": "Alta",
+   "category": "أثري",
+   "lat": 69.9472,
+   "lng": 23.1872,
+   "summary": "نقوش صيادين ورنة وقوارب من عصور ما قبل التاريخ.",
+   "summaryEn": "Prehistoric carvings of hunters, reindeer and boats.",
+   "description": "تنتشر آلاف النقوش على صخور خليج ألتا في يمّلوفت وغيرها تصور صيد الرنة والدببة وقوارب ورقصات طقسية، ملونة بالأحمر ليراها الزوار على مسارات خشبية. هي أغنى نقوش الشمال الأوروبي ما قبل التاريخ.",
+   "history": "نُقشت بين نحو 4200 و500 قبل الميلاد.",
+   "importance": "تراث عالمي منذ 1985 وسجل صيادي الشمال الأوائل.",
+   "facts": [
+    "تراث عالمي منذ 1985",
+    "منذ نحو 4200 قبل الميلاد",
+    "أشهر مواقعها يمّلوفت"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Alta-Carvings-2012-07-17-12-15-018.jpg",
+     "author": "Karl Brodowsky",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Alta-Carvings-2012-07-17-12-15-018.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Alta_rock_carvings_01.jpg/1280px-Alta_rock_carvings_01.jpg",
+     "author": "Jensvins",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Alta_rock_carvings_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rock_carvings_at_Alta"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-north-cape",
+   "type": "landmark",
+   "name": "رأس الشمال نوردكاب",
+   "nameEn": "North Cape",
+   "region": "فينمارك",
+   "regionEn": "Finnmark",
+   "city": "نوردكاب",
+   "cityEn": "Nordkapp",
+   "category": "طبيعي",
+   "lat": 71.1725,
+   "lng": 25.7844,
+   "summary": "جرف شاهق وكرة أرضية عند نهاية أوروبا الشمالية.",
+   "summaryEn": "Sheer cliff and globe at Europe's northern end.",
+   "description": "يقف جرف نوردكاب بارتفاع 307 أمتار فوق بحر بارنتس تعلوه كرة أرضية معدنية رمزاً لنهاية الطريق الأوروبي شمالاً، وشمس منتصف الليل لا تغرب هنا أسابيع في الصيف. قاعة تحت الأرض تحكي تاريخ الرأس.",
+   "history": "زاره المستكشف ريتشارد تشانسلور عام 1553 فسماه رأس الشمال.",
+   "importance": "أشهر نقاط النرويج الشمالية ورمز شمس منتصف الليل.",
+   "facts": [
+    "ارتفاعه 307 أمتار",
+    "شمس منتصف الليل صيفاً",
+    "كرة أرضية على قمته"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/World_Globe_-_North_Cape%2C_Nordkapp%2C_Norway_-_Ca._July_2%2C_1989.jpg/1280px-World_Globe_-_North_Cape%2C_Nordkapp%2C_Norway_-_Ca._July_2%2C_1989.jpg",
+     "author": "Giorgio Galeotti",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:World_Globe_-_North_Cape%2C_Nordkapp%2C_Norway_-_Ca._July_2%2C_1989.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Nordkapp_with_globe.jpg/1280px-Nordkapp_with_globe.jpg",
+     "author": "Meiert",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nordkapp_with_globe.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/North_Cape_%28Norway%29"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-preikestolen",
+   "type": "landmark",
+   "name": "صخرة بريكستولن",
+   "nameEn": "Preikestolen",
+   "region": "روغالاند",
+   "regionEn": "Rogaland",
+   "city": "ستراند",
+   "cityEn": "Strand",
+   "category": "طبيعي",
+   "lat": 58.9864,
+   "lng": 6.1906,
+   "summary": "منصة صخرية مسطحة معلقة فوق مضيق لوسه.",
+   "summaryEn": "Flat rock platform hanging above Lysefjord.",
+   "description": "تبرز المنصة الجرانيتية المسطحة شبه المربعة على ارتفاع 604 أمتار فوق مياه مضيق لوسه الزرقاء بلا حواجز، ويصلها درب مشي جبلي من موقف السيارات في نحو ساعتين. إطلالتها من أشهر إطلالات النرويج.",
+   "history": "تشكلت بتصدع الجليد قبل نحو عشرة آلاف عام.",
+   "importance": "أشهر صخور النرويج المعلقة ووجهة مشي عالمية.",
+   "facts": [
+    "ارتفاعها 604 أمتار",
+    "فوق مضيق لوسه",
+    "درب مشي نحو ساعتين"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Preikestolen_Norge.jpg/1280px-Preikestolen_Norge.jpg",
+     "author": "Stefan Krause, Germany",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Preikestolen_Norge.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/00_0345_Norway_-_Preikestolen.jpg/1280px-00_0345_Norway_-_Preikestolen.jpg",
+     "author": "W. Bulach",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:00_0345_Norway_-_Preikestolen.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Preikestolen"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "no-hotel-continental-oslo",
+   "type": "hotel",
+   "name": "فندق كونتيننتال أوسلو",
+   "nameEn": "Hotel Continental Oslo",
+   "region": "أوسلو",
+   "regionEn": "Oslo",
+   "city": "أوسلو",
+   "cityEn": "Oslo",
+   "category": "فندق",
+   "lat": 59.9147,
+   "lng": 10.7345,
+   "summary": "فندق عائلي تاريخي قرب المسرح الوطني وشارع كارل يوهان.",
+   "summaryEn": "Historic family hotel near National Theatre and Karl Johan street.",
+   "description": "يقع فندق كونتيننتال أوسلو في أوسلو ضمن منطقة أوسلو، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أوسلو يستقبل زوار منطقة أوسلو.",
+   "importance": "خيار إقامة لزوار أوسلو ومعالم أوسلو.",
+   "facts": [
+    "يقع في أوسلو",
+    "ضمن منطقة أوسلو",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Hotel_Continental_Oslo.jpg/1280px-Hotel_Continental_Oslo.jpg",
+     "author": "Mahlum",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Continental_Oslo.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel website",
+     "url": "https://hotelcontinental.no/en/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": "https://hotelcontinental.no/en/",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-grand-hotel-oslo",
+   "type": "hotel",
+   "name": "فندق غراند أوسلو",
+   "nameEn": "Grand Hotel Oslo",
+   "region": "أوسلو",
+   "regionEn": "Oslo",
+   "city": "أوسلو",
+   "cityEn": "Oslo",
+   "category": "فندق",
+   "lat": 59.9139,
+   "lng": 10.7395,
+   "summary": "فندق تاريخي على شارع كارل يوهان يستضيف حائزي نوبل للسلام.",
+   "summaryEn": "Historic Karl Johan hotel hosting Nobel Peace Prize laureates.",
+   "description": "يقع فندق غراند أوسلو في أوسلو ضمن منطقة أوسلو، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أوسلو يستقبل زوار منطقة أوسلو.",
+   "importance": "خيار إقامة لزوار أوسلو ومعالم أوسلو.",
+   "facts": [
+    "يقع في أوسلو",
+    "ضمن منطقة أوسلو",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/The_Grand_Hotel%2C_Oslo.jpg/1280px-The_Grand_Hotel%2C_Oslo.jpg",
+     "author": "James Cridland",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Grand_Hotel%2C_Oslo.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel website",
+     "url": "https://grand.no/en/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": "https://grand.no/en/",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-hotel-norge-bergen",
+   "type": "hotel",
+   "name": "فندق نورغه بيرغن",
+   "nameEn": "Hotel Norge Bergen",
+   "region": "فيستلاند",
+   "regionEn": "Vestland",
+   "city": "بيرغن",
+   "cityEn": "Bergen",
+   "category": "فندق",
+   "lat": 60.3922,
+   "lng": 5.3248,
+   "summary": "فندق بيرغن الأيقوني منذ 1885 بجوار بحيرة ليله لونغيفان.",
+   "summaryEn": "Bergen's iconic hotel since 1885 by Lille Lungegard lake.",
+   "description": "يقع فندق نورغه بيرغن في بيرغن ضمن منطقة فيستلاند، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بيرغن يستقبل زوار منطقة فيستلاند.",
+   "importance": "خيار إقامة لزوار بيرغن ومعالم فيستلاند.",
+   "facts": [
+    "يقع في بيرغن",
+    "ضمن منطقة فيستلاند",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Hotel_Norge%2C_Bergen%2C_2019_%2801%29.jpg/1280px-Hotel_Norge%2C_Bergen%2C_2019_%2801%29.jpg",
+     "author": "Bahnfrend",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Norge%2C_Bergen%2C_2019_%2801%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Scandic Hotels (official)",
+     "url": "https://www.scandichotels.com/en/hotels/hotel-norge-by-scandic"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": "https://www.scandichotels.com/en/hotels/hotel-norge-by-scandic",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-britannia-hotel-trondheim",
+   "type": "hotel",
+   "name": "فندق بريتانيا تروندهايم",
+   "nameEn": "Britannia Hotel Trondheim",
+   "region": "تروندلاغ",
+   "regionEn": "Trondelag",
+   "city": "تروندهايم",
+   "cityEn": "Trondheim",
+   "category": "فندق",
+   "lat": 63.431,
+   "lng": 10.3975,
+   "summary": "فندق تاريخي فاخر في قلب تروندهايم منذ 1870.",
+   "summaryEn": "Historic luxury hotel in central Trondheim since 1870.",
+   "description": "يقع فندق بريتانيا تروندهايم في تروندهايم ضمن منطقة تروندلاغ، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في تروندهايم يستقبل زوار منطقة تروندلاغ.",
+   "importance": "خيار إقامة لزوار تروندهايم ومعالم تروندلاغ.",
+   "facts": [
+    "يقع في تروندهايم",
+    "ضمن منطقة تروندلاغ",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Britannia_Trondheim.jpg/1280px-Britannia_Trondheim.jpg",
+     "author": "User:Jensens",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Britannia_Trondheim.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel website",
+     "url": "https://britannia.no/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": "https://britannia.no/",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-scandic-ishavshotel-tromso",
+   "type": "hotel",
+   "name": "فندق سكانديك إيشافسهوتيل ترومسو",
+   "nameEn": "Scandic Ishavshotel Tromso",
+   "region": "ترومس",
+   "regionEn": "Troms",
+   "city": "ترومسو",
+   "cityEn": "Tromso",
+   "category": "فندق",
+   "lat": 69.6494,
+   "lng": 18.9619,
+   "summary": "فندق على رصيف ميناء ترومسو يطل على المضيق والكاتدرائية القطبية.",
+   "summaryEn": "Quayside Tromso hotel overlooking the sound and Arctic Cathedral.",
+   "description": "يقع فندق سكانديك إيشافسهوتيل ترومسو في ترومسو ضمن منطقة ترومس، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في ترومسو يستقبل زوار منطقة ترومس.",
+   "importance": "خيار إقامة لزوار ترومسو ومعالم ترومس.",
+   "facts": [
+    "يقع في ترومسو",
+    "ضمن منطقة ترومس",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Scandic_Ishavshotel_Troms%C3%B8_002.jpg/1280px-Scandic_Ishavshotel_Troms%C3%B8_002.jpg",
+     "author": "Peter Fiskerstrand",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Scandic_Ishavshotel_Troms%C3%B8_002.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Scandic Hotels (official)",
+     "url": "https://www.scandichotels.com/en/hotels/scandic-ishavshotel"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": "https://www.scandichotels.com/en/hotels/scandic-ishavshotel",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-thon-hotel-lofoten",
+   "type": "hotel",
+   "name": "فندق ثون لوفوتن",
+   "nameEn": "Thon Hotel Lofoten",
+   "region": "نوردلاند",
+   "regionEn": "Nordland",
+   "city": "سفولفير",
+   "cityEn": "Svolvaer",
+   "category": "فندق",
+   "lat": 68.2343,
+   "lng": 14.567,
+   "summary": "فندق على ميناء سفولفير في قلب جزر لوفوتن.",
+   "summaryEn": "Hotel on Svolvaer harbour in the heart of Lofoten.",
+   "description": "يقع فندق ثون لوفوتن في سفولفير ضمن منطقة نوردلاند، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سفولفير يستقبل زوار منطقة نوردلاند.",
+   "importance": "خيار إقامة لزوار سفولفير ومعالم نوردلاند.",
+   "facts": [
+    "يقع في سفولفير",
+    "ضمن منطقة نوردلاند",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Fiskergata%2C_Svolv%C3%A6r%2C_Norway._Thon_hotel%2C_Styrhuset_Pub%2C_Lofoten_kulturhus%2C_krigsminnemuseum_%28War_memorial_Museum%29%2C_etc._Distorted_iPhone_panorama_2019-05-08_IMG_8481.jpg/1280px-thumbnail.jpg",
+     "author": "Wolfmann",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fiskergata%2C_Svolv%C3%A6r%2C_Norway._Thon_hotel%2C_Styrhuset_Pub%2C_Lofoten_kulturhus%2C_krigsminnemuseum_%28War_memorial_Museum%29%2C_etc._Distorted_iPhone_panorama_2019-05-08_IMG_8481.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Thon Hotels (official)",
+     "url": "https://www.thonhotels.com/hotels/norway/lofoten/thon-hotel-lofoten/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": "https://www.thonhotels.com/hotels/norway/lofoten/thon-hotel-lofoten/",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "no-hotel-union-geiranger",
+   "type": "hotel",
+   "name": "فندق يونيون غيرانغر",
+   "nameEn": "Hotel Union Geiranger",
+   "region": "موره أوغ رومسدال",
+   "regionEn": "More og Romsdal",
+   "city": "غيرانغر",
+   "cityEn": "Geiranger",
+   "category": "فندق",
+   "lat": 62.1048,
+   "lng": 7.2025,
+   "summary": "فندق عائلي على مضيق غيرانغر يستقبل الزوار منذ 1891.",
+   "summaryEn": "Family fjord hotel welcoming guests since 1891.",
+   "description": "يقع فندق يونيون غيرانغر في غيرانغر ضمن منطقة موره أوغ رومسدال، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في غيرانغر يستقبل زوار منطقة موره أوغ رومسدال.",
+   "importance": "خيار إقامة لزوار غيرانغر ومعالم موره أوغ رومسدال.",
+   "facts": [
+    "يقع في غيرانغر",
+    "ضمن منطقة موره أوغ رومسدال",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/9400_Hotel_%22Union%22_i_Geiranger%2C_S%C3%B8ndm%C3%B8r_-_no-nb_digifoto_20160304_00060_bldsa_L_KK0139.jpg/1280px-9400_Hotel_%22Union%22_i_Geiranger%2C_S%C3%B8ndm%C3%B8r_-_no-nb_digifoto_20160304_00060_bldsa_L_KK0139.jpg",
+     "author": "Knud Knudsen",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:9400_Hotel_%22Union%22_i_Geiranger%2C_S%C3%B8ndm%C3%B8r_-_no-nb_digifoto_20160304_00060_bldsa_L_KK0139.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel website",
+     "url": "https://www.uniongeiranger.com/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": "https://www.uniongeiranger.com/",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ]
+,
+ "restaurants": [
+  {
+   "id": "no-maaemo-oslo",
+   "type": "restaurant",
+   "name": "مطعم مايمو",
+   "nameEn": "Maaemo",
+   "region": "أوسلو",
+   "regionEn": "Oslo",
+   "city": "أوسلو",
+   "cityEn": "Oslo",
+   "category": "مطبخ نرويجي موسمي",
+   "cuisine": "مطبخ نرويجي موسمي",
+   "cuisineEn": "Seasonal Norwegian",
+   "lat": 59.908,
+   "lng": 10.758,
+   "summary": "مطبخ نرويجي موسمي في أوسلو، من الأبرز موثقاً في دليل ميشلان لبلدان الشمال 2026.",
+   "summaryEn": "Seasonal Norwegian restaurant in Oslo, among the most prominently documented in the MICHELIN Guide Nordic Countries 2026.",
+   "description": "يقع مطعم مايمو في أوسلو ضمن منطقة أوسلو، ويقدم مطبخ نرويجي موسمي. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر بوصفه من الأبرز موثقاً، دون ادعاء أنه الأفضل مطلقاً أو ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في أوسلو يستقبل زوار منطقة أوسلو.",
+   "importance": "خيار طعام موثق لزوار أوسلو ومعالم أوسلو.",
+   "facts": [
+    "يقع في أوسلو",
+    "المطبخ: مطبخ نرويجي موسمي",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Nordic Countries 2026 (Visit Norway)",
+     "url": "https://www.visitnorway.com/things-to-do/food-and-drink/restaurants/here-are-the-norwegian-michelin-restaurants/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "no-re-naa-stavanger",
+   "type": "restaurant",
+   "name": "مطعم ري-نا",
+   "nameEn": "RE-NAA",
+   "region": "روغالاند",
+   "regionEn": "Rogaland",
+   "city": "ستافانغر",
+   "cityEn": "Stavanger",
+   "category": "مطبخ نرويجي معاصر",
+   "cuisine": "مطبخ نرويجي معاصر",
+   "cuisineEn": "Contemporary Norwegian",
+   "lat": 58.971,
+   "lng": 5.728,
+   "summary": "مطبخ نرويجي معاصر في ستافانغر، من الأبرز موثقاً في دليل ميشلان لبلدان الشمال 2026.",
+   "summaryEn": "Contemporary Norwegian restaurant in Stavanger, among the most prominently documented in the MICHELIN Guide Nordic Countries 2026.",
+   "description": "يقع مطعم ري-نا في ستافانغر ضمن منطقة روغالاند، ويقدم مطبخ نرويجي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر بوصفه من الأبرز موثقاً، دون ادعاء أنه الأفضل مطلقاً أو ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في ستافانغر يستقبل زوار منطقة روغالاند.",
+   "importance": "خيار طعام موثق لزوار ستافانغر ومعالم روغالاند.",
+   "facts": [
+    "يقع في ستافانغر",
+    "المطبخ: مطبخ نرويجي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Nordic Countries 2026 (Visit Norway)",
+     "url": "https://www.visitnorway.com/things-to-do/food-and-drink/restaurants/here-are-the-norwegian-michelin-restaurants/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "no-gaptrast-bergen",
+   "type": "restaurant",
+   "name": "مطعم غابتراست",
+   "nameEn": "Gaptrast",
+   "region": "فيستلاند",
+   "regionEn": "Vestland",
+   "city": "بيرغن",
+   "cityEn": "Bergen",
+   "category": "مطبخ نرويجي غربي معاصر",
+   "cuisine": "مطبخ نرويجي غربي معاصر",
+   "cuisineEn": "Contemporary Western Norwegian",
+   "lat": 60.393,
+   "lng": 5.311,
+   "summary": "مطبخ نرويجي غربي معاصر في بيرغن، من الأبرز موثقاً في دليل ميشلان لبلدان الشمال 2026.",
+   "summaryEn": "Contemporary Western Norwegian restaurant in Bergen, among the most prominently documented in the MICHELIN Guide Nordic Countries 2026.",
+   "description": "يقع مطعم غابتراست في بيرغن ضمن منطقة فيستلاند، ويقدم مطبخ نرويجي غربي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر بوصفه من الأبرز موثقاً، دون ادعاء أنه الأفضل مطلقاً أو ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في بيرغن يستقبل زوار منطقة فيستلاند.",
+   "importance": "خيار طعام موثق لزوار بيرغن ومعالم فيستلاند.",
+   "facts": [
+    "يقع في بيرغن",
+    "المطبخ: مطبخ نرويجي غربي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Nordic Countries 2026 (Visit Norway)",
+     "url": "https://www.visitnorway.com/things-to-do/food-and-drink/restaurants/here-are-the-norwegian-michelin-restaurants/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الكرونة النرويجية (NOK)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
+}

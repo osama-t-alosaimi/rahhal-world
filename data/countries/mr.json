@@ -1730,5 +1730,139 @@
       "googleRating": null,
       "bookingStatus": null
     }
-  ]
+  ],
+ "restaurants": [
+  {
+   "id": "mr-la-palmeraie-nouakchott",
+   "type": "restaurant",
+   "name": "مطعم لا بالميريه",
+   "nameEn": "La Palmeraie",
+   "region": "نواكشوط",
+   "regionEn": "Nouakchott",
+   "city": "نواكشوط",
+   "cityEn": "Nouakchott",
+   "category": "مطبخ غرب أفريقي ومأكولات بحرية",
+   "cuisine": "مطبخ غرب أفريقي ومأكولات بحرية",
+   "cuisineEn": "West African and seafood",
+   "lat": 18.09,
+   "lng": -15.98,
+   "summary": "مطعم حديقة معروف في حي تفرغ زينة بنواكشوط.",
+   "summaryEn": "Well-known garden restaurant in Tevragh Zeina, Nouakchott.",
+   "description": "يقع مطعم لا بالميريه في نواكشوط ضمن منطقة نواكشوط، ويقدم مطبخ غرب أفريقي ومأكولات بحرية. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في نواكشوط يستقبل زوار منطقة نواكشوط.",
+   "importance": "خيار طعام موثق لزوار نواكشوط ومعالم نواكشوط.",
+   "facts": [
+    "يقع في نواكشوط",
+    "المطبخ: مطبخ غرب أفريقي ومأكولات بحرية",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "iExplore — Mauritania Food and Restaurants",
+     "url": "https://www.iexplore.com/articles/travel-guides/africa/mauritania/food-and-restaurants"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "mr-les-sultanes-nouakchott",
+   "type": "restaurant",
+   "name": "مطعم لي سلطان",
+   "nameEn": "Les Sultanes Restaurant",
+   "region": "نواكشوط",
+   "regionEn": "Nouakchott",
+   "city": "نواكشوط",
+   "cityEn": "Nouakchott",
+   "category": "مأكولات بحرية ومشويات",
+   "cuisine": "مأكولات بحرية ومشويات",
+   "cuisineEn": "Seafood and grills",
+   "lat": 18.085,
+   "lng": -15.975,
+   "summary": "مطعم معروف بالمأكولات البحرية والسمك المشوي في نواكشوط.",
+   "summaryEn": "Restaurant known for seafood and grilled fish in Nouakchott.",
+   "description": "يقع مطعم لي سلطان في نواكشوط ضمن منطقة نواكشوط، ويقدم مأكولات بحرية ومشويات. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في نواكشوط يستقبل زوار منطقة نواكشوط.",
+   "importance": "خيار طعام موثق لزوار نواكشوط ومعالم نواكشوط.",
+   "facts": [
+    "يقع في نواكشوط",
+    "المطبخ: مأكولات بحرية ومشويات",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "The Street Food Guy — Nouakchott Guide",
+     "url": "https://www.thestreetfoodguy.com/the-nouakchott-guide/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "mr-bab-marrakech-nouakchott",
+   "type": "restaurant",
+   "name": "مطعم باب مراكش",
+   "nameEn": "Bab Marrakech",
+   "region": "نواكشوط",
+   "regionEn": "Nouakchott",
+   "city": "نواكشوط",
+   "cityEn": "Nouakchott",
+   "category": "مطبخ مغربي",
+   "cuisine": "مطبخ مغربي",
+   "cuisineEn": "Moroccan",
+   "lat": 18.095,
+   "lng": -15.99,
+   "summary": "مطعم مغربي من خيارات العشاء المعروفة في تفرغ زينة.",
+   "summaryEn": "Moroccan restaurant among the known dinner options in Tevragh Zeina.",
+   "description": "يقع مطعم باب مراكش في نواكشوط ضمن منطقة نواكشوط، ويقدم مطبخ مغربي. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في نواكشوط يستقبل زوار منطقة نواكشوط.",
+   "importance": "خيار طعام موثق لزوار نواكشوط ومعالم نواكشوط.",
+   "facts": [
+    "يقع في نواكشوط",
+    "المطبخ: مطبخ مغربي",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Nouakchott Place — Nightlife and dining",
+     "url": "https://nouakchottplace.com/nouakchott-nightlife/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الأوقية الموريتانية (MRU)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
 }

@@ -1816,5 +1816,147 @@
    "bookingStatus": null,
    "images": []
   }
+ ],
+ "restaurants": [
+  {
+   "id": "om-robertos",
+   "type": "restaurant",
+   "name": "روبرتوز مسقط",
+   "nameEn": "Roberto's Muscat",
+   "region": "مسقط",
+   "regionEn": "Muscat",
+   "city": "مسقط",
+   "cityEn": "Muscat",
+   "category": "مطبخ إيطالي معاصر",
+   "lat": 23.65,
+   "lng": 58.27,
+   "summary": "من أبرز مطاعم عُمان موثقاً في جوائز الطهي العالمية، مطبخ إيطالي في الموج مسقط.",
+   "summaryEn": "A documented Oman standout in the World Culinary Awards, Italian cuisine at Al Mouj Muscat.",
+   "description": "يقع روبرتوز في منتجع سانت ريجيس الموج مسقط، ويقدم مطبخاً إيطالياً معاصراً يركز على المأكولات البحرية والباستا الطازجة بإطلالة بحرية.",
+   "history": "افتتح روبرتوز مسقط في سبتمبر 2024، وفاز في فئة مطعم عُمان ضمن World Culinary Awards عامي 2025 و2026.",
+   "importance": "واجهة حديثة لمشهد الطعام الفاخر في مسقط.",
+   "facts": [
+    "فائز في فئة مطعم عُمان بجوائز World Culinary Awards 2025",
+    "افتتح عام 2024 في الموج مسقط",
+    "مطبخ إيطالي معاصر"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "World Culinary Awards — Winners 2025",
+     "url": "https://worldculinaryawards.com/winners/2025"
+    },
+    {
+     "name": "World Culinary Awards — Winners 2026",
+     "url": "https://worldculinaryawards.com/winners/2026"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "OMR",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "om-ba-ban",
+   "type": "restaurant",
+   "name": "با بان",
+   "nameEn": "Ba Ban",
+   "region": "مسقط",
+   "regionEn": "Muscat",
+   "city": "مسقط",
+   "cityEn": "Muscat",
+   "category": "مطبخ صيني",
+   "lat": 23.61,
+   "lng": 58.45,
+   "summary": "من أبرز مطاعم مسقط موثقاً، مطبخ صيني في فندق دبليو مسقط بشاطئ القرم.",
+   "summaryEn": "A documented Muscat standout, Chinese cuisine at W Muscat in Shatti Al Qurum.",
+   "description": "يقدم با بان في فندق دبليو مسقط مطبخاً صينياً مستوحى من حي بوند في شنغهاي، قرب دار الأوبرا السلطانية.",
+   "history": "فاز با بان في فئة مطعم عُمان ضمن World Culinary Awards عام 2024 بحسب تغطية الجوائز.",
+   "importance": "يمثل المطبخ الآسيوي الفاخر في العاصمة العُمانية.",
+   "facts": [
+    "فائز في فئة مطعم عُمان بجوائز World Culinary Awards 2024",
+    "في فندق دبليو مسقط",
+    "مطبخ صيني مستوحى من شنغهاي"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "The National — World Culinary Awards 2024",
+     "url": "https://www.thenationalnews.com/lifestyle/food/2024/10/02/world-culinary-awards-2024-dubai/"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "OMR",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "om-peridot",
+   "type": "restaurant",
+   "name": "بيريدوت — جميرا مسقط باي",
+   "nameEn": "Peridot @ Jumeirah Muscat Bay",
+   "region": "مسقط",
+   "regionEn": "Muscat",
+   "city": "مسقط",
+   "cityEn": "Muscat",
+   "category": "مطبخ عالمي",
+   "lat": 23.55,
+   "lng": 58.64,
+   "summary": "من أبرز مطاعم الفنادق في عُمان موثقاً في جوائز الطهي العالمية.",
+   "summaryEn": "A documented Oman standout among hotel restaurants in the World Culinary Awards.",
+   "description": "يقع بيريدوت في منتجع جميرا مسقط باي بخليج بندر الجصة، ويقدم أطباقاً عالمية في أجواء منتجع ساحلي بين الجبل والبحر.",
+   "history": "فاز بيريدوت في فئة مطعم الفنادق في عُمان ضمن World Culinary Awards عامي 2023 و2025.",
+   "importance": "يمثل مطاعم المنتجعات الساحلية قرب مسقط.",
+   "facts": [
+    "فائز في فئة مطعم فنادق عُمان بجوائز World Culinary Awards 2025",
+    "في جميرا مسقط باي",
+    "أجواء منتجع ساحلي"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "World Culinary Awards — Winners 2025",
+     "url": "https://worldculinaryawards.com/winners/2025"
+    },
+    {
+     "name": "World Culinary Awards — Winners 2023",
+     "url": "https://worldculinaryawards.com/winners/2023"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "OMR",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  }
  ]
 }
