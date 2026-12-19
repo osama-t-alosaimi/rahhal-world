@@ -1779,5 +1779,139 @@
    "googleRating": null,
    "bookingStatus": null
   }
+ ],
+ "restaurants": [
+  {
+   "id": "ir-moslem-tehran",
+   "type": "restaurant",
+   "name": "مطعم مسلم",
+   "nameEn": "Moslem Restaurant",
+   "region": "طهران",
+   "regionEn": "Tehran",
+   "city": "طهران",
+   "cityEn": "Tehran",
+   "category": "مطبخ فارسي تقليدي",
+   "cuisine": "مطبخ فارسي تقليدي",
+   "cuisineEn": "Traditional Persian",
+   "lat": 35.677,
+   "lng": 51.423,
+   "summary": "مطعم فارسي معروف داخل بازار طهران الكبير.",
+   "summaryEn": "Well-known Persian restaurant inside Tehran's Grand Bazaar.",
+   "description": "يقع مطعم مسلم في طهران ضمن منطقة طهران، ويقدم مطبخ فارسي تقليدي. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في طهران يستقبل زوار منطقة طهران.",
+   "importance": "خيار طعام موثق لزوار طهران ومعالم طهران.",
+   "facts": [
+    "يقع في طهران",
+    "المطبخ: مطبخ فارسي تقليدي",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Tehran culinary guide — top traditional restaurants",
+     "url": "https://airport.online/tehran-airport/en/top-ten-restaurants"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "ir-nayeb-saei-tehran",
+   "type": "restaurant",
+   "name": "مطعم نايب ساعي",
+   "nameEn": "Nayeb Saei Restaurant",
+   "region": "طهران",
+   "regionEn": "Tehran",
+   "city": "طهران",
+   "cityEn": "Tehran",
+   "category": "كباب فارسي تقليدي",
+   "cuisine": "كباب فارسي تقليدي",
+   "cuisineEn": "Traditional Persian kebab",
+   "lat": 35.724,
+   "lng": 51.41,
+   "summary": "مطعم كباب فارسي تراثي على شارع ولي عصر في طهران.",
+   "summaryEn": "Heritage Persian kebab restaurant on Valiasr Street in Tehran.",
+   "description": "يقع مطعم نايب ساعي في طهران ضمن منطقة طهران، ويقدم كباب فارسي تقليدي. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في طهران يستقبل زوار منطقة طهران.",
+   "importance": "خيار طعام موثق لزوار طهران ومعالم طهران.",
+   "facts": [
+    "يقع في طهران",
+    "المطبخ: كباب فارسي تقليدي",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Tehran culinary guide — top traditional restaurants",
+     "url": "https://airport.online/tehran-airport/en/top-ten-restaurants"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "ir-shandiz-jordan-tehran",
+   "type": "restaurant",
+   "name": "مطعم شانديز جوردان",
+   "nameEn": "Shandiz Jordan",
+   "region": "طهران",
+   "regionEn": "Tehran",
+   "city": "طهران",
+   "cityEn": "Tehran",
+   "category": "مشويات فارسية",
+   "cuisine": "مشويات فارسية",
+   "cuisineEn": "Persian grills",
+   "lat": 35.767,
+   "lng": 51.415,
+   "summary": "مطعم مشويات فارسية معروف بأضلاع الشيشليك في شمال طهران.",
+   "summaryEn": "Persian grill restaurant known for shishlik lamb chops in northern Tehran.",
+   "description": "يقع مطعم شانديز جوردان في طهران ضمن منطقة طهران، ويقدم مشويات فارسية. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في طهران يستقبل زوار منطقة طهران.",
+   "importance": "خيار طعام موثق لزوار طهران ومعالم طهران.",
+   "facts": [
+    "يقع في طهران",
+    "المطبخ: مشويات فارسية",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Tehran culinary guide — top traditional restaurants",
+     "url": "https://airport.online/tehran-airport/en/top-ten-restaurants"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الريال الإيراني (IRR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
  ]
 }

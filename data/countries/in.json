@@ -1780,5 +1780,139 @@
    "googleRating": null,
    "bookingStatus": null
   }
+ ],
+ "restaurants": [
+  {
+   "id": "in-masque-mumbai",
+   "type": "restaurant",
+   "name": "مطعم ماسك",
+   "nameEn": "Masque",
+   "region": "ماهاراشترا",
+   "regionEn": "Maharashtra",
+   "city": "مومباي",
+   "cityEn": "Mumbai",
+   "category": "مطبخ هندي معاصر",
+   "cuisine": "مطبخ هندي معاصر",
+   "cuisineEn": "Contemporary Indian",
+   "lat": 18.987,
+   "lng": 72.826,
+   "summary": "مطعم هندي معاصر في مومباي مدرج في قائمة آسيا لأفضل 50 مطعماً.",
+   "summaryEn": "Contemporary Indian restaurant in Mumbai listed in Asia's 50 Best Restaurants.",
+   "description": "يقع مطعم ماسك في مومباي ضمن منطقة ماهاراشترا، ويقدم مطبخ هندي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في مومباي يستقبل زوار منطقة ماهاراشترا.",
+   "importance": "خيار طعام موثق لزوار مومباي ومعالم ماهاراشترا.",
+   "facts": [
+    "يقع في مومباي",
+    "المطبخ: مطبخ هندي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Asia's 50 Best Restaurants 2025",
+     "url": "https://www.ndtv.com/food/indian-restaurants-from-mumbai-and-delhi-make-it-to-asias-50-best-list-2025-8008418"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "in-indian-accent-delhi",
+   "type": "restaurant",
+   "name": "مطعم إنديان أكسنت",
+   "nameEn": "Indian Accent",
+   "region": "دلهي",
+   "regionEn": "Delhi",
+   "city": "نيودلهي",
+   "cityEn": "New Delhi",
+   "category": "مطبخ هندي معاصر",
+   "cuisine": "مطبخ هندي معاصر",
+   "cuisineEn": "Contemporary Indian",
+   "lat": 28.591,
+   "lng": 77.227,
+   "summary": "مطعم هندي معاصر في نيودلهي مدرج في قائمة آسيا لأفضل 50 مطعماً.",
+   "summaryEn": "Contemporary Indian restaurant in New Delhi listed in Asia's 50 Best Restaurants.",
+   "description": "يقع مطعم إنديان أكسنت في نيودلهي ضمن منطقة دلهي، ويقدم مطبخ هندي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في نيودلهي يستقبل زوار منطقة دلهي.",
+   "importance": "خيار طعام موثق لزوار نيودلهي ومعالم دلهي.",
+   "facts": [
+    "يقع في نيودلهي",
+    "المطبخ: مطبخ هندي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Asia's 50 Best Restaurants 2025",
+     "url": "https://www.ndtv.com/food/indian-restaurants-from-mumbai-and-delhi-make-it-to-asias-50-best-list-2025-8008418"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "in-avartana-chennai",
+   "type": "restaurant",
+   "name": "مطعم أفارتانا",
+   "nameEn": "Avartana",
+   "region": "تاميل نادو",
+   "regionEn": "Tamil Nadu",
+   "city": "تشيناي",
+   "cityEn": "Chennai",
+   "category": "مطبخ جنوب هندي معاصر",
+   "cuisine": "مطبخ جنوب هندي معاصر",
+   "cuisineEn": "Contemporary South Indian",
+   "lat": 13.01,
+   "lng": 80.22,
+   "summary": "مطعم جنوب هندي معاصر في تشيناي ورد في قائمة آسيا لأفضل 50 مطعماً.",
+   "summaryEn": "Contemporary South Indian restaurant in Chennai featured in Asia's 50 Best Restaurants.",
+   "description": "يقع مطعم أفارتانا في تشيناي ضمن منطقة تاميل نادو، ويقدم مطبخ جنوب هندي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في تشيناي يستقبل زوار منطقة تاميل نادو.",
+   "importance": "خيار طعام موثق لزوار تشيناي ومعالم تاميل نادو.",
+   "facts": [
+    "يقع في تشيناي",
+    "المطبخ: مطبخ جنوب هندي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Asia's 50 Best Restaurants",
+     "url": "https://www.dnaindia.com/viral/report-3-indian-restaurants-featured-on-asia-s-50-best-list-2025-check-if-you-ve-eaten-there-3137567/amp"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الروبية الهندية (INR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
  ]
 }

@@ -1,0 +1,1778 @@
+{
+ "code": "gr",
+ "name": "اليونان",
+ "nameEn": "Greece",
+ "capital": "أثينا",
+ "capitalEn": "Athens",
+ "currency": "اليورو (EUR)",
+ "language": "اليونانية",
+ "tagline": "الأكروبوليس والجزر والمعابد والبحر",
+ "taglineEn": "Acropolis, islands, temples and sea",
+ "about": "اليونان دولة في جنوب شرق أوروبا عاصمتها أثينا، عملتها اليورو ولغتها اليونانية. تمتد من مقدونيا وإبيروس الجبليتين إلى بيلوبونيز وكريت وآلاف الجزر في إيجة والأيوني، وتجمع معابد أثرية كالأكروبوليس ودلفي وأولمبيا وأديرة ميتيورا وقرى بيضاء على كالديرا سانتوريني. هي مهد الديمقراطية والفلسفة والألعاب الأولمبية.",
+ "aboutEn": "Greece is a Southeast European country whose capital is Athens, currency the euro and language Greek. From mountainous Macedonia and Epirus to the Peloponnese, Crete and thousands of Aegean and Ionian islands, it combines the Acropolis, Delphi and Olympia, Meteora monasteries and white villages on Santorini caldera.",
+ "heritage": [
+  {
+   "title": "المعابد والأكروبوليس",
+   "text": "بارثينون أثينا ودلفي وأولمبيا وإبيداوروس: عمارة رخامية من اليونان القديمة وتراث عالمي."
+  },
+  {
+   "title": "الأديرة البيزنطية",
+   "text": "ميتيورا المعلقة على الصخور وكنائس سالونيك البيزنطية وأيقوناتها وفسيفساؤها الذهبية."
+  },
+  {
+   "title": "الجزر والبحر",
+   "text": "سانتوريني وميكونوس ورودس وكريت وكورفو: قرى بيضاء وقباب زرقاء وشواطئ إيجة والأيوني."
+  },
+  {
+   "title": "الجبال والوديان",
+   "text": "أوليمبوس مسكن الآلهة في الأساطير، ووادي فيكوس في زاغوري، وخوانق كريت كساماريا."
+  },
+  {
+   "title": "الزي التقليدي: الفوستانيلا",
+   "text": "يلبس الرجال في الاحتفالات الفوستانيلا بتنورة مطوية بيضاء وصديرية مطرزة وحذاء بوم بوم، وتلبس النساء فساتين مطرزة بألوان المناطق."
+  },
+  {
+   "title": "الأكلات: الموساكا والسوفلاكي",
+   "text": "الموساكا بالباذنجان، وسوفلاكي اللحم المشوي، وسلطة يونانية بجبن الفيتا وزيت الزيتون، وبقلاوة بالعسل والجوز."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Greece",
+   "url": "https://whc.unesco.org/en/statesparties/gr"
+  },
+  {
+   "name": "Visit Greece – Official tourism",
+   "url": "https://www.visitgreece.gr/en/experiences/culture/culture/unesco-world-heritage-sites"
+  },
+  {
+   "name": "Wikipedia – Greece",
+   "url": "https://en.wikipedia.org/wiki/Greece"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Acropolis_of_Athens_at_dusk.jpg/1280px-Acropolis_of_Athens_at_dusk.jpg",
+   "author": "Stymphal",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Acropolis_of_Athens_at_dusk.jpg",
+   "placeName": "أكروبوليس أثينا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Oia_-_Santorini_2019.jpg/1280px-Oia_-_Santorini_2019.jpg",
+   "author": "Anna.Tsolidou",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Oia_-_Santorini_2019.jpg",
+   "placeName": "أويا في سانتوريني"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Great_Meteoron_Monastery_02.jpg/1280px-Great_Meteoron_Monastery_02.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Meteoron_Monastery_02.jpg",
+   "placeName": "ميتيورا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Temple_of_Apollo_in_Delphi_-_columns_01.jpg/1280px-Temple_of_Apollo_in_Delphi_-_columns_01.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Temple_of_Apollo_in_Delphi_-_columns_01.jpg",
+   "placeName": "دلفي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/KnossosCourt.jpg/1280px-KnossosCourt.jpg",
+   "author": "Dougal96",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:KnossosCourt.jpg",
+   "placeName": "قصر كنوسوس"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Fortifications_of_the_Medieval_City_of_Rhodes_Viewed_from_the_East.jpg/1280px-Fortifications_of_the_Medieval_City_of_Rhodes_Viewed_from_the_East.jpg",
+   "author": "Julian Lupyan",
+   "license": "CC0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Fortifications_of_the_Medieval_City_of_Rhodes_Viewed_from_the_East.jpg",
+   "placeName": "بلدة رودس القديمة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Olympia_-_Temple_of_Hera_3.jpg/1280px-Olympia_-_Temple_of_Hera_3.jpg",
+   "author": "Matěj Baťha",
+   "license": "CC BY-SA 2.5",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Olympia_-_Temple_of_Hera_3.jpg",
+   "placeName": "أولمبيا القديمة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Temple_of_Poseidon_at_Cape_Sounion%2C_Greece.jpg/1280px-Temple_of_Poseidon_at_Cape_Sounion%2C_Greece.jpg",
+   "author": "Petroskaz",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Temple_of_Poseidon_at_Cape_Sounion%2C_Greece.jpg",
+   "placeName": "معبد بوسيدون في سونيون"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/The_Old_Fortress_and_the_Old_Town_of_Corfu_-_September_2017.jpg/1280px-The_Old_Fortress_and_the_Old_Town_of_Corfu_-_September_2017.jpg",
+   "author": "Martin Falbisoner",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Old_Fortress_and_the_Old_Town_of_Corfu_-_September_2017.jpg",
+   "placeName": "بلدة كورفو القديمة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Vikos_Gorge_from_Oxia_viewpoint_-_panoramio.jpg/1280px-Vikos_Gorge_from_Oxia_viewpoint_-_panoramio.jpg",
+   "author": "Numenor",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Vikos_Gorge_from_Oxia_viewpoint_-_panoramio.jpg",
+   "placeName": "وادي فيكوس"
+  }
+ ],
+ "regions": [
+  {
+   "name": "أتيكا",
+   "nameEn": "Attica",
+   "capital": "أثينا",
+   "capitalEn": "Athens",
+   "about": "منطقة العاصمة أثينا حول الأكروبوليس، فيها بلاكا القديمة ومعبد بوسيدون في سونيون وريفييرا أثينا.",
+   "lat": 37.975565,
+   "lng": 23.734832,
+   "tagline": "أثينا والأكروبوليس",
+   "taglineEn": "Athens and the Acropolis",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Acropolis_of_Athens_at_dusk.jpg/1280px-Acropolis_of_Athens_at_dusk.jpg",
+     "author": "Stymphal",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Acropolis_of_Athens_at_dusk.jpg",
+     "placeName": "أكروبوليس أثينا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Erechtheum_Acropolis_Athens.jpg/1280px-Erechtheum_Acropolis_Athens.jpg",
+     "author": "Jebulon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens.jpg",
+     "placeName": "أكروبوليس أثينا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Temple_of_Poseidon_at_Cape_Sounion%2C_Greece.jpg/1280px-Temple_of_Poseidon_at_Cape_Sounion%2C_Greece.jpg",
+     "author": "Petroskaz",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Temple_of_Poseidon_at_Cape_Sounion%2C_Greece.jpg",
+     "placeName": "معبد بوسيدون في سونيون"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي أتيكا",
+     "text": "أسلوب مديني حديث، وتظهر الفوستانيلا في حرس الشرف والاحتفالات الوطنية."
+    },
+    "food": {
+     "title": "سوفلاكي أثينا",
+     "text": "سوفلاكي وغيروس في أزقة بلاكا، وقهوة يونانية على مهل."
+    }
+   }
+  },
+  {
+   "name": "مقدونيا الوسطى",
+   "nameEn": "Central Macedonia",
+   "capital": "سالونيك",
+   "capitalEn": "Thessaloniki",
+   "about": "شمال اليونان، عاصمته سالونيك ببرجها الأبيض وكنائسها البيزنطية، وفيه جبل أوليمبوس وشواطئ خالكيذيكي.",
+   "lat": 40.640317,
+   "lng": 22.935272,
+   "tagline": "سالونيك وأوليمبوس",
+   "taglineEn": "Thessaloniki and Olympus",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/The_White_Tower_of_Thessaloniki_-_3.jpg/1280px-The_White_Tower_of_Thessaloniki_-_3.jpg",
+     "author": "Annatsach",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_White_Tower_of_Thessaloniki_-_3.jpg",
+     "placeName": "البرج الأبيض في سالونيك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/White_Tower%2C_Thessaloniki_2013.jpg/1280px-White_Tower%2C_Thessaloniki_2013.jpg",
+     "author": "kishjar?",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:White_Tower%2C_Thessaloniki_2013.jpg",
+     "placeName": "البرج الأبيض في سالونيك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Mytikas_peak_02.jpg/1280px-Mytikas_peak_02.jpg",
+     "author": "Stolbovsky",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mytikas_peak_02.jpg",
+     "placeName": "جبل أوليمبوس"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي مقدونيا",
+     "text": "أزياء مطرزة في مهرجانات القرى الشمالية."
+    },
+    "food": {
+     "title": "بوغاتسا سالونيك",
+     "text": "فطيرة بوغاتسا بالكاسترد، ومأكولات بحرية على كورنيش سالونيك."
+    }
+   }
+  },
+  {
+   "name": "ثيساليا",
+   "nameEn": "Thessaly",
+   "capital": "لاريسا",
+   "capitalEn": "Larissa",
+   "about": "وسط اليونان السهلي، فيه أديرة ميتيورا على أعمدة صخرية وسهول زراعية وجزر سبوراديس.",
+   "lat": 39.638309,
+   "lng": 22.416071,
+   "tagline": "أديرة ميتيورا المعلقة",
+   "taglineEn": "Meteora hanging monasteries",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Great_Meteoron_Monastery_02.jpg/1280px-Great_Meteoron_Monastery_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Meteoron_Monastery_02.jpg",
+     "placeName": "ميتيورا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/20140414_meteora134.JPG/1280px-20140414_meteora134.JPG",
+     "author": "Jean Housen",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20140414_meteora134.JPG",
+     "placeName": "ميتيورا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/20140414_meteora192.JPG/1280px-20140414_meteora192.JPG",
+     "author": "Jean Housen",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20140414_meteora192.JPG",
+     "placeName": "ميتيورا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي ثيساليا",
+     "text": "أزياء ريفية مطرزة في قرى كالامباكا تحت صخور ميتيورا."
+    },
+    "food": {
+     "title": "أجبان ثيساليا",
+     "text": "أجبان ولحوم مشوية من سهول ثيساليا الزراعية."
+    }
+   }
+  },
+  {
+   "name": "اليونان الوسطى",
+   "nameEn": "Central Greece",
+   "capital": "لاميا",
+   "capitalEn": "Lamia",
+   "about": "قلب اليونان الجبلي، فيه دلفي مركز العالم القديم وجبال بارناسوس وبلدات حجرية.",
+   "lat": 38.899383,
+   "lng": 22.433582,
+   "tagline": "دلفي مركز العالم",
+   "taglineEn": "Delphi, centre of the world",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Temple_of_Apollo_in_Delphi_-_columns_01.jpg/1280px-Temple_of_Apollo_in_Delphi_-_columns_01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Temple_of_Apollo_in_Delphi_-_columns_01.jpg",
+     "placeName": "دلفي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Archaeological_Site_of_Delphi-111178.jpg/1280px-Archaeological_Site_of_Delphi-111178.jpg",
+     "author": "Vesna Vujicic-Lugassy",
+     "license": "CC BY-SA 3.0 igo",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Archaeological_Site_of_Delphi-111178.jpg",
+     "placeName": "دلفي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Athina_Pronaia_Sanctuary_at_Delphi.jpg/1280px-Athina_Pronaia_Sanctuary_at_Delphi.jpg",
+     "author": "Luarvick",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Athina_Pronaia_Sanctuary_at_Delphi.jpg",
+     "placeName": "دلفي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي الجبال الوسطى",
+     "text": "ملابس صوفية جبلية في قرى بارناسوس."
+    },
+    "food": {
+     "title": "جبن فورما",
+     "text": "أجبان جبلية وعسل بارناسوس وأعشاب برية."
+    }
+   }
+  },
+  {
+   "name": "بيلوبونيز",
+   "nameEn": "Peloponnese",
+   "capital": "تريبولي",
+   "capitalEn": "Tripoli",
+   "about": "شبه جزيرة الجنوب، فيها أولمبيا وإبيداوروس وميسينا ونافبليو وقلاع البندقية وشواطئ ميسينيا.",
+   "lat": 37.510291,
+   "lng": 22.372424,
+   "tagline": "أولمبيا وميسينا",
+   "taglineEn": "Olympia and Mycenae",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Olympia_-_Temple_of_Hera_3.jpg/1280px-Olympia_-_Temple_of_Hera_3.jpg",
+     "author": "Matěj Baťha",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Olympia_-_Temple_of_Hera_3.jpg",
+     "placeName": "أولمبيا القديمة"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ancient_Olympia%2C_Greece2.jpg",
+     "author": "John Karakatsanis from Athens, Greece",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ancient_Olympia%2C_Greece2.jpg",
+     "placeName": "أولمبيا القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/The_great_theater_of_Epidaurus%2C_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC%2C_Sanctuary_of_Asklepeios_at_Epidaurus%2C_Greece_%2814015010416%29.jpg/1280px-The_great_theater_of_Epidaurus%2C_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC%2C_Sanctuary_of_Asklepeios_at_Epidaurus%2C_Greece_%2814015010416%29.jpg",
+     "author": "Carole Raddato from FRANKFURT, Germany",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_great_theater_of_Epidaurus%2C_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC%2C_Sanctuary_of_Asklepeios_at_Epidaurus%2C_Greece_%2814015010416%29.jpg",
+     "placeName": "مسرح إبيداوروس"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي بيلوبونيز",
+     "text": "فوستانيلا وصديريات مطرزة في احتفالات القرى."
+    },
+    "food": {
+     "title": "زيتون كالاماتا",
+     "text": "زيتون كالاماتا وزيته الشهير، وبرتقال لاكونيا."
+    }
+   }
+  },
+  {
+   "name": "كريت",
+   "nameEn": "Crete",
+   "capital": "هيراكليون",
+   "capitalEn": "Heraklion",
+   "about": "أكبر جزر اليونان، فيها قصر كنوسوس المينوي وخانق ساماريا وبلدة خانيا البندقية وشواطئ الجنوب.",
+   "lat": 35.33908,
+   "lng": 25.133284,
+   "tagline": "كنوسوس وساماريا",
+   "taglineEn": "Knossos and Samaria",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/KnossosCourt.jpg/1280px-KnossosCourt.jpg",
+     "author": "Dougal96",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:KnossosCourt.jpg",
+     "placeName": "قصر كنوسوس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Knossos_-_03.jpg/1280px-Knossos_-_03.jpg",
+     "author": "Lapplaender",
+     "license": "CC BY-SA 3.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Knossos_-_03.jpg",
+     "placeName": "قصر كنوسوس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Walkers_in_the_Samari%C3%A1_Gorge_-_2022-07-25.jpg/1280px-Walkers_in_the_Samari%C3%A1_Gorge_-_2022-07-25.jpg",
+     "author": "Bretwa",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Walkers_in_the_Samari%C3%A1_Gorge_-_2022-07-25.jpg",
+     "placeName": "خانق ساماريا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي كريت الأسود",
+     "text": "يلبس رجال كريت سراويل سوداء واسعة وقمصاناً سوداء وغطاء رأس مزيناً في الاحتفالات."
+    },
+    "food": {
+     "title": "داكوس كريت",
+     "text": "داكوس بالطماطم والجبن على خبز شعير، وزيت زيتون كريت وعسل الجبال."
+    }
+   }
+  },
+  {
+   "name": "جنوب إيجة",
+   "nameEn": "South Aegean",
+   "capital": "إرموپولي",
+   "capitalEn": "Ermoupoli",
+   "about": "جزر سيكلاديز ودوديكانيز، فيها سانتوريني وميكونوس ورودس ببلدتها الوسيطة وقرى بيضاء وقباب زرقاء.",
+   "lat": 37.444567,
+   "lng": 24.942316,
+   "tagline": "سانتوريني ورودس",
+   "taglineEn": "Santorini and Rhodes",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Oia_-_Santorini_2019.jpg/1280px-Oia_-_Santorini_2019.jpg",
+     "author": "Anna.Tsolidou",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Oia_-_Santorini_2019.jpg",
+     "placeName": "أويا في سانتوريني"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg/1280px-1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg",
+     "author": "Giles Laurent",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg",
+     "placeName": "أويا في سانتوريني"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Fortifications_of_the_Medieval_City_of_Rhodes_Viewed_from_the_East.jpg/1280px-Fortifications_of_the_Medieval_City_of_Rhodes_Viewed_from_the_East.jpg",
+     "author": "Julian Lupyan",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fortifications_of_the_Medieval_City_of_Rhodes_Viewed_from_the_East.jpg",
+     "placeName": "بلدة رودس القديمة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي الجزر الأبيض",
+     "text": "فساتين بيضاء خفيفة في قرى سيكلاديز، وأزياء مطرزة في رودس."
+    },
+    "food": {
+     "title": "طماطم سانتوريني",
+     "text": "طماطم سانتوريني الصغيرة وفول فافا، ومأكولات بحرية في الموانئ."
+    }
+   }
+  },
+  {
+   "name": "الجزر الأيونية",
+   "nameEn": "Ionian Islands",
+   "capital": "كورفو",
+   "capitalEn": "Corfu",
+   "about": "جزر الغرب الخضراء، فيها كورفو بقلعتها القديمة وأزقتها البندقية وزيتونها، وزاكينثوس وكيفالونيا.",
+   "lat": 39.626842,
+   "lng": 19.920345,
+   "tagline": "كورفو البندقية الخضراء",
+   "taglineEn": "Green Venetian Corfu",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/The_Old_Fortress_and_the_Old_Town_of_Corfu_-_September_2017.jpg/1280px-The_Old_Fortress_and_the_Old_Town_of_Corfu_-_September_2017.jpg",
+     "author": "Martin Falbisoner",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Old_Fortress_and_the_Old_Town_of_Corfu_-_September_2017.jpg",
+     "placeName": "بلدة كورفو القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Corfu_town.jpg/1280px-Corfu_town.jpg",
+     "author": "Ian Pitchford at English Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Corfu_town.jpg",
+     "placeName": "بلدة كورفو القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/The_Old_Fortress_and_the_Old_Town_of_Corfu_2_-_September_2017.jpg/1280px-The_Old_Fortress_and_the_Old_Town_of_Corfu_2_-_September_2017.jpg",
+     "author": "Martin Falbisoner",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Old_Fortress_and_the_Old_Town_of_Corfu_2_-_September_2017.jpg",
+     "placeName": "بلدة كورفو القديمة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي كورفو",
+     "text": "أزياء ملونة بتأثير بندقي في مهرجانات كورفو."
+    },
+    "food": {
+     "title": "سوفريتو كورفو",
+     "text": "لحم سوفريتو بالثوم والخل، وزيت زيتون الجزر الأيونية."
+    }
+   }
+  },
+  {
+   "name": "إبيروس",
+   "nameEn": "Epirus",
+   "capital": "يوانينا",
+   "capitalEn": "Ioannina",
+   "about": "شمال غرب اليونان الجبلي، فيه زاغوري ووادي فيكوس وقرى حجرية وجسور مقوسة وبحيرة يوانينا.",
+   "lat": 39.663982,
+   "lng": 20.852278,
+   "tagline": "زاغوري ووادي فيكوس",
+   "taglineEn": "Zagori and Vikos Gorge",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Vikos_Gorge_from_Oxia_viewpoint_-_panoramio.jpg/1280px-Vikos_Gorge_from_Oxia_viewpoint_-_panoramio.jpg",
+     "author": "Numenor",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Vikos_Gorge_from_Oxia_viewpoint_-_panoramio.jpg",
+     "placeName": "وادي فيكوس"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Zagori_Vikos_gorge_Oxia_towards_Vikos.jpg",
+     "author": "Nikos A. Kanellopoulos",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Zagori_Vikos_gorge_Oxia_towards_Vikos.jpg",
+     "placeName": "وادي فيكوس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%CE%A7%CE%B1%CF%81%CE%AC%CE%B4%CF%81%CE%B1_%CE%92%CE%AF%CE%BA%CE%BF%CF%85_%28%CE%9F%CE%BE%CF%85%CE%AC%29_3.jpg/1280px-%CE%A7%CE%B1%CF%81%CE%AC%CE%B4%CF%81%CE%B1_%CE%92%CE%AF%CE%BA%CE%BF%CF%85_%28%CE%9F%CE%BE%CF%85%CE%AC%29_3.jpg",
+     "author": "anas.dimitris",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%CE%A7%CE%B1%CF%81%CE%AC%CE%B4%CF%81%CE%B1_%CE%92%CE%AF%CE%BA%CE%BF%CF%85_%28%CE%9F%CE%BE%CF%85%CE%AC%29_3.jpg",
+     "placeName": "وادي فيكوس"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي إبيروس الجبلي",
+     "text": "ملابس صوفية ثقيلة مطرزة في قرى زاغوري الحجرية."
+    },
+    "food": {
+     "title": "فطائر إبيروس",
+     "text": "فطائر البيتا المحشوة بالخضار والجبن، ولحوم جبلية."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "gr-acropolis-athens",
+   "type": "landmark",
+   "name": "أكروبوليس أثينا",
+   "nameEn": "Acropolis of Athens",
+   "region": "أتيكا",
+   "regionEn": "Attica",
+   "city": "أثينا",
+   "cityEn": "Athens",
+   "category": "أثري",
+   "lat": 37.971667,
+   "lng": 23.726111,
+   "summary": "قلعة أثينا القديمة وبارثينونها فوق المدينة.",
+   "summaryEn": "Ancient citadel and Parthenon above Athens.",
+   "description": "يعلو التل الصخري أثينا بمعبد البارثينون الرخامي وإريخثيون بشرفة العذارى وبوابة بروبيليا، بنيت في عصر بريكليس الذهبي. من قمته منظر شامل للمدينة وبحر إيجة.",
+   "history": "بُنيت معابده الكبرى في القرن الخامس قبل الميلاد بعد الحروب الفارسية.",
+   "importance": "رمز اليونان والديمقراطية وتراث عالمي.",
+   "facts": [
+    "البارثينون من القرن الخامس ق.م",
+    "تراث عالمي منذ 1987",
+    "يطل على أثينا وبلاكا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Acropolis_of_Athens_at_dusk.jpg/1280px-Acropolis_of_Athens_at_dusk.jpg",
+     "author": "Stymphal",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Acropolis_of_Athens_at_dusk.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Erechtheum_Acropolis_Athens.jpg/1280px-Erechtheum_Acropolis_Athens.jpg",
+     "author": "Jebulon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Acropolis_of_Athens"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-temple-of-poseidon-sounion",
+   "type": "landmark",
+   "name": "معبد بوسيدون في سونيون",
+   "nameEn": "Temple of Poseidon, Sounion",
+   "region": "أتيكا",
+   "regionEn": "Attica",
+   "city": "سونيون",
+   "cityEn": "Sounion",
+   "category": "أثري",
+   "lat": 37.650212,
+   "lng": 24.02459,
+   "summary": "معبد إله البحر على رأس يطل على إيجة.",
+   "summaryEn": "Sea god temple on a cape above the Aegean.",
+   "description": "تقف أعمدة المعبد الدورية على رأس سونيون في أقصى جنوب أتيكا، حيث كان البحارة يودعون أثينا، وغروب الشمس بين أعمدته من أشهر مناظر اليونان. نقش لورد بايرون اسمه على عمود فيه.",
+   "history": "بُني بصورته الحالية نحو عام 440 قبل الميلاد فوق مزار أقدم.",
+   "importance": "أيقونة ساحل أتيكا وريفييرا أثينا.",
+   "facts": [
+    "بُني نحو 440 ق.م",
+    "على رأس سونيون البحري",
+    "غروبه بين الأعمدة شهير"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Temple_of_Poseidon_at_Cape_Sounion%2C_Greece.jpg/1280px-Temple_of_Poseidon_at_Cape_Sounion%2C_Greece.jpg",
+     "author": "Petroskaz",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Temple_of_Poseidon_at_Cape_Sounion%2C_Greece.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Temple_of_Poseidon_01.jpg/1280px-Temple_of_Poseidon_01.jpg",
+     "author": "V.B.Speranza",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Temple_of_Poseidon_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Temple_of_Poseidon,_Sounion"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-delphi",
+   "type": "landmark",
+   "name": "دلفي",
+   "nameEn": "Delphi",
+   "region": "اليونان الوسطى",
+   "regionEn": "Central Greece",
+   "city": "دلفي",
+   "cityEn": "Delphi",
+   "category": "أثري",
+   "lat": 38.4823,
+   "lng": 22.5013,
+   "summary": "مزار أبولو ووحي بيثيا ومركز العالم القديم.",
+   "summaryEn": "Apollo sanctuary and oracle, centre of the ancient world.",
+   "description": "تتدرج آثار دلفي على منحدر جبل بارناسوس: معبد أبولو ومسرح وملعب وخزائن المدن اليونانية، وكانت بيثيا تتنبأ هنا لملوك ومدن العالم القديم. اعتبرها اليونان سرة العالم.",
+   "history": "ازدهر مزارها من القرن الثامن قبل الميلاد إلى العصر الروماني.",
+   "importance": "أشهر وحي في العالم القديم وتراث عالمي.",
+   "facts": [
+    "مقر وحي بيثيا",
+    "تراث عالمي منذ 1987",
+    "على منحدر بارناسوس"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Temple_of_Apollo_in_Delphi_-_columns_01.jpg/1280px-Temple_of_Apollo_in_Delphi_-_columns_01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Temple_of_Apollo_in_Delphi_-_columns_01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Archaeological_Site_of_Delphi-111178.jpg/1280px-Archaeological_Site_of_Delphi-111178.jpg",
+     "author": "Vesna Vujicic-Lugassy",
+     "license": "CC BY-SA 3.0 igo",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Archaeological_Site_of_Delphi-111178.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Delphi"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-meteora",
+   "type": "landmark",
+   "name": "ميتيورا",
+   "nameEn": "Meteora",
+   "region": "ثيساليا",
+   "regionEn": "Thessaly",
+   "city": "كالامباكا",
+   "cityEn": "Kalambaka",
+   "category": "ديني",
+   "lat": 39.714167,
+   "lng": 21.631111,
+   "summary": "أديرة على أعمدة صخرية عملاقة في ثيساليا.",
+   "summaryEn": "Monasteries on giant rock pillars in Thessaly.",
+   "description": "ترتفع أعمدة حجرية رمادية فوق كالامباكا تعلوها أديرة أرثوذكسية من القرون الوسطى، كانت تصلها السلال والحبال واليوم درجات منحوتة. ستة أديرة عاملة منها تستقبل الزوار بين الأيقونات والمناظر المهيبة.",
+   "history": "بدأ الرهبان السكن على الصخور في القرن الحادي عشر وبُنيت الأديرة في القرنين الرابع عشر والسادس عشر.",
+   "importance": "تراث عالمي مختلط طبيعي وثقافي.",
+   "facts": [
+    "ستة أديرة عاملة",
+    "تراث عالمي منذ 1988",
+    "صخورها أعمدة عملاقة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Great_Meteoron_Monastery_02.jpg/1280px-Great_Meteoron_Monastery_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Great_Meteoron_Monastery_02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/20140414_meteora134.JPG/1280px-20140414_meteora134.JPG",
+     "author": "Jean Housen",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:20140414_meteora134.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Meteora"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-ancient-olympia",
+   "type": "landmark",
+   "name": "أولمبيا القديمة",
+   "nameEn": "Ancient Olympia",
+   "region": "بيلوبونيز",
+   "regionEn": "Peloponnese",
+   "city": "أولمبيا",
+   "cityEn": "Olympia",
+   "category": "أثري",
+   "lat": 37.638333,
+   "lng": 21.63,
+   "summary": "مهد الألعاب الأولمبية ومعبد زيوس.",
+   "summaryEn": "Birthplace of the Olympic Games and Zeus temple.",
+   "description": "في وادٍ أخضر قرب نهر ألفيوس تقع أطلال معبدي زيوس وهيرا والملعب القديم الذي جرت فيه سباقات الأولمبياد، ومنه تُشعل الشعلة الأولمبية الحديثة كل أربع سنوات.",
+   "history": "أقيمت الألعاب هنا من عام 776 قبل الميلاد إلى عام 393 ميلادية.",
+   "importance": "مهد الأولمبياد وتراث عالمي.",
+   "facts": [
+    "ألعابها بدأت 776 ق.م",
+    "تُشعل منها الشعلة الأولمبية",
+    "تراث عالمي منذ 1989"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Olympia_-_Temple_of_Hera_3.jpg/1280px-Olympia_-_Temple_of_Hera_3.jpg",
+     "author": "Matěj Baťha",
+     "license": "CC BY-SA 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Olympia_-_Temple_of_Hera_3.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ancient_Olympia%2C_Greece2.jpg",
+     "author": "John Karakatsanis from Athens, Greece",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ancient_Olympia%2C_Greece2.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Olympia,_Greece"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-epidaurus-theatre",
+   "type": "landmark",
+   "name": "مسرح إبيداوروس",
+   "nameEn": "Ancient Theatre of Epidaurus",
+   "region": "بيلوبونيز",
+   "regionEn": "Peloponnese",
+   "city": "إبيداوروس",
+   "cityEn": "Epidaurus",
+   "category": "أثري",
+   "lat": 37.596003,
+   "lng": 23.079422,
+   "summary": "مسرح يوناني كامل الصوتيات في مزار أسكليبيوس.",
+   "summaryEn": "Greek theatre with perfect acoustics at Asclepius sanctuary.",
+   "description": "تتدرج مقاعد المسرح الحجري على منحدر أخضر بسعة نحو 14 ألف متفرج، وصوتياته دقيقة حتى يسمع آخر صف همس المسرح. ما زال يستضيف عروضاً في مهرجان أثينا وإبيداوروس الصيفي.",
+   "history": "بُني في أواخر القرن الرابع قبل الميلاد ضمن مزار أسكليبيوس إله الطب.",
+   "importance": "أكمل مسارح اليونان القديمة حفظاً وتراث عالمي.",
+   "facts": [
+    "سعته نحو 14 ألفاً",
+    "صوتياته استثنائية",
+    "يستضيف عروضاً صيفية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/The_great_theater_of_Epidaurus%2C_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC%2C_Sanctuary_of_Asklepeios_at_Epidaurus%2C_Greece_%2814015010416%29.jpg/1280px-The_great_theater_of_Epidaurus%2C_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC%2C_Sanctuary_of_Asklepeios_at_Epidaurus%2C_Greece_%2814015010416%29.jpg",
+     "author": "Carole Raddato from FRANKFURT, Germany",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_great_theater_of_Epidaurus%2C_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC%2C_Sanctuary_of_Asklepeios_at_Epidaurus%2C_Greece_%2814015010416%29.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Theatre_of_Epidaurus_OLC.jpg/1280px-Theatre_of_Epidaurus_OLC.jpg",
+     "author": "Olecorre",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Theatre_of_Epidaurus_OLC.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ancient_Theatre_of_Epidaurus"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-mycenae",
+   "type": "landmark",
+   "name": "ميسينا",
+   "nameEn": "Mycenae",
+   "region": "بيلوبونيز",
+   "regionEn": "Peloponnese",
+   "city": "ميسينا",
+   "cityEn": "Mycenae",
+   "category": "أثري",
+   "lat": 37.730278,
+   "lng": 22.7575,
+   "summary": "قلعة أغاممنون وبوابة الأسود الأسطورية.",
+   "summaryEn": "Agamemnon citadel and Lion Gate.",
+   "description": "تحيط أسوار سيكلوبية ضخمة بقلعة ميسينا فوق سهل أرغوليس، ومدخلها بوابة الأسود أقدم نحت ضخم في أوروبا، وفيها قبور ملكية وقناع أغاممنون الذهبي الشهير الذي وجد في مقابرها.",
+   "history": "ازدهرت حضارتها بين القرنين السادس عشر والثاني عشر قبل الميلاد.",
+   "importance": "قلب الحضارة الميسينية وتراث عالمي.",
+   "facts": [
+    "بوابتها تحمل أسدين منحوتين",
+    "ارتبطت بأغاممنون وهوميروس",
+    "تراث عالمي منذ 1999"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lion_Gate%2C_Mycenae%2C_201507.jpg/1280px-Lion_Gate%2C_Mycenae%2C_201507.jpg",
+     "author": "Zde",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lion_Gate%2C_Mycenae%2C_201507.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Mycenae_ruins_dsc06390.jpg/1280px-Mycenae_ruins_dsc06390.jpg",
+     "author": "David Monniaux",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mycenae_ruins_dsc06390.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mycenae"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-knossos",
+   "type": "landmark",
+   "name": "قصر كنوسوس",
+   "nameEn": "Knossos",
+   "region": "كريت",
+   "regionEn": "Crete",
+   "city": "هيراكليون",
+   "cityEn": "Heraklion",
+   "category": "أثري",
+   "lat": 35.298056,
+   "lng": 25.163056,
+   "summary": "قصر المينويين ومتاهة المينوتور في كريت.",
+   "summaryEn": "Minoan palace and Minotaur labyrinth in Crete.",
+   "description": "يمتد القصر بغرفه ومخازنه وساحاته حول فناء مركزي قرب هيراكليون، بجدران مرسومة بثيوان ودلافين أعيد ترميم أجزاء منها. ارتبط بأسطورة الملك مينوس والمتاهة والمينوتور.",
+   "history": "بُني أول قصر نحو عام 1900 قبل الميلاد وازدهر حتى نحو 1450 ق.م.",
+   "importance": "أشهر آثار حضارة كريت المينوية.",
+   "facts": [
+    "من أقدم قصور أوروبا",
+    "ارتبط بأسطورة المينوتور",
+    "قرب هيراكليون"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/KnossosCourt.jpg/1280px-KnossosCourt.jpg",
+     "author": "Dougal96",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:KnossosCourt.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Knossos_-_03.jpg/1280px-Knossos_-_03.jpg",
+     "author": "Lapplaender",
+     "license": "CC BY-SA 3.0 de",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Knossos_-_03.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Knossos"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-samaria-gorge",
+   "type": "landmark",
+   "name": "خانق ساماريا",
+   "nameEn": "Samaria Gorge",
+   "region": "كريت",
+   "regionEn": "Crete",
+   "city": "ساماريا",
+   "cityEn": "Samaria",
+   "category": "طبيعي",
+   "lat": 35.271111,
+   "lng": 23.961389,
+   "summary": "خانق طويل بين جبال كريت البيضاء والبحر الليبي.",
+   "summaryEn": "Long gorge between Crete White Mountains and Libyan Sea.",
+   "description": "يمتد المسار نحو 16 كيلومتراً من هضبة أومالوس عبر جدران صخرية شاهقة وبوابات ضيقة إلى قرية آيا روميلي على البحر الليبي، في متنزه وطني فيه ماعز كري كري البري.",
+   "history": "حفره نهر بين الجبال البيضاء وجبل فولاكياس، وأُعلن متنزهاً وطنياً عام 1962.",
+   "importance": "أشهر خوانق كريت ومحمية محيط حيوي.",
+   "facts": [
+    "طول مساره نحو 16 كم",
+    "ينتهي عند البحر الليبي",
+    "فيه ماعز كري كري البري"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Walkers_in_the_Samari%C3%A1_Gorge_-_2022-07-25.jpg/1280px-Walkers_in_the_Samari%C3%A1_Gorge_-_2022-07-25.jpg",
+     "author": "Bretwa",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Walkers_in_the_Samari%C3%A1_Gorge_-_2022-07-25.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Samaria_park001.jpg",
+     "author": "Deneb",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Samaria_park001.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Samaria_Gorge"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-oia-santorini",
+   "type": "landmark",
+   "name": "أويا في سانتوريني",
+   "nameEn": "Oia, Santorini",
+   "region": "جنوب إيجة",
+   "regionEn": "South Aegean",
+   "city": "أويا",
+   "cityEn": "Oia",
+   "category": "ساحلي",
+   "lat": 36.462212,
+   "lng": 25.375726,
+   "summary": "قرية بيضاء وقباب زرقاء على حافة كالديرا سانتوريني.",
+   "summaryEn": "White village and blue domes on Santorini caldera rim.",
+   "description": "تتدرج بيوت أويا البيضاء وكنائسها ذات القباب الزرقاء على منحدر الكالديرا البركانية فوق بحر إيجة، وغروبها من قلعتها البندقية من أشهر مناظر اليونان. أزقتها مليئة بمتاجر ومقاهٍ مطلة على البركان.",
+   "history": "دمرها زلزال عام 1956 وأُعيد بناؤها، وصارت أيقونة جزر سيكلاديز.",
+   "importance": "أشهر قرى سانتوريني وغروب اليونان.",
+   "facts": [
+    "على حافة كالديرا بركانية",
+    "قبابها زرقاء مميزة",
+    "غروبها عالمي الشهرة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Oia_-_Santorini_2019.jpg/1280px-Oia_-_Santorini_2019.jpg",
+     "author": "Anna.Tsolidou",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Oia_-_Santorini_2019.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg/1280px-1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg",
+     "author": "Giles Laurent",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Oia,_Greece"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-rhodes-old-town",
+   "type": "landmark",
+   "name": "بلدة رودس القديمة",
+   "nameEn": "Rhodes Old Town",
+   "region": "جنوب إيجة",
+   "regionEn": "South Aegean",
+   "city": "رودس",
+   "cityEn": "Rhodes",
+   "category": "أثري",
+   "lat": 36.433333,
+   "lng": 28.216667,
+   "summary": "مدينة فرسان وسيطة مسورة في رودس.",
+   "summaryEn": "Walled medieval knights city in Rhodes.",
+   "description": "تحيط أسوار ضخمة ببلدة رودس الوسيطة، وفيها قصر السيد الأعظم وشارع الفرسان ومساجد وحمامات عثمانية وميناء ماندراكي. كانت عاصمة فرسان القديس يوحنا في شرق المتوسط.",
+   "history": "بنى الفرسان مدينتهم منذ عام 1309 حتى أخذها العثمانيون عام 1522.",
+   "importance": "تراث عالمي ومن أكمل المدن الوسيطة المسورة.",
+   "facts": [
+    "تراث عالمي منذ 1988",
+    "فيها قصر السيد الأعظم",
+    "أسوارها كاملة حول البلدة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Fortifications_of_the_Medieval_City_of_Rhodes_Viewed_from_the_East.jpg/1280px-Fortifications_of_the_Medieval_City_of_Rhodes_Viewed_from_the_East.jpg",
+     "author": "Julian Lupyan",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fortifications_of_the_Medieval_City_of_Rhodes_Viewed_from_the_East.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Gate_d%27Amboise_02.jpg/1280px-Gate_d%27Amboise_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Gate_d%27Amboise_02.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rhodes_(city)"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-corfu-old-town",
+   "type": "landmark",
+   "name": "بلدة كورفو القديمة",
+   "nameEn": "Corfu Old Town",
+   "region": "الجزر الأيونية",
+   "regionEn": "Ionian Islands",
+   "city": "كورفو",
+   "cityEn": "Corfu",
+   "category": "أثري",
+   "lat": 39.623889,
+   "lng": 19.921389,
+   "summary": "بلدة بندقية وقلعة قديمة على البحر الأيوني.",
+   "summaryEn": "Venetian old town and fortress on the Ionian Sea.",
+   "description": "تتشابك أزقة كورفو القديمة بين بيوت بندقية وفرنسية وبريطانية التأثير، وتعلوها قلعة قديمة على نتوء صخري بين خليجين، وساحتها الخضراء سبانادا من أكبر ساحات اليونان.",
+   "history": "حكمتها البندقية قروناً ودافعت قلاعها عن مدخل البحر الأدرياتيكي.",
+   "importance": "تراث عالمي وبوابة اليونان الأيونية.",
+   "facts": [
+    "تراث عالمي منذ 2007",
+    "قلعتها القديمة على البحر",
+    "تأثيرها البندقي واضح"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/The_Old_Fortress_and_the_Old_Town_of_Corfu_-_September_2017.jpg/1280px-The_Old_Fortress_and_the_Old_Town_of_Corfu_-_September_2017.jpg",
+     "author": "Martin Falbisoner",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Old_Fortress_and_the_Old_Town_of_Corfu_-_September_2017.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Corfu_town.jpg/1280px-Corfu_town.jpg",
+     "author": "Ian Pitchford at English Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Corfu_town.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Corfu_(city)"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-white-tower-thessaloniki",
+   "type": "landmark",
+   "name": "البرج الأبيض في سالونيك",
+   "nameEn": "White Tower of Thessaloniki",
+   "region": "مقدونيا الوسطى",
+   "regionEn": "Central Macedonia",
+   "city": "سالونيك",
+   "cityEn": "Thessaloniki",
+   "category": "أثري",
+   "lat": 40.6264,
+   "lng": 22.9483,
+   "summary": "برج عثماني على كورنيش سالونيك البحري.",
+   "summaryEn": "Ottoman tower on Thessaloniki waterfront.",
+   "description": "يقف البرج الأسطواني على كورنيش سالونيك رمزاً للمدينة، وداخله متحف لتاريخها عبر العصور، ومن قمته منظر للميناء وخليج ثيرمايكوس وجبل أوليمبوس في الأيام الصافية.",
+   "history": "بُني بصورته الحالية في العهد العثماني على تحصينات بيزنطية أقدم، وطُلي بالأبيض عام 1912.",
+   "importance": "رمز سالونيك الأول.",
+   "facts": [
+    "على كورنيش سالونيك",
+    "فيه متحف تاريخ المدينة",
+    "طُلي بالأبيض عام 1912"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/The_White_Tower_of_Thessaloniki_-_3.jpg/1280px-The_White_Tower_of_Thessaloniki_-_3.jpg",
+     "author": "Annatsach",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_White_Tower_of_Thessaloniki_-_3.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/White_Tower%2C_Thessaloniki_2013.jpg/1280px-White_Tower%2C_Thessaloniki_2013.jpg",
+     "author": "kishjar?",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:White_Tower%2C_Thessaloniki_2013.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/White_Tower_of_Thessaloniki"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-mount-olympus",
+   "type": "landmark",
+   "name": "جبل أوليمبوس",
+   "nameEn": "Mount Olympus",
+   "region": "مقدونيا الوسطى",
+   "regionEn": "Central Macedonia",
+   "city": "ليتوخورو",
+   "cityEn": "Litochoro",
+   "category": "طبيعي",
+   "lat": 40.085833,
+   "lng": 22.358889,
+   "summary": "أعلى جبال اليونان ومسكن آلهة الأساطير.",
+   "summaryEn": "Greece highest mountain, home of mythic gods.",
+   "description": "ترتفع قمة ميتيكاس إلى 2917 متراً فوق خليج ثيرمايكوس، بمنحدرات ووديان وغابات متنزه وطني، وكان اليونان القدماء يعتقدون أن آلهة الأولمب تسكن قممه فوق السحاب.",
+   "history": "صُعدت ميتيكاس أول مرة عام 1913، وأُعلن متنزهاً وطنياً عام 1938.",
+   "importance": "أعلى قمم اليونان ورمز أساطيرها.",
+   "facts": [
+    "قمته ميتيكاس 2917 متراً",
+    "مسكن الآلهة في الأساطير",
+    "متنزه وطني منذ 1938"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Mytikas_peak_02.jpg/1280px-Mytikas_peak_02.jpg",
+     "author": "Stolbovsky",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mytikas_peak_02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Mt_Olympus_aerial_2.jpg/1280px-Mt_Olympus_aerial_2.jpg",
+     "author": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mt_Olympus_aerial_2.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mount_Olympus"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-vikos-gorge",
+   "type": "landmark",
+   "name": "وادي فيكوس",
+   "nameEn": "Vikos Gorge",
+   "region": "إبيروس",
+   "regionEn": "Epirus",
+   "city": "مونودندري",
+   "cityEn": "Monodendri",
+   "category": "طبيعي",
+   "lat": 39.89985,
+   "lng": 20.756312,
+   "summary": "خانق عميق ضيق في زاغوري وقرى حجرية حوله.",
+   "summaryEn": "Deep narrow gorge in Zagori stone villages.",
+   "description": "يشق نهر فويدوماتيس خانقاً طوله نحو 32 كيلومتراً بين قرى زاغوري الحجرية وجسورها المقوسة، ومن مطل أوكسيا ومونودندري مناظر مهيبة لجدرانه. سجلته غينيس من أعمق الخوانق نسبة إلى عرضه.",
+   "history": "حفرته المياه في جبال بيندوس عبر ملايين السنين، وقرى زاغوري حوله من القرون الوسطى.",
+   "importance": "قلب متنزه فيكوس-أووس الوطني.",
+   "facts": [
+    "طوله نحو 32 كم",
+    "حول قرى زاغوري الحجرية",
+    "من أعمق خوانق العالم نسبة لعرضه"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Vikos_Gorge_from_Oxia_viewpoint_-_panoramio.jpg/1280px-Vikos_Gorge_from_Oxia_viewpoint_-_panoramio.jpg",
+     "author": "Numenor",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Vikos_Gorge_from_Oxia_viewpoint_-_panoramio.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Zagori_Vikos_gorge_Oxia_towards_Vikos.jpg",
+     "author": "Nikos A. Kanellopoulos",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Zagori_Vikos_gorge_Oxia_towards_Vikos.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vikos_Gorge"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "gr-hotel-grande-bretagne-athens",
+   "type": "hotel",
+   "name": "فندق غراند بريتاني أثينا",
+   "nameEn": "Hotel Grande Bretagne Athens",
+   "region": "أتيكا",
+   "regionEn": "Attica",
+   "city": "أثينا",
+   "cityEn": "Athens",
+   "category": "فندق",
+   "lat": 37.97655,
+   "lng": 23.735402,
+   "summary": "فندق تاريخي على ساحة سينتاغما في أثينا.",
+   "summaryEn": "Historic hotel on Syntagma Square in Athens.",
+   "description": "يقع فندق غراند بريتاني أثينا في أثينا ضمن منطقة أتيكا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أثينا يستقبل زوار منطقة أتيكا.",
+   "importance": "خيار إقامة لزوار أثينا ومعالم أتيكا.",
+   "facts": [
+    "يقع في أثينا",
+    "ضمن منطقة أتيكا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Hotel_Grande_Bretagne_-_Ath%C3%A8nes_%28GRA1%29_-_2022-03-25_-_2.jpg/1280px-Hotel_Grande_Bretagne_-_Ath%C3%A8nes_%28GRA1%29_-_2022-03-25_-_2.jpg",
+     "author": "Chabe01",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Grande_Bretagne_-_Ath%C3%A8nes_%28GRA1%29_-_2022-03-25_-_2.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hotel_Grande_Bretagne"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-king-george-hotel-athens",
+   "type": "hotel",
+   "name": "فندق الملك جورج أثينا",
+   "nameEn": "King George Hotel Athens",
+   "region": "أتيكا",
+   "regionEn": "Attica",
+   "city": "أثينا",
+   "cityEn": "Athens",
+   "category": "فندق",
+   "lat": 37.976322,
+   "lng": 23.734939,
+   "summary": "فندق تاريخي مجاور لغراند بريتاني على سينتاغما.",
+   "summaryEn": "Historic hotel beside Grande Bretagne on Syntagma.",
+   "description": "يقع فندق الملك جورج أثينا في أثينا ضمن منطقة أتيكا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أثينا يستقبل زوار منطقة أتيكا.",
+   "importance": "خيار إقامة لزوار أثينا ومعالم أتيكا.",
+   "facts": [
+    "يقع في أثينا",
+    "ضمن منطقة أتيكا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/King_George_Palace_%283095215874%29.jpg/1280px-King_George_Palace_%283095215874%29.jpg",
+     "author": "Tilemahos Efthimiadis",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:King_George_Palace_%283095215874%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official website",
+     "url": "https://www.marriott.com/en-us/hotels/athgl-king-george-a-luxury-collection-hotel-athens/overview/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-divani-apollon-athens",
+   "type": "hotel",
+   "name": "فندق ديفاني أبولون أثينا",
+   "nameEn": "Divani Apollon Palace Athens",
+   "region": "أتيكا",
+   "regionEn": "Attica",
+   "city": "فوليا غميني",
+   "cityEn": "Vouliagmeni",
+   "category": "فندق",
+   "lat": 37.828412,
+   "lng": 23.771518,
+   "summary": "منتجع على ريفييرا أثينا في فوليا غميني.",
+   "summaryEn": "Resort on the Athens Riviera in Vouliagmeni.",
+   "description": "يقع فندق ديفاني أبولون أثينا في فوليا غميني ضمن منطقة أتيكا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في فوليا غميني يستقبل زوار منطقة أتيكا.",
+   "importance": "خيار إقامة لزوار فوليا غميني ومعالم أتيكا.",
+   "facts": [
+    "يقع في فوليا غميني",
+    "ضمن منطقة أتيكا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Hotel_Divani_Apollon_Palace_in_Vouliagmeni%2C_Athens_%2843057508000%29.jpg/1280px-Hotel_Divani_Apollon_Palace_in_Vouliagmeni%2C_Athens_%2843057508000%29.jpg",
+     "author": "dronepicr",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hotel_Divani_Apollon_Palace_in_Vouliagmeni%2C_Athens_%2843057508000%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official website",
+     "url": "https://divaniapollonhotel.com/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-makedonia-palace-thessaloniki",
+   "type": "hotel",
+   "name": "فندق مقدونيا بالاس سالونيك",
+   "nameEn": "Makedonia Palace Thessaloniki",
+   "region": "مقدونيا الوسطى",
+   "regionEn": "Central Macedonia",
+   "city": "سالونيك",
+   "cityEn": "Thessaloniki",
+   "category": "فندق",
+   "lat": 40.6183,
+   "lng": 22.9526,
+   "summary": "فندق على كورنيش سالونيك الشرقي.",
+   "summaryEn": "Hotel on Thessaloniki eastern waterfront.",
+   "description": "يقع فندق مقدونيا بالاس سالونيك في سالونيك ضمن منطقة مقدونيا الوسطى، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في سالونيك يستقبل زوار منطقة مقدونيا الوسطى.",
+   "importance": "خيار إقامة لزوار سالونيك ومعالم مقدونيا الوسطى.",
+   "facts": [
+    "يقع في سالونيك",
+    "ضمن منطقة مقدونيا الوسطى",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Makedonia_Palace"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-blue-palace-crete",
+   "type": "hotel",
+   "name": "منتجع بلو بالاس كريت",
+   "nameEn": "Rosewood Blue Palace Crete",
+   "region": "كريت",
+   "regionEn": "Crete",
+   "city": "إيلوندا",
+   "cityEn": "Elounda",
+   "category": "فندق",
+   "lat": 35.29404,
+   "lng": 25.72572,
+   "summary": "منتجع على ساحل إيلوندا مقابل جزيرة سبينالونغا.",
+   "summaryEn": "Resort on Elounda coast facing Spinalonga island.",
+   "description": "يقع منتجع بلو بالاس كريت في إيلوندا ضمن منطقة كريت، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في إيلوندا يستقبل زوار منطقة كريت.",
+   "importance": "خيار إقامة لزوار إيلوندا ومعالم كريت.",
+   "facts": [
+    "يقع في إيلوندا",
+    "ضمن منطقة كريت",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/%D0%9E%D1%89%D1%83%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BA%D0%BE%D0%BC%D1%84%D0%BE%D1%80%D1%82%D0%B0_%D0%B8_%D1%83%D0%BC%D0%B8%D1%80%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D1%8F._Blue_Palace%2C_a_Luxury_Collection_Resort_%5E_Spa_Hotel_%D0%B8_%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE_%D0%B2%D0%B8%D0%BB%D0%BB._Elounda._Lasithi._Crete._Greece._%D0%98%D1%8E%D0%BB%D1%8C_2013_-_panoramio.jpg/1280px-thumbnail.jpg",
+     "author": "Vadim Indeikin",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%89%D1%83%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BA%D0%BE%D0%BC%D1%84%D0%BE%D1%80%D1%82%D0%B0_%D0%B8_%D1%83%D0%BC%D0%B8%D1%80%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D1%8F._Blue_Palace%2C_a_Luxury_Collection_Resort_%5E_Spa_Hotel_%D0%B8_%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE_%D0%B2%D0%B8%D0%BB%D0%BB._Elounda._Lasithi._Crete._Greece._%D0%98%D1%8E%D0%BB%D1%8C_2013_-_panoramio.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official website",
+     "url": "https://www.rosewoodhotels.com/en/blue-palace/overview/location"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": "https://www.rosewoodhotels.com/en/blue-palace/overview/location",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-canaves-oia-santorini",
+   "type": "hotel",
+   "name": "فندق كانافيس أويا سانتوريني",
+   "nameEn": "Canaves Oia Suites Santorini",
+   "region": "جنوب إيجة",
+   "regionEn": "South Aegean",
+   "city": "أويا",
+   "cityEn": "Oia",
+   "category": "فندق",
+   "lat": 36.461668,
+   "lng": 25.383104,
+   "summary": "أجنحة على حافة كالديرا سانتوريني في أويا.",
+   "summaryEn": "Suites on Santorini caldera rim in Oia.",
+   "description": "يقع فندق كانافيس أويا سانتوريني في أويا ضمن منطقة جنوب إيجة، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أويا يستقبل زوار منطقة جنوب إيجة.",
+   "importance": "خيار إقامة لزوار أويا ومعالم جنوب إيجة.",
+   "facts": [
+    "يقع في أويا",
+    "ضمن منطقة جنوب إيجة",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Canaves_IA_%281335733233%29.jpg/1280px-Canaves_IA_%281335733233%29.jpg",
+     "author": "Wolfgang Staudt from Saarbruecken, Germany",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Canaves_IA_%281335733233%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official website",
+     "url": "https://canaves.com/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "gr-amanzoe-peloponnese",
+   "type": "hotel",
+   "name": "منتجع أمانزوي بيلوبونيز",
+   "nameEn": "Amanzoe Peloponnese",
+   "region": "بيلوبونيز",
+   "regionEn": "Peloponnese",
+   "city": "بورتو هيلي",
+   "cityEn": "Porto Heli",
+   "category": "فندق",
+   "lat": 37.369769,
+   "lng": 23.109728,
+   "summary": "منتجع على تلة زيتون قرب بورتو هيلي.",
+   "summaryEn": "Hilltop olive grove resort near Porto Heli.",
+   "description": "يقع منتجع أمانزوي بيلوبونيز في بورتو هيلي ضمن منطقة بيلوبونيز، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بورتو هيلي يستقبل زوار منطقة بيلوبونيز.",
+   "importance": "خيار إقامة لزوار بورتو هيلي ومعالم بيلوبونيز.",
+   "facts": [
+    "يقع في بورتو هيلي",
+    "ضمن منطقة بيلوبونيز",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Amanzoe-General.jpg",
+     "author": "Thomas K. Osborn",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Amanzoe-General.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official website",
+     "url": "https://www.aman.com/residences/amanzoe"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": "https://www.aman.com/residences/amanzoe",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "gr-delta-athens",
+   "type": "restaurant",
+   "name": "مطعم دلتا",
+   "nameEn": "Delta",
+   "region": "أتيكا",
+   "regionEn": "Attica",
+   "city": "أثينا",
+   "cityEn": "Athens",
+   "category": "مطبخ يوناني حديث",
+   "cuisine": "مطبخ يوناني حديث",
+   "cuisineEn": "Modern Greek",
+   "lat": 37.94,
+   "lng": 23.692,
+   "summary": "مطبخ يوناني حديث في أثينا، من الأبرز موثقاً في دليل ميشلان.",
+   "summaryEn": "Modern Greek restaurant in Athens, among the documented standouts in the MICHELIN Guide.",
+   "description": "يقع مطعم دلتا في أثينا ضمن منطقة أتيكا، ويقدم مطبخ يوناني حديث. يُعد من الأبرز موثقاً وفق المصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في أثينا يستقبل زوار منطقة أتيكا.",
+   "importance": "خيار طعام موثق لزوار أثينا ومعالم أتيكا.",
+   "facts": [
+    "يقع في أثينا",
+    "المطبخ: مطبخ يوناني حديث",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Greece 2026",
+     "url": "https://elculture.com/food-culture/michelin-guide-greece-2026-four-new-stars-for-athens-one-lost-and-santorinis-two-star-winner/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "gr-spondi-athens",
+   "type": "restaurant",
+   "name": "مطعم سبوندي",
+   "nameEn": "Spondi",
+   "region": "أتيكا",
+   "regionEn": "Attica",
+   "city": "أثينا",
+   "cityEn": "Athens",
+   "category": "مطبخ فرنسي معاصر",
+   "cuisine": "مطبخ فرنسي معاصر",
+   "cuisineEn": "Contemporary French",
+   "lat": 37.968,
+   "lng": 23.74,
+   "summary": "مطبخ فرنسي معاصر في أثينا، من الأبرز موثقاً في دليل ميشلان.",
+   "summaryEn": "Contemporary French restaurant in Athens, among the documented standouts in the MICHELIN Guide.",
+   "description": "يقع مطعم سبوندي في أثينا ضمن منطقة أتيكا، ويقدم مطبخ فرنسي معاصر. يُعد من الأبرز موثقاً وفق المصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في أثينا يستقبل زوار منطقة أتيكا.",
+   "importance": "خيار طعام موثق لزوار أثينا ومعالم أتيكا.",
+   "facts": [
+    "يقع في أثينا",
+    "المطبخ: مطبخ فرنسي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Greece 2026",
+     "url": "https://elculture.com/food-culture/michelin-guide-greece-2026-four-new-stars-for-athens-one-lost-and-santorinis-two-star-winner/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "gr-hytra-athens",
+   "type": "restaurant",
+   "name": "مطعم هيترا",
+   "nameEn": "Hytra",
+   "region": "أتيكا",
+   "regionEn": "Attica",
+   "city": "أثينا",
+   "cityEn": "Athens",
+   "category": "مطبخ يوناني حديث",
+   "cuisine": "مطبخ يوناني حديث",
+   "cuisineEn": "Modern Greek",
+   "lat": 37.982,
+   "lng": 23.753,
+   "summary": "مطبخ يوناني حديث في أثينا، من الأبرز موثقاً في دليل ميشلان.",
+   "summaryEn": "Modern Greek restaurant in Athens, among the documented standouts in the MICHELIN Guide.",
+   "description": "يقع مطعم هيترا في أثينا ضمن منطقة أتيكا، ويقدم مطبخ يوناني حديث. يُعد من الأبرز موثقاً وفق المصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في أثينا يستقبل زوار منطقة أتيكا.",
+   "importance": "خيار طعام موثق لزوار أثينا ومعالم أتيكا.",
+   "facts": [
+    "يقع في أثينا",
+    "المطبخ: مطبخ يوناني حديث",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Greece 2026",
+     "url": "https://elculture.com/food-culture/michelin-guide-greece-2026-four-new-stars-for-athens-one-lost-and-santorinis-two-star-winner/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "اليورو (EUR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
+}

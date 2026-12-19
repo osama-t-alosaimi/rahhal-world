@@ -1517,5 +1517,143 @@
    "googleRating": null,
    "bookingStatus": null
   }
+ ],
+ "restaurants": [
+  {
+   "id": "iq-basilico",
+   "type": "restaurant",
+   "name": "بازيليكو — أربيل روتانا",
+   "nameEn": "Basilico @ Erbil Rotana",
+   "region": "أربيل",
+   "regionEn": "Erbil",
+   "city": "أربيل",
+   "cityEn": "Erbil",
+   "category": "مطبخ إيطالي",
+   "lat": 36.19,
+   "lng": 44.01,
+   "summary": "من أبرز مطاعم العراق موثقاً في جوائز الطهي العالمية، مطبخ إيطالي في أربيل روتانا.",
+   "summaryEn": "A documented Iraq standout in the World Culinary Awards, Italian cuisine at Erbil Rotana.",
+   "description": "يقع بازيليكو في فندق أربيل روتانا على شارع غولان، ويقدم أطباقاً إيطالية في أجواء فندقية راقية قرب متنزه سامي عبد الرحمن.",
+   "history": "فاز بازيليكو في فئة مطعم الفنادق في العراق ضمن World Culinary Awards عام 2026 بحسب إعلان الجوائز وصفحة الفندق.",
+   "importance": "يمثل مطاعم الفنادق العالمية في أربيل.",
+   "facts": [
+    "فائز في فئة مطعم فنادق العراق بجوائز World Culinary Awards 2026",
+    "في أربيل روتانا بشارع غولان",
+    "مطبخ إيطالي"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "World Culinary Awards — Winners 2026",
+     "url": "https://worldculinaryawards.com/winners/2026"
+    },
+    {
+     "name": "Erbil Rotana (Rotana)",
+     "url": "https://www.rotana.com/rotanahotelandresorts/iraq/erbil/erbilrotana"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "IQD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "iq-onyx",
+   "type": "restaurant",
+   "name": "أونيكس",
+   "nameEn": "ONYX Restaurant",
+   "region": "أربيل",
+   "regionEn": "Erbil",
+   "city": "أربيل",
+   "cityEn": "Erbil",
+   "category": "مطبخ كردي ومتوسطي مدمج",
+   "lat": 36.2,
+   "lng": 44.0,
+   "summary": "من أبرز مطاعم العراق موثقاً في جوائز الطهي العالمية، مطبخ كردي ومتوسطي في أربيل.",
+   "summaryEn": "A documented Iraq standout in the World Culinary Awards, Kurdish and Mediterranean fusion in Erbil.",
+   "description": "يقدم أونيكس على شارع غولان في أربيل أطباقاً تدمج المطبخ الكردي والمتوسطي، مثل الكباب المحشو بالجبن والريزوتو والمأكولات البحرية.",
+   "history": "فاز أونيكس في فئة مطعم العراق ضمن World Culinary Awards عام 2023.",
+   "importance": "يمثل المطبخ الكردي المعاصر في أربيل.",
+   "facts": [
+    "فائز في فئة مطعم العراق بجوائز World Culinary Awards 2023",
+    "على شارع غولان في أربيل",
+    "دمج كردي ومتوسطي"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "World Culinary Awards — Winners 2023",
+     "url": "https://worldculinaryawards.com/winners/2023"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "IQD",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "iq-samad",
+   "type": "restaurant",
+   "name": "مطعم صمد",
+   "nameEn": "Samad Restaurant",
+   "region": "بغداد",
+   "regionEn": "Baghdad",
+   "city": "بغداد",
+   "cityEn": "Baghdad",
+   "category": "مطبخ عراقي ومشويات",
+   "lat": 33.3195,
+   "lng": 44.3545,
+   "summary": "من أشهر أسماء المطاعم العراقية في بغداد، معروف بالكباب والقوزي منذ عقود.",
+   "summaryEn": "One of Baghdad's best-known Iraqi restaurant names, famed for kebab and quzi for decades.",
+   "description": "يقدم صمد في المنصور ببغداد كباباً عراقياً وقوزي لحم ومشويات ومازة مع خبز صمون طازج، في قاعات عائلية واسعة.",
+   "history": "بدأ كاكه صمد عمله في كركوك مطلع السبعينيات، ثم أسس أول مطعم باسمه فيها مطلع الثمانينيات، وافتتح فرع المنصور ببغداد أواخر التسعينيات بحسب تاريخ المجموعة المنشور.",
+   "importance": "شاهد على تاريخ المطاعم العراقية العائلية.",
+   "facts": [
+    "تاريخ يعود إلى السبعينيات",
+    "فرع المنصور في بغداد منذ أواخر التسعينيات",
+    "مشهور بالكباب والقوزي"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Samad Iraqi Restaurant (official)",
+     "url": "https://samadaliraqirestaurant.com/"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "IQD",
+   "contact": null,
+   "officialUrl": "https://samadaliraqirestaurant.com/",
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  }
  ]
 }
