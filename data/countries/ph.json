@@ -168,6 +168,19 @@
      "title": "أدوبو وطعام الشوارع",
      "text": "أدوبو وسيسيغ وبالوت وأطعمة شوارع في كيابو وبينوندو الحي الصيني القديم."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ph/region-metro-manila.opus",
+     "webFile": true,
+     "duration": 10.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 29.8,
+      "spriteEndSec": 40.3,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -218,6 +231,19 @@
     "food": {
      "title": "أرز المدرجات والخضار",
      "text": "أرز أحمر من المدرجات وخضار باغيو الطازجة وقهوة جبلية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ph/region-northern-luzon.opus",
+     "webFile": true,
+     "duration": 9.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 40.3,
+      "spriteEndSec": 50.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -270,6 +296,19 @@
      "title": "بولالو تاغايتاي",
      "text": "حساء لحم البقر بولالو الشهير في تاغايتاي، وأسماك بحيرة تال."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ph/region-calabarzon.opus",
+     "webFile": true,
+     "duration": 9.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 50.2,
+      "spriteEndSec": 59.4,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -320,6 +359,19 @@
     "food": {
      "title": "مطبخ بيكول الحار",
      "text": "أطباق حارة بحليب جوز الهند كبيكول إكسبريس ولاينغ بأوراق القلقاس."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ph/region-bicol.opus",
+     "webFile": true,
+     "duration": 9.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 59.4,
+      "spriteEndSec": 68.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -372,6 +424,19 @@
      "title": "ليتشون سيبو",
      "text": "خنزير ليتشون مشوي يُعد الأشهر في البلاد، ومأكولات بحرية طازجة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ph/region-central-visayas.opus",
+     "webFile": true,
+     "duration": 9.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 68.5,
+      "spriteEndSec": 78.1,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -422,6 +487,19 @@
     "food": {
      "title": "مأكولات بوراكاي البحرية",
      "text": "سمك ومحار طازج على شاطئ بوراكاي، وحساء لا باز باتشوي في إيلويلو."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ph/region-western-visayas.opus",
+     "webFile": true,
+     "duration": 9.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 78.1,
+      "spriteEndSec": 87.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -474,6 +552,19 @@
      "title": "سمك مشوي على الجزر",
      "text": "سمك مشوي وأرز على الشواطئ في رحلات قوارب إل نيدو وكورون."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ph/region-palawan.opus",
+     "webFile": true,
+     "duration": 9.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 87.6,
+      "spriteEndSec": 97.0,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -524,6 +615,19 @@
     "food": {
      "title": "مأكولات بحرية بسيطة",
      "text": "سمك طازج وأرز وجوز هند في أكشاك شواطئ سيارغاو."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ph/region-caraga-and-siargao.opus",
+     "webFile": true,
+     "duration": 8.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 97.0,
+      "spriteEndSec": 105.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -580,7 +684,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-intramuros.opus",
+     "webFile": true,
+     "duration": 17.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 105.4,
+      "spriteEndSec": 122.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-manila-cathedral",
@@ -633,7 +750,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-manila-cathedral.opus",
+     "webFile": true,
+     "duration": 17.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 122.9,
+      "spriteEndSec": 140.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-rizal-park",
@@ -686,7 +816,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-rizal-park.opus",
+     "webFile": true,
+     "duration": 15.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 140.3,
+      "spriteEndSec": 156.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-san-agustin",
@@ -739,7 +882,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-san-agustin.opus",
+     "webFile": true,
+     "duration": 16.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 16.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-banaue",
@@ -792,7 +948,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-banaue.opus",
+     "webFile": true,
+     "duration": 16.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 16.8,
+      "spriteEndSec": 32.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-vigan",
@@ -845,7 +1014,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-vigan.opus",
+     "webFile": true,
+     "duration": 15.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 32.8,
+      "spriteEndSec": 48.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-taal",
@@ -898,7 +1080,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-taal.opus",
+     "webFile": true,
+     "duration": 15.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 48.0,
+      "spriteEndSec": 63.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-mayon",
@@ -951,7 +1146,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-mayon.opus",
+     "webFile": true,
+     "duration": 15.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 63.8,
+      "spriteEndSec": 79.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-chocolate-hills",
@@ -1004,7 +1212,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-chocolate-hills.opus",
+     "webFile": true,
+     "duration": 16.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 79.6,
+      "spriteEndSec": 96.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-magellans-cross",
@@ -1057,7 +1278,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-magellans-cross.opus",
+     "webFile": true,
+     "duration": 18.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 96.0,
+      "spriteEndSec": 114.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-kawasan",
@@ -1110,7 +1344,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-kawasan.opus",
+     "webFile": true,
+     "duration": 15.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 114.1,
+      "spriteEndSec": 129.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-boracay",
@@ -1163,7 +1410,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-boracay.opus",
+     "webFile": true,
+     "duration": 18.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 129.3,
+      "spriteEndSec": 147.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-el-nido",
@@ -1216,7 +1476,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-el-nido.opus",
+     "webFile": true,
+     "duration": 18.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 147.7,
+      "spriteEndSec": 165.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-underground-river",
@@ -1269,7 +1542,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-underground-river.opus",
+     "webFile": true,
+     "duration": 18.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 165.8,
+      "spriteEndSec": 183.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-siargao",
@@ -1322,7 +1608,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-siargao.opus",
+     "webFile": true,
+     "duration": 17.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 183.9,
+      "spriteEndSec": 201.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-batanes",
@@ -1375,7 +1674,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-batanes.opus",
+     "webFile": true,
+     "duration": 17.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 17.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1424,7 +1736,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-hotel-peninsula-manila.opus",
+     "webFile": true,
+     "duration": 26.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 17.1,
+      "spriteEndSec": 43.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-hotel-manila-hotel",
@@ -1471,7 +1796,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-hotel-manila-hotel.opus",
+     "webFile": true,
+     "duration": 25.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 43.5,
+      "spriteEndSec": 68.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-hotel-shangri-la-makati",
@@ -1518,7 +1856,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-hotel-shangri-la-makati.opus",
+     "webFile": true,
+     "duration": 25.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 68.7,
+      "spriteEndSec": 94.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-hotel-okada",
@@ -1542,7 +1893,14 @@
     "ضمن منطقة مترو مانيلا",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://assets.lifestyleasia-onemega.com/wp-content/uploads/2018/11/Okada-Manila-located-at-the-famous-entertainment-city.jpg",
+     "author": "lifestyleasia-onemega.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://lifestyleasia-onemega.com/travel/a-luxury-staycation-at-okada-manila-is-all-you-need/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1558,7 +1916,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-hotel-okada.opus",
+     "webFile": true,
+     "duration": 27.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 94.2,
+      "spriteEndSec": 121.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-hotel-shangri-la-mactan",
@@ -1605,7 +1976,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-hotel-shangri-la-mactan.opus",
+     "webFile": true,
+     "duration": 27.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 121.8,
+      "spriteEndSec": 149.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-hotel-lind-boracay",
@@ -1640,7 +2024,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-hotel-lind-boracay.opus",
+     "webFile": true,
+     "duration": 26.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 149.5,
+      "spriteEndSec": 176.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-hotel-discovery-shores",
@@ -1682,7 +2079,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-hotel-discovery-shores.opus",
+     "webFile": true,
+     "duration": 25.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 176.3,
+      "spriteEndSec": 202.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1710,7 +2120,14 @@
     "المطبخ: مطبخ فلبيني حديث",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.rappler.com/tachyon/r3-assets/81E12E8800504597B72B5312A7C039EE/img/74453DF1AEC54B49956AF01BCD0F9C74/Toyo-Eatery-March-17-2018-030.jpg",
+     "author": "www.rappler.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.rappler.com/culture-desk/food-drinks/226727-toyo-eatery-makati-included-best-restaurants-asia-list-2019/"
+    }
+   ],
    "sources": [
     {
      "name": "Asia’s 50 Best Restaurants",
@@ -1728,7 +2145,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-toyo-eatery.opus",
+     "webFile": true,
+     "duration": 34.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 202.1,
+      "spriteEndSec": 236.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-gallery-by-chele",
@@ -1754,7 +2184,14 @@
     "المطبخ: مطبخ مبتكر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://primer.com.ph/food/wp-content/uploads/sites/4/2023/08/Interior-Photo_Gallery-by-Chele-4-scaled.jpg",
+     "author": "primer.com.ph",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://primer.com.ph/food/location/philippines/taguig/gallery-by-chele/"
+    }
+   ],
    "sources": [
     {
      "name": "Asia’s 50 Best Restaurants",
@@ -1772,7 +2209,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-gallery-by-chele.opus",
+     "webFile": true,
+     "duration": 34.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 236.7,
+      "spriteEndSec": 271.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ph-hapag",
@@ -1798,7 +2248,14 @@
     "المطبخ: مطبخ فلبيني حديث",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://primer.com.ph/food/wp-content/uploads/sites/4/2025/08/Hapag-2-1024x768.jpg",
+     "author": "primer.com.ph",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://primer.com.ph/food/cuisines/filipino/hapag/"
+    }
+   ],
    "sources": [
     {
      "name": "Asia’s 50 Best Restaurants",
@@ -1816,7 +2273,33 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ph/ph-hapag.opus",
+     "webFile": true,
+     "duration": 33.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 271.3,
+      "spriteEndSec": 304.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/ph/country.opus",
+   "webFile": true,
+   "duration": 29.8,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 29.8,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

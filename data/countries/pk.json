@@ -172,7 +172,14 @@
    "audio": {
     "ar": {
      "file": "audio/pk/region-islamabad.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-1.opus.b64",
+      "spriteStartSec": 31.6,
+      "spriteEndSec": 43.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -229,7 +236,14 @@
    "audio": {
     "ar": {
      "file": "audio/pk/region-punjab.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-1.opus.b64",
+      "spriteStartSec": 43.4,
+      "spriteEndSec": 56.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -286,7 +300,14 @@
    "audio": {
     "ar": {
      "file": "audio/pk/region-sindh.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-1.opus.b64",
+      "spriteStartSec": 56.0,
+      "spriteEndSec": 66.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -343,7 +364,14 @@
    "audio": {
     "ar": {
      "file": "audio/pk/region-khyber-pakhtunkhwa.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-1.opus.b64",
+      "spriteStartSec": 66.9,
+      "spriteEndSec": 79.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -400,7 +428,14 @@
    "audio": {
     "ar": {
      "file": "audio/pk/region-balochistan.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-1.opus.b64",
+      "spriteStartSec": 79.5,
+      "spriteEndSec": 90.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -457,7 +492,14 @@
    "audio": {
     "ar": {
      "file": "audio/pk/region-gilgit-baltistan.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-1.opus.b64",
+      "spriteStartSec": 90.9,
+      "spriteEndSec": 104.3,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -519,8 +561,12 @@
     "ar": {
      "file": "audio/pk/pk-faisal-mosque.opus",
      "webFile": true,
+     "duration": 20.6,
      "web": {
-      "url": "audio/pk/pk-faisal-mosque.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-1.opus.b64",
+      "spriteStartSec": 104.3,
+      "spriteEndSec": 124.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -581,8 +627,12 @@
     "ar": {
      "file": "audio/pk/pk-pakistan-monument.opus",
      "webFile": true,
+     "duration": 23.5,
      "web": {
-      "url": "audio/pk/pk-pakistan-monument.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-1.opus.b64",
+      "spriteStartSec": 124.9,
+      "spriteEndSec": 148.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -643,8 +693,12 @@
     "ar": {
      "file": "audio/pk/pk-badshahi-mosque.opus",
      "webFile": true,
+     "duration": 22.1,
      "web": {
-      "url": "audio/pk/pk-badshahi-mosque.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-1.opus.b64",
+      "spriteStartSec": 148.4,
+      "spriteEndSec": 170.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -705,8 +759,12 @@
     "ar": {
      "file": "audio/pk/pk-lahore-fort.opus",
      "webFile": true,
+     "duration": 20.2,
      "web": {
-      "url": "audio/pk/pk-lahore-fort.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-1.opus.b64",
+      "spriteStartSec": 170.5,
+      "spriteEndSec": 190.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -767,8 +825,12 @@
     "ar": {
      "file": "audio/pk/pk-shalimar-gardens.opus",
      "webFile": true,
+     "duration": 19.6,
      "web": {
-      "url": "audio/pk/pk-shalimar-gardens.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-1.opus.b64",
+      "spriteStartSec": 190.7,
+      "spriteEndSec": 210.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -824,7 +886,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-minar-e-pakistan.opus",
+     "webFile": true,
+     "duration": 23.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 23.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-rohtas-fort",
@@ -877,7 +952,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-rohtas-fort.opus",
+     "webFile": true,
+     "duration": 21.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-2.opus.b64",
+      "spriteStartSec": 23.6,
+      "spriteEndSec": 45.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-taxila",
@@ -930,7 +1018,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-taxila.opus",
+     "webFile": true,
+     "duration": 20.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-2.opus.b64",
+      "spriteStartSec": 45.3,
+      "spriteEndSec": 65.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-mohenjo-daro",
@@ -983,7 +1084,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-mohenjo-daro.opus",
+     "webFile": true,
+     "duration": 22.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-2.opus.b64",
+      "spriteStartSec": 65.5,
+      "spriteEndSec": 87.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-makli-necropolis",
@@ -1036,7 +1150,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-makli-necropolis.opus",
+     "webFile": true,
+     "duration": 20.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-2.opus.b64",
+      "spriteStartSec": 87.8,
+      "spriteEndSec": 108.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-mazar-e-quaid",
@@ -1089,7 +1216,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-mazar-e-quaid.opus",
+     "webFile": true,
+     "duration": 21.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-2.opus.b64",
+      "spriteStartSec": 108.7,
+      "spriteEndSec": 130.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-mahabat-khan",
@@ -1142,7 +1282,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-mahabat-khan.opus",
+     "webFile": true,
+     "duration": 20.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-2.opus.b64",
+      "spriteStartSec": 130.1,
+      "spriteEndSec": 150.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-bala-hisar",
@@ -1195,7 +1348,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-bala-hisar.opus",
+     "webFile": true,
+     "duration": 21.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-2.opus.b64",
+      "spriteStartSec": 150.2,
+      "spriteEndSec": 171.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-hingol",
@@ -1248,7 +1414,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-hingol.opus",
+     "webFile": true,
+     "duration": 23.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-2.opus.b64",
+      "spriteStartSec": 171.6,
+      "spriteEndSec": 195.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-hanna-lake",
@@ -1301,7 +1480,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-hanna-lake.opus",
+     "webFile": true,
+     "duration": 19.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-2.opus.b64",
+      "spriteStartSec": 195.0,
+      "spriteEndSec": 214.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-baltit-fort",
@@ -1354,7 +1546,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-baltit-fort.opus",
+     "webFile": true,
+     "duration": 20.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-2.opus.b64",
+      "spriteStartSec": 214.7,
+      "spriteEndSec": 235.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-attabad-lake",
@@ -1407,7 +1612,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-attabad-lake.opus",
+     "webFile": true,
+     "duration": 20.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-2.opus.b64",
+      "spriteStartSec": 235.0,
+      "spriteEndSec": 255.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1433,7 +1651,14 @@
     "ضمن منطقة إسلام آباد",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://image-tc.galaxy.tf/wijpeg-eugyxtxg4ges46jpxs6ay8hgo/ish_standard.jpg?crop=110%2C0%2C1700%2C1275",
+     "author": "www.serenahotels.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.serenahotels.com/destinations"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Islamabad",
@@ -1449,7 +1674,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-serena-islamabad.opus",
+     "webFile": true,
+     "duration": 28.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 28.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-marriott-islamabad",
@@ -1473,7 +1711,14 @@
     "ضمن منطقة إسلام آباد",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cache.marriott.com/is/image/marriotts7prod/mc-isbpk-islamabad-marriott-h33236-73715:Wide-Hor?wid=1336&fit=constrain",
+     "author": "www.marriott.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.marriott.com/en-us/hotels/isbpk-islamabad-marriott-hotel/overview/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Islamabad",
@@ -1489,7 +1734,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-marriott-islamabad.opus",
+     "webFile": true,
+     "duration": 27.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-3.opus.b64",
+      "spriteStartSec": 28.0,
+      "spriteEndSec": 55.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-pearl-continental-lahore",
@@ -1529,7 +1787,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-pearl-continental-lahore.opus",
+     "webFile": true,
+     "duration": 26.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-3.opus.b64",
+      "spriteStartSec": 55.7,
+      "spriteEndSec": 82.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-avari-towers-karachi",
@@ -1576,7 +1847,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-avari-towers-karachi.opus",
+     "webFile": true,
+     "duration": 25.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-3.opus.b64",
+      "spriteStartSec": 82.1,
+      "spriteEndSec": 107.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-pearl-continental-peshawar",
@@ -1600,7 +1884,14 @@
     "ضمن منطقة خيبر بختونخوا",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.worldota.net/t/1024x768/content/f0/8a/f08abd5ff7e49dc5679d971ae82f748d905cf3d9.jpeg",
+     "author": "b0arding.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://b0arding.com/pakistan/peshawar/pearl-continental-peshawar-7674744rh/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Peshawar",
@@ -1616,7 +1907,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-pearl-continental-peshawar.opus",
+     "webFile": true,
+     "duration": 26.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-3.opus.b64",
+      "spriteStartSec": 107.3,
+      "spriteEndSec": 133.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-serena-shigar",
@@ -1640,7 +1944,14 @@
     "ضمن منطقة غلغلت بلتستان",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Shigar_Fort_at_Night.jpg/1280px-Shigar_Fort_at_Night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Syed.noor.hussain88",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shigar_Fort_at_Night.jpg"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Shigar",
@@ -1656,7 +1967,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-serena-shigar.opus",
+     "webFile": true,
+     "duration": 28.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-3.opus.b64",
+      "spriteStartSec": 133.9,
+      "spriteEndSec": 162.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-serena-quetta",
@@ -1680,7 +2004,14 @@
     "ضمن منطقة بلوشستان",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://image-tc.galaxy.tf/wijpeg-54wnom0cu98sbrpn3b431m6u2/exterior-view-quetta-serena-hotel.jpg",
+     "author": "www.serenahotels.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.serenahotels.com/quetta/gallery"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Quetta",
@@ -1696,7 +2027,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-serena-quetta.opus",
+     "webFile": true,
+     "duration": 24.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-3.opus.b64",
+      "spriteStartSec": 162.7,
+      "spriteEndSec": 187.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1742,7 +2086,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-kolachi-karachi.opus",
+     "webFile": true,
+     "duration": 33.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-3.opus.b64",
+      "spriteStartSec": 187.0,
+      "spriteEndSec": 220.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-haveli-lahore",
@@ -1786,7 +2143,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-haveli-lahore.opus",
+     "webFile": true,
+     "duration": 35.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-3.opus.b64",
+      "spriteStartSec": 220.2,
+      "spriteEndSec": 255.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pk-cafe-aylanto-lahore",
@@ -1812,7 +2182,14 @@
     "المطبخ: مطبخ متوسطي وعالمي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://img.restaurantsforkings.com/venues/ChIJY4bkaFYEGTkRkz-ixprbs0M-1600.webp",
+     "author": "restaurantsforkings.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://restaurantsforkings.com/city/lahore/cafe-aylanto-lahore"
+    }
+   ],
    "sources": [
     {
      "name": "Lahore Eatery — famous restaurants in Lahore",
@@ -1830,13 +2207,33 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-cafe-aylanto-lahore.opus",
+     "webFile": true,
+     "duration": 33.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-3.opus.b64",
+      "spriteStartSec": 255.5,
+      "spriteEndSec": 288.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/pk/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 31.6,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pk-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 31.6,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

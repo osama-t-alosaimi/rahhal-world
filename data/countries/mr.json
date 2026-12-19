@@ -180,7 +180,14 @@
    "audio": {
     "ar": {
      "file": "audio/mr/region-nouakchott.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 38.9,
+      "spriteEndSec": 52.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -237,7 +244,14 @@
    "audio": {
     "ar": {
      "file": "audio/mr/region-adrar.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 52.1,
+      "spriteEndSec": 63.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -294,7 +308,14 @@
    "audio": {
     "ar": {
      "file": "audio/mr/region-tagant.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 63.7,
+      "spriteEndSec": 74.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -351,7 +372,14 @@
    "audio": {
     "ar": {
      "file": "audio/mr/region-hodh-ech-chargui.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 74.5,
+      "spriteEndSec": 85.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -408,7 +436,14 @@
    "audio": {
     "ar": {
      "file": "audio/mr/region-dakhlet-nouadhibou.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 85.0,
+      "spriteEndSec": 97.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -458,7 +493,14 @@
    "audio": {
     "ar": {
      "file": "audio/mr/region-assaba.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 9.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 97.4,
+      "spriteEndSec": 106.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -508,7 +550,14 @@
    "audio": {
     "ar": {
      "file": "audio/mr/region-brakna.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 106.4,
+      "spriteEndSec": 116.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -558,7 +607,14 @@
    "audio": {
     "ar": {
      "file": "audio/mr/region-trarza.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 116.5,
+      "spriteEndSec": 127.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -626,8 +682,12 @@
     "ar": {
      "file": "audio/mr/mr-nouakchott-fish-port.opus",
      "webFile": true,
+     "duration": 20.0,
      "web": {
-      "url": "audio/mr/mr-nouakchott-fish-port.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 127.4,
+      "spriteEndSec": 147.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -694,8 +754,12 @@
     "ar": {
      "file": "audio/mr/mr-saudi-mosque.opus",
      "webFile": true,
+     "duration": 16.4,
      "web": {
-      "url": "audio/mr/mr-saudi-mosque.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 147.4,
+      "spriteEndSec": 163.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -762,8 +826,12 @@
     "ar": {
      "file": "audio/mr/mr-chinguetti.opus",
      "webFile": true,
+     "duration": 20.0,
      "web": {
-      "url": "audio/mr/mr-chinguetti.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 163.8,
+      "spriteEndSec": 183.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -830,8 +898,12 @@
     "ar": {
      "file": "audio/mr/mr-ouadane.opus",
      "webFile": true,
+     "duration": 15.2,
      "web": {
-      "url": "audio/mr/mr-ouadane.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 15.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -898,8 +970,12 @@
     "ar": {
      "file": "audio/mr/mr-azougui.opus",
      "webFile": true,
+     "duration": 14.5,
      "web": {
-      "url": "audio/mr/mr-azougui.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 15.2,
+      "spriteEndSec": 29.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -966,8 +1042,12 @@
     "ar": {
      "file": "audio/mr/mr-richat.opus",
      "webFile": true,
+     "duration": 21.0,
      "web": {
-      "url": "audio/mr/mr-richat.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 29.7,
+      "spriteEndSec": 50.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1034,8 +1114,12 @@
     "ar": {
      "file": "audio/mr/mr-terjit.opus",
      "webFile": true,
+     "duration": 16.4,
      "web": {
-      "url": "audio/mr/mr-terjit.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 50.7,
+      "spriteEndSec": 67.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1102,8 +1186,12 @@
     "ar": {
      "file": "audio/mr/mr-tichit.opus",
      "webFile": true,
+     "duration": 16.2,
      "web": {
-      "url": "audio/mr/mr-tichit.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 67.1,
+      "spriteEndSec": 83.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1170,8 +1258,12 @@
     "ar": {
      "file": "audio/mr/mr-tidjikja.opus",
      "webFile": true,
+     "duration": 15.3,
      "web": {
-      "url": "audio/mr/mr-tidjikja.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 83.3,
+      "spriteEndSec": 98.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1238,8 +1330,12 @@
     "ar": {
      "file": "audio/mr/mr-oualata.opus",
      "webFile": true,
+     "duration": 15.4,
      "web": {
-      "url": "audio/mr/mr-oualata.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 98.6,
+      "spriteEndSec": 114.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1300,8 +1396,12 @@
     "ar": {
      "file": "audio/mr/mr-koumbi-saleh.opus",
      "webFile": true,
+     "duration": 18.6,
      "web": {
-      "url": "audio/mr/mr-koumbi-saleh.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 114.0,
+      "spriteEndSec": 132.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1368,8 +1468,12 @@
     "ar": {
      "file": "audio/mr/mr-banc-arguin.opus",
      "webFile": true,
+     "duration": 18.1,
      "web": {
-      "url": "audio/mr/mr-banc-arguin.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 132.6,
+      "spriteEndSec": 150.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1436,8 +1540,12 @@
     "ar": {
      "file": "audio/mr/mr-nouadhibou.opus",
      "webFile": true,
+     "duration": 19.6,
      "web": {
-      "url": "audio/mr/mr-nouadhibou.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 150.7,
+      "spriteEndSec": 170.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1504,8 +1612,12 @@
     "ar": {
      "file": "audio/mr/mr-kiffa.opus",
      "webFile": true,
+     "duration": 16.0,
      "web": {
-      "url": "audio/mr/mr-kiffa.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 170.3,
+      "spriteEndSec": 186.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1572,8 +1684,12 @@
     "ar": {
      "file": "audio/mr/mr-aleg.opus",
      "webFile": true,
+     "duration": 17.0,
      "web": {
-      "url": "audio/mr/mr-aleg.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 186.3,
+      "spriteEndSec": 203.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1634,8 +1750,12 @@
     "ar": {
      "file": "audio/mr/mr-diawling.opus",
      "webFile": true,
+     "duration": 18.4,
      "web": {
-      "url": "audio/mr/mr-diawling.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 18.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1664,7 +1784,14 @@
     "ضمن منطقة نواكشوط",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cache.marriott.com/is/image/marriotts7prod/si-nkcsi-exterior-compound-night-31603:Classic-Hor?wid=1336&fit=constrain",
+     "author": "www.marriott.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.marriott.com/ar/hotels/nkcsi-sheraton-nouakchott-hotel/photos/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Nouakchott",
@@ -1685,8 +1812,12 @@
     "ar": {
      "file": "audio/mr/mr-sheraton-nouakchott.opus",
      "webFile": true,
+     "duration": 27.7,
      "web": {
-      "url": "audio/mr/mr-sheraton-nouakchott.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 18.4,
+      "spriteEndSec": 46.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1713,7 +1844,14 @@
     "ضمن منطقة نواكشوط",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://q-xx.bstatic.com/xdata/images/hotel/840x460/565994634.jpg?k=abbde02a61dc4b961b8623ee5fe37a93c423f850aa7fb5a4f38b630b5c2b6dde&o=&a=1925256",
+     "author": "www.hotel.com.au",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.hotel.com.au/nouakchott/fasq-hotel.htm"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Nouakchott",
@@ -1734,8 +1872,12 @@
     "ar": {
      "file": "audio/mr/mr-fasq-nouakchott.opus",
      "webFile": true,
+     "duration": 27.7,
      "web": {
-      "url": "audio/mr/mr-fasq-nouakchott.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 46.1,
+      "spriteEndSec": 73.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1762,7 +1904,14 @@
     "ضمن منطقة نواكشوط",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://image-tc.galaxy.tf/wijpeg-3hn61n6rhkm6dk2kxxxsypf8/marhaba-reception-2.jpg?width=1920",
+     "author": "www.azalai.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.azalai.com/azalai-hotel-nouakchott/réunions-evenements/rfp"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Nouakchott",
@@ -1783,8 +1932,12 @@
     "ar": {
      "file": "audio/mr/mr-azalai-nouakchott.opus",
      "webFile": true,
+     "duration": 29.3,
      "web": {
-      "url": "audio/mr/mr-azalai-nouakchott.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 73.8,
+      "spriteEndSec": 103.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1832,8 +1985,12 @@
     "ar": {
      "file": "audio/mr/mr-tfeila-nouakchott.opus",
      "webFile": true,
+     "duration": 27.3,
      "web": {
-      "url": "audio/mr/mr-tfeila-nouakchott.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 103.1,
+      "spriteEndSec": 130.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1881,8 +2038,12 @@
     "ar": {
      "file": "audio/mr/mr-halima-nouakchott.opus",
      "webFile": true,
+     "duration": 26.6,
      "web": {
-      "url": "audio/mr/mr-halima-nouakchott.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 130.4,
+      "spriteEndSec": 157.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1930,8 +2091,12 @@
     "ar": {
      "file": "audio/mr/mr-azalai-nouadhibou.opus",
      "webFile": true,
+     "duration": 27.7,
      "web": {
-      "url": "audio/mr/mr-azalai-nouadhibou.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 157.0,
+      "spriteEndSec": 184.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1979,8 +2144,12 @@
     "ar": {
      "file": "audio/mr/mr-monotel-nouadhibou.opus",
      "webFile": true,
+     "duration": 25.4,
      "web": {
-      "url": "audio/mr/mr-monotel-nouadhibou.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 184.7,
+      "spriteEndSec": 210.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2034,8 +2203,12 @@
     "ar": {
      "file": "audio/mr/mr-la-palmeraie-nouakchott.opus",
      "webFile": true,
+     "duration": 35.6,
      "web": {
-      "url": "audio/mr/mr-la-palmeraie-nouakchott.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 210.1,
+      "spriteEndSec": 245.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2087,8 +2260,12 @@
     "ar": {
      "file": "audio/mr/mr-les-sultanes-nouakchott.opus",
      "webFile": true,
+     "duration": 33.2,
      "web": {
-      "url": "audio/mr/mr-les-sultanes-nouakchott.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 245.7,
+      "spriteEndSec": 278.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2117,7 +2294,14 @@
     "المطبخ: مطبخ مغربي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://whereyoueat.com/r_gallery_images/rgallery-994/0005-BG.jpg",
+     "author": "whereyoueat.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://whereyoueat.com/Bab-Marrakech-994.html"
+    }
+   ],
    "sources": [
     {
      "name": "Nouakchott Place — Nightlife and dining",
@@ -2140,8 +2324,12 @@
     "ar": {
      "file": "audio/mr/mr-bab-marrakech-nouakchott.opus",
      "webFile": true,
+     "duration": 32.0,
      "web": {
-      "url": "audio/mr/mr-bab-marrakech-nouakchott.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 278.9,
+      "spriteEndSec": 310.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2150,7 +2338,14 @@
  "audio": {
   "ar": {
    "file": "audio/mr/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 38.9,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 38.9,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

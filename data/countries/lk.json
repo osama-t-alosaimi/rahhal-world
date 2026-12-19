@@ -168,6 +168,19 @@
      "title": "أرز وكاري ريفي",
      "text": "أرز مع كاريات خضار ودجاج حارة وحليب جوز الهند في بيوت ريفية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/lk/region-cultural-triangle.opus",
+     "webFile": true,
+     "duration": 10.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 29.6,
+      "spriteEndSec": 40.2,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -219,6 +232,19 @@
      "title": "شاي سيلان والهوبّرز",
      "text": "شاي جبلي طازج وهوبّرز بيض وكوتو روتي في أكشاك كاندي."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/lk/region-central-highlands.opus",
+     "webFile": true,
+     "duration": 10.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 40.2,
+      "spriteEndSec": 50.9,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -262,6 +288,19 @@
     "food": {
      "title": "كاري إيلا وشايها",
      "text": "أطباق كاري منزلية وشاي مزارع إيلا في مقاهٍ جبلية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/lk/region-uva-and-ella.opus",
+     "webFile": true,
+     "duration": 9.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 50.9,
+      "spriteEndSec": 60.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -314,6 +353,19 @@
      "title": "مأكولات بحرية جنوبية",
      "text": "سمك وروبيان طازج على شواطئ ميريسا، وكاري سمك حار."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/lk/region-southern-province.opus",
+     "webFile": true,
+     "duration": 8.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 60.5,
+      "spriteEndSec": 69.2,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -365,6 +417,19 @@
      "title": "كوتو روتي كولومبو",
      "text": "كوتو روتي مقطع على صاج ساخن، وسلطعون وكاري في مطاعم كولومبو."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/lk/region-western-province-and-colombo.opus",
+     "webFile": true,
+     "duration": 9.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 69.2,
+      "spriteEndSec": 79.0,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -408,6 +473,19 @@
     "food": {
      "title": "شاي وأرز جبلي",
      "text": "وجبات أرز وكاري بسيطة وشاي ساخن في أكشاك طريق القمة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/lk/region-sabaragamuwa.opus",
+     "webFile": true,
+     "duration": 10.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 79.0,
+      "spriteEndSec": 89.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -464,7 +542,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-sigiriya.opus",
+     "webFile": true,
+     "duration": 18.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 89.9,
+      "spriteEndSec": 107.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-dambulla",
@@ -517,7 +608,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-dambulla.opus",
+     "webFile": true,
+     "duration": 17.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 107.9,
+      "spriteEndSec": 124.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-anuradhapura",
@@ -570,7 +674,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-anuradhapura.opus",
+     "webFile": true,
+     "duration": 18.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 124.9,
+      "spriteEndSec": 143.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-polonnaruwa",
@@ -623,7 +740,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-polonnaruwa.opus",
+     "webFile": true,
+     "duration": 15.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 143.1,
+      "spriteEndSec": 158.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-temple-tooth",
@@ -676,7 +806,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-temple-tooth.opus",
+     "webFile": true,
+     "duration": 17.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 158.8,
+      "spriteEndSec": 175.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-nuwara-eliya",
@@ -729,7 +872,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-nuwara-eliya.opus",
+     "webFile": true,
+     "duration": 15.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 15.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-horton-plains",
@@ -782,7 +938,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-horton-plains.opus",
+     "webFile": true,
+     "duration": 18.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 15.9,
+      "spriteEndSec": 34.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-nine-arch",
@@ -835,7 +1004,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-nine-arch.opus",
+     "webFile": true,
+     "duration": 16.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 34.7,
+      "spriteEndSec": 51.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-galle-fort",
@@ -888,7 +1070,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-galle-fort.opus",
+     "webFile": true,
+     "duration": 14.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 51.6,
+      "spriteEndSec": 66.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-yala",
@@ -941,7 +1136,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-yala.opus",
+     "webFile": true,
+     "duration": 14.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 66.5,
+      "spriteEndSec": 81.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-mirissa",
@@ -994,7 +1202,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-mirissa.opus",
+     "webFile": true,
+     "duration": 15.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 81.3,
+      "spriteEndSec": 96.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-lotus-tower",
@@ -1047,7 +1268,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-lotus-tower.opus",
+     "webFile": true,
+     "duration": 13.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 96.9,
+      "spriteEndSec": 110.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-gangaramaya",
@@ -1100,7 +1334,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-gangaramaya.opus",
+     "webFile": true,
+     "duration": 17.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 110.0,
+      "spriteEndSec": 127.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-pinnawala",
@@ -1153,7 +1400,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-pinnawala.opus",
+     "webFile": true,
+     "duration": 15.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 127.1,
+      "spriteEndSec": 142.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-adams-peak",
@@ -1206,7 +1466,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-adams-peak.opus",
+     "webFile": true,
+     "duration": 18.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 142.1,
+      "spriteEndSec": 160.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-sinharaja",
@@ -1259,7 +1532,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-sinharaja.opus",
+     "webFile": true,
+     "duration": 15.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 160.5,
+      "spriteEndSec": 176.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1308,7 +1594,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-hotel-galle-face.opus",
+     "webFile": true,
+     "duration": 26.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 176.3,
+      "spriteEndSec": 203.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-hotel-shangri-la-colombo",
@@ -1355,7 +1654,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-hotel-shangri-la-colombo.opus",
+     "webFile": true,
+     "duration": 24.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 24.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-hotel-cinnamon-grand",
@@ -1402,7 +1714,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-hotel-cinnamon-grand.opus",
+     "webFile": true,
+     "duration": 26.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 24.1,
+      "spriteEndSec": 50.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-hotel-heritance-kandalama",
@@ -1449,7 +1774,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-hotel-heritance-kandalama.opus",
+     "webFile": true,
+     "duration": 28.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 50.5,
+      "spriteEndSec": 78.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-hotel-amangalla",
@@ -1496,7 +1834,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-hotel-amangalla.opus",
+     "webFile": true,
+     "duration": 24.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 78.7,
+      "spriteEndSec": 103.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-hotel-jetwing-lighthouse",
@@ -1538,7 +1889,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-hotel-jetwing-lighthouse.opus",
+     "webFile": true,
+     "duration": 23.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 103.6,
+      "spriteEndSec": 127.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-hotel-grand-nuwara",
@@ -1585,7 +1949,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-hotel-grand-nuwara.opus",
+     "webFile": true,
+     "duration": 26.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 127.0,
+      "spriteEndSec": 153.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1613,7 +1990,14 @@
     "المطبخ: مأكولات بحرية",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.lasociedadgeografica.com/blog/uploads/2018/09/irishexaminer-1024x651.jpg",
+     "author": "www.lasociedadgeografica.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.lasociedadgeografica.com/blog/viajes-sri-lanka/ministry-of-crab-el-paraiso-para-los-amantes-del-cangrejo-en-sri-lanka/"
+    }
+   ],
    "sources": [
     {
      "name": "Asia’s 50 Best Restaurants",
@@ -1631,7 +2015,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-ministry-of-crab.opus",
+     "webFile": true,
+     "duration": 34.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 153.3,
+      "spriteEndSec": 187.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-nihonbashi",
@@ -1675,7 +2072,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-nihonbashi.opus",
+     "webFile": true,
+     "duration": 31.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 187.3,
+      "spriteEndSec": 219.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "lk-kaema-sutra",
@@ -1719,7 +2129,33 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/lk/lk-kaema-sutra.opus",
+     "webFile": true,
+     "duration": 35.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 219.0,
+      "spriteEndSec": 254.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/lk/country.opus",
+   "webFile": true,
+   "duration": 29.6,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 29.6,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

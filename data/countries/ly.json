@@ -172,7 +172,14 @@
    "audio": {
     "ar": {
      "file": "audio/ly/region-tripoli.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-1.opus.b64",
+      "spriteStartSec": 42.6,
+      "spriteEndSec": 53.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -222,7 +229,14 @@
    "audio": {
     "ar": {
      "file": "audio/ly/region-western-coast.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-1.opus.b64",
+      "spriteStartSec": 53.0,
+      "spriteEndSec": 63.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -279,7 +293,14 @@
    "audio": {
     "ar": {
      "file": "audio/ly/region-al-khums-leptis.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-1.opus.b64",
+      "spriteStartSec": 63.1,
+      "spriteEndSec": 73.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -336,7 +357,14 @@
    "audio": {
     "ar": {
      "file": "audio/ly/region-western-mountain.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-1.opus.b64",
+      "spriteStartSec": 73.6,
+      "spriteEndSec": 84.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -386,7 +414,14 @@
    "audio": {
     "ar": {
      "file": "audio/ly/region-benghazi-cyrenaica.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-1.opus.b64",
+      "spriteStartSec": 84.0,
+      "spriteEndSec": 95.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -443,7 +478,14 @@
    "audio": {
     "ar": {
      "file": "audio/ly/region-jebel-akhdar.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-1.opus.b64",
+      "spriteStartSec": 95.2,
+      "spriteEndSec": 107.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -493,7 +535,14 @@
    "audio": {
     "ar": {
      "file": "audio/ly/region-ghadames-hamada.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-1.opus.b64",
+      "spriteStartSec": 107.2,
+      "spriteEndSec": 121.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -550,7 +599,14 @@
    "audio": {
     "ar": {
      "file": "audio/ly/region-fezzan-acacus.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-1.opus.b64",
+      "spriteStartSec": 121.0,
+      "spriteEndSec": 131.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -618,8 +674,12 @@
     "ar": {
      "file": "audio/ly/ly-red-castle-tripoli.opus",
      "webFile": true,
+     "duration": 19.0,
      "web": {
-      "url": "audio/ly/ly-red-castle-tripoli.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-1.opus.b64",
+      "spriteStartSec": 131.7,
+      "spriteEndSec": 150.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -680,8 +740,12 @@
     "ar": {
      "file": "audio/ly/ly-tripoli-old-city.opus",
      "webFile": true,
+     "duration": 21.6,
      "web": {
-      "url": "audio/ly/ly-tripoli-old-city.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-1.opus.b64",
+      "spriteStartSec": 150.7,
+      "spriteEndSec": 172.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -748,8 +812,12 @@
     "ar": {
      "file": "audio/ly/ly-sabratha.opus",
      "webFile": true,
+     "duration": 16.4,
      "web": {
-      "url": "audio/ly/ly-sabratha.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-1.opus.b64",
+      "spriteStartSec": 172.3,
+      "spriteEndSec": 188.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -816,8 +884,12 @@
     "ar": {
      "file": "audio/ly/ly-leptis-magna.opus",
      "webFile": true,
+     "duration": 17.3,
      "web": {
-      "url": "audio/ly/ly-leptis-magna.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 17.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -878,8 +950,12 @@
     "ar": {
      "file": "audio/ly/ly-misrata.opus",
      "webFile": true,
+     "duration": 15.0,
      "web": {
-      "url": "audio/ly/ly-misrata.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-2.opus.b64",
+      "spriteStartSec": 17.3,
+      "spriteEndSec": 32.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -946,8 +1022,12 @@
     "ar": {
      "file": "audio/ly/ly-gharyan-houses.opus",
      "webFile": true,
+     "duration": 17.8,
      "web": {
-      "url": "audio/ly/ly-gharyan-houses.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-2.opus.b64",
+      "spriteStartSec": 32.3,
+      "spriteEndSec": 50.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1014,8 +1094,12 @@
     "ar": {
      "file": "audio/ly/ly-nalut-ksar.opus",
      "webFile": true,
+     "duration": 17.4,
      "web": {
-      "url": "audio/ly/ly-nalut-ksar.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-2.opus.b64",
+      "spriteStartSec": 50.1,
+      "spriteEndSec": 67.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1082,8 +1166,12 @@
     "ar": {
      "file": "audio/ly/ly-benghazi-corniche.opus",
      "webFile": true,
+     "duration": 18.1,
      "web": {
-      "url": "audio/ly/ly-benghazi-corniche.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-2.opus.b64",
+      "spriteStartSec": 67.5,
+      "spriteEndSec": 85.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1150,8 +1238,12 @@
     "ar": {
      "file": "audio/ly/ly-cyrene.opus",
      "webFile": true,
+     "duration": 20.8,
      "web": {
-      "url": "audio/ly/ly-cyrene.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-2.opus.b64",
+      "spriteStartSec": 85.6,
+      "spriteEndSec": 106.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1218,8 +1310,12 @@
     "ar": {
      "file": "audio/ly/ly-apollonia-susa.opus",
      "webFile": true,
+     "duration": 18.4,
      "web": {
-      "url": "audio/ly/ly-apollonia-susa.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-2.opus.b64",
+      "spriteStartSec": 106.4,
+      "spriteEndSec": 124.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1286,8 +1382,12 @@
     "ar": {
      "file": "audio/ly/ly-wadi-kuf.opus",
      "webFile": true,
+     "duration": 18.6,
      "web": {
-      "url": "audio/ly/ly-wadi-kuf.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-2.opus.b64",
+      "spriteStartSec": 124.8,
+      "spriteEndSec": 143.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1348,8 +1448,12 @@
     "ar": {
      "file": "audio/ly/ly-derna.opus",
      "webFile": true,
+     "duration": 17.1,
      "web": {
-      "url": "audio/ly/ly-derna.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-2.opus.b64",
+      "spriteStartSec": 143.4,
+      "spriteEndSec": 160.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1416,8 +1520,12 @@
     "ar": {
      "file": "audio/ly/ly-ghadames-old.opus",
      "webFile": true,
+     "duration": 18.6,
      "web": {
-      "url": "audio/ly/ly-ghadames-old.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-2.opus.b64",
+      "spriteStartSec": 160.5,
+      "spriteEndSec": 179.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1484,8 +1592,12 @@
     "ar": {
      "file": "audio/ly/ly-acacus.opus",
      "webFile": true,
+     "duration": 17.8,
      "web": {
-      "url": "audio/ly/ly-acacus.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-2.opus.b64",
+      "spriteStartSec": 179.1,
+      "spriteEndSec": 196.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1552,8 +1664,12 @@
     "ar": {
      "file": "audio/ly/ly-ubari-lakes.opus",
      "webFile": true,
+     "duration": 17.1,
      "web": {
-      "url": "audio/ly/ly-ubari-lakes.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-2.opus.b64",
+      "spriteStartSec": 196.9,
+      "spriteEndSec": 214.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1620,8 +1736,12 @@
     "ar": {
      "file": "audio/ly/ly-ghat-old.opus",
      "webFile": true,
+     "duration": 16.1,
      "web": {
-      "url": "audio/ly/ly-ghat-old.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 16.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1688,8 +1808,12 @@
     "ar": {
      "file": "audio/ly/ly-sebha-fort.opus",
      "webFile": true,
+     "duration": 18.5,
      "web": {
-      "url": "audio/ly/ly-sebha-fort.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-3.opus.b64",
+      "spriteStartSec": 16.1,
+      "spriteEndSec": 34.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1746,8 +1870,12 @@
     "ar": {
      "file": "audio/ly/ly-corinthia-tripoli.opus",
      "webFile": true,
+     "duration": 29.3,
      "web": {
-      "url": "audio/ly/ly-corinthia-tripoli.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-3.opus.b64",
+      "spriteStartSec": 34.6,
+      "spriteEndSec": 63.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1802,8 +1930,12 @@
     "ar": {
      "file": "audio/ly/ly-radisson-tripoli.opus",
      "webFile": true,
+     "duration": 29.5,
      "web": {
-      "url": "audio/ly/ly-radisson-tripoli.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-3.opus.b64",
+      "spriteStartSec": 63.9,
+      "spriteEndSec": 93.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1864,8 +1996,12 @@
     "ar": {
      "file": "audio/ly/ly-waddan-tripoli.opus",
      "webFile": true,
+     "duration": 28.0,
      "web": {
-      "url": "audio/ly/ly-waddan-tripoli.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-3.opus.b64",
+      "spriteStartSec": 93.4,
+      "spriteEndSec": 121.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1920,8 +2056,12 @@
     "ar": {
      "file": "audio/ly/ly-tibesti-benghazi.opus",
      "webFile": true,
+     "duration": 31.3,
      "web": {
-      "url": "audio/ly/ly-tibesti-benghazi.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-3.opus.b64",
+      "spriteStartSec": 121.4,
+      "spriteEndSec": 152.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1948,7 +2088,14 @@
     "ضمن منطقة بنغازي وبرقة",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.honabenghazi.ly/gallery/benghazinights/31.jpg",
+     "author": "www.honabenghazi.ly",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.honabenghazi.ly"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Benghazi",
@@ -1969,8 +2116,12 @@
     "ar": {
      "file": "audio/ly/ly-ouzo-benghazi.opus",
      "webFile": true,
+     "duration": 27.9,
      "web": {
-      "url": "audio/ly/ly-ouzo-benghazi.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-3.opus.b64",
+      "spriteStartSec": 152.7,
+      "spriteEndSec": 180.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2018,8 +2169,12 @@
     "ar": {
      "file": "audio/ly/ly-dar-ghadames.opus",
      "webFile": true,
+     "duration": 25.4,
      "web": {
-      "url": "audio/ly/ly-dar-ghadames.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-3.opus.b64",
+      "spriteStartSec": 180.6,
+      "spriteEndSec": 206.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2074,8 +2229,12 @@
     "ar": {
      "file": "audio/ly/ly-grand-hotel-tripoli.opus",
      "webFile": true,
+     "duration": 28.8,
      "web": {
-      "url": "audio/ly/ly-grand-hotel-tripoli.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-3.opus.b64",
+      "spriteStartSec": 206.0,
+      "spriteEndSec": 234.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2129,8 +2288,12 @@
     "ar": {
      "file": "audio/ly/ly-as-saraya-tripoli.opus",
      "webFile": true,
+     "duration": 31.0,
      "web": {
-      "url": "audio/ly/ly-as-saraya-tripoli.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-3.opus.b64",
+      "spriteStartSec": 234.8,
+      "spriteEndSec": 265.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2182,8 +2345,12 @@
     "ar": {
      "file": "audio/ly/ly-zumit-tripoli.opus",
      "webFile": true,
+     "duration": 31.1,
      "web": {
-      "url": "audio/ly/ly-zumit-tripoli.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-3.opus.b64",
+      "spriteStartSec": 265.8,
+      "spriteEndSec": 296.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2212,7 +2379,14 @@
     "المطبخ: مأكولات بحرية",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://img.eatoutmap.com/venues/3163112/488b1f11831a0087.jpg",
+     "author": "eatoutmap.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://eatoutmap.com/fr/libya/tripoli/rubian-restuarant"
+    }
+   ],
    "sources": [
     {
      "name": "Swearby — Tripoli travel guide",
@@ -2235,8 +2409,12 @@
     "ar": {
      "file": "audio/ly/ly-rubian-tripoli.opus",
      "webFile": true,
+     "duration": 31.3,
      "web": {
-      "url": "audio/ly/ly-rubian-tripoli.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-3.opus.b64",
+      "spriteStartSec": 296.9,
+      "spriteEndSec": 328.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2245,7 +2423,14 @@
  "audio": {
   "ar": {
    "file": "audio/ly/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 42.6,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ly-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 42.6,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

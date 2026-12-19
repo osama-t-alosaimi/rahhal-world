@@ -165,6 +165,19 @@
      "title": "فرانسيزينيا بورتو",
      "text": "ساندويتش فرانسيزينيا بصلصة حارة، وأسماك دورو ونبيذ بورتو."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/pt/region-norte.opus",
+     "webFile": true,
+     "duration": 10.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 31.6,
+      "spriteEndSec": 41.6,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -208,6 +221,19 @@
     "food": {
      "title": "خنزير بايرادا",
      "text": "خنزير بايرادا المشوي، وحلويات الأديرة بالبيض في الوسط."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/pt/region-centro.opus",
+     "webFile": true,
+     "duration": 9.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 41.6,
+      "spriteEndSec": 50.7,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -253,6 +279,19 @@
      "title": "باستيل دي ناتا",
      "text": "فطيرة باستيل دي ناتا من بيليم، وسردين مشوي في يونيو."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/pt/region-lisbon.opus",
+     "webFile": true,
+     "duration": 9.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 50.7,
+      "spriteEndSec": 60.6,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -296,6 +335,19 @@
     "food": {
      "title": "أكوردا ألينتيجو",
      "text": "حساء أكوردا بالخبز والثوم والكزبرة، ولحم خنزير أسود."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/pt/region-alentejo.opus",
+     "webFile": true,
+     "duration": 9.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 60.6,
+      "spriteEndSec": 69.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -341,6 +393,19 @@
      "title": "كاتابلانا ألغارفي",
      "text": "يخنة كاتابلانا بالمأكولات البحرية في قدر نحاسي مقبب."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/pt/region-algarve.opus",
+     "webFile": true,
+     "duration": 9.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 69.8,
+      "spriteEndSec": 79.3,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -385,6 +450,19 @@
      "title": "إسبيتادا ماديرا",
      "text": "لحم إسبيتادا المشوي على أسياخ غار، وسمك إسبادا بالموز."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/pt/region-madeira.opus",
+     "webFile": true,
+     "duration": 10.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 79.3,
+      "spriteEndSec": 89.8,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -428,6 +506,19 @@
     "food": {
      "title": "كوزيدو الأزور",
      "text": "يخنة كوزيدو المطهوة بحرارة بركانية في فورناس."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/pt/region-azores.opus",
+     "webFile": true,
+     "duration": 9.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 89.8,
+      "spriteEndSec": 99.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -484,7 +575,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-belem-tower.opus",
+     "webFile": true,
+     "duration": 21.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 99.5,
+      "spriteEndSec": 121.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-jeronimos-monastery",
@@ -537,7 +641,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-jeronimos-monastery.opus",
+     "webFile": true,
+     "duration": 22.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 121.1,
+      "spriteEndSec": 143.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-pena-palace-sintra",
@@ -590,7 +707,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-pena-palace-sintra.opus",
+     "webFile": true,
+     "duration": 22.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 143.1,
+      "spriteEndSec": 165.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-sao-jorge-castle",
@@ -643,7 +773,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-sao-jorge-castle.opus",
+     "webFile": true,
+     "duration": 19.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 165.2,
+      "spriteEndSec": 184.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-dom-luis-bridge-porto",
@@ -696,7 +839,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-dom-luis-bridge-porto.opus",
+     "webFile": true,
+     "duration": 23.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 23.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-clerigos-tower-porto",
@@ -749,7 +905,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-clerigos-tower-porto.opus",
+     "webFile": true,
+     "duration": 21.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 23.3,
+      "spriteEndSec": 44.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-university-of-coimbra",
@@ -802,7 +971,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-university-of-coimbra.opus",
+     "webFile": true,
+     "duration": 23.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 44.4,
+      "spriteEndSec": 67.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-batalha-monastery",
@@ -855,7 +1037,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-batalha-monastery.opus",
+     "webFile": true,
+     "duration": 20.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 67.9,
+      "spriteEndSec": 88.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-obidos",
@@ -908,7 +1103,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-obidos.opus",
+     "webFile": true,
+     "duration": 21.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 88.6,
+      "spriteEndSec": 110.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-douro-valley",
@@ -961,7 +1169,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-douro-valley.opus",
+     "webFile": true,
+     "duration": 21.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 110.0,
+      "spriteEndSec": 131.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-guimaraes-castle",
@@ -1014,7 +1235,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-guimaraes-castle.opus",
+     "webFile": true,
+     "duration": 19.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 131.0,
+      "spriteEndSec": 150.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-evora-roman-temple",
@@ -1067,7 +1301,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-evora-roman-temple.opus",
+     "webFile": true,
+     "duration": 23.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 150.2,
+      "spriteEndSec": 173.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-benagil-cave",
@@ -1120,7 +1367,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-benagil-cave.opus",
+     "webFile": true,
+     "duration": 22.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 173.6,
+      "spriteEndSec": 195.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-pico-ruivo-madeira",
@@ -1173,7 +1433,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-pico-ruivo-madeira.opus",
+     "webFile": true,
+     "duration": 22.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 195.6,
+      "spriteEndSec": 218.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-sete-cidades-azores",
@@ -1226,7 +1499,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-sete-cidades-azores.opus",
+     "webFile": true,
+     "duration": 25.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 218.0,
+      "spriteEndSec": 243.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1275,7 +1561,20 @@
    "officialUrl": "https://www.fourseasons.com/lisbon/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-four-seasons-ritz-lisbon.opus",
+     "webFile": true,
+     "duration": 29.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 243.1,
+      "spriteEndSec": 272.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-avenida-palace-lisbon",
@@ -1322,7 +1621,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-avenida-palace-lisbon.opus",
+     "webFile": true,
+     "duration": 27.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 27.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-pestana-palace-lisbon",
@@ -1369,7 +1681,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-pestana-palace-lisbon.opus",
+     "webFile": true,
+     "duration": 27.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 27.8,
+      "spriteEndSec": 55.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-pestana-palacio-do-freixo-porto",
@@ -1416,7 +1741,20 @@
    "officialUrl": "https://www.pestana.com/pt/hotel/freixo-palace",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-pestana-palacio-do-freixo-porto.opus",
+     "webFile": true,
+     "duration": 29.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 55.2,
+      "spriteEndSec": 84.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-hotel-infante-sagres-porto",
@@ -1463,7 +1801,20 @@
    "officialUrl": "https://www.experimentalgroup.com/porto/experimental-porto",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-hotel-infante-sagres-porto.opus",
+     "webFile": true,
+     "duration": 27.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 84.6,
+      "spriteEndSec": 111.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-reids-palace-madeira",
@@ -1510,7 +1861,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-reids-palace-madeira.opus",
+     "webFile": true,
+     "duration": 27.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 111.8,
+      "spriteEndSec": 139.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-vila-vita-parc-algarve",
@@ -1557,7 +1921,20 @@
    "officialUrl": "https://vilavitaparc.com/en",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-vila-vita-parc-algarve.opus",
+     "webFile": true,
+     "duration": 29.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 139.5,
+      "spriteEndSec": 168.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1603,7 +1980,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-belcanto-lisbon.opus",
+     "webFile": true,
+     "duration": 33.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 168.9,
+      "spriteEndSec": 202.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-antiqvvm-porto",
@@ -1629,7 +2019,14 @@
     "المطبخ: مطبخ برتغالي إبداعي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.portugalplease.com/uploads/destaques-parceiros/3977/destaques-614c56a27be962.06779364-205308425_1901473103353399_6649420600892105572_n.jpg",
+     "author": "www.portugalplease.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.portugalplease.com/porto/porto/onde-comer/restaurantes/restaurante-antiqvvm"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Portugal 2026",
@@ -1647,7 +2044,20 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-antiqvvm-porto.opus",
+     "webFile": true,
+     "duration": 33.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 202.1,
+      "spriteEndSec": 235.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "pt-ocean-porches",
@@ -1673,7 +2083,14 @@
     "المطبخ: مطبخ إبداعي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.the50.com/discovery/filestore/jpg/Ocean-Porches-Portugal-02.jpg",
+     "author": "www.the50.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.the50.com/discovery/Establishments/Portugal/Porches/Ocean.html"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Portugal 2026",
@@ -1691,7 +2108,33 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/pt/pt-ocean-porches.opus",
+     "webFile": true,
+     "duration": 30.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 235.7,
+      "spriteEndSec": 266.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/pt/country.opus",
+   "webFile": true,
+   "duration": 31.6,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 31.6,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

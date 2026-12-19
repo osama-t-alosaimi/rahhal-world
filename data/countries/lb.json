@@ -168,7 +168,14 @@
    "audio": {
     "ar": {
      "file": "audio/lb/region-beirut.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 21.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 42.4,
+      "spriteEndSec": 63.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -225,7 +232,14 @@
    "audio": {
     "ar": {
      "file": "audio/lb/region-mount-lebanon.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 20.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 63.5,
+      "spriteEndSec": 83.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -282,7 +296,14 @@
    "audio": {
     "ar": {
      "file": "audio/lb/region-north-lebanon.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 16.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 83.6,
+      "spriteEndSec": 99.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -339,7 +360,14 @@
    "audio": {
     "ar": {
      "file": "audio/lb/region-bekaa.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 18.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 99.8,
+      "spriteEndSec": 118.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -396,7 +424,14 @@
    "audio": {
     "ar": {
      "file": "audio/lb/region-south-lebanon.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 17.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 118.4,
+      "spriteEndSec": 135.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -453,7 +488,14 @@
    "audio": {
     "ar": {
      "file": "audio/lb/region-nabatieh.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 15.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 135.5,
+      "spriteEndSec": 151.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -521,8 +563,12 @@
     "ar": {
      "file": "audio/lb/lb-raouche-rocks.opus",
      "webFile": true,
+     "duration": 33.8,
      "web": {
-      "url": "audio/lb/lb-raouche-rocks.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 151.1,
+      "spriteEndSec": 184.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -589,8 +635,12 @@
     "ar": {
      "file": "audio/lb/lb-national-museum-beirut.opus",
      "webFile": true,
+     "duration": 41.7,
      "web": {
-      "url": "audio/lb/lb-national-museum-beirut.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 184.9,
+      "spriteEndSec": 226.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -657,8 +707,12 @@
     "ar": {
      "file": "audio/lb/lb-byblos.opus",
      "webFile": true,
+     "duration": 35.2,
      "web": {
-      "url": "audio/lb/lb-byblos.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 226.6,
+      "spriteEndSec": 261.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -725,8 +779,12 @@
     "ar": {
      "file": "audio/lb/lb-jeita-grotto.opus",
      "webFile": true,
+     "duration": 36.3,
      "web": {
-      "url": "audio/lb/lb-jeita-grotto.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 261.8,
+      "spriteEndSec": 298.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -793,8 +851,12 @@
     "ar": {
      "file": "audio/lb/lb-beiteddine-palace.opus",
      "webFile": true,
+     "duration": 36.2,
      "web": {
-      "url": "audio/lb/lb-beiteddine-palace.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 298.1,
+      "spriteEndSec": 334.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -861,8 +923,12 @@
     "ar": {
      "file": "audio/lb/lb-harissa.opus",
      "webFile": true,
+     "duration": 36.7,
      "web": {
-      "url": "audio/lb/lb-harissa.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 36.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -929,8 +995,12 @@
     "ar": {
      "file": "audio/lb/lb-tripoli-citadel.opus",
      "webFile": true,
+     "duration": 35.0,
      "web": {
-      "url": "audio/lb/lb-tripoli-citadel.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 36.7,
+      "spriteEndSec": 71.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -997,8 +1067,12 @@
     "ar": {
      "file": "audio/lb/lb-cedars-of-god.opus",
      "webFile": true,
+     "duration": 36.9,
      "web": {
-      "url": "audio/lb/lb-cedars-of-god.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 71.7,
+      "spriteEndSec": 108.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1065,8 +1139,12 @@
     "ar": {
      "file": "audio/lb/lb-qadisha-valley.opus",
      "webFile": true,
+     "duration": 34.1,
      "web": {
-      "url": "audio/lb/lb-qadisha-valley.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 108.6,
+      "spriteEndSec": 142.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1133,8 +1211,12 @@
     "ar": {
      "file": "audio/lb/lb-baalbek.opus",
      "webFile": true,
+     "duration": 37.5,
      "web": {
-      "url": "audio/lb/lb-baalbek.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 142.7,
+      "spriteEndSec": 180.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1201,8 +1283,12 @@
     "ar": {
      "file": "audio/lb/lb-anjar.opus",
      "webFile": true,
+     "duration": 35.4,
      "web": {
-      "url": "audio/lb/lb-anjar.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 180.2,
+      "spriteEndSec": 215.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1269,8 +1355,12 @@
     "ar": {
      "file": "audio/lb/lb-tyre.opus",
      "webFile": true,
+     "duration": 36.8,
      "web": {
-      "url": "audio/lb/lb-tyre.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 215.6,
+      "spriteEndSec": 252.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1337,8 +1427,12 @@
     "ar": {
      "file": "audio/lb/lb-sidon-sea-castle.opus",
      "webFile": true,
+     "duration": 34.9,
      "web": {
-      "url": "audio/lb/lb-sidon-sea-castle.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 252.4,
+      "spriteEndSec": 287.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1411,8 +1505,12 @@
     "ar": {
      "file": "audio/lb/lb-beaufort-castle.opus",
      "webFile": true,
+     "duration": 35.6,
      "web": {
-      "url": "audio/lb/lb-beaufort-castle.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 287.3,
+      "spriteEndSec": 322.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1469,8 +1567,12 @@
     "ar": {
      "file": "audio/lb/lb-phoenicia-hotel-beirut.opus",
      "webFile": true,
+     "duration": 30.3,
      "web": {
-      "url": "audio/lb/lb-phoenicia-hotel-beirut.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 322.9,
+      "spriteEndSec": 353.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1518,8 +1620,12 @@
     "ar": {
      "file": "audio/lb/lb-four-seasons-beirut.opus",
      "webFile": true,
+     "duration": 25.5,
      "web": {
-      "url": "audio/lb/lb-four-seasons-beirut.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 353.2,
+      "spriteEndSec": 378.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1546,7 +1652,14 @@
     "فندق بوتيك أنيق في وسط بيروت قرب ساحة الشهداء.",
     "يقع ضمن منطقة بيروت في لبنان"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.thenationalnews.com/resizer/v2/KBMDCFKGMNB25GXU5BXZ3QJZVU.jpg?smart=true&auth=658125636fd1ee932e1d7aa30e24dad76d3ae4a16928354add936354e32f7217&width=1200&height=630",
+     "author": "www.thenationalnews.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.thenationalnews.com/magazine/2026/02/19/le-gray-hotels-return-to-life-in-downtown-beirut-signals-a-wider-comeback-for-the-city/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Beirut",
@@ -1567,8 +1680,12 @@
     "ar": {
      "file": "audio/lb/lb-le-gray-beirut.opus",
      "webFile": true,
+     "duration": 26.2,
      "web": {
-      "url": "audio/lb/lb-le-gray-beirut.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 378.7,
+      "spriteEndSec": 404.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1595,7 +1712,14 @@
     "منتجع مديني على شاطئ الروشة بإطلالات على صخرة الروشة.",
     "يقع ضمن منطقة بيروت في لبنان"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://photos.hotelbeds.com/giata/bigger/05/059444/059444a_hb_a_006.jpg",
+     "author": "www.otlaat.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.otlaat.com/hotels/beirut/near/abc-mall-achrafieh"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Beirut",
@@ -1616,8 +1740,12 @@
     "ar": {
      "file": "audio/lb/lb-movenpick-beirut.opus",
      "webFile": true,
+     "duration": 25.5,
      "web": {
-      "url": "audio/lb/lb-movenpick-beirut.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 25.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1678,8 +1806,12 @@
     "ar": {
      "file": "audio/lb/lb-le-bristol-beirut.opus",
      "webFile": true,
+     "duration": 25.4,
      "web": {
-      "url": "audio/lb/lb-le-bristol-beirut.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-3.opus.b64",
+      "spriteStartSec": 25.5,
+      "spriteEndSec": 50.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1740,8 +1872,12 @@
     "ar": {
      "file": "audio/lb/lb-palmyra-hotel-baalbek.opus",
      "webFile": true,
+     "duration": 28.7,
      "web": {
-      "url": "audio/lb/lb-palmyra-hotel-baalbek.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-3.opus.b64",
+      "spriteStartSec": 50.9,
+      "spriteEndSec": 79.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1770,7 +1906,14 @@
     "بقيادة الشيف ياسمينا حايك",
     "في الأشرفية ببيروت"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://mylebanonguide.com/wp-content/uploads/2023/02/10714273-318790914981175-1936995582908505769-o.jpg",
+     "author": "mylebanonguide.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://mylebanonguide.com/place/em-sherif/"
+    }
+   ],
    "sources": [
     {
      "name": "Middle East & North Africa's 50 Best Restaurants 2025",
@@ -1799,8 +1942,12 @@
     "ar": {
      "file": "audio/lb/lb-em-sherif.opus",
      "webFile": true,
+     "duration": 19.8,
      "web": {
-      "url": "audio/lb/lb-em-sherif.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-3.opus.b64",
+      "spriteStartSec": 79.6,
+      "spriteEndSec": 99.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1827,7 +1974,14 @@
     "في مار مخايل ببيروت",
     "مطبخ متوسطي معاصر"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.the50.com/discovery/filestore/jpg/Baron-Beirut-Lebanon-02.jpg",
+     "author": "www.theworlds50best.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.theworlds50best.com/mena/en/the-list/Baron.html"
+    }
+   ],
    "sources": [
     {
      "name": "Middle East & North Africa's 50 Best Restaurants 2025",
@@ -1856,8 +2010,12 @@
     "ar": {
      "file": "audio/lb/lb-baron.opus",
      "webFile": true,
+     "duration": 18.8,
      "web": {
-      "url": "audio/lb/lb-baron.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-3.opus.b64",
+      "spriteStartSec": 99.4,
+      "spriteEndSec": 118.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1909,8 +2067,12 @@
     "ar": {
      "file": "audio/lb/lb-tawlet.opus",
      "webFile": true,
+     "duration": 21.8,
      "web": {
-      "url": "audio/lb/lb-tawlet.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-3.opus.b64",
+      "spriteStartSec": 118.2,
+      "spriteEndSec": 140.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1919,7 +2081,14 @@
  "audio": {
   "ar": {
    "file": "audio/lb/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 42.4,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 42.4,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

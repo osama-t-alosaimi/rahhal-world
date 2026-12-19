@@ -169,7 +169,14 @@
    "audio": {
     "ar": {
      "file": "audio/nl/region-north-holland.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-1.opus.b64",
+      "spriteStartSec": 26.6,
+      "spriteEndSec": 39.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -219,7 +226,14 @@
    "audio": {
     "ar": {
      "file": "audio/nl/region-south-holland.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-1.opus.b64",
+      "spriteStartSec": 39.9,
+      "spriteEndSec": 51.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -269,7 +283,14 @@
    "audio": {
     "ar": {
      "file": "audio/nl/region-utrecht.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-1.opus.b64",
+      "spriteStartSec": 51.4,
+      "spriteEndSec": 62.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -319,7 +340,14 @@
    "audio": {
     "ar": {
      "file": "audio/nl/region-overijssel.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-1.opus.b64",
+      "spriteStartSec": 62.4,
+      "spriteEndSec": 72.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -369,7 +397,14 @@
    "audio": {
     "ar": {
      "file": "audio/nl/region-gelderland.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-1.opus.b64",
+      "spriteStartSec": 72.4,
+      "spriteEndSec": 83.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -419,7 +454,14 @@
    "audio": {
     "ar": {
      "file": "audio/nl/region-limburg.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-1.opus.b64",
+      "spriteStartSec": 83.1,
+      "spriteEndSec": 94.3,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -469,7 +511,14 @@
    "audio": {
     "ar": {
      "file": "audio/nl/region-groningen.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-1.opus.b64",
+      "spriteStartSec": 94.3,
+      "spriteEndSec": 105.3,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -519,7 +568,14 @@
    "audio": {
     "ar": {
      "file": "audio/nl/region-friesland.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-1.opus.b64",
+      "spriteStartSec": 105.3,
+      "spriteEndSec": 116.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -569,7 +625,14 @@
    "audio": {
     "ar": {
      "file": "audio/nl/region-zeeland.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-1.opus.b64",
+      "spriteStartSec": 116.6,
+      "spriteEndSec": 127.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -631,8 +694,12 @@
     "ar": {
      "file": "audio/nl/nl-amsterdam-canals.opus",
      "webFile": true,
+     "duration": 25.0,
      "web": {
-      "url": "audio/nl/nl-amsterdam-canals.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-1.opus.b64",
+      "spriteStartSec": 127.9,
+      "spriteEndSec": 152.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -693,8 +760,12 @@
     "ar": {
      "file": "audio/nl/nl-rijksmuseum.opus",
      "webFile": true,
+     "duration": 22.9,
      "web": {
-      "url": "audio/nl/nl-rijksmuseum.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-1.opus.b64",
+      "spriteStartSec": 152.9,
+      "spriteEndSec": 175.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -755,8 +826,12 @@
     "ar": {
      "file": "audio/nl/nl-anne-frank-house.opus",
      "webFile": true,
+     "duration": 22.8,
      "web": {
-      "url": "audio/nl/nl-anne-frank-house.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 22.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -817,8 +892,12 @@
     "ar": {
      "file": "audio/nl/nl-zaanse-schans.opus",
      "webFile": true,
+     "duration": 22.1,
      "web": {
-      "url": "audio/nl/nl-zaanse-schans.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-2.opus.b64",
+      "spriteStartSec": 22.8,
+      "spriteEndSec": 44.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -879,8 +958,12 @@
     "ar": {
      "file": "audio/nl/nl-kinderdijk.opus",
      "webFile": true,
+     "duration": 22.0,
      "web": {
-      "url": "audio/nl/nl-kinderdijk.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-2.opus.b64",
+      "spriteStartSec": 44.9,
+      "spriteEndSec": 66.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -941,8 +1024,12 @@
     "ar": {
      "file": "audio/nl/nl-keukenhof.opus",
      "webFile": true,
+     "duration": 21.7,
      "web": {
-      "url": "audio/nl/nl-keukenhof.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-2.opus.b64",
+      "spriteStartSec": 66.9,
+      "spriteEndSec": 88.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1003,8 +1090,12 @@
     "ar": {
      "file": "audio/nl/nl-erasmus-bridge.opus",
      "webFile": true,
+     "duration": 22.1,
      "web": {
-      "url": "audio/nl/nl-erasmus-bridge.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-2.opus.b64",
+      "spriteStartSec": 88.6,
+      "spriteEndSec": 110.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1065,8 +1156,12 @@
     "ar": {
      "file": "audio/nl/nl-binnenhof.opus",
      "webFile": true,
+     "duration": 21.5,
      "web": {
-      "url": "audio/nl/nl-binnenhof.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-2.opus.b64",
+      "spriteStartSec": 110.7,
+      "spriteEndSec": 132.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1127,8 +1222,12 @@
     "ar": {
      "file": "audio/nl/nl-dom-tower-utrecht.opus",
      "webFile": true,
+     "duration": 21.4,
      "web": {
-      "url": "audio/nl/nl-dom-tower-utrecht.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-2.opus.b64",
+      "spriteStartSec": 132.2,
+      "spriteEndSec": 153.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1189,8 +1288,12 @@
     "ar": {
      "file": "audio/nl/nl-giethoorn.opus",
      "webFile": true,
+     "duration": 23.2,
      "web": {
-      "url": "audio/nl/nl-giethoorn.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-2.opus.b64",
+      "spriteStartSec": 153.6,
+      "spriteEndSec": 176.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1251,8 +1354,12 @@
     "ar": {
      "file": "audio/nl/nl-hoge-veluwe.opus",
      "webFile": true,
+     "duration": 23.1,
      "web": {
-      "url": "audio/nl/nl-hoge-veluwe.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-2.opus.b64",
+      "spriteStartSec": 176.8,
+      "spriteEndSec": 199.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1313,8 +1420,12 @@
     "ar": {
      "file": "audio/nl/nl-vrijthof-maastricht.opus",
      "webFile": true,
+     "duration": 23.4,
      "web": {
-      "url": "audio/nl/nl-vrijthof-maastricht.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-2.opus.b64",
+      "spriteStartSec": 199.9,
+      "spriteEndSec": 223.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1375,8 +1486,12 @@
     "ar": {
      "file": "audio/nl/nl-martinitoren.opus",
      "webFile": true,
+     "duration": 20.1,
      "web": {
-      "url": "audio/nl/nl-martinitoren.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-2.opus.b64",
+      "spriteStartSec": 223.3,
+      "spriteEndSec": 243.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1437,8 +1552,12 @@
     "ar": {
      "file": "audio/nl/nl-oldehove.opus",
      "webFile": true,
+     "duration": 20.3,
      "web": {
-      "url": "audio/nl/nl-oldehove.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-2.opus.b64",
+      "spriteStartSec": 243.4,
+      "spriteEndSec": 263.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1499,8 +1618,12 @@
     "ar": {
      "file": "audio/nl/nl-oosterscheldekering.opus",
      "webFile": true,
+     "duration": 24.4,
      "web": {
-      "url": "audio/nl/nl-oosterscheldekering.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 24.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1557,8 +1680,12 @@
     "ar": {
      "file": "audio/nl/nl-amstel-hotel.opus",
      "webFile": true,
+     "duration": 25.4,
      "web": {
-      "url": "audio/nl/nl-amstel-hotel.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-3.opus.b64",
+      "spriteStartSec": 24.4,
+      "spriteEndSec": 49.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1613,8 +1740,12 @@
     "ar": {
      "file": "audio/nl/nl-grand-hotel-krasnapolsky.opus",
      "webFile": true,
+     "duration": 27.9,
      "web": {
-      "url": "audio/nl/nl-grand-hotel-krasnapolsky.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-3.opus.b64",
+      "spriteStartSec": 49.8,
+      "spriteEndSec": 77.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1669,8 +1800,12 @@
     "ar": {
      "file": "audio/nl/nl-hotel-des-indes.opus",
      "webFile": true,
+     "duration": 26.7,
      "web": {
-      "url": "audio/nl/nl-hotel-des-indes.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-3.opus.b64",
+      "spriteStartSec": 77.7,
+      "spriteEndSec": 104.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1725,8 +1860,12 @@
     "ar": {
      "file": "audio/nl/nl-kurhaus-scheveningen.opus",
      "webFile": true,
+     "duration": 28.0,
      "web": {
-      "url": "audio/nl/nl-kurhaus-scheveningen.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-3.opus.b64",
+      "spriteStartSec": 104.4,
+      "spriteEndSec": 132.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1781,8 +1920,12 @@
     "ar": {
      "file": "audio/nl/nl-hotel-new-york-rotterdam.opus",
      "webFile": true,
+     "duration": 27.7,
      "web": {
-      "url": "audio/nl/nl-hotel-new-york-rotterdam.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-3.opus.b64",
+      "spriteStartSec": 132.4,
+      "spriteEndSec": 160.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1837,8 +1980,12 @@
     "ar": {
      "file": "audio/nl/nl-karel-v-utrecht.opus",
      "webFile": true,
+     "duration": 29.3,
      "web": {
-      "url": "audio/nl/nl-karel-v-utrecht.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-3.opus.b64",
+      "spriteStartSec": 160.1,
+      "spriteEndSec": 189.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1893,8 +2040,12 @@
     "ar": {
      "file": "audio/nl/nl-kruisherenhotel-maastricht.opus",
      "webFile": true,
+     "duration": 27.4,
      "web": {
-      "url": "audio/nl/nl-kruisherenhotel-maastricht.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-3.opus.b64",
+      "spriteStartSec": 189.4,
+      "spriteEndSec": 216.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1955,8 +2106,12 @@
     "ar": {
      "file": "audio/nl/nl-de-librije-zwolle.opus",
      "webFile": true,
+     "duration": 33.5,
      "web": {
-      "url": "audio/nl/nl-de-librije-zwolle.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-3.opus.b64",
+      "spriteStartSec": 216.8,
+      "spriteEndSec": 250.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1985,7 +2140,14 @@
     "المطبخ: مطبخ حديث",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/64a676a7f6f955352fadac05/473da0c8-3f53-4f12-a1cb-46d190c72d08/20241128+-+Inter+Scaldes-7.jpg",
+     "author": "www.interscaldes.nl",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.interscaldes.nl/english"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Netherlands 2026",
@@ -2008,8 +2170,12 @@
     "ar": {
      "file": "audio/nl/nl-inter-scaldes-kruiningen.opus",
      "webFile": true,
+     "duration": 31.9,
      "web": {
-      "url": "audio/nl/nl-inter-scaldes-kruiningen.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-3.opus.b64",
+      "spriteStartSec": 250.3,
+      "spriteEndSec": 282.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2038,7 +2204,14 @@
     "المطبخ: مطبخ عالمي إبداعي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.pureluxe.nl/wp-content/uploads/2016/09/Hotel-Okura-Amsterdam-Ciel-Bleu-overview.jpg",
+     "author": "www.pureluxe.nl",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.pureluxe.nl/2016/09/ciel-bleu-restaurant-heropent-na-metamorfose/"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Netherlands 2026",
@@ -2061,8 +2234,12 @@
     "ar": {
      "file": "audio/nl/nl-ciel-bleu-amsterdam.opus",
      "webFile": true,
+     "duration": 34.1,
      "web": {
-      "url": "audio/nl/nl-ciel-bleu-amsterdam.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-3.opus.b64",
+      "spriteStartSec": 282.2,
+      "spriteEndSec": 316.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2071,7 +2248,14 @@
  "audio": {
   "ar": {
    "file": "audio/nl/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 26.6,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/nl-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 26.6,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

@@ -172,7 +172,14 @@
    "audio": {
     "ar": {
      "file": "audio/om/region-muscat.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 46.2,
+      "spriteEndSec": 57.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -229,7 +236,14 @@
    "audio": {
     "ar": {
      "file": "audio/om/region-dhofar.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 57.9,
+      "spriteEndSec": 69.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -286,7 +300,14 @@
    "audio": {
     "ar": {
      "file": "audio/om/region-ad-dakhiliyah.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 69.1,
+      "spriteEndSec": 79.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -343,7 +364,14 @@
    "audio": {
     "ar": {
      "file": "audio/om/region-musandam.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 79.8,
+      "spriteEndSec": 91.1,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -400,7 +428,14 @@
    "audio": {
     "ar": {
      "file": "audio/om/region-south-al-batinah.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 9.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 91.1,
+      "spriteEndSec": 101.0,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -457,7 +492,14 @@
    "audio": {
     "ar": {
      "file": "audio/om/region-south-ash-sharqiyah.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 101.0,
+      "spriteEndSec": 111.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -525,8 +567,12 @@
     "ar": {
      "file": "audio/om/om-sultan-qaboos-grand-mosque.opus",
      "webFile": true,
+     "duration": 38.1,
      "web": {
-      "url": "audio/om/om-sultan-qaboos-grand-mosque.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 111.8,
+      "spriteEndSec": 149.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -593,8 +639,12 @@
     "ar": {
      "file": "audio/om/om-mutrah-fort.opus",
      "webFile": true,
+     "duration": 35.1,
      "web": {
-      "url": "audio/om/om-mutrah-fort.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 149.9,
+      "spriteEndSec": 185.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -661,8 +711,12 @@
     "ar": {
      "file": "audio/om/om-royal-opera-house-muscat.opus",
      "webFile": true,
+     "duration": 34.0,
      "web": {
-      "url": "audio/om/om-royal-opera-house-muscat.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 185.0,
+      "spriteEndSec": 219.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -733,8 +787,12 @@
     "ar": {
      "file": "audio/om/om-al-baleed-archaeological-park.opus",
      "webFile": true,
+     "duration": 36.2,
      "web": {
-      "url": "audio/om/om-al-baleed-archaeological-park.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 219.0,
+      "spriteEndSec": 255.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -801,8 +859,12 @@
     "ar": {
      "file": "audio/om/om-mughsail-beach.opus",
      "webFile": true,
+     "duration": 32.6,
      "web": {
-      "url": "audio/om/om-mughsail-beach.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 255.2,
+      "spriteEndSec": 287.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -869,8 +931,12 @@
     "ar": {
      "file": "audio/om/om-wadi-darbat.opus",
      "webFile": true,
+     "duration": 32.9,
      "web": {
-      "url": "audio/om/om-wadi-darbat.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 32.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -937,8 +1003,12 @@
     "ar": {
      "file": "audio/om/om-nizwa-fort.opus",
      "webFile": true,
+     "duration": 32.9,
      "web": {
-      "url": "audio/om/om-nizwa-fort.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 32.9,
+      "spriteEndSec": 65.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1005,8 +1075,12 @@
     "ar": {
      "file": "audio/om/om-jabrin-castle.opus",
      "webFile": true,
+     "duration": 31.7,
      "web": {
-      "url": "audio/om/om-jabrin-castle.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 65.8,
+      "spriteEndSec": 97.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1077,8 +1151,12 @@
     "ar": {
      "file": "audio/om/om-bahla-fort.opus",
      "webFile": true,
+     "duration": 34.0,
      "web": {
-      "url": "audio/om/om-bahla-fort.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 97.5,
+      "spriteEndSec": 131.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1145,8 +1223,12 @@
     "ar": {
      "file": "audio/om/om-khasab-castle.opus",
      "webFile": true,
+     "duration": 32.4,
      "web": {
-      "url": "audio/om/om-khasab-castle.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 131.5,
+      "spriteEndSec": 163.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1213,8 +1295,12 @@
     "ar": {
      "file": "audio/om/om-telegraph-island.opus",
      "webFile": true,
+     "duration": 31.6,
      "web": {
-      "url": "audio/om/om-telegraph-island.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 163.9,
+      "spriteEndSec": 195.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1281,8 +1367,12 @@
     "ar": {
      "file": "audio/om/om-musandam-fjords.opus",
      "webFile": true,
+     "duration": 34.2,
      "web": {
-      "url": "audio/om/om-musandam-fjords.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 195.5,
+      "spriteEndSec": 229.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1349,8 +1439,12 @@
     "ar": {
      "file": "audio/om/om-rustaq-fort.opus",
      "webFile": true,
+     "duration": 33.0,
      "web": {
-      "url": "audio/om/om-rustaq-fort.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 229.7,
+      "spriteEndSec": 262.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1417,8 +1511,12 @@
     "ar": {
      "file": "audio/om/om-nakhal-fort.opus",
      "webFile": true,
+     "duration": 31.4,
      "web": {
-      "url": "audio/om/om-nakhal-fort.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 262.7,
+      "spriteEndSec": 294.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1485,8 +1583,12 @@
     "ar": {
      "file": "audio/om/om-al-hazm-castle.opus",
      "webFile": true,
+     "duration": 31.0,
      "web": {
-      "url": "audio/om/om-al-hazm-castle.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 294.1,
+      "spriteEndSec": 325.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1553,8 +1655,12 @@
     "ar": {
      "file": "audio/om/om-wadi-shab.opus",
      "webFile": true,
+     "duration": 31.6,
      "web": {
-      "url": "audio/om/om-wadi-shab.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 325.1,
+      "spriteEndSec": 356.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1621,8 +1727,12 @@
     "ar": {
      "file": "audio/om/om-ras-al-jinz.opus",
      "webFile": true,
+     "duration": 30.3,
      "web": {
-      "url": "audio/om/om-ras-al-jinz.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 356.7,
+      "spriteEndSec": 387.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1683,8 +1793,12 @@
     "ar": {
      "file": "audio/om/om-sur-dhow-yard.opus",
      "webFile": true,
+     "duration": 33.1,
      "web": {
-      "url": "audio/om/om-sur-dhow-yard.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 33.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1753,8 +1867,12 @@
     "ar": {
      "file": "audio/om/om-al-bustan-palace-hotel.opus",
      "webFile": true,
+     "duration": 30.3,
      "web": {
-      "url": "audio/om/om-al-bustan-palace-hotel.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 33.1,
+      "spriteEndSec": 63.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1821,8 +1939,12 @@
     "ar": {
      "file": "audio/om/om-shangri-la-barr-al-jissah.opus",
      "webFile": true,
+     "duration": 26.8,
      "web": {
-      "url": "audio/om/om-shangri-la-barr-al-jissah.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 63.4,
+      "spriteEndSec": 90.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1889,8 +2011,12 @@
     "ar": {
      "file": "audio/om/om-the-chedi-muscat.opus",
      "webFile": true,
+     "duration": 26.8,
      "web": {
-      "url": "audio/om/om-the-chedi-muscat.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 90.2,
+      "spriteEndSec": 117.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1945,8 +2071,12 @@
     "ar": {
      "file": "audio/om/om-w-muscat.opus",
      "webFile": true,
+     "duration": 27.8,
      "web": {
-      "url": "audio/om/om-w-muscat.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 117.0,
+      "spriteEndSec": 144.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2013,8 +2143,12 @@
     "ar": {
      "file": "audio/om/om-anantara-jabal-akhdar.opus",
      "webFile": true,
+     "duration": 28.9,
      "web": {
-      "url": "audio/om/om-anantara-jabal-akhdar.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 144.8,
+      "spriteEndSec": 173.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2057,13 +2191,24 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "images": [],
+   "images": [
+    {
+     "url": "https://shabiba.eu-central-1.linodeobjects.com/2023/03/1679925300-tXzym8mQta6Y.jpe",
+     "author": "timesofoman.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://timesofoman.com/article/128736-salalah-rotana-resort-the-jewel-of-hawana-salalah"
+    }
+   ],
    "audio": {
     "ar": {
      "file": "audio/om/om-salalah-rotana-resort.opus",
      "webFile": true,
+     "duration": 30.5,
      "web": {
-      "url": "audio/om/om-salalah-rotana-resort.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 173.7,
+      "spriteEndSec": 204.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2092,7 +2237,14 @@
     "افتتح عام 2024 في الموج مسقط",
     "مطبخ إيطالي معاصر"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.prod.website-files.com/663b4cec597aff1c40091176/66ea8270d3f578eb9974df49_ROBERTO'S_MUSCAT_DAYTIME_TERRACE.png",
+     "author": "robertosmuscat.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://robertosmuscat.com"
+    }
+   ],
    "sources": [
     {
      "name": "World Culinary Awards — Winners 2025",
@@ -2121,8 +2273,12 @@
     "ar": {
      "file": "audio/om/om-robertos.opus",
      "webFile": true,
+     "duration": 20.7,
      "web": {
-      "url": "audio/om/om-robertos.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 204.2,
+      "spriteEndSec": 224.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2149,7 +2305,14 @@
     "في فندق دبليو مسقط",
     "مطبخ صيني مستوحى من شنغهاي"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.thediningexperience.org/wp-content/20230127-Muscat-BaBan@WMuscat-20.jpg",
+     "author": "www.thediningexperience.org",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.thediningexperience.org/?p=44504"
+    }
+   ],
    "sources": [
     {
      "name": "The National — World Culinary Awards 2024",
@@ -2174,8 +2337,12 @@
     "ar": {
      "file": "audio/om/om-ba-ban.opus",
      "webFile": true,
+     "duration": 17.0,
      "web": {
-      "url": "audio/om/om-ba-ban.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 224.9,
+      "spriteEndSec": 241.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2202,7 +2369,14 @@
     "في جميرا مسقط باي",
     "أجواء منتجع ساحلي"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.jumeirah.com/api/public/content/6634e67608064682a780307b45619454?v=fe7649cb",
+     "author": "www.jumeirah.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.jumeirah.com/en/stay/oman/jumeirah-muscat-bay/dining/peridot"
+    }
+   ],
    "sources": [
     {
      "name": "World Culinary Awards — Winners 2025",
@@ -2231,8 +2405,12 @@
     "ar": {
      "file": "audio/om/om-peridot.opus",
      "webFile": true,
+     "duration": 18.7,
      "web": {
-      "url": "audio/om/om-peridot.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 241.9,
+      "spriteEndSec": 260.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2241,7 +2419,14 @@
  "audio": {
   "ar": {
    "file": "audio/om/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 46.2,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 46.2,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

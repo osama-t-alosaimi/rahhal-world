@@ -176,7 +176,14 @@
    "audio": {
     "ar": {
      "file": "audio/no/region-oslo.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 28.4,
+      "spriteEndSec": 42.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -233,7 +240,14 @@
    "audio": {
     "ar": {
      "file": "audio/no/region-vestland.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 14.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 42.2,
+      "spriteEndSec": 56.3,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -290,7 +304,14 @@
    "audio": {
     "ar": {
      "file": "audio/no/region-more-og-romsdal.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 56.3,
+      "spriteEndSec": 68.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -347,7 +368,14 @@
    "audio": {
     "ar": {
      "file": "audio/no/region-trondelag.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 68.6,
+      "spriteEndSec": 81.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -404,7 +432,14 @@
    "audio": {
     "ar": {
      "file": "audio/no/region-rogaland.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 81.6,
+      "spriteEndSec": 93.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -461,7 +496,14 @@
    "audio": {
     "ar": {
      "file": "audio/no/region-nordland.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 10.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 93.4,
+      "spriteEndSec": 103.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -518,7 +560,14 @@
    "audio": {
     "ar": {
      "file": "audio/no/region-troms.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 103.8,
+      "spriteEndSec": 115.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -575,7 +624,14 @@
    "audio": {
     "ar": {
      "file": "audio/no/region-finnmark.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 11.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 115.6,
+      "spriteEndSec": 126.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -637,8 +693,12 @@
     "ar": {
      "file": "audio/no/no-oslo-opera-house.opus",
      "webFile": true,
+     "duration": 23.4,
      "web": {
-      "url": "audio/no/no-oslo-opera-house.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 126.9,
+      "spriteEndSec": 150.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -699,8 +759,12 @@
     "ar": {
      "file": "audio/no/no-vigeland-park.opus",
      "webFile": true,
+     "duration": 22.7,
      "web": {
-      "url": "audio/no/no-vigeland-park.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 150.3,
+      "spriteEndSec": 173.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -761,8 +825,12 @@
     "ar": {
      "file": "audio/no/no-akershus-fortress.opus",
      "webFile": true,
+     "duration": 22.8,
      "web": {
-      "url": "audio/no/no-akershus-fortress.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 173.0,
+      "spriteEndSec": 195.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -823,8 +891,12 @@
     "ar": {
      "file": "audio/no/no-bryggen-bergen.opus",
      "webFile": true,
+     "duration": 25.2,
      "web": {
-      "url": "audio/no/no-bryggen-bergen.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 25.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -885,8 +957,12 @@
     "ar": {
      "file": "audio/no/no-naeroyfjord.opus",
      "webFile": true,
+     "duration": 25.1,
      "web": {
-      "url": "audio/no/no-naeroyfjord.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 25.2,
+      "spriteEndSec": 50.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -947,8 +1023,12 @@
     "ar": {
      "file": "audio/no/no-urnes-stave-church.opus",
      "webFile": true,
+     "duration": 23.9,
      "web": {
-      "url": "audio/no/no-urnes-stave-church.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 50.3,
+      "spriteEndSec": 74.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1009,8 +1089,12 @@
     "ar": {
      "file": "audio/no/no-geirangerfjord.opus",
      "webFile": true,
+     "duration": 24.1,
      "web": {
-      "url": "audio/no/no-geirangerfjord.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 74.2,
+      "spriteEndSec": 98.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1071,8 +1155,12 @@
     "ar": {
      "file": "audio/no/no-trollstigen.opus",
      "webFile": true,
+     "duration": 21.6,
      "web": {
-      "url": "audio/no/no-trollstigen.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 98.3,
+      "spriteEndSec": 119.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1133,8 +1221,12 @@
     "ar": {
      "file": "audio/no/no-nidaros-cathedral.opus",
      "webFile": true,
+     "duration": 24.6,
      "web": {
-      "url": "audio/no/no-nidaros-cathedral.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 119.9,
+      "spriteEndSec": 144.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1195,8 +1287,12 @@
     "ar": {
      "file": "audio/no/no-roros.opus",
      "webFile": true,
+     "duration": 26.4,
      "web": {
-      "url": "audio/no/no-roros.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 144.5,
+      "spriteEndSec": 170.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1257,8 +1353,12 @@
     "ar": {
      "file": "audio/no/no-reine-lofoten.opus",
      "webFile": true,
+     "duration": 24.8,
      "web": {
-      "url": "audio/no/no-reine-lofoten.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 170.9,
+      "spriteEndSec": 195.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1319,8 +1419,12 @@
     "ar": {
      "file": "audio/no/no-vega-archipelago.opus",
      "webFile": true,
+     "duration": 22.6,
      "web": {
-      "url": "audio/no/no-vega-archipelago.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 195.7,
+      "spriteEndSec": 218.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1381,8 +1485,12 @@
     "ar": {
      "file": "audio/no/no-arctic-cathedral.opus",
      "webFile": true,
+     "duration": 26.0,
      "web": {
-      "url": "audio/no/no-arctic-cathedral.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 218.3,
+      "spriteEndSec": 244.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1443,8 +1551,12 @@
     "ar": {
      "file": "audio/no/no-alta-rock-art.opus",
      "webFile": true,
+     "duration": 26.2,
      "web": {
-      "url": "audio/no/no-alta-rock-art.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 244.3,
+      "spriteEndSec": 270.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1505,8 +1617,12 @@
     "ar": {
      "file": "audio/no/no-north-cape.opus",
      "webFile": true,
+     "duration": 26.2,
      "web": {
-      "url": "audio/no/no-north-cape.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 270.5,
+      "spriteEndSec": 296.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1567,8 +1683,12 @@
     "ar": {
      "file": "audio/no/no-preikestolen.opus",
      "webFile": true,
+     "duration": 23.7,
      "web": {
-      "url": "audio/no/no-preikestolen.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 23.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1625,8 +1745,12 @@
     "ar": {
      "file": "audio/no/no-hotel-continental-oslo.opus",
      "webFile": true,
+     "duration": 28.0,
      "web": {
-      "url": "audio/no/no-hotel-continental-oslo.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 23.7,
+      "spriteEndSec": 51.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1681,8 +1805,12 @@
     "ar": {
      "file": "audio/no/no-grand-hotel-oslo.opus",
      "webFile": true,
+     "duration": 26.7,
      "web": {
-      "url": "audio/no/no-grand-hotel-oslo.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 51.7,
+      "spriteEndSec": 78.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1737,8 +1865,12 @@
     "ar": {
      "file": "audio/no/no-hotel-norge-bergen.opus",
      "webFile": true,
+     "duration": 27.8,
      "web": {
-      "url": "audio/no/no-hotel-norge-bergen.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 78.4,
+      "spriteEndSec": 106.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1793,8 +1925,12 @@
     "ar": {
      "file": "audio/no/no-britannia-hotel-trondheim.opus",
      "webFile": true,
+     "duration": 27.2,
      "web": {
-      "url": "audio/no/no-britannia-hotel-trondheim.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 106.2,
+      "spriteEndSec": 133.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1849,8 +1985,12 @@
     "ar": {
      "file": "audio/no/no-scandic-ishavshotel-tromso.opus",
      "webFile": true,
+     "duration": 30.6,
      "web": {
-      "url": "audio/no/no-scandic-ishavshotel-tromso.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 133.4,
+      "spriteEndSec": 164.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1905,8 +2045,12 @@
     "ar": {
      "file": "audio/no/no-thon-hotel-lofoten.opus",
      "webFile": true,
+     "duration": 26.2,
      "web": {
-      "url": "audio/no/no-thon-hotel-lofoten.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 164.0,
+      "spriteEndSec": 190.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1961,8 +2105,12 @@
     "ar": {
      "file": "audio/no/no-hotel-union-geiranger.opus",
      "webFile": true,
+     "duration": 26.8,
      "web": {
-      "url": "audio/no/no-hotel-union-geiranger.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 190.2,
+      "spriteEndSec": 217.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2023,8 +2171,12 @@
     "ar": {
      "file": "audio/no/no-maaemo-oslo.opus",
      "webFile": true,
+     "duration": 39.7,
      "web": {
-      "url": "audio/no/no-maaemo-oslo.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 217.0,
+      "spriteEndSec": 256.7,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2053,7 +2205,14 @@
     "المطبخ: مطبخ نرويجي معاصر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.aperitif.no/storage/image/core_files/2024/1/28/e81ae0fbf3ddea0f834711e1d58348a0/jpg/aperitif/article_details_medium/Renaa_juni_6.jpg",
+     "author": "www.aperitif.no",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.aperitif.no/artikler/renaa-vinkelneriets-norske-hoyborg%2C532407"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Nordic Countries 2026 (Visit Norway)",
@@ -2076,8 +2235,12 @@
     "ar": {
      "file": "audio/no/no-re-naa-stavanger.opus",
      "webFile": true,
+     "duration": 42.1,
      "web": {
-      "url": "audio/no/no-re-naa-stavanger.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 256.7,
+      "spriteEndSec": 298.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2106,7 +2269,14 @@
     "المطبخ: مطبخ نرويجي غربي معاصر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://en.visitbergen.com/imageresizer/?image=%2Fdmsimgs%2FGaptrast_2_1016976979.jpg&action=ProductDetailExtraLargeNew",
+     "author": "en.visitbergen.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://en.visitbergen.com/food-and-drink/gaptrast-restaurant-p7557283"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Nordic Countries 2026 (Visit Norway)",
@@ -2129,8 +2299,12 @@
     "ar": {
      "file": "audio/no/no-gaptrast-bergen.opus",
      "webFile": true,
+     "duration": 41.2,
      "web": {
-      "url": "audio/no/no-gaptrast-bergen.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 298.8,
+      "spriteEndSec": 340.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2139,7 +2313,14 @@
  "audio": {
   "ar": {
    "file": "audio/no/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 28.4,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 28.4,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }

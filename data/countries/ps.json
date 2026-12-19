@@ -160,6 +160,19 @@
      "title": "الكعك بالسمسم والمقلوبة",
      "text": "كعك القدس بالسمسم فطور المدينة الشهير، وتحضر المقلوبة والمسخن في البيوت والمطاعم القديمة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ps/region-jerusalem.opus",
+     "webFile": true,
+     "duration": 11.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 28.9,
+      "spriteEndSec": 40.0,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -210,6 +223,19 @@
     "food": {
      "title": "المسخن والقدرة",
      "text": "يحضر المسخن بالدجاج والبصل وزيت الزيتون، وتشتهر المنطقة بالقدرة والمشاوي والحلويات الشرقية."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ps/region-bethlehem.opus",
+     "webFile": true,
+     "duration": 8.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 40.0,
+      "spriteEndSec": 48.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -262,6 +288,19 @@
      "title": "القدرة الخليلية",
      "text": "القدرة بالأرز واللحم في قدور فخارية أشهر أطباق الخليل، إلى جانب عنبها ودبسها المشهور."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ps/region-hebron.opus",
+     "webFile": true,
+     "duration": 8.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 48.8,
+      "spriteEndSec": 57.2,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -312,6 +351,19 @@
     "food": {
      "title": "الكنافة النابلسية",
      "text": "الكنافة بالجبن البلدي والقطر أشهر حلويات فلسطين، ويحضر المسخن والزرب في المنطقة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ps/region-nablus.opus",
+     "webFile": true,
+     "duration": 8.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 57.2,
+      "spriteEndSec": 65.9,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -364,6 +416,19 @@
      "title": "تمر المجهول",
      "text": "تشتهر أريحا بتمر المجهول والموز والحمضيات، وتحضر أطباق الخضار والسمك النهري من الأردن."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ps/region-jericho.opus",
+     "webFile": true,
+     "duration": 8.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 65.9,
+      "spriteEndSec": 74.4,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -415,6 +480,19 @@
      "title": "السمك والفلفل الحار",
      "text": "تشتهر غزة بأطباق السمك والصيادية والفلفل الأحمر الحار، وبسلطة الدقة الغزية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ps/region-gaza.opus",
+     "webFile": true,
+     "duration": 7.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 74.4,
+      "spriteEndSec": 82.2,
+      "spritePublishedInRepo": true
+     }
+    }
    }
   },
   {
@@ -465,6 +543,19 @@
     "food": {
      "title": "المسخن والزيتون",
      "text": "يحضر المسخن بزيت زيتون التلال المحيطة، وتشتهر المنطقة بالعنب والتين والزيتون."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/ps/region-ramallah.opus",
+     "webFile": true,
+     "duration": 9.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 82.2,
+      "spriteEndSec": 91.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -531,7 +622,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-dome-of-the-rock.opus",
+     "webFile": true,
+     "duration": 37.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 91.4,
+      "spriteEndSec": 128.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-holy-sepulchre",
@@ -594,7 +698,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-holy-sepulchre.opus",
+     "webFile": true,
+     "duration": 34.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 128.4,
+      "spriteEndSec": 162.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-church-of-nativity",
@@ -657,7 +774,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-church-of-nativity.opus",
+     "webFile": true,
+     "duration": 31.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 162.8,
+      "spriteEndSec": 194.4,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-mar-saba",
@@ -716,7 +846,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-mar-saba.opus",
+     "webFile": true,
+     "duration": 31.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 194.4,
+      "spriteEndSec": 225.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-ibrahimi-mosque",
@@ -779,7 +922,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-ibrahimi-mosque.opus",
+     "webFile": true,
+     "duration": 32.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 32.3,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-hebron-old-city",
@@ -842,7 +998,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-hebron-old-city.opus",
+     "webFile": true,
+     "duration": 33.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 32.3,
+      "spriteEndSec": 65.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-nablus-old-city",
@@ -901,7 +1070,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-nablus-old-city.opus",
+     "webFile": true,
+     "duration": 34.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 65.6,
+      "spriteEndSec": 100.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-jacobs-well",
@@ -960,7 +1142,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-jacobs-well.opus",
+     "webFile": true,
+     "duration": 33.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 100.5,
+      "spriteEndSec": 133.9,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-hisham-palace",
@@ -1019,7 +1214,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-hisham-palace.opus",
+     "webFile": true,
+     "duration": 35.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 133.9,
+      "spriteEndSec": 169.5,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-tell-es-sultan",
@@ -1082,7 +1290,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-tell-es-sultan.opus",
+     "webFile": true,
+     "duration": 32.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 169.5,
+      "spriteEndSec": 201.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-omari-mosque-gaza",
@@ -1141,7 +1362,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-omari-mosque-gaza.opus",
+     "webFile": true,
+     "duration": 37.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 201.8,
+      "spriteEndSec": 239.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-qasr-al-basha",
@@ -1200,7 +1434,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-qasr-al-basha.opus",
+     "webFile": true,
+     "duration": 33.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 239.2,
+      "spriteEndSec": 273.1,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-darwish-museum",
@@ -1259,7 +1506,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-darwish-museum.opus",
+     "webFile": true,
+     "duration": 36.7,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 273.1,
+      "spriteEndSec": 309.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-birzeit-old-town",
@@ -1312,7 +1572,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-birzeit-old-town.opus",
+     "webFile": true,
+     "duration": 33.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 309.8,
+      "spriteEndSec": 342.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1369,7 +1642,20 @@
    "officialUrl": "https://www.americancolony.com",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-american-colony.opus",
+     "webFile": true,
+     "duration": 14.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 342.8,
+      "spriteEndSec": 357.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-jacir-palace",
@@ -1413,7 +1699,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-jacir-palace.opus",
+     "webFile": true,
+     "duration": 12.9,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 357.7,
+      "spriteEndSec": 370.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-grand-park-ramallah",
@@ -1444,7 +1743,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-grand-park-ramallah.opus",
+     "webFile": true,
+     "duration": 11.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 11.8,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-al-yasmeen-nablus",
@@ -1475,7 +1787,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-al-yasmeen-nablus.opus",
+     "webFile": true,
+     "duration": 10.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-3.opus.b64",
+      "spriteStartSec": 11.8,
+      "spriteEndSec": 22.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-oasis-jericho",
@@ -1495,7 +1820,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.oasis-jericho.ps///web_media/images/cache/10308-3_png_0_0_cover_100.jpg",
+     "author": "www.oasis-jericho.ps",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.oasis-jericho.ps/"
+    }
+   ],
    "sources": [],
    "stars": null,
    "amenities": [],
@@ -1506,7 +1838,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-oasis-jericho.opus",
+     "webFile": true,
+     "duration": 13.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-3.opus.b64",
+      "spriteStartSec": 22.6,
+      "spriteEndSec": 35.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-al-mashtal-gaza",
@@ -1556,7 +1901,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-al-mashtal-gaza.opus",
+     "webFile": true,
+     "duration": 10.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-3.opus.b64",
+      "spriteStartSec": 35.6,
+      "spriteEndSec": 45.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-queen-plaza-hebron",
@@ -1576,7 +1934,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.tripening.com/api/product-images/hotels/37cc37a6-a782-4d0b-ad7f-3eae1fc09b34",
+     "author": "www.tripening.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.tripening.com/hotels/ps-hbn-hebron/6586479-queen-plaza-hotel"
+    }
+   ],
    "sources": [],
    "stars": null,
    "amenities": [],
@@ -1587,7 +1952,20 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-queen-plaza-hebron.opus",
+     "webFile": true,
+     "duration": 12.4,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-3.opus.b64",
+      "spriteStartSec": 45.6,
+      "spriteEndSec": 58.0,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1640,7 +2018,20 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-fawda.opus",
+     "webFile": true,
+     "duration": 21.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-3.opus.b64",
+      "spriteStartSec": 58.0,
+      "spriteEndSec": 79.6,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-abu-shukri",
@@ -1664,7 +2055,14 @@
     "على طريق الآلام في البلدة القديمة",
     "حمص طازج يومياً"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/150006_jerusalem_-_old_city_abu_shukri_hummus_PikiWiki_Israel.jpg/1280px-150006_jerusalem_-_old_city_abu_shukri_hummus_PikiWiki_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "שלמה רודד",
+     "license": "CC BY 2.5",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:150006_jerusalem_-_old_city_abu_shukri_hummus_PikiWiki_Israel.jpg"
+    }
+   ],
    "sources": [
     {
      "name": "Gulf News — The best hummus in Palestine",
@@ -1684,7 +2082,20 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-abu-shukri.opus",
+     "webFile": true,
+     "duration": 20.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-3.opus.b64",
+      "spriteStartSec": 79.6,
+      "spriteEndSec": 100.2,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   },
   {
    "id": "ps-darna",
@@ -1708,7 +2119,14 @@
     "مطبخ متوسطي وفلسطيني",
     "مذكور في أدلة مطاعم رام الله"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://itin-dev.wanderlogstatic.com/freeImage/4PEVxvWmaelo3Pf8hOcfov8NDuEQxHXh",
+     "author": "wanderlog.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://wanderlog.com/place/details/1449754/darna-restaurant"
+    }
+   ],
    "sources": [
     {
      "name": "Darna Restaurant (official)",
@@ -1732,7 +2150,33 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/ps/ps-darna.opus",
+     "webFile": true,
+     "duration": 17.5,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-3.opus.b64",
+      "spriteStartSec": 100.2,
+      "spriteEndSec": 117.7,
+      "spritePublishedInRepo": true
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/ps/country.opus",
+   "webFile": true,
+   "duration": 28.9,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 28.9,
+    "spritePublishedInRepo": true
+   }
+  }
+ }
 }

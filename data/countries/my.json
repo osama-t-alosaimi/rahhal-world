@@ -172,7 +172,14 @@
    "audio": {
     "ar": {
      "file": "audio/my/region-kuala-lumpur.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 15.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-1.opus.b64",
+      "spriteStartSec": 32.8,
+      "spriteEndSec": 48.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -229,7 +236,14 @@
    "audio": {
     "ar": {
      "file": "audio/my/region-selangor-putrajaya.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.8,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-1.opus.b64",
+      "spriteStartSec": 48.4,
+      "spriteEndSec": 62.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -286,7 +300,14 @@
    "audio": {
     "ar": {
      "file": "audio/my/region-penang.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 15.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-1.opus.b64",
+      "spriteStartSec": 62.2,
+      "spriteEndSec": 77.2,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -343,7 +364,14 @@
    "audio": {
     "ar": {
      "file": "audio/my/region-malacca.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.3,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-1.opus.b64",
+      "spriteStartSec": 77.2,
+      "spriteEndSec": 89.5,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -393,7 +421,14 @@
    "audio": {
     "ar": {
      "file": "audio/my/region-kedah-langkawi.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.1,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-1.opus.b64",
+      "spriteStartSec": 89.5,
+      "spriteEndSec": 101.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -443,7 +478,14 @@
    "audio": {
     "ar": {
      "file": "audio/my/region-pahang.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 13.0,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-1.opus.b64",
+      "spriteStartSec": 101.6,
+      "spriteEndSec": 114.6,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -500,7 +542,14 @@
    "audio": {
     "ar": {
      "file": "audio/my/region-sabah.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.2,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-1.opus.b64",
+      "spriteStartSec": 114.6,
+      "spriteEndSec": 126.8,
+      "spritePublishedInRepo": true
+     }
     }
    }
   },
@@ -557,7 +606,14 @@
    "audio": {
     "ar": {
      "file": "audio/my/region-sarawak.opus",
-     "webFile": true
+     "webFile": true,
+     "duration": 12.6,
+     "web": {
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-1.opus.b64",
+      "spriteStartSec": 126.8,
+      "spriteEndSec": 139.4,
+      "spritePublishedInRepo": true
+     }
     }
    }
   }
@@ -628,8 +684,12 @@
     "ar": {
      "file": "audio/my/my-petronas-towers.opus",
      "webFile": true,
+     "duration": 26.5,
      "web": {
-      "url": "audio/my/my-petronas-towers.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-1.opus.b64",
+      "spriteStartSec": 139.4,
+      "spriteEndSec": 165.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -699,8 +759,12 @@
     "ar": {
      "file": "audio/my/my-kl-tower.opus",
      "webFile": true,
+     "duration": 18.4,
      "web": {
-      "url": "audio/my/my-kl-tower.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-1.opus.b64",
+      "spriteStartSec": 165.9,
+      "spriteEndSec": 184.3,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -770,8 +834,12 @@
     "ar": {
      "file": "audio/my/my-batu-caves.opus",
      "webFile": true,
+     "duration": 23.5,
      "web": {
-      "url": "audio/my/my-batu-caves.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-1.opus.b64",
+      "spriteStartSec": 184.3,
+      "spriteEndSec": 207.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -841,8 +909,12 @@
     "ar": {
      "file": "audio/my/my-putra-mosque.opus",
      "webFile": true,
+     "duration": 24.5,
      "web": {
-      "url": "audio/my/my-putra-mosque.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-2.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 24.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -912,8 +984,12 @@
     "ar": {
      "file": "audio/my/my-george-town.opus",
      "webFile": true,
+     "duration": 25.5,
      "web": {
-      "url": "audio/my/my-george-town.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-2.opus.b64",
+      "spriteStartSec": 24.5,
+      "spriteEndSec": 50.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -983,8 +1059,12 @@
     "ar": {
      "file": "audio/my/my-kek-lok-si.opus",
      "webFile": true,
+     "duration": 24.6,
      "web": {
-      "url": "audio/my/my-kek-lok-si.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-2.opus.b64",
+      "spriteStartSec": 50.0,
+      "spriteEndSec": 74.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1054,8 +1134,12 @@
     "ar": {
      "file": "audio/my/my-a-famosa.opus",
      "webFile": true,
+     "duration": 25.3,
      "web": {
-      "url": "audio/my/my-a-famosa.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-2.opus.b64",
+      "spriteStartSec": 74.6,
+      "spriteEndSec": 99.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1118,8 +1202,12 @@
     "ar": {
      "file": "audio/my/my-stadthuys.opus",
      "webFile": true,
+     "duration": 23.3,
      "web": {
-      "url": "audio/my/my-stadthuys.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-2.opus.b64",
+      "spriteStartSec": 99.9,
+      "spriteEndSec": 123.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1189,8 +1277,12 @@
     "ar": {
      "file": "audio/my/my-langkawi-sky-bridge.opus",
      "webFile": true,
+     "duration": 20.0,
      "web": {
-      "url": "audio/my/my-langkawi-sky-bridge.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-2.opus.b64",
+      "spriteStartSec": 123.2,
+      "spriteEndSec": 143.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1260,8 +1352,12 @@
     "ar": {
      "file": "audio/my/my-cameron-highlands.opus",
      "webFile": true,
+     "duration": 22.6,
      "web": {
-      "url": "audio/my/my-cameron-highlands.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-2.opus.b64",
+      "spriteStartSec": 143.2,
+      "spriteEndSec": 165.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1331,8 +1427,12 @@
     "ar": {
      "file": "audio/my/my-mount-kinabalu.opus",
      "webFile": true,
+     "duration": 19.7,
      "web": {
-      "url": "audio/my/my-mount-kinabalu.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-2.opus.b64",
+      "spriteStartSec": 165.8,
+      "spriteEndSec": 185.5,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1395,8 +1495,12 @@
     "ar": {
      "file": "audio/my/my-sepilok.opus",
      "webFile": true,
+     "duration": 19.4,
      "web": {
-      "url": "audio/my/my-sepilok.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-2.opus.b64",
+      "spriteStartSec": 185.5,
+      "spriteEndSec": 204.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1466,8 +1570,12 @@
     "ar": {
      "file": "audio/my/my-gunung-mulu.opus",
      "webFile": true,
+     "duration": 20.9,
      "web": {
-      "url": "audio/my/my-gunung-mulu.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-2.opus.b64",
+      "spriteStartSec": 204.9,
+      "spriteEndSec": 225.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1537,8 +1645,12 @@
     "ar": {
      "file": "audio/my/my-kuching-waterfront.opus",
      "webFile": true,
+     "duration": 22.0,
      "web": {
-      "url": "audio/my/my-kuching-waterfront.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-2.opus.b64",
+      "spriteStartSec": 225.8,
+      "spriteEndSec": 247.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1601,8 +1713,12 @@
     "ar": {
      "file": "audio/my/my-mandarin-oriental-kl.opus",
      "webFile": true,
+     "duration": 26.3,
      "web": {
-      "url": "audio/my/my-mandarin-oriental-kl.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-2.opus.b64",
+      "spriteStartSec": 247.8,
+      "spriteEndSec": 274.1,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1657,8 +1773,12 @@
     "ar": {
      "file": "audio/my/my-traders-kl.opus",
      "webFile": true,
+     "duration": 25.8,
      "web": {
-      "url": "audio/my/my-traders-kl.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-3.opus.b64",
+      "spriteStartSec": 0.0,
+      "spriteEndSec": 25.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1714,8 +1834,12 @@
     "ar": {
      "file": "audio/my/my-eastern-oriental-penang.opus",
      "webFile": true,
+     "duration": 28.0,
      "web": {
-      "url": "audio/my/my-eastern-oriental-penang.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-3.opus.b64",
+      "spriteStartSec": 25.8,
+      "spriteEndSec": 53.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1742,7 +1866,14 @@
     "ضمن منطقة ملقا",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://casadelrio-melaka.com/wp-content/uploads/2024/10/Group-285-e1729670816281-1024x553.jpg",
+     "author": "casadelrio-melaka.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://casadelrio-melaka.com/blog/things-to-do-in-malacca-from-city-landmarks-to-riverside-strolls"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Malacca City",
@@ -1763,8 +1894,12 @@
     "ar": {
      "file": "audio/my/my-casa-del-rio-melaka.opus",
      "webFile": true,
+     "duration": 26.6,
      "web": {
-      "url": "audio/my/my-casa-del-rio-melaka.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-3.opus.b64",
+      "spriteStartSec": 53.8,
+      "spriteEndSec": 80.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1820,8 +1955,12 @@
     "ar": {
      "file": "audio/my/my-datai-langkawi.opus",
      "webFile": true,
+     "duration": 28.5,
      "web": {
-      "url": "audio/my/my-datai-langkawi.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-3.opus.b64",
+      "spriteStartSec": 80.4,
+      "spriteEndSec": 108.9,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1848,7 +1987,14 @@
     "ضمن منطقة صباح",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://sitecore-cd.shangri-la.com/-/media/Shangri-La/kotakinabalu_rasariaresort/local-guide/exploring-sabah/RRR_AboutUs_ExploreSabah_1920x940/231102_RRR_AboutUs.jpg",
+     "author": "www.shangri-la.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.shangri-la.com/kotakinabalu/rasariaresort/about/?exploreCity=explore-kotakinabalu&urlAlias=transportation"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Kota Kinabalu",
@@ -1869,8 +2015,12 @@
     "ar": {
      "file": "audio/my/my-shangri-la-rasa-ria.opus",
      "webFile": true,
+     "duration": 27.9,
      "web": {
-      "url": "audio/my/my-shangri-la-rasa-ria.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-3.opus.b64",
+      "spriteStartSec": 108.9,
+      "spriteEndSec": 136.8,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1897,7 +2047,14 @@
     "ضمن منطقة سراوق",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://bizandleisure.com/wp-content/uploads/2023/12/BIZLeisure-Hilton-Kuching-Exterior.jpeg",
+     "author": "bizandleisure.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://bizandleisure.com/2024/01/exclusive-interview-with-general-manager-of-hilton-kuching-adrian-teh/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Kuching",
@@ -1918,8 +2075,12 @@
     "ar": {
      "file": "audio/my/my-hilton-kuching.opus",
      "webFile": true,
+     "duration": 26.2,
      "web": {
-      "url": "audio/my/my-hilton-kuching.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-3.opus.b64",
+      "spriteStartSec": 136.8,
+      "spriteEndSec": 163.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1946,7 +2107,14 @@
     "ضمن منطقة باهانغ",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cameronhighlandsinfo.com/hotels/cameron_highlands_resort/images/wwb_img109.jpg",
+     "author": "cameronhighlandsinfo.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://cameronhighlandsinfo.com/hotels/cameron_highlands_resort/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Tanah Rata",
@@ -1967,8 +2135,12 @@
     "ar": {
      "file": "audio/my/my-cameron-highlands-resort.opus",
      "webFile": true,
+     "duration": 26.2,
      "web": {
-      "url": "audio/my/my-cameron-highlands-resort.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-3.opus.b64",
+      "spriteStartSec": 163.0,
+      "spriteEndSec": 189.2,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1999,7 +2171,14 @@
     "المطبخ: مطبخ ماليزي معاصر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.panasm.com/wp-content/uploads/2025/05/Dewakan-KL-4.jpg",
+     "author": "www.panasm.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.panasm.com/dewakan/"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Kuala Lumpur & Penang",
@@ -2022,8 +2201,12 @@
     "ar": {
      "file": "audio/my/my-dewakan-kuala-lumpur.opus",
      "webFile": true,
+     "duration": 33.8,
      "web": {
-      "url": "audio/my/my-dewakan-kuala-lumpur.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-3.opus.b64",
+      "spriteStartSec": 189.2,
+      "spriteEndSec": 223.0,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2075,8 +2258,12 @@
     "ar": {
      "file": "audio/my/my-beta-kuala-lumpur.opus",
      "webFile": true,
+     "duration": 32.4,
      "web": {
-      "url": "audio/my/my-beta-kuala-lumpur.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-3.opus.b64",
+      "spriteStartSec": 223.0,
+      "spriteEndSec": 255.4,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2105,7 +2292,14 @@
     "المطبخ: مطبخ أوروبي معاصر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://benefitshare.s3.ap-southeast-5.amazonaws.com/MP/1181545_3_E.png",
+     "author": "benefitshare.com.my",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://benefitshare.com.my/business/restaurant-au-jardin"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Kuala Lumpur & Penang",
@@ -2128,8 +2322,12 @@
     "ar": {
      "file": "audio/my/my-au-jardin-penang.opus",
      "webFile": true,
+     "duration": 31.2,
      "web": {
-      "url": "audio/my/my-au-jardin-penang.opus"
+      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-3.opus.b64",
+      "spriteStartSec": 255.4,
+      "spriteEndSec": 286.6,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2138,7 +2336,14 @@
  "audio": {
   "ar": {
    "file": "audio/my/country.opus",
-   "webFile": true
+   "webFile": true,
+   "duration": 32.8,
+   "web": {
+    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/my-1.opus.b64",
+    "spriteStartSec": 0.0,
+    "spriteEndSec": 32.8,
+    "spritePublishedInRepo": true
+   }
   }
  }
 }
