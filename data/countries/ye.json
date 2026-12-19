@@ -19457,5 +19457,143 @@
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Mashnah_Waterfal_-_Ibb.jpg",
    "placeName": "شلال المشنة"
   }
+ ],
+ "restaurants": [
+  {
+   "id": "ye-al-shaibani",
+   "type": "restaurant",
+   "name": "مطعم الشيباني",
+   "nameEn": "Al-Shaibani Restaurant",
+   "region": "صنعاء",
+   "regionEn": "Sanaa",
+   "city": "صنعاء",
+   "cityEn": "Sanaa",
+   "category": "مطبخ يمني تقليدي",
+   "lat": 15.3054,
+   "lng": 44.1987,
+   "summary": "من أشهر أسماء المطاعم اليمنية في صنعاء، معروف بالفحسة والسلتة والأسماك.",
+   "summaryEn": "One of Sanaa's best-known Yemeni restaurant names, famed for fahsa, saltah and fish.",
+   "description": "يقدم الشيباني في شارع حدة بصنعاء أطباقاً يمنية تقليدية مثل الفحسة في أوانٍ حجرية والسلتة وخبز الرشوش والأسماك، في قاعات واسعة سريعة الخدمة.",
+   "history": "ارتبط اسم الشيباني ببلدة شيبان وبمهارة طهي السمك، وانتشرت مطاعم بهذا الاسم في صنعاء، وصارت جدران فرع حدة تعرض صور شخصيات تناولت الطعام فيه.",
+   "importance": "واجهة عملية للتعرف على المطبخ اليمني التقليدي في العاصمة.",
+   "facts": [
+    "في شارع حدة بصنعاء",
+    "مشهور بالفحسة والسلتة وخبز الرشوش",
+    "من أشهر أسماء المطاعم في اليمن بحسب أدلة الطعام"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "دليل مطاعم صنعاء (موضوع)",
+     "url": "https://travel.mawdoo3.com/s/%D9%85%D8%B7%D8%A7%D8%B9%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D8%AA%D8%B9%D8%B1%D9%81-%D8%A3%D8%B4%D9%87%D8%B1%D9%87%D8%A7"
+    },
+    {
+     "name": "iExplore — Yemen Food and Restaurants",
+     "url": "https://www.iexplore.com/travel-guides/middle-east/yemen/food-and-restaurants"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "YER",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "ye-remas",
+   "type": "restaurant",
+   "name": "مطاعم ريماس السياحية",
+   "nameEn": "Remas Tourist Restaurants",
+   "region": "صنعاء",
+   "regionEn": "Sanaa",
+   "city": "صنعاء",
+   "cityEn": "Sanaa",
+   "category": "مطبخ يمني وشرق أوسطي",
+   "lat": 15.32,
+   "lng": 44.21,
+   "summary": "من المطاعم المعروفة في صنعاء قرب حديقة السبعين، بأطباق يمنية وشرق أوسطية.",
+   "summaryEn": "A well-known Sanaa restaurant near Al-Sabeen Park serving Yemeni and Middle Eastern dishes.",
+   "description": "تقدم ريماس في صنعاء أطباقاً متنوعة على الوجبات الثلاث، تشمل أطباقاً شرق أوسطية ومأكولات بحرية وسندويشات ومشروبات، في موقع قرب حديقة السبعين.",
+   "history": "افتتحت مطاعم ريماس السياحية عام 2009 بحسب دليل مطاعم صنعاء، ووصفت بأنها من المطاعم الرائدة في اليمن.",
+   "importance": "خيار عائلي معروف في العاصمة ضمن أدلة المطاعم المحلية.",
+   "facts": [
+    "افتتحت عام 2009",
+    "قرب حديقة السبعين في صنعاء",
+    "أطباق شرق أوسطية ومأكولات بحرية"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "دليل مطاعم صنعاء (موضوع)",
+     "url": "https://travel.mawdoo3.com/s/%D9%85%D8%B7%D8%A7%D8%B9%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D8%AA%D8%B9%D8%B1%D9%81-%D8%A3%D8%B4%D9%87%D8%B1%D9%87%D8%A7"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "YER",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "ye-shawati-aden",
+   "type": "restaurant",
+   "name": "مطاعم شواطئ عدن السياحية",
+   "nameEn": "Shawati Aden Tourist Restaurants",
+   "region": "عدن",
+   "regionEn": "Aden",
+   "city": "عدن",
+   "cityEn": "Aden",
+   "category": "مطبخ يمني وبحري",
+   "lat": 12.8586,
+   "lng": 45.0037,
+   "summary": "مطعم سياحي معروف في الشيخ عثمان بعدن يقدم أطباقاً يمنية وبحرية.",
+   "summaryEn": "A known tourist restaurant in Sheikh Othman, Aden, serving Yemeni and seafood dishes.",
+   "description": "تقع مطاعم شواطئ عدن السياحية في مديرية الشيخ عثمان بعدن، وتقدم أطباقاً يمنية ومأكولات بحرية تناسب موقع عدن الساحلي.",
+   "history": "تدرج أدلة عدن المحلية المطعم ضمن مطاعم المدينة السياحية المعروفة في الشيخ عثمان.",
+   "importance": "يمثل مطبخ عدن الساحلي خارج العاصمة صنعاء.",
+   "facts": [
+    "في الشيخ عثمان بعدن",
+    "مطبخ يمني وبحري",
+    "من مطاعم عدن السياحية المدرجة في أدلة المدينة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "دليل عدن",
+     "url": "https://yemennewsgate.net/"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "YER",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  }
  ]
 }
