@@ -172,6 +172,12 @@
      "title": "السلمون وخبز الجاودار",
      "text": "سلمون مدخن ومشوي، وجبن بني (برونوست) على خبز، وقهوة قوية طوال اليوم."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/no/region-oslo.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -222,6 +228,12 @@
     "food": {
      "title": "سمك القد والمأكولات البحرية",
      "text": "سوق سمك بيرغن، وسمك قد وروبيان ومحار، وحساء سمك كريمي من الساحل."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/no/region-vestland.opus",
+     "webFile": true
     }
    }
   },
@@ -274,6 +286,12 @@
      "title": "سمك الباكالاو",
      "text": "سمك قد مجفف مملح (باكالاو) من كريستيانسوند، وأسماك ساحل الأطلسي."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/no/region-more-og-romsdal.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -324,6 +342,12 @@
     "food": {
      "title": "يخنة لحم الضأن",
      "text": "يخنة فاركول بالضأن والملفوف، وخبز مسطح، وأجبان مزارع الوسط."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/no/region-trondelag.opus",
+     "webFile": true
     }
    }
   },
@@ -376,6 +400,12 @@
      "title": "سمك الرنجة والسردين",
      "text": "رنجة وسردين ستافانغر المعلب تاريخياً، وأسماك بحر الشمال."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/no/region-rogaland.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -426,6 +456,12 @@
     "food": {
      "title": "سمك القد المجفف",
      "text": "سمك قد مجفف على رفوف خشبية في لوفوتن، وحساء سمك وكبد القد."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/no/region-nordland.opus",
+     "webFile": true
     }
    }
   },
@@ -478,6 +514,12 @@
      "title": "سمك وسرطان قطبي",
      "text": "سرطان ملكي وروبيان قطبي، وسمك هلبوت، وتوت شمالي بري."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/no/region-troms.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -528,6 +570,12 @@
     "food": {
      "title": "لحم الرنة والسرطان الملكي",
      "text": "لحم رنة سامي، وسرطان ملكي من كيركينيس، وسمك قد بارنتس."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/no/region-finnmark.opus",
+     "webFile": true
     }
    }
   }
@@ -584,7 +632,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-oslo-opera-house.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-oslo-opera-house.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-vigeland-park",
@@ -637,7 +694,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-vigeland-park.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-vigeland-park.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-akershus-fortress",
@@ -690,7 +756,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-akershus-fortress.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-akershus-fortress.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-bryggen-bergen",
@@ -743,7 +818,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-bryggen-bergen.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-bryggen-bergen.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-naeroyfjord",
@@ -796,7 +880,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-naeroyfjord.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-naeroyfjord.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-urnes-stave-church",
@@ -849,7 +942,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-urnes-stave-church.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-urnes-stave-church.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-geirangerfjord",
@@ -902,7 +1004,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-geirangerfjord.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-geirangerfjord.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-trollstigen",
@@ -955,7 +1066,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-trollstigen.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-trollstigen.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-nidaros-cathedral",
@@ -1008,7 +1128,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-nidaros-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-nidaros-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-roros",
@@ -1061,7 +1190,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-roros.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-roros.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-reine-lofoten",
@@ -1114,7 +1252,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-reine-lofoten.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-reine-lofoten.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-vega-archipelago",
@@ -1167,7 +1314,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-vega-archipelago.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-vega-archipelago.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-arctic-cathedral",
@@ -1220,7 +1376,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-arctic-cathedral.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-arctic-cathedral.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-alta-rock-art",
@@ -1273,7 +1438,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-alta-rock-art.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-alta-rock-art.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-north-cape",
@@ -1326,7 +1500,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-north-cape.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-north-cape.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-preikestolen",
@@ -1379,7 +1562,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-preikestolen.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-preikestolen.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1428,7 +1620,16 @@
    "officialUrl": "https://hotelcontinental.no/en/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-hotel-continental-oslo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-hotel-continental-oslo.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-grand-hotel-oslo",
@@ -1475,7 +1676,16 @@
    "officialUrl": "https://grand.no/en/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-grand-hotel-oslo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-grand-hotel-oslo.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-hotel-norge-bergen",
@@ -1522,7 +1732,16 @@
    "officialUrl": "https://www.scandichotels.com/en/hotels/hotel-norge-by-scandic",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-hotel-norge-bergen.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-hotel-norge-bergen.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-britannia-hotel-trondheim",
@@ -1569,7 +1788,16 @@
    "officialUrl": "https://britannia.no/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-britannia-hotel-trondheim.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-britannia-hotel-trondheim.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-scandic-ishavshotel-tromso",
@@ -1616,7 +1844,16 @@
    "officialUrl": "https://www.scandichotels.com/en/hotels/scandic-ishavshotel",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-scandic-ishavshotel-tromso.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-scandic-ishavshotel-tromso.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-thon-hotel-lofoten",
@@ -1663,7 +1900,16 @@
    "officialUrl": "https://www.thonhotels.com/hotels/norway/lofoten/thon-hotel-lofoten/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-thon-hotel-lofoten.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-thon-hotel-lofoten.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-hotel-union-geiranger",
@@ -1710,7 +1956,16 @@
    "officialUrl": "https://www.uniongeiranger.com/",
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-hotel-union-geiranger.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-hotel-union-geiranger.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1763,7 +2018,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-maaemo-oslo.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-maaemo-oslo.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-re-naa-stavanger",
@@ -1807,7 +2071,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-re-naa-stavanger.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-re-naa-stavanger.opus"
+     }
+    }
+   }
   },
   {
    "id": "no-gaptrast-bergen",
@@ -1851,7 +2124,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/no/no-gaptrast-bergen.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/no/no-gaptrast-bergen.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/no/country.opus",
+   "webFile": true
+  }
+ }
 }

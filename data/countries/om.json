@@ -168,6 +168,12 @@
      "title": "المأكولات",
      "text": "تشتهر مسقط بالمأكولات البحرية والمشواي (السمك المشوي) والحلوى العُمانية والقهوة بالهيل والتمر."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/om/region-muscat.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -218,6 +224,12 @@
     "food": {
      "title": "المأكولات",
      "text": "من أكلاتها المعجين والمضبي واللحم المشوي على الحجر، ويُعد اللبان الظفاري أشهر منتجاتها عالمياً."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/om/region-dhofar.opus",
+     "webFile": true
     }
    }
   },
@@ -270,6 +282,12 @@
      "title": "المأكولات",
      "text": "تشتهر بالشواء العُماني في الأعياد والهريس والتمر من واحاتها، وماء ورد الجبل الأخضر ورمانه."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/om/region-ad-dakhiliyah.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -320,6 +338,12 @@
     "food": {
      "title": "المأكولات",
      "text": "يعتمد مطبخها على السمك الطازج والروبيان والأرز المتبل، بحكم حياة البحر في الأخوار."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/om/region-musandam.opus",
+     "webFile": true
     }
    }
   },
@@ -372,6 +396,12 @@
      "title": "المأكولات",
      "text": "تشتهر بتمر النخيل والعسل الجبلي والمأكولات البحرية على ساحل بركاء والمصنعة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/om/region-south-al-batinah.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -422,6 +452,12 @@
     "food": {
      "title": "المأكولات",
      "text": "المشواي والسمك المجفف والأرز بالسمك من أكلات الساحل الشرقي، مع التمر والقهوة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/om/region-south-ash-sharqiyah.opus",
+     "webFile": true
     }
    }
   }
@@ -484,7 +520,16 @@
      "license": "CC0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sultan_Qaboos_Grand_Mosque_elevated_view.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-sultan-qaboos-grand-mosque.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-sultan-qaboos-grand-mosque.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-mutrah-fort",
@@ -543,7 +588,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Fuerte_de_Mutrah,_Om%C3%A1n,_2024-08-14,_DD_26.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-mutrah-fort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-mutrah-fort.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-royal-opera-house-muscat",
@@ -602,7 +656,16 @@
      "license": "CC BY 2.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Royal_Opera_House_Muscat,_Muscat,_Sultanate_of_Oman.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-royal-opera-house-muscat.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-royal-opera-house-muscat.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-al-baleed-archaeological-park",
@@ -665,7 +728,16 @@
      "license": "CC BY-SA 2.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Balid_Archeological_Park_3.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-al-baleed-archaeological-park.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-al-baleed-archaeological-park.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-mughsail-beach",
@@ -724,7 +796,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mughsail_beach.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-mughsail-beach.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-mughsail-beach.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-wadi-darbat",
@@ -783,7 +864,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Wadi_darbat,_cascatelle_08.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-wadi-darbat.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-wadi-darbat.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-nizwa-fort",
@@ -842,7 +932,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nizwa_Fort_-_Oman.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-nizwa-fort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-nizwa-fort.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-jabrin-castle",
@@ -901,7 +1000,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Jabrin_Castle_Oman_001.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-jabrin-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-jabrin-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-bahla-fort",
@@ -964,7 +1072,16 @@
      "license": "CC BY 2.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahla_Fort,_Oman_(36948538196).jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-bahla-fort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-bahla-fort.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-khasab-castle",
@@ -1023,7 +1140,16 @@
      "license": "CC0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Khasab_museum1.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-khasab-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-khasab-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-telegraph-island",
@@ -1082,7 +1208,16 @@
      "license": "CC BY-SA 3.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Telegraph_Island,_Kasab,_Oman.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-telegraph-island.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-telegraph-island.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-musandam-fjords",
@@ -1141,7 +1276,16 @@
      "license": "CC BY 2.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Dhow_trip_in_the_fjords_of_Musandam,_Oman_(36208102524).jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-musandam-fjords.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-musandam-fjords.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-rustaq-fort",
@@ -1200,7 +1344,16 @@
      "license": "CC BY-SA 2.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Rustaq_Fort_(2)_(27255509348).jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-rustaq-fort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-rustaq-fort.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-nakhal-fort",
@@ -1259,7 +1412,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nakhal_Fort_Sultanate_of_Oman_001.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-nakhal-fort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-nakhal-fort.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-al-hazm-castle",
@@ -1318,7 +1480,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Hazm_Castle_001.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-al-hazm-castle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-al-hazm-castle.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-wadi-shab",
@@ -1377,7 +1548,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Wadi_Shab,_Oman.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-wadi-shab.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-wadi-shab.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-ras-al-jinz",
@@ -1436,7 +1616,16 @@
      "license": "CC BY 2.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ras_al_Jinz_001_(30896830456).jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-ras-al-jinz.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-ras-al-jinz.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-sur-dhow-yard",
@@ -1489,7 +1678,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sur,_cantieri_navali_di_dhow,_porte_intagliate_01.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-sur-dhow-yard.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-sur-dhow-yard.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1550,7 +1748,16 @@
      "license": "CC BY 2.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ritz_Carlton_Al_Bustan_Palace_Hotel.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-al-bustan-palace-hotel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-al-bustan-palace-hotel.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-shangri-la-barr-al-jissah",
@@ -1609,7 +1816,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Shangri-La_Barr_Al_Jissah_Resort_%26_Spa_07.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-shangri-la-barr-al-jissah.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-shangri-la-barr-al-jissah.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-the-chedi-muscat",
@@ -1668,7 +1884,16 @@
      "license": "CC BY-SA 2.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Chedi_Muscat_Pool.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-the-chedi-muscat.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-the-chedi-muscat.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-w-muscat",
@@ -1715,7 +1940,16 @@
      "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:W_Muscat_Hotel.jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-w-muscat.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-w-muscat.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-anantara-jabal-akhdar",
@@ -1774,7 +2008,16 @@
      "license": "CC BY-SA 2.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Anantara_Hotel_(36720229783).jpg"
     }
-   ]
+   ],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-anantara-jabal-akhdar.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-anantara-jabal-akhdar.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-salalah-rotana-resort",
@@ -1814,7 +2057,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "images": []
+   "images": [],
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-salalah-rotana-resort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-salalah-rotana-resort.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1864,7 +2116,16 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-robertos.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-robertos.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-ba-ban",
@@ -1908,7 +2169,16 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-ba-ban.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-ba-ban.opus"
+     }
+    }
+   }
   },
   {
    "id": "om-peridot",
@@ -1956,7 +2226,22 @@
    "googleRating": null,
    "bookingStatus": null,
    "branchUrl": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/om/om-peridot.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/om/om-peridot.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/om/country.opus",
+   "webFile": true
+  }
+ }
 }

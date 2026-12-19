@@ -1,0 +1,1739 @@
+{
+ "code": "np",
+ "name": "نيبال",
+ "nameEn": "Nepal",
+ "capital": "كاتماندو",
+ "capitalEn": "Kathmandu",
+ "currency": "الروبية النيبالية (NPR)",
+ "language": "النيبالية",
+ "tagline": "هيمالايا وإيفرست ومعابد وادي كاتماندو وموطن بوذا",
+ "taglineEn": "Himalayas, Everest, Kathmandu Valley temples and Buddha's birthplace",
+ "about": "نيبال دولة في جنوب آسيا عاصمتها كاتماندو، عملتها الروبية النيبالية ولغتها الرسمية النيبالية. تمتد من سهول تيراي الحارة وغابات تشيتوان إلى وادي كاتماندو بمعابده وقصوره التاريخية، ثم إلى سلسلة الهيمالايا حيث قمة إيفرست أعلى قمم الأرض. في لومبيني وُلد بوذا، وتتنوع شعوبها ولغاتها بين النيوار والشيربا والثارو وغيرهم.",
+ "aboutEn": "Nepal is a South Asian country whose capital is Kathmandu, currency the Nepalese rupee and official language Nepali. It rises from the hot Terai plains and Chitwan jungles through the temple-filled Kathmandu Valley to the Himalayas and Mount Everest, Earth's highest peak. Buddha was born at Lumbini.",
+ "heritage": [
+  {
+   "title": "وادي كاتماندو التراثي",
+   "text": "ساحات دوربار في كاتماندو وباتان وباكتابور، ومعابد سوايامبوناث وبوداناث وباشوباتيناث، مواقع تراث عالمي لليونسكو."
+  },
+  {
+   "title": "الهيمالايا وإيفرست",
+   "text": "ثماني قمم فوق ثمانية آلاف متر منها إيفرست، ومتنزهات ساغارماثا وأنابورنا ولانغتانغ الوطنية بقرى الشيربا."
+  },
+  {
+   "title": "لومبيني موطن بوذا",
+   "text": "حدائق لومبيني المقدسة حيث وُلد سيدهارتا غوتاما، بمعبد مايا ديفي وعمود أشوكا، وهي تراث عالمي."
+  },
+  {
+   "title": "تشيتوان والكركدن",
+   "text": "متنزه تشيتوان الوطني في سهول تيراي، موطن وحيد القرن ذي القرن الواحد ونمور البنغال والفيلة الآسيوية."
+  },
+  {
+   "title": "الزي التقليدي",
+   "text": "الداورا سوروال للرجال مع قبعة الداكا توبي، والساري والهاكو باتاسي لدى النيوار، وأزياء الشيربا الصوفية الملونة في الجبال."
+  },
+  {
+   "title": "الأكلات: الدال بهات والمومو",
+   "text": "الدال بهات (أرز وعدس وكاري) وجبة البلاد اليومية، والمومو المحشو، ووليمة النيوار (ساماي باجي)، وشاي الزبدة في الجبال."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Nepal",
+   "url": "https://whc.unesco.org/en/statesparties/np"
+  },
+  {
+   "name": "Nepal Tourism Board",
+   "url": "https://ntb.gov.np/"
+  },
+  {
+   "name": "Wikipedia – Nepal",
+   "url": "https://en.wikipedia.org/wiki/Nepal"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Way_to_everest_base_camp.jpg/1280px-Way_to_everest_base_camp.jpg",
+   "author": "Babin Dulal",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Way_to_everest_base_camp.jpg",
+   "placeName": "معسكر قاعدة إيفرست"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Boudha_Stupa_2018_04.jpg/1280px-Boudha_Stupa_2018_04.jpg",
+   "author": "Nabin K. Sapkota",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Boudha_Stupa_2018_04.jpg",
+   "placeName": "بوداناث"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Bhaktapur_Durbar_Square_2018_13.jpg/1280px-Bhaktapur_Durbar_Square_2018_13.jpg",
+   "author": "Nabin K. Sapkota",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Bhaktapur_Durbar_Square_2018_13.jpg",
+   "placeName": "ساحة باكتابور دوربار"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Phewa_Lake_of_Pokhara_city.jpg/1280px-Phewa_Lake_of_Pokhara_city.jpg",
+   "author": "Iamavinashk",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Phewa_Lake_of_Pokhara_city.jpg",
+   "placeName": "بحيرة فيوا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Pashupatinath_Temple-2020.jpg/1280px-Pashupatinath_Temple-2020.jpg",
+   "author": "Bijay Chaurasia",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Pashupatinath_Temple-2020.jpg",
+   "placeName": "معبد باشوباتيناث"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Lumbini_Maya_Devi_Temple_1.jpg/1280px-Lumbini_Maya_Devi_Temple_1.jpg",
+   "author": "Rangan Datta Wiki",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Lumbini_Maya_Devi_Temple_1.jpg",
+   "placeName": "لومبيني"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chitwan_national_park_Rhinos.jpg/1280px-Chitwan_national_park_Rhinos.jpg",
+   "author": "Padamsunuwar16",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Chitwan_national_park_Rhinos.jpg",
+   "placeName": "متنزه تشيتوان الوطني"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Swayambhunath_Stupa_-Kathmandu_Nepal-0336.jpg/1280px-Swayambhunath_Stupa_-Kathmandu_Nepal-0336.jpg",
+   "author": "Bijay Chaurasia",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Swayambhunath_Stupa_-Kathmandu_Nepal-0336.jpg",
+   "placeName": "سوايامبوناث"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Sunrise_at_Nagarkot.jpg/1280px-Sunrise_at_Nagarkot.jpg",
+   "author": "Rohitkrpoddar3451",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Nagarkot.jpg",
+   "placeName": "ناغاركوت"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/The_Heavenly_Rara_Lake_-_edited_2.jpg/1280px-The_Heavenly_Rara_Lake_-_edited_2.jpg",
+   "author": "Prabeshsdev Cart",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Heavenly_Rara_Lake_-_edited_2.jpg",
+   "placeName": "بحيرة رارا"
+  }
+ ],
+ "regions": [
+  {
+   "name": "باغماتي",
+   "nameEn": "Bagmati",
+   "capital": "هيتاودا",
+   "capitalEn": "Hetauda",
+   "about": "إقليم يضم وادي كاتماندو العاصمة بساحات دوربار والمعابد البوذية والهندوسية وتلال ناغاركوت.",
+   "lat": 27.71,
+   "lng": 85.32,
+   "tagline": "وادي كاتماندو ومعابده",
+   "taglineEn": "Kathmandu Valley and its temples",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Historic_Pagoda_Style_Architecture_in_Kathmandu_Durbar_Square-IMG_4069.jpg/1280px-Historic_Pagoda_Style_Architecture_in_Kathmandu_Durbar_Square-IMG_4069.jpg",
+     "author": "Bijay Chaurasia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Historic_Pagoda_Style_Architecture_in_Kathmandu_Durbar_Square-IMG_4069.jpg",
+     "placeName": "ساحة كاتماندو دوربار"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Big_Bell%2C_Patan_Durbar_Square_in_the_evening.jpg/1280px-Big_Bell%2C_Patan_Durbar_Square_in_the_evening.jpg",
+     "author": "Shadow Ayush",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Bell,_Patan_Durbar_Square_in_the_evening.jpg",
+     "placeName": "ساحة باتان دوربار"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Bhaktapur_Durbar_Square_2018_13.jpg/1280px-Bhaktapur_Durbar_Square_2018_13.jpg",
+     "author": "Nabin K. Sapkota",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bhaktapur_Durbar_Square_2018_13.jpg",
+     "placeName": "ساحة باكتابور دوربار"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Swayambhunath_Stupa_-Kathmandu_Nepal-0336.jpg/1280px-Swayambhunath_Stupa_-Kathmandu_Nepal-0336.jpg",
+     "author": "Bijay Chaurasia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Swayambhunath_Stupa_-Kathmandu_Nepal-0336.jpg",
+     "placeName": "سوايامبوناث"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "داورا سوروال وداكا توبي",
+     "text": "الداورا سوروال للرجال مع قبعة الداكا توبي، والهاكو باتاسي الأسود لدى نساء النيوار."
+    },
+    "food": {
+     "title": "ساماي باجي النيوارية",
+     "text": "وليمة ساماي باجي النيوارية بالأرز المضغوط واللحم المتبل، والمومو في أزقة كاتماندو."
+    }
+   }
+  },
+  {
+   "name": "غانداكي",
+   "nameEn": "Gandaki",
+   "capital": "بوخارا",
+   "capitalEn": "Pokhara",
+   "about": "إقليم بحيرات بوخارا وسلسلة أنابورنا وموستانغ الجافة، بوابة رحلات التريكينغ في الهيمالايا الوسطى.",
+   "lat": 28.21,
+   "lng": 83.99,
+   "tagline": "بوخارا وأنابورنا",
+   "taglineEn": "Pokhara and the Annapurnas",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Phewa_Lake_of_Pokhara_city.jpg/1280px-Phewa_Lake_of_Pokhara_city.jpg",
+     "author": "Iamavinashk",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Phewa_Lake_of_Pokhara_city.jpg",
+     "placeName": "بحيرة فيوا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/View_of_Annapurna_South_and_Machapuchare_from_Sarangkot%2C_Nepal-WLV-1659.jpg/1280px-View_of_Annapurna_South_and_Machapuchare_from_Sarangkot%2C_Nepal-WLV-1659.jpg",
+     "author": "Bijay Chaurasia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Annapurna_South_and_Machapuchare_from_Sarangkot,_Nepal-WLV-1659.jpg",
+     "placeName": "سارانغكوت"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Sun_Set_over_Phewa_Lake.jpg/1280px-Sun_Set_over_Phewa_Lake.jpg",
+     "author": "Sanu N",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sun_Set_over_Phewa_Lake.jpg",
+     "placeName": "بحيرة فيوا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Annapurna_mountain_range_from_Sarangkot.jpg/1280px-Annapurna_mountain_range_from_Sarangkot.jpg",
+     "author": "Nabin845",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Annapurna_mountain_range_from_Sarangkot.jpg",
+     "placeName": "سارانغكوت"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء الغورونغ",
+     "text": "أزياء الغورونغ والماغار الملونة في قرى التلال، وملابس دافئة لمرتفعات موستانغ."
+    },
+    "food": {
+     "title": "ثاكالي خانا",
+     "text": "وجبة ثاكالي خانا بالأرز والعدس والسمن، وسمك بحيرة فيوا المشوي."
+    }
+   }
+  },
+  {
+   "name": "لومبيني",
+   "nameEn": "Lumbini",
+   "capital": "ديوخوري",
+   "capitalEn": "Deukhuri",
+   "about": "إقليم غربي يضم لومبيني موطن بوذا وغابات بارديا وسهول تيراي الخصبة.",
+   "lat": 27.98,
+   "lng": 82.51,
+   "tagline": "موطن بوذا وسهول تيراي",
+   "taglineEn": "Buddha's birthplace and the Terai",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Lumbini_Maya_Devi_Temple_1.jpg/1280px-Lumbini_Maya_Devi_Temple_1.jpg",
+     "author": "Rangan Datta Wiki",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lumbini_Maya_Devi_Temple_1.jpg",
+     "placeName": "لومبيني"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Lumbini_World_Heritage_Site-IMG_7327.jpg/1280px-Lumbini_World_Heritage_Site-IMG_7327.jpg",
+     "author": "Bijay Chaurasia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lumbini_World_Heritage_Site-IMG_7327.jpg",
+     "placeName": "لومبيني"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Lumbini%2C_Maitreya_Temple%2C_Nepal.jpg/1280px-Lumbini%2C_Maitreya_Temple%2C_Nepal.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lumbini,_Maitreya_Temple,_Nepal.jpg",
+     "placeName": "لومبيني"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_Eternal_Peace_Flame_in_Lumbini%2C_Nepal-IMG_7304.jpg/1280px-The_Eternal_Peace_Flame_in_Lumbini%2C_Nepal-IMG_7304.jpg",
+     "author": "Bijay Chaurasia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Eternal_Peace_Flame_in_Lumbini,_Nepal-IMG_7304.jpg",
+     "placeName": "لومبيني"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ساري تيراي",
+     "text": "ساري ملون في سهول تيراي الحارة، وأزياء الثارو التقليدية المطرزة."
+    },
+    "food": {
+     "title": "أرز تيراي",
+     "text": "أطباق الأرز والعدس من سهول تيراي، وخبز الذرة لدى الثارو."
+    }
+   }
+  },
+  {
+   "name": "كوشي",
+   "nameEn": "Koshi",
+   "capital": "بيراتناغار",
+   "capitalEn": "Biratnagar",
+   "about": "إقليم شرقي يضم متنزه ساغارماثا وقمة إيفرست وقرى الشيربا في خومبو وسهول تيراي الشرقية.",
+   "lat": 27.49,
+   "lng": 87.27,
+   "tagline": "إيفرست وقرى الشيربا",
+   "taglineEn": "Everest and Sherpa villages",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Way_to_everest_base_camp.jpg/1280px-Way_to_everest_base_camp.jpg",
+     "author": "Babin Dulal",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Way_to_everest_base_camp.jpg",
+     "placeName": "معسكر قاعدة إيفرست"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Working_yaks_in_Everest_region.jpg/1280px-Working_yaks_in_Everest_region.jpg",
+     "author": "TT4FT",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Working_yaks_in_Everest_region.jpg",
+     "placeName": "معسكر قاعدة إيفرست"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Golden_Hour_on_the_Koshi_-_A_Fisherman%27s_Tale.jpg/1280px-Golden_Hour_on_the_Koshi_-_A_Fisherman%27s_Tale.jpg",
+     "author": "Gaurav Bhandari",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Golden_Hour_on_the_Koshi_-_A_Fisherman%27s_Tale.jpg",
+     "placeName": "كوشي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Koshi_Barrage_-00003921.jpg/1280px-Koshi_Barrage_-00003921.jpg",
+     "author": "Bijay Chaurasia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Koshi_Barrage_-00003921.jpg",
+     "placeName": "كوشي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "صوف الشيربا",
+     "text": "ملابس صوفية سميكة وأزياء الشيربا الملونة في قرى خومبو العالية."
+    },
+    "food": {
+     "title": "شاي الزبدة",
+     "text": "شاي زبدة الياك وحساء الثوكبا، وبطاطس الجبال لدى الشيربا."
+    }
+   }
+  },
+  {
+   "name": "ماديش",
+   "nameEn": "Madhesh",
+   "capital": "جاناكبور",
+   "capitalEn": "Janakpur",
+   "about": "إقليم سهول تيراي الأوسط بمدينة جاناكبور ومعبد جاناكي وبركها المقدسة وحقول الأرز.",
+   "lat": 26.73,
+   "lng": 85.92,
+   "tagline": "جاناكبور ومعبد جاناكي",
+   "taglineEn": "Janakpur and Janaki Temple",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Janaki_Temple_Janakpur-Janakpur030315_MG_36680059.jpg/1280px-Janaki_Temple_Janakpur-Janakpur030315_MG_36680059.jpg",
+     "author": "Bijaya 2043",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Janaki_Temple_Janakpur-Janakpur030315_MG_36680059.jpg",
+     "placeName": "معبد جاناكي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Janaki_Temple%2C_Janakpur-September_22%2C_2016-IMG_7493.jpg/1280px-Janaki_Temple%2C_Janakpur-September_22%2C_2016-IMG_7493.jpg",
+     "author": "Bijay chaurasia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Janaki_Temple,_Janakpur-September_22,_2016-IMG_7493.jpg",
+     "placeName": "معبد جاناكي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Nepal_Oil_Corporation_Ltd%2CMadhesh_Province_Office%2C_Amlekhgunj%2C_Bara.jpg/1280px-Nepal_Oil_Corporation_Ltd%2CMadhesh_Province_Office%2C_Amlekhgunj%2C_Bara.jpg",
+     "author": "Muhammad Saddam Hussain",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nepal_Oil_Corporation_Ltd,Madhesh_Province_Office,_Amlekhgunj,_Bara.jpg",
+     "placeName": "ماديش"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Maithili_Language_in_Madhesh_Pradesh%2C_Nepal.jpg/1280px-Maithili_Language_in_Madhesh_Pradesh%2C_Nepal.jpg",
+     "author": "Maithil hoon",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Maithili_Language_in_Madhesh_Pradesh,_Nepal.jpg",
+     "placeName": "ماديش"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ساري ماديش",
+     "text": "ساري زاهي الألوان في سهول ماديش، وملابس قطنية لحرارة تيراي."
+    },
+    "food": {
+     "title": "حلويات جاناكبور",
+     "text": "حلويات الحليب واللاسي في جاناكبور، وأرز وخضار تيراي."
+    }
+   }
+  },
+  {
+   "name": "كارنالي",
+   "nameEn": "Karnali",
+   "capital": "بيريندراناغار",
+   "capitalEn": "Birendranagar",
+   "about": "إقليم جبلي غربي ناءٍ يضم بحيرة رارا الزرقاء ووديان كارنالي وقرى جبلية معزولة.",
+   "lat": 29.27,
+   "lng": 82.15,
+   "tagline": "بحيرة رارا والغرب النائي",
+   "taglineEn": "Rara Lake and the remote west",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/The_Heavenly_Rara_Lake_-_edited_2.jpg/1280px-The_Heavenly_Rara_Lake_-_edited_2.jpg",
+     "author": "Prabeshsdev Cart",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Heavenly_Rara_Lake_-_edited_2.jpg",
+     "placeName": "بحيرة رارا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Rara_Lake%2C_Mugu%2C_Nepal.jpg/1280px-Rara_Lake%2C_Mugu%2C_Nepal.jpg",
+     "author": "Chandra Chakradhar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Rara_Lake,_Mugu,_Nepal.jpg",
+     "placeName": "بحيرة رارا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Karnali_Bridge_Karnali_River_Chisapani_Kailali_Pradesh_7_Nepal_Rajesh_Dhungana_%2822%29.jpg/1280px-Karnali_Bridge_Karnali_River_Chisapani_Kailali_Pradesh_7_Nepal_Rajesh_Dhungana_%2822%29.jpg",
+     "author": "Rajesh Dhungana",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Karnali_Bridge_Karnali_River_Chisapani_Kailali_Pradesh_7_Nepal_Rajesh_Dhungana_(22).jpg",
+     "placeName": "كارنالي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Karnali_Bridge_Karnali_River_Chisapani_Kailali_Pradesh_7_Nepal_Rajesh_Dhungana_%2832%29.jpg/1280px-Karnali_Bridge_Karnali_River_Chisapani_Kailali_Pradesh_7_Nepal_Rajesh_Dhungana_%2832%29.jpg",
+     "author": "Rajesh Dhungana",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Karnali_Bridge_Karnali_River_Chisapani_Kailali_Pradesh_7_Nepal_Rajesh_Dhungana_(32).jpg",
+     "placeName": "كارنالي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "صوف الجبال الغربية",
+     "text": "ملابس صوفية ثقيلة لشتاء كارنالي القارس في القرى العالية."
+    },
+    "food": {
+     "title": "ذرة وشعير الجبال",
+     "text": "أطباق الذرة والشعير والبطاطس في قرى كارنالي الجبلية."
+    }
+   }
+  },
+  {
+   "name": "سودورباشيم",
+   "nameEn": "Sudurpashchim",
+   "capital": "غوداواري",
+   "capitalEn": "Godawari",
+   "about": "إقليم أقصى الغرب بتلال خابتاد الخضراء ومتنزهات شوكلافانتا وسهول ماهاكالي.",
+   "lat": 28.94,
+   "lng": 80.59,
+   "tagline": "خابتاد وأقصى الغرب",
+   "taglineEn": "Khaptad and the far west",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Khaptad%2C_Khaptad_National_Park%2C_Nepal.jpg/1280px-Khaptad%2C_Khaptad_National_Park%2C_Nepal.jpg",
+     "author": "Anil Bhatta",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Khaptad,_Khaptad_National_Park,_Nepal.jpg",
+     "placeName": "سودورباشيم"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Greenery_Khaptad_National_Park.jpg/1280px-Greenery_Khaptad_National_Park.jpg",
+     "author": "Sksnepal",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Greenery_Khaptad_National_Park.jpg",
+     "placeName": "سودورباشيم"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Khaptad_National_Park_%28Bichpani_%29.JPG/1280px-Khaptad_National_Park_%28Bichpani_%29.JPG",
+     "author": "Rajanmaharjan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Khaptad_National_Park_(Bichpani_).JPG",
+     "placeName": "سودورباشيم"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/River_khaptad_national_park.jpg/1280px-River_khaptad_national_park.jpg",
+     "author": "Joyboy420",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:River_khaptad_national_park.jpg",
+     "placeName": "سودورباشيم"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء الغرب",
+     "text": "أزياء الدوتيلي التقليدية في تلال الغرب الأقصى."
+    },
+    "food": {
+     "title": "أرز الغرب",
+     "text": "أطباق الأرز والعدس والخضار الجبلية في الغرب الأقصى."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "np-kathmandu-durbar",
+   "type": "landmark",
+   "name": "ساحة كاتماندو دوربار",
+   "nameEn": "Kathmandu Durbar Square",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "كاتماندو",
+   "cityEn": "Kathmandu",
+   "category": "تاريخي",
+   "lat": 27.704,
+   "lng": 85.307,
+   "summary": "ساحة قصور ومعابد نيوارية في قلب كاتماندو القديمة.",
+   "summaryEn": "Newari palace and temple square in old Kathmandu.",
+   "description": "ساحة تاريخية تحيط بها معابد باغودا خشبية منحوتة وقصر هانومان دهوكا الملكي وبيت الكوماري الحية، قلب كاتماندو القديمة النيوارية.",
+   "history": "ازدهرت في عصر ملوك مالا بين القرنين الثاني عشر والثامن عشر.",
+   "importance": "موقع تراث عالمي وقلب العاصمة التاريخي.",
+   "facts": [
+    "قصر هانومان دهوكا",
+    "بيت الكوماري الحية",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Historic_Pagoda_Style_Architecture_in_Kathmandu_Durbar_Square-IMG_4069.jpg/1280px-Historic_Pagoda_Style_Architecture_in_Kathmandu_Durbar_Square-IMG_4069.jpg",
+     "author": "Bijay Chaurasia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Historic_Pagoda_Style_Architecture_in_Kathmandu_Durbar_Square-IMG_4069.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Fruit_Store_at_Kathmandu_Durbar_Square-070A1243.jpg/1280px-Fruit_Store_at_Kathmandu_Durbar_Square-070A1243.jpg",
+     "author": "Bijay Chaurasia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fruit_Store_at_Kathmandu_Durbar_Square-070A1243.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kathmandu_Durbar_Square"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-patan-durbar",
+   "type": "landmark",
+   "name": "ساحة باتان دوربار",
+   "nameEn": "Patan Durbar Square",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "لاليتبور",
+   "cityEn": "Lalitpur",
+   "category": "تاريخي",
+   "lat": 27.672,
+   "lng": 85.325,
+   "summary": "ساحة قصور ومعبد كريشنا الحجري في لاليتبور.",
+   "summaryEn": "Palace square with the stone Krishna temple in Lalitpur.",
+   "description": "ساحة أنيقة في مدينة باتان القديمة يتوسطها معبد كريشنا ماندير الحجري المنحوت وقصر مالا الملكي ومعابد باغودا دقيقة النحت.",
+   "history": "بُنيت معابدها الكبرى في القرنين السابع عشر والثامن عشر.",
+   "importance": "قمة فن النيوار المعماري في الوادي.",
+   "facts": [
+    "معبد كريشنا الحجري",
+    "في لاليتبور",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Big_Bell%2C_Patan_Durbar_Square_in_the_evening.jpg/1280px-Big_Bell%2C_Patan_Durbar_Square_in_the_evening.jpg",
+     "author": "Shadow Ayush",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Bell,_Patan_Durbar_Square_in_the_evening.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Entrance_Wall_of_Patan_museum-Patan_Durbar_Square-2053.jpg/1280px-Entrance_Wall_of_Patan_museum-Patan_Durbar_Square-2053.jpg",
+     "author": "Bijay Chaurasia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Entrance_Wall_of_Patan_museum-Patan_Durbar_Square-2053.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Patan_Durbar_Square"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-bhaktapur-durbar",
+   "type": "landmark",
+   "name": "ساحة باكتابور دوربار",
+   "nameEn": "Bhaktapur Durbar Square",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "باكتابور",
+   "cityEn": "Bhaktapur",
+   "category": "تاريخي",
+   "lat": 27.671,
+   "lng": 85.428,
+   "summary": "مدينة نيوارية محفوظة بمعبد نياطابولا الشاهق.",
+   "summaryEn": "Preserved Newari city with the towering Nyatapola temple.",
+   "description": "مدينة قديمة من الطوب الأحمر بساحات مرصوفة ومعبد نياطابولا ذي الطوابق الخمسة وقصر الخمسة والخمسين نافذة، وأسواق فخار تقليدية.",
+   "history": "كانت عاصمة مملكة مالا وازدهرت حتى القرن الثامن عشر.",
+   "importance": "أفضل مدن الوادي حفظاً لطابعها الوسيط.",
+   "facts": [
+    "معبد نياطابولا خمسة طوابق",
+    "قصر 55 نافذة",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Bhaktapur_Durbar_Square_2018_13.jpg/1280px-Bhaktapur_Durbar_Square_2018_13.jpg",
+     "author": "Nabin K. Sapkota",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bhaktapur_Durbar_Square_2018_13.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bhaktapur_Durbar_Square_7.jpg/1280px-Bhaktapur_Durbar_Square_7.jpg",
+     "author": "Janak Bhatta",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bhaktapur_Durbar_Square_7.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bhaktapur_Durbar_Square"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-swayambhunath",
+   "type": "landmark",
+   "name": "سوايامبوناث",
+   "nameEn": "Swayambhunath",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "كاتماندو",
+   "cityEn": "Kathmandu",
+   "category": "ديني",
+   "lat": 27.715,
+   "lng": 85.29,
+   "summary": "ستوبا بوذية بعيني بوذا على تلة فوق كاتماندو.",
+   "summaryEn": "Buddhist stupa with Buddha eyes on a hill above Kathmandu.",
+   "description": "ستوبا بيضاء تعلوها عينا بوذا المرسومتان على برج مذهب، تصعد إليها درجات حجرية وسط غابة تسكنها القرود وتطل على وادي كاتماندو.",
+   "history": "يعود تأسيسها إلى القرن الخامس الميلادي على الأقل.",
+   "importance": "من أقدس المواقع البوذية في نيبال وتراث عالمي.",
+   "facts": [
+    "عينا بوذا على البرج",
+    "تُعرف بمعبد القرود",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Swayambhunath_Stupa_-Kathmandu_Nepal-0336.jpg/1280px-Swayambhunath_Stupa_-Kathmandu_Nepal-0336.jpg",
+     "author": "Bijay Chaurasia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Swayambhunath_Stupa_-Kathmandu_Nepal-0336.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Swayambhunath_temple_-_an_ancient_religious_architecture_of_Nepal.jpg/1280px-Swayambhunath_temple_-_an_ancient_religious_architecture_of_Nepal.jpg",
+     "author": "Nirmal Dulal",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Swayambhunath_temple_-_an_ancient_religious_architecture_of_Nepal.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Swayambhunath"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-boudhanath",
+   "type": "landmark",
+   "name": "بوداناث",
+   "nameEn": "Boudhanath",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "كاتماندو",
+   "cityEn": "Kathmandu",
+   "category": "ديني",
+   "lat": 27.72139,
+   "lng": 85.36194,
+   "summary": "ستوبا عملاقة تحيط بها أديرة تبتية وأعلام صلاة.",
+   "summaryEn": "Giant stupa ringed by Tibetan monasteries and prayer flags.",
+   "description": "من أكبر الستوبات في العالم، قبة بيضاء ضخمة بعيني بوذا وأعلام صلاة ملونة، تحيط بها أديرة ومقاهي الجالية التبتية في كاتماندو.",
+   "history": "بُنيت بصورتها الحالية في القرن الرابع عشر على أصل أقدم.",
+   "importance": "قلب البوذية التبتية في نيبال وتراث عالمي.",
+   "facts": [
+    "من أكبر ستوبات العالم",
+    "أعلام صلاة ملونة",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Boudha_Stupa_2018_04.jpg/1280px-Boudha_Stupa_2018_04.jpg",
+     "author": "Nabin K. Sapkota",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Boudha_Stupa_2018_04.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Statue_at_Boudhanath%2C_Kathmandu_01.jpg/1280px-Statue_at_Boudhanath%2C_Kathmandu_01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Statue_at_Boudhanath,_Kathmandu_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Boudha_Stupa"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-pashupatinath",
+   "type": "landmark",
+   "name": "معبد باشوباتيناث",
+   "nameEn": "Pashupatinath Temple",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "كاتماندو",
+   "cityEn": "Kathmandu",
+   "category": "ديني",
+   "lat": 27.70972,
+   "lng": 85.34861,
+   "summary": "أقدس معابد الهندوس في نيبال على نهر باغماتي.",
+   "summaryEn": "Nepal's holiest Hindu temple on the Bagmati River.",
+   "description": "مجمع معابد هندوسي على ضفاف نهر باغماتي المقدس، بمعبد رئيسي بسقف باغودا مذهب ومحارق جنائزية على درجات النهر ونساك سادو.",
+   "history": "يعود المعبد الحالي إلى عام 1692 على موقع أقدم بكثير.",
+   "importance": "أقدس مواقع شيفا في نيبال وتراث عالمي.",
+   "facts": [
+    "على نهر باغماتي",
+    "مكرس لشيفا",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Pashupatinath_Temple-2020.jpg/1280px-Pashupatinath_Temple-2020.jpg",
+     "author": "Bijay Chaurasia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pashupatinath_Temple-2020.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/The_Pashupatinath_Temple_27.jpg/1280px-The_Pashupatinath_Temple_27.jpg",
+     "author": "Nabin K. Sapkota",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Pashupatinath_Temple_27.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pashupatinath_Temple"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-changu-narayan",
+   "type": "landmark",
+   "name": "معبد تشانغو نارايان",
+   "nameEn": "Changu Narayan Temple",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "باكتابور",
+   "cityEn": "Bhaktapur",
+   "category": "ديني",
+   "lat": 27.71628,
+   "lng": 85.42789,
+   "summary": "أقدم معابد وادي كاتماندو على تلة قرب باكتابور.",
+   "summaryEn": "Kathmandu Valley's oldest temple on a hill near Bhaktapur.",
+   "description": "معبد هندوسي قديم بسقف باغودا ومنحوتات حجرية وخشبية دقيقة على تلة خضراء، تحيط به قرية نيوارية هادئة قرب باكتابور.",
+   "history": "يعود نقشه الأقدم إلى عام 464 ميلادية.",
+   "importance": "أقدم معبد قائم في الوادي وتراث عالمي.",
+   "facts": [
+    "نقش من عام 464م",
+    "مكرس لفيشنو",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Changu_Narayan-Garuda_Narayana-10-ost-2013-gje.jpg/1280px-Changu_Narayan-Garuda_Narayana-10-ost-2013-gje.jpg",
+     "author": "Gerd Eichmann",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Changu_Narayan-Garuda_Narayana-10-ost-2013-gje.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ghanta_in_Changu_Narayan-Changunarayan_photowalk-WLV-3852.jpg/1280px-Ghanta_in_Changu_Narayan-Changunarayan_photowalk-WLV-3852.jpg",
+     "author": "Bijay Chaurasia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ghanta_in_Changu_Narayan-Changunarayan_photowalk-WLV-3852.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Changu_Narayan_Temple"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-nagarkot",
+   "type": "landmark",
+   "name": "ناغاركوت",
+   "nameEn": "Nagarkot",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "ناغاركوت",
+   "cityEn": "Nagarkot",
+   "category": "طبيعي",
+   "lat": 27.7236,
+   "lng": 85.5247,
+   "summary": "محطة تلال تطل على سلسلة الهيمالايا عند الشروق.",
+   "summaryEn": "Hill station facing the Himalayan range at sunrise.",
+   "description": "قرية على حافة وادي كاتماندو الشرقية تشتهر بإطلالات شروق الشمس على سلسلة الهيمالايا من أنابورنا إلى إيفرست في الأيام الصافية.",
+   "history": "كانت حصناً حدودياً لممالك الوادي القديمة.",
+   "importance": "أشهر إطلالة هيمالايا قرب العاصمة.",
+   "facts": [
+    "شروق على الهيمالايا",
+    "شرق وادي كاتماندو",
+    "إطلالة حتى إيفرست"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Sunrise_at_Nagarkot.jpg/1280px-Sunrise_at_Nagarkot.jpg",
+     "author": "Rohitkrpoddar3451",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Nagarkot.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Sunrise_In_Nagarkot_%28181454243%29.jpeg/1280px-Sunrise_In_Nagarkot_%28181454243%29.jpeg",
+     "author": "Omu Rice",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunrise_In_Nagarkot_(181454243).jpeg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nagarkot"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-phewa-lake",
+   "type": "landmark",
+   "name": "بحيرة فيوا",
+   "nameEn": "Phewa Lake",
+   "region": "غانداكي",
+   "regionEn": "Gandaki",
+   "city": "بوخارا",
+   "cityEn": "Pokhara",
+   "category": "طبيعي",
+   "lat": 28.2142,
+   "lng": 83.9472,
+   "summary": "بحيرة بوخارا التي تعكس قمة ماتشابوتشري.",
+   "summaryEn": "Pokhara lake reflecting Machhapuchhre peak.",
+   "description": "بحيرة هادئة في بوخارا تعكس قمم أنابورنا وماتشابوتشري المدببة، بقوارب ملونة ومعبد تال باراهي على جزيرة صغيرة وسطها.",
+   "history": "ثاني أكبر بحيرات نيبال وقلب سياحة بوخارا.",
+   "importance": "أيقونة بوخارا وبوابة أنابورنا.",
+   "facts": [
+    "تعكس ماتشابوتشري",
+    "معبد على جزيرة",
+    "في بوخارا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Phewa_Lake_of_Pokhara_city.jpg/1280px-Phewa_Lake_of_Pokhara_city.jpg",
+     "author": "Iamavinashk",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Phewa_Lake_of_Pokhara_city.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Sun_Set_over_Phewa_Lake.jpg/1280px-Sun_Set_over_Phewa_Lake.jpg",
+     "author": "Sanu N",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sun_Set_over_Phewa_Lake.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Phewa_Lake"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-sarangkot",
+   "type": "landmark",
+   "name": "سارانغكوت",
+   "nameEn": "Sarangkot",
+   "region": "غانداكي",
+   "regionEn": "Gandaki",
+   "city": "بوخارا",
+   "cityEn": "Pokhara",
+   "category": "طبيعي",
+   "lat": 28.24167,
+   "lng": 83.96667,
+   "summary": "قمة فوق بوخارا لإطلالات أنابورنا والطيران الشراعي.",
+   "summaryEn": "Ridge above Pokhara for Annapurna views and paragliding.",
+   "description": "تلة فوق بحيرة فيوا تطل على سلسلة أنابورنا ودهاولاغيري عند الشروق، وهي من أشهر مواقع الطيران الشراعي في العالم.",
+   "history": "كانت موقع حصن كاسكي القديم.",
+   "importance": "أفضل إطلالة جبلية في بوخارا.",
+   "facts": [
+    "إطلالة أنابورنا",
+    "طيران شراعي شهير",
+    "فوق بحيرة فيوا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/View_of_Annapurna_South_and_Machapuchare_from_Sarangkot%2C_Nepal-WLV-1659.jpg/1280px-View_of_Annapurna_South_and_Machapuchare_from_Sarangkot%2C_Nepal-WLV-1659.jpg",
+     "author": "Bijay Chaurasia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Annapurna_South_and_Machapuchare_from_Sarangkot,_Nepal-WLV-1659.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Annapurna_mountain_range_from_Sarangkot.jpg/1280px-Annapurna_mountain_range_from_Sarangkot.jpg",
+     "author": "Nabin845",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Annapurna_mountain_range_from_Sarangkot.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sarangkot"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-lumbini",
+   "type": "landmark",
+   "name": "لومبيني",
+   "nameEn": "Lumbini",
+   "region": "لومبيني",
+   "regionEn": "Lumbini",
+   "city": "لومبيني",
+   "cityEn": "Lumbini",
+   "category": "ديني",
+   "lat": 27.483,
+   "lng": 83.275,
+   "summary": "حدائق مقدسة حيث وُلد بوذا في سهول تيراي.",
+   "summaryEn": "Sacred gardens where Buddha was born in the Terai.",
+   "description": "حدائق مقدسة هادئة تضم معبد مايا ديفي وعمود أشوكا وبركة الاستحمام المقدسة وأديرة من دول بوذية كثيرة، في سهول تيراي الجنوبية.",
+   "history": "وُلد فيها سيدهارتا غوتاما في القرن السادس قبل الميلاد.",
+   "importance": "موقع تراث عالمي وأحد أقدس مواقع البوذية.",
+   "facts": [
+    "موطن بوذا",
+    "عمود أشوكا",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Lumbini_Maya_Devi_Temple_1.jpg/1280px-Lumbini_Maya_Devi_Temple_1.jpg",
+     "author": "Rangan Datta Wiki",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lumbini_Maya_Devi_Temple_1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Lumbini_World_Heritage_Site-IMG_7327.jpg/1280px-Lumbini_World_Heritage_Site-IMG_7327.jpg",
+     "author": "Bijay Chaurasia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lumbini_World_Heritage_Site-IMG_7327.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lumbini"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-chitwan",
+   "type": "landmark",
+   "name": "متنزه تشيتوان الوطني",
+   "nameEn": "Chitwan National Park",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "ساوراها",
+   "cityEn": "Sauraha",
+   "category": "طبيعي",
+   "lat": 27.5,
+   "lng": 84.33333,
+   "summary": "غابات تيراي بوحيد القرن والنمور والفيلة.",
+   "summaryEn": "Terai jungle of rhinos, tigers and elephants.",
+   "description": "متنزه وطني في سهول تيراي بأعشاب طويلة وغابات سال وأنهار، يعيش فيه وحيد القرن ذو القرن الواحد ونمور البنغال والتماسيح الغريالية.",
+   "history": "أُسس عام 1973 أول متنزه وطني في نيبال.",
+   "importance": "موقع تراث طبيعي عالمي وأشهر محميات البلاد.",
+   "facts": [
+    "أُسس عام 1973",
+    "وحيد القرن الآسيوي",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chitwan_national_park_Rhinos.jpg/1280px-Chitwan_national_park_Rhinos.jpg",
+     "author": "Padamsunuwar16",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chitwan_national_park_Rhinos.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Rhino-Chitwan_National_Park.jpg/1280px-Rhino-Chitwan_National_Park.jpg",
+     "author": "Keshavpandey46",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Rhino-Chitwan_National_Park.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chitwan_National_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-everest-base-camp",
+   "type": "landmark",
+   "name": "معسكر قاعدة إيفرست",
+   "nameEn": "Everest Base Camp",
+   "region": "كوشي",
+   "regionEn": "Koshi",
+   "city": "خومبو",
+   "cityEn": "Khumbu",
+   "category": "طبيعي",
+   "lat": 28.002,
+   "lng": 86.852,
+   "summary": "معسكر المتسلقين عند قدم أعلى قمة في الأرض.",
+   "summaryEn": "Climbers' camp at the foot of Earth's highest peak.",
+   "description": "معسكر موسمي على نهر خومبو الجليدي عند قدم قمة إيفرست، تصل إليه رحلة مشي شهيرة عبر قرى الشيربا ونامتشي بازار في متنزه ساغارماثا.",
+   "history": "انطلقت منه بعثة هيلاري ونورغاي الناجحة عام 1953.",
+   "importance": "هدف أشهر رحلات المشي الجبلي في العالم.",
+   "facts": [
+    "على ارتفاع 5364 متراً",
+    "في متنزه ساغارماثا",
+    "قرى شيربا في الطريق"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Way_to_everest_base_camp.jpg/1280px-Way_to_everest_base_camp.jpg",
+     "author": "Babin Dulal",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Way_to_everest_base_camp.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Working_yaks_in_Everest_region.jpg/1280px-Working_yaks_in_Everest_region.jpg",
+     "author": "TT4FT",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Working_yaks_in_Everest_region.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Everest_base_camps"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-janaki-mandir",
+   "type": "landmark",
+   "name": "معبد جاناكي",
+   "nameEn": "Janaki Mandir",
+   "region": "ماديش",
+   "regionEn": "Madhesh",
+   "city": "جاناكبور",
+   "cityEn": "Janakpur",
+   "category": "ديني",
+   "lat": 26.73056,
+   "lng": 85.92556,
+   "summary": "معبد قصر أبيض لسيتا في جاناكبور بسهول تيراي.",
+   "summaryEn": "White palace-temple of Sita in Janakpur, Terai.",
+   "description": "معبد أبيض فخم بطراز قصور راجبوت وقباب وأقواس مزخرفة في جاناكبور، يكرم سيتا بطلة ملحمة الرامايانا المولودة في المنطقة.",
+   "history": "اكتمل بناؤه عام 1911 بتمويل ملكة تيكامغار.",
+   "importance": "أبرز معالم جاناكبور الدينية في تيراي.",
+   "facts": [
+    "اكتمل عام 1911",
+    "مكرس لسيتا",
+    "في جاناكبور"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Janaki_Temple_Janakpur-Janakpur030315_MG_36680059.jpg/1280px-Janaki_Temple_Janakpur-Janakpur030315_MG_36680059.jpg",
+     "author": "Bijaya 2043",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Janaki_Temple_Janakpur-Janakpur030315_MG_36680059.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Janaki_Temple%2C_Janakpur-September_22%2C_2016-IMG_7493.jpg/1280px-Janaki_Temple%2C_Janakpur-September_22%2C_2016-IMG_7493.jpg",
+     "author": "Bijay chaurasia",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Janaki_Temple,_Janakpur-September_22,_2016-IMG_7493.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Janaki_Mandir"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-rara-lake",
+   "type": "landmark",
+   "name": "بحيرة رارا",
+   "nameEn": "Rara Lake",
+   "region": "كارنالي",
+   "regionEn": "Karnali",
+   "city": "موغو",
+   "cityEn": "Mugu",
+   "category": "طبيعي",
+   "lat": 29.52917,
+   "lng": 82.09306,
+   "summary": "أكبر بحيرات نيبال الزرقاء في جبال كارنالي النائية.",
+   "summaryEn": "Nepal's largest blue lake in the remote Karnali mountains.",
+   "description": "بحيرة جبلية زرقاء صافية تحيط بها غابات صنوبر وقمم مغطاة بالثلوج في متنزه رارا الوطني النائي غرب نيبال، بعيداً عن الطرق المزدحمة.",
+   "history": "أُسس متنزهها الوطني عام 1976 لحماية بحيرتها.",
+   "importance": "جوهرة الغرب النيبالية النائية.",
+   "facts": [
+    "أكبر بحيرات نيبال",
+    "متنزه وطني منذ 1976",
+    "في كارنالي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/The_Heavenly_Rara_Lake_-_edited_2.jpg/1280px-The_Heavenly_Rara_Lake_-_edited_2.jpg",
+     "author": "Prabeshsdev Cart",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Heavenly_Rara_Lake_-_edited_2.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Rara_Lake%2C_Mugu%2C_Nepal.jpg/1280px-Rara_Lake%2C_Mugu%2C_Nepal.jpg",
+     "author": "Chandra Chakradhar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Rara_Lake,_Mugu,_Nepal.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rara_Lake"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "np-hyatt-regency-kathmandu",
+   "type": "hotel",
+   "name": "حياة ريجنسي كاتماندو",
+   "nameEn": "Hyatt Regency Kathmandu",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "كاتماندو",
+   "cityEn": "Kathmandu",
+   "category": "فندق",
+   "lat": 27.717,
+   "lng": 85.359,
+   "summary": "منتجع بحدائق قرب بوداناث في كاتماندو.",
+   "summaryEn": "Garden resort near Boudhanath, Kathmandu.",
+   "description": "يقع حياة ريجنسي كاتماندو في كاتماندو ضمن منطقة باغماتي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في كاتماندو يستقبل زوار منطقة باغماتي.",
+   "importance": "خيار إقامة لزوار كاتماندو ومعالم باغماتي.",
+   "facts": [
+    "يقع في كاتماندو",
+    "ضمن منطقة باغماتي",
+    "السعر عند التواصل"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Hyatt_Regency_Kathmandu_Hotel.jpg",
+     "author": "Phdswaindia",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hyatt_Regency_Kathmandu_Hotel.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://www.hyatt.com/en-US/hotel/nepal/hyatt-regency-kathmandu/ktmhr"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-dwarikas-hotel",
+   "type": "hotel",
+   "name": "فندق دواريكا",
+   "nameEn": "Dwarika's Hotel",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "كاتماندو",
+   "cityEn": "Kathmandu",
+   "category": "فندق",
+   "lat": 27.71,
+   "lng": 85.349,
+   "summary": "فندق تراثي نيوارى قرب باشوباتيناث.",
+   "summaryEn": "Newari heritage hotel near Pashupatinath.",
+   "description": "يقع فندق دواريكا في كاتماندو ضمن منطقة باغماتي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في كاتماندو يستقبل زوار منطقة باغماتي.",
+   "importance": "خيار إقامة لزوار كاتماندو ومعالم باغماتي.",
+   "facts": [
+    "يقع في كاتماندو",
+    "ضمن منطقة باغماتي",
+    "السعر عند التواصل"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Dwarika%C2%B4s_hotel_kathmandu.jpg/1280px-Dwarika%C2%B4s_hotel_kathmandu.jpg",
+     "author": "BhattaraiAbhishek",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dwarika%C2%B4s_hotel_kathmandu.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://dwarikas.com/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-yak-and-yeti",
+   "type": "hotel",
+   "name": "فندق ياك آند يتي",
+   "nameEn": "Hotel Yak & Yeti",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "كاتماندو",
+   "cityEn": "Kathmandu",
+   "category": "فندق",
+   "lat": 27.71,
+   "lng": 85.318,
+   "summary": "فندق في قصر رाणा تاريخي بقلب كاتماندو.",
+   "summaryEn": "Hotel in a historic Rana palace, central Kathmandu.",
+   "description": "يقع فندق ياك آند يتي في كاتماندو ضمن منطقة باغماتي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في كاتماندو يستقبل زوار منطقة باغماتي.",
+   "importance": "خيار إقامة لزوار كاتماندو ومعالم باغماتي.",
+   "facts": [
+    "يقع في كاتماندو",
+    "ضمن منطقة باغماتي",
+    "السعر عند التواصل"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://www.yakandyeti.com/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-radisson-kathmandu",
+   "type": "hotel",
+   "name": "راديسون كاتماندو",
+   "nameEn": "Radisson Hotel Kathmandu",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "كاتماندو",
+   "cityEn": "Kathmandu",
+   "category": "فندق",
+   "lat": 27.714,
+   "lng": 85.318,
+   "summary": "فندق في لازيمبات قرب حي ثاميل السياحي.",
+   "summaryEn": "Hotel in Lazimpat near Thamel tourist quarter.",
+   "description": "يقع راديسون كاتماندو في كاتماندو ضمن منطقة باغماتي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في كاتماندو يستقبل زوار منطقة باغماتي.",
+   "importance": "خيار إقامة لزوار كاتماندو ومعالم باغماتي.",
+   "facts": [
+    "يقع في كاتماندو",
+    "ضمن منطقة باغماتي",
+    "السعر عند التواصل"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Radisson_kathmandu.jpg/1280px-Radisson_kathmandu.jpg",
+     "author": "Sgroey",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Radisson_kathmandu.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://www.radissonhotels.com/en-us/hotels/radisson-kathmandu"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-fish-tail-lodge",
+   "type": "hotel",
+   "name": "فيش تيل لودج",
+   "nameEn": "Fish Tail Lodge",
+   "region": "غانداكي",
+   "regionEn": "Gandaki",
+   "city": "بوخارا",
+   "cityEn": "Pokhara",
+   "category": "فندق",
+   "lat": 28.212,
+   "lng": 83.95,
+   "summary": "نزل على ضفة بحيرة فيوا في بوخارا يصل إليه بقارب.",
+   "summaryEn": "Lakeside lodge on Phewa Lake reached by boat.",
+   "description": "يقع فيش تيل لودج في بوخارا ضمن منطقة غانداكي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في بوخارا يستقبل زوار منطقة غانداكي.",
+   "importance": "خيار إقامة لزوار بوخارا ومعالم غانداكي.",
+   "facts": [
+    "يقع في بوخارا",
+    "ضمن منطقة غانداكي",
+    "السعر عند التواصل"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/World_Famous_%27Fish_Tail_Lodge%27_hotel_in_Pokhara..jpg",
+     "author": "Rudolph.A.furtado",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:World_Famous_%27Fish_Tail_Lodge%27_hotel_in_Pokhara..jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://fishtail-lodge.com/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-tiger-tops",
+   "type": "hotel",
+   "name": "تايغر توبس",
+   "nameEn": "Tiger Tops Tharu Lodge",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "تشيتوان",
+   "cityEn": "Chitwan",
+   "category": "فندق",
+   "lat": 27.56,
+   "lng": 84.19,
+   "summary": "نزل سفاري تاريخي قرب متنزه تشيتوان الوطني.",
+   "summaryEn": "Historic safari lodge by Chitwan National Park.",
+   "description": "يقع تايغر توبس في تشيتوان ضمن منطقة باغماتي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في تشيتوان يستقبل زوار منطقة باغماتي.",
+   "importance": "خيار إقامة لزوار تشيتوان ومعالم باغماتي.",
+   "facts": [
+    "يقع في تشيتوان",
+    "ضمن منطقة باغماتي",
+    "السعر عند التواصل"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Tiger_Tops_2.jpg/1280px-Tiger_Tops_2.jpg",
+     "author": "Emmanuel Salinas",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Tiger_Tops_2.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://tigertops.com/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "np-kathmandu-marriott",
+   "type": "hotel",
+   "name": "كاتماندو ماريوت",
+   "nameEn": "Kathmandu Marriott Hotel",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "كاتماندو",
+   "cityEn": "Kathmandu",
+   "category": "فندق",
+   "lat": 27.71,
+   "lng": 85.325,
+   "summary": "فندق حديث في ناكسال بقلب كاتماندو.",
+   "summaryEn": "Modern hotel in Naxal, central Kathmandu.",
+   "description": "يقع كاتماندو ماريوت في كاتماندو ضمن منطقة باغماتي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة عبر المصدر الرسمي قبل الحجز، إذ لا تُعرض هنا أسعار غير موثقة.",
+   "history": "فندق عامل في كاتماندو يستقبل زوار منطقة باغماتي.",
+   "importance": "خيار إقامة لزوار كاتماندو ومعالم باغماتي.",
+   "facts": [
+    "يقع في كاتماندو",
+    "ضمن منطقة باغماتي",
+    "السعر عند التواصل"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Pushpa_Kamal_Dahal_meets_Md_Abdul_Hamid_Marriott_Kathmandu_Hotel_2019-11-13_%28PID-0036026%29.jpg/1280px-Pushpa_Kamal_Dahal_meets_Md_Abdul_Hamid_Marriott_Kathmandu_Hotel_2019-11-13_%28PID-0036026%29.jpg",
+     "author": "Press Information Department",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pushpa_Kamal_Dahal_meets_Md_Abdul_Hamid_Marriott_Kathmandu_Hotel_2019-11-13_(PID-0036026).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Official hotel",
+     "url": "https://www.marriott.com/en-us/hotels/ktmmc-kathmandu-marriott-hotel/overview/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "np-krishnarpan",
+   "type": "restaurant",
+   "name": "مطعم كريشناربان",
+   "nameEn": "Krishnarpan",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "كاتماندو",
+   "cityEn": "Kathmandu",
+   "category": "مطبخ نيبالي تقليدي",
+   "cuisine": "مطبخ نيبالي تقليدي",
+   "cuisineEn": "Traditional Nepali",
+   "lat": 27.71,
+   "lng": 85.349,
+   "summary": "ولائم نيبالية متعددة الأطباق في فندق دواريكا التراثي.",
+   "summaryEn": "Multi-course Nepali feasts at heritage Dwarika's Hotel.",
+   "description": "يقع مطعم كريشناربان في كاتماندو ضمن منطقة باغماتي، ويقدم مطبخ نيبالي تقليدي. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، ويُنصح بالتحقق من ساعات العمل والحجز قبل الزيارة.",
+   "history": "مطعم عامل في كاتماندو يستقبل زوار منطقة باغماتي.",
+   "importance": "خيار طعام موثق لزوار كاتماندو ومعالم باغماتي.",
+   "facts": [
+    "يقع في كاتماندو",
+    "مطبخ نيبالي تقليدي",
+    "يُنصح بالحجز المسبق"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Nepal Himalayas Trekking – 30 Best Restaurants in Kathmandu",
+     "url": "https://www.nepalhimalayastrekking.com/blog/30-best-restaurants-cafes-and-their-foods-in-kathmandu"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "np-bhojan-griha",
+   "type": "restaurant",
+   "name": "مطعم بهوجان غريها",
+   "nameEn": "Bhojan Griha",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "كاتماندو",
+   "cityEn": "Kathmandu",
+   "category": "مطبخ نيبالي ونيوارى",
+   "cuisine": "مطبخ نيبالي ونيوارى",
+   "cuisineEn": "Nepali and Newari",
+   "lat": 27.706,
+   "lng": 85.326,
+   "summary": "مطعم في قصر قديم بديلي بازار مع عروض ثقافية.",
+   "summaryEn": "Restaurant in an old mansion at Dillibazar with cultural shows.",
+   "description": "يقع مطعم بهوجان غريها في كاتماندو ضمن منطقة باغماتي، ويقدم مطبخ نيبالي ونيوارى. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، ويُنصح بالتحقق من ساعات العمل والحجز قبل الزيارة.",
+   "history": "مطعم عامل في كاتماندو يستقبل زوار منطقة باغماتي.",
+   "importance": "خيار طعام موثق لزوار كاتماندو ومعالم باغماتي.",
+   "facts": [
+    "يقع في كاتماندو",
+    "مطبخ نيبالي ونيوارى",
+    "يُنصح بالحجز المسبق"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Nepal Himalayas Trekking – 30 Best Restaurants in Kathmandu",
+     "url": "https://www.nepalhimalayastrekking.com/blog/30-best-restaurants-cafes-and-their-foods-in-kathmandu"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "np-raithaane",
+   "type": "restaurant",
+   "name": "مطعم رايثاني",
+   "nameEn": "Raithaane",
+   "region": "باغماتي",
+   "regionEn": "Bagmati",
+   "city": "لاليتبور",
+   "cityEn": "Lalitpur",
+   "category": "مطبخ عرقي نيبالي",
+   "cuisine": "مطبخ عرقي نيبالي",
+   "cuisineEn": "Ethnic Nepali",
+   "lat": 27.679,
+   "lng": 85.317,
+   "summary": "مطبخ يستكشف مكونات جماعات نيبال العرقية في باتان.",
+   "summaryEn": "Kitchen exploring Nepal's ethnic ingredients in Patan.",
+   "description": "يقع مطعم رايثاني في لاليتبور ضمن منطقة باغماتي، ويقدم مطبخ عرقي نيبالي. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، ويُنصح بالتحقق من ساعات العمل والحجز قبل الزيارة.",
+   "history": "مطعم عامل في لاليتبور يستقبل زوار منطقة باغماتي.",
+   "importance": "خيار طعام موثق لزوار لاليتبور ومعالم باغماتي.",
+   "facts": [
+    "يقع في لاليتبور",
+    "مطبخ عرقي نيبالي",
+    "يُنصح بالحجز المسبق"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Nepal Himalayas Trekking – 30 Best Restaurants in Kathmandu",
+     "url": "https://www.nepalhimalayastrekking.com/blog/30-best-restaurants-cafes-and-their-foods-in-kathmandu"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الروبية النيبالية (NPR)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
+}

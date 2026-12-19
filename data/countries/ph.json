@@ -1,0 +1,1822 @@
+{
+ "code": "ph",
+ "name": "الفلبين",
+ "nameEn": "Philippines",
+ "capital": "مانيلا",
+ "capitalEn": "Manila",
+ "currency": "البيزو الفلبيني (PHP)",
+ "language": "الفلبينية والإنجليزية",
+ "tagline": "سبعة آلاف جزيرة وشواطئ وبراكين",
+ "taglineEn": "Seven thousand islands, beaches and volcanoes",
+ "about": "الفلبين أرخبيل في جنوب شرق آسيا يضم آلاف الجزر، عاصمتها مانيلا وعملتها البيزو ولغتاها الرسميتان الفلبينية والإنجليزية. تجمع شواطئ رملية بيضاء ومياهاً فيروزية في بوراكاي وبالاوان، ومدرجات أرز قديمة ومدناً استعمارية إسبانية وبراكين مهيبة كتال ومايون، وشعباً مضيافاً ومهرجانات ملوّنة.",
+ "aboutEn": "The Philippines is a Southeast Asian archipelago of thousands of islands, capital Manila, currency the peso and official languages Filipino and English. It combines white-sand beaches and turquoise waters in Boracay and Palawan, ancient rice terraces, Spanish colonial towns, majestic volcanoes such as Taal and Mayon, and hospitable people with colourful festivals.",
+ "heritage": [
+  {
+   "title": "مدرجات الأرز",
+   "text": "مدرجات أرز باناوي وباناوي القديمة نحتها أسلاف الإيفوغاو قبل قرون في جبال كورديليرا، وهي تراث عالمي لليونسكو."
+  },
+  {
+   "title": "المدن الاستعمارية",
+   "text": "إنتراموروس في مانيلا وفيغان بشوارعها المرصوفة وكنائسها الباروكية من العهد الإسباني، وكنائس باروكية مدرجة تراثاً عالمياً."
+  },
+  {
+   "title": "الزي التقليدي: البارونغ والتيرنو",
+   "text": "قميص البارونغ تاغالوغ المطرز الشفاف للرجال، وفستان التيرنو بأكمامه الفراشية للنساء، من ألياف الأناناس والأباكا."
+  },
+  {
+   "title": "الأكلات: الأدوبو والليتشون",
+   "text": "الأدوبو المطهو بالخل والصويا طبق البلاد الأشهر، مع الليتشون المشوي والسينيغانغ الحامض وأرز وحلويات جوز الهند والمانجو."
+  },
+  {
+   "title": "المهرجانات",
+   "text": "مهرجانات دينية وشعبية ملوّنة كسينولوغ في سيبو وأتي أتيهان، برقصات وأزياء زاهية في الشوارع."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Philippines",
+   "url": "https://whc.unesco.org/en/statesparties/ph"
+  },
+  {
+   "name": "Philippines Tourism – Official",
+   "url": "https://philippines.travel/"
+  },
+  {
+   "name": "Wikipedia – Philippines",
+   "url": "https://en.wikipedia.org/wiki/Philippines"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Fort_Santiago_%28Intramuros%29_from_San_Nicolas%2C_Manila%2C_Oct_2025.jpg/1280px-Fort_Santiago_%28Intramuros%29_from_San_Nicolas%2C_Manila%2C_Oct_2025.jpg",
+   "author": "Ralff Nestor Nacor",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Fort_Santiago_%28Intramuros%29_from_San_Nicolas%2C_Manila%2C_Oct_2025.jpg",
+   "placeName": "إنتراموروس وحصن سانتياغو"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Manila_Cathedral%2C_Intramuros_Manila.jpg/1280px-Manila_Cathedral%2C_Intramuros_Manila.jpg",
+   "author": "Markadan",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Manila_Cathedral%2C_Intramuros_Manila.jpg",
+   "placeName": "كاتدرائية مانيلا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Manila%2C_Rizal_Monument_%28Motto_Stella%29%2C_Rizal_Park%2C_Philippines.jpg/1280px-Manila%2C_Rizal_Monument_%28Motto_Stella%29%2C_Rizal_Park%2C_Philippines.jpg",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Manila%2C_Rizal_Monument_%28Motto_Stella%29%2C_Rizal_Park%2C_Philippines.jpg",
+   "placeName": "حديقة ريزال"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Ph-mm-manila-intramuros-san_agustin_church_%282014%29.JPG/1280px-Ph-mm-manila-intramuros-san_agustin_church_%282014%29.JPG",
+   "author": "Patrick Roque (talk) (Uploads)",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Ph-mm-manila-intramuros-san_agustin_church_%282014%29.JPG",
+   "placeName": "كنيسة سان أغوستين"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Batad_Rice_Terraces%2C_Banaue%2C_Ifugao%2C_Philippines.jpg/1280px-Batad_Rice_Terraces%2C_Banaue%2C_Ifugao%2C_Philippines.jpg",
+   "author": "Johnkevinreglos",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Batad_Rice_Terraces%2C_Banaue%2C_Ifugao%2C_Philippines.jpg",
+   "placeName": "مدرجات أرز باناوي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Vigan_Old_Town%2C_Philippines_%28181759683%29.jpg/1280px-Vigan_Old_Town%2C_Philippines_%28181759683%29.jpg",
+   "author": "yeowatzup",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Vigan_Old_Town%2C_Philippines_%28181759683%29.jpg",
+   "placeName": "مدينة فيغان القديمة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Taal_Volcano_Lake.jpg/1280px-Taal_Volcano_Lake.jpg",
+   "author": "Michael Angelo Luna",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Taal_Volcano_Lake.jpg",
+   "placeName": "بركان تال"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mayon%2C_the_Perfect-coned_Volcano.jpg/1280px-Mayon%2C_the_Perfect-coned_Volcano.jpg",
+   "author": "Mhlayson",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Mayon%2C_the_Perfect-coned_Volcano.jpg",
+   "placeName": "بركان مايون"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Chocolate_Hills_Bohol_2.jpg/1280px-Chocolate_Hills_Bohol_2.jpg",
+   "author": "Lady01v",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Chocolate_Hills_Bohol_2.jpg",
+   "placeName": "تلال الشوكولاتة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Cebu_magellan_cross.jpg/1280px-Cebu_magellan_cross.jpg",
+   "author": "Mkmmontesines",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Cebu_magellan_cross.jpg",
+   "placeName": "صليب ماجلان وبازيليكا سانتو نينيو"
+  }
+ ],
+ "regions": [
+  {
+   "name": "مترو مانيلا",
+   "nameEn": "Metro Manila",
+   "capital": "مانيلا",
+   "capitalEn": "Manila",
+   "about": "العاصمة الكبرى على خليج مانيلا، فيها إنتراموروس المسوّرة وكنائس إسبانية وحديقة ريزال وأحياء حديثة.",
+   "lat": 14.5995,
+   "lng": 120.9842,
+   "tagline": "عاصمة التاريخ والخليج",
+   "taglineEn": "Capital of history and bay",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Fort_Santiago_%28Intramuros%29_from_San_Nicolas%2C_Manila%2C_Oct_2025.jpg/1280px-Fort_Santiago_%28Intramuros%29_from_San_Nicolas%2C_Manila%2C_Oct_2025.jpg",
+     "author": "Ralff Nestor Nacor",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fort_Santiago_%28Intramuros%29_from_San_Nicolas%2C_Manila%2C_Oct_2025.jpg",
+     "placeName": "إنتراموروس وحصن سانتياغو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Manila_Cathedral%2C_Intramuros_Manila.jpg/1280px-Manila_Cathedral%2C_Intramuros_Manila.jpg",
+     "author": "Markadan",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Manila_Cathedral%2C_Intramuros_Manila.jpg",
+     "placeName": "كاتدرائية مانيلا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Manila%2C_Rizal_Monument_%28Motto_Stella%29%2C_Rizal_Park%2C_Philippines.jpg/1280px-Manila%2C_Rizal_Monument_%28Motto_Stella%29%2C_Rizal_Park%2C_Philippines.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Manila%2C_Rizal_Monument_%28Motto_Stella%29%2C_Rizal_Park%2C_Philippines.jpg",
+     "placeName": "حديقة ريزال"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Ph-mm-manila-intramuros-san_agustin_church_%282014%29.JPG/1280px-Ph-mm-manila-intramuros-san_agustin_church_%282014%29.JPG",
+     "author": "Patrick Roque (talk) (Uploads)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ph-mm-manila-intramuros-san_agustin_church_%282014%29.JPG",
+     "placeName": "كنيسة سان أغوستين"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "بارونغ المناسبات",
+     "text": "يلبس الرجال البارونغ المطرز في المناسبات الرسمية، وملابس خفيفة بقية العام الاستوائي."
+    },
+    "food": {
+     "title": "أدوبو وطعام الشوارع",
+     "text": "أدوبو وسيسيغ وبالوت وأطعمة شوارع في كيابو وبينوندو الحي الصيني القديم."
+    }
+   }
+  },
+  {
+   "name": "لوزون الشمالية",
+   "nameEn": "Northern Luzon",
+   "capital": "باغيو",
+   "capitalEn": "Baguio",
+   "about": "جبال كورديليرا بمدرجات أرز باناوي ومدينة فيغان الاستعمارية وباغيو مدينة الصنوبر الباردة.",
+   "lat": 16.9,
+   "lng": 121.0,
+   "tagline": "مدرجات أرز ومدن إسبانية",
+   "taglineEn": "Rice terraces and Spanish towns",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Batad_Rice_Terraces%2C_Banaue%2C_Ifugao%2C_Philippines.jpg/1280px-Batad_Rice_Terraces%2C_Banaue%2C_Ifugao%2C_Philippines.jpg",
+     "author": "Johnkevinreglos",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Batad_Rice_Terraces%2C_Banaue%2C_Ifugao%2C_Philippines.jpg",
+     "placeName": "مدرجات أرز باناوي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Vigan_Old_Town%2C_Philippines_%28181759683%29.jpg/1280px-Vigan_Old_Town%2C_Philippines_%28181759683%29.jpg",
+     "author": "yeowatzup",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Vigan_Old_Town%2C_Philippines_%28181759683%29.jpg",
+     "placeName": "مدينة فيغان القديمة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Basco_Lighthouse%2C_Day_Photo.jpg/1280px-Basco_Lighthouse%2C_Day_Photo.jpg",
+     "author": "Jeremy.alinea",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Basco_Lighthouse%2C_Day_Photo.jpg",
+     "placeName": "جزر باتانيس"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Banaue_Philippines_Batad-Rice-Terraces-02.jpg/1280px-Banaue_Philippines_Batad-Rice-Terraces-02.jpg",
+     "author": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Banaue_Philippines_Batad-Rice-Terraces-02.jpg",
+     "placeName": "لوزون الشمالية"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "منسوجات الإيفوغاو",
+     "text": "أقمشة منسوجة مخططة بألوان حمراء وسوداء عند شعوب كورديليرا الجبلية."
+    },
+    "food": {
+     "title": "أرز المدرجات والخضار",
+     "text": "أرز أحمر من المدرجات وخضار باغيو الطازجة وقهوة جبلية."
+    }
+   }
+  },
+  {
+   "name": "كالابارزون",
+   "nameEn": "Calabarzon",
+   "capital": "كالامبا",
+   "capitalEn": "Calamba",
+   "about": "جنوب مانيلا فيه بركان تال وبحيرته وتاغايتاي المطلة عليه وشواطئ باتانغاس للغوص.",
+   "lat": 14.2,
+   "lng": 121.1,
+   "tagline": "بركان داخل بحيرة",
+   "taglineEn": "A volcano inside a lake",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Taal_Volcano_Lake.jpg/1280px-Taal_Volcano_Lake.jpg",
+     "author": "Michael Angelo Luna",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Taal_Volcano_Lake.jpg",
+     "placeName": "بركان تال"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Taal_Lake_%26_Volcano_from_Tagaytay%2C_Jul_2025_%282%29.jpg/1280px-Taal_Lake_%26_Volcano_from_Tagaytay%2C_Jul_2025_%282%29.jpg",
+     "author": "Ralff Nestor Nacor",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Taal_Lake_%26_Volcano_from_Tagaytay%2C_Jul_2025_%282%29.jpg",
+     "placeName": "كالابارزون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Taal_Lake_%26_Volcano_from_Tagaytay%2C_Jul_2025_%281%29.jpg/1280px-Taal_Lake_%26_Volcano_from_Tagaytay%2C_Jul_2025_%281%29.jpg",
+     "author": "Ralff Nestor Nacor",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Taal_Lake_%26_Volcano_from_Tagaytay%2C_Jul_2025_%281%29.jpg",
+     "placeName": "كالابارزون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Taal_Lake_%26_Volcano_from_Starbucks_Hiraya_Tagaytay%2C_Jul_2025_%283%29.jpg/1280px-Taal_Lake_%26_Volcano_from_Starbucks_Hiraya_Tagaytay%2C_Jul_2025_%283%29.jpg",
+     "author": "Ralff Nestor Nacor",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Taal_Lake_%26_Volcano_from_Starbucks_Hiraya_Tagaytay%2C_Jul_2025_%283%29.jpg",
+     "placeName": "كالابارزون"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس خفيفة ساحلية",
+     "text": "ملابس قطنية خفيفة، وسترات خفيفة في تاغايتاي المرتفعة الباردة."
+    },
+    "food": {
+     "title": "بولالو تاغايتاي",
+     "text": "حساء لحم البقر بولالو الشهير في تاغايتاي، وأسماك بحيرة تال."
+    }
+   }
+  },
+  {
+   "name": "بيكول",
+   "nameEn": "Bicol",
+   "capital": "ليغازبي",
+   "capitalEn": "Legazpi",
+   "about": "جنوب شرق لوزون يهيمن عليه بركان مايون المخروطي الكامل وشواطئ وجزر للغوص مع أسماك قرش الحوت.",
+   "lat": 13.14,
+   "lng": 123.74,
+   "tagline": "بركان المخروط الكامل",
+   "taglineEn": "The perfect cone volcano",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mayon%2C_the_Perfect-coned_Volcano.jpg/1280px-Mayon%2C_the_Perfect-coned_Volcano.jpg",
+     "author": "Mhlayson",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mayon%2C_the_Perfect-coned_Volcano.jpg",
+     "placeName": "بركان مايون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Mayon_Volcano%2C_Albay%2C_Philippines.jpg/1280px-Mayon_Volcano%2C_Albay%2C_Philippines.jpg",
+     "author": "Johrabino",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mayon_Volcano%2C_Albay%2C_Philippines.jpg",
+     "placeName": "بيكول"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/7-11_Camalig_and_Mayon_Volcano%2C_Albay%2C_Dec_2025.jpg/1280px-7-11_Camalig_and_Mayon_Volcano%2C_Albay%2C_Dec_2025.jpg",
+     "author": "Ralff Nestor Nacor",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:7-11_Camalig_and_Mayon_Volcano%2C_Albay%2C_Dec_2025.jpg",
+     "placeName": "بيكول"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/View_of_Mayon_Volcano_from_Oas%2C_Albay%2C_Dec_2025_%282%29.jpg/1280px-View_of_Mayon_Volcano_from_Oas%2C_Albay%2C_Dec_2025_%282%29.jpg",
+     "author": "Ralff Nestor Nacor",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Mayon_Volcano_from_Oas%2C_Albay%2C_Dec_2025_%282%29.jpg",
+     "placeName": "بيكول"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس استوائية خفيفة",
+     "text": "ملابس خفيفة تناسب حرارة ورطوبة بيكول وأمطارها."
+    },
+    "food": {
+     "title": "مطبخ بيكول الحار",
+     "text": "أطباق حارة بحليب جوز الهند كبيكول إكسبريس ولاينغ بأوراق القلقاس."
+    }
+   }
+  },
+  {
+   "name": "فيساياس الوسطى",
+   "nameEn": "Central Visayas",
+   "capital": "سيبو",
+   "capitalEn": "Cebu",
+   "about": "قلب جزر فيساياس: سيبو التاريخية وتلال الشوكولاتة في بوهول وشلالات وشواطئ غوص عالمية.",
+   "lat": 10.3,
+   "lng": 123.9,
+   "tagline": "تلال شوكولاتة وصليب ماجلان",
+   "taglineEn": "Chocolate hills and Magellan cross",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Chocolate_Hills_Bohol_2.jpg/1280px-Chocolate_Hills_Bohol_2.jpg",
+     "author": "Lady01v",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chocolate_Hills_Bohol_2.jpg",
+     "placeName": "تلال الشوكولاتة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Cebu_magellan_cross.jpg/1280px-Cebu_magellan_cross.jpg",
+     "author": "Mkmmontesines",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cebu_magellan_cross.jpg",
+     "placeName": "صليب ماجلان وبازيليكا سانتو نينيو"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Kawasan_Falls%2C_Cebu%2C_Philippines1.jpg",
+     "author": "Andrewhaimerl",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawasan_Falls%2C_Cebu%2C_Philippines1.jpg",
+     "placeName": "شلالات كاواسان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Chocolate_Hills_Bohol_1.jpg/1280px-Chocolate_Hills_Bohol_1.jpg",
+     "author": "Lady01v",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chocolate_Hills_Bohol_1.jpg",
+     "placeName": "فيساياس الوسطى"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "أزياء سينولوغ",
+     "text": "أزياء مهرجان سينولوغ الملوّنة بالريش والخرز في يناير بسيبو."
+    },
+    "food": {
+     "title": "ليتشون سيبو",
+     "text": "خنزير ليتشون مشوي يُعد الأشهر في البلاد، ومأكولات بحرية طازجة."
+    }
+   }
+  },
+  {
+   "name": "فيساياس الغربية",
+   "nameEn": "Western Visayas",
+   "capital": "إيلويلو",
+   "capitalEn": "Iloilo",
+   "about": "غرب فيساياس فيه جزيرة بوراكاي بشاطئها الأبيض الشهير ومدينة إيلويلو وكنائسها التراثية.",
+   "lat": 11.0,
+   "lng": 122.5,
+   "tagline": "الشاطئ الأبيض الأشهر",
+   "taglineEn": "The most famous white beach",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/White_sand_beach%2C_Boracay_Island_-_panoramio.jpg/1280px-White_sand_beach%2C_Boracay_Island_-_panoramio.jpg",
+     "author": "Alexey Komarov",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:White_sand_beach%2C_Boracay_Island_-_panoramio.jpg",
+     "placeName": "شاطئ بوراكاي الأبيض"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Boracay_White_Beach.png/1280px-Boracay_White_Beach.png",
+     "author": "Jhun Sacapano",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Boracay_White_Beach.png",
+     "placeName": "فيساياس الغربية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Boracay_White_Beach_in_day_%28985286231%29.jpg/1280px-Boracay_White_Beach_in_day_%28985286231%29.jpg",
+     "author": "Angelo Juan Ramos from Makati City, Philippines",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Boracay_White_Beach_in_day_%28985286231%29.jpg",
+     "placeName": "فيساياس الغربية"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Boracay_white_beach_in_2014.jpg/1280px-Boracay_white_beach_in_2014.jpg",
+     "author": "Choi2451",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Boracay_white_beach_in_2014.jpg",
+     "placeName": "فيساياس الغربية"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس شاطئ",
+     "text": "ملابس سباحة وخفيفة لشواطئ بوراكاي ورمالها البيضاء."
+    },
+    "food": {
+     "title": "مأكولات بوراكاي البحرية",
+     "text": "سمك ومحار طازج على شاطئ بوراكاي، وحساء لا باز باتشوي في إيلويلو."
+    }
+   }
+  },
+  {
+   "name": "بالاوان",
+   "nameEn": "Palawan",
+   "capital": "بويرتو برينسيسا",
+   "capitalEn": "Puerto Princesa",
+   "about": "جزيرة طويلة غرب البلاد ببحيرات إل نيدو الفيروزية ونهر جوفي وشعاب مرجانية وحطام سفن.",
+   "lat": 10.2,
+   "lng": 118.7,
+   "tagline": "آخر حدود طبيعية فيروزية",
+   "taglineEn": "Turquoise last frontier",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Island_lagoon_in_Bacuit_Bay%2C_El_Nido%2C_Palawan%2C_Philippines.jpg/1280px-Island_lagoon_in_Bacuit_Bay%2C_El_Nido%2C_Palawan%2C_Philippines.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Island_lagoon_in_Bacuit_Bay%2C_El_Nido%2C_Palawan%2C_Philippines.jpg",
+     "placeName": "بحيرات إل نيدو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Puerto_Princesa_Underground_River.jpg/1280px-Puerto_Princesa_Underground_River.jpg",
+     "author": "Mike Gonzalez",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Puerto_Princesa_Underground_River.jpg",
+     "placeName": "نهر بويرتو برينسيسا الجوفي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/El_Nido_Bay%2C_Island_lagoon%2C_Palawan%2C_Philippines.jpg/1280px-El_Nido_Bay%2C_Island_lagoon%2C_Palawan%2C_Philippines.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:El_Nido_Bay%2C_Island_lagoon%2C_Palawan%2C_Philippines.jpg",
+     "placeName": "بالاوان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Big_Lagoon_at_El_Nido%2C_Palawan%2C_Philippines.jpg/1280px-Big_Lagoon_at_El_Nido%2C_Palawan%2C_Philippines.jpg",
+     "author": "Marciano Villavito",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Lagoon_at_El_Nido%2C_Palawan%2C_Philippines.jpg",
+     "placeName": "بالاوان"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس جزر خفيفة",
+     "text": "ملابس سباحة وقبعات شمس لقوارب الجزر والبحيرات."
+    },
+    "food": {
+     "title": "سمك مشوي على الجزر",
+     "text": "سمك مشوي وأرز على الشواطئ في رحلات قوارب إل نيدو وكورون."
+    }
+   }
+  },
+  {
+   "name": "كاراغا وسيارغاو",
+   "nameEn": "Caraga and Siargao",
+   "capital": "بوتوان",
+   "capitalEn": "Butuan",
+   "about": "شمال شرق مينداناو فيه جزيرة سيارغاو عاصمة ركوب الأمواج وبحيرات وشلالات غابات.",
+   "lat": 9.0,
+   "lng": 125.9,
+   "tagline": "عاصمة ركوب الأمواج",
+   "taglineEn": "Surfing capital",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Siargao_Cloud_9.jpg/1280px-Siargao_Cloud_9.jpg",
+     "author": "Spraken eboy2887",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Siargao_Cloud_9.jpg",
+     "placeName": "سيارغاو وكلاود 9"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/NHCP_Historical_Marker_of_Nuestra_Sra._del_Carmen_Parish_Church%2C_Del_Carmen%2C_Siargao_Island%2C_Surigao_del_Norte%2C_Philippines.jpg",
+     "author": "Joelaldor",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:NHCP_Historical_Marker_of_Nuestra_Sra._del_Carmen_Parish_Church%2C_Del_Carmen%2C_Siargao_Island%2C_Surigao_del_Norte%2C_Philippines.jpg",
+     "placeName": "كاراغا وسيارغاو"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Nuestra_Sra._del_Carmen_Parish_Church%2C_Del_Carmen%2C_Siargao_Island%2C_Surigao_del_Norte%2C_Philippines.jpg",
+     "author": "Joelaldor",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nuestra_Sra._del_Carmen_Parish_Church%2C_Del_Carmen%2C_Siargao_Island%2C_Surigao_del_Norte%2C_Philippines.jpg",
+     "placeName": "كاراغا وسيارغاو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Siargao_Island.jpg/1280px-Siargao_Island.jpg",
+     "author": "CharMel Creations",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Siargao_Island.jpg",
+     "placeName": "كاراغا وسيارغاو"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "ملابس ركوب أمواج",
+     "text": "بدلات وملابس ركوب أمواج في سيارغاو وشواطئها."
+    },
+    "food": {
+     "title": "مأكولات بحرية بسيطة",
+     "text": "سمك طازج وأرز وجوز هند في أكشاك شواطئ سيارغاو."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "ph-intramuros",
+   "type": "landmark",
+   "name": "إنتراموروس وحصن سانتياغو",
+   "nameEn": "Intramuros and Fort Santiago",
+   "region": "مترو مانيلا",
+   "regionEn": "Metro Manila",
+   "city": "مانيلا",
+   "cityEn": "Manila",
+   "category": "تاريخي",
+   "lat": 14.59,
+   "lng": 120.975,
+   "summary": "المدينة المسوّرة الإسبانية القديمة في مانيلا.",
+   "summaryEn": "Old Spanish walled city of Manila.",
+   "description": "حي مسوّر بأسوار حجرية وشوارع مرصوفة وكنائس وبيوت استعمارية وحصن سانتياغو عند مصب نهر باسيغ، قلب مانيلا التاريخي.",
+   "history": "أسسها الإسبان عام 1571 عاصمة لمستعمرتهم، وتضررت بشدة في الحرب العالمية الثانية ثم رُممت.",
+   "importance": "أهم شاهد على تاريخ مانيلا الاستعماري.",
+   "facts": [
+    "تأسست عام 1571",
+    "فيها حصن سانتياغو",
+    "أسوار حجرية وشوارع مرصوفة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Fort_Santiago_%28Intramuros%29_from_San_Nicolas%2C_Manila%2C_Oct_2025.jpg/1280px-Fort_Santiago_%28Intramuros%29_from_San_Nicolas%2C_Manila%2C_Oct_2025.jpg",
+     "author": "Ralff Nestor Nacor",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Fort_Santiago_%28Intramuros%29_from_San_Nicolas%2C_Manila%2C_Oct_2025.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Manila%2C_Fort_Santiago%2C_Walled_city_of_Intramuros%2C_Philippines.jpg/1280px-Manila%2C_Fort_Santiago%2C_Walled_city_of_Intramuros%2C_Philippines.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Manila%2C_Fort_Santiago%2C_Walled_city_of_Intramuros%2C_Philippines.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Intramuros"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-manila-cathedral",
+   "type": "landmark",
+   "name": "كاتدرائية مانيلا",
+   "nameEn": "Manila Cathedral",
+   "region": "مترو مانيلا",
+   "regionEn": "Metro Manila",
+   "city": "مانيلا",
+   "cityEn": "Manila",
+   "category": "ديني",
+   "lat": 14.5916,
+   "lng": 120.9734,
+   "summary": "كاتدرائية رومانية كاثوليكية في قلب إنتراموروس.",
+   "summaryEn": "Roman Catholic cathedral in Intramuros heart.",
+   "description": "كاتدرائية حجرية ببرج أجراس ونوافذ وردية ملونة، أعيد بناؤها مراراً بعد زلازل وحروب، وتطل على ساحة روما.",
+   "history": "بُنيت أول كنيسة في موقعها عام 1581، والمبنى الحالي من عام 1958.",
+   "importance": "الكنيسة الأم للكاثوليك في الفلبين.",
+   "facts": [
+    "أول كنيسة عام 1581",
+    "المبنى الحالي من 1958",
+    "في قلب إنتراموروس"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Manila_Cathedral%2C_Intramuros_Manila.jpg/1280px-Manila_Cathedral%2C_Intramuros_Manila.jpg",
+     "author": "Markadan",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Manila_Cathedral%2C_Intramuros_Manila.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Manila_Cathedral_in_Intramuros_%282026-01-15%29.jpg/1280px-Manila_Cathedral_in_Intramuros_%282026-01-15%29.jpg",
+     "author": "Wide Awake!",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Manila_Cathedral_in_Intramuros_%282026-01-15%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Manila_Cathedral"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-rizal-park",
+   "type": "landmark",
+   "name": "حديقة ريزال",
+   "nameEn": "Rizal Park",
+   "region": "مترو مانيلا",
+   "regionEn": "Metro Manila",
+   "city": "مانيلا",
+   "cityEn": "Manila",
+   "category": "تاريخي",
+   "lat": 14.5826,
+   "lng": 120.9787,
+   "summary": "حديقة وطنية فيها نصب البطل خوسيه ريزال.",
+   "summaryEn": "National park with the Jose Rizal monument.",
+   "description": "حديقة واسعة بمساحات خضراء وبحيرة خريطة الفلبين ونصب تذكاري يحرسه جنود، تطل على خليج مانيلا وغروبها الشهير.",
+   "history": "أُعدم فيها البطل الوطني خوسيه ريزال عام 1896، فأصبحت رمز استقلال البلاد.",
+   "importance": "الحديقة الوطنية الأولى وذاكرة الاستقلال.",
+   "facts": [
+    "أُعدم ريزال فيها عام 1896",
+    "فيها نصب ريزال التذكاري",
+    "تطل على خليج مانيلا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Manila%2C_Rizal_Monument_%28Motto_Stella%29%2C_Rizal_Park%2C_Philippines.jpg/1280px-Manila%2C_Rizal_Monument_%28Motto_Stella%29%2C_Rizal_Park%2C_Philippines.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Manila%2C_Rizal_Monument_%28Motto_Stella%29%2C_Rizal_Park%2C_Philippines.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Rizal_Park_-_Jose_Rizal_Monument_with_calesa_%28Manila%3B_12-31-2019%29.jpg/1280px-Rizal_Park_-_Jose_Rizal_Monument_with_calesa_%28Manila%3B_12-31-2019%29.jpg",
+     "author": "patrickroque01",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Rizal_Park_-_Jose_Rizal_Monument_with_calesa_%28Manila%3B_12-31-2019%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rizal_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-san-agustin",
+   "type": "landmark",
+   "name": "كنيسة سان أغوستين",
+   "nameEn": "San Agustin Church",
+   "region": "مترو مانيلا",
+   "regionEn": "Metro Manila",
+   "city": "مانيلا",
+   "cityEn": "Manila",
+   "category": "ديني",
+   "lat": 14.5889,
+   "lng": 120.9753,
+   "summary": "أقدم كنائس الفلبين الحجرية وتراث عالمي.",
+   "summaryEn": "Oldest stone church in the Philippines, World Heritage.",
+   "description": "كنيسة باروكية حجرية في إنتراموروس بأسقف مرسومة خداعاً بصرياً وبوابات منحوتة، نجت من زلازل وحروب ودمار مانيلا.",
+   "history": "اكتمل بناؤها عام 1607، وهي أقدم كنائس البلاد الحجرية الباقية.",
+   "importance": "جزء من كنائس الفلبين الباروكية التراثية العالمية.",
+   "facts": [
+    "اكتملت عام 1607",
+    "أقدم كنيسة حجرية بالبلاد",
+    "تراث عالمي لليونسكو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Ph-mm-manila-intramuros-san_agustin_church_%282014%29.JPG/1280px-Ph-mm-manila-intramuros-san_agustin_church_%282014%29.JPG",
+     "author": "Patrick Roque (talk) (Uploads)",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ph-mm-manila-intramuros-san_agustin_church_%282014%29.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/San_Agustin_Church_%28Intramuros%2C_Manila%3B_07-22-2020%29.jpg/1280px-San_Agustin_Church_%28Intramuros%2C_Manila%3B_07-22-2020%29.jpg",
+     "author": "patrickroque01",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:San_Agustin_Church_%28Intramuros%2C_Manila%3B_07-22-2020%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/San_Agustin_Church_(Manila)"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-banaue",
+   "type": "landmark",
+   "name": "مدرجات أرز باناوي",
+   "nameEn": "Banaue Rice Terraces",
+   "region": "لوزون الشمالية",
+   "regionEn": "Northern Luzon",
+   "city": "باناوي",
+   "cityEn": "Banaue",
+   "category": "طبيعي",
+   "lat": 16.927,
+   "lng": 121.057,
+   "summary": "مدرجات أرز جبلية نحتها أسلاف الإيفوغاو.",
+   "summaryEn": "Mountain rice terraces carved by Ifugao ancestors.",
+   "description": "مدرجات خضراء تصعد سفوح الجبال كسلالم عملاقة حول بلدة باناوي، ترويها قنوات من غابات مطيرة فوقها منذ قرون.",
+   "history": "نحتها شعب الإيفوغاو قبل أكثر من ألفي عام حسب بعض التقديرات، وحافظوا عليها جيلاً بعد جيل.",
+   "importance": "من عجائب الهندسة الزراعية القديمة في آسيا.",
+   "facts": [
+    "نحتها شعب الإيفوغاو",
+    "عمرها قرون طويلة",
+    "قرب مدرجات تراثية عالمية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Batad_Rice_Terraces%2C_Banaue%2C_Ifugao%2C_Philippines.jpg/1280px-Batad_Rice_Terraces%2C_Banaue%2C_Ifugao%2C_Philippines.jpg",
+     "author": "Johnkevinreglos",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Batad_Rice_Terraces%2C_Banaue%2C_Ifugao%2C_Philippines.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Banaue_Rice_Terraces%2C_Ifugao%2C_Mountain_Province.jpg/1280px-Banaue_Rice_Terraces%2C_Ifugao%2C_Mountain_Province.jpg",
+     "author": "Primho",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Banaue_Rice_Terraces%2C_Ifugao%2C_Mountain_Province.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Banaue_Rice_Terraces"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-vigan",
+   "type": "landmark",
+   "name": "مدينة فيغان القديمة",
+   "nameEn": "Vigan Old Town",
+   "region": "لوزون الشمالية",
+   "regionEn": "Northern Luzon",
+   "city": "فيغان",
+   "cityEn": "Vigan",
+   "category": "تاريخي",
+   "lat": 17.5747,
+   "lng": 120.3869,
+   "summary": "شارع كريسولوغو المرصوف ببيوت إسبانية.",
+   "summaryEn": "Calle Crisologo cobbled street with Spanish houses.",
+   "description": "مدينة استعمارية محفوظة بشارع مرصوف تحده بيوت حجرية وخشبية من القرن الثامن عشر وعربات خيل وكنيسة باروكية.",
+   "history": "تأسست عام 1572 وأُدرجت تراثاً عالمياً عام 1999 لأفضل حفظ لمدينة استعمارية آسيوية.",
+   "importance": "أفضل مدن آسيا الاستعمارية حفظاً.",
+   "facts": [
+    "تأسست عام 1572",
+    "تراث عالمي منذ 1999",
+    "شارع كريسولوغو المرصوف"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Vigan_Old_Town%2C_Philippines_%28181759683%29.jpg/1280px-Vigan_Old_Town%2C_Philippines_%28181759683%29.jpg",
+     "author": "yeowatzup",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Vigan_Old_Town%2C_Philippines_%28181759683%29.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Vigan_Old_Town%2C_Philippines_%28181759679%29.jpg",
+     "author": "yeowatzup",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Vigan_Old_Town%2C_Philippines_%28181759679%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vigan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-taal",
+   "type": "landmark",
+   "name": "بركان تال",
+   "nameEn": "Taal Volcano",
+   "region": "كالابارزون",
+   "regionEn": "Calabarzon",
+   "city": "تاليساي",
+   "cityEn": "Talisay",
+   "category": "طبيعي",
+   "lat": 14.002,
+   "lng": 120.993,
+   "summary": "بركان جزيرة داخل بحيرة داخل جزيرة لوزون.",
+   "summaryEn": "Island volcano inside a lake inside Luzon island.",
+   "description": "فوهة بركانية نشطة في جزيرة وسط بحيرة تال، تُشاهد من مرتفعات تاغايتاي، وفي فوهتها بحيرة صغيرة بدورها.",
+   "history": "من أنشط براكين الفلبين، وثورانه الكبير عام 2020 غطى المنطقة بالرماد.",
+   "importance": "من أغرب المناظر البركانية في العالم.",
+   "facts": [
+    "بركان داخل بحيرة",
+    "يُشاهد من تاغايتاي",
+    "ثار بقوة عام 2020"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Taal_Volcano_Lake.jpg/1280px-Taal_Volcano_Lake.jpg",
+     "author": "Michael Angelo Luna",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Taal_Volcano_Lake.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Taal_Lake_%26_Volcano_from_Tagaytay%2C_Jul_2025_%281%29.jpg/1280px-Taal_Lake_%26_Volcano_from_Tagaytay%2C_Jul_2025_%281%29.jpg",
+     "author": "Ralff Nestor Nacor",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Taal_Lake_%26_Volcano_from_Tagaytay%2C_Jul_2025_%281%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Taal_Volcano"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-mayon",
+   "type": "landmark",
+   "name": "بركان مايون",
+   "nameEn": "Mayon Volcano",
+   "region": "بيكول",
+   "regionEn": "Bicol",
+   "city": "ليغازبي",
+   "cityEn": "Legazpi",
+   "category": "طبيعي",
+   "lat": 13.2548,
+   "lng": 123.6851,
+   "summary": "مخروط بركاني شبه كامل يهيمن على ألباي.",
+   "summaryEn": "Near-perfect volcanic cone dominating Albay.",
+   "description": "بركان مخروطي متناظر ينهض من سهول ألباي وشواطئها، تحيط به حقول أرز وكنيسة كاغساوا المدفونة جزئياً بالحمم.",
+   "history": "ثار مرات كثيرة، وأعنف ثوراناته عام 1814 دفن بلدة كاغساوا.",
+   "importance": "أشهر براكين الفلبين وأكملها مخروطاً.",
+   "facts": [
+    "مخروط شبه كامل",
+    "ثار بقوة عام 1814",
+    "في إقليم ألباي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mayon%2C_the_Perfect-coned_Volcano.jpg/1280px-Mayon%2C_the_Perfect-coned_Volcano.jpg",
+     "author": "Mhlayson",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mayon%2C_the_Perfect-coned_Volcano.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Bicol_River_Basin_%40_Sitio_Buri%2CSan_Vicente%2CBato%2C_Camarines_Sur_with_the_majestic_perfect_cone_Mayon_Volcano.jpg/1280px-Bicol_River_Basin_%40_Sitio_Buri%2CSan_Vicente%2CBato%2C_Camarines_Sur_with_the_majestic_perfect_cone_Mayon_Volcano.jpg",
+     "author": "Mr.Donn2e",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bicol_River_Basin_%40_Sitio_Buri%2CSan_Vicente%2CBato%2C_Camarines_Sur_with_the_majestic_perfect_cone_Mayon_Volcano.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mayon"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-chocolate-hills",
+   "type": "landmark",
+   "name": "تلال الشوكولاتة",
+   "nameEn": "Chocolate Hills",
+   "region": "فيساياس الوسطى",
+   "regionEn": "Central Visayas",
+   "city": "كارمن",
+   "cityEn": "Carmen",
+   "category": "طبيعي",
+   "lat": 9.829,
+   "lng": 124.139,
+   "summary": "أكثر من ألف تلة مخروطية تتحول بنية في الصيف.",
+   "summaryEn": "Over a thousand conical hills turning brown in summer.",
+   "description": "تلال مخروطية متناظرة مغطاة بالعشب الأخضر تتحول إلى البني في موسم الجفاف كقطع شوكولاتة، في جزيرة بوهول.",
+   "history": "تشكلت من رواسب مرجانية قديمة رفعتها حركات أرضية ونحتها المطر.",
+   "importance": "أشهر مناظر بوهول الطبيعية ورمزها.",
+   "facts": [
+    "أكثر من 1000 تلة",
+    "في جزيرة بوهول",
+    "تتحول بنية في الجفاف"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Chocolate_Hills_Bohol_2.jpg/1280px-Chocolate_Hills_Bohol_2.jpg",
+     "author": "Lady01v",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chocolate_Hills_Bohol_2.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Chocolate_Hills_Bohol_1.jpg/1280px-Chocolate_Hills_Bohol_1.jpg",
+     "author": "Lady01v",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Chocolate_Hills_Bohol_1.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chocolate_Hills"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-magellans-cross",
+   "type": "landmark",
+   "name": "صليب ماجلان وبازيليكا سانتو نينيو",
+   "nameEn": "Magellan Cross and Santo Nino Basilica",
+   "region": "فيساياس الوسطى",
+   "regionEn": "Central Visayas",
+   "city": "سيبو",
+   "cityEn": "Cebu City",
+   "category": "تاريخي",
+   "lat": 10.2934,
+   "lng": 123.902,
+   "summary": "صليب زرعه ماجلان عام 1521 في سيبو.",
+   "summaryEn": "Cross planted by Magellan in 1521 in Cebu.",
+   "description": "صليب خشبي داخل جناح مثمن بجوار بازيليكا سانتو نينيو التي تضم تمثال الطفل يسوع الأقدم في البلاد، قلب سيبو الديني.",
+   "history": "زرع فرديناند ماجلان الصليب عام 1521 عند وصوله، وبدأت منه المسيحية في الفلبين.",
+   "importance": "نقطة بداية تاريخ الفلبين المسيحي.",
+   "facts": [
+    "زُرع عام 1521",
+    "بجوار بازيليكا سانتو نينيو",
+    "في قلب سيبو"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Cebu_magellan_cross.jpg/1280px-Cebu_magellan_cross.jpg",
+     "author": "Mkmmontesines",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cebu_magellan_cross.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Magellan%27s_Cross_inside_vert_%28Cebu_City%3B_01-14-2023%29.jpg/1280px-Magellan%27s_Cross_inside_vert_%28Cebu_City%3B_01-14-2023%29.jpg",
+     "author": "Patrickroque01",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Magellan%27s_Cross_inside_vert_%28Cebu_City%3B_01-14-2023%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Magellan%27s_Cross"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-kawasan",
+   "type": "landmark",
+   "name": "شلالات كاواسان",
+   "nameEn": "Kawasan Falls",
+   "region": "فيساياس الوسطى",
+   "regionEn": "Central Visayas",
+   "city": "باديان",
+   "cityEn": "Badian",
+   "category": "طبيعي",
+   "lat": 9.803,
+   "lng": 123.374,
+   "summary": "شلالات فيروزية متدرجة في غابة سيبو.",
+   "summaryEn": "Turquoise tiered falls in Cebu jungle.",
+   "description": "شلالات تهبط في أحواض فيروزية وسط غابة خضراء في جنوب سيبو، تُقصد للسباحة ورحلات الوديان من وادي ماتوتيناو.",
+   "history": "تشكلت من نهر جبلي عبر صخور جيرية، وأصبحت من أشهر شلالات البلاد.",
+   "importance": "أيقونة شلالات سيبو الفيروزية.",
+   "facts": [
+    "أحواض فيروزية",
+    "في جنوب سيبو",
+    "وسط غابة خضراء"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Kawasan_Falls%2C_Cebu%2C_Philippines1.jpg",
+     "author": "Andrewhaimerl",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawasan_Falls%2C_Cebu%2C_Philippines1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kawasan_Falls_Cebu.jpg/1280px-Kawasan_Falls_Cebu.jpg",
+     "author": "Rollymagpayo",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawasan_Falls_Cebu.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kawasan_Falls"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-boracay",
+   "type": "landmark",
+   "name": "شاطئ بوراكاي الأبيض",
+   "nameEn": "Boracay White Beach",
+   "region": "فيساياس الغربية",
+   "regionEn": "Western Visayas",
+   "city": "بوراكاي",
+   "cityEn": "Boracay",
+   "category": "طبيعي",
+   "lat": 11.967,
+   "lng": 121.925,
+   "summary": "رمال بيضاء ناعمة ومياه فيروزية وغروب شهير.",
+   "summaryEn": "Fine white sand, turquoise water and famous sunsets.",
+   "description": "شاطئ بطول أربعة كيلومترات برمال بيضاء كالبودرة ومياه صافية وقوارب شراعية تقليدية، تصطف عليه فنادق ومطاعم.",
+   "history": "أُغلقت الجزيرة ستة أشهر عام 2018 للتنظيف البيئي ثم أعيد افتتاحها بضوابط صارمة.",
+   "importance": "من أشهر شواطئ العالم وأيقونة سياحة الفلبين.",
+   "facts": [
+    "رمال بيضاء ناعمة",
+    "أُغلقت للتنظيف عام 2018",
+    "قوارب شراعية تقليدية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/White_sand_beach%2C_Boracay_Island_-_panoramio.jpg/1280px-White_sand_beach%2C_Boracay_Island_-_panoramio.jpg",
+     "author": "Alexey Komarov",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:White_sand_beach%2C_Boracay_Island_-_panoramio.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Sunset%2C_White_Beach%2C_Boracay%2C_Philippines.jpg",
+     "author": "Ray in Manila",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunset%2C_White_Beach%2C_Boracay%2C_Philippines.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Boracay"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-el-nido",
+   "type": "landmark",
+   "name": "بحيرات إل نيدو",
+   "nameEn": "El Nido Lagoons",
+   "region": "بالاوان",
+   "regionEn": "Palawan",
+   "city": "إل نيدو",
+   "cityEn": "El Nido",
+   "category": "طبيعي",
+   "lat": 11.195,
+   "lng": 119.39,
+   "summary": "بحيرات فيروزية بين منحدرات جيرية في بالاوان.",
+   "summaryEn": "Turquoise lagoons among limestone cliffs in Palawan.",
+   "description": "أرخبيل جزر جيرية ببحيرات مخفية وشواطئ سرية ومياه فيروزية، تُستكشف بقوارب منظمة بين منحدرات حادة خضراء.",
+   "history": "منطقة محمية بحرية منذ 1991 وجزء من محمية بالاوان للمحيط الحيوي.",
+   "importance": "ذروة جمال الجزر الفلبينية.",
+   "facts": [
+    "بحيرات بين منحدرات جيرية",
+    "منطقة محمية بحرية",
+    "في شمال بالاوان"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Island_lagoon_in_Bacuit_Bay%2C_El_Nido%2C_Palawan%2C_Philippines.jpg/1280px-Island_lagoon_in_Bacuit_Bay%2C_El_Nido%2C_Palawan%2C_Philippines.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Island_lagoon_in_Bacuit_Bay%2C_El_Nido%2C_Palawan%2C_Philippines.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/El_Nido_Bay%2C_Island_lagoon%2C_Palawan%2C_Philippines.jpg/1280px-El_Nido_Bay%2C_Island_lagoon%2C_Palawan%2C_Philippines.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:El_Nido_Bay%2C_Island_lagoon%2C_Palawan%2C_Philippines.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/El_Nido,_Palawan"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-underground-river",
+   "type": "landmark",
+   "name": "نهر بويرتو برينسيسا الجوفي",
+   "nameEn": "Puerto Princesa Underground River",
+   "region": "بالاوان",
+   "regionEn": "Palawan",
+   "city": "بويرتو برينسيسا",
+   "cityEn": "Puerto Princesa",
+   "category": "طبيعي",
+   "lat": 10.196,
+   "lng": 118.927,
+   "summary": "نهر جوفي يصب في البحر داخل كهف جيري.",
+   "summaryEn": "Underground river flowing to the sea in a limestone cave.",
+   "description": "نهر يتدفق تحت جبل جيري إلى البحر، يُستكشف بقوارب صغيرة بين صواعد وتشكيلات صخرية وخفافيش، وسط غابة محمية.",
+   "history": "أُدرج تراثاً عالمياً عام 1999 واختير من عجائب الطبيعة السبع الجديدة عام 2012.",
+   "importance": "من أطول الأنهار الجوفية القابلة للملاحة في العالم.",
+   "facts": [
+    "تراث عالمي منذ 1999",
+    "من عجائب الطبيعة السبع",
+    "يصب في البحر"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Puerto_Princesa_Underground_River.jpg/1280px-Puerto_Princesa_Underground_River.jpg",
+     "author": "Mike Gonzalez",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Puerto_Princesa_Underground_River.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Group_of_Tourists_at_Puerto_Princesa_Underground_River.jpg/1280px-Group_of_Tourists_at_Puerto_Princesa_Underground_River.jpg",
+     "author": "Outoftownblog.com",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Group_of_Tourists_at_Puerto_Princesa_Underground_River.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Puerto_Princesa_Subterranean_River_National_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-siargao",
+   "type": "landmark",
+   "name": "سيارغاو وكلاود 9",
+   "nameEn": "Siargao and Cloud 9",
+   "region": "كاراغا وسيارغاو",
+   "regionEn": "Caraga and Siargao",
+   "city": "جنرال لونا",
+   "cityEn": "General Luna",
+   "category": "طبيعي",
+   "lat": 9.815,
+   "lng": 126.16,
+   "summary": "عاصمة ركوب الأمواج بأمواج كلاود 9 الشهيرة.",
+   "summaryEn": "Surfing capital with the famous Cloud 9 break.",
+   "description": "جزيرة نخيل بشواطئ وبحيرات صخرية وبرك طبيعية، وممشى خشبي يمتد فوق شعاب كلاود 9 حيث تقام بطولات ركوب أمواج عالمية.",
+   "history": "اكتشفها راكبو أمواج أجانب في التسعينيات فأصبحت وجهة عالمية.",
+   "importance": "عاصمة ركوب الأمواج في الفلبين.",
+   "facts": [
+    "أمواج كلاود 9 الشهيرة",
+    "بطولات عالمية سنوية",
+    "جزيرة نخيل وبحيرات"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Siargao_Cloud_9.jpg/1280px-Siargao_Cloud_9.jpg",
+     "author": "Spraken eboy2887",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Siargao_Cloud_9.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Cloud_8%2C_Siargao_Island.jpg/1280px-Cloud_8%2C_Siargao_Island.jpg",
+     "author": "Billy Palatino",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cloud_8%2C_Siargao_Island.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Siargao"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-batanes",
+   "type": "landmark",
+   "name": "جزر باتانيس",
+   "nameEn": "Batanes Islands",
+   "region": "لوزون الشمالية",
+   "regionEn": "Northern Luzon",
+   "city": "باسكو",
+   "cityEn": "Basco",
+   "category": "طبيعي",
+   "lat": 20.45,
+   "lng": 121.97,
+   "summary": "تلال خضراء ومنارات وبيوت حجرية في أقصى الشمال.",
+   "summaryEn": "Green hills, lighthouses and stone houses in the far north.",
+   "description": "أرخبيل شمالي بتلال عشبية متدحرجة ومنارات وبيوت حجرية بأسقف قش سميكة تقاوم الأعاصير، يسكنه شعب إيفاتان.",
+   "history": "أصغر محافظات البلاد وأقصاها شمالاً قرب تايوان.",
+   "importance": "أهدأ جزر الفلبين وأكثرها فرادة.",
+   "facts": [
+    "أقصى شمال البلاد",
+    "بيوت حجرية تقاوم الأعاصير",
+    "تلال خضراء ومنارات"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Basco_Lighthouse%2C_Day_Photo.jpg/1280px-Basco_Lighthouse%2C_Day_Photo.jpg",
+     "author": "Jeremy.alinea",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Basco_Lighthouse%2C_Day_Photo.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Basco_%28Naidi%29_Lighthouse.jpg/1280px-Basco_%28Naidi%29_Lighthouse.jpg",
+     "author": "CharMel Creations",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Basco_%28Naidi%29_Lighthouse.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Batanes"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "ph-hotel-peninsula-manila",
+   "type": "hotel",
+   "name": "فندق بينينسولا مانيلا",
+   "nameEn": "The Peninsula Manila",
+   "region": "مترو مانيلا",
+   "regionEn": "Metro Manila",
+   "city": "ماكاتي",
+   "cityEn": "Makati",
+   "category": "فندق",
+   "lat": 14.555,
+   "lng": 121.024,
+   "summary": "فندق فاخر في حي ماكاتي التجاري.",
+   "summaryEn": "Luxury hotel in Makati business district.",
+   "description": "يقع فندق بينينسولا مانيلا في ماكاتي ضمن منطقة مترو مانيلا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في ماكاتي يستقبل زوار منطقة مترو مانيلا.",
+   "importance": "خيار إقامة لزوار ماكاتي ومعالم مترو مانيلا.",
+   "facts": [
+    "يقع في ماكاتي",
+    "ضمن منطقة مترو مانيلا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Manila_Peninsula_Hotel%2C_Apr_2026.jpg/1280px-Manila_Peninsula_Hotel%2C_Apr_2026.jpg",
+     "author": "A.C.T. Alejandre",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Manila_Peninsula_Hotel%2C_Apr_2026.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Peninsula_Manila"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-hotel-manila-hotel",
+   "type": "hotel",
+   "name": "فندق مانيلا",
+   "nameEn": "The Manila Hotel",
+   "region": "مترو مانيلا",
+   "regionEn": "Metro Manila",
+   "city": "مانيلا",
+   "cityEn": "Manila",
+   "category": "فندق",
+   "lat": 14.583,
+   "lng": 120.974,
+   "summary": "فندق تاريخي على خليج مانيلا منذ 1912.",
+   "summaryEn": "Historic hotel on Manila Bay since 1912.",
+   "description": "يقع فندق مانيلا في مانيلا ضمن منطقة مترو مانيلا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في مانيلا يستقبل زوار منطقة مترو مانيلا.",
+   "importance": "خيار إقامة لزوار مانيلا ومعالم مترو مانيلا.",
+   "facts": [
+    "يقع في مانيلا",
+    "ضمن منطقة مترو مانيلا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Manila_Hotel_Interior_CNE_03.jpg/1280px-Manila_Hotel_Interior_CNE_03.jpg",
+     "author": "CNEcija12345",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Manila_Hotel_Interior_CNE_03.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Manila_Hotel"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-hotel-shangri-la-makati",
+   "type": "hotel",
+   "name": "شانغريلا ماكاتي",
+   "nameEn": "Shangri-La Makati",
+   "region": "مترو مانيلا",
+   "regionEn": "Metro Manila",
+   "city": "ماكاتي",
+   "cityEn": "Makati",
+   "category": "فندق",
+   "lat": 14.556,
+   "lng": 121.023,
+   "summary": "فندق فاخر في قلب ماكاتي.",
+   "summaryEn": "Luxury hotel in Makati heart.",
+   "description": "يقع شانغريلا ماكاتي في ماكاتي ضمن منطقة مترو مانيلا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في ماكاتي يستقبل زوار منطقة مترو مانيلا.",
+   "importance": "خيار إقامة لزوار ماكاتي ومعالم مترو مانيلا.",
+   "facts": [
+    "يقع في ماكاتي",
+    "ضمن منطقة مترو مانيلا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Makati_Shangri-La%2C_Manila_December_13_2026_Ayala_Makati_Avenues_02.jpg/1280px-Makati_Shangri-La%2C_Manila_December_13_2026_Ayala_Makati_Avenues_02.jpg",
+     "author": "P1898",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Makati_Shangri-La%2C_Manila_December_13_2026_Ayala_Makati_Avenues_02.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Shangri-La_Makati"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-hotel-okada",
+   "type": "hotel",
+   "name": "أوكادا مانيلا",
+   "nameEn": "Okada Manila",
+   "region": "مترو مانيلا",
+   "regionEn": "Metro Manila",
+   "city": "بارانياكي",
+   "cityEn": "Paranaque",
+   "category": "فندق",
+   "lat": 14.516,
+   "lng": 120.99,
+   "summary": "منتجع ضخم على خليج مانيلا بنافورة راقصة.",
+   "summaryEn": "Huge resort on Manila Bay with a dancing fountain.",
+   "description": "يقع أوكادا مانيلا في بارانياكي ضمن منطقة مترو مانيلا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بارانياكي يستقبل زوار منطقة مترو مانيلا.",
+   "importance": "خيار إقامة لزوار بارانياكي ومعالم مترو مانيلا.",
+   "facts": [
+    "يقع في بارانياكي",
+    "ضمن منطقة مترو مانيلا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Okada_Manila"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-hotel-shangri-la-mactan",
+   "type": "hotel",
+   "name": "شانغريلا ماكتان سيبو",
+   "nameEn": "Shangri-La Mactan, Cebu",
+   "region": "فيساياس الوسطى",
+   "regionEn": "Central Visayas",
+   "city": "لابو لابو",
+   "cityEn": "Lapu-Lapu",
+   "category": "فندق",
+   "lat": 10.308,
+   "lng": 124.021,
+   "summary": "منتجع شاطئي في جزيرة ماكتان بسيبو.",
+   "summaryEn": "Beach resort on Mactan Island, Cebu.",
+   "description": "يقع شانغريلا ماكتان سيبو في لابو لابو ضمن منطقة فيساياس الوسطى، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في لابو لابو يستقبل زوار منطقة فيساياس الوسطى.",
+   "importance": "خيار إقامة لزوار لابو لابو ومعالم فيساياس الوسطى.",
+   "facts": [
+    "يقع في لابو لابو",
+    "ضمن منطقة فيساياس الوسطى",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Shangri-La%27s_Mactan_Resort_and_Spa.jpg/1280px-Shangri-La%27s_Mactan_Resort_and_Spa.jpg",
+     "author": "Shangri-La Mactan",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Shangri-La%27s_Mactan_Resort_and_Spa.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Shangri-La_Mactan_Resort_%26_Spa"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-hotel-lind-boracay",
+   "type": "hotel",
+   "name": "ذا ليند بوراكاي",
+   "nameEn": "The Lind Boracay",
+   "region": "فيساياس الغربية",
+   "regionEn": "Western Visayas",
+   "city": "بوراكاي",
+   "cityEn": "Boracay",
+   "category": "فندق",
+   "lat": 11.969,
+   "lng": 121.918,
+   "summary": "فندق على الشاطئ الأبيض في بوراكاي.",
+   "summaryEn": "Hotel on Boracay White Beach.",
+   "description": "يقع ذا ليند بوراكاي في بوراكاي ضمن منطقة فيساياس الغربية، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بوراكاي يستقبل زوار منطقة فيساياس الغربية.",
+   "importance": "خيار إقامة لزوار بوراكاي ومعالم فيساياس الغربية.",
+   "facts": [
+    "يقع في بوراكاي",
+    "ضمن منطقة فيساياس الغربية",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "ph-hotel-discovery-shores",
+   "type": "hotel",
+   "name": "ديسكفري شورز بوراكاي",
+   "nameEn": "Discovery Shores Boracay",
+   "region": "فيساياس الغربية",
+   "regionEn": "Western Visayas",
+   "city": "بوراكاي",
+   "cityEn": "Boracay",
+   "category": "فندق",
+   "lat": 11.97,
+   "lng": 121.92,
+   "summary": "منتجع على محطة الشاطئ الأبيض الأولى.",
+   "summaryEn": "Resort on White Beach Station 1.",
+   "description": "يقع ديسكفري شورز بوراكاي في بوراكاي ضمن منطقة فيساياس الغربية، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بوراكاي يستقبل زوار منطقة فيساياس الغربية.",
+   "importance": "خيار إقامة لزوار بوراكاي ومعالم فيساياس الغربية.",
+   "facts": [
+    "يقع في بوراكاي",
+    "ضمن منطقة فيساياس الغربية",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Discovery_Shores_Boracay_-_panoramio.jpg/1280px-Discovery_Shores_Boracay_-_panoramio.jpg",
+     "author": "yuichiro anazawa",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Discovery_Shores_Boracay_-_panoramio.jpg"
+    }
+   ],
+   "sources": [],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "ph-toyo-eatery",
+   "type": "restaurant",
+   "name": "مطعم تويو إيتيري",
+   "nameEn": "Toyo Eatery",
+   "region": "مترو مانيلا",
+   "regionEn": "Metro Manila",
+   "city": "ماكاتي",
+   "cityEn": "Makati",
+   "category": "مطبخ فلبيني حديث",
+   "cuisine": "مطبخ فلبيني حديث",
+   "cuisineEn": "Modern Filipino",
+   "lat": 14.554,
+   "lng": 121.013,
+   "summary": "مطبخ فلبيني حديث في ماكاتي ضمن قوائم آسيا الخمسين الأفضل.",
+   "summaryEn": "Modern Filipino restaurant in Makati in Asia 50 Best lists.",
+   "description": "يقع مطعم تويو إيتيري في ماكاتي ضمن منطقة مترو مانيلا، ويقدم مطبخ فلبيني حديث. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في ماكاتي يستقبل زوار منطقة مترو مانيلا.",
+   "importance": "خيار طعام موثق لزوار ماكاتي ومعالم مترو مانيلا.",
+   "facts": [
+    "يقع في ماكاتي",
+    "المطبخ: مطبخ فلبيني حديث",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Asia’s 50 Best Restaurants",
+     "url": "https://www.theworlds50best.com/asia/en/list/1-50"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "ph-gallery-by-chele",
+   "type": "restaurant",
+   "name": "مطعم غاليري باي تشيلي",
+   "nameEn": "Gallery by Chele",
+   "region": "مترو مانيلا",
+   "regionEn": "Metro Manila",
+   "city": "تاغويغ",
+   "cityEn": "Taguig",
+   "category": "مطبخ مبتكر",
+   "cuisine": "مطبخ مبتكر",
+   "cuisineEn": "Innovative",
+   "lat": 14.548,
+   "lng": 121.045,
+   "summary": "مطبخ مبتكر بمكونات فلبينية ضمن قوائم آسيا الخمسين الأفضل.",
+   "summaryEn": "Innovative restaurant with Filipino ingredients in Asia 50 Best lists.",
+   "description": "يقع مطعم غاليري باي تشيلي في تاغويغ ضمن منطقة مترو مانيلا، ويقدم مطبخ مبتكر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في تاغويغ يستقبل زوار منطقة مترو مانيلا.",
+   "importance": "خيار طعام موثق لزوار تاغويغ ومعالم مترو مانيلا.",
+   "facts": [
+    "يقع في تاغويغ",
+    "المطبخ: مطبخ مبتكر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Asia’s 50 Best Restaurants",
+     "url": "https://www.theworlds50best.com/asia/en/list/1-50"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "ph-hapag",
+   "type": "restaurant",
+   "name": "مطعم هاباغ",
+   "nameEn": "Hapag",
+   "region": "مترو مانيلا",
+   "regionEn": "Metro Manila",
+   "city": "ماكاتي",
+   "cityEn": "Makati",
+   "category": "مطبخ فلبيني حديث",
+   "cuisine": "مطبخ فلبيني حديث",
+   "cuisineEn": "Modern Filipino",
+   "lat": 14.56,
+   "lng": 121.03,
+   "summary": "مطبخ فلبيني معاصر في ماكاتي ضمن قوائم آسيا الخمسين الأفضل.",
+   "summaryEn": "Contemporary Filipino restaurant in Makati in Asia 50 Best lists.",
+   "description": "يقع مطعم هاباغ في ماكاتي ضمن منطقة مترو مانيلا، ويقدم مطبخ فلبيني حديث. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في ماكاتي يستقبل زوار منطقة مترو مانيلا.",
+   "importance": "خيار طعام موثق لزوار ماكاتي ومعالم مترو مانيلا.",
+   "facts": [
+    "يقع في ماكاتي",
+    "المطبخ: مطبخ فلبيني حديث",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Asia’s 50 Best Restaurants",
+     "url": "https://www.theworlds50best.com/asia/en/list/1-50"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "البيزو الفلبيني (PHP)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
+}

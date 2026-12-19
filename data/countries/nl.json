@@ -165,6 +165,12 @@
      "title": "رنجة وستروب وافل",
      "text": "رنجة أمستردام المخللة بالبصل، وستروب وافل ساخنة على الأسواق، وبطاطس مقلية، وجبن من أسواق الشمال."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/nl/region-north-holland.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -208,6 +214,12 @@
     "food": {
      "title": "جبن غودا وسمك بحر الشمال",
      "text": "جبن غودا من مدينة غودا، وسمك ومأكولات بحرية من موانئ بحر الشمال، وحلوى هاغسه بلدر في لاهاي."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/nl/region-south-holland.opus",
+     "webFile": true
     }
    }
   },
@@ -253,6 +265,12 @@
      "title": "باننكوك وجبن المزارع",
      "text": "فطائر باننكوك الهولندية، وأجبان مزارع الإقليم، وحلويات دومتورنتيا على شكل البرج في أوتريخت."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/nl/region-utrecht.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -296,6 +314,12 @@
     "food": {
      "title": "خبز وبسكويت ديفينتر",
      "text": "كعك ديفينتر المتبل الشهير منذ قرون، وأجبان وأطباق ريفية شرقية بسيطة."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/nl/region-overijssel.opus",
+     "webFile": true
     }
    }
   },
@@ -341,6 +365,12 @@
      "title": "عسل فيلوفه ولحم الغابات",
      "text": "عسل خلنج فيلوفه، وأطباق موسمية من غابات الإقليم، وخبز ريفي في قرى فيلوفه."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/nl/region-gelderland.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -384,6 +414,12 @@
     "food": {
      "title": "فطيرة ليمبورغ",
      "text": "فطيرة فلاي بالفواكه من ليمبورغ، وأجبان روميدو ذات الرائحة القوية، ومطبخ بورغندي متأثر ببلجيكا."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/nl/region-limburg.opus",
+     "webFile": true
     }
    }
   },
@@ -429,6 +465,12 @@
      "title": "كعك خرونينغن",
      "text": "كعك خرونينغن المتبل، وسجق درويغه الشمالي المجفف، وبطاطس أراضي الشمال الطينية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/nl/region-groningen.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -473,6 +515,12 @@
      "title": "جبن ناغلكاس وسكربرود",
      "text": "جبن ناغلكاس بالقرنفل والكمون، وخبز سوكربروود الحلو بالسكر، ومنتجات ألبان فريزية."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/nl/region-friesland.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -516,6 +564,12 @@
     "food": {
      "title": "محار زيلاند وبلح البحر",
      "text": "محار وبلح بحر زيلاند من مياه الدلتا، وبطاطس وسمك ساحل بحر الشمال."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/nl/region-zeeland.opus",
+     "webFile": true
     }
    }
   }
@@ -572,7 +626,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-amsterdam-canals.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-amsterdam-canals.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-rijksmuseum",
@@ -625,7 +688,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-rijksmuseum.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-rijksmuseum.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-anne-frank-house",
@@ -678,7 +750,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-anne-frank-house.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-anne-frank-house.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-zaanse-schans",
@@ -731,7 +812,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-zaanse-schans.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-zaanse-schans.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-kinderdijk",
@@ -784,7 +874,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-kinderdijk.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-kinderdijk.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-keukenhof",
@@ -837,7 +936,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-keukenhof.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-keukenhof.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-erasmus-bridge",
@@ -890,7 +998,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-erasmus-bridge.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-erasmus-bridge.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-binnenhof",
@@ -943,7 +1060,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-binnenhof.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-binnenhof.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-dom-tower-utrecht",
@@ -996,7 +1122,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-dom-tower-utrecht.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-dom-tower-utrecht.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-giethoorn",
@@ -1049,7 +1184,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-giethoorn.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-giethoorn.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-hoge-veluwe",
@@ -1102,7 +1246,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-hoge-veluwe.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-hoge-veluwe.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-vrijthof-maastricht",
@@ -1155,7 +1308,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-vrijthof-maastricht.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-vrijthof-maastricht.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-martinitoren",
@@ -1208,7 +1370,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-martinitoren.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-martinitoren.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-oldehove",
@@ -1261,7 +1432,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-oldehove.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-oldehove.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-oosterscheldekering",
@@ -1314,7 +1494,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-oosterscheldekering.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-oosterscheldekering.opus"
+     }
+    }
+   }
   }
  ],
  "hotels": [
@@ -1363,7 +1552,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-amstel-hotel.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-amstel-hotel.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-grand-hotel-krasnapolsky",
@@ -1410,7 +1608,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-grand-hotel-krasnapolsky.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-grand-hotel-krasnapolsky.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-hotel-des-indes",
@@ -1457,7 +1664,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-hotel-des-indes.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-hotel-des-indes.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-kurhaus-scheveningen",
@@ -1504,7 +1720,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-kurhaus-scheveningen.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-kurhaus-scheveningen.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-hotel-new-york-rotterdam",
@@ -1551,7 +1776,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-hotel-new-york-rotterdam.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-hotel-new-york-rotterdam.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-karel-v-utrecht",
@@ -1598,7 +1832,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-karel-v-utrecht.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-karel-v-utrecht.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-kruisherenhotel-maastricht",
@@ -1645,7 +1888,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-kruisherenhotel-maastricht.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-kruisherenhotel-maastricht.opus"
+     }
+    }
+   }
   }
  ],
  "restaurants": [
@@ -1698,7 +1950,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-de-librije-zwolle.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-de-librije-zwolle.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-inter-scaldes-kruiningen",
@@ -1742,7 +2003,16 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-inter-scaldes-kruiningen.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-inter-scaldes-kruiningen.opus"
+     }
+    }
+   }
   },
   {
    "id": "nl-ciel-bleu-amsterdam",
@@ -1786,7 +2056,22 @@
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
-   "placement": "normal"
+   "placement": "normal",
+   "audio": {
+    "ar": {
+     "file": "audio/nl/nl-ciel-bleu-amsterdam.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/nl/nl-ciel-bleu-amsterdam.opus"
+     }
+    }
+   }
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/nl/country.opus",
+   "webFile": true
+  }
+ }
 }

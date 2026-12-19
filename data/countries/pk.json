@@ -168,6 +168,12 @@
      "title": "تشابلي كباب وبرياني",
      "text": "تشابلي كباب البشتوني وبرياني الدجاج والشاي بالحليب (تشاي) في مقاهي العاصمة."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/pk/region-islamabad.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -218,6 +224,12 @@
     "food": {
      "title": "نهاري وحلوى لاهور",
      "text": "النهاري والبايه فطور لاهوري شهير، ولاسي اللبن الرائب وحلوى الجزر شتاءً."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/pk/region-punjab.opus",
+     "webFile": true
     }
    }
   },
@@ -270,6 +282,12 @@
      "title": "برياني كراتشي وسمك",
      "text": "برياني كراتشي الحار، وسمك بحر العرب، وحلوى السوهان من ثاتا."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/pk/region-sindh.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -320,6 +338,12 @@
     "food": {
      "title": "تشابلي كباب وروش",
      "text": "تشابلي كباب بيشاور، والروش لحم مطهو ببطء، وشاي أخضر بالهيل (قهوة)."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/pk/region-khyber-pakhtunkhwa.opus",
+     "webFile": true
     }
    }
   },
@@ -372,6 +396,12 @@
      "title": "ساجي وسمك مكران",
      "text": "الساجي لحم ضأن مشوي على الجمر طبق بلوشستان، وسمك ساحل مكران الطازج."
     }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/pk/region-balochistan.opus",
+     "webFile": true
+    }
    }
   },
   {
@@ -422,6 +452,12 @@
     "food": {
      "title": "مشروب المشمش ونان",
      "text": "عصير وحساء المشمش المجفف، وخبز نان بالجوز والجبن المحلي (تشوربو)."
+    }
+   },
+   "audio": {
+    "ar": {
+     "file": "audio/pk/region-gilgit-baltistan.opus",
+     "webFile": true
     }
    }
   }
@@ -478,7 +514,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-faisal-mosque.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/pk/pk-faisal-mosque.opus"
+     }
+    }
+   }
   },
   {
    "id": "pk-pakistan-monument",
@@ -531,7 +576,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-pakistan-monument.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/pk/pk-pakistan-monument.opus"
+     }
+    }
+   }
   },
   {
    "id": "pk-badshahi-mosque",
@@ -584,7 +638,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-badshahi-mosque.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/pk/pk-badshahi-mosque.opus"
+     }
+    }
+   }
   },
   {
    "id": "pk-lahore-fort",
@@ -637,7 +700,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-lahore-fort.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/pk/pk-lahore-fort.opus"
+     }
+    }
+   }
   },
   {
    "id": "pk-shalimar-gardens",
@@ -690,7 +762,16 @@
    "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
-   "bookingStatus": null
+   "bookingStatus": null,
+   "audio": {
+    "ar": {
+     "file": "audio/pk/pk-shalimar-gardens.opus",
+     "webFile": true,
+     "web": {
+      "url": "audio/pk/pk-shalimar-gardens.opus"
+     }
+    }
+   }
   },
   {
    "id": "pk-minar-e-pakistan",
@@ -1751,5 +1832,11 @@
    "bookingStatus": null,
    "placement": "normal"
   }
- ]
+ ],
+ "audio": {
+  "ar": {
+   "file": "audio/pk/country.opus",
+   "webFile": true
+  }
+ }
 }
