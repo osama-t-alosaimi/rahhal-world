@@ -397,3 +397,11 @@ html[dir="rtl"] .gal-btn,html[dir="rtl"] .lb-btn.lb-prev,html[dir="rtl"] .lb-btn
 .sources a{font-size:.68rem;font-weight:300;background:none;padding:2px 4px;text-decoration:underline;text-underline-offset:2px}
 .gallery figcaption{font-size:.68rem;font-weight:300;opacity:.8}
 .credit{font-size:.68rem;font-weight:300}
+
+/* تبويبا الدخول: بريد / واتساب */
+.login-tabs{display:flex;gap:8px;margin:0 0 14px}
+.login-tab{flex:1;min-height:48px;border:1.5px solid var(--border,#d8e2e2);background:var(--surface,#fff);color:inherit;border-radius:14px;font:inherit;font-weight:700;cursor:pointer}
+.login-tab.selected{background:linear-gradient(135deg,#0e7c86,#0a5c66);color:#fff;border-color:transparent}
+.phone-row{display:flex;gap:8px}
+.phone-row select{max-width:46%;min-height:48px;border-radius:12px;font:inherit}
+.phone-row input{flex:1;min-height:48px}

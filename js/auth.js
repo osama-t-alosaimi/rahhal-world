@@ -148,6 +148,41 @@
     });
   }
 
+  /* دخول واتساب: الواجهة جاهزة، والإرسال الفعلي عبر endpoint خادمي
+     (Appwrite Function) يحمل مفاتيح WhatsApp Business ولا يظهر في العميل.
+     حتى يضبط المالك الرقم والقالب يرجع خطأ صريحاً ولا يدّعي إرسالاً. */
+  var WA = (window.RAHHAL_CONFIG && window.RAHHAL_CONFIG.whatsapp) || {};
+  var pendingWa = null;
+  function whatsappEnabled() { return !!(WA.enabled && WA.endpoint); }
+  function sendWhatsAppCode(phoneE164) {
+    phoneE164 = String(phoneE164 || "").replace(/[^+\d]/g, "");
+    if (!/^\+[1-9]\d{7,14}$/.test(phoneE164)) return Promise.reject(new Error("invalid-phone"));
+    if (!whatsappEnabled()) return Promise.reject(new Error("whatsapp-not-active"));
+    return fetch(WA.endpoint.replace(/\/$/, "") + "/send", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ phone: phoneE164 })
+    }).then(function (res) {
+      if (!res.ok) throw new Error("whatsapp-send-failed");
+      pendingWa = { phone: phoneE164, expiresAt: Date.now() + 10 * 60 * 1000 };
+      return { phone: phoneE164, expiresInMinutes: 10 };
+    });
+  }
+  function verifyWhatsAppCode(code) {
+    code = String(code || "").replace(/\D/g, "");
+    if (!pendingWa) return Promise.reject(new Error("no-pending-code"));
+    if (Date.now() > pendingWa.expiresAt) { pendingWa = null; return Promise.reject(new Error("code-expired")); }
+    if (code.length !== 6) return Promise.reject(new Error("invalid-code"));
+    if (!whatsappEnabled()) return Promise.reject(new Error("whatsapp-not-active"));
+    return fetch(WA.endpoint.replace(/\/$/, "") + "/verify", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      credentials: "include",
+      body: JSON.stringify({ phone: pendingWa.phone, code: code })
+    }).then(function (res) {
+      if (!res.ok) throw new Error("invalid-code");
+      pendingWa = null; return refreshUser();
+    });
+  }
+
   function verifyCode(code) {
     code = String(code || "").replace(/\D/g, "");
     if (!pending) return Promise.reject(new Error("no-pending-code"));
@@ -315,6 +350,9 @@
     refreshUser: refreshUser,
     sendCode: sendCode,
     verifyCode: verifyCode,
+    whatsappEnabled: whatsappEnabled,
+    sendWhatsAppCode: sendWhatsAppCode,
+    verifyWhatsAppCode: verifyWhatsAppCode,
     setName: setName,
     logout: logout,
     deleteAccount: deleteAccount,

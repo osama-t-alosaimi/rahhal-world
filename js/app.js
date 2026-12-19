@@ -45,7 +45,7 @@ var T = {
     remove: "حذف", addedFav: "أُضيف للمفضلة", removedFav: "أُزيل من المفضلة",
     addedVisited: "عُلّم كـ«زرتها»", removedVisited: "أُزيل من «زرتها»",
     addedPlan: "أُضيف إلى الخطة", linkCopied: "نُسخ الرابط",
-    email: "البريد الإلكتروني", code: "رمز الدخول", sendCode: "إرسال الرمز", confirm: "تأكيد الدخول",
+    email: "البريد الإلكتروني", code: "رمز الدخول", sendCode: "إرسال الرمز", confirm: "تأكيد الدخول", byEmail: "بالبريد", byWhatsApp: "بواتساب", phone: "رقم الجوال", waSoon: "دخول واتساب قيد التفعيل — يحتاج رقم أعمال وقالب مصادقة. دخول البريد يعمل الآن.", waCodeSent: "أُرسل رمز من 6 أرقام إلى واتسابك، صالح 10 دقائق.",
     loginOff: "تسجيل الدخول غير مفعّل بعد — يُفعّل بعد ربط Appwrite بهذا التطبيق. يمكنك التصفح والمفضلة والخطط محلياً دون حساب.",
     clearData: "مسح البيانات المحلية", cleared: "مُسحت البيانات المحلية",
     version: "الإصدار", privacy: "سياسة الخصوصية",
@@ -91,7 +91,7 @@ var T = {
     remove: "Remove", addedFav: "Added to favorites", removedFav: "Removed from favorites",
     addedVisited: "Marked as visited", removedVisited: "Removed from visited",
     addedPlan: "Added to plan", linkCopied: "Link copied",
-    email: "Email", code: "Sign-in code", sendCode: "Send code", confirm: "Confirm sign-in",
+    email: "Email", code: "Sign-in code", sendCode: "Send code", confirm: "Confirm sign-in", byEmail: "By email", byWhatsApp: "By WhatsApp", phone: "Mobile number", waSoon: "WhatsApp sign-in is being activated — it needs a business number and an authentication template. Email sign-in works now.", waCodeSent: "A 6-digit code was sent to your WhatsApp, valid for 10 minutes.",
     loginOff: "Sign-in is not active yet — it activates after Appwrite is connected to this app. Browsing, favorites and plans work locally without an account.",
     clearData: "Clear local data", cleared: "Local data cleared",
     version: "Version", privacy: "Privacy policy",
@@ -476,7 +476,10 @@ function authErr(err) {
   var m = String((err && err.message) || err || "");
   var code = err && err.code;
   var ar = state.lang === "ar";
-  if (m === "invalid-email") return ar ? "أدخل بريداً إلكترونياً صحيحاً." : "Enter a valid email address.";
+  if (m === "invalid-phone") return ar ? "أدخل رقم جوال صحيحاً بمفتاح الدولة." : "Enter a valid mobile number with country code.";
+    if (m === "whatsapp-not-active") return t("waSoon");
+    if (m === "whatsapp-send-failed") return ar ? "تعذر إرسال رمز واتساب، حاول لاحقاً أو استخدم البريد." : "Could not send the WhatsApp code; try later or use email.";
+    if (m === "invalid-email") return ar ? "أدخل بريداً إلكترونياً صحيحاً." : "Enter a valid email address.";
   if (m === "invalid-code") return ar ? "الرمز 6 أرقام — تحقق منه وحاول مجدداً." : "The code is 6 digits — check it and try again.";
   if (m === "no-pending-code") return ar ? "اطلب رمزاً أولاً ثم أدخله هنا." : "Request a code first, then enter it here.";
   if (m === "code-expired") return ar ? "انتهت صلاحية الرمز (15 دقيقة) — اطلب رمزاً جديداً." : "The code expired (15 minutes) — request a new one.";
@@ -1907,14 +1910,50 @@ function renderLogin(app) {
     });
     return;
   }
+  var DIAL = [["+966","السعودية"],["+967","اليمن"],["+235","تشاد"],["+20","مصر"],["+971","الإمارات"],["+974","قطر"],["+968","عُمان"],["+965","الكويت"],["+973","البحرين"],["+962","الأردن"],["+961","لبنان"],["+963","سوريا"],["+964","العراق"],["+970","فلسطين"],["+212","المغرب"],["+216","تونس"],["+213","الجزائر"],["+218","ليبيا"],["+249","السودان"],["+222","موريتانيا"],["+90","تركيا"],["+98","إيران"],["+92","باكستان"],["+91","الهند"],["+60","ماليزيا"],["+62","إندونيسيا"],["+66","تايلاند"],["+81","اليابان"],["+86","الصين"],["+33","فرنسا"]];
+  var waOn = RahhalAuth.whatsappEnabled && RahhalAuth.whatsappEnabled();
   app.innerHTML = '<div class="page-head"><h1>' + t("login") + "</h1></div>" +
+    '<div class="login-tabs" role="tablist">' +
+    '<button type="button" class="login-tab selected" id="tabEmail" role="tab">' + t("byEmail") + "</button>" +
+    '<button type="button" class="login-tab" id="tabWa" role="tab">' + t("byWhatsApp") + "</button></div>" +
     '<form class="panel" id="loginForm" novalidate><div class="field"><label for="loginEmail">' + t("email") + '</label>' +
     '<input id="loginEmail" type="email" autocomplete="email" placeholder="name@example.com" required></div>' +
     '<p style="margin-top:14px"><button class="btn" type="submit" id="sendCodeBtn">' + t("sendCode") + "</button></p>" +
     '<p class="notice" id="codeSentNote" hidden>' + t("codeSent") + "</p>" +
     '<div class="field"><label for="loginCode">' + t("code") + '</label>' +
     '<input id="loginCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6"></div>' +
-    '<p style="margin-top:14px"><button class="btn secondary" type="button" id="confirmBtn">' + t("confirm") + "</button></p></form>";
+    '<p style="margin-top:14px"><button class="btn secondary" type="button" id="confirmBtn">' + t("confirm") + "</button></p></form>" +
+    '<form class="panel" id="waForm" novalidate hidden>' +
+    (waOn ? "" : '<p class="notice">' + t("waSoon") + "</p>") +
+    '<div class="field"><label for="waPhone">' + t("phone") + '</label>' +
+    '<div class="phone-row"><select id="waDial" aria-label="مفتاح الدولة">' +
+    DIAL.map(function (d) { return '<option value="' + d[0] + '">' + esc(d[1]) + " " + d[0] + "</option>"; }).join("") +
+    '</select><input id="waPhone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="5xxxxxxxx"></div></div>' +
+    '<p style="margin-top:14px"><button class="btn" type="submit" id="waSendBtn">' + t("sendCode") + "</button></p>" +
+    '<p class="notice" id="waSentNote" hidden>' + t("waCodeSent") + "</p>" +
+    '<div class="field"><label for="waCode">' + t("code") + '</label>' +
+    '<input id="waCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6"></div>' +
+    '<p style="margin-top:14px"><button class="btn secondary" type="button" id="waConfirmBtn">' + t("confirm") + "</button></p></form>";
+  function showTab(wa) {
+    $("#loginForm").hidden = wa; $("#waForm").hidden = !wa;
+    $("#tabEmail").classList.toggle("selected", !wa);
+    $("#tabWa").classList.toggle("selected", wa);
+  }
+  $("#tabEmail").addEventListener("click", function () { showTab(false); });
+  $("#tabWa").addEventListener("click", function () { showTab(true); });
+  $("#waForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var num = String($("#waPhone").value || "").replace(/\D/g, "").replace(/^0+/, "");
+    var btn = $("#waSendBtn"); btn.disabled = true;
+    RahhalAuth.sendWhatsAppCode($("#waDial").value + num).then(function () {
+      $("#waSentNote").hidden = false; $("#waCode").focus();
+      setTimeout(function () { btn.disabled = false; }, 60000);
+    }).catch(function (err) { btn.disabled = false; toast(authErr(err)); });
+  });
+  $("#waConfirmBtn").addEventListener("click", function () {
+    RahhalAuth.verifyWhatsAppCode($("#waCode").value).then(function () { toast(t("login")); render(); })
+      .catch(function (err) { toast(authErr(err)); });
+  });
   $("#loginForm").addEventListener("submit", function (e) {
     e.preventDefault();
     var btn = $("#sendCodeBtn"); btn.disabled = true;
