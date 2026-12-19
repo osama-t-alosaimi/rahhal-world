@@ -1514,7 +1514,14 @@
         "ضمن منطقة بالي",
         "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
       ],
-      "images": [],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ayana_Bali_%286924430144%29.jpg/1280px-Ayana_Bali_%286924430144%29.jpg",
+          "author": "Simon_sees from Australia",
+          "license": "CC BY 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ayana_Bali_(6924430144).jpg"
+        }
+      ],
       "sources": [
         {
           "name": "Wikipedia – Jimbaran",
@@ -1749,138 +1756,145 @@
       "bookingStatus": null
     }
   ],
- "restaurants": [
-  {
-   "id": "id-august-jakarta",
-   "type": "restaurant",
-   "name": "مطعم أوغست",
-   "nameEn": "August",
-   "region": "جاكرتا",
-   "regionEn": "Jakarta",
-   "city": "جاكرتا",
-   "cityEn": "Jakarta",
-   "category": "مطبخ إندونيسي معاصر",
-   "cuisine": "مطبخ إندونيسي معاصر",
-   "cuisineEn": "Contemporary Indonesian",
-   "lat": -6.225,
-   "lng": 106.81,
-   "summary": "مطعم إندونيسي معاصر في جاكرتا مدرج في قائمة آسيا لأفضل 50 مطعماً.",
-   "summaryEn": "Contemporary Indonesian restaurant in Jakarta listed in Asia's 50 Best Restaurants.",
-   "description": "يقع مطعم أوغست في جاكرتا ضمن منطقة جاكرتا، ويقدم مطبخ إندونيسي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-   "history": "مطعم عامل في جاكرتا يستقبل زوار منطقة جاكرتا.",
-   "importance": "خيار طعام موثق لزوار جاكرتا ومعالم جاكرتا.",
-   "facts": [
-    "يقع في جاكرتا",
-    "المطبخ: مطبخ إندونيسي معاصر",
-    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
-   ],
-   "images": [],
-   "sources": [
+  "restaurants": [
     {
-     "name": "Asia's 50 Best Restaurants 2025",
-     "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
-    }
-   ],
-   "stars": null,
-   "amenities": [],
-   "rooms": [],
-   "price": null,
-   "pricePerNight": null,
-   "currency": "الروبية الإندونيسية (IDR)",
-   "contact": null,
-   "officialUrl": null,
-   "mapUrl": null,
-   "googleRating": null,
-   "bookingStatus": null,
-   "placement": "normal"
-  },
-  {
-   "id": "id-locavore-nxt-ubud",
-   "type": "restaurant",
-   "name": "مطعم لوكافور نكست",
-   "nameEn": "Locavore NXT",
-   "region": "بالي",
-   "regionEn": "Bali",
-   "city": "أوبود",
-   "cityEn": "Ubud",
-   "category": "مطبخ إندونيسي محلي معاصر",
-   "cuisine": "مطبخ إندونيسي محلي معاصر",
-   "cuisineEn": "Hyper-local contemporary Indonesian",
-   "lat": -8.545,
-   "lng": 115.258,
-   "summary": "مطعم محلي المكونات قرب أوبود في بالي ورد في قوائم آسيا لأفضل 50 مطعماً.",
-   "summaryEn": "Hyper-local restaurant near Ubud, Bali, featured in Asia's 50 Best Restaurants lists.",
-   "description": "يقع مطعم لوكافور نكست في أوبود ضمن منطقة بالي، ويقدم مطبخ إندونيسي محلي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-   "history": "مطعم عامل في أوبود يستقبل زوار منطقة بالي.",
-   "importance": "خيار طعام موثق لزوار أوبود ومعالم بالي.",
-   "facts": [
-    "يقع في أوبود",
-    "المطبخ: مطبخ إندونيسي محلي معاصر",
-    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
-   ],
-   "images": [],
-   "sources": [
+      "id": "id-august-jakarta",
+      "type": "restaurant",
+      "name": "مطعم أوغست",
+      "nameEn": "August",
+      "region": "جاكرتا",
+      "regionEn": "Jakarta",
+      "city": "جاكرتا",
+      "cityEn": "Jakarta",
+      "category": "مطبخ إندونيسي معاصر",
+      "cuisine": "مطبخ إندونيسي معاصر",
+      "cuisineEn": "Contemporary Indonesian",
+      "lat": -6.225,
+      "lng": 106.81,
+      "summary": "مطعم إندونيسي معاصر في جاكرتا مدرج في قائمة آسيا لأفضل 50 مطعماً.",
+      "summaryEn": "Contemporary Indonesian restaurant in Jakarta listed in Asia's 50 Best Restaurants.",
+      "description": "يقع مطعم أوغست في جاكرتا ضمن منطقة جاكرتا، ويقدم مطبخ إندونيسي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+      "history": "مطعم عامل في جاكرتا يستقبل زوار منطقة جاكرتا.",
+      "importance": "خيار طعام موثق لزوار جاكرتا ومعالم جاكرتا.",
+      "facts": [
+        "يقع في جاكرتا",
+        "المطبخ: مطبخ إندونيسي معاصر",
+        "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+      ],
+      "images": [],
+      "sources": [
+        {
+          "name": "Asia's 50 Best Restaurants 2025",
+          "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "price": null,
+      "pricePerNight": null,
+      "currency": "الروبية الإندونيسية (IDR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null,
+      "placement": "normal"
+    },
     {
-     "name": "Asia's 50 Best Restaurants — Locavore NXT",
-     "url": "https://www.the50.com/restaurants/best-in-asia/the-list/Locavore-NXT.html"
-    }
-   ],
-   "stars": null,
-   "amenities": [],
-   "rooms": [],
-   "price": null,
-   "pricePerNight": null,
-   "currency": "الروبية الإندونيسية (IDR)",
-   "contact": null,
-   "officialUrl": null,
-   "mapUrl": null,
-   "googleRating": null,
-   "bookingStatus": null,
-   "placement": "normal"
-  },
-  {
-   "id": "id-mozaic-ubud",
-   "type": "restaurant",
-   "name": "مطعم موزايك",
-   "nameEn": "Mozaic",
-   "region": "بالي",
-   "regionEn": "Bali",
-   "city": "أوبود",
-   "cityEn": "Ubud",
-   "category": "مطبخ فرنسي بمكونات إندونيسية",
-   "cuisine": "مطبخ فرنسي بمكونات إندونيسية",
-   "cuisineEn": "French with Indonesian produce",
-   "lat": -8.494,
-   "lng": 115.254,
-   "summary": "مطعم فرنسي الأسلوب بمكونات إندونيسية يعمل منذ زمن في أوبود.",
-   "summaryEn": "Long-running French-style restaurant using Indonesian produce in Ubud.",
-   "description": "يقع مطعم موزايك في أوبود ضمن منطقة بالي، ويقدم مطبخ فرنسي بمكونات إندونيسية. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-   "history": "مطعم عامل في أوبود يستقبل زوار منطقة بالي.",
-   "importance": "خيار طعام موثق لزوار أوبود ومعالم بالي.",
-   "facts": [
-    "يقع في أوبود",
-    "المطبخ: مطبخ فرنسي بمكونات إندونيسية",
-    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
-   ],
-   "images": [],
-   "sources": [
+      "id": "id-locavore-nxt-ubud",
+      "type": "restaurant",
+      "name": "مطعم لوكافور نكست",
+      "nameEn": "Locavore NXT",
+      "region": "بالي",
+      "regionEn": "Bali",
+      "city": "أوبود",
+      "cityEn": "Ubud",
+      "category": "مطبخ إندونيسي محلي معاصر",
+      "cuisine": "مطبخ إندونيسي محلي معاصر",
+      "cuisineEn": "Hyper-local contemporary Indonesian",
+      "lat": -8.545,
+      "lng": 115.258,
+      "summary": "مطعم محلي المكونات قرب أوبود في بالي ورد في قوائم آسيا لأفضل 50 مطعماً.",
+      "summaryEn": "Hyper-local restaurant near Ubud, Bali, featured in Asia's 50 Best Restaurants lists.",
+      "description": "يقع مطعم لوكافور نكست في أوبود ضمن منطقة بالي، ويقدم مطبخ إندونيسي محلي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+      "history": "مطعم عامل في أوبود يستقبل زوار منطقة بالي.",
+      "importance": "خيار طعام موثق لزوار أوبود ومعالم بالي.",
+      "facts": [
+        "يقع في أوبود",
+        "المطبخ: مطبخ إندونيسي محلي معاصر",
+        "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+      ],
+      "images": [],
+      "sources": [
+        {
+          "name": "Asia's 50 Best Restaurants — Locavore NXT",
+          "url": "https://www.the50.com/restaurants/best-in-asia/the-list/Locavore-NXT.html"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "price": null,
+      "pricePerNight": null,
+      "currency": "الروبية الإندونيسية (IDR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null,
+      "placement": "normal"
+    },
     {
-     "name": "Standard Abroad — Best Restaurants in Bali lists",
-     "url": "https://www.standardabroad.com/city/bali/articles/best-restaurants-bali-2027"
+      "id": "id-mozaic-ubud",
+      "type": "restaurant",
+      "name": "مطعم موزايك",
+      "nameEn": "Mozaic",
+      "region": "بالي",
+      "regionEn": "Bali",
+      "city": "أوبود",
+      "cityEn": "Ubud",
+      "category": "مطبخ فرنسي بمكونات إندونيسية",
+      "cuisine": "مطبخ فرنسي بمكونات إندونيسية",
+      "cuisineEn": "French with Indonesian produce",
+      "lat": -8.494,
+      "lng": 115.254,
+      "summary": "مطعم فرنسي الأسلوب بمكونات إندونيسية يعمل منذ زمن في أوبود.",
+      "summaryEn": "Long-running French-style restaurant using Indonesian produce in Ubud.",
+      "description": "يقع مطعم موزايك في أوبود ضمن منطقة بالي، ويقدم مطبخ فرنسي بمكونات إندونيسية. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+      "history": "مطعم عامل في أوبود يستقبل زوار منطقة بالي.",
+      "importance": "خيار طعام موثق لزوار أوبود ومعالم بالي.",
+      "facts": [
+        "يقع في أوبود",
+        "المطبخ: مطبخ فرنسي بمكونات إندونيسية",
+        "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+      ],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Cooking_Class_at_Mozaic_%288056044088%29.jpg/1280px-Cooking_Class_at_Mozaic_%288056044088%29.jpg",
+          "author": "Ubud Writers Festival",
+          "license": "CC BY 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Cooking_Class_at_Mozaic_(8056044088).jpg"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Standard Abroad — Best Restaurants in Bali lists",
+          "url": "https://www.standardabroad.com/city/bali/articles/best-restaurants-bali-2027"
+        }
+      ],
+      "stars": null,
+      "amenities": [],
+      "rooms": [],
+      "price": null,
+      "pricePerNight": null,
+      "currency": "الروبية الإندونيسية (IDR)",
+      "contact": null,
+      "officialUrl": null,
+      "mapUrl": null,
+      "googleRating": null,
+      "bookingStatus": null,
+      "placement": "normal"
     }
-   ],
-   "stars": null,
-   "amenities": [],
-   "rooms": [],
-   "price": null,
-   "pricePerNight": null,
-   "currency": "الروبية الإندونيسية (IDR)",
-   "contact": null,
-   "officialUrl": null,
-   "mapUrl": null,
-   "googleRating": null,
-   "bookingStatus": null,
-   "placement": "normal"
-  }
- ]
+  ]
 }

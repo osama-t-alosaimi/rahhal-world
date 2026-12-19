@@ -1373,10 +1373,14 @@ function renderCountry(app, code) {
           (n ? " · " + resultsLabel(n) : "") +
           (imgs.length > 1 ? " · " + imgs.length + " " + t("photos") : "") + "</small></button>";
       }).join("") + "</div></section>" +
-      '<div class="actions" style="margin-top:18px"><button class="btn" data-explore>' + t("explore") + " " + esc(nameOf(pack)) + "</button>" +
+      '<div class="actions" style="margin-top:18px"><button class="action-btn" id="countryListenBtn">' + ICON.sound + t("listen") + "</button>" + '<button class="btn" data-explore>' + t("explore") + " " + esc(nameOf(pack)) + "</button>" +
       changeCountryBtnHTML("secondary") + "</div>" +
       sourcesHTML(pack.sources);
     wireGalleries(app); wireChangeCountry(app);
+    var clb = $("#countryListenBtn", app);
+    if (clb) clb.addEventListener("click", function () {
+      speak(state.lang === "ar" ? [pack.name, pack.about].filter(Boolean).join(". ") : [pack.nameEn || pack.name].join(". "));
+    });
     app.querySelectorAll("[data-region]").forEach(function (b) {
       b.addEventListener("click", function () { nav({ view: "region", code: code, region: b.dataset.region }); });
     });
@@ -1420,9 +1424,15 @@ function renderRegion(app, code, regionName) {
       '<section class="section"><h2>' + t("placesInRegion") + " (" + places.length + ")</h2>" +
       (places.length ? '<div class="grid">' + places.map(function (p) { return cardHTML(p, code); }).join("") + "</div>"
                      : '<div class="empty">' + t("noResults") + "</div>") + "</section>" +
-      '<p style="margin-top:16px"><button class="action-btn" data-filter-home>' + t("explore") + "</button></p>" +
+      '<p style="margin-top:16px"><button class="action-btn" id="regionListenBtn">' + ICON.sound + t("listen") + "</button> " + '<button class="action-btn" data-filter-home>' + t("explore") + "</button></p>" +
       sourcesHTML(pack.sources);
     wireGalleries(app); wireCards(app);
+    var rlb = $("#regionListenBtn", app);
+    if (rlb) rlb.addEventListener("click", function () {
+      var prof = region.profile || {};
+      speak(state.lang === "ar" ? [region.name, region.about, prof.summary, prof.history].filter(Boolean).join(". ")
+                                : [region.nameEn || region.name, prof.aboutEn].filter(Boolean).join(". "));
+    });
     $("[data-filter-home]", app).addEventListener("click", function () {
       state.country = code; store.set("country", code); state.region = regionName;
       stack = [{ view: "home" }]; render();
@@ -1513,22 +1523,72 @@ function pronounce(text) {
   PRONOUNCE.forEach(function (pair) { out = out.split(pair[0]).join(pair[1]); });
   return out;
 }
+var speakTimer = null;
+function stopSpeak() {
+  if (speakTimer) { clearInterval(speakTimer); speakTimer = null; }
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  state.speaking = false;
+  var b = $("#listenBtn"); if (b) b.innerHTML = ICON.sound + t("listen");
+  var al = $("#audioBtnLabel"); if (al) al.textContent = t("listen");
+}
 function speak(text) {
-  if (!("speechSynthesis" in window)) return;
+  if (!("speechSynthesis" in window)) { toast(t("listen")); return; }
+  if (state.speaking) { stopSpeak(); return; }
+  text = String(text || "").replace(/\s+/g, " ").trim();
+  if (!text) return;
   if (state.lang === "ar") text = pronounce(text);
-  if (state.speaking) { speechSynthesis.cancel(); state.speaking = false; render(); return; }
-  var u = new SpeechSynthesisUtterance(text);
-  u.lang = langMeta().voice;
-  u.rate = 0.95;
-  u.onend = u.onerror = function () {
-    state.speaking = false;
-    var b = $("#listenBtn"); if (b) b.innerHTML = ICON.sound + t("listen");
-    var al = $("#audioBtnLabel"); if (al) al.textContent = t("listen");
-  };
-  speechSynthesis.cancel(); speechSynthesis.speak(u);
+  /* تقطيع النص الطويل إلى جمل قصيرة: نطق الجهاز يصمت أو ينقطع مع
+     النصوص الطويلة في جملة واحدة، فتُقرأ الجمل متتابعة. */
+  var chunks = [];
+  text.split(/(?<=[.!؟?؛])\s+/).forEach(function (sent) {
+    while (sent.length > 180) {
+      var cut = sent.lastIndexOf("،", 180);
+      if (cut < 60) cut = sent.lastIndexOf(" ", 180);
+      if (cut < 60) cut = 180;
+      chunks.push(sent.slice(0, cut + 1)); sent = sent.slice(cut + 1).trim();
+    }
+    if (sent) chunks.push(sent);
+  });
+  var voiceLang = langMeta().voice;
+  function pickVoice() {
+    var vs = speechSynthesis.getVoices() || [];
+    var pre = voiceLang.split("-")[0];
+    return vs.filter(function (v) { return v.lang && v.lang.toLowerCase().indexOf(pre) === 0; })[0] || null;
+  }
+  var idx = 0, failed = 0;
   state.speaking = true;
   var b = $("#listenBtn"); if (b) b.innerHTML = ICON.sound + t("stop");
   var al = $("#audioBtnLabel"); if (al) al.textContent = t("stop");
+  /* إبقاء النطق حياً: بعض المتصفحات توقفه صامتاً بعد ثوانٍ */
+  speakTimer = setInterval(function () {
+    if (state.speaking && speechSynthesis.speaking && speechSynthesis.paused) speechSynthesis.resume();
+  }, 5000);
+  function next() {
+    if (!state.speaking) return;
+    if (idx >= chunks.length) { stopSpeak(); return; }
+    var u = new SpeechSynthesisUtterance(chunks[idx++]);
+    u.lang = voiceLang; u.rate = 0.95;
+    var v = pickVoice(); if (v) u.voice = v;
+    u.onend = next;
+    u.onerror = function (e) {
+      if (e && (e.error === "canceled" || e.error === "interrupted")) return;
+      failed++;
+      if (failed >= 3 && idx <= 3) { stopSpeak(); toast(state.lang === "ar" ? "تعذر تشغيل الصوت على هذا الجهاز" : "Audio could not play on this device"); return; }
+      next();
+    };
+    speechSynthesis.speak(u);
+  }
+  speechSynthesis.cancel();
+  /* الأصوات قد لا تكون جاهزة عند أول ضغطة */
+  if (!(speechSynthesis.getVoices() || []).length) {
+    var started = false;
+    speechSynthesis.onvoiceschanged = function () { if (!started) { started = true; next(); } };
+    setTimeout(function () { if (!started) { started = true; next(); } }, 600);
+  } else next();
+}
+function speakPlace(p) {
+  if (state.lang === "ar") speak([p.name, p.summary, p.description, p.history].filter(Boolean).join(". "));
+  else speak([p.nameEn || p.name, p.summaryEn || p.summary].filter(Boolean).join(". "));
 }
 function nearestHTML(pack, p, code) {
   if (p.lat == null || p.lng == null) return "";
@@ -1602,9 +1662,9 @@ function wireAudio(p, pack) {
     return next === null ? 0 : next - start;
   }
   var sources = [];
-  if (inApp || !(web.spriteUrl && web.spritePublishedInRepo)) sources.push({ src: a.file, offset: 0, dur: a.duration || 0 });
+  if (inApp) sources.push({ src: a.file, offset: 0, dur: a.duration || 0 });
   if (web.spriteUrl && web.spritePublishedInRepo) sources.push({ src: web.spriteUrl, offset: web.spriteStartSec || 0, dur: a.duration || spriteDuration() });
-  var srcIdx = -1, offset = 0, dur = sources.length ? sources[0].dur : 0, wantPlay = false, ttsMode = false;
+  var srcIdx = -1, offset = 0, dur = sources.length ? sources[0].dur : 0, wantPlay = false, ttsMode = !sources.length;
   function showTime(cur) {
     if (seek && dur) seek.value = Math.min(100, Math.max(0, cur / dur * 100));
     if (timeEl) timeEl.textContent = fmtTime(cur) + (dur ? " / " + fmtTime(dur) : "");
@@ -1642,7 +1702,7 @@ function wireAudio(p, pack) {
     } else if (wantPlay) {
       wantPlay = false; ttsMode = true;
       setLabel("listen", false);
-      speak([nameOf(p), p.summary, p.description].filter(Boolean).join(". "));
+      speakPlace(p);
     }
   });
   audio.addEventListener("play", function () { setLabel("pause", true); });
@@ -1662,7 +1722,7 @@ function wireAudio(p, pack) {
     if (dur) { try { audio.currentTime = offset + dur * seek.value / 100; } catch (e) {} }
   });
   btn.addEventListener("click", function () {
-    if (ttsMode) { speak([nameOf(p), p.summary, p.description].filter(Boolean).join(". ")); return; }
+    if (ttsMode) { speakPlace(p); return; }
     if (audio.paused) {
       wantPlay = true;
       if (srcIdx === -1) loadSource(0);
@@ -1831,7 +1891,7 @@ function renderPlace(app, code, id) {
     $("#listenBtn").addEventListener("click", function () {
       var ab = $("#audioBtn");
       if (ab) { ab.click(); ab.scrollIntoView({ behavior: "smooth", block: "center" }); }
-      else speak([nameOf(p), p.summary, p.description, p.history].filter(Boolean).join(". "));
+      else speakPlace(p);
     });
     wireAudio(p, pack);
     if (AUTH_ON) {

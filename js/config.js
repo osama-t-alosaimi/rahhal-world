@@ -4,7 +4,7 @@
 window.RAHHAL_CONFIG = {
   appName: "رحّال العالم",
   appNameEn: "Rahhal World",
-  version: "1.4.5",
+  version: "1.4.6",
   /* دخول واتساب: يُفعّل فقط بعد إنشاء رقم أعمال وقالب مصادقة
      وضبط endpoint خادمي (Appwrite Function) يخفي المفاتيح.
      لا تضع أي مفتاح واتساب هنا. انظر docs/الدخول/واتساب-OTP.md */

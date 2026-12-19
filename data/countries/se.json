@@ -1659,8 +1659,7 @@
    "googleRating": null,
    "bookingStatus": null
   }
- ]
-,
+ ],
  "restaurants": [
   {
    "id": "se-frantzen-stockholm",
@@ -1730,7 +1729,14 @@
     "المطبخ: مطبخ نوردي معاصر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Aira%2C_Stockholm_01.jpg/1280px-Aira%2C_Stockholm_01.jpg",
+     "author": "I99pema",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aira,_Stockholm_01.jpg"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Nordic Countries 2026 (Standard Abroad — Michelin Stockholm)",
