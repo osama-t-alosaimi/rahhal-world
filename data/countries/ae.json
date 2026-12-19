@@ -2053,5 +2053,151 @@
    "googleRating": null,
    "bookingStatus": null
   }
+ ],
+ "restaurants": [
+  {
+   "id": "ae-orfali-bros",
+   "type": "restaurant",
+   "name": "أورفالي بروس بيسترو",
+   "nameEn": "Orfali Bros Bistro",
+   "region": "دبي",
+   "regionEn": "Dubai",
+   "city": "دبي",
+   "cityEn": "Dubai",
+   "category": "مطبخ شرق أوسطي معاصر",
+   "lat": 25.22,
+   "lng": 55.26,
+   "summary": "من أبرز مطاعم دبي موثقاً، تصدر قائمة المنطقة لعام 2025 بمطبخ شرق أوسطي معاصر.",
+   "summaryEn": "A documented Dubai standout that topped the 2025 regional list with contemporary Middle Eastern cuisine.",
+   "description": "يقدم أورفالي بروس في دبي مطبخاً شرق أوسطياً معاصراً بإدارة الإخوة أورفالي، ويجمع بين النكهات الشامية وتقنيات حديثة في أجواء بيسترو بسيطة.",
+   "history": "تصدر المطعم قائمة MENA's 50 Best Restaurants عام 2025 للعام الثالث على التوالي بحسب إعلان القائمة، وحمل نجمة ميشلان في دليل دبي.",
+   "importance": "واجهة للمطبخ الشامي المعاصر المنطلق من دبي.",
+   "facts": [
+    "المركز 1 في قائمة MENA's 50 Best Restaurants 2025",
+    "نجمة ميشلان في دليل دبي 2025",
+    "يديره الإخوة أورفالي"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "MICHELIN Guide Dubai 2025 (Khaleej Times)",
+     "url": "https://www.khaleejtimes.com/uae/dubai-gets-first-3-star-michelin-restaurants-full-list-revealed"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "ae-tresind-studio",
+   "type": "restaurant",
+   "name": "تريسيند ستوديو",
+   "nameEn": "Trèsind Studio",
+   "region": "دبي",
+   "regionEn": "Dubai",
+   "city": "دبي",
+   "cityEn": "Dubai",
+   "category": "مطبخ هندي فاخر",
+   "lat": 25.13,
+   "lng": 55.117,
+   "summary": "من أبرز مطاعم دبي موثقاً، مطبخ هندي فاخر بقيادة الشيف هيمانشو سايني.",
+   "summaryEn": "A documented Dubai standout for fine Indian cuisine led by chef Himanshu Saini.",
+   "description": "يقدم تريسيند ستوديو في نخلة جميرا تجربة تذوق هندية فاخرة تعيد تقديم أطباق مناطق الهند بتقنيات حديثة.",
+   "history": "حصل المطعم على ثلاث نجوم ميشلان في دليل دبي 2025، وحل ثانياً في قائمة المنطقة لعام 2025.",
+   "importance": "من أعلى مطاعم المنطقة توثيقاً في الأدلة العالمية.",
+   "facts": [
+    "ثلاث نجوم ميشلان في دليل دبي 2025",
+    "المركز 2 في قائمة MENA's 50 Best Restaurants 2025",
+    "في نخلة جميرا"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Dubai 2025 (Khaleej Times)",
+     "url": "https://www.khaleejtimes.com/uae/dubai-gets-first-3-star-michelin-restaurants-full-list-revealed"
+    },
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  },
+  {
+   "id": "ae-kinoya",
+   "type": "restaurant",
+   "name": "كينويا",
+   "nameEn": "Kinoya",
+   "region": "دبي",
+   "regionEn": "Dubai",
+   "city": "دبي",
+   "cityEn": "Dubai",
+   "category": "مطبخ ياباني ورامن",
+   "lat": 25.1,
+   "lng": 55.17,
+   "summary": "من أبرز مطاعم دبي موثقاً، متخصص في الرامن والمطبخ الياباني.",
+   "summaryEn": "A documented Dubai standout specialising in ramen and Japanese cuisine.",
+   "description": "يقدم كينويا في دبي رامناً وأطباقاً يابانية بإدارة الشيف نيها ميشرا، في أجواء إيزاكايا عصرية.",
+   "history": "حل كينويا في المركز الثالث في قائمة MENA's 50 Best Restaurants 2025.",
+   "importance": "يمثل نجاح المطاعم المستقلة المتخصصة في دبي.",
+   "facts": [
+    "المركز 3 في قائمة MENA's 50 Best Restaurants 2025",
+    "متخصص في الرامن",
+    "بقيادة الشيف نيها ميشرا"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [
+    "حجز مسبق موصى به"
+   ],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "AED",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "branchUrl": null,
+   "placement": "normal"
+  }
  ]
 }
