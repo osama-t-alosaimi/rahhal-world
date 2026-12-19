@@ -1,11 +1,11 @@
 {
   "app": "rahhal-world",
-  "version": 11,
+  "version": 12,
   "files": [
     {
       "path": "admin.html",
-      "sha256": "5a37af81295e774ff8d44af060d287bdbe8bc3e1ef652b49c2c2a242b686d93b",
-      "bytes": 6101
+      "sha256": "4b23bdcab2f00839663e05c87313fead41903f04506217aa782e10681b878b43",
+      "bytes": 14137
     },
     {
       "path": "admin.webmanifest",
@@ -13,9 +13,14 @@
       "bytes": 846
     },
     {
+      "path": "css/admin.css",
+      "sha256": "c053d8f43517da69c64ff9db8eabd8e1138f0c38483d740a91f7666bd711e240",
+      "bytes": 14892
+    },
+    {
       "path": "css/style.css",
-      "sha256": "1e7161c9c0d3ef518148038ff6e4c44bb3b9cbdbaee9aa5bf89d0dac3c4fc83b",
-      "bytes": 26574
+      "sha256": "4d59c87ed984310b44132cf8aec24403cd7282cd77f87d98e58a48376ca98696",
+      "bytes": 26540
     },
     {
       "path": "data/countries/ae.json",
@@ -1119,28 +1124,28 @@
     },
     {
       "path": "js/admin.js",
-      "sha256": "84a53847dedff72ef65da59772fdd9f0ef388ce83092fab171660a28ce264a54",
-      "bytes": 25754
+      "sha256": "c4e8d7defab3ce7786404fa5a3fc3093114f8750adc4cd192013fee8d712a8ba",
+      "bytes": 41659
     },
     {
       "path": "js/app.js",
-      "sha256": "539e61d20dafb692f3040d4c70919515da4a1f8c65b2ec3fe878028906d0978f",
-      "bytes": 135370
+      "sha256": "ee54e28911cee0b4e4a4b636038dcf05b806429580e5c62c050babf4615dee2a",
+      "bytes": 134255
     },
     {
       "path": "js/auth.js",
-      "sha256": "2edb908d3bc0d6b0216830465c82b96c0fb7af6559099a71f535b2d087838406",
-      "bytes": 14016
+      "sha256": "016911537e9344f4e9e8e4604377a8763e23d715949213ab15d1d20f2ba30d78",
+      "bytes": 14958
     },
     {
       "path": "js/config.js",
-      "sha256": "b7585db07b1d78202da2ea12e2f839dce3c3d8477808eb9789882661244fa6ec",
+      "sha256": "c2ca64becfadaa44d7a253c187919d9e1fa0ecd0329b9dc11795bd404b52d57a",
       "bytes": 732
     },
     {
       "path": "js/i18n.js",
-      "sha256": "8c96a402ba1af12c844ab17cda8e1a5c13cf4ee9585c01671efad914f2d97dbc",
-      "bytes": 36332
+      "sha256": "0026e7c81c5e366a64c5dcb585261cc3890db6a657f5a186e3a9c30d9f96b2c7",
+      "bytes": 35962
     },
     {
       "path": "js/qr.js",
@@ -1159,7 +1164,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "b745fcf85ecb81ce8c1049036fb55120cca59bda12ead10e48e4241c19847f10",
+      "sha256": "8d5bb7a82274533940e3f8c7be5a044c2544ed6e4d42db6b05ff1eeb3aa31ea2",
       "bytes": 2068
     }
   ]

@@ -4,7 +4,7 @@
 window.RAHHAL_CONFIG = {
   appName: "رحّال العالم",
   appNameEn: "Rahhal World",
-  version: "1.2.0",
+  version: "1.2.1",
   appwrite: {
     endpoint: "https://fra.cloud.appwrite.io/v1",
     projectId: "6b1fb727003c2a798840",

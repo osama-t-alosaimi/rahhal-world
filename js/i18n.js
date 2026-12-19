@@ -22,7 +22,7 @@ window.RAHHAL_I18N = {
       suggestCity: "المدينة / المنطقة", suggestNote: "وصف مختصر أو رابط مصدر",
       suggestSend: "حفظ الاقتراح", suggestSaved: "حُفظ اقتراحك — قيد المراجعة",
       pendingReview: "قيد المراجعة", mySuggestions: "اقتراحاتي", emptySuggest: "لا اقتراحات بعد.",
-      exportJson: "تصدير JSON", resultsInOther: "نتائج في دول أخرى",
+      exportJson: "تصدير JSON",
       bookTitle: "طلب حجز", guestName: "الاسم *", phone: "رقم الجوال *", arrival: "تاريخ الوصول",
       nights: "عدد الليالي", guests: "عدد الضيوف", bookSend: "إرسال عبر واتساب",
       bookNoWhats: "لا رقم واتساب موثق لهذا الفندق في بياناتنا — تواصل عبر الموقع الرسمي أو الخرائط، دون أرقام مخترعة.",
@@ -36,7 +36,7 @@ window.RAHHAL_I18N = {
       approxTotal: "مسافة تقريبية لليوم", plannerNote: "المسافات مستقيمة تقريبية بين الأماكن، لا مسار قيادة.",
       planEmptyItems: "الخطة فارغة — أضف أماكن من صفحاتها أو من المفضلة.",
       contentArabicNote: "", adminPanel: "لوحة الإدارة",
-      nearYou: "قريب منك", nearHotels: "أقرب الفنادق", nearLandmarks: "أقرب المعالم", nearRegions: "أقرب المناطق", youAreIn: "أنت الآن في", locAskTitle: "أين أنت الآن؟", locAskText: "حدد موقعك لنبدّل لدولتك ونعرض أقرب الفنادق والمعالم. موقعك يبقى على جهازك ولا يُرسل لأي خادم.", locLater: "لاحقاً", locDenied: "لم يُسمح بالموقع — اختر دولتك يدوياً من زر الكرة الأرضية، أو فعّل إذن الموقع من إعدادات المتصفح.", locComing: "دولتك قادمة قريباً في رحّال العالم — هذه أقرب الأماكن المتاحة الآن.", chooseManually: "اختيار الدولة يدوياً", locUnknown: "تعذّر تحديد دولتك من موقعك — اخترها يدوياً.", 
+      nearYou: "قريب منك", nearHotels: "أقرب الفنادق", nearLandmarks: "أقرب المعالم", nearRegions: "أقرب المناطق", youAreIn: "أنت الآن في", locAskTitle: "أين أنت الآن؟", locAskText: "حدد موقعك لنبدّل لدولتك ونعرض أقرب الفنادق والمعالم. موقعك يبقى على جهازك ولا يُرسل لأي خادم.", locLater: "لاحقاً", locDenied: "لم يُسمح بالموقع — اختر دولتك يدوياً من زر الكرة الأرضية، أو فعّل إذن الموقع من إعدادات المتصفح.", locComing: "دولتك قادمة قريباً في رحّال العالم — تُعرض هنا أقرب أماكن الدولة الحالية.", chooseManually: "اختيار الدولة يدوياً", locUnknown: "تعذّر تحديد دولتك من موقعك — اخترها يدوياً.", 
       searchHint: "يفهم مرادفات: شاطئ، beach، plage، playa، قلعة، فندق…"
     },
     en: {
@@ -48,7 +48,7 @@ window.RAHHAL_I18N = {
       suggestCity: "City / region", suggestNote: "Short description or source link",
       suggestSend: "Save suggestion", suggestSaved: "Saved — pending review",
       pendingReview: "Pending review", mySuggestions: "My suggestions", emptySuggest: "No suggestions yet.",
-      exportJson: "Export JSON", resultsInOther: "Results in other countries",
+      exportJson: "Export JSON",
       bookTitle: "Booking request", guestName: "Name *", phone: "Mobile *", arrival: "Arrival date",
       nights: "Nights", guests: "Guests", bookSend: "Send via WhatsApp",
       bookNoWhats: "No verified WhatsApp number for this hotel in our data — use its official site or Maps. We never invent numbers.",
@@ -63,7 +63,7 @@ window.RAHHAL_I18N = {
       planEmptyItems: "This plan is empty — add places from their pages or from favorites.",
       contentArabicNote: "Place names are in English; detailed text is currently in Arabic.",
       adminPanel: "Admin panel",
-      nearYou: "Near you", nearHotels: "Nearest hotels", nearLandmarks: "Nearest landmarks", nearRegions: "Nearest regions", youAreIn: "You are now in", locAskTitle: "Where are you now?", locAskText: "Set your location to switch to your country and show the nearest hotels and landmarks. Your location stays on your device and is never sent to a server.", locLater: "Later", locDenied: "Location was not allowed — choose your country manually with the globe button, or enable location permission in your browser settings.", locComing: "Your country is coming soon to Rahhal World — here are the nearest available places.", chooseManually: "Choose country manually", locUnknown: "Could not tell your country from your location — choose it manually.", 
+      nearYou: "Near you", nearHotels: "Nearest hotels", nearLandmarks: "Nearest landmarks", nearRegions: "Nearest regions", youAreIn: "You are now in", locAskTitle: "Where are you now?", locAskText: "Set your location to switch to your country and show the nearest hotels and landmarks. Your location stays on your device and is never sent to a server.", locLater: "Later", locDenied: "Location was not allowed — choose your country manually with the globe button, or enable location permission in your browser settings.", locComing: "Your country is coming soon to Rahhal World — showing the nearest places in the current country.", chooseManually: "Choose country manually", locUnknown: "Could not tell your country from your location — choose it manually.", 
       searchHint: "Understands synonyms: beach, plage, playa, castle, hotel…"
     },
     fr: {
@@ -108,7 +108,7 @@ window.RAHHAL_I18N = {
       viewCountry: "Page du pays", placesInRegion: "Lieux de la région",
       choosePlan: "Choisir un plan", orNew: "ou nouveau plan",
       prevPhoto: "Photo précédente", nextPhoto: "Photo suivante", close: "Fermer",
-      searchInOther: "Chercher en", tapPhoto: "Touchez pour agrandir",
+      tapPhoto: "Touchez pour agrandir",
       like: "J'aime", myLikes: "Aimés", addedLike: "Lieu aimé", removedLike: "Mention retirée",
       emptyLikes: "Aucun « j'aime » — touchez le cœur d'un lieu.",
       copyLink: "Copier le lien", qrCode: "Code QR", scanQr: "Scannez pour ouvrir ce lieu ailleurs",
@@ -116,7 +116,7 @@ window.RAHHAL_I18N = {
       suggestCity: "Ville / région", suggestNote: "Description ou lien source",
       suggestSend: "Enregistrer", suggestSaved: "Enregistré — en révision",
       pendingReview: "En révision", mySuggestions: "Mes suggestions", emptySuggest: "Aucune suggestion.",
-      exportJson: "Exporter JSON", resultsInOther: "Résultats dans d'autres pays",
+      exportJson: "Exporter JSON",
       bookTitle: "Demande de réservation", guestName: "Nom *", phone: "Mobile *", arrival: "Arrivée",
       nights: "Nuits", guests: "Personnes", bookSend: "Envoyer via WhatsApp",
       bookNoWhats: "Aucun WhatsApp vérifié pour cet hôtel — site officiel ou Maps. Aucun numéro inventé.",
@@ -130,7 +130,7 @@ window.RAHHAL_I18N = {
       approxTotal: "Distance approx. du jour", plannerNote: "Distances à vol d'oiseau, pas d'itinéraire routier.",
       planEmptyItems: "Plan vide — ajoutez des lieux depuis leurs pages ou vos favoris.",
       contentArabicNote: "Noms en anglais ; texte détaillé actuellement en arabe.",
-      nearYou: "Près de vous", nearHotels: "Hôtels les plus proches", nearLandmarks: "Sites les plus proches", nearRegions: "Régions les plus proches", youAreIn: "Vous êtes en", locAskTitle: "Où êtes-vous ?", locAskText: "Activez votre position pour afficher votre pays et les lieux les plus proches. Elle reste sur votre appareil.", locLater: "Plus tard", locDenied: "Position refusée — choisissez votre pays manuellement.", locComing: "Votre pays arrive bientôt — voici les lieux disponibles les plus proches.", chooseManually: "Choisir le pays", locUnknown: "Pays introuvable — choisissez-le manuellement.", 
+      nearYou: "Près de vous", nearHotels: "Hôtels les plus proches", nearLandmarks: "Sites les plus proches", nearRegions: "Régions les plus proches", youAreIn: "Vous êtes en", locAskTitle: "Où êtes-vous ?", locAskText: "Activez votre position pour afficher votre pays et les lieux les plus proches. Elle reste sur votre appareil.", locLater: "Plus tard", locDenied: "Position refusée — choisissez votre pays manuellement.", locComing: "Votre pays arrive bientôt — voici les lieux les plus proches du pays actuel.", chooseManually: "Choisir le pays", locUnknown: "Pays introuvable — choisissez-le manuellement.", 
       adminPanel: "Administration", searchHint: "Synonymes : plage, beach, playa, château, hôtel…"
     },
     es: {
@@ -175,7 +175,7 @@ window.RAHHAL_I18N = {
       viewCountry: "Página del país", placesInRegion: "Lugares de la región",
       choosePlan: "Elige un plan", orNew: "o un plan nuevo",
       prevPhoto: "Foto anterior", nextPhoto: "Foto siguiente", close: "Cerrar",
-      searchInOther: "Buscar en", tapPhoto: "Toca para ampliar",
+      tapPhoto: "Toca para ampliar",
       like: "Me gusta", myLikes: "Me gusta", addedLike: "Te gusta este lugar", removedLike: "Me gusta retirado",
       emptyLikes: "Sin «me gusta» — toca el corazón de un lugar.",
       copyLink: "Copiar enlace", qrCode: "Código QR", scanQr: "Escanea para abrir este lugar en otro móvil",
@@ -183,7 +183,7 @@ window.RAHHAL_I18N = {
       suggestCity: "Ciudad / región", suggestNote: "Descripción o enlace fuente",
       suggestSend: "Guardar", suggestSaved: "Guardado — en revisión",
       pendingReview: "En revisión", mySuggestions: "Mis sugerencias", emptySuggest: "Sin sugerencias.",
-      exportJson: "Exportar JSON", resultsInOther: "Resultados en otros países",
+      exportJson: "Exportar JSON",
       bookTitle: "Solicitud de reserva", guestName: "Nombre *", phone: "Móvil *", arrival: "Llegada",
       nights: "Noches", guests: "Personas", bookSend: "Enviar por WhatsApp",
       bookNoWhats: "Sin WhatsApp verificado para este hotel — web oficial o Maps. Nunca inventamos números.",
@@ -197,7 +197,7 @@ window.RAHHAL_I18N = {
       approxTotal: "Distancia aprox. del día", plannerNote: "Distancias en línea recta, no rutas por carretera.",
       planEmptyItems: "Plan vacío — añade lugares desde sus páginas o tus favoritos.",
       contentArabicNote: "Nombres en inglés; texto detallado actualmente en árabe.",
-      nearYou: "Cerca de ti", nearHotels: "Hoteles más cercanos", nearLandmarks: "Lugares más cercanos", nearRegions: "Regiones más cercanas", youAreIn: "Estás en", locAskTitle: "¿Dónde estás?", locAskText: "Activa tu ubicación para ver tu país y los lugares más cercanos. Permanece en tu dispositivo.", locLater: "Más tarde", locDenied: "Ubicación denegada — elige tu país manualmente.", locComing: "Tu país llegará pronto — estos son los lugares disponibles más cercanos.", chooseManually: "Elegir país", locUnknown: "No se pudo determinar tu país — elígelo manualmente.", 
+      nearYou: "Cerca de ti", nearHotels: "Hoteles más cercanos", nearLandmarks: "Lugares más cercanos", nearRegions: "Regiones más cercanas", youAreIn: "Estás en", locAskTitle: "¿Dónde estás?", locAskText: "Activa tu ubicación para ver tu país y los lugares más cercanos. Permanece en tu dispositivo.", locLater: "Más tarde", locDenied: "Ubicación denegada — elige tu país manualmente.", locComing: "Tu país llegará pronto — estos son los lugares más cercanos del país actual.", chooseManually: "Elegir país", locUnknown: "No se pudo determinar tu país — elígelo manualmente.", 
       adminPanel: "Administración", searchHint: "Sinónimos: playa, beach, plage, castillo, hotel…"
     },
     ur: {
@@ -242,7 +242,7 @@ window.RAHHAL_I18N = {
       viewCountry: "ملک کا صفحہ", placesInRegion: "علاقے کے مقامات",
       choosePlan: "منصوبہ منتخب کریں", orNew: "یا نیا منصوبہ",
       prevPhoto: "پچھلی تصویر", nextPhoto: "اگلی تصویر", close: "بند کریں",
-      searchInOther: "تلاش کریں", tapPhoto: "بڑا کرنے کے لیے چھوئیں",
+      tapPhoto: "بڑا کرنے کے لیے چھوئیں",
       like: "پسند", myLikes: "پسند کیے گئے", addedLike: "یہ مقام پسند آیا", removedLike: "پسند ہٹائی گئی",
       emptyLikes: "ابھی کوئی پسند نہیں — دل دبائیں۔",
       copyLink: "لنک کاپی کریں", qrCode: "QR کوڈ", scanQr: "دوسرے فون پر کھولنے کے لیے اسکین کریں",
@@ -250,7 +250,7 @@ window.RAHHAL_I18N = {
       suggestCity: "شہر / علاقہ", suggestNote: "مختصر تفصیل یا ماخذ لنک",
       suggestSend: "محفوظ کریں", suggestSaved: "محفوظ — جائزے میں ہے",
       pendingReview: "جائزے میں", mySuggestions: "میری تجاویز", emptySuggest: "ابھی کوئی تجویز نہیں۔",
-      exportJson: "JSON برآمد کریں", resultsInOther: "دوسرے ممالک کے نتائج",
+      exportJson: "JSON برآمد کریں",
       bookTitle: "بکنگ کی درخواست", guestName: "نام *", phone: "موبائل *", arrival: "آمد کی تاریخ",
       nights: "راتیں", guests: "مہمان", bookSend: "واٹس ایپ سے بھیجیں",
       bookNoWhats: "اس ہوٹل کا تصدیق شدہ واٹس ایپ نہیں — سرکاری ویب سائٹ یا نقشہ استعمال کریں۔ نمبر ایجاد نہیں کرتے۔",
@@ -264,7 +264,7 @@ window.RAHHAL_I18N = {
       approxTotal: "دن کا تقریبی فاصلہ", plannerNote: "فاصلے سیدھی لکیر کے تقریبی ہیں، سڑک کا راستہ نہیں۔",
       planEmptyItems: "منصوبہ خالی ہے — مقامات شامل کریں۔",
       contentArabicNote: "نام انگریزی میں ہیں؛ تفصیلی متن فی الحال عربی میں ہے۔",
-      nearYou: "آپ کے قریب", nearHotels: "قریب ترین ہوٹل", nearLandmarks: "قریب ترین مقامات", nearRegions: "قریب ترین علاقے", youAreIn: "آپ اس وقت یہاں ہیں", locAskTitle: "آپ کہاں ہیں؟", locAskText: "اپنا مقام بتائیں تاکہ آپ کا ملک اور قریب ترین مقامات دکھائیں۔ مقام آپ کے آلے پر رہتا ہے۔", locLater: "بعد میں", locDenied: "مقام کی اجازت نہیں ملی — ملک خود منتخب کریں۔", locComing: "آپ کا ملک جلد آ رہا ہے — یہ قریب ترین دستیاب مقامات ہیں۔", chooseManually: "ملک خود منتخب کریں", locUnknown: "ملک معلوم نہ ہو سکا — خود منتخب کریں۔", 
+      nearYou: "آپ کے قریب", nearHotels: "قریب ترین ہوٹل", nearLandmarks: "قریب ترین مقامات", nearRegions: "قریب ترین علاقے", youAreIn: "آپ اس وقت یہاں ہیں", locAskTitle: "آپ کہاں ہیں؟", locAskText: "اپنا مقام بتائیں تاکہ آپ کا ملک اور قریب ترین مقامات دکھائیں۔ مقام آپ کے آلے پر رہتا ہے۔", locLater: "بعد میں", locDenied: "مقام کی اجازت نہیں ملی — ملک خود منتخب کریں۔", locComing: "آپ کا ملک جلد آ رہا ہے — یہ موجودہ ملک کے قریب ترین مقامات ہیں۔", chooseManually: "ملک خود منتخب کریں", locUnknown: "ملک معلوم نہ ہو سکا — خود منتخب کریں۔", 
       adminPanel: "انتظامی پینل", searchHint: "مترادفات: ساحل، beach، plage، قلعہ، ہوٹل…"
     },
     zh: {
@@ -309,7 +309,7 @@ window.RAHHAL_I18N = {
       viewCountry: "国家页", placesInRegion: "该地区地点",
       choosePlan: "选择计划", orNew: "或新建计划",
       prevPhoto: "上一张", nextPhoto: "下一张", close: "关闭",
-      searchInOther: "在以下搜索", tapPhoto: "点按放大",
+      tapPhoto: "点按放大",
       like: "喜欢", myLikes: "喜欢的", addedLike: "已喜欢此地", removedLike: "已取消喜欢",
       emptyLikes: "尚无喜欢 — 点按地点的爱心。",
       copyLink: "复制链接", qrCode: "二维码", scanQr: "扫码在另一部手机打开此地",
@@ -317,7 +317,7 @@ window.RAHHAL_I18N = {
       suggestCity: "城市 / 地区", suggestNote: "简短描述或来源链接",
       suggestSend: "保存推荐", suggestSaved: "已保存 — 待审核",
       pendingReview: "待审核", mySuggestions: "我的推荐", emptySuggest: "尚无推荐。",
-      exportJson: "导出 JSON", resultsInOther: "其他国家的结果",
+      exportJson: "导出 JSON",
       bookTitle: "预订请求", guestName: "姓名 *", phone: "手机 *", arrival: "到达日期",
       nights: "晚数", guests: "客人", bookSend: "通过 WhatsApp 发送",
       bookNoWhats: "该酒店无已核实 WhatsApp — 请用官方网站或地图。我们绝不编造号码。",
@@ -331,7 +331,7 @@ window.RAHHAL_I18N = {
       approxTotal: "当天约距离", plannerNote: "距离为直线近似，非驾车路线。",
       planEmptyItems: "计划为空 — 从地点页或收藏添加。",
       contentArabicNote: "名称为英文；详细文本目前为阿拉伯语。",
-      nearYou: "您附近", nearHotels: "最近的酒店", nearLandmarks: "最近的景点", nearRegions: "最近的地区", youAreIn: "您现在位于", locAskTitle: "您现在在哪里？", locAskText: "开启定位以切换到您的国家并显示最近的酒店和景点。位置只留在您的设备上。", locLater: "稍后", locDenied: "定位未获许可 — 请手动选择国家。", locComing: "您的国家即将上线 — 这是最近的可用地点。", chooseManually: "手动选择国家", locUnknown: "无法确定您的国家 — 请手动选择。", 
+      nearYou: "您附近", nearHotels: "最近的酒店", nearLandmarks: "最近的景点", nearRegions: "最近的地区", youAreIn: "您现在位于", locAskTitle: "您现在在哪里？", locAskText: "开启定位以切换到您的国家并显示最近的酒店和景点。位置只留在您的设备上。", locLater: "稍后", locDenied: "定位未获许可 — 请手动选择国家。", locComing: "您的国家即将上线 — 这是当前国家最近的地点。", chooseManually: "手动选择国家", locUnknown: "无法确定您的国家 — 请手动选择。", 
       adminPanel: "管理面板", searchHint: "同义词：海滩、beach、plage、城堡、酒店…"
     }
   },

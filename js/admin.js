@@ -1,6 +1,10 @@
 /* إدارة رحّال العالم — تعديلات محلية + تصدير/استيراد حزمة دولة JSON.
    لا نشر مباشر: الحفظ في localStorage بنفس مفاتيح التطبيق للمعاينة على هذا الجهاز،
-   والنشر يكون برفع JSON المصدّر إلى المستودع. */
+   والنشر يكون برفع JSON المصدّر إلى المستودع.
+   المسودات تُحفظ تلقائياً أثناء الكتابة، ومؤشر الحالة يفرّق بين
+   «جارٍ الحفظ» و«محفوظ محلياً» و«غير منشور بعد».
+   الأعداد الحية (مثبتون/زيارات/تعليقات/تقييمات/قلوب) تُقرأ من Appwrite
+   كزائر بقيم js/config.js العامة فقط — لا مفتاح سري أبداً. */
 (function () {
 "use strict";
 var $ = function (s, r) { return (r || document).querySelector(s); };
@@ -17,6 +21,33 @@ var store = {
 var index = null, pack = null, code = null;
 var editing = { region: null, landmark: null, hotel: null };
 var devicePhoto = { region: "", landmark: "", hotel: "" };
+/* null = لم تُقرأ بعد، "error" = تعذّرت القراءة، رقم = عدد حقيقي مقروء */
+var live = { installs: null, visits: null, comments: null, ratings: null, hearts: null };
+var liveUpdatedAt = null;
+
+function fmt(n) {
+  return Number(n || 0).toLocaleString("ar-SA-u-nu-latn");
+}
+function timeNow() {
+  return new Date().toLocaleTimeString("ar-SA-u-nu-latn", { hour: "2-digit", minute: "2-digit" });
+}
+/* مؤشر الحالة: clean | saving | draft | unpublished | error */
+function setStatus(state, text) {
+  var el = $("#saveStatus");
+  if (!el) return;
+  el.dataset.state = state;
+  $("#saveStatusText").textContent = text;
+}
+function hasUnpublished() {
+  return !!store.get("admin:unpublished", null) || !!store.get("admin:index", null);
+}
+function refreshStatus(extra) {
+  if (hasUnpublished()) {
+    setStatus("unpublished", (extra || "محفوظ محلياً") + " — غير منشور بعد");
+  } else {
+    setStatus("clean", extra || "محفوظ — لا تعديلات محلية غير منشورة");
+  }
+}
 
 function toast(msg) {
   var el = $("#toast"); el.textContent = msg; el.hidden = false;
@@ -53,13 +84,75 @@ function recomputeCounts() {
   m.available = true;
 }
 function saveAll(msg) {
+  setStatus("saving", "جارٍ الحفظ المحلي…");
   recomputeCounts();
   index.updatedAt = new Date().toISOString().slice(0, 10);
   var ok1 = store.set("admin:index", index);
   var ok2 = store.set("admin:pack:" + code, pack);
-  if (!ok1 || !ok2) { toast("تعذّر الحفظ المحلي — مساحة الجهاز ممتلئة غالباً بسبب الصور. صدّر JSON الآن."); return; }
+  if (!ok1 || !ok2) {
+    setStatus("error", "تعذّر الحفظ المحلي — صدّر JSON الآن");
+    toast("تعذّر الحفظ المحلي — مساحة الجهاز ممتلئة غالباً بسبب الصور. صدّر JSON الآن.");
+    return;
+  }
+  store.set("admin:unpublished", new Date().toISOString());
   renderAll();
+  refreshStatus("محفوظ محلياً " + timeNow());
   toast(msg || "حُفظ محلياً على هذا الجهاز — صدّر JSON للنشر على الجميع.");
+}
+
+/* ---------- مسودات تلقائية أثناء الكتابة ---------- */
+function draftKey(kind) {
+  var slot = kind === "country" ? "country" : (editing[kind] != null ? "edit-" + editing[kind] : "new");
+  return "admin:draft:" + code + ":" + kind + ":" + slot;
+}
+function clearDraft(kind) { store.del(draftKey(kind)); }
+/* بعد حذف عنصر تنزاح الفهارس، فمسودات ذلك القسم قد تلتصق بعنصر آخر */
+function clearDraftsFor(kind) {
+  var prefix = "rahhal-world:admin:draft:" + code + ":" + kind + ":";
+  try {
+    Object.keys(localStorage)
+      .filter(function (k) { return k.indexOf(prefix) === 0; })
+      .forEach(function (k) { localStorage.removeItem(k); });
+  } catch (e) {}
+}
+function clearAllDrafts() {
+  try {
+    Object.keys(localStorage)
+      .filter(function (k) { return k.indexOf("rahhal-world:admin:draft:") === 0; })
+      .forEach(function (k) { localStorage.removeItem(k); });
+  } catch (e) {}
+}
+var draftTimer = null;
+function flushDraft(form, kind) {
+  var data = {};
+  new FormData(form).forEach(function (v, k) { if (typeof v === "string") data[k] = v; });
+  return store.set(draftKey(kind), { at: new Date().toISOString(), fields: data });
+}
+function scheduleDraftSave(form, kind) {
+  setStatus("saving", "جارٍ الحفظ المحلي…");
+  clearTimeout(draftTimer);
+  draftTimer = setTimeout(function () {
+    if (flushDraft(form, kind)) {
+      if (hasUnpublished()) refreshStatus("مسودة محفوظة محلياً " + timeNow());
+      else setStatus("draft", "مسودة محفوظة محلياً " + timeNow() + " — لم تُطبَّق بعد");
+    } else {
+      setStatus("error", "تعذّر حفظ المسودة — مساحة الجهاز ممتلئة");
+    }
+  }, 600);
+}
+/* استعادة مسودة محفوظة داخل نموذج بعد إعادة رسمه؛ ترجع true إن وُجدت */
+function restoreDraft(form, kind) {
+  var d = store.get(draftKey(kind), null);
+  if (!d || !d.fields) return false;
+  var applied = false;
+  Object.keys(d.fields).forEach(function (name) {
+    var input = form.elements[name];
+    if (input && input.type !== "file" && input.value !== d.fields[name]) {
+      input.value = d.fields[name];
+      applied = true;
+    }
+  });
+  return applied;
 }
 
 /* ---------- حقول ---------- */
@@ -82,7 +175,7 @@ function photoFields(kind, img) {
     field("imgAuthor", "المصور / صاحب الصورة", img.author) +
     field("imgLicense", "الترخيص / الإذن", img.license) +
     field("imgSource", "صفحة مصدر الصورة", img.sourcePage, "url", true) +
-    '<label class="full">📷 صورة من جهازك (تُضغط وتُحفظ محلياً للمعاينة والتصدير)' +
+    '<label class="full">صورة من جهازك (تُضغط وتُحفظ محلياً للمعاينة والتصدير)' +
     '<input type="file" accept="image/*" data-device-photo="' + kind + '">' +
     (preview ? '<img class="photo-preview" src="' + esc(preview) + '" alt="معاينة الصورة">' : "") + "</label>";
 }
@@ -120,6 +213,9 @@ function wirePhotoInputs(root) {
       var file = input.files && input.files[0];
       if (!file) return;
       compressPhoto(file).then(function (dataUrl) {
+        /* ثبّت ما كُتب في النموذج كمسودة قبل إعادة رسمه لعرض المعاينة */
+        var form = input.closest("form");
+        if (form) flushDraft(form, input.dataset.devicePhoto);
         devicePhoto[input.dataset.devicePhoto] = dataUrl;
         renderForms();
         toast("جُهّزت الصورة مضغوطة — احفظ النموذج لتثبيتها محلياً.");
@@ -195,12 +291,25 @@ function renderForms() {
   $("#regionForm").innerHTML = regionFormHTML();
   $("#landmarkForm").innerHTML = placeFormHTML("landmark");
   $("#hotelForm").innerHTML = placeFormHTML("hotel");
+  [["countryForm", "country"], ["regionForm", "region"],
+   ["landmarkForm", "landmark"], ["hotelForm", "hotel"]].forEach(function (pair) {
+    var form = document.getElementById(pair[0]);
+    if (form && restoreDraft(form, pair[1])) {
+      var note = document.createElement("p");
+      note.className = "draft-note";
+      note.textContent = "استُعيدت مسودة محفوظة تلقائياً على هذا الجهاز — راجعها ثم اضغط حفظ لتطبيقها، أو «نموذج جديد» لتجاهلها.";
+      form.insertBefore(note, form.firstChild);
+    }
+  });
   wirePhotoInputs(document);
   document.querySelectorAll("[data-clear]").forEach(function (b) {
     b.addEventListener("click", function () {
+      clearTimeout(draftTimer);
+      clearDraft(b.dataset.clear);
       editing[b.dataset.clear] = null;
       devicePhoto[b.dataset.clear] = "";
       renderForms();
+      refreshStatus();
     });
   });
   var nc = $("#newCountryBtn");
@@ -218,25 +327,76 @@ function renderForms() {
     saveAll("أُنشئت دولة جديدة محلياً — أكمل بياناتها ثم صدّر حزمتها.");
   });
 }
-function listHTML(items, kind, query) {
-  var q = (query || "").trim();
-  return items.map(function (p, i) {
-    if (q && (p.name || "").indexOf(q) === -1 && (p.nameEn || "").toLowerCase().indexOf(q.toLowerCase()) === -1) return "";
-    return '<div class="list-row"><span><b>' + esc(p.name || p.id || "") + "</b><small>" +
-      esc([p.region, p.city, (p.images || []).length + " صورة"].filter(Boolean).join(" · ")) + "</small></span>" +
-      '<span class="ops"><button class="mini-btn" data-edit="' + kind + ":" + i + '">تعديل</button>' +
-      '<button class="mini-btn" data-del="' + kind + ":" + i + '">حذف</button></span></div>';
-  }).join("") || '<p class="muted small">لا عناصر.</p>';
+/* بحث وفرز مع الحفاظ على الفهرس الأصلي لكل عنصر، حتى يبقى
+   التعديل/الحذف على العنصر الصحيح مهما كان الترتيب المعروض. */
+function filterSort(items, query, sort) {
+  var q = (query || "").trim().toLowerCase();
+  var rows = items.map(function (p, i) { return { p: p, i: i }; }).filter(function (r) {
+    if (!q) return true;
+    return [r.p.name, r.p.nameEn, r.p.region, r.p.city, r.p.category, r.p.capital]
+      .some(function (v) { return v && String(v).toLowerCase().indexOf(q) !== -1; });
+  });
+  var byName = function (a, b) {
+    return String(a.p.name || "").localeCompare(String(b.p.name || ""), "ar");
+  };
+  if (sort === "name") rows.sort(byName);
+  else if (sort === "nameDesc") rows.sort(function (a, b) { return byName(b, a); });
+  else if (sort === "region") rows.sort(function (a, b) {
+    return String(a.p.region || "").localeCompare(String(b.p.region || ""), "ar") || byName(a, b);
+  });
+  else if (sort === "photos") rows.sort(function (a, b) {
+    return (b.p.images || []).length - (a.p.images || []).length || byName(a, b);
+  });
+  else if (sort === "places") rows.sort(function (a, b) {
+    return (b.p._places || 0) - (a.p._places || 0) || byName(a, b);
+  });
+  return rows;
+}
+function thumbHTML(p) {
+  var img = (p.images || [])[0];
+  if (img && img.url) {
+    return '<img class="thumb" loading="lazy" src="' + esc(img.url) + '" alt="" onerror="this.outerHTML=\'<span class=&quot;thumb-empty&quot;>◈</span>\'">';
+  }
+  return '<span class="thumb-empty" aria-hidden="true">◈</span>';
+}
+function rowHTML(p, kind, i, metaText) {
+  return '<div class="list-row">' + thumbHTML(p) +
+    '<span class="who"><b>' + esc(p.name || p.id || "") + "</b><small>" + esc(metaText) + "</small></span>" +
+    '<span class="ops"><button class="mini-btn" type="button" data-edit="' + kind + ":" + i + '">تعديل</button>' +
+    '<button class="mini-btn del" type="button" data-del="' + kind + ":" + i + '">حذف</button></span></div>';
+}
+function listHTML(items, kind, query, sort) {
+  var rows = filterSort(items, query, sort);
+  return {
+    shown: rows.length,
+    html: rows.map(function (r) {
+      return rowHTML(r.p, kind, r.i,
+        [r.p.region, r.p.city, fmt((r.p.images || []).length) + " صورة"].filter(Boolean).join(" · "));
+    }).join("") || '<p class="muted small">لا عناصر مطابقة.</p>'
+  };
 }
 function renderLists() {
-  $("#regionList").innerHTML = (pack.regions || []).map(function (r, i) {
-    var n = (pack.landmarks || []).concat(pack.hotels || []).filter(function (p) { return p.region === r.name; }).length;
-    return '<div class="list-row"><span><b>' + esc(r.name) + "</b><small>" + n + " مكان · " + (r.images || []).length + " صورة</small></span>" +
-      '<span class="ops"><button class="mini-btn" data-edit="region:' + i + '">تعديل</button>' +
-      '<button class="mini-btn" data-del="region:' + i + '">حذف</button></span></div>';
-  }).join("") || '<p class="muted small">لا مناطق بعد.</p>';
-  $("#landmarkList").innerHTML = listHTML(pack.landmarks || [], "landmark", $("#searchLandmarks").value);
-  $("#hotelList").innerHTML = listHTML(pack.hotels || [], "hotel", $("#searchHotels").value);
+  var regions = (pack.regions || []).map(function (r, i) {
+    var places = (pack.landmarks || []).concat(pack.hotels || [])
+      .filter(function (p) { return p.region === r.name; }).length;
+    return Object.assign({}, r, { _places: places });
+  });
+  var regionRows = filterSort(regions, $("#searchRegions").value, $("#sortRegions").value)
+    .map(function (r) { r.places = r.p._places; return r; });
+  /* فرز «الأكثر أماكن» يحتاج العدد قبل الفرز */
+  if ($("#sortRegions").value === "places") {
+    regionRows.sort(function (a, b) { return b.places - a.places; });
+  }
+  $("#regionList").innerHTML = regionRows.map(function (r) {
+    return rowHTML(r.p, "region", r.i, fmt(r.places) + " مكان · " + fmt((r.p.images || []).length) + " صورة");
+  }).join("") || '<p class="muted small">لا مناطق مطابقة.</p>';
+  $("#regionCount").textContent = "عرض " + fmt(regionRows.length) + " من " + fmt((pack.regions || []).length) + " منطقة";
+  var lm = listHTML(pack.landmarks || [], "landmark", $("#searchLandmarks").value, $("#sortLandmarks").value);
+  $("#landmarkList").innerHTML = lm.html;
+  $("#landmarkCount").textContent = "عرض " + fmt(lm.shown) + " من " + fmt((pack.landmarks || []).length) + " معلم";
+  var ht = listHTML(pack.hotels || [], "hotel", $("#searchHotels").value, $("#sortHotels").value);
+  $("#hotelList").innerHTML = ht.html;
+  $("#hotelCount").textContent = "عرض " + fmt(ht.shown) + " من " + fmt((pack.hotels || []).length) + " فندق";
   document.querySelectorAll("[data-edit]").forEach(function (b) {
     b.addEventListener("click", function () {
       var parts = b.dataset.edit.split(":");
@@ -246,6 +406,8 @@ function renderLists() {
       var form = parts[0] === "region" ? $("#regionForm") : parts[0] === "hotel" ? $("#hotelForm") : $("#landmarkForm");
       form.closest("details").open = true;
       form.scrollIntoView({ behavior: "smooth", block: "start" });
+      var first = form.querySelector('input[name="name"]');
+      if (first) setTimeout(function () { first.focus({ preventScroll: true }); }, 450);
     });
   });
   document.querySelectorAll("[data-del]").forEach(function (b) {
@@ -254,24 +416,132 @@ function renderLists() {
       var kind = parts[0], i = +parts[1];
       var list = kind === "region" ? pack.regions : kind === "hotel" ? pack.hotels : pack.landmarks;
       if (!window.confirm("حذف «" + (list[i].name || "") + "» من النسخة المحلية؟")) return;
+      clearDraftsFor(kind);
       list.splice(i, 1);
       editing[kind] = null;
       saveAll("حُذف محلياً — يظهر الحذف للجميع بعد تصدير JSON ونشره.");
     });
   });
 }
+/* ---------- بطاقات الإحصاء ---------- */
+function statCard(icon, value, label, hint, cls) {
+  var num;
+  if (value === null) num = '<span class="num loading">…</span>';
+  else if (value === "error") num = '<span class="num unavailable">غير متاح الآن</span>';
+  else num = '<span class="num">' + fmt(value) + "</span>";
+  return '<div class="stat-card ' + (cls || "") + '">' +
+    '<span class="ico"><svg aria-hidden="true"><use href="#' + icon + '"/></svg></span>' +
+    num + '<span class="lbl">' + label + "</span>" +
+    (hint ? '<span class="hint">' + hint + "</span>" : "") + "</div>";
+}
+function renderStats() {
+  var countries = index.countries || [];
+  /* مجاميع المحتوى من الفهرس، مع استبدال الدولة الحالية بأعداد حزمتها الفعلية
+     حتى تنعكس التعديلات المحلية فوراً */
+  var totals = { regions: 0, landmarks: 0, hotels: 0, photos: 0 };
+  countries.forEach(function (c) {
+    var counts = c.counts || {};
+    /* في الفهرس: photos للمعالم والفنادق، وregionPhotos منفصلة — نوحّد التعريف */
+    counts = Object.assign({}, counts, {
+      photos: (Number(counts.photos) || 0) + (Number(counts.regionPhotos) || 0)
+    });
+    if (c.code === code && pack) {
+      counts = {
+        regions: (pack.regions || []).length, landmarks: (pack.landmarks || []).length,
+        hotels: (pack.hotels || []).length,
+        photos: (pack.landmarks || []).concat(pack.hotels || [], pack.regions || [])
+          .reduce(function (s, p) { return s + (p.images || []).length; }, 0)
+      };
+    }
+    Object.keys(totals).forEach(function (k) { totals[k] += Number(counts[k]) || 0; });
+  });
+  $("#statTiles").innerHTML =
+    statCard("i-phone", live.installs, "مثبتون", "مسجّلون منذ تفعيل العدّ في v1.2.1", "gold wide") +
+    statCard("i-eye", live.visits, "زيارات أماكن", "من جدول visits") +
+    statCard("i-comment", live.comments, "تعليقات", "من جدول comments") +
+    statCard("i-star", live.ratings, "تقييمات", "من جدول ratings") +
+    statCard("i-heart", live.hearts, "قلوب", "من جدول hearts") +
+    statCard("i-globe", countries.length, "دول متاحة", "بمحتوى كامل") +
+    statCard("i-soon", (index.comingSoon || []).length, "دول قادمة", "قريباً") +
+    statCard("i-map", totals.regions, "مناطق", "في كل الدول المتاحة") +
+    statCard("i-landmark", totals.landmarks, "معالم", "في كل الدول المتاحة") +
+    statCard("i-hotel", totals.hotels, "فنادق", "في كل الدول المتاحة") +
+    statCard("i-photo", totals.photos, "صور موثقة", "معالم وفنادق ومناطق");
+  $("#statsUpdated").textContent = liveUpdatedAt
+    ? "آخر قراءة للأعداد الحية من Appwrite: " + liveUpdatedAt + " — إن تعذّرت قراءة عدد ظهر «غير متاح الآن» بدل أي رقم مخترع."
+    : "الأعداد الحية: جارٍ القراءة من Appwrite…";
+}
+
+/* قراءة أعداد Appwrite كزائر: قيم config العامة فقط، بلا أي سر.
+   المثبتون = صفوف visits بمفتاح __install__، والزيارات = باقي الصفوف. */
+function fetchLiveStats() {
+  var cfg = (window.RAHHAL_CONFIG && window.RAHHAL_CONFIG.appwrite) || {};
+  var tables = cfg.tables || {};
+  if (!cfg.endpoint || !cfg.projectId || !cfg.databaseId) {
+    live = { installs: "error", visits: "error", comments: "error", ratings: "error", hearts: "error" };
+    liveUpdatedAt = timeNow();
+    if (index && pack) renderStats();
+    return Promise.resolve();
+  }
+  function total(table, queries) {
+    var path = cfg.endpoint.replace(/\/$/, "") + "/tablesdb/" + encodeURIComponent(cfg.databaseId) +
+      "/tables/" + encodeURIComponent(tables[table] || table) + "/rows?" +
+      queries.map(function (q) { return "queries[]=" + encodeURIComponent(JSON.stringify(q)); }).join("&");
+    var ctrl = ("AbortController" in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 9000) : null;
+    return fetch(path, {
+      headers: { "Content-Type": "application/json", "X-Appwrite-Project": cfg.projectId },
+      signal: ctrl ? ctrl.signal : undefined
+    }).then(function (r) {
+      if (timer) clearTimeout(timer);
+      if (!r.ok) throw new Error("http-" + r.status);
+      return r.json();
+    }).then(function (d) {
+      if (typeof d.total !== "number") throw new Error("no-total");
+      return d.total;
+    });
+  }
+  var limit1 = { method: "limit", values: [1] };
+  var jobs = [
+    ["installs", total("visits", [{ method: "equal", attribute: "placeKey", values: ["__install__"] }, limit1])],
+    ["visits", total("visits", [{ method: "notEqual", attribute: "placeKey", values: ["__install__"] }, limit1])],
+    ["comments", total("comments", [limit1])],
+    ["ratings", total("ratings", [limit1])],
+    ["hearts", total("hearts", [limit1])]
+  ];
+  return Promise.all(jobs.map(function (job) {
+    return job[1].then(function (n) { live[job[0]] = n; })
+      .catch(function () { live[job[0]] = "error"; });
+  })).then(function () {
+    liveUpdatedAt = timeNow();
+    if (index && pack) renderStats();
+  });
+}
+
 function renderAll() {
   var sel = $("#countrySel");
   sel.innerHTML = (index.countries || []).map(function (c) {
     return '<option value="' + esc(c.code) + '"' + (c.code === code ? " selected" : "") + ">" +
       esc(c.name || c.code) + " (" + esc(c.code) + ")</option>";
   }).join("");
-  $("#statTiles").innerHTML =
-    [["المناطق", (pack.regions || []).length], ["المعالم", (pack.landmarks || []).length],
-     ["الفنادق", (pack.hotels || []).length],
-     ["الصور", (pack.landmarks || []).concat(pack.hotels || [], pack.regions || [])
-       .reduce(function (s, p) { return s + (p.images || []).length; }, 0)]]
-    .map(function (t) { return '<div class="tile"><b>' + t[1] + "</b>" + t[0] + "</div>"; }).join("");
+  var m = meta() || {};
+  var flag = $("#countryFlag");
+  flag.src = m.flag || ("flags/" + code + ".svg");
+  flag.alt = "علم " + (pack.name || m.name || code);
+  flag.onerror = function () { flag.onerror = null; flag.src = "icons/icon.svg"; };
+  $("#currentCountryInfo").textContent =
+    (pack.name || m.name || code) + " · " + fmt((pack.regions || []).length) + " منطقة · " +
+    fmt((pack.landmarks || []).length) + " معلم · " + fmt((pack.hotels || []).length) + " فندق" +
+    (store.get("admin:pack:" + code, null) ? " · عليها تعديلات محلية غير منشورة" : " · بيانات منشورة بلا تعديل محلي");
+  $("#navCountryHint").textContent = pack.name || m.name || code;
+  $("#navRegionCount").textContent = fmt((pack.regions || []).length) + " منطقة";
+  $("#navLandmarkCount").textContent = fmt((pack.landmarks || []).length) + " معلم";
+  $("#navHotelCount").textContent = fmt((pack.hotels || []).length) + " فندق";
+  $("#badgeCountry").textContent = code.toUpperCase();
+  $("#badgeRegions").textContent = fmt((pack.regions || []).length);
+  $("#badgeLandmarks").textContent = fmt((pack.landmarks || []).length);
+  $("#badgeHotels").textContent = fmt((pack.hotels || []).length);
+  renderStats();
   renderForms();
   renderLists();
 }
@@ -282,6 +552,8 @@ function bindForms() {
   $("#countrySel").addEventListener("change", function (e) { loadCountry(e.target.value); });
   $("#countryForm").addEventListener("submit", function (e) {
     e.preventDefault();
+    clearTimeout(draftTimer);
+    clearDraft("country");
     var fd = new FormData(e.target);
     var newCode = String(fd.get("code") || code).trim().toLowerCase();
     if (newCode !== code) {
@@ -298,6 +570,7 @@ function bindForms() {
     pack.tagline = String(fd.get("tagline") || "").trim();
     pack.taglineEn = String(fd.get("taglineEn") || "").trim();
     pack.about = String(fd.get("about") || "").trim();
+    clearDraft("country");
     saveAll();
   });
   $("#regionForm").addEventListener("submit", function (e) {
@@ -321,6 +594,8 @@ function bindForms() {
         });
       }
     } else pack.regions.push(region);
+    clearTimeout(draftTimer);
+    clearDraft("region");
     editing.region = null; devicePhoto.region = "";
     saveAll();
   });
@@ -359,14 +634,29 @@ function bindForms() {
         }).filter(Boolean);
       }
       if (editing[kind] != null) list[editing[kind]] = place; else list.push(place);
+      clearTimeout(draftTimer);
+      clearDraft(kind);
       editing[kind] = null; devicePhoto[kind] = "";
       saveAll();
     };
   }
   $("#landmarkForm").addEventListener("submit", placeSubmit("landmark"));
   $("#hotelForm").addEventListener("submit", placeSubmit("hotel"));
-  $("#searchLandmarks").addEventListener("input", renderLists);
-  $("#searchHotels").addEventListener("input", renderLists);
+  ["searchRegions", "searchLandmarks", "searchHotels"].forEach(function (id) {
+    document.getElementById(id).addEventListener("input", renderLists);
+  });
+  ["sortRegions", "sortLandmarks", "sortHotels"].forEach(function (id) {
+    document.getElementById(id).addEventListener("change", renderLists);
+  });
+  /* حفظ تلقائي للمسودة أثناء الكتابة في أي نموذج تعديل */
+  [["countryForm", "country"], ["regionForm", "region"],
+   ["landmarkForm", "landmark"], ["hotelForm", "hotel"]].forEach(function (pair) {
+    var form = document.getElementById(pair[0]);
+    form.addEventListener("input", function (e) {
+      if (e.target.type === "file") return;
+      scheduleDraftSave(form, pair[1]);
+    });
+  });
 }
 
 /* ---------- تصدير / استيراد ---------- */
@@ -381,11 +671,14 @@ function bindExportImport() {
   $("#exportPackBtn").addEventListener("click", function () {
     recomputeCounts();
     download("rahhal-" + code + "-bundle.json", { kind: "rahhal-country-bundle", version: 1, indexEntry: meta(), pack: pack });
-    toast("صُدّرت حزمة الدولة — ارفع pack إلى data/countries/" + code + ".json وحدّث الفهرس للنشر.");
+    refreshStatus("صُدّرت الحزمة " + timeNow());
+    toast("صُدّرت حزمة الدولة — ارفع pack إلى data/countries/" + code + ".json وحدّث الفهرس للنشر. التصدير وحده لا ينشر.");
   });
   $("#exportIndexBtn").addEventListener("click", function () {
     recomputeCounts();
     download("rahhal-index.json", index);
+    refreshStatus("صُدّر الفهرس " + timeNow());
+    toast("صُدّر الفهرس JSON — ارفعه إلى data/index.json في المستودع للنشر.");
   });
   $("#importFile").addEventListener("change", function (e) {
     var file = e.target.files && e.target.files[0];
@@ -403,13 +696,16 @@ function bindExportImport() {
       if (i === -1) index.countries.push(entry); else index.countries[i] = Object.assign({}, index.countries[i], entry);
       index.comingSoon = (index.comingSoon || []).filter(function (c) { return c.code !== code; });
       editing = { region: null, landmark: null, hotel: null };
+      ["country", "region", "landmark", "hotel"].forEach(clearDraftsFor);
       saveAll("استُوردت الحزمة وحُفظت محلياً للمعاينة — لم تُنشر بعد.");
     }).catch(function () { toast("تعذّرت قراءة الملف — تأكد أنه JSON صالح."); });
     e.target.value = "";
   });
   $("#resetBtn").addEventListener("click", function () {
-    if (!window.confirm("مسح كل التعديلات المحلية والعودة لبيانات النشر؟")) return;
+    if (!window.confirm("مسح كل التعديلات والمسودات المحلية والعودة لبيانات النشر؟")) return;
     store.del("admin:index");
+    store.del("admin:unpublished");
+    clearAllDrafts();
     (index.countries || []).forEach(function (c) { store.del("admin:pack:" + c.code); });
     location.reload();
   });
@@ -417,23 +713,44 @@ function bindExportImport() {
 
 /* ---------- تحميل ---------- */
 function loadCountry(newCode) {
+  clearTimeout(draftTimer);
   code = newCode;
   editing = { region: null, landmark: null, hotel: null };
   devicePhoto = { region: "", landmark: "", hotel: "" };
+  ["searchRegions", "searchLandmarks", "searchHotels"].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) el.value = "";
+  });
   var local = store.get("admin:pack:" + code, null);
-  if (local && local.code === code) { pack = local; renderAll(); return; }
+  if (local && local.code === code) { pack = local; renderAll(); refreshStatus(); return; }
   var m = meta();
   fetchJSON((m && m.pack) || ("data/countries/" + code + ".json")).then(function (p) {
-    pack = p; renderAll();
+    pack = p; renderAll(); refreshStatus();
   }).catch(function () {
     pack = { code: code, name: (m && m.name) || code, nameEn: (m && m.nameEn) || "", regions: [], landmarks: [], hotels: [], gallery: [] };
-    renderAll();
+    renderAll(); refreshStatus();
     toast("تعذّر تحميل حزمة الدولة من الشبكة — بدأت بحزمة فارغة محلية.");
   });
 }
 function init() {
   bindForms();
   bindExportImport();
+  refreshStatus();
+  fetchLiveStats();
+  $("#refreshStats").addEventListener("click", function () {
+    live = { installs: null, visits: null, comments: null, ratings: null, hearts: null };
+    liveUpdatedAt = null;
+    if (index && pack) renderStats();
+    fetchLiveStats().then(function () { toast("حُدّثت الأعداد الحية من Appwrite."); });
+  });
+  document.querySelectorAll("[data-open-sec]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var sec = document.getElementById(btn.dataset.openSec);
+      if (!sec) return;
+      sec.open = true;
+      sec.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
   var localIndex = store.get("admin:index", null);
   var start = function (idx) {
     index = idx;

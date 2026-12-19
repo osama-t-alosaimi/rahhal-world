@@ -291,6 +291,21 @@
       }).catch(function () { return false; }); /* العدّاد لا يكسر الصفحة أبداً */
   }
 
+  /* عدّ تثبيت مجهول مرة واحدة لكل جهاز داخل تطبيق أندرويد فقط:
+     صف حدث بمفتاح __install__ في جدول visits، بلا أي بيانات شخصية.
+     العلم المحلي يمنع التكرار على الجهاز نفسه؛ إعادة التثبيت بعد حذف
+     البيانات قد تُحسب من جديد، ولا يشمل تثبيتات قبل تفعيل العدّ. */
+  function recordInstall() {
+    if (!enabled) return Promise.resolve(false);
+    var key = "rw-install-counted-v1";
+    try { if (localStorage.getItem(key)) return Promise.resolve(false); } catch (e) {}
+    return createRow("visits", uniqueId(), { placeKey: "__install__" }, ['read("any")'])
+      .then(function () {
+        try { localStorage.setItem(key, "1"); } catch (e) {}
+        return true;
+      }).catch(function () { return false; });
+  }
+
   window.RahhalAuth = {
     enabled: enabled,
     provider: "appwrite",
@@ -309,6 +324,7 @@
     reportComment: reportComment,
     setRating: setRating,
     toggleHeart: toggleHeart,
-    recordVisit: recordVisit
+    recordVisit: recordVisit,
+    recordInstall: recordInstall
   };
 })();

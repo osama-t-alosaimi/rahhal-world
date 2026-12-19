@@ -59,7 +59,7 @@ var T = {
     viewCountry: "صفحة الدولة", placesInRegion: "أماكن المنطقة",
     choosePlan: "اختر خطة", orNew: "أو أنشئ خطة جديدة",
     prevPhoto: "الصورة السابقة", nextPhoto: "الصورة التالية", close: "إغلاق",
-    searchInOther: "ابحث في", tapPhoto: "اضغط الصورة لتكبيرها",
+    tapPhoto: "اضغط الصورة لتكبيرها",
     searchCountry: "ابحث عن دولة بالعربية أو الإنجليزية…", availableCountries: "دول متاحة الآن",
     comingCountries: "دول قادمة", currentCountry: "الدولة الحالية", flagOf: "علم", showMoreCountries: "عرض المزيد من الدول", allWorldCountries: "دولة حول العالم"
   },
@@ -105,7 +105,7 @@ var T = {
     viewCountry: "Country page", placesInRegion: "Places in this region",
     choosePlan: "Choose a plan", orNew: "or create a new plan",
     prevPhoto: "Previous photo", nextPhoto: "Next photo", close: "Close",
-    searchInOther: "Search in", tapPhoto: "Tap photo to enlarge",
+    tapPhoto: "Tap photo to enlarge",
     searchCountry: "Search countries in Arabic or English…", availableCountries: "Available now",
     comingCountries: "Coming countries", currentCountry: "Current country", flagOf: "Flag of", showMoreCountries: "Show more countries", allWorldCountries: "countries worldwide"
   }
@@ -444,6 +444,14 @@ function applyChrome() {
   $("#btnBack").hidden = stack.length <= 1;
   var meta = state.country && countryMeta(state.country);
   $("#globeLabel").textContent = meta ? nameOf(meta) : "";
+  /* زر الشريط العلوي هو «تغيير الدولة» صراحة لقارئ الشاشة والتلميح؛
+     الظاهر منه علم/اسم الدولة الحالية فقط، والقائمة لا تفتح إلا بالضغط */
+  var globeBtn = $("#btnGlobe");
+  if (globeBtn) {
+    var globeName = t("changeCountry") + (meta ? " — " + t("currentCountry") + ": " + nameOf(meta) : "");
+    globeBtn.setAttribute("aria-label", globeName);
+    globeBtn.title = globeName;
+  }
   var gf = $("#globeFlag");
   if (gf) {
     if (meta && meta.code) { gf.src = meta.flag || ("flags/" + meta.code + ".svg"); gf.alt = t("flagOf") + " " + nameOf(meta); gf.hidden = false; }
@@ -496,7 +504,9 @@ function renderDrawer() {
       (cur ? flagHTML(cur, "flag-drawer") : "") + "</div>" +
     drawerItem(ICON.user, AUTH_ON && RahhalAuth.user() ? RahhalAuth.displayName() : t("login"), AUTH_ON ? (RahhalAuth.user() ? RahhalAuth.user().email : t("loginSub")) : t("loginSub"), "login") +
     drawerItem(ICON.globe, t("changeCountry"), cur ? t("currentCountry") + ": " + nameOf(cur) : "", "country", cur ? flagHTML(cur, "flag-mini") : "") +
-    drawerItem(ICON.target, t("locate"), state.geoCountry ? t("youAreIn") + " " + nameOf(countryAny(state.geoCountry) || {}) : "", "locate") +
+    /* موقع الزائر يبقى، لكن اسم دولة أخرى لا يظهر في القائمة؛ يُسمّى فقط
+       إن كان هو الدولة الحالية المعروضة أصلاً */
+    drawerItem(ICON.target, t("locate"), state.geoCountry && state.geoCountry === state.country ? t("youAreIn") + " " + nameOf(cur || {}) : "", "locate") +
     '<div class="drawer-item">' + ICON.bell + '<span class="grow">' + t("notifications") + "<small>" + t("notifSub") + '</small></span>' +
       '<label class="switch"><input type="checkbox" id="notifToggle"' + (notif ? " checked" : "") + '><i></i></label></div>' +
     '<div class="drawer-sep"></div>' +
@@ -630,6 +640,24 @@ function selectCountry(code) {
   applyChrome();
   if (current().view !== "home") stack = [{ view: "home" }];
   render();
+}
+/* دخول صفحة دولة/منطقة/مكان يجعلها الدولة الحالية، فلا يبقى في الشريط
+   العلوي أو القائمة علم/اسم دولة مختلفة عن المعروضة (مثال: مكان من المفضلة) */
+function enterCountry(code) {
+  if (code && countryMeta(code) && state.country !== code) {
+    state.country = code; store.set("country", code);
+    state.region = ""; state.category = ""; state.query = "";
+  }
+  applyChrome();
+}
+/* الزر الواضح الوحيد لفتح قائمة الدول: الحوار لا يظهر إلا بضغطه */
+function changeCountryBtnHTML(cls) {
+  return '<button class="btn' + (cls ? " " + cls : "") + '" data-change-country aria-haspopup="dialog">' + ICON.globe + esc(t("changeCountry")) + "</button>";
+}
+function wireChangeCountry(root) {
+  root.querySelectorAll("[data-change-country]").forEach(function (b) {
+    b.addEventListener("click", function () { openSheet(); });
+  });
 }
 
 /* ---------- مسافات ---------- */
@@ -812,13 +840,13 @@ function nearGroupHTML(title, items, code) {
 }
 function nearSectionHTML(pack) {
   if (!state.pos) return "";
-  var geoMeta = state.geoCountry && countryAny(state.geoCountry);
+  /* «قريب منك» داخل الدولة الحالية فقط: لا اسم/علم دولة أخرى ولا أماكنها،
+     حتى إن كان موقع الزائر في دولة قادمة أو اختار دولة غير دولته يدوياً */
+  var geoIsCurrent = state.geoCountry && state.geoCountry === pack.code;
   var head = '<section class="section near-you"><h2>' + ICON.target + " " + esc(t("nearYou")) +
-    (geoMeta ? ' <span class="muted">· ' + esc(t("youAreIn")) + " " + esc(nameOf(geoMeta)) + "</span>" : "") + "</h2>";
-  if (state.geoCountry && !countryMeta(state.geoCountry)) {
-    return head + '<p class="muted">' + esc(t("locComing")) + '</p><div id="nearComing"><p class="muted">' +
-      esc(t("loading")) + "</p></div></section>";
-  }
+    (geoIsCurrent ? ' <span class="muted">· ' + esc(t("youAreIn")) + " " + esc(nameOf(pack)) + "</span>" : "") + "</h2>" +
+    (state.geoCountry && !countryMeta(state.geoCountry)
+      ? '<p class="muted">' + esc(t("locComing")) + "</p>" : "");
   var hotels = nearSorted(pack.hotels).slice(0, 4);
   var landmarks = nearSorted(pack.landmarks).slice(0, 4);
   var regions = nearSorted(pack.regions).slice(0, 3);
@@ -842,30 +870,6 @@ function wireNear(root) {
     b.addEventListener("click", function () { nav({ view: "region", code: b.dataset.nearCode, region: b.dataset.nearRegion }); });
   });
 }
-function fillNearComing(app) {
-  var countries = ((state.index && state.index.countries) || []).filter(function (c) { return c.available !== false; });
-  Promise.all(countries.map(function (c) {
-    return loadPack(c.code).then(function (pack) { return pack; }).catch(function () { return null; });
-  })).then(function (packs) {
-    var box = $("#nearComing", app);
-    if (!box || current().view !== "home" || !state.pos) return;
-    var hotels = [], landmarks = [];
-    packs.filter(Boolean).forEach(function (pack) {
-      nearSorted(pack.hotels).slice(0, 3).forEach(function (it) { hotels.push({ p: it.p, km: it.km, code: pack.code }); });
-      nearSorted(pack.landmarks).slice(0, 3).forEach(function (it) { landmarks.push({ p: it.p, km: it.km, code: pack.code }); });
-    });
-    hotels.sort(function (a, b) { return a.km - b.km; });
-    landmarks.sort(function (a, b) { return a.km - b.km; });
-    function group(title, items) {
-      if (!items.length) return "";
-      return "<h3 class=\"near-title\">" + esc(title) + '</h3><div class="near-rows">' +
-        items.slice(0, 4).map(function (it) { return nearRowHTML(it, it.code); }).join("") + "</div>";
-    }
-    box.innerHTML = group(t("nearHotels"), hotels) + group(t("nearLandmarks"), landmarks);
-    wireNear(box);
-  });
-}
-
 function renderHome(app) {
   var countries = (state.index && state.index.countries) || [];
   if (!state.country || !countryMeta(state.country)) {
@@ -883,26 +887,28 @@ function renderHome(app) {
     var cats = [];
     allPlaces(pack).forEach(function (p) { if (p.category && cats.indexOf(p.category) === -1) cats.push(p.category); });
     var list = filteredPlaces(pack);
+    var meta = countryMeta(state.country) || pack;
+    var counts = meta.counts || {};
     app.innerHTML =
       (slides.length ?
         '<section class="hero"><div class="hero-media">' +
         slides.map(function (s, i) { return '<img src="' + esc(s.url) + '" alt="" class="' + (i ? "" : "show") + '" onerror="this.remove()">'; }).join("") +
         '<div class="hero-caption">' + esc(slides[0].title) + (slides[0].sub ? "<small>" + esc(slides[0].sub) + "</small>" : "") + "</div></div></section>" : "") +
       locBannerHTML() + nearSectionHTML(pack) +
-      '<section class="section"><h2>' + t("countries") + '</h2><div class="countries">' +
-      countries.map(function (c) {
-        var n = c.counts || {};
-        return '<button class="country-card' + (state.country === c.code ? " selected" : "") + '" data-country-card="' + esc(c.code) + '">' +
-          (c.letters ? '<img class="country-letters" src="' + esc(c.letters) + '" alt="" loading="lazy" onerror="this.remove()">' : "") +
-          flagHTML(c, "flag-card") + countryNamesHTML(c) +
-          '<span class="tag">' + esc(taglineOf(c)) + "</span>" +
-          '<span class="counts">' +
-          (n.landmarks != null ? "<span>" + n.landmarks + " " + t("landmarks") + "</span>" : "") +
-          (n.hotels != null ? "<span>" + n.hotels + " " + t("hotels") + "</span>" : "") +
-          (n.regions != null ? "<span>" + n.regions + " " + t("regions") + "</span>" : "") +
-          "</span></button>";
-      }).join("") + "</div>" +
-      '<p style="margin-top:10px"><button class="action-btn" data-view-country>' + flagHTML(countryMeta(state.country) || pack, "flag-mini") + t("viewCountry") + ": " + esc(nameOf(pack)) + "</button></p></section>" +
+      /* داخل الدولة: علم/اسم الدولة الحالية فقط، بلا بطاقات دول أخرى؛
+         قائمة الدول لا تظهر إلا بضغط «تغيير الدولة» */
+      '<section class="current-country" aria-label="' + esc(t("currentCountry") + ": " + nameOf(meta)) + '">' +
+      flagHTML(meta, "flag-card") +
+      '<div class="grow">' + countryNamesHTML(meta) +
+      (taglineOf(meta) ? '<span class="tag">' + esc(taglineOf(meta)) + "</span>" : "") +
+      '<span class="counts">' +
+      (counts.landmarks != null ? "<span>" + counts.landmarks + " " + t("landmarks") + "</span>" : "") +
+      (counts.hotels != null ? "<span>" + counts.hotels + " " + t("hotels") + "</span>" : "") +
+      (counts.regions != null ? "<span>" + counts.regions + " " + t("regions") + "</span>" : "") +
+      "</span></div>" +
+      '<div class="current-country-actions">' +
+      '<button class="action-btn" data-view-country>' + t("viewCountry") + "</button>" +
+      changeCountryBtnHTML() + "</div></section>" +
       '<section class="tools"><div class="tabs" role="tablist">' +
       '<button data-tab="landmarks" class="' + (state.tab === "landmarks" ? "selected" : "") + '">' + t("landmarks") + "</button>" +
       '<button data-tab="hotels" class="' + (state.tab === "hotels" ? "selected" : "") + '">' + t("hotels") + "</button></div>" +
@@ -921,22 +927,12 @@ function renderHome(app) {
       '<p class="result-line">' + resultsLabel(list.length) + " · " + esc(nameOf(pack)) +
       ' <span class="muted">· ' + esc(t("searchHint")) + "</span></p></section>" +
       (list.length ? '<div class="grid">' + list.map(function (p) { return cardHTML(p, pack.code); }).join("") + "</div>"
-                   : '<div class="empty"><p>' + t("noResults") + "</p>" +
-                     (state.query.trim() ? countries.filter(function (c) { return c.available !== false && c.code !== state.country; }).map(function (c) {
-                       return '<p style="margin-top:12px"><button class="btn" data-search-other="' + esc(c.code) + '">' +
-                         ICON.search + " " + t("searchInOther") + " " + esc(nameOf(c)) + ": «" + esc(state.query.trim()) + "»</button></p>";
-                     }).join("") : "") + "</div>") +
-      (state.query.trim() ? '<div id="crossResults"></div>' +
-        '<p style="margin-top:14px;text-align:center"><button class="action-btn" id="suggestBtn">' + ICON.plus + t("suggestPlace") + "</button></p>" : "") +
+                   : '<div class="empty"><p>' + t("noResults") + "</p></div>") +
+      (state.query.trim() ? '<p style="margin-top:14px;text-align:center"><button class="action-btn" id="suggestBtn">' + ICON.plus + t("suggestPlace") + "</button></p>" : "") +
       '<p class="footer-note">' + t("app") + " · " + t("version") + " " + esc(CFG.version || "1.0.0") +
       ' · <a href="privacy.html">' + t("privacy") + "</a></p>";
     startHero(slides);
-    app.querySelectorAll("[data-country-card]").forEach(function (b) {
-      b.addEventListener("click", function () {
-        if (b.dataset.countryCard === state.country) nav({ view: "country", code: state.country });
-        else selectCountry(b.dataset.countryCard);
-      });
-    });
+    wireChangeCountry(app);
     $("[data-view-country]", app).addEventListener("click", function () { nav({ view: "country", code: state.country }); });
     app.querySelectorAll("[data-tab]").forEach(function (b) {
       b.addEventListener("click", function () { state.tab = b.dataset.tab; state.category = ""; render(); });
@@ -961,53 +957,24 @@ function renderHome(app) {
     var locManualBtn = $("#locManualBtn", app);
     if (locManualBtn) locManualBtn.addEventListener("click", function () { openSheet(); });
     wireNear(app);
-    if (state.pos && state.geoCountry && !countryMeta(state.geoCountry)) fillNearComing(app);
-    app.querySelectorAll("[data-search-other]").forEach(function (b) {
-      b.addEventListener("click", function () {
-        state.country = b.dataset.searchOther; store.set("country", state.country);
-        state.region = ""; state.category = ""; /* الكلمة والتبويب يبقيان */
-        applyChrome(); render();
-      });
-    });
     wireCards(app);
     var suggestBtn = $("#suggestBtn", app);
     if (suggestBtn) suggestBtn.addEventListener("click", function () { openSuggestSheet(); });
-    if (state.query.trim()) fillCrossResults(app, state.query.trim());
   }).catch(function () {
     app.innerHTML = '<div class="empty"><p>' + t("loadError") + '</p><p style="margin-top:12px"><button class="btn" id="retryBtn">' + t("retry") + "</button></p></div>";
     $("#retryBtn").addEventListener("click", render);
   });
 }
-function fillCrossResults(app, query) {
-  var others = ((state.index && state.index.countries) || []).filter(function (c) {
-    return c.available !== false && c.code !== state.country;
-  });
-  if (!others.length) return;
-  Promise.all(others.map(function (c) {
-    return loadPack(c.code).then(function (pack) { return { meta: c, pack: pack, hits: searchPack(pack, query, 12) }; })
-      .catch(function () { return null; });
-  })).then(function (groups) {
-    var box = $("#crossResults", app);
-    if (!box || current().view !== "home" || state.query.trim() !== query) return;
-    groups = groups.filter(function (g) { return g && g.hits.length; });
-    if (!groups.length) { box.innerHTML = ""; return; }
-    box.innerHTML = groups.map(function (g) {
-      return '<section class="section"><h2>' + t("resultsInOther") + ": " + esc(nameOf(g.meta)) +
-        " (" + g.hits.length + ')</h2><div class="grid">' +
-        g.hits.map(function (p) { return cardHTML(p, g.pack.code); }).join("") + "</div></section>";
-    }).join("");
-    wireCards(box);
-  });
-}
 function openSuggestSheet() {
-  var countries = ((state.index && state.index.countries) || []).filter(function (c) { return c.available !== false; });
+  /* الاقتراح للدولة الحالية فقط: علمها واسمها، بلا قائمة دول أخرى */
+  var cur = state.country && countryMeta(state.country);
   $("#sheet").innerHTML = '<div class="grab"></div><h2>' + t("suggestTitle") + "</h2>" +
     '<form id="suggestForm" class="comment-form">' +
     '<input name="name" placeholder="' + esc(t("suggestName")) + '" maxlength="80" required value="' + esc(state.query.trim()) + '">' +
     '<input name="city" placeholder="' + esc(t("suggestCity")) + '" maxlength="80">' +
-    '<select name="country" class="sheet-select">' + countries.map(function (c) {
-      return '<option value="' + esc(c.code) + '"' + (state.country === c.code ? " selected" : "") + ">" + esc(nameOf(c)) + "</option>";
-    }).join("") + "</select>" +
+    (cur ? '<p class="suggest-country">' + flagHTML(cur, "flag-mini") + "<span>" +
+      esc(t("currentCountry")) + ": <b>" + esc(nameOf(cur)) + "</b></span></p>" : "") +
+    '<input type="hidden" name="country" value="' + esc(state.country || "") + '">' +
     '<textarea name="note" rows="3" placeholder="' + esc(t("suggestNote")) + '" maxlength="500"></textarea>' +
     '<button class="btn" type="submit">' + t("suggestSend") + "</button>" +
     '<p class="notice">' + t("pendingReview") + " — " + t("localNote") + "</p></form>";
@@ -1118,7 +1085,8 @@ function applyPosition(lat, lng) {
       }
       toast(t("youAreIn") + " " + nameOf(meta));
     } else if (code) {
-      toast(t("youAreIn") + " " + nameOf(meta) + " — " + t("comingSoon"));
+      /* دولة الزائر قادمة: رسالة عامة بلا اسمها، وتبقى الدولة الحالية معروضة */
+      toast(t("locComing"));
     } else {
       toast(t("locUnknown"));
     }
@@ -1144,6 +1112,7 @@ function locate(thenRender) {
 
 /* ---------- صفحة دولة ---------- */
 function renderCountry(app, code) {
+  enterCountry(code);
   app.innerHTML = '<div class="loading"><p>' + t("loading") + "</p></div>";
   loadPack(code).then(function (pack) {
     var meta = countryMeta(code) || {};
@@ -1176,9 +1145,10 @@ function renderCountry(app, code) {
           (n ? " · " + resultsLabel(n) : "") +
           (imgs.length > 1 ? " · " + imgs.length + " " + t("photos") : "") + "</small></button>";
       }).join("") + "</div></section>" +
-      '<p style="margin-top:18px"><button class="btn" data-explore>' + t("explore") + " " + esc(nameOf(pack)) + "</button></p>" +
+      '<div class="actions" style="margin-top:18px"><button class="btn" data-explore>' + t("explore") + " " + esc(nameOf(pack)) + "</button>" +
+      changeCountryBtnHTML("secondary") + "</div>" +
       sourcesHTML(pack.sources);
-    wireGalleries(app);
+    wireGalleries(app); wireChangeCountry(app);
     app.querySelectorAll("[data-region]").forEach(function (b) {
       b.addEventListener("click", function () { nav({ view: "region", code: code, region: b.dataset.region }); });
     });
@@ -1191,6 +1161,7 @@ function renderCountry(app, code) {
 
 /* ---------- صفحة منطقة ---------- */
 function renderRegion(app, code, regionName) {
+  enterCountry(code);
   app.innerHTML = '<div class="loading"><p>' + t("loading") + "</p></div>";
   loadPack(code).then(function (pack) {
     var region = (pack.regions || []).filter(function (r) { return r.name === regionName; })[0] || { name: regionName };
@@ -1463,6 +1434,7 @@ function wireAudio(p, pack) {
   showTime(0);
 }
 function renderPlace(app, code, id) {
+  enterCountry(code);
   app.innerHTML = '<div class="loading"><p>' + t("loading") + "</p></div>";
   loadPack(code).then(function (pack) {
     var p = findPlace(code, id);
@@ -2013,6 +1985,10 @@ function init() {
   });
   try { history.replaceState({ depth: 1 }, "", location.pathname + location.search); } catch (e) {}
   if (AUTH_ON) { RahhalAuth.onChange(function () { renderDrawer(); }); RahhalAuth.refreshUser().catch(function () {}); }
+  /* عدّ التثبيت مرة واحدة لكل جهاز، داخل تطبيق أندرويد المثبّت فقط
+     لا على الويب، وبشكل مجهول تماماً (انظر recordInstall). */
+  if (AUTH_ON && (location.protocol === "file:" || location.hostname === "appassets.androidplatform.net") &&
+      RahhalAuth.recordInstall) RahhalAuth.recordInstall().catch(function () {});
   loadIndex().then(function () {
     try {
       var q = new URLSearchParams(location.search);
