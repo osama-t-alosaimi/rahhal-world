@@ -1,2100 +1,2100 @@
 {
-  "code": "tr",
-  "name": "تركيا",
-  "nameEn": "Türkiye",
-  "capital": "أنقرة",
-  "capitalEn": "Ankara",
-  "currency": "الليرة التركية (TRY)",
-  "language": "التركية",
-  "tagline": "حيث تلتقي أوروبا وآسيا على البوسفور",
-  "taglineEn": "Where Europe and Asia meet on the Bosphorus",
-  "about": "تركيا دولة بين أوروبا وآسيا عاصمتها أنقرة وأكبر مدنها إسطنبول على مضيق البوسفور، عملتها الليرة ولغتها التركية. تعاقبت عليها حضارات الحثيين واليونان والرومان والبيزنطيين والسلاجقة والعثمانيين، ففيها آيا صوفيا وقصور السلاطين، ومدن أثرية كأفسس، ومداخن كابادوكيا الصخرية، وترافرتين باموكالي الأبيض، وأقدم معابد البشر في غوبكلي تبه، وسواحل المتوسط وإيجه والبحر الأسود.",
-  "aboutEn": "Türkiye straddles Europe and Asia; its capital is Ankara and largest city Istanbul on the Bosphorus, currency the lira and language Turkish. Hittites, Greeks, Romans, Byzantines, Seljuks and Ottomans left Hagia Sophia and sultans’ palaces, ancient Ephesus, Cappadocia’s rock chimneys, Pamukkale’s white travertines and humanity’s oldest temple at Göbekli Tepe, between Mediterranean, Aegean and Black Sea coasts.",
-  "heritage": [
+ "code": "tr",
+ "name": "تركيا",
+ "nameEn": "Türkiye",
+ "capital": "أنقرة",
+ "capitalEn": "Ankara",
+ "currency": "الليرة التركية (TRY)",
+ "language": "التركية",
+ "tagline": "حيث تلتقي أوروبا وآسيا على البوسفور",
+ "taglineEn": "Where Europe and Asia meet on the Bosphorus",
+ "about": "تركيا دولة بين أوروبا وآسيا عاصمتها أنقرة وأكبر مدنها إسطنبول على مضيق البوسفور، عملتها الليرة ولغتها التركية. تعاقبت عليها حضارات الحثيين واليونان والرومان والبيزنطيين والسلاجقة والعثمانيين، ففيها آيا صوفيا وقصور السلاطين، ومدن أثرية كأفسس، ومداخن كابادوكيا الصخرية، وترافرتين باموكالي الأبيض، وأقدم معابد البشر في غوبكلي تبه، وسواحل المتوسط وإيجه والبحر الأسود.",
+ "aboutEn": "Türkiye straddles Europe and Asia; its capital is Ankara and largest city Istanbul on the Bosphorus, currency the lira and language Turkish. Hittites, Greeks, Romans, Byzantines, Seljuks and Ottomans left Hagia Sophia and sultans’ palaces, ancient Ephesus, Cappadocia’s rock chimneys, Pamukkale’s white travertines and humanity’s oldest temple at Göbekli Tepe, between Mediterranean, Aegean and Black Sea coasts.",
+ "heritage": [
+  {
+   "title": "إسطنبول العثمانية والبيزنطية",
+   "text": "آيا صوفيا والجامع الأزرق وقصر طوب قابي والبازار الكبير على البوسفور، عاصمة إمبراطوريتين لستة عشر قرناً."
+  },
+  {
+   "title": "كابادوكيا وباموكالي",
+   "text": "مداخن جنية ومدن تحت الأرض وكنائس صخرية في غوريمه، ومدرجات ترافرتين بيضاء وينابيع حارة في باموكالي."
+  },
+  {
+   "title": "المدن الأثرية",
+   "text": "أفسس بمكتبة سيلسوس، وأسبندوس بمسرحها الروماني، وآني الأرمنية، وغوبكلي تبه أقدم معبد حجري معروف."
+  },
+  {
+   "title": "الزي التركي",
+   "text": "الملابس العصرية سائدة، وفي المناسبات تلبس النساء فساتين مطرزة وقفطاناً مستوحى من العثماني، ولباس تقليدي ملون في الأناضول."
+  },
+  {
+   "title": "الأكلات التركية",
+   "text": "الكباب والإسكندر والمنتي والبوريك، والحلويات كالبقلاوة والكنافة، والشاي التركي والقهوة على الطريقة العثمانية."
+  },
+  {
+   "title": "الموسيقى والرقص",
+   "text": "المولوية الصوفية في قونيا، والموسيقى التركية الكلاسيكية والشعبية بالساز، ورقصات الأناضول الشعبية."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Türkiye",
+   "url": "https://whc.unesco.org/en/statesparties/tr"
+  },
+  {
+   "name": "GoTürkiye",
+   "url": "https://goturkiye.com/"
+  },
+  {
+   "name": "Wikipedia – Turkey",
+   "url": "https://en.wikipedia.org/wiki/Turkey"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/1280px-Hagia_Sophia_Mars_2013.jpg",
+   "author": "Arild Vågen",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
+   "placeName": "آيا صوفيا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Cappadocia_Chimneys_Wikimedia_Commons.jpg/1280px-Cappadocia_Chimneys_Wikimedia_Commons.jpg",
+   "author": "Benh LIEU SONG",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Cappadocia_Chimneys_Wikimedia_Commons.jpg",
+   "placeName": "كابادوكيا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Pamukkale_sunset2.jpg/1280px-Pamukkale_sunset2.jpg",
+   "author": "Vadim Istratov",
+   "license": "CC BY 2.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Pamukkale_sunset2.jpg",
+   "placeName": "باموكالي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ephesus_Celsus_Library_Fa%C3%A7ade.jpg/1280px-Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+   "author": "Benh LIEU SONG",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+   "placeName": "أفسس"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg/1280px-Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg",
+   "author": "Benh LIEU SONG ( Flickr )",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg",
+   "placeName": "الجامع الأزرق"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/1280px-G%C3%B6bekli_Tepe%2C_Urfa.jpg",
+   "author": "Teomancimit",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe%2C_Urfa.jpg",
+   "placeName": "غوبكلي تبه"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mount_Nemrut_%281%29.JPG/1280px-Mount_Nemrut_%281%29.JPG",
+   "author": "Zhengan",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Nemrut_%281%29.JPG",
+   "placeName": "جبل نمرود"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Sumela_Monastery_01.jpg/1280px-Sumela_Monastery_01.jpg",
+   "author": "BSRF",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Sumela_Monastery_01.jpg",
+   "placeName": "دير سوميلا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Antalya_kalei%C3%A7i_2.jpg/1280px-Antalya_kalei%C3%A7i_2.jpg",
+   "author": "REHBER0770",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Antalya_kalei%C3%A7i_2.jpg",
+   "placeName": "أنطاليا القديمة"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Lake_Van_and_cathedral_of_the_Holy_Cross.jpg/1280px-Lake_Van_and_cathedral_of_the_Holy_Cross.jpg",
+   "author": "Armenak Margarian",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Van_and_cathedral_of_the_Holy_Cross.jpg",
+   "placeName": "بحيرة وان"
+  }
+ ],
+ "regions": [
+  {
+   "name": "إسطنبول",
+   "nameEn": "Istanbul",
+   "capital": "إسطنبول",
+   "capitalEn": "Istanbul",
+   "about": "مدينة على قارتين يفصلها البوسفور: آيا صوفيا والجامع الأزرق وطوب قابي والبازار الكبير وبرج غلطة، عاصمة بيزنطة والعثمانيين.",
+   "lat": 41.008,
+   "lng": 28.978,
+   "tagline": "مدينة القارتين والبوسفور",
+   "taglineEn": "City of two continents and the Bosphorus",
+   "images": [
     {
-      "title": "إسطنبول العثمانية والبيزنطية",
-      "text": "آيا صوفيا والجامع الأزرق وقصر طوب قابي والبازار الكبير على البوسفور، عاصمة إمبراطوريتين لستة عشر قرناً."
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/1280px-Hagia_Sophia_Mars_2013.jpg",
+     "author": "Arild Vågen",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
+     "placeName": "آيا صوفيا"
     },
     {
-      "title": "كابادوكيا وباموكالي",
-      "text": "مداخن جنية ومدن تحت الأرض وكنائس صخرية في غوريمه، ومدرجات ترافرتين بيضاء وينابيع حارة في باموكالي."
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg/1280px-Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg",
+     "author": "Benh LIEU SONG ( Flickr )",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg",
+     "placeName": "الجامع الأزرق"
     },
     {
-      "title": "المدن الأثرية",
-      "text": "أفسس بمكتبة سيلسوس، وأسبندوس بمسرحها الروماني، وآني الأرمنية، وغوبكلي تبه أقدم معبد حجري معروف."
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Topkap%C4%B1_Saray.jpg/1280px-Topkap%C4%B1_Saray.jpg",
+     "author": "Hamdigumus",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_Saray.jpg",
+     "placeName": "قصر طوب قابي"
     },
     {
-      "title": "الزي التركي",
-      "text": "الملابس العصرية سائدة، وفي المناسبات تلبس النساء فساتين مطرزة وقفطاناً مستوحى من العثماني، ولباس تقليدي ملون في الأناضول."
-    },
-    {
-      "title": "الأكلات التركية",
-      "text": "الكباب والإسكندر والمنتي والبوريك، والحلويات كالبقلاوة والكنافة، والشاي التركي والقهوة على الطريقة العثمانية."
-    },
-    {
-      "title": "الموسيقى والرقص",
-      "text": "المولوية الصوفية في قونيا، والموسيقى التركية الكلاسيكية والشعبية بالساز، ورقصات الأناضول الشعبية."
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Galata_Tower_January_2015.JPG/1280px-Galata_Tower_January_2015.JPG",
+     "author": "Martin Falbisoner",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Galata_Tower_January_2015.JPG",
+     "placeName": "برج غلطة"
     }
-  ],
-  "sources": [
-    {
-      "name": "UNESCO – Türkiye",
-      "url": "https://whc.unesco.org/en/statesparties/tr"
+   ],
+   "culture": {
+    "clothing": {
+     "title": "القفطان واللباس الأناضولي",
+     "text": "ملابس عصرية في المدن، وقفطان مطرز مستوحى من العثماني في المناسبات، ولباس تقليدي ملون في قرى الأناضول."
     },
-    {
-      "name": "GoTürkiye",
-      "url": "https://goturkiye.com/"
-    },
-    {
-      "name": "Wikipedia – Turkey",
-      "url": "https://en.wikipedia.org/wiki/Turkey"
+    "food": {
+     "title": "الكباب والبقلاوة",
+     "text": "الكباب والإسكندر والمنتي والبوريك، وبقلاوة غازي عنتاب، وشاي وقهوة تركية."
     }
-  ],
-  "gallery": [
+   }
+  },
+  {
+   "name": "كابادوكيا",
+   "nameEn": "Cappadocia",
+   "capital": "نوشهر",
+   "capitalEn": "Nevşehir",
+   "about": "هضبة بركانية بمداخن جنية ووديان وكنائس صخرية ومدن تحت الأرض في غوريمه وأوتش حصار ودرين كويو، ومناطيد عند الفجر.",
+   "lat": 38.64,
+   "lng": 34.83,
+   "tagline": "المداخن الجنية والمناطيد",
+   "taglineEn": "Fairy chimneys and balloons",
+   "images": [
     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/1280px-Hagia_Sophia_Mars_2013.jpg",
-      "author": "Arild Vågen",
-      "license": "CC BY-SA 3.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
-      "placeName": "آيا صوفيا"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Cappadocia_Chimneys_Wikimedia_Commons.jpg/1280px-Cappadocia_Chimneys_Wikimedia_Commons.jpg",
+     "author": "Benh LIEU SONG",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cappadocia_Chimneys_Wikimedia_Commons.jpg",
+     "placeName": "مداخن كابادوكيا"
     },
     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Cappadocia_Chimneys_Wikimedia_Commons.jpg/1280px-Cappadocia_Chimneys_Wikimedia_Commons.jpg",
-      "author": "Benh LIEU SONG",
-      "license": "CC BY-SA 3.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cappadocia_Chimneys_Wikimedia_Commons.jpg",
-      "placeName": "كابادوكيا"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Hot_air_balloon_at_sunrise_over_Cappadocia%2C_Turkey.JPG/1280px-Hot_air_balloon_at_sunrise_over_Cappadocia%2C_Turkey.JPG",
+     "author": "MusikAnimal",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hot_air_balloon_at_sunrise_over_Cappadocia%2C_Turkey.JPG",
+     "placeName": "مناطيد كابادوكيا"
     },
     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Pamukkale_sunset2.jpg/1280px-Pamukkale_sunset2.jpg",
-      "author": "Vadim Istratov",
-      "license": "CC BY 2.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Pamukkale_sunset2.jpg",
-      "placeName": "باموكالي"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg/1280px-Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg",
+     "author": "Nevit Dilmen ( talk )",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg",
+     "placeName": "درين كويو"
     },
     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ephesus_Celsus_Library_Fa%C3%A7ade.jpg/1280px-Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
-      "author": "Benh LIEU SONG",
-      "license": "CC BY-SA 3.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
-      "placeName": "أفسس"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg/1280px-Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg",
-      "author": "Benh LIEU SONG ( Flickr )",
-      "license": "CC BY-SA 3.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg",
-      "placeName": "الجامع الأزرق"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/1280px-G%C3%B6bekli_Tepe%2C_Urfa.jpg",
-      "author": "Teomancimit",
-      "license": "CC BY-SA 3.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe%2C_Urfa.jpg",
-      "placeName": "غوبكلي تبه"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mount_Nemrut_%281%29.JPG/1280px-Mount_Nemrut_%281%29.JPG",
-      "author": "Zhengan",
-      "license": "CC BY-SA 4.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Nemrut_%281%29.JPG",
-      "placeName": "جبل نمرود"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Sumela_Monastery_01.jpg/1280px-Sumela_Monastery_01.jpg",
-      "author": "BSRF",
-      "license": "CC BY-SA 4.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sumela_Monastery_01.jpg",
-      "placeName": "دير سوميلا"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Antalya_kalei%C3%A7i_2.jpg/1280px-Antalya_kalei%C3%A7i_2.jpg",
-      "author": "REHBER0770",
-      "license": "CC BY-SA 4.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Antalya_kalei%C3%A7i_2.jpg",
-      "placeName": "أنطاليا القديمة"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Lake_Van_and_cathedral_of_the_Holy_Cross.jpg/1280px-Lake_Van_and_cathedral_of_the_Holy_Cross.jpg",
-      "author": "Armenak Margarian",
-      "license": "CC BY-SA 4.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Van_and_cathedral_of_the_Holy_Cross.jpg",
-      "placeName": "بحيرة وان"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/G%C3%B6reme_Valley_in_Cappadocia_edit1.jpg/1280px-G%C3%B6reme_Valley_in_Cappadocia_edit1.jpg",
+     "author": "Brocken Inaglory",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6reme_Valley_in_Cappadocia_edit1.jpg",
+     "placeName": "وادي غوريمه"
     }
-  ],
-  "regions": [
-    {
-      "name": "إسطنبول",
-      "nameEn": "Istanbul",
-      "capital": "إسطنبول",
-      "capitalEn": "Istanbul",
-      "about": "مدينة على قارتين يفصلها البوسفور: آيا صوفيا والجامع الأزرق وطوب قابي والبازار الكبير وبرج غلطة، عاصمة بيزنطة والعثمانيين.",
-      "lat": 41.008,
-      "lng": 28.978,
-      "tagline": "مدينة القارتين والبوسفور",
-      "taglineEn": "City of two continents and the Bosphorus",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/1280px-Hagia_Sophia_Mars_2013.jpg",
-          "author": "Arild Vågen",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
-          "placeName": "آيا صوفيا"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg/1280px-Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg",
-          "author": "Benh LIEU SONG ( Flickr )",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg",
-          "placeName": "الجامع الأزرق"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Topkap%C4%B1_Saray.jpg/1280px-Topkap%C4%B1_Saray.jpg",
-          "author": "Hamdigumus",
-          "license": "CC0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_Saray.jpg",
-          "placeName": "قصر طوب قابي"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Galata_Tower_January_2015.JPG/1280px-Galata_Tower_January_2015.JPG",
-          "author": "Martin Falbisoner",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Galata_Tower_January_2015.JPG",
-          "placeName": "برج غلطة"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "القفطان واللباس الأناضولي",
-          "text": "ملابس عصرية في المدن، وقفطان مطرز مستوحى من العثماني في المناسبات، ولباس تقليدي ملون في قرى الأناضول."
-        },
-        "food": {
-          "title": "الكباب والبقلاوة",
-          "text": "الكباب والإسكندر والمنتي والبوريك، وبقلاوة غازي عنتاب، وشاي وقهوة تركية."
-        }
-      }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "القفطان واللباس الأناضولي",
+     "text": "ملابس عصرية في المدن، وقفطان مطرز مستوحى من العثماني في المناسبات، ولباس تقليدي ملون في قرى الأناضول."
     },
-    {
-      "name": "كابادوكيا",
-      "nameEn": "Cappadocia",
-      "capital": "نوشهر",
-      "capitalEn": "Nevşehir",
-      "about": "هضبة بركانية بمداخن جنية ووديان وكنائس صخرية ومدن تحت الأرض في غوريمه وأوتش حصار ودرين كويو، ومناطيد عند الفجر.",
-      "lat": 38.64,
-      "lng": 34.83,
-      "tagline": "المداخن الجنية والمناطيد",
-      "taglineEn": "Fairy chimneys and balloons",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Cappadocia_Chimneys_Wikimedia_Commons.jpg/1280px-Cappadocia_Chimneys_Wikimedia_Commons.jpg",
-          "author": "Benh LIEU SONG",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Cappadocia_Chimneys_Wikimedia_Commons.jpg",
-          "placeName": "مداخن كابادوكيا"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Hot_air_balloon_at_sunrise_over_Cappadocia%2C_Turkey.JPG/1280px-Hot_air_balloon_at_sunrise_over_Cappadocia%2C_Turkey.JPG",
-          "author": "MusikAnimal",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hot_air_balloon_at_sunrise_over_Cappadocia%2C_Turkey.JPG",
-          "placeName": "مناطيد كابادوكيا"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg/1280px-Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg",
-          "author": "Nevit Dilmen ( talk )",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg",
-          "placeName": "درين كويو"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/G%C3%B6reme_Valley_in_Cappadocia_edit1.jpg/1280px-G%C3%B6reme_Valley_in_Cappadocia_edit1.jpg",
-          "author": "Brocken Inaglory",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6reme_Valley_in_Cappadocia_edit1.jpg",
-          "placeName": "وادي غوريمه"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "القفطان واللباس الأناضولي",
-          "text": "ملابس عصرية في المدن، وقفطان مطرز مستوحى من العثماني في المناسبات، ولباس تقليدي ملون في قرى الأناضول."
-        },
-        "food": {
-          "title": "أكلات كابادوكيا",
-          "text": "التيستي كباب في الفخار والمنتي، ونبيذ المنطقة التاريخي وعصير العنب."
-        }
-      }
-    },
-    {
-      "name": "أنطاليا والمتوسط",
-      "nameEn": "Antalya and the Mediterranean",
-      "capital": "أنطاليا",
-      "capitalEn": "Antalya",
-      "about": "ساحل المتوسط التركي: المدينة القديمة قلعة إيتشي وميناؤها، ومسرح أسبندوس الروماني، وشواطئ وجبال طوروس.",
-      "lat": 36.88,
-      "lng": 30.7,
-      "tagline": "ريفيرا تركيا على المتوسط",
-      "taglineEn": "Türkiye’s Mediterranean riviera",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Antalya_kalei%C3%A7i_2.jpg/1280px-Antalya_kalei%C3%A7i_2.jpg",
-          "author": "REHBER0770",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Antalya_kalei%C3%A7i_2.jpg",
-          "placeName": "قلعة إيتشي بأنطاليا"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Aspendos_theater_axb01.jpg/1280px-Aspendos_theater_axb01.jpg",
-          "author": "Alexander Buschorn",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Aspendos_theater_axb01.jpg",
-          "placeName": "مسرح أسبندوس"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Antalya_Kalei%C3%A7i_walls_in_2011_03.jpg/1280px-Antalya_Kalei%C3%A7i_walls_in_2011_03.jpg",
-          "author": "Dosseman",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Antalya_Kalei%C3%A7i_walls_in_2011_03.jpg",
-          "placeName": "أسوار قلعة إيتشي"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "القفطان واللباس الأناضولي",
-          "text": "ملابس عصرية في المدن، وقفطان مطرز مستوحى من العثماني في المناسبات، ولباس تقليدي ملون في قرى الأناضول."
-        },
-        "food": {
-          "title": "مأكولات المتوسط",
-          "text": "أسماك المتوسط وزيت الزيتون والبياز الأنطالي بالطحينة."
-        }
-      }
-    },
-    {
-      "name": "بحر إيجه",
-      "nameEn": "Aegean",
-      "capital": "إزمير",
-      "capitalEn": "İzmir",
-      "about": "ساحل إيجه: إزمير وكوناك، وأفسس بمكتبة سيلسوس، وباموكالي بترافرتينها الأبيض ومدينة هيرابوليس الأثرية.",
-      "lat": 38.42,
-      "lng": 27.14,
-      "tagline": "أفسس وباموكالي وإزمير",
-      "taglineEn": "Ephesus, Pamukkale and İzmir",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ephesus_Celsus_Library_Fa%C3%A7ade.jpg/1280px-Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
-          "author": "Benh LIEU SONG",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
-          "placeName": "مكتبة سيلسوس بأفسس"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Pamukkale_sunset2.jpg/1280px-Pamukkale_sunset2.jpg",
-          "author": "Vadim Istratov",
-          "license": "CC BY 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Pamukkale_sunset2.jpg",
-          "placeName": "باموكالي"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Izmir_panorama_from_Kadifekale.jpg/1280px-Izmir_panorama_from_Kadifekale.jpg",
-          "author": "Kusadasi-Guy",
-          "license": "CC BY 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Izmir_panorama_from_Kadifekale.jpg",
-          "placeName": "إزمير من قلعة قديفة"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "القفطان واللباس الأناضولي",
-          "text": "ملابس عصرية في المدن، وقفطان مطرز مستوحى من العثماني في المناسبات، ولباس تقليدي ملون في قرى الأناضول."
-        },
-        "food": {
-          "title": "مأكولات إيجه",
-          "text": "زيت الزيتون والأعشاب البرية والمأكولات البحرية وبويوز إزمير."
-        }
-      }
-    },
-    {
-      "name": "أنقرة والوسط",
-      "nameEn": "Ankara and Central Anatolia",
-      "capital": "أنقرة",
-      "capitalEn": "Ankara",
-      "about": "العاصمة أنقرة بضريح أتاتورك وقلعتها ومتاحفها، وقونيا مدينة مولانا جلال الدين الرومي والمولوية في قلب الأناضول.",
-      "lat": 39.93,
-      "lng": 32.86,
-      "tagline": "العاصمة ومدينة مولانا",
-      "taglineEn": "Capital and Rumi’s city",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/An%C4%B1tkabir_001.jpg/1280px-An%C4%B1tkabir_001.jpg",
-          "author": "Emrullah Bolat",
-          "license": "CC0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:An%C4%B1tkabir_001.jpg",
-          "placeName": "ضريح أتاتورك"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Mevlana_M%C3%BCzesi_01.jpg/1280px-Mevlana_M%C3%BCzesi_01.jpg",
-          "author": "Bernard Gagnon",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mevlana_M%C3%BCzesi_01.jpg",
-          "placeName": "متحف مولانا بقونيا"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/An%C4%B1tkabir_004.jpg/1280px-An%C4%B1tkabir_004.jpg",
-          "author": "Emrullah Bolat",
-          "license": "CC0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:An%C4%B1tkabir_004.jpg",
-          "placeName": "أنيت كابير"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "القفطان واللباس الأناضولي",
-          "text": "ملابس عصرية في المدن، وقفطان مطرز مستوحى من العثماني في المناسبات، ولباس تقليدي ملون في قرى الأناضول."
-        },
-        "food": {
-          "title": "أكلات الوسط",
-          "text": "إسكندر وكباب أنقرة، وإتلي إكمك قونيا، وحلوى الجزر."
-        }
-      }
-    },
-    {
-      "name": "الجنوب الشرقي",
-      "nameEn": "Southeastern Anatolia",
-      "capital": "غازي عنتاب",
-      "capitalEn": "Gaziantep",
-      "about": "بلاد الرافدين العليا: غوبكلي تبه أقدم معبد، وجبل نمرود بتماثيله، وفسيفساء زوغما في غازي عنتاب، وشانلي أورفا.",
-      "lat": 37.07,
-      "lng": 37.38,
-      "tagline": "أقدم معبد وبقلاوة عنتاب",
-      "taglineEn": "Oldest temple and Gaziantep baklava",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/1280px-G%C3%B6bekli_Tepe%2C_Urfa.jpg",
-          "author": "Teomancimit",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe%2C_Urfa.jpg",
-          "placeName": "غوبكلي تبه"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mount_Nemrut_%281%29.JPG/1280px-Mount_Nemrut_%281%29.JPG",
-          "author": "Zhengan",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Nemrut_%281%29.JPG",
-          "placeName": "جبل نمرود"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Zeugma_museum.jpg/1280px-Zeugma_museum.jpg",
-          "author": "atomsaskal",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Zeugma_museum.jpg",
-          "placeName": "متحف زوغما"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "القفطان واللباس الأناضولي",
-          "text": "ملابس عصرية في المدن، وقفطان مطرز مستوحى من العثماني في المناسبات، ولباس تقليدي ملون في قرى الأناضول."
-        },
-        "food": {
-          "title": "مطبخ الجنوب الشرقي",
-          "text": "بقلاوة غازي عنتاب بالفستق، والكباب واللحم بعجين، وكنافة أورفا."
-        }
-      }
-    },
-    {
-      "name": "البحر الأسود",
-      "nameEn": "Black Sea",
-      "capital": "طرابزون",
-      "capitalEn": "Trabzon",
-      "about": "ساحل أخضر ممطر: طرابزون ودير سوميلا على جرف صخري وبحيرة أوزنغول وجبال بونتيك وشاي ريزه.",
-      "lat": 41.0,
-      "lng": 39.72,
-      "tagline": "الخضرة ودير سوميلا",
-      "taglineEn": "Green coast and Sümela Monastery",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Sumela_Monastery_01.jpg/1280px-Sumela_Monastery_01.jpg",
-          "author": "BSRF",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sumela_Monastery_01.jpg",
-          "placeName": "دير سوميلا"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Uzung%C3%B6l_18.jpg/1280px-Uzung%C3%B6l_18.jpg",
-          "author": "BSRF",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Uzung%C3%B6l_18.jpg",
-          "placeName": "بحيرة أوزنغول"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/S%C3%BCmela_Manast%C4%B1r%C4%B1_2014-7.jpg/1280px-S%C3%BCmela_Manast%C4%B1r%C4%B1_2014-7.jpg",
-          "author": "Hamdigumus",
-          "license": "CC0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:S%C3%BCmela_Manast%C4%B1r%C4%B1_2014-7.jpg",
-          "placeName": "سوميلا"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "القفطان واللباس الأناضولي",
-          "text": "ملابس عصرية في المدن، وقفطان مطرز مستوحى من العثماني في المناسبات، ولباس تقليدي ملون في قرى الأناضول."
-        },
-        "food": {
-          "title": "أكلات البحر الأسود",
-          "text": "الأنشوجة (هامسي) وخبز الذرة وكويماك الجبن وشاي ريزه."
-        }
-      }
-    },
-    {
-      "name": "شرق الأناضول",
-      "nameEn": "Eastern Anatolia",
-      "capital": "وان",
-      "capitalEn": "Van",
-      "about": "شرق جبلي: بحيرة وان وكنيسة أختامار، وأطلال آني الأرمنية قرب قارص، وقصر إسحاق باشا عند جبل آرارات.",
-      "lat": 38.5,
-      "lng": 43.4,
-      "tagline": "وان وآني وقصر إسحاق باشا",
-      "taglineEn": "Van, Ani and İshak Pasha Palace",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Lake_Van_and_cathedral_of_the_Holy_Cross.jpg/1280px-Lake_Van_and_cathedral_of_the_Holy_Cross.jpg",
-          "author": "Armenak Margarian",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Van_and_cathedral_of_the_Holy_Cross.jpg",
-          "placeName": "كنيسة أختامار ببحيرة وان"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ani_ruins_and_rainbow.jpg/1280px-Ani_ruins_and_rainbow.jpg",
-          "author": "Panegyrics of Granovetter",
-          "license": "CC BY-SA 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ani_ruins_and_rainbow.jpg",
-          "placeName": "أطلال آني"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/00_2404_Ishak_Pasha_Palace_-_Turkey.jpg/1280px-00_2404_Ishak_Pasha_Palace_-_Turkey.jpg",
-          "author": "W. Bulach",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:00_2404_Ishak_Pasha_Palace_-_Turkey.jpg",
-          "placeName": "قصر إسحاق باشا"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "القفطان واللباس الأناضولي",
-          "text": "ملابس عصرية في المدن، وقفطان مطرز مستوحى من العثماني في المناسبات، ولباس تقليدي ملون في قرى الأناضول."
-        },
-        "food": {
-          "title": "أكلات الشرق",
-          "text": "فطور وان الشهير بالجبن والعسل، وكباب جاغ أرضروم، وعسل قارص."
-        }
-      }
+    "food": {
+     "title": "أكلات كابادوكيا",
+     "text": "التيستي كباب في الفخار والمنتي، ونبيذ المنطقة التاريخي وعصير العنب."
     }
-  ],
-  "landmarks": [
+   }
+  },
+  {
+   "name": "أنطاليا والمتوسط",
+   "nameEn": "Antalya and the Mediterranean",
+   "capital": "أنطاليا",
+   "capitalEn": "Antalya",
+   "about": "ساحل المتوسط التركي: المدينة القديمة قلعة إيتشي وميناؤها، ومسرح أسبندوس الروماني، وشواطئ وجبال طوروس.",
+   "lat": 36.88,
+   "lng": 30.7,
+   "tagline": "ريفيرا تركيا على المتوسط",
+   "taglineEn": "Türkiye’s Mediterranean riviera",
+   "images": [
     {
-      "id": "tr-hagia-sophia",
-      "type": "landmark",
-      "name": "آيا صوفيا",
-      "nameEn": "Hagia Sophia",
-      "region": "إسطنبول",
-      "regionEn": "Istanbul",
-      "city": "إسطنبول",
-      "cityEn": "Istanbul",
-      "category": "ديني",
-      "lat": 41.0086,
-      "lng": 28.98,
-      "summary": "قبة بيزنطة العظمى التي صارت مسجداً.",
-      "summaryEn": "Byzantium’s great dome turned mosque.",
-      "description": "كنيسة الإمبراطور جستنيان بقبتها المعلقة وفسيفسائها الذهبية، حولها العثمانيون مسجداً بمآذن، ثم متحفاً، ثم مسجداً من جديد، وهي قلب إسطنبول التاريخي.",
-      "history": "بُنيت عام 537 أعظم كنيسة في العالم المسيحي، ومسجداً بعد فتح القسطنطينية عام 1453.",
-      "importance": "أشهر معالم تركيا ورمز تحولات إسطنبول وتراث عالمي.",
-      "facts": [
-        "بُنيت عام 537 في عهد جستنيان",
-        "قبة قطرها نحو 31 متراً",
-        "فسيفساء بيزنطية ذهبية"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/1280px-Hagia_Sophia_Mars_2013.jpg",
-          "author": "Arild Vågen",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hagia_Sophia_Istanbul_July_2022-2.jpg/1280px-Hagia_Sophia_Istanbul_July_2022-2.jpg",
-          "author": "Alvesgaspar",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Istanbul_July_2022-2.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Ayasofya_%C3%BCst_galeri.jpg/1280px-Ayasofya_%C3%BCst_galeri.jpg",
-          "author": "Afurkanakin",
-          "license": "CC0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ayasofya_%C3%BCst_galeri.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Hagia Sophia",
-          "url": "https://en.wikipedia.org/wiki/Hagia_Sophia"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Antalya_kalei%C3%A7i_2.jpg/1280px-Antalya_kalei%C3%A7i_2.jpg",
+     "author": "REHBER0770",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Antalya_kalei%C3%A7i_2.jpg",
+     "placeName": "قلعة إيتشي بأنطاليا"
     },
     {
-      "id": "tr-blue-mosque",
-      "type": "landmark",
-      "name": "الجامع الأزرق (السلطان أحمد)",
-      "nameEn": "Blue Mosque (Sultan Ahmed Mosque)",
-      "region": "إسطنبول",
-      "regionEn": "Istanbul",
-      "city": "إسطنبول",
-      "cityEn": "Istanbul",
-      "category": "ديني",
-      "lat": 41.0054,
-      "lng": 28.9768,
-      "summary": "ست مآذن وبلاط إزنيك أزرق قبالة آيا صوفيا.",
-      "summaryEn": "Six minarets and blue İznik tiles facing Hagia Sophia.",
-      "description": "جامع السلطان أحمد الأول بقبابه المتدرجة وست مآذن وآلاف بلاطات إزنيك الزرقاء التي أعطته اسمه، يطل على ميدان السلطان أحمد.",
-      "history": "بُني بين 1609 و1616 في العصر العثماني الكلاسيكي.",
-      "importance": "أيقونة العمارة العثمانية في إسطنبول.",
-      "facts": [
-        "ست مآذن نادرة",
-        "بلاط إزنيك أزرق بالآلاف",
-        "قبالة آيا صوفيا"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg/1280px-Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg",
-          "author": "Benh LIEU SONG ( Flickr )",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Sultan_Ahmed_Mosque_2022_5.jpg/1280px-Sultan_Ahmed_Mosque_2022_5.jpg",
-          "author": "kallerna",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sultan_Ahmed_Mosque_2022_5.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg/1280px-Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg",
-          "author": "Moonik",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Blue Mosque (Sultan Ahmed Mosque)",
-          "url": "https://en.wikipedia.org/wiki/Blue_Mosque,_Istanbul"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Aspendos_theater_axb01.jpg/1280px-Aspendos_theater_axb01.jpg",
+     "author": "Alexander Buschorn",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aspendos_theater_axb01.jpg",
+     "placeName": "مسرح أسبندوس"
     },
     {
-      "id": "tr-topkapi",
-      "type": "landmark",
-      "name": "قصر طوب قابي",
-      "nameEn": "Topkapı Palace",
-      "region": "إسطنبول",
-      "regionEn": "Istanbul",
-      "city": "إسطنبول",
-      "cityEn": "Istanbul",
-      "category": "قصر",
-      "lat": 41.0115,
-      "lng": 28.9833,
-      "summary": "قصر سلاطين العثمانيين على البوسفور.",
-      "summaryEn": "Ottoman sultans’ palace on the Bosphorus.",
-      "description": "أفنية وقاعات وحرملك ومطابخ وكنوز التاج العثماني وآثار مقدسة، على رأس يطل على البوسفور والقرن الذهبي وبحر مرمرة.",
-      "history": "بناه محمد الفاتح بعد 1453 وبقي مقر الحكم قرابة أربعة قرون.",
-      "importance": "قلب الدولة العثمانية ومتحف كنوزها.",
-      "facts": [
-        "مقر السلاطين قرابة 400 عام",
-        "إطلالة على البوسفور والقرن الذهبي",
-        "كنوز وآثار عثمانية ومقدسة"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Topkap%C4%B1_Saray.jpg/1280px-Topkap%C4%B1_Saray.jpg",
-          "author": "Hamdigumus",
-          "license": "CC0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_Saray.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Palacio_de_Topkap%C4%B1%2C_Estambul%2C_Turqu%C3%ADa%2C_2024-09-30%2C_DD_90-92_HDR.jpg/1280px-Palacio_de_Topkap%C4%B1%2C_Estambul%2C_Turqu%C3%ADa%2C_2024-09-30%2C_DD_90-92_HDR.jpg",
-          "author": "Diego Delso",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Palacio_de_Topkap%C4%B1%2C_Estambul%2C_Turqu%C3%ADa%2C_2024-09-30%2C_DD_90-92_HDR.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Topkapı Palace",
-          "url": "https://en.wikipedia.org/wiki/Topkap%C4%B1_Palace"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-galata-tower",
-      "type": "landmark",
-      "name": "برج غلطة",
-      "nameEn": "Galata Tower",
-      "region": "إسطنبول",
-      "regionEn": "Istanbul",
-      "city": "إسطنبول",
-      "cityEn": "Istanbul",
-      "category": "معلم",
-      "lat": 41.0256,
-      "lng": 28.9744,
-      "summary": "برج جنوي يطل على القرن الذهبي.",
-      "summaryEn": "Genoese tower above the Golden Horn.",
-      "description": "برج حجري مخروطي القمة في حي بيوغلو، من شرفته منظر إسطنبول والبوسفور والقرن الذهبي، وحوله أزقة ومقاهٍ تاريخية.",
-      "history": "بناه الجنويون عام 1348 برج مراقبة لمستعمرتهم في غلطة.",
-      "importance": "رمز أفق إسطنبول الأوروبي.",
-      "facts": [
-        "بناه الجنويون عام 1348",
-        "إطلالة بانورامية على المدينة",
-        "في حي بيوغلو التاريخي"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Galata_Tower_January_2015.JPG/1280px-Galata_Tower_January_2015.JPG",
-          "author": "Martin Falbisoner",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Galata_Tower_January_2015.JPG"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Istanbul_Galata_Tower_IMG_7475_1800.jpg/1280px-Istanbul_Galata_Tower_IMG_7475_1800.jpg",
-          "author": "Alexxx1979",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Istanbul_Galata_Tower_IMG_7475_1800.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Galata_Kulesi_-_01.jpg/1280px-Galata_Kulesi_-_01.jpg",
-          "author": "Carlos Delgado",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Galata_Kulesi_-_01.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Galata Tower",
-          "url": "https://en.wikipedia.org/wiki/Galata_Tower"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-ephesus",
-      "type": "landmark",
-      "name": "أفسس ومكتبة سيلسوس",
-      "nameEn": "Ephesus and the Library of Celsus",
-      "region": "بحر إيجه",
-      "regionEn": "Aegean",
-      "city": "سلجوق",
-      "cityEn": "Selçuk",
-      "category": "أثري",
-      "lat": 37.941,
-      "lng": 27.342,
-      "summary": "مدينة رومانية بمكتبة ومسرح عظيمين.",
-      "summaryEn": "Roman city with a great library and theatre.",
-      "description": "شارع رخامي يقود إلى واجهة مكتبة سيلسوس المزخرفة والمسرح الكبير ومعبد هادريان وبيوت المدرجات، من أكمل المدن الأثرية في المتوسط.",
-      "history": "كانت عاصمة آسيا الرومانية وميناءً عظيماً، وبجوارها معبد أرتميس إحدى عجائب الدنيا السبع.",
-      "importance": "تراث عالمي وأشهر مدينة أثرية في تركيا.",
-      "facts": [
-        "مكتبة سيلسوس بواجهة طابقين",
-        "مسرح يتسع لنحو 25 ألفاً",
-        "قرب معبد أرتميس العجيبة"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ephesus_Celsus_Library_Fa%C3%A7ade.jpg/1280px-Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
-          "author": "Benh LIEU SONG",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ephesus_-_Celsus_Library.jpg/1280px-Ephesus_-_Celsus_Library.jpg",
-          "author": "Bernard Gagnon",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ephesus_-_Celsus_Library.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Library_of_Celsus_6242.jpg/1280px-Library_of_Celsus_6242.jpg",
-          "author": "Herbert Weber",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Library_of_Celsus_6242.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Ephesus and the Library of Celsus",
-          "url": "https://en.wikipedia.org/wiki/Ephesus"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-pamukkale",
-      "type": "landmark",
-      "name": "باموكالي (قلعة القطن)",
-      "nameEn": "Pamukkale",
-      "region": "بحر إيجه",
-      "regionEn": "Aegean",
-      "city": "دنيزلي",
-      "cityEn": "Denizli",
-      "category": "طبيعي",
-      "lat": 37.921,
-      "lng": 29.118,
-      "summary": "مدرجات ترافرتين بيضاء وينابيع حارة.",
-      "summaryEn": "White travertine terraces and hot springs.",
-      "description": "مياه حارة غنية بالكالسيوم بنت مدرجات وبركاً بيضاء كالقطن على سفح جبل، وفوقها أطلال هيرابوليس الرومانية بمسرحها ومقبرتها الواسعة.",
-      "history": "عرفها الرومان منتجعاً علاجياً، وهي تراث عالمي طبيعي وثقافي معاً.",
-      "importance": "أشهر منظر طبيعي في تركيا الداخلية.",
-      "facts": [
-        "ترافرتين أبيض من ينابيع حارة",
-        "هيرابوليس الأثرية فوقها",
-        "تراث عالمي مزدوج"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Pamukkale_sunset2.jpg/1280px-Pamukkale_sunset2.jpg",
-          "author": "Vadim Istratov",
-          "license": "CC BY 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Pamukkale_sunset2.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Pamukkale_Travertenlerinden_bir_foto%C4%9Fraf.jpg/1280px-Pamukkale_Travertenlerinden_bir_foto%C4%9Fraf.jpg",
-          "author": "LoggaWiggler",
-          "license": "CC0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Pamukkale_Travertenlerinden_bir_foto%C4%9Fraf.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Pamukkale.jpg/1280px-Pamukkale.jpg",
-          "author": "CherryX",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Pamukkale.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Pamukkale",
-          "url": "https://en.wikipedia.org/wiki/Pamukkale"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-goreme",
-      "type": "landmark",
-      "name": "غوريمه وكابادوكيا",
-      "nameEn": "Göreme and Cappadocia",
-      "region": "كابادوكيا",
-      "regionEn": "Cappadocia",
-      "city": "غوريمه",
-      "cityEn": "Göreme",
-      "category": "طبيعي",
-      "lat": 38.643,
-      "lng": 34.829,
-      "summary": "مداخن جنية وكنائس صخرية ومناطيد.",
-      "summaryEn": "Fairy chimneys, rock churches and balloons.",
-      "description": "وديان نحتتها البراكين والتعرية في مداخن مخروطية، حفر فيها البيزنطيون كنائس بجداريات وبيوتاً، وتطير فوقها المناطيد عند الفجر.",
-      "history": "سكنها الحثيون ثم المسيحيون الأوائل ملاذاً، وكنائسها من القرنين العاشر والحادي عشر.",
-      "importance": "تراث عالمي وأشهر وجهات تركيا الطبيعية.",
-      "facts": [
-        "كنائس صخرية بجداريات بيزنطية",
-        "مناطيد عند شروق الشمس",
-        "مداخن جنية بركانية"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Cappadocia_Chimneys_Wikimedia_Commons.jpg/1280px-Cappadocia_Chimneys_Wikimedia_Commons.jpg",
-          "author": "Benh LIEU SONG",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Cappadocia_Chimneys_Wikimedia_Commons.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/G%C3%B6reme_Valley_in_Cappadocia_edit1.jpg/1280px-G%C3%B6reme_Valley_in_Cappadocia_edit1.jpg",
-          "author": "Brocken Inaglory",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6reme_Valley_in_Cappadocia_edit1.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Hot_air_balloon_at_sunrise_over_Cappadocia%2C_Turkey.JPG/1280px-Hot_air_balloon_at_sunrise_over_Cappadocia%2C_Turkey.JPG",
-          "author": "MusikAnimal",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hot_air_balloon_at_sunrise_over_Cappadocia%2C_Turkey.JPG"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Göreme and Cappadocia",
-          "url": "https://en.wikipedia.org/wiki/G%C3%B6reme"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-derinkuyu",
-      "type": "landmark",
-      "name": "مدينة درين كويو تحت الأرض",
-      "nameEn": "Derinkuyu Underground City",
-      "region": "كابادوكيا",
-      "regionEn": "Cappadocia",
-      "city": "درين كويو",
-      "cityEn": "Derinkuyu",
-      "category": "أثري",
-      "lat": 38.373,
-      "lng": 34.735,
-      "summary": "مدينة كاملة محفورة تحت الأرض.",
-      "summaryEn": "A whole city carved underground.",
-      "description": "ثمانية طوابق من الغرف والكنائس والإسطبلات وآبار التهوية والممرات الضيقة بأبواب حجرية دوارة، ملاذ آلاف السكان وقت الغزو.",
-      "history": "حفرها الفريجيون ووسعها البيزنطيون عبر قرون.",
-      "importance": "أكبر مدن كابادوكيا الجوفية المكتشفة.",
-      "facts": [
-        "ثمانية طوابق تحت الأرض",
-        "أبواب حجرية دوارة للحماية",
-        "آبار تهوية وماء عميقة"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg/1280px-Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg",
-          "author": "Nevit Dilmen ( talk )",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Derinkuyu_Underground_City_T%C3%BCrkiye.jpg/1280px-Derinkuyu_Underground_City_T%C3%BCrkiye.jpg",
-          "author": "Joe Wallace",
-          "license": "CC BY-SA 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_T%C3%BCrkiye.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Derinkuyu_Underground_City.JPG/1280px-Derinkuyu_Underground_City.JPG",
-          "author": "Bjørn Christian Tørrissen",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City.JPG"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Derinkuyu Underground City",
-          "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-aspendos",
-      "type": "landmark",
-      "name": "مسرح أسبندوس",
-      "nameEn": "Aspendos Theatre",
-      "region": "أنطاليا والمتوسط",
-      "regionEn": "Antalya and the Mediterranean",
-      "city": "سيريك",
-      "cityEn": "Serik",
-      "category": "أثري",
-      "lat": 36.939,
-      "lng": 31.172,
-      "summary": "أكمل مسرح روماني محفوظ في العالم.",
-      "summaryEn": "The best-preserved Roman theatre in the world.",
-      "description": "مسرح حجري بسعة نحو 15 ألفاً وواجهة مسرح كاملة وصوتيات مذهلة، ما يزال يستضيف مهرجانات الأوبرا والباليه قرب أنطاليا.",
-      "history": "بُني في القرن الثاني الميلادي في عهد ماركوس أوريليوس.",
-      "importance": "جوهرة العمارة الرومانية في الأناضول.",
-      "facts": [
-        "واجهة مسرح رومانية كاملة",
-        "صوتيات استثنائية",
-        "يستضيف مهرجانات حتى اليوم"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Aspendos_theater_axb01.jpg/1280px-Aspendos_theater_axb01.jpg",
-          "author": "Alexander Buschorn",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Aspendos_theater_axb01.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Aspendos_Basilica_Antalya_Turkey.jpg/1280px-Aspendos_Basilica_Antalya_Turkey.jpg",
-          "author": "Saffron Blaze",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Aspendos_Basilica_Antalya_Turkey.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ancient_Aspendos_Stadium%2C_view_from_the_hill_%282024%29_%281%29.jpg/1280px-Ancient_Aspendos_Stadium%2C_view_from_the_hill_%282024%29_%281%29.jpg",
-          "author": "Olos88",
-          "license": "CC0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ancient_Aspendos_Stadium%2C_view_from_the_hill_%282024%29_%281%29.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Aspendos Theatre",
-          "url": "https://en.wikipedia.org/wiki/Aspendos"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-antalya-kaleici",
-      "type": "landmark",
-      "name": "قلعة إيتشي بأنطاليا",
-      "nameEn": "Antalya Kaleiçi (Old Town)",
-      "region": "أنطاليا والمتوسط",
-      "regionEn": "Antalya and the Mediterranean",
-      "city": "أنطاليا",
-      "cityEn": "Antalya",
-      "category": "مدينة قديمة",
-      "lat": 36.884,
-      "lng": 30.705,
-      "summary": "أزقة عثمانية وميناء روماني قديم.",
-      "summaryEn": "Ottoman lanes and an ancient Roman harbour.",
-      "description": "حي تاريخي ببيوت عثمانية خشبية وأزقة حجرية وأسوار وبوابة هادريان ومئذنة ييفلي المخددة، ينحدر إلى ميناء قديم بيخوت ونزهات بحرية.",
-      "history": "أسسها الملك أتالوس الثاني في القرن الثاني قبل الميلاد ومرت بها روما وبيزنطة والسلاجقة والعثمانيون.",
-      "importance": "قلب أنطاليا التاريخي على المتوسط.",
-      "facts": [
-        "بوابة هادريان الرومانية",
-        "مئذنة ييفلي السلجوقية",
-        "ميناء قديم أسفل الأسوار"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Antalya_kalei%C3%A7i_2.jpg/1280px-Antalya_kalei%C3%A7i_2.jpg",
-          "author": "REHBER0770",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Antalya_kalei%C3%A7i_2.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Antalya_Kalei%C3%A7i_walls_in_2011_03.jpg/1280px-Antalya_Kalei%C3%A7i_walls_in_2011_03.jpg",
-          "author": "Dosseman",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Antalya_Kalei%C3%A7i_walls_in_2011_03.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Antalya_Kaleici_museum_Agios_Georgios_church_part_5805.jpg/1280px-Antalya_Kaleici_museum_Agios_Georgios_church_part_5805.jpg",
-          "author": "Dosseman",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Antalya_Kaleici_museum_Agios_Georgios_church_part_5805.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Antalya Kaleiçi (Old Town)",
-          "url": "https://en.wikipedia.org/wiki/Kalei%C3%A7i"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-anitkabir",
-      "type": "landmark",
-      "name": "أنيت كابير (ضريح أتاتورك)",
-      "nameEn": "Anıtkabir (Atatürk Mausoleum)",
-      "region": "أنقرة والوسط",
-      "regionEn": "Ankara and Central Anatolia",
-      "city": "أنقرة",
-      "cityEn": "Ankara",
-      "category": "معلم",
-      "lat": 39.925,
-      "lng": 32.837,
-      "summary": "ضريح مؤسس الجمهورية التركية.",
-      "summaryEn": "Mausoleum of the Turkish Republic’s founder.",
-      "description": "مجمع ضخم بأسلوب أناضولي حديث: طريق الأسود وساحة الاحتفالات وقاعة الضريح ومتحف أتاتورك وحرب الاستقلال، يطل على أنقرة.",
-      "history": "اكتمل عام 1953 ونُقل إليه جثمان مصطفى كمال أتاتورك.",
-      "importance": "أهم معلم وطني في العاصمة التركية.",
-      "facts": [
-        "ضريح مصطفى كمال أتاتورك",
-        "طريق الأسود وساحة كبرى",
-        "متحف حرب الاستقلال"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/An%C4%B1tkabir_001.jpg/1280px-An%C4%B1tkabir_001.jpg",
-          "author": "Emrullah Bolat",
-          "license": "CC0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:An%C4%B1tkabir_001.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/An%C4%B1tkabir_004.jpg/1280px-An%C4%B1tkabir_004.jpg",
-          "author": "Emrullah Bolat",
-          "license": "CC0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:An%C4%B1tkabir_004.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/ANITKAB%C4%B0R.jpg/1280px-ANITKAB%C4%B0R.jpg",
-          "author": "Frknckmk",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:ANITKAB%C4%B0R.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Anıtkabir (Atatürk Mausoleum)",
-          "url": "https://en.wikipedia.org/wiki/An%C4%B1tkabir"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-mevlana-konya",
-      "type": "landmark",
-      "name": "متحف مولانا في قونيا",
-      "nameEn": "Mevlana Museum, Konya",
-      "region": "أنقرة والوسط",
-      "regionEn": "Ankara and Central Anatolia",
-      "city": "قونيا",
-      "cityEn": "Konya",
-      "category": "ديني",
-      "lat": 37.87,
-      "lng": 32.505,
-      "summary": "ضريح جلال الدين الرومي والقبة الخضراء.",
-      "summaryEn": "Rumi’s tomb under the Green Dome.",
-      "description": "تكية المولوية بقبتها الخضراء المخددة تضم ضريح مولانا جلال الدين الرومي ودراويشه، ومتحفاً لآثار التصوف والمخطوطات وآلات الموسيقى.",
-      "history": "توفي الرومي في قونيا عام 1273 عاصمة السلاجقة، وصارت مدينته مركز المولوية.",
-      "importance": "قلب التصوف المولوي ومدينة الرومي.",
-      "facts": [
-        "ضريح جلال الدين الرومي",
-        "القبة الخضراء الشهيرة",
-        "رقص الدراويش المولوية"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Mevlana_M%C3%BCzesi_01.jpg/1280px-Mevlana_M%C3%BCzesi_01.jpg",
-          "author": "Bernard Gagnon",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mevlana_M%C3%BCzesi_01.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Mevlana_M%C3%BCzesi_02.jpg/1280px-Mevlana_M%C3%BCzesi_02.jpg",
-          "author": "Bernard Gagnon",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mevlana_M%C3%BCzesi_02.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Mevlana_Museum%2C_Konya_07.jpg/1280px-Mevlana_Museum%2C_Konya_07.jpg",
-          "author": "Murat Özsoy 1958",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mevlana_Museum%2C_Konya_07.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Mevlana Museum, Konya",
-          "url": "https://en.wikipedia.org/wiki/Mevlana_Museum"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-gobekli-tepe",
-      "type": "landmark",
-      "name": "غوبكلي تبه",
-      "nameEn": "Göbekli Tepe",
-      "region": "الجنوب الشرقي",
-      "regionEn": "Southeastern Anatolia",
-      "city": "شانلي أورفا",
-      "cityEn": "Şanlıurfa",
-      "category": "أثري",
-      "lat": 37.223,
-      "lng": 38.922,
-      "summary": "أقدم معبد حجري معروف للبشرية.",
-      "summaryEn": "Humanity’s oldest known stone temple.",
-      "description": "دوائر أعمدة حجرية على هيئة T منحوتة بحيوانات، بناها صيادون قبل الزراعة بنحو 11,500 عام قرب أورفا، فغيّرت فهم نشأة الحضارة.",
-      "history": "اكتُشف علمياً في التسعينيات وأُدرج تراثاً عالمياً عام 2018.",
-      "importance": "نقطة صفر التاريخ كما يسميه الأثريون.",
-      "facts": [
-        "عمره نحو 11,500 عام",
-        "أعمدة منحوتة بحيوانات",
-        "قبل الزراعة والفخار"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/1280px-G%C3%B6bekli_Tepe%2C_Urfa.jpg",
-          "author": "Teomancimit",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe%2C_Urfa.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/G%C3%B6bekli_Tepe.jpg/1280px-G%C3%B6bekli_Tepe.jpg",
-          "author": "Rolfcosar",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/G%C3%B6bekli_Tepe_banner.jpg/1280px-G%C3%B6bekli_Tepe_banner.jpg",
-          "author": "Davide Mauro",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe_banner.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Göbekli Tepe",
-          "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-mount-nemrut",
-      "type": "landmark",
-      "name": "جبل نمرود",
-      "nameEn": "Mount Nemrut",
-      "region": "الجنوب الشرقي",
-      "regionEn": "Southeastern Anatolia",
-      "city": "أديامان",
-      "cityEn": "Adıyaman",
-      "category": "أثري",
-      "lat": 37.98,
-      "lng": 38.74,
-      "summary": "رؤوس تماثيل عملاقة على قمة جبل.",
-      "summaryEn": "Giant statue heads on a mountain summit.",
-      "description": "على قمة بارتفاع 2,134 متراً رؤوس آلهة وملك كوماجيني أنطيوخوس الأول متساقطة حول تل دفن، أجمل ما تُرى عند الشروق والغروب.",
-      "history": "بنى الضريح الملك أنطيوخوس في القرن الأول قبل الميلاد ممزجاً اليونان وفارس.",
-      "importance": "تراث عالمي وأشهر قمم الأناضول الأثرية.",
-      "facts": [
-        "رؤوس تماثيل بارتفاع أمتار",
-        "قمة على 2,134 متراً",
-        "شروق وغروب أسطوريان"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mount_Nemrut_%281%29.JPG/1280px-Mount_Nemrut_%281%29.JPG",
-          "author": "Zhengan",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Nemrut_%281%29.JPG"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Nemrut_Enthroned_statues_on_east_terrace_in_2006_1467.jpg/1280px-Nemrut_Enthroned_statues_on_east_terrace_in_2006_1467.jpg",
-          "author": "Dosseman",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Nemrut_Enthroned_statues_on_east_terrace_in_2006_1467.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/APOLLON_NEMRUT_MOUNTAIN.jpg/1280px-APOLLON_NEMRUT_MOUNTAIN.jpg",
-          "author": "Mkrc85",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:APOLLON_NEMRUT_MOUNTAIN.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Mount Nemrut",
-          "url": "https://en.wikipedia.org/wiki/Mount_Nemrut"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-zeugma-museum",
-      "type": "landmark",
-      "name": "متحف فسيفساء زوغما",
-      "nameEn": "Zeugma Mosaic Museum",
-      "region": "الجنوب الشرقي",
-      "regionEn": "Southeastern Anatolia",
-      "city": "غازي عنتاب",
-      "cityEn": "Gaziantep",
-      "category": "متحف",
-      "lat": 37.075,
-      "lng": 37.386,
-      "summary": "فسيفساء رومانية و«الفتاة الغجرية».",
-      "summaryEn": "Roman mosaics and the Gypsy Girl.",
-      "description": "أكبر متحف فسيفساء في العالم يعرض أرضيات فيلات زوغما الرومانية المنقذة من سد بيرجيك، وأشهرها وجه الفتاة الغجرية الغامض.",
-      "history": "ازدهرت زوغما على الفرات في العصر الروماني وغرقت أجزاؤها تحت بحيرة السد.",
-      "importance": "كنز الفسيفساء الرومانية في تركيا.",
-      "facts": [
-        "من أكبر متاحف الفسيفساء عالمياً",
-        "الفتاة الغجرية أيقونته",
-        "فسيفساء منقذة من الغمر"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Zeugma_museum.jpg/1280px-Zeugma_museum.jpg",
-          "author": "atomsaskal",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Zeugma_museum.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/The_Oceanus_and_Tethys_Mosaic.jpg/1280px-The_Oceanus_and_Tethys_Mosaic.jpg",
-          "author": "Bernard Gagnon",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Oceanus_and_Tethys_Mosaic.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Zeugma_Mosaic_Museum%2C_Gaziantep%2C_Turkey_%2852415236221%29.jpg/1280px-Zeugma_Mosaic_Museum%2C_Gaziantep%2C_Turkey_%2852415236221%29.jpg",
-          "author": "Carole Raddato from FRANKFURT, Germany",
-          "license": "CC BY-SA 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Zeugma_Mosaic_Museum%2C_Gaziantep%2C_Turkey_%2852415236221%29.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Zeugma Mosaic Museum",
-          "url": "https://en.wikipedia.org/wiki/Zeugma_Mosaic_Museum"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-sumela",
-      "type": "landmark",
-      "name": "دير سوميلا",
-      "nameEn": "Sümela Monastery",
-      "region": "البحر الأسود",
-      "regionEn": "Black Sea",
-      "city": "طرابزون",
-      "cityEn": "Trabzon",
-      "category": "ديني",
-      "lat": 40.69,
-      "lng": 39.658,
-      "summary": "دير بيزنطي معلق على جرف صخري.",
-      "summaryEn": "Byzantine monastery clinging to a cliff.",
-      "description": "دير يوناني أرثوذكسي محفور في جرف فوق وادٍ أخضر قرب طرابزون، بكنيسة صخرية جدارياتها ملونة وقناة ماء حجرية.",
-      "history": "تأسس في القرن الرابع وازدهر في عهد إمبراطورية طرابزون، ورُمم وفتح للزوار.",
-      "importance": "أشهر معالم البحر الأسود التركي.",
-      "facts": [
-        "على جرف بارتفاع نحو 300 متر فوق الوادي",
-        "جداريات بيزنطية ملونة",
-        "قرب طرابزون"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Sumela_Monastery_01.jpg/1280px-Sumela_Monastery_01.jpg",
-          "author": "BSRF",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sumela_Monastery_01.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/S%C3%BCmela_Manast%C4%B1r%C4%B1_2014-7.jpg/1280px-S%C3%BCmela_Manast%C4%B1r%C4%B1_2014-7.jpg",
-          "author": "Hamdigumus",
-          "license": "CC0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:S%C3%BCmela_Manast%C4%B1r%C4%B1_2014-7.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sumela_Monastery_04.jpg/1280px-Sumela_Monastery_04.jpg",
-          "author": "BSRF",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sumela_Monastery_04.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Sümela Monastery",
-          "url": "https://en.wikipedia.org/wiki/Sumela_Monastery"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-ani",
-      "type": "landmark",
-      "name": "أطلال آني",
-      "nameEn": "Ruins of Ani",
-      "region": "شرق الأناضول",
-      "regionEn": "Eastern Anatolia",
-      "city": "قارص",
-      "cityEn": "Kars",
-      "category": "أثري",
-      "lat": 40.507,
-      "lng": 43.573,
-      "summary": "مدينة الألف كنيسة على حدود أرمينيا.",
-      "summaryEn": "City of a thousand churches on the Armenian border.",
-      "description": "أطلال عاصمة أرمنية بكنائس حجرية وكاتدرائية ومسجد سلجوقي وأسوار، على هضبة يطل عليها وادي أخوريان الفاصل مع أرمينيا.",
-      "history": "ازدهرت آني في القرنين العاشر والحادي عشر مدينة تجارية عظمى ثم هجرت بعد زلزال وغزوات.",
-      "importance": "تراث عالمي ومدينة أشباح مهيبة في الشرق.",
-      "facts": [
-        "كاتدرائية آني الشهيرة",
-        "أول مسجد سلجوقي في الأناضول",
-        "على وادي الحدود مع أرمينيا"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ani_ruins_and_rainbow.jpg/1280px-Ani_ruins_and_rainbow.jpg",
-          "author": "Panegyrics of Granovetter",
-          "license": "CC BY-SA 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ani_ruins_and_rainbow.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Church_of_the_Holy_Redeemer_-_Ani_Ruins.jpg/1280px-Church_of_the_Holy_Redeemer_-_Ani_Ruins.jpg",
-          "author": "Panegyrics of Granovetter",
-          "license": "CC BY-SA 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Redeemer_-_Ani_Ruins.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Ani_Harabeleri.jpg/1280px-Ani_Harabeleri.jpg",
-          "author": "Oktay Bölükbaşı",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ani_Harabeleri.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Ruins of Ani",
-          "url": "https://en.wikipedia.org/wiki/Ani"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-ishak-pasha",
-      "type": "landmark",
-      "name": "قصر إسحاق باشا",
-      "nameEn": "İshak Pasha Palace",
-      "region": "شرق الأناضول",
-      "regionEn": "Eastern Anatolia",
-      "city": "دوغو بايزيد",
-      "cityEn": "Doğubayazıt",
-      "category": "قصر",
-      "lat": 39.52,
-      "lng": 44.129,
-      "summary": "قصر عثماني على طريق الحرير قرب آرارات.",
-      "summaryEn": "Ottoman palace on the Silk Road near Ararat.",
-      "description": "قصر حجري مزخرف ببوابات منحوتة ومسجد وحريم وحمامات على تل يطل على دوغو بايزيد وسهل آرارات، آخر قصور العهد العثماني الكلاسيكي.",
-      "history": "بُني بين 1685 و1784 لأمراء محليين على طريق التجارة مع إيران.",
-      "importance": "جوهرة العمارة العثمانية في شرق الأناضول.",
-      "facts": [
-        "بوابات حجرية منحوتة بدقة",
-        "يطل على سهل آرارات",
-        "من القرن الثامن عشر"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/00_2404_Ishak_Pasha_Palace_-_Turkey.jpg/1280px-00_2404_Ishak_Pasha_Palace_-_Turkey.jpg",
-          "author": "W. Bulach",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:00_2404_Ishak_Pasha_Palace_-_Turkey.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Do%C4%9Fubayaz%C4%B1t%2C_palazzo_di_ishak_pasha%2C_1685-1784%2C_veduta_esterna_09.jpg/1280px-Do%C4%9Fubayaz%C4%B1t%2C_palazzo_di_ishak_pasha%2C_1685-1784%2C_veduta_esterna_09.jpg",
-          "author": "Francesco Bini",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Do%C4%9Fubayaz%C4%B1t%2C_palazzo_di_ishak_pasha%2C_1685-1784%2C_veduta_esterna_09.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Do%C4%9Fubayaz%C4%B1t%2C_palazzo_di_ishak_pasha%2C_1685-1784%2C_veduta_esterna_01.jpg/1280px-Do%C4%9Fubayaz%C4%B1t%2C_palazzo_di_ishak_pasha%2C_1685-1784%2C_veduta_esterna_01.jpg",
-          "author": "Francesco Bini",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Do%C4%9Fubayaz%C4%B1t%2C_palazzo_di_ishak_pasha%2C_1685-1784%2C_veduta_esterna_01.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – İshak Pasha Palace",
-          "url": "https://en.wikipedia.org/wiki/%C4%B0shak_Pasha_Palace"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-akdamar",
-      "type": "landmark",
-      "name": "كنيسة أختامار وبحيرة وان",
-      "nameEn": "Akdamar Church and Lake Van",
-      "region": "شرق الأناضول",
-      "regionEn": "Eastern Anatolia",
-      "city": "وان",
-      "cityEn": "Van",
-      "category": "ديني",
-      "lat": 38.341,
-      "lng": 43.034,
-      "summary": "كنيسة أرمنية منحوتة على جزيرة في وان.",
-      "summaryEn": "Carved Armenian church on a Lake Van island.",
-      "description": "كنيسة الصليب المقدس على جزيرة أختامار بواجهات منحوتة بقصص الكتاب المقدس، تصلها قوارب من شاطئ بحيرة وان المالحة الكبرى.",
-      "history": "بناها الملك الأرمني غاغيك الأول عام 921 عاصمة جزيرية لمملكته.",
-      "importance": "أجمل كنائس الأرمن في تركيا وتراث بحيرة وان.",
-      "facts": [
-        "نقوش حجرية كتابية على الواجهات",
-        "جزيرة في بحيرة وان",
-        "من عام 921"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Lake_Van_and_cathedral_of_the_Holy_Cross.jpg/1280px-Lake_Van_and_cathedral_of_the_Holy_Cross.jpg",
-          "author": "Armenak Margarian",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Van_and_cathedral_of_the_Holy_Cross.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/00_0390_Lake_Van%2C_church_on_Akdamar_Island.jpg/1280px-00_0390_Lake_Van%2C_church_on_Akdamar_Island.jpg",
-          "author": "W. Bulach",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:00_0390_Lake_Van%2C_church_on_Akdamar_Island.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/10th-Century_Akdamar_Church_%28Akdamar_Kilisesi%29_-_Lake_Van_-_Turkey_-_02.jpg/1280px-10th-Century_Akdamar_Church_%28Akdamar_Kilisesi%29_-_Lake_Van_-_Turkey_-_02.jpg",
-          "author": "Adam Jones",
-          "license": "CC BY-SA 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:10th-Century_Akdamar_Church_%28Akdamar_Kilisesi%29_-_Lake_Van_-_Turkey_-_02.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Akdamar Church and Lake Van",
-          "url": "https://en.wikipedia.org/wiki/Akdamar_Island"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Antalya_Kalei%C3%A7i_walls_in_2011_03.jpg/1280px-Antalya_Kalei%C3%A7i_walls_in_2011_03.jpg",
+     "author": "Dosseman",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Antalya_Kalei%C3%A7i_walls_in_2011_03.jpg",
+     "placeName": "أسوار قلعة إيتشي"
     }
-  ],
-  "hotels": [
-    {
-      "id": "tr-pera-palace",
-      "type": "hotel",
-      "name": "فندق بيرا بالاس إسطنبول",
-      "nameEn": "Pera Palace Hotel Istanbul",
-      "region": "إسطنبول",
-      "regionEn": "Istanbul",
-      "city": "إسطنبول",
-      "cityEn": "Istanbul",
-      "category": "فندق",
-      "lat": 41.026,
-      "lng": 28.974,
-      "summary": "فندق تاريخي في بيوغلو منذ 1892.",
-      "summaryEn": "Historic Beyoğlu hotel since 1892.",
-      "description": "يقع فندق بيرا بالاس إسطنبول في إسطنبول ضمن منطقة إسطنبول. فندق قطار الشرق السريع الأسطوري، نزلت فيه أغاثا كريستي وكتبت روايتها، بغرف تاريخية ومصعد خشبي عتيق. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في إسطنبول يستقبل زوار منطقة إسطنبول.",
-      "importance": "خيار إقامة لزوار إسطنبول ومعالم إسطنبول.",
-      "facts": [
-        "يقع في إسطنبول",
-        "ضمن منطقة إسطنبول",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Pera_Palace_Hotel_-_panoramio.jpg/1280px-Pera_Palace_Hotel_-_panoramio.jpg",
-          "author": "Mister No",
-          "license": "CC BY 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Pera_Palace_Hotel_-_panoramio.jpg"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Pera_Palace_Hotel_Jumeirah_-_panoramio.jpg/1280px-Pera_Palace_Hotel_Jumeirah_-_panoramio.jpg",
-          "author": "qwesy qwesy",
-          "license": "CC BY 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Pera_Palace_Hotel_Jumeirah_-_panoramio.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Istanbul",
-          "url": "https://en.wikipedia.org/wiki/Istanbul"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
+   ],
+   "culture": {
+    "clothing": {
+     "title": "القفطان واللباس الأناضولي",
+     "text": "ملابس عصرية في المدن، وقفطان مطرز مستوحى من العثماني في المناسبات، ولباس تقليدي ملون في قرى الأناضول."
     },
-    {
-      "id": "tr-ciragan-palace",
-      "type": "hotel",
-      "name": "قصر تشيراغان كمبينسكي إسطنبول",
-      "nameEn": "Çırağan Palace Kempinski Istanbul",
-      "region": "إسطنبول",
-      "regionEn": "Istanbul",
-      "city": "إسطنبول",
-      "cityEn": "Istanbul",
-      "category": "فندق",
-      "lat": 41.043,
-      "lng": 29.017,
-      "summary": "قصر عثماني على البوسفور.",
-      "summaryEn": "Ottoman palace on the Bosphorus.",
-      "description": "يقع قصر تشيراغان كمبينسكي إسطنبول في إسطنبول ضمن منطقة إسطنبول. قصر سلطاني رخامي على ضفة البوسفور صار فندقاً فاخراً بمسبح يطل على المضيق. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في إسطنبول يستقبل زوار منطقة إسطنبول.",
-      "importance": "خيار إقامة لزوار إسطنبول ومعالم إسطنبول.",
-      "facts": [
-        "يقع في إسطنبول",
-        "ضمن منطقة إسطنبول",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Istanbul_asv2020-02_img59_%C3%87%C4%B1ra%C4%9Fan_Palace.jpg/1280px-Istanbul_asv2020-02_img59_%C3%87%C4%B1ra%C4%9Fan_Palace.jpg",
-          "author": "A.Savin",
-          "license": "FAL",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Istanbul_asv2020-02_img59_%C3%87%C4%B1ra%C4%9Fan_Palace.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Istanbul",
-          "url": "https://en.wikipedia.org/wiki/Istanbul"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-four-seasons-sultanahmet",
-      "type": "hotel",
-      "name": "فندق فور سيزونز السلطان أحمد",
-      "nameEn": "Four Seasons Hotel Istanbul at Sultanahmet",
-      "region": "إسطنبول",
-      "regionEn": "Istanbul",
-      "city": "إسطنبول",
-      "cityEn": "Istanbul",
-      "category": "فندق",
-      "lat": 41.007,
-      "lng": 28.979,
-      "summary": "فندق في سجن عثماني سابق قرب آيا صوفيا.",
-      "summaryEn": "Hotel in a former Ottoman prison near Hagia Sophia.",
-      "description": "يقع فندق فور سيزونز السلطان أحمد في إسطنبول ضمن منطقة إسطنبول. مبنى أصفر تاريخي بين آيا صوفيا والجامع الأزرق بحديقة داخلية هادئة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في إسطنبول يستقبل زوار منطقة إسطنبول.",
-      "importance": "خيار إقامة لزوار إسطنبول ومعالم إسطنبول.",
-      "facts": [
-        "يقع في إسطنبول",
-        "ضمن منطقة إسطنبول",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Four_Seasons_Hotel_Istanbul_at_Sultanahmet_-_panoramio.jpg/1280px-Four_Seasons_Hotel_Istanbul_at_Sultanahmet_-_panoramio.jpg",
-          "author": "Николай Максимович",
-          "license": "CC BY 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_Istanbul_at_Sultanahmet_-_panoramio.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Istanbul",
-          "url": "https://en.wikipedia.org/wiki/Istanbul"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-museum-hotel-cappadocia",
-      "type": "hotel",
-      "name": "فندق المتحف كابادوكيا",
-      "nameEn": "Museum Hotel Cappadocia",
-      "region": "كابادوكيا",
-      "regionEn": "Cappadocia",
-      "city": "أوتش حصار",
-      "cityEn": "Uçhisar",
-      "category": "فندق",
-      "lat": 38.63,
-      "lng": 34.805,
-      "summary": "فندق كهفي فاخر في أوتش حصار.",
-      "summaryEn": "Luxury cave hotel in Uçhisar.",
-      "description": "يقع فندق المتحف كابادوكيا في أوتش حصار ضمن منطقة كابادوكيا. غرف محفورة في الصخر بإطلالة على وديان كابادوكيا وقلعة أوتش حصار، من أوائل فنادق الكهوف الفاخرة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في أوتش حصار يستقبل زوار منطقة كابادوكيا.",
-      "importance": "خيار إقامة لزوار أوتش حصار ومعالم كابادوكيا.",
-      "facts": [
-        "يقع في أوتش حصار",
-        "ضمن منطقة كابادوكيا",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Wikipedia – Cappadocia",
-          "url": "https://en.wikipedia.org/wiki/Cappadocia"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-argos-cappadocia",
-      "type": "hotel",
-      "name": "فندق أرغوس كابادوكيا",
-      "nameEn": "Argos in Cappadocia",
-      "region": "كابادوكيا",
-      "regionEn": "Cappadocia",
-      "city": "أوتش حصار",
-      "cityEn": "Uçhisar",
-      "category": "فندق",
-      "lat": 38.632,
-      "lng": 34.802,
-      "summary": "فندق كهفي في قرية أوتش حصار القديمة.",
-      "summaryEn": "Cave hotel in old Uçhisar village.",
-      "description": "يقع فندق أرغوس كابادوكيا في أوتش حصار ضمن منطقة كابادوكيا. بيوت وكهوف تاريخية مرممة بأنفاق وسراديب قديمة وإطلالة وادٍ واسعة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في أوتش حصار يستقبل زوار منطقة كابادوكيا.",
-      "importance": "خيار إقامة لزوار أوتش حصار ومعالم كابادوكيا.",
-      "facts": [
-        "يقع في أوتش حصار",
-        "ضمن منطقة كابادوكيا",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Wikipedia – Cappadocia",
-          "url": "https://en.wikipedia.org/wiki/Cappadocia"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-rixos-antalya",
-      "type": "hotel",
-      "name": "فندق ريكسوس بريميوم أنطاليا",
-      "nameEn": "Rixos Premium Antalya",
-      "region": "أنطاليا والمتوسط",
-      "regionEn": "Antalya and the Mediterranean",
-      "city": "أنطاليا",
-      "cityEn": "Antalya",
-      "category": "فندق",
-      "lat": 36.85,
-      "lng": 30.76,
-      "summary": "منتجع على شاطئ لارا بأنطاليا.",
-      "summaryEn": "Resort on Lara beach, Antalya.",
-      "description": "يقع فندق ريكسوس بريميوم أنطاليا في أنطاليا ضمن منطقة أنطاليا والمتوسط. منتجع كبير على شاطئ لارا الرملي قرب المدينة القديمة والمطار. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في أنطاليا يستقبل زوار منطقة أنطاليا والمتوسط.",
-      "importance": "خيار إقامة لزوار أنطاليا ومعالم أنطاليا والمتوسط.",
-      "facts": [
-        "يقع في أنطاليا",
-        "ضمن منطقة أنطاليا والمتوسط",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Wikipedia – Antalya",
-          "url": "https://en.wikipedia.org/wiki/Antalya"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-swissotel-izmir",
-      "type": "hotel",
-      "name": "فندق سويس أوتيل بيوك إفس إزمير",
-      "nameEn": "Swissôtel Büyük Efes İzmir",
-      "region": "بحر إيجه",
-      "regionEn": "Aegean",
-      "city": "إزمير",
-      "cityEn": "İzmir",
-      "category": "فندق",
-      "lat": 38.43,
-      "lng": 27.138,
-      "summary": "فندق تاريخي قرب كورنيش إزمير.",
-      "summaryEn": "Historic hotel near İzmir’s Kordon.",
-      "description": "يقع فندق سويس أوتيل بيوك إفس إزمير في إزمير ضمن منطقة بحر إيجه. فندق بيوك إفس العريق بحدائق واسعة قرب الكورنيش وبرج الساعة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في إزمير يستقبل زوار منطقة بحر إيجه.",
-      "importance": "خيار إقامة لزوار إزمير ومعالم بحر إيجه.",
-      "facts": [
-        "يقع في إزمير",
-        "ضمن منطقة بحر إيجه",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Swiss%C3%B4tel_B%C3%BCy%C3%BCk_Efes%2C_2008.jpg/1280px-Swiss%C3%B4tel_B%C3%BCy%C3%BCk_Efes%2C_2008.jpg",
-          "author": "ugur onder bozkurt",
-          "license": "CC BY 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Swiss%C3%B4tel_B%C3%BCy%C3%BCk_Efes,_2008.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – İzmir",
-          "url": "https://en.wikipedia.org/wiki/%C4%B0zmir"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "tr-divan-ankara",
-      "type": "hotel",
-      "name": "فندق ديفان أنقرة",
-      "nameEn": "Divan Ankara Hotel",
-      "region": "أنقرة والوسط",
-      "regionEn": "Ankara and Central Anatolia",
-      "city": "أنقرة",
-      "cityEn": "Ankara",
-      "category": "فندق",
-      "lat": 39.9,
-      "lng": 32.86,
-      "summary": "فندق أعمال في تشانكايا بأنقرة.",
-      "summaryEn": "Business hotel in Çankaya, Ankara.",
-      "description": "يقع فندق ديفان أنقرة في أنقرة ضمن منطقة أنقرة والوسط. فندق سلسلة ديفان التركية في حي تشانكايا قرب السفارات والوزارات. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في أنقرة يستقبل زوار منطقة أنقرة والوسط.",
-      "importance": "خيار إقامة لزوار أنقرة ومعالم أنقرة والوسط.",
-      "facts": [
-        "يقع في أنقرة",
-        "ضمن منطقة أنقرة والوسط",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Wikipedia – Ankara",
-          "url": "https://en.wikipedia.org/wiki/Ankara"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
+    "food": {
+     "title": "مأكولات المتوسط",
+     "text": "أسماك المتوسط وزيت الزيتون والبياز الأنطالي بالطحينة."
     }
-  ],
-  "restaurants": [
+   }
+  },
+  {
+   "name": "بحر إيجه",
+   "nameEn": "Aegean",
+   "capital": "إزمير",
+   "capitalEn": "İzmir",
+   "about": "ساحل إيجه: إزمير وكوناك، وأفسس بمكتبة سيلسوس، وباموكالي بترافرتينها الأبيض ومدينة هيرابوليس الأثرية.",
+   "lat": 38.42,
+   "lng": 27.14,
+   "tagline": "أفسس وباموكالي وإزمير",
+   "taglineEn": "Ephesus, Pamukkale and İzmir",
+   "images": [
     {
-      "id": "tr-turk-fatih-tutak-istanbul",
-      "type": "restaurant",
-      "name": "مطعم تورك فاتح توتاك",
-      "nameEn": "TURK Fatih Tutak",
-      "region": "إسطنبول",
-      "regionEn": "Istanbul",
-      "city": "إسطنبول",
-      "cityEn": "Istanbul",
-      "category": "مطبخ تركي معاصر",
-      "cuisine": "مطبخ تركي معاصر",
-      "cuisineEn": "Contemporary Turkish",
-      "lat": 41.06,
-      "lng": 28.982,
-      "summary": "مطبخ تركي معاصر في حي بومونتي بإسطنبول، مدرج في دليل ميشلان.",
-      "summaryEn": "Contemporary Turkish kitchen in Bomonti, Istanbul, listed in the MICHELIN Guide.",
-      "description": "يقع مطعم تورك فاتح توتاك في إسطنبول ضمن منطقة إسطنبول، ويقدم مطبخ تركي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "مطعم عامل في إسطنبول يستقبل زوار منطقة إسطنبول.",
-      "importance": "خيار طعام موثق لزوار إسطنبول ومعالم إسطنبول.",
-      "facts": [
-        "يقع في إسطنبول",
-        "المطبخ: مطبخ تركي معاصر",
-        "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "MICHELIN Guide Türkiye — starred restaurants list",
-          "url": "https://travelatelier.com/destination/turkey/michelin-restaurants/"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "price": null,
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null,
-      "placement": "normal"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ephesus_Celsus_Library_Fa%C3%A7ade.jpg/1280px-Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+     "author": "Benh LIEU SONG",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+     "placeName": "مكتبة سيلسوس بأفسس"
     },
     {
-      "id": "tr-mikla-istanbul",
-      "type": "restaurant",
-      "name": "مطعم ميكلا",
-      "nameEn": "Mikla",
-      "region": "إسطنبول",
-      "regionEn": "Istanbul",
-      "city": "إسطنبول",
-      "cityEn": "Istanbul",
-      "category": "مطبخ أناضولي جديد",
-      "cuisine": "مطبخ أناضولي جديد",
-      "cuisineEn": "New Anatolian",
-      "lat": 41.031,
-      "lng": 28.975,
-      "summary": "مطبخ أناضولي جديد في بيوغلو بإسطنبول، مدرج في دليل ميشلان.",
-      "summaryEn": "New Anatolian kitchen in Beyoğlu, Istanbul, listed in the MICHELIN Guide.",
-      "description": "يقع مطعم ميكلا في إسطنبول ضمن منطقة إسطنبول، ويقدم مطبخ أناضولي جديد. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "مطعم عامل في إسطنبول يستقبل زوار منطقة إسطنبول.",
-      "importance": "خيار طعام موثق لزوار إسطنبول ومعالم إسطنبول.",
-      "facts": [
-        "يقع في إسطنبول",
-        "المطبخ: مطبخ أناضولي جديد",
-        "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "MICHELIN Guide Türkiye — starred restaurants list",
-          "url": "https://travelatelier.com/destination/turkey/michelin-restaurants/"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "price": null,
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null,
-      "placement": "normal"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Pamukkale_sunset2.jpg/1280px-Pamukkale_sunset2.jpg",
+     "author": "Vadim Istratov",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pamukkale_sunset2.jpg",
+     "placeName": "باموكالي"
     },
     {
-      "id": "tr-neolokal-istanbul",
-      "type": "restaurant",
-      "name": "مطعم نيولوكل",
-      "nameEn": "Neolokal",
-      "region": "إسطنبول",
-      "regionEn": "Istanbul",
-      "city": "إسطنبول",
-      "cityEn": "Istanbul",
-      "category": "مطبخ أناضولي معاصر",
-      "cuisine": "مطبخ أناضولي معاصر",
-      "cuisineEn": "Contemporary Anatolian",
-      "lat": 41.025,
-      "lng": 28.974,
-      "summary": "مطبخ أناضولي معاصر في كاراكوي بإسطنبول، مدرج في دليل ميشلان.",
-      "summaryEn": "Contemporary Anatolian kitchen in Karaköy, Istanbul, listed in the MICHELIN Guide.",
-      "description": "يقع مطعم نيولوكل في إسطنبول ضمن منطقة إسطنبول، ويقدم مطبخ أناضولي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "مطعم عامل في إسطنبول يستقبل زوار منطقة إسطنبول.",
-      "importance": "خيار طعام موثق لزوار إسطنبول ومعالم إسطنبول.",
-      "facts": [
-        "يقع في إسطنبول",
-        "المطبخ: مطبخ أناضولي معاصر",
-        "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "MICHELIN Guide Türkiye — starred restaurants list",
-          "url": "https://travelatelier.com/destination/turkey/michelin-restaurants/"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "price": null,
-      "pricePerNight": null,
-      "currency": "الليرة التركية (TRY)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null,
-      "placement": "normal"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Izmir_panorama_from_Kadifekale.jpg/1280px-Izmir_panorama_from_Kadifekale.jpg",
+     "author": "Kusadasi-Guy",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Izmir_panorama_from_Kadifekale.jpg",
+     "placeName": "إزمير من قلعة قديفة"
     }
-  ]
+   ],
+   "culture": {
+    "clothing": {
+     "title": "القفطان واللباس الأناضولي",
+     "text": "ملابس عصرية في المدن، وقفطان مطرز مستوحى من العثماني في المناسبات، ولباس تقليدي ملون في قرى الأناضول."
+    },
+    "food": {
+     "title": "مأكولات إيجه",
+     "text": "زيت الزيتون والأعشاب البرية والمأكولات البحرية وبويوز إزمير."
+    }
+   }
+  },
+  {
+   "name": "أنقرة والوسط",
+   "nameEn": "Ankara and Central Anatolia",
+   "capital": "أنقرة",
+   "capitalEn": "Ankara",
+   "about": "العاصمة أنقرة بضريح أتاتورك وقلعتها ومتاحفها، وقونيا مدينة مولانا جلال الدين الرومي والمولوية في قلب الأناضول.",
+   "lat": 39.93,
+   "lng": 32.86,
+   "tagline": "العاصمة ومدينة مولانا",
+   "taglineEn": "Capital and Rumi’s city",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/An%C4%B1tkabir_001.jpg/1280px-An%C4%B1tkabir_001.jpg",
+     "author": "Emrullah Bolat",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:An%C4%B1tkabir_001.jpg",
+     "placeName": "ضريح أتاتورك"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Mevlana_M%C3%BCzesi_01.jpg/1280px-Mevlana_M%C3%BCzesi_01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mevlana_M%C3%BCzesi_01.jpg",
+     "placeName": "متحف مولانا بقونيا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/An%C4%B1tkabir_004.jpg/1280px-An%C4%B1tkabir_004.jpg",
+     "author": "Emrullah Bolat",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:An%C4%B1tkabir_004.jpg",
+     "placeName": "أنيت كابير"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "القفطان واللباس الأناضولي",
+     "text": "ملابس عصرية في المدن، وقفطان مطرز مستوحى من العثماني في المناسبات، ولباس تقليدي ملون في قرى الأناضول."
+    },
+    "food": {
+     "title": "أكلات الوسط",
+     "text": "إسكندر وكباب أنقرة، وإتلي إكمك قونيا، وحلوى الجزر."
+    }
+   }
+  },
+  {
+   "name": "الجنوب الشرقي",
+   "nameEn": "Southeastern Anatolia",
+   "capital": "غازي عنتاب",
+   "capitalEn": "Gaziantep",
+   "about": "بلاد الرافدين العليا: غوبكلي تبه أقدم معبد، وجبل نمرود بتماثيله، وفسيفساء زوغما في غازي عنتاب، وشانلي أورفا.",
+   "lat": 37.07,
+   "lng": 37.38,
+   "tagline": "أقدم معبد وبقلاوة عنتاب",
+   "taglineEn": "Oldest temple and Gaziantep baklava",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/1280px-G%C3%B6bekli_Tepe%2C_Urfa.jpg",
+     "author": "Teomancimit",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe%2C_Urfa.jpg",
+     "placeName": "غوبكلي تبه"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mount_Nemrut_%281%29.JPG/1280px-Mount_Nemrut_%281%29.JPG",
+     "author": "Zhengan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Nemrut_%281%29.JPG",
+     "placeName": "جبل نمرود"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Zeugma_museum.jpg/1280px-Zeugma_museum.jpg",
+     "author": "atomsaskal",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Zeugma_museum.jpg",
+     "placeName": "متحف زوغما"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "القفطان واللباس الأناضولي",
+     "text": "ملابس عصرية في المدن، وقفطان مطرز مستوحى من العثماني في المناسبات، ولباس تقليدي ملون في قرى الأناضول."
+    },
+    "food": {
+     "title": "مطبخ الجنوب الشرقي",
+     "text": "بقلاوة غازي عنتاب بالفستق، والكباب واللحم بعجين، وكنافة أورفا."
+    }
+   }
+  },
+  {
+   "name": "البحر الأسود",
+   "nameEn": "Black Sea",
+   "capital": "طرابزون",
+   "capitalEn": "Trabzon",
+   "about": "ساحل أخضر ممطر: طرابزون ودير سوميلا على جرف صخري وبحيرة أوزنغول وجبال بونتيك وشاي ريزه.",
+   "lat": 41.0,
+   "lng": 39.72,
+   "tagline": "الخضرة ودير سوميلا",
+   "taglineEn": "Green coast and Sümela Monastery",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Sumela_Monastery_01.jpg/1280px-Sumela_Monastery_01.jpg",
+     "author": "BSRF",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sumela_Monastery_01.jpg",
+     "placeName": "دير سوميلا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Uzung%C3%B6l_18.jpg/1280px-Uzung%C3%B6l_18.jpg",
+     "author": "BSRF",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Uzung%C3%B6l_18.jpg",
+     "placeName": "بحيرة أوزنغول"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/S%C3%BCmela_Manast%C4%B1r%C4%B1_2014-7.jpg/1280px-S%C3%BCmela_Manast%C4%B1r%C4%B1_2014-7.jpg",
+     "author": "Hamdigumus",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:S%C3%BCmela_Manast%C4%B1r%C4%B1_2014-7.jpg",
+     "placeName": "سوميلا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "القفطان واللباس الأناضولي",
+     "text": "ملابس عصرية في المدن، وقفطان مطرز مستوحى من العثماني في المناسبات، ولباس تقليدي ملون في قرى الأناضول."
+    },
+    "food": {
+     "title": "أكلات البحر الأسود",
+     "text": "الأنشوجة (هامسي) وخبز الذرة وكويماك الجبن وشاي ريزه."
+    }
+   }
+  },
+  {
+   "name": "شرق الأناضول",
+   "nameEn": "Eastern Anatolia",
+   "capital": "وان",
+   "capitalEn": "Van",
+   "about": "شرق جبلي: بحيرة وان وكنيسة أختامار، وأطلال آني الأرمنية قرب قارص، وقصر إسحاق باشا عند جبل آرارات.",
+   "lat": 38.5,
+   "lng": 43.4,
+   "tagline": "وان وآني وقصر إسحاق باشا",
+   "taglineEn": "Van, Ani and İshak Pasha Palace",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Lake_Van_and_cathedral_of_the_Holy_Cross.jpg/1280px-Lake_Van_and_cathedral_of_the_Holy_Cross.jpg",
+     "author": "Armenak Margarian",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Van_and_cathedral_of_the_Holy_Cross.jpg",
+     "placeName": "كنيسة أختامار ببحيرة وان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ani_ruins_and_rainbow.jpg/1280px-Ani_ruins_and_rainbow.jpg",
+     "author": "Panegyrics of Granovetter",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ani_ruins_and_rainbow.jpg",
+     "placeName": "أطلال آني"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/00_2404_Ishak_Pasha_Palace_-_Turkey.jpg/1280px-00_2404_Ishak_Pasha_Palace_-_Turkey.jpg",
+     "author": "W. Bulach",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:00_2404_Ishak_Pasha_Palace_-_Turkey.jpg",
+     "placeName": "قصر إسحاق باشا"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "القفطان واللباس الأناضولي",
+     "text": "ملابس عصرية في المدن، وقفطان مطرز مستوحى من العثماني في المناسبات، ولباس تقليدي ملون في قرى الأناضول."
+    },
+    "food": {
+     "title": "أكلات الشرق",
+     "text": "فطور وان الشهير بالجبن والعسل، وكباب جاغ أرضروم، وعسل قارص."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "tr-hagia-sophia",
+   "type": "landmark",
+   "name": "آيا صوفيا",
+   "nameEn": "Hagia Sophia",
+   "region": "إسطنبول",
+   "regionEn": "Istanbul",
+   "city": "إسطنبول",
+   "cityEn": "Istanbul",
+   "category": "ديني",
+   "lat": 41.0086,
+   "lng": 28.98,
+   "summary": "قبة بيزنطة العظمى التي صارت مسجداً.",
+   "summaryEn": "Byzantium’s great dome turned mosque.",
+   "description": "كنيسة الإمبراطور جستنيان بقبتها المعلقة وفسيفسائها الذهبية، حولها العثمانيون مسجداً بمآذن، ثم متحفاً، ثم مسجداً من جديد، وهي قلب إسطنبول التاريخي.",
+   "history": "بُنيت عام 537 أعظم كنيسة في العالم المسيحي، ومسجداً بعد فتح القسطنطينية عام 1453.",
+   "importance": "أشهر معالم تركيا ورمز تحولات إسطنبول وتراث عالمي.",
+   "facts": [
+    "بُنيت عام 537 في عهد جستنيان",
+    "قبة قطرها نحو 31 متراً",
+    "فسيفساء بيزنطية ذهبية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/1280px-Hagia_Sophia_Mars_2013.jpg",
+     "author": "Arild Vågen",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hagia_Sophia_Istanbul_July_2022-2.jpg/1280px-Hagia_Sophia_Istanbul_July_2022-2.jpg",
+     "author": "Alvesgaspar",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Istanbul_July_2022-2.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Ayasofya_%C3%BCst_galeri.jpg/1280px-Ayasofya_%C3%BCst_galeri.jpg",
+     "author": "Afurkanakin",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ayasofya_%C3%BCst_galeri.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Hagia Sophia",
+     "url": "https://en.wikipedia.org/wiki/Hagia_Sophia"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-blue-mosque",
+   "type": "landmark",
+   "name": "الجامع الأزرق (السلطان أحمد)",
+   "nameEn": "Blue Mosque (Sultan Ahmed Mosque)",
+   "region": "إسطنبول",
+   "regionEn": "Istanbul",
+   "city": "إسطنبول",
+   "cityEn": "Istanbul",
+   "category": "ديني",
+   "lat": 41.0054,
+   "lng": 28.9768,
+   "summary": "ست مآذن وبلاط إزنيك أزرق قبالة آيا صوفيا.",
+   "summaryEn": "Six minarets and blue İznik tiles facing Hagia Sophia.",
+   "description": "جامع السلطان أحمد الأول بقبابه المتدرجة وست مآذن وآلاف بلاطات إزنيك الزرقاء التي أعطته اسمه، يطل على ميدان السلطان أحمد.",
+   "history": "بُني بين 1609 و1616 في العصر العثماني الكلاسيكي.",
+   "importance": "أيقونة العمارة العثمانية في إسطنبول.",
+   "facts": [
+    "ست مآذن نادرة",
+    "بلاط إزنيك أزرق بالآلاف",
+    "قبالة آيا صوفيا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg/1280px-Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg",
+     "author": "Benh LIEU SONG ( Flickr )",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Sultan_Ahmed_Mosque_2022_5.jpg/1280px-Sultan_Ahmed_Mosque_2022_5.jpg",
+     "author": "kallerna",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sultan_Ahmed_Mosque_2022_5.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg/1280px-Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg",
+     "author": "Moonik",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Blue Mosque (Sultan Ahmed Mosque)",
+     "url": "https://en.wikipedia.org/wiki/Blue_Mosque,_Istanbul"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-topkapi",
+   "type": "landmark",
+   "name": "قصر طوب قابي",
+   "nameEn": "Topkapı Palace",
+   "region": "إسطنبول",
+   "regionEn": "Istanbul",
+   "city": "إسطنبول",
+   "cityEn": "Istanbul",
+   "category": "قصر",
+   "lat": 41.0115,
+   "lng": 28.9833,
+   "summary": "قصر سلاطين العثمانيين على البوسفور.",
+   "summaryEn": "Ottoman sultans’ palace on the Bosphorus.",
+   "description": "أفنية وقاعات وحرملك ومطابخ وكنوز التاج العثماني وآثار مقدسة، على رأس يطل على البوسفور والقرن الذهبي وبحر مرمرة.",
+   "history": "بناه محمد الفاتح بعد 1453 وبقي مقر الحكم قرابة أربعة قرون.",
+   "importance": "قلب الدولة العثمانية ومتحف كنوزها.",
+   "facts": [
+    "مقر السلاطين قرابة 400 عام",
+    "إطلالة على البوسفور والقرن الذهبي",
+    "كنوز وآثار عثمانية ومقدسة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Topkap%C4%B1_Saray.jpg/1280px-Topkap%C4%B1_Saray.jpg",
+     "author": "Hamdigumus",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_Saray.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Palacio_de_Topkap%C4%B1%2C_Estambul%2C_Turqu%C3%ADa%2C_2024-09-30%2C_DD_90-92_HDR.jpg/1280px-Palacio_de_Topkap%C4%B1%2C_Estambul%2C_Turqu%C3%ADa%2C_2024-09-30%2C_DD_90-92_HDR.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Palacio_de_Topkap%C4%B1%2C_Estambul%2C_Turqu%C3%ADa%2C_2024-09-30%2C_DD_90-92_HDR.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Topkapı Palace",
+     "url": "https://en.wikipedia.org/wiki/Topkap%C4%B1_Palace"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-galata-tower",
+   "type": "landmark",
+   "name": "برج غلطة",
+   "nameEn": "Galata Tower",
+   "region": "إسطنبول",
+   "regionEn": "Istanbul",
+   "city": "إسطنبول",
+   "cityEn": "Istanbul",
+   "category": "معلم",
+   "lat": 41.0256,
+   "lng": 28.9744,
+   "summary": "برج جنوي يطل على القرن الذهبي.",
+   "summaryEn": "Genoese tower above the Golden Horn.",
+   "description": "برج حجري مخروطي القمة في حي بيوغلو، من شرفته منظر إسطنبول والبوسفور والقرن الذهبي، وحوله أزقة ومقاهٍ تاريخية.",
+   "history": "بناه الجنويون عام 1348 برج مراقبة لمستعمرتهم في غلطة.",
+   "importance": "رمز أفق إسطنبول الأوروبي.",
+   "facts": [
+    "بناه الجنويون عام 1348",
+    "إطلالة بانورامية على المدينة",
+    "في حي بيوغلو التاريخي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Galata_Tower_January_2015.JPG/1280px-Galata_Tower_January_2015.JPG",
+     "author": "Martin Falbisoner",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Galata_Tower_January_2015.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Istanbul_Galata_Tower_IMG_7475_1800.jpg/1280px-Istanbul_Galata_Tower_IMG_7475_1800.jpg",
+     "author": "Alexxx1979",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Istanbul_Galata_Tower_IMG_7475_1800.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Galata_Kulesi_-_01.jpg/1280px-Galata_Kulesi_-_01.jpg",
+     "author": "Carlos Delgado",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Galata_Kulesi_-_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Galata Tower",
+     "url": "https://en.wikipedia.org/wiki/Galata_Tower"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-ephesus",
+   "type": "landmark",
+   "name": "أفسس ومكتبة سيلسوس",
+   "nameEn": "Ephesus and the Library of Celsus",
+   "region": "بحر إيجه",
+   "regionEn": "Aegean",
+   "city": "سلجوق",
+   "cityEn": "Selçuk",
+   "category": "أثري",
+   "lat": 37.941,
+   "lng": 27.342,
+   "summary": "مدينة رومانية بمكتبة ومسرح عظيمين.",
+   "summaryEn": "Roman city with a great library and theatre.",
+   "description": "شارع رخامي يقود إلى واجهة مكتبة سيلسوس المزخرفة والمسرح الكبير ومعبد هادريان وبيوت المدرجات، من أكمل المدن الأثرية في المتوسط.",
+   "history": "كانت عاصمة آسيا الرومانية وميناءً عظيماً، وبجوارها معبد أرتميس إحدى عجائب الدنيا السبع.",
+   "importance": "تراث عالمي وأشهر مدينة أثرية في تركيا.",
+   "facts": [
+    "مكتبة سيلسوس بواجهة طابقين",
+    "مسرح يتسع لنحو 25 ألفاً",
+    "قرب معبد أرتميس العجيبة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ephesus_Celsus_Library_Fa%C3%A7ade.jpg/1280px-Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+     "author": "Benh LIEU SONG",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ephesus_-_Celsus_Library.jpg/1280px-Ephesus_-_Celsus_Library.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ephesus_-_Celsus_Library.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Library_of_Celsus_6242.jpg/1280px-Library_of_Celsus_6242.jpg",
+     "author": "Herbert Weber",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Library_of_Celsus_6242.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Ephesus and the Library of Celsus",
+     "url": "https://en.wikipedia.org/wiki/Ephesus"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-pamukkale",
+   "type": "landmark",
+   "name": "باموكالي (قلعة القطن)",
+   "nameEn": "Pamukkale",
+   "region": "بحر إيجه",
+   "regionEn": "Aegean",
+   "city": "دنيزلي",
+   "cityEn": "Denizli",
+   "category": "طبيعي",
+   "lat": 37.921,
+   "lng": 29.118,
+   "summary": "مدرجات ترافرتين بيضاء وينابيع حارة.",
+   "summaryEn": "White travertine terraces and hot springs.",
+   "description": "مياه حارة غنية بالكالسيوم بنت مدرجات وبركاً بيضاء كالقطن على سفح جبل، وفوقها أطلال هيرابوليس الرومانية بمسرحها ومقبرتها الواسعة.",
+   "history": "عرفها الرومان منتجعاً علاجياً، وهي تراث عالمي طبيعي وثقافي معاً.",
+   "importance": "أشهر منظر طبيعي في تركيا الداخلية.",
+   "facts": [
+    "ترافرتين أبيض من ينابيع حارة",
+    "هيرابوليس الأثرية فوقها",
+    "تراث عالمي مزدوج"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Pamukkale_sunset2.jpg/1280px-Pamukkale_sunset2.jpg",
+     "author": "Vadim Istratov",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pamukkale_sunset2.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Pamukkale_Travertenlerinden_bir_foto%C4%9Fraf.jpg/1280px-Pamukkale_Travertenlerinden_bir_foto%C4%9Fraf.jpg",
+     "author": "LoggaWiggler",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pamukkale_Travertenlerinden_bir_foto%C4%9Fraf.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Pamukkale.jpg/1280px-Pamukkale.jpg",
+     "author": "CherryX",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pamukkale.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Pamukkale",
+     "url": "https://en.wikipedia.org/wiki/Pamukkale"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-goreme",
+   "type": "landmark",
+   "name": "غوريمه وكابادوكيا",
+   "nameEn": "Göreme and Cappadocia",
+   "region": "كابادوكيا",
+   "regionEn": "Cappadocia",
+   "city": "غوريمه",
+   "cityEn": "Göreme",
+   "category": "طبيعي",
+   "lat": 38.643,
+   "lng": 34.829,
+   "summary": "مداخن جنية وكنائس صخرية ومناطيد.",
+   "summaryEn": "Fairy chimneys, rock churches and balloons.",
+   "description": "وديان نحتتها البراكين والتعرية في مداخن مخروطية، حفر فيها البيزنطيون كنائس بجداريات وبيوتاً، وتطير فوقها المناطيد عند الفجر.",
+   "history": "سكنها الحثيون ثم المسيحيون الأوائل ملاذاً، وكنائسها من القرنين العاشر والحادي عشر.",
+   "importance": "تراث عالمي وأشهر وجهات تركيا الطبيعية.",
+   "facts": [
+    "كنائس صخرية بجداريات بيزنطية",
+    "مناطيد عند شروق الشمس",
+    "مداخن جنية بركانية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Cappadocia_Chimneys_Wikimedia_Commons.jpg/1280px-Cappadocia_Chimneys_Wikimedia_Commons.jpg",
+     "author": "Benh LIEU SONG",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cappadocia_Chimneys_Wikimedia_Commons.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/G%C3%B6reme_Valley_in_Cappadocia_edit1.jpg/1280px-G%C3%B6reme_Valley_in_Cappadocia_edit1.jpg",
+     "author": "Brocken Inaglory",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6reme_Valley_in_Cappadocia_edit1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Hot_air_balloon_at_sunrise_over_Cappadocia%2C_Turkey.JPG/1280px-Hot_air_balloon_at_sunrise_over_Cappadocia%2C_Turkey.JPG",
+     "author": "MusikAnimal",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hot_air_balloon_at_sunrise_over_Cappadocia%2C_Turkey.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Göreme and Cappadocia",
+     "url": "https://en.wikipedia.org/wiki/G%C3%B6reme"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-derinkuyu",
+   "type": "landmark",
+   "name": "مدينة درين كويو تحت الأرض",
+   "nameEn": "Derinkuyu Underground City",
+   "region": "كابادوكيا",
+   "regionEn": "Cappadocia",
+   "city": "درين كويو",
+   "cityEn": "Derinkuyu",
+   "category": "أثري",
+   "lat": 38.373,
+   "lng": 34.735,
+   "summary": "مدينة كاملة محفورة تحت الأرض.",
+   "summaryEn": "A whole city carved underground.",
+   "description": "ثمانية طوابق من الغرف والكنائس والإسطبلات وآبار التهوية والممرات الضيقة بأبواب حجرية دوارة، ملاذ آلاف السكان وقت الغزو.",
+   "history": "حفرها الفريجيون ووسعها البيزنطيون عبر قرون.",
+   "importance": "أكبر مدن كابادوكيا الجوفية المكتشفة.",
+   "facts": [
+    "ثمانية طوابق تحت الأرض",
+    "أبواب حجرية دوارة للحماية",
+    "آبار تهوية وماء عميقة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg/1280px-Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg",
+     "author": "Nevit Dilmen ( talk )",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Derinkuyu_Underground_City_T%C3%BCrkiye.jpg/1280px-Derinkuyu_Underground_City_T%C3%BCrkiye.jpg",
+     "author": "Joe Wallace",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_T%C3%BCrkiye.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Derinkuyu_Underground_City.JPG/1280px-Derinkuyu_Underground_City.JPG",
+     "author": "Bjørn Christian Tørrissen",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Derinkuyu Underground City",
+     "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-aspendos",
+   "type": "landmark",
+   "name": "مسرح أسبندوس",
+   "nameEn": "Aspendos Theatre",
+   "region": "أنطاليا والمتوسط",
+   "regionEn": "Antalya and the Mediterranean",
+   "city": "سيريك",
+   "cityEn": "Serik",
+   "category": "أثري",
+   "lat": 36.939,
+   "lng": 31.172,
+   "summary": "أكمل مسرح روماني محفوظ في العالم.",
+   "summaryEn": "The best-preserved Roman theatre in the world.",
+   "description": "مسرح حجري بسعة نحو 15 ألفاً وواجهة مسرح كاملة وصوتيات مذهلة، ما يزال يستضيف مهرجانات الأوبرا والباليه قرب أنطاليا.",
+   "history": "بُني في القرن الثاني الميلادي في عهد ماركوس أوريليوس.",
+   "importance": "جوهرة العمارة الرومانية في الأناضول.",
+   "facts": [
+    "واجهة مسرح رومانية كاملة",
+    "صوتيات استثنائية",
+    "يستضيف مهرجانات حتى اليوم"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Aspendos_theater_axb01.jpg/1280px-Aspendos_theater_axb01.jpg",
+     "author": "Alexander Buschorn",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aspendos_theater_axb01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Aspendos_Basilica_Antalya_Turkey.jpg/1280px-Aspendos_Basilica_Antalya_Turkey.jpg",
+     "author": "Saffron Blaze",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Aspendos_Basilica_Antalya_Turkey.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ancient_Aspendos_Stadium%2C_view_from_the_hill_%282024%29_%281%29.jpg/1280px-Ancient_Aspendos_Stadium%2C_view_from_the_hill_%282024%29_%281%29.jpg",
+     "author": "Olos88",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ancient_Aspendos_Stadium%2C_view_from_the_hill_%282024%29_%281%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Aspendos Theatre",
+     "url": "https://en.wikipedia.org/wiki/Aspendos"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-antalya-kaleici",
+   "type": "landmark",
+   "name": "قلعة إيتشي بأنطاليا",
+   "nameEn": "Antalya Kaleiçi (Old Town)",
+   "region": "أنطاليا والمتوسط",
+   "regionEn": "Antalya and the Mediterranean",
+   "city": "أنطاليا",
+   "cityEn": "Antalya",
+   "category": "مدينة قديمة",
+   "lat": 36.884,
+   "lng": 30.705,
+   "summary": "أزقة عثمانية وميناء روماني قديم.",
+   "summaryEn": "Ottoman lanes and an ancient Roman harbour.",
+   "description": "حي تاريخي ببيوت عثمانية خشبية وأزقة حجرية وأسوار وبوابة هادريان ومئذنة ييفلي المخددة، ينحدر إلى ميناء قديم بيخوت ونزهات بحرية.",
+   "history": "أسسها الملك أتالوس الثاني في القرن الثاني قبل الميلاد ومرت بها روما وبيزنطة والسلاجقة والعثمانيون.",
+   "importance": "قلب أنطاليا التاريخي على المتوسط.",
+   "facts": [
+    "بوابة هادريان الرومانية",
+    "مئذنة ييفلي السلجوقية",
+    "ميناء قديم أسفل الأسوار"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Antalya_kalei%C3%A7i_2.jpg/1280px-Antalya_kalei%C3%A7i_2.jpg",
+     "author": "REHBER0770",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Antalya_kalei%C3%A7i_2.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Antalya_Kalei%C3%A7i_walls_in_2011_03.jpg/1280px-Antalya_Kalei%C3%A7i_walls_in_2011_03.jpg",
+     "author": "Dosseman",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Antalya_Kalei%C3%A7i_walls_in_2011_03.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Antalya_Kaleici_museum_Agios_Georgios_church_part_5805.jpg/1280px-Antalya_Kaleici_museum_Agios_Georgios_church_part_5805.jpg",
+     "author": "Dosseman",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Antalya_Kaleici_museum_Agios_Georgios_church_part_5805.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Antalya Kaleiçi (Old Town)",
+     "url": "https://en.wikipedia.org/wiki/Kalei%C3%A7i"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-anitkabir",
+   "type": "landmark",
+   "name": "أنيت كابير (ضريح أتاتورك)",
+   "nameEn": "Anıtkabir (Atatürk Mausoleum)",
+   "region": "أنقرة والوسط",
+   "regionEn": "Ankara and Central Anatolia",
+   "city": "أنقرة",
+   "cityEn": "Ankara",
+   "category": "معلم",
+   "lat": 39.925,
+   "lng": 32.837,
+   "summary": "ضريح مؤسس الجمهورية التركية.",
+   "summaryEn": "Mausoleum of the Turkish Republic’s founder.",
+   "description": "مجمع ضخم بأسلوب أناضولي حديث: طريق الأسود وساحة الاحتفالات وقاعة الضريح ومتحف أتاتورك وحرب الاستقلال، يطل على أنقرة.",
+   "history": "اكتمل عام 1953 ونُقل إليه جثمان مصطفى كمال أتاتورك.",
+   "importance": "أهم معلم وطني في العاصمة التركية.",
+   "facts": [
+    "ضريح مصطفى كمال أتاتورك",
+    "طريق الأسود وساحة كبرى",
+    "متحف حرب الاستقلال"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/An%C4%B1tkabir_001.jpg/1280px-An%C4%B1tkabir_001.jpg",
+     "author": "Emrullah Bolat",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:An%C4%B1tkabir_001.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/An%C4%B1tkabir_004.jpg/1280px-An%C4%B1tkabir_004.jpg",
+     "author": "Emrullah Bolat",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:An%C4%B1tkabir_004.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/ANITKAB%C4%B0R.jpg/1280px-ANITKAB%C4%B0R.jpg",
+     "author": "Frknckmk",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:ANITKAB%C4%B0R.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Anıtkabir (Atatürk Mausoleum)",
+     "url": "https://en.wikipedia.org/wiki/An%C4%B1tkabir"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-mevlana-konya",
+   "type": "landmark",
+   "name": "متحف مولانا في قونيا",
+   "nameEn": "Mevlana Museum, Konya",
+   "region": "أنقرة والوسط",
+   "regionEn": "Ankara and Central Anatolia",
+   "city": "قونيا",
+   "cityEn": "Konya",
+   "category": "ديني",
+   "lat": 37.87,
+   "lng": 32.505,
+   "summary": "ضريح جلال الدين الرومي والقبة الخضراء.",
+   "summaryEn": "Rumi’s tomb under the Green Dome.",
+   "description": "تكية المولوية بقبتها الخضراء المخددة تضم ضريح مولانا جلال الدين الرومي ودراويشه، ومتحفاً لآثار التصوف والمخطوطات وآلات الموسيقى.",
+   "history": "توفي الرومي في قونيا عام 1273 عاصمة السلاجقة، وصارت مدينته مركز المولوية.",
+   "importance": "قلب التصوف المولوي ومدينة الرومي.",
+   "facts": [
+    "ضريح جلال الدين الرومي",
+    "القبة الخضراء الشهيرة",
+    "رقص الدراويش المولوية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Mevlana_M%C3%BCzesi_01.jpg/1280px-Mevlana_M%C3%BCzesi_01.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mevlana_M%C3%BCzesi_01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Mevlana_M%C3%BCzesi_02.jpg/1280px-Mevlana_M%C3%BCzesi_02.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mevlana_M%C3%BCzesi_02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Mevlana_Museum%2C_Konya_07.jpg/1280px-Mevlana_Museum%2C_Konya_07.jpg",
+     "author": "Murat Özsoy 1958",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mevlana_Museum%2C_Konya_07.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Mevlana Museum, Konya",
+     "url": "https://en.wikipedia.org/wiki/Mevlana_Museum"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-gobekli-tepe",
+   "type": "landmark",
+   "name": "غوبكلي تبه",
+   "nameEn": "Göbekli Tepe",
+   "region": "الجنوب الشرقي",
+   "regionEn": "Southeastern Anatolia",
+   "city": "شانلي أورفا",
+   "cityEn": "Şanlıurfa",
+   "category": "أثري",
+   "lat": 37.223,
+   "lng": 38.922,
+   "summary": "أقدم معبد حجري معروف للبشرية.",
+   "summaryEn": "Humanity’s oldest known stone temple.",
+   "description": "دوائر أعمدة حجرية على هيئة T منحوتة بحيوانات، بناها صيادون قبل الزراعة بنحو 11,500 عام قرب أورفا، فغيّرت فهم نشأة الحضارة.",
+   "history": "اكتُشف علمياً في التسعينيات وأُدرج تراثاً عالمياً عام 2018.",
+   "importance": "نقطة صفر التاريخ كما يسميه الأثريون.",
+   "facts": [
+    "عمره نحو 11,500 عام",
+    "أعمدة منحوتة بحيوانات",
+    "قبل الزراعة والفخار"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/1280px-G%C3%B6bekli_Tepe%2C_Urfa.jpg",
+     "author": "Teomancimit",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe%2C_Urfa.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/G%C3%B6bekli_Tepe.jpg/1280px-G%C3%B6bekli_Tepe.jpg",
+     "author": "Rolfcosar",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/G%C3%B6bekli_Tepe_banner.jpg/1280px-G%C3%B6bekli_Tepe_banner.jpg",
+     "author": "Davide Mauro",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe_banner.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Göbekli Tepe",
+     "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-mount-nemrut",
+   "type": "landmark",
+   "name": "جبل نمرود",
+   "nameEn": "Mount Nemrut",
+   "region": "الجنوب الشرقي",
+   "regionEn": "Southeastern Anatolia",
+   "city": "أديامان",
+   "cityEn": "Adıyaman",
+   "category": "أثري",
+   "lat": 37.98,
+   "lng": 38.74,
+   "summary": "رؤوس تماثيل عملاقة على قمة جبل.",
+   "summaryEn": "Giant statue heads on a mountain summit.",
+   "description": "على قمة بارتفاع 2,134 متراً رؤوس آلهة وملك كوماجيني أنطيوخوس الأول متساقطة حول تل دفن، أجمل ما تُرى عند الشروق والغروب.",
+   "history": "بنى الضريح الملك أنطيوخوس في القرن الأول قبل الميلاد ممزجاً اليونان وفارس.",
+   "importance": "تراث عالمي وأشهر قمم الأناضول الأثرية.",
+   "facts": [
+    "رؤوس تماثيل بارتفاع أمتار",
+    "قمة على 2,134 متراً",
+    "شروق وغروب أسطوريان"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mount_Nemrut_%281%29.JPG/1280px-Mount_Nemrut_%281%29.JPG",
+     "author": "Zhengan",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Nemrut_%281%29.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Nemrut_Enthroned_statues_on_east_terrace_in_2006_1467.jpg/1280px-Nemrut_Enthroned_statues_on_east_terrace_in_2006_1467.jpg",
+     "author": "Dosseman",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Nemrut_Enthroned_statues_on_east_terrace_in_2006_1467.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/APOLLON_NEMRUT_MOUNTAIN.jpg/1280px-APOLLON_NEMRUT_MOUNTAIN.jpg",
+     "author": "Mkrc85",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:APOLLON_NEMRUT_MOUNTAIN.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Mount Nemrut",
+     "url": "https://en.wikipedia.org/wiki/Mount_Nemrut"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-zeugma-museum",
+   "type": "landmark",
+   "name": "متحف فسيفساء زوغما",
+   "nameEn": "Zeugma Mosaic Museum",
+   "region": "الجنوب الشرقي",
+   "regionEn": "Southeastern Anatolia",
+   "city": "غازي عنتاب",
+   "cityEn": "Gaziantep",
+   "category": "متحف",
+   "lat": 37.075,
+   "lng": 37.386,
+   "summary": "فسيفساء رومانية و«الفتاة الغجرية».",
+   "summaryEn": "Roman mosaics and the Gypsy Girl.",
+   "description": "أكبر متحف فسيفساء في العالم يعرض أرضيات فيلات زوغما الرومانية المنقذة من سد بيرجيك، وأشهرها وجه الفتاة الغجرية الغامض.",
+   "history": "ازدهرت زوغما على الفرات في العصر الروماني وغرقت أجزاؤها تحت بحيرة السد.",
+   "importance": "كنز الفسيفساء الرومانية في تركيا.",
+   "facts": [
+    "من أكبر متاحف الفسيفساء عالمياً",
+    "الفتاة الغجرية أيقونته",
+    "فسيفساء منقذة من الغمر"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Zeugma_museum.jpg/1280px-Zeugma_museum.jpg",
+     "author": "atomsaskal",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Zeugma_museum.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/The_Oceanus_and_Tethys_Mosaic.jpg/1280px-The_Oceanus_and_Tethys_Mosaic.jpg",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Oceanus_and_Tethys_Mosaic.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Zeugma_Mosaic_Museum%2C_Gaziantep%2C_Turkey_%2852415236221%29.jpg/1280px-Zeugma_Mosaic_Museum%2C_Gaziantep%2C_Turkey_%2852415236221%29.jpg",
+     "author": "Carole Raddato from FRANKFURT, Germany",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Zeugma_Mosaic_Museum%2C_Gaziantep%2C_Turkey_%2852415236221%29.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Zeugma Mosaic Museum",
+     "url": "https://en.wikipedia.org/wiki/Zeugma_Mosaic_Museum"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-sumela",
+   "type": "landmark",
+   "name": "دير سوميلا",
+   "nameEn": "Sümela Monastery",
+   "region": "البحر الأسود",
+   "regionEn": "Black Sea",
+   "city": "طرابزون",
+   "cityEn": "Trabzon",
+   "category": "ديني",
+   "lat": 40.69,
+   "lng": 39.658,
+   "summary": "دير بيزنطي معلق على جرف صخري.",
+   "summaryEn": "Byzantine monastery clinging to a cliff.",
+   "description": "دير يوناني أرثوذكسي محفور في جرف فوق وادٍ أخضر قرب طرابزون، بكنيسة صخرية جدارياتها ملونة وقناة ماء حجرية.",
+   "history": "تأسس في القرن الرابع وازدهر في عهد إمبراطورية طرابزون، ورُمم وفتح للزوار.",
+   "importance": "أشهر معالم البحر الأسود التركي.",
+   "facts": [
+    "على جرف بارتفاع نحو 300 متر فوق الوادي",
+    "جداريات بيزنطية ملونة",
+    "قرب طرابزون"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Sumela_Monastery_01.jpg/1280px-Sumela_Monastery_01.jpg",
+     "author": "BSRF",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sumela_Monastery_01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/S%C3%BCmela_Manast%C4%B1r%C4%B1_2014-7.jpg/1280px-S%C3%BCmela_Manast%C4%B1r%C4%B1_2014-7.jpg",
+     "author": "Hamdigumus",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:S%C3%BCmela_Manast%C4%B1r%C4%B1_2014-7.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sumela_Monastery_04.jpg/1280px-Sumela_Monastery_04.jpg",
+     "author": "BSRF",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sumela_Monastery_04.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Sümela Monastery",
+     "url": "https://en.wikipedia.org/wiki/Sumela_Monastery"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-ani",
+   "type": "landmark",
+   "name": "أطلال آني",
+   "nameEn": "Ruins of Ani",
+   "region": "شرق الأناضول",
+   "regionEn": "Eastern Anatolia",
+   "city": "قارص",
+   "cityEn": "Kars",
+   "category": "أثري",
+   "lat": 40.507,
+   "lng": 43.573,
+   "summary": "مدينة الألف كنيسة على حدود أرمينيا.",
+   "summaryEn": "City of a thousand churches on the Armenian border.",
+   "description": "أطلال عاصمة أرمنية بكنائس حجرية وكاتدرائية ومسجد سلجوقي وأسوار، على هضبة يطل عليها وادي أخوريان الفاصل مع أرمينيا.",
+   "history": "ازدهرت آني في القرنين العاشر والحادي عشر مدينة تجارية عظمى ثم هجرت بعد زلزال وغزوات.",
+   "importance": "تراث عالمي ومدينة أشباح مهيبة في الشرق.",
+   "facts": [
+    "كاتدرائية آني الشهيرة",
+    "أول مسجد سلجوقي في الأناضول",
+    "على وادي الحدود مع أرمينيا"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ani_ruins_and_rainbow.jpg/1280px-Ani_ruins_and_rainbow.jpg",
+     "author": "Panegyrics of Granovetter",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ani_ruins_and_rainbow.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Church_of_the_Holy_Redeemer_-_Ani_Ruins.jpg/1280px-Church_of_the_Holy_Redeemer_-_Ani_Ruins.jpg",
+     "author": "Panegyrics of Granovetter",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Redeemer_-_Ani_Ruins.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Ani_Harabeleri.jpg/1280px-Ani_Harabeleri.jpg",
+     "author": "Oktay Bölükbaşı",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ani_Harabeleri.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Ruins of Ani",
+     "url": "https://en.wikipedia.org/wiki/Ani"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-ishak-pasha",
+   "type": "landmark",
+   "name": "قصر إسحاق باشا",
+   "nameEn": "İshak Pasha Palace",
+   "region": "شرق الأناضول",
+   "regionEn": "Eastern Anatolia",
+   "city": "دوغو بايزيد",
+   "cityEn": "Doğubayazıt",
+   "category": "قصر",
+   "lat": 39.52,
+   "lng": 44.129,
+   "summary": "قصر عثماني على طريق الحرير قرب آرارات.",
+   "summaryEn": "Ottoman palace on the Silk Road near Ararat.",
+   "description": "قصر حجري مزخرف ببوابات منحوتة ومسجد وحريم وحمامات على تل يطل على دوغو بايزيد وسهل آرارات، آخر قصور العهد العثماني الكلاسيكي.",
+   "history": "بُني بين 1685 و1784 لأمراء محليين على طريق التجارة مع إيران.",
+   "importance": "جوهرة العمارة العثمانية في شرق الأناضول.",
+   "facts": [
+    "بوابات حجرية منحوتة بدقة",
+    "يطل على سهل آرارات",
+    "من القرن الثامن عشر"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/00_2404_Ishak_Pasha_Palace_-_Turkey.jpg/1280px-00_2404_Ishak_Pasha_Palace_-_Turkey.jpg",
+     "author": "W. Bulach",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:00_2404_Ishak_Pasha_Palace_-_Turkey.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Do%C4%9Fubayaz%C4%B1t%2C_palazzo_di_ishak_pasha%2C_1685-1784%2C_veduta_esterna_09.jpg/1280px-Do%C4%9Fubayaz%C4%B1t%2C_palazzo_di_ishak_pasha%2C_1685-1784%2C_veduta_esterna_09.jpg",
+     "author": "Francesco Bini",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Do%C4%9Fubayaz%C4%B1t%2C_palazzo_di_ishak_pasha%2C_1685-1784%2C_veduta_esterna_09.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Do%C4%9Fubayaz%C4%B1t%2C_palazzo_di_ishak_pasha%2C_1685-1784%2C_veduta_esterna_01.jpg/1280px-Do%C4%9Fubayaz%C4%B1t%2C_palazzo_di_ishak_pasha%2C_1685-1784%2C_veduta_esterna_01.jpg",
+     "author": "Francesco Bini",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Do%C4%9Fubayaz%C4%B1t%2C_palazzo_di_ishak_pasha%2C_1685-1784%2C_veduta_esterna_01.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – İshak Pasha Palace",
+     "url": "https://en.wikipedia.org/wiki/%C4%B0shak_Pasha_Palace"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-akdamar",
+   "type": "landmark",
+   "name": "كنيسة أختامار وبحيرة وان",
+   "nameEn": "Akdamar Church and Lake Van",
+   "region": "شرق الأناضول",
+   "regionEn": "Eastern Anatolia",
+   "city": "وان",
+   "cityEn": "Van",
+   "category": "ديني",
+   "lat": 38.341,
+   "lng": 43.034,
+   "summary": "كنيسة أرمنية منحوتة على جزيرة في وان.",
+   "summaryEn": "Carved Armenian church on a Lake Van island.",
+   "description": "كنيسة الصليب المقدس على جزيرة أختامار بواجهات منحوتة بقصص الكتاب المقدس، تصلها قوارب من شاطئ بحيرة وان المالحة الكبرى.",
+   "history": "بناها الملك الأرمني غاغيك الأول عام 921 عاصمة جزيرية لمملكته.",
+   "importance": "أجمل كنائس الأرمن في تركيا وتراث بحيرة وان.",
+   "facts": [
+    "نقوش حجرية كتابية على الواجهات",
+    "جزيرة في بحيرة وان",
+    "من عام 921"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Lake_Van_and_cathedral_of_the_Holy_Cross.jpg/1280px-Lake_Van_and_cathedral_of_the_Holy_Cross.jpg",
+     "author": "Armenak Margarian",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Van_and_cathedral_of_the_Holy_Cross.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/00_0390_Lake_Van%2C_church_on_Akdamar_Island.jpg/1280px-00_0390_Lake_Van%2C_church_on_Akdamar_Island.jpg",
+     "author": "W. Bulach",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:00_0390_Lake_Van%2C_church_on_Akdamar_Island.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/10th-Century_Akdamar_Church_%28Akdamar_Kilisesi%29_-_Lake_Van_-_Turkey_-_02.jpg/1280px-10th-Century_Akdamar_Church_%28Akdamar_Kilisesi%29_-_Lake_Van_-_Turkey_-_02.jpg",
+     "author": "Adam Jones",
+     "license": "CC BY-SA 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:10th-Century_Akdamar_Church_%28Akdamar_Kilisesi%29_-_Lake_Van_-_Turkey_-_02.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Akdamar Church and Lake Van",
+     "url": "https://en.wikipedia.org/wiki/Akdamar_Island"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "tr-pera-palace",
+   "type": "hotel",
+   "name": "فندق بيرا بالاس إسطنبول",
+   "nameEn": "Pera Palace Hotel Istanbul",
+   "region": "إسطنبول",
+   "regionEn": "Istanbul",
+   "city": "إسطنبول",
+   "cityEn": "Istanbul",
+   "category": "فندق",
+   "lat": 41.026,
+   "lng": 28.974,
+   "summary": "فندق تاريخي في بيوغلو منذ 1892.",
+   "summaryEn": "Historic Beyoğlu hotel since 1892.",
+   "description": "يقع فندق بيرا بالاس إسطنبول في إسطنبول ضمن منطقة إسطنبول. فندق قطار الشرق السريع الأسطوري، نزلت فيه أغاثا كريستي وكتبت روايتها، بغرف تاريخية ومصعد خشبي عتيق. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في إسطنبول يستقبل زوار منطقة إسطنبول.",
+   "importance": "خيار إقامة لزوار إسطنبول ومعالم إسطنبول.",
+   "facts": [
+    "يقع في إسطنبول",
+    "ضمن منطقة إسطنبول",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Pera_Palace_Hotel_-_panoramio.jpg/1280px-Pera_Palace_Hotel_-_panoramio.jpg",
+     "author": "Mister No",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pera_Palace_Hotel_-_panoramio.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Pera_Palace_Hotel_Jumeirah_-_panoramio.jpg/1280px-Pera_Palace_Hotel_Jumeirah_-_panoramio.jpg",
+     "author": "qwesy qwesy",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Pera_Palace_Hotel_Jumeirah_-_panoramio.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Istanbul",
+     "url": "https://en.wikipedia.org/wiki/Istanbul"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-ciragan-palace",
+   "type": "hotel",
+   "name": "قصر تشيراغان كمبينسكي إسطنبول",
+   "nameEn": "Çırağan Palace Kempinski Istanbul",
+   "region": "إسطنبول",
+   "regionEn": "Istanbul",
+   "city": "إسطنبول",
+   "cityEn": "Istanbul",
+   "category": "فندق",
+   "lat": 41.043,
+   "lng": 29.017,
+   "summary": "قصر عثماني على البوسفور.",
+   "summaryEn": "Ottoman palace on the Bosphorus.",
+   "description": "يقع قصر تشيراغان كمبينسكي إسطنبول في إسطنبول ضمن منطقة إسطنبول. قصر سلطاني رخامي على ضفة البوسفور صار فندقاً فاخراً بمسبح يطل على المضيق. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في إسطنبول يستقبل زوار منطقة إسطنبول.",
+   "importance": "خيار إقامة لزوار إسطنبول ومعالم إسطنبول.",
+   "facts": [
+    "يقع في إسطنبول",
+    "ضمن منطقة إسطنبول",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Istanbul_asv2020-02_img59_%C3%87%C4%B1ra%C4%9Fan_Palace.jpg/1280px-Istanbul_asv2020-02_img59_%C3%87%C4%B1ra%C4%9Fan_Palace.jpg",
+     "author": "A.Savin",
+     "license": "FAL",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Istanbul_asv2020-02_img59_%C3%87%C4%B1ra%C4%9Fan_Palace.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Istanbul",
+     "url": "https://en.wikipedia.org/wiki/Istanbul"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-four-seasons-sultanahmet",
+   "type": "hotel",
+   "name": "فندق فور سيزونز السلطان أحمد",
+   "nameEn": "Four Seasons Hotel Istanbul at Sultanahmet",
+   "region": "إسطنبول",
+   "regionEn": "Istanbul",
+   "city": "إسطنبول",
+   "cityEn": "Istanbul",
+   "category": "فندق",
+   "lat": 41.007,
+   "lng": 28.979,
+   "summary": "فندق في سجن عثماني سابق قرب آيا صوفيا.",
+   "summaryEn": "Hotel in a former Ottoman prison near Hagia Sophia.",
+   "description": "يقع فندق فور سيزونز السلطان أحمد في إسطنبول ضمن منطقة إسطنبول. مبنى أصفر تاريخي بين آيا صوفيا والجامع الأزرق بحديقة داخلية هادئة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في إسطنبول يستقبل زوار منطقة إسطنبول.",
+   "importance": "خيار إقامة لزوار إسطنبول ومعالم إسطنبول.",
+   "facts": [
+    "يقع في إسطنبول",
+    "ضمن منطقة إسطنبول",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Four_Seasons_Hotel_Istanbul_at_Sultanahmet_-_panoramio.jpg/1280px-Four_Seasons_Hotel_Istanbul_at_Sultanahmet_-_panoramio.jpg",
+     "author": "Николай Максимович",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_Istanbul_at_Sultanahmet_-_panoramio.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Istanbul",
+     "url": "https://en.wikipedia.org/wiki/Istanbul"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-museum-hotel-cappadocia",
+   "type": "hotel",
+   "name": "فندق المتحف كابادوكيا",
+   "nameEn": "Museum Hotel Cappadocia",
+   "region": "كابادوكيا",
+   "regionEn": "Cappadocia",
+   "city": "أوتش حصار",
+   "cityEn": "Uçhisar",
+   "category": "فندق",
+   "lat": 38.63,
+   "lng": 34.805,
+   "summary": "فندق كهفي فاخر في أوتش حصار.",
+   "summaryEn": "Luxury cave hotel in Uçhisar.",
+   "description": "يقع فندق المتحف كابادوكيا في أوتش حصار ضمن منطقة كابادوكيا. غرف محفورة في الصخر بإطلالة على وديان كابادوكيا وقلعة أوتش حصار، من أوائل فنادق الكهوف الفاخرة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أوتش حصار يستقبل زوار منطقة كابادوكيا.",
+   "importance": "خيار إقامة لزوار أوتش حصار ومعالم كابادوكيا.",
+   "facts": [
+    "يقع في أوتش حصار",
+    "ضمن منطقة كابادوكيا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Cappadocia",
+     "url": "https://en.wikipedia.org/wiki/Cappadocia"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-argos-cappadocia",
+   "type": "hotel",
+   "name": "فندق أرغوس كابادوكيا",
+   "nameEn": "Argos in Cappadocia",
+   "region": "كابادوكيا",
+   "regionEn": "Cappadocia",
+   "city": "أوتش حصار",
+   "cityEn": "Uçhisar",
+   "category": "فندق",
+   "lat": 38.632,
+   "lng": 34.802,
+   "summary": "فندق كهفي في قرية أوتش حصار القديمة.",
+   "summaryEn": "Cave hotel in old Uçhisar village.",
+   "description": "يقع فندق أرغوس كابادوكيا في أوتش حصار ضمن منطقة كابادوكيا. بيوت وكهوف تاريخية مرممة بأنفاق وسراديب قديمة وإطلالة وادٍ واسعة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أوتش حصار يستقبل زوار منطقة كابادوكيا.",
+   "importance": "خيار إقامة لزوار أوتش حصار ومعالم كابادوكيا.",
+   "facts": [
+    "يقع في أوتش حصار",
+    "ضمن منطقة كابادوكيا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Cappadocia",
+     "url": "https://en.wikipedia.org/wiki/Cappadocia"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-rixos-antalya",
+   "type": "hotel",
+   "name": "فندق ريكسوس بريميوم أنطاليا",
+   "nameEn": "Rixos Premium Antalya",
+   "region": "أنطاليا والمتوسط",
+   "regionEn": "Antalya and the Mediterranean",
+   "city": "أنطاليا",
+   "cityEn": "Antalya",
+   "category": "فندق",
+   "lat": 36.85,
+   "lng": 30.76,
+   "summary": "منتجع على شاطئ لارا بأنطاليا.",
+   "summaryEn": "Resort on Lara beach, Antalya.",
+   "description": "يقع فندق ريكسوس بريميوم أنطاليا في أنطاليا ضمن منطقة أنطاليا والمتوسط. منتجع كبير على شاطئ لارا الرملي قرب المدينة القديمة والمطار. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أنطاليا يستقبل زوار منطقة أنطاليا والمتوسط.",
+   "importance": "خيار إقامة لزوار أنطاليا ومعالم أنطاليا والمتوسط.",
+   "facts": [
+    "يقع في أنطاليا",
+    "ضمن منطقة أنطاليا والمتوسط",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Antalya",
+     "url": "https://en.wikipedia.org/wiki/Antalya"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-swissotel-izmir",
+   "type": "hotel",
+   "name": "فندق سويس أوتيل بيوك إفس إزمير",
+   "nameEn": "Swissôtel Büyük Efes İzmir",
+   "region": "بحر إيجه",
+   "regionEn": "Aegean",
+   "city": "إزمير",
+   "cityEn": "İzmir",
+   "category": "فندق",
+   "lat": 38.43,
+   "lng": 27.138,
+   "summary": "فندق تاريخي قرب كورنيش إزمير.",
+   "summaryEn": "Historic hotel near İzmir’s Kordon.",
+   "description": "يقع فندق سويس أوتيل بيوك إفس إزمير في إزمير ضمن منطقة بحر إيجه. فندق بيوك إفس العريق بحدائق واسعة قرب الكورنيش وبرج الساعة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في إزمير يستقبل زوار منطقة بحر إيجه.",
+   "importance": "خيار إقامة لزوار إزمير ومعالم بحر إيجه.",
+   "facts": [
+    "يقع في إزمير",
+    "ضمن منطقة بحر إيجه",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Swiss%C3%B4tel_B%C3%BCy%C3%BCk_Efes%2C_2008.jpg/1280px-Swiss%C3%B4tel_B%C3%BCy%C3%BCk_Efes%2C_2008.jpg",
+     "author": "ugur onder bozkurt",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Swiss%C3%B4tel_B%C3%BCy%C3%BCk_Efes,_2008.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – İzmir",
+     "url": "https://en.wikipedia.org/wiki/%C4%B0zmir"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "tr-divan-ankara",
+   "type": "hotel",
+   "name": "فندق ديفان أنقرة",
+   "nameEn": "Divan Ankara Hotel",
+   "region": "أنقرة والوسط",
+   "regionEn": "Ankara and Central Anatolia",
+   "city": "أنقرة",
+   "cityEn": "Ankara",
+   "category": "فندق",
+   "lat": 39.9,
+   "lng": 32.86,
+   "summary": "فندق أعمال في تشانكايا بأنقرة.",
+   "summaryEn": "Business hotel in Çankaya, Ankara.",
+   "description": "يقع فندق ديفان أنقرة في أنقرة ضمن منطقة أنقرة والوسط. فندق سلسلة ديفان التركية في حي تشانكايا قرب السفارات والوزارات. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أنقرة يستقبل زوار منطقة أنقرة والوسط.",
+   "importance": "خيار إقامة لزوار أنقرة ومعالم أنقرة والوسط.",
+   "facts": [
+    "يقع في أنقرة",
+    "ضمن منطقة أنقرة والوسط",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Ankara",
+     "url": "https://en.wikipedia.org/wiki/Ankara"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "tr-turk-fatih-tutak-istanbul",
+   "type": "restaurant",
+   "name": "مطعم تورك فاتح توتاك",
+   "nameEn": "TURK Fatih Tutak",
+   "region": "إسطنبول",
+   "regionEn": "Istanbul",
+   "city": "إسطنبول",
+   "cityEn": "Istanbul",
+   "category": "مطبخ تركي معاصر",
+   "cuisine": "مطبخ تركي معاصر",
+   "cuisineEn": "Contemporary Turkish",
+   "lat": 41.06,
+   "lng": 28.982,
+   "summary": "مطبخ تركي معاصر في حي بومونتي بإسطنبول، مدرج في دليل ميشلان.",
+   "summaryEn": "Contemporary Turkish kitchen in Bomonti, Istanbul, listed in the MICHELIN Guide.",
+   "description": "يقع مطعم تورك فاتح توتاك في إسطنبول ضمن منطقة إسطنبول، ويقدم مطبخ تركي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في إسطنبول يستقبل زوار منطقة إسطنبول.",
+   "importance": "خيار طعام موثق لزوار إسطنبول ومعالم إسطنبول.",
+   "facts": [
+    "يقع في إسطنبول",
+    "المطبخ: مطبخ تركي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Türkiye — starred restaurants list",
+     "url": "https://travelatelier.com/destination/turkey/michelin-restaurants/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "tr-mikla-istanbul",
+   "type": "restaurant",
+   "name": "مطعم ميكلا",
+   "nameEn": "Mikla",
+   "region": "إسطنبول",
+   "regionEn": "Istanbul",
+   "city": "إسطنبول",
+   "cityEn": "Istanbul",
+   "category": "مطبخ أناضولي جديد",
+   "cuisine": "مطبخ أناضولي جديد",
+   "cuisineEn": "New Anatolian",
+   "lat": 41.031,
+   "lng": 28.975,
+   "summary": "مطبخ أناضولي جديد في بيوغلو بإسطنبول، مدرج في دليل ميشلان.",
+   "summaryEn": "New Anatolian kitchen in Beyoğlu, Istanbul, listed in the MICHELIN Guide.",
+   "description": "يقع مطعم ميكلا في إسطنبول ضمن منطقة إسطنبول، ويقدم مطبخ أناضولي جديد. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في إسطنبول يستقبل زوار منطقة إسطنبول.",
+   "importance": "خيار طعام موثق لزوار إسطنبول ومعالم إسطنبول.",
+   "facts": [
+    "يقع في إسطنبول",
+    "المطبخ: مطبخ أناضولي جديد",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Türkiye — starred restaurants list",
+     "url": "https://travelatelier.com/destination/turkey/michelin-restaurants/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "tr-neolokal-istanbul",
+   "type": "restaurant",
+   "name": "مطعم نيولوكل",
+   "nameEn": "Neolokal",
+   "region": "إسطنبول",
+   "regionEn": "Istanbul",
+   "city": "إسطنبول",
+   "cityEn": "Istanbul",
+   "category": "مطبخ أناضولي معاصر",
+   "cuisine": "مطبخ أناضولي معاصر",
+   "cuisineEn": "Contemporary Anatolian",
+   "lat": 41.025,
+   "lng": 28.974,
+   "summary": "مطبخ أناضولي معاصر في كاراكوي بإسطنبول، مدرج في دليل ميشلان.",
+   "summaryEn": "Contemporary Anatolian kitchen in Karaköy, Istanbul, listed in the MICHELIN Guide.",
+   "description": "يقع مطعم نيولوكل في إسطنبول ضمن منطقة إسطنبول، ويقدم مطبخ أناضولي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في إسطنبول يستقبل زوار منطقة إسطنبول.",
+   "importance": "خيار طعام موثق لزوار إسطنبول ومعالم إسطنبول.",
+   "facts": [
+    "يقع في إسطنبول",
+    "المطبخ: مطبخ أناضولي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "MICHELIN Guide Türkiye — starred restaurants list",
+     "url": "https://travelatelier.com/destination/turkey/michelin-restaurants/"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "الليرة التركية (TRY)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
 }

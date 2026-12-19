@@ -1,1906 +1,1906 @@
 {
-  "code": "th",
-  "name": "تايلاند",
-  "nameEn": "Thailand",
-  "capital": "بانكوك",
-  "capitalEn": "Bangkok",
-  "currency": "البات التايلاندي (THB)",
-  "language": "التايلاندية",
-  "tagline": "معابد ذهبية وجزر فيروزية وابتسامة سيام",
-  "taglineEn": "Golden temples, turquoise islands and the Siamese smile",
-  "about": "تايلاند مملكة في جنوب شرق آسيا عاصمتها بانكوك، عملتها البات ولغتها التايلاندية. لم تُستعمر قط، وفيها القصر الكبير ومعابد وات أرون ووات فو، وعواصم قديمة أيوتايا وسوخوثاي تراثاً عالمياً، وجبال الشمال في تشيانغ ماي، وجزر بحر أندامان بوكيت وكرابي وفي في وشواطئ خليج تايلاند، بمطبخ عالمي وضيافة شهيرة.",
-  "aboutEn": "Thailand is a Southeast Asian kingdom whose capital is Bangkok, currency the baht and language Thai. Never colonised, it holds the Grand Palace, Wat Arun and Wat Pho, World Heritage Ayutthaya and Sukhothai, northern Chiang Mai mountains, Andaman Phuket, Krabi and Phi Phi islands and Gulf beaches.",
-  "heritage": [
+ "code": "th",
+ "name": "تايلاند",
+ "nameEn": "Thailand",
+ "capital": "بانكوك",
+ "capitalEn": "Bangkok",
+ "currency": "البات التايلاندي (THB)",
+ "language": "التايلاندية",
+ "tagline": "معابد ذهبية وجزر فيروزية وابتسامة سيام",
+ "taglineEn": "Golden temples, turquoise islands and the Siamese smile",
+ "about": "تايلاند مملكة في جنوب شرق آسيا عاصمتها بانكوك، عملتها البات ولغتها التايلاندية. لم تُستعمر قط، وفيها القصر الكبير ومعابد وات أرون ووات فو، وعواصم قديمة أيوتايا وسوخوثاي تراثاً عالمياً، وجبال الشمال في تشيانغ ماي، وجزر بحر أندامان بوكيت وكرابي وفي في وشواطئ خليج تايلاند، بمطبخ عالمي وضيافة شهيرة.",
+ "aboutEn": "Thailand is a Southeast Asian kingdom whose capital is Bangkok, currency the baht and language Thai. Never colonised, it holds the Grand Palace, Wat Arun and Wat Pho, World Heritage Ayutthaya and Sukhothai, northern Chiang Mai mountains, Andaman Phuket, Krabi and Phi Phi islands and Gulf beaches.",
+ "heritage": [
+  {
+   "title": "المعابد البوذية الذهبية",
+   "text": "وات فرا كايو ووات أرون ووات فو في بانكوك، ودوي سوتيب في الشمال، بستوبات ذهبية ونقوش راماكيين."
+  },
+  {
+   "title": "الزي التقليدي",
+   "text": "تشوت تاي الحريري المزخرف للمناسبات، وأزياء اللانا الشمالية والسارونغ الجنوبي."
+  },
+  {
+   "title": "الأكلات التايلاندية",
+   "text": "باد تاي وتوم يم وخاو سوي وكاري الجنوب الحار، مطبخ حار حامض حلو شهير عالمياً."
+  },
+  {
+   "title": "العواصم القديمة",
+   "text": "سوخوثاي أول عاصمة ومهد الأبجدية، وأيوتايا عاصمة سيام العظمى، وكلتاهما تراث عالمي."
+  },
+  {
+   "title": "الجزر والشواطئ",
+   "text": "بوكيت وكرابي وفي في في أندامان، وساموي وفانغان في الخليج، بجروف جيرية وشعاب مرجانية."
+  },
+  {
+   "title": "المهرجانات",
+   "text": "سونغكران رأس السنة المائية ولوي كراثونغ فوانيس الأنهار والسماء في تشيانغ ماي."
+  }
+ ],
+ "sources": [
+  {
+   "name": "UNESCO – Thailand",
+   "url": "https://whc.unesco.org/en/statesparties/th"
+  },
+  {
+   "name": "Tourism Authority of Thailand",
+   "url": "https://www.tourismthailand.org/"
+  },
+  {
+   "name": "Wikipedia – Thailand",
+   "url": "https://en.wikipedia.org/wiki/Thailand"
+  }
+ ],
+ "gallery": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Grand_Palace_at_a_night_in_Bangkok.jpg/1280px-Grand_Palace_at_a_night_in_Bangkok.jpg",
+   "author": "Theerapon Bunnak",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Palace_at_a_night_in_Bangkok.jpg",
+   "placeName": "القصر الكبير ووات فرا كايو"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Wat_Arun_2020.jpg/1280px-Wat_Arun_2020.jpg",
+   "author": "Jean pierre Grosset",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Arun_2020.jpg",
+   "placeName": "معبد وات أرون"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_%282%29.jpg/1280px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_%282%29.jpg",
+   "author": "กสิณธร ราชโอรส",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_(2).jpg",
+   "placeName": "معبد وات فو وبوذا المضطجع"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/02d_Wat_Mahathat_%28NgnL%29-08461.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08461.jpg",
+   "author": "No(0)GoodNamesLeft",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08461.jpg",
+   "placeName": "وات ماهاثات أيوتايا"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Wat_Doi_Suthep_09.jpg/1280px-Wat_Doi_Suthep_09.jpg",
+   "author": "ErwinMeier",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Doi_Suthep_09.jpg",
+   "placeName": "معبد دوي سوتيب"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Wat_Chedi_Luang_at_night%2C_Chiang_Mai%2C_Thailand.jpg/1280px-Wat_Chedi_Luang_at_night%2C_Chiang_Mai%2C_Thailand.jpg",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Chedi_Luang_at_night,_Chiang_Mai,_Thailand.jpg",
+   "placeName": "وات تشيدي لوانغ"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Wat_Si_Chum_02.jpg/1280px-Wat_Si_Chum_02.jpg",
+   "author": "Kittipong khunnen",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Si_Chum_02.jpg",
+   "placeName": "منتزه سوخوثاي التاريخي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Big_Buddha_01.jpg/1280px-Big_Buddha_01.jpg",
+   "author": "Christophe95",
+   "license": "CC BY-SA 4.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Buddha_01.jpg",
+   "placeName": "بوذا بوكيت الكبير"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Railay_Beach_5.jpg/1280px-Railay_Beach_5.jpg",
+   "author": "kallerna",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Railay_Beach_5.jpg",
+   "placeName": "شاطئ رايلي"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ko_Phi_Phi_after_sunset%2C_preparing_for_the_night.JPG/1280px-Ko_Phi_Phi_after_sunset%2C_preparing_for_the_night.JPG",
+   "author": "Htkava",
+   "license": "CC BY-SA 3.0",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Ko_Phi_Phi_after_sunset,_preparing_for_the_night.JPG",
+   "placeName": "جزر في في وخليج مايا"
+  }
+ ],
+ "regions": [
+  {
+   "name": "بانكوك",
+   "nameEn": "Bangkok",
+   "capital": "بانكوك",
+   "capitalEn": "Bangkok",
+   "about": "عاصمة تايلاند وأكبر مدنها على نهر تشاو فرايا، فيها القصر الكبير ومعابد وات أرون ووات فو والقنوات والأسواق الليلية وناطحات السحاب.",
+   "lat": 13.7563,
+   "lng": 100.5018,
+   "tagline": "مدينة الملائكة على تشاو فرايا",
+   "taglineEn": "City of angels on the Chao Phraya",
+   "images": [
     {
-      "title": "المعابد البوذية الذهبية",
-      "text": "وات فرا كايو ووات أرون ووات فو في بانكوك، ودوي سوتيب في الشمال، بستوبات ذهبية ونقوش راماكيين."
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Grand_Palace_at_a_night_in_Bangkok.jpg/1280px-Grand_Palace_at_a_night_in_Bangkok.jpg",
+     "author": "Theerapon Bunnak",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Palace_at_a_night_in_Bangkok.jpg",
+     "placeName": "القصر الكبير ووات فرا كايو"
     },
     {
-      "title": "الزي التقليدي",
-      "text": "تشوت تاي الحريري المزخرف للمناسبات، وأزياء اللانا الشمالية والسارونغ الجنوبي."
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Wat_Arun_2020.jpg/1280px-Wat_Arun_2020.jpg",
+     "author": "Jean pierre Grosset",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Arun_2020.jpg",
+     "placeName": "معبد وات أرون"
     },
     {
-      "title": "الأكلات التايلاندية",
-      "text": "باد تاي وتوم يم وخاو سوي وكاري الجنوب الحار، مطبخ حار حامض حلو شهير عالمياً."
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_%282%29.jpg/1280px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_%282%29.jpg",
+     "author": "กสิณธร ราชโอรส",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_(2).jpg",
+     "placeName": "معبد وات فو وبوذا المضطجع"
     },
     {
-      "title": "العواصم القديمة",
-      "text": "سوخوثاي أول عاصمة ومهد الأبجدية، وأيوتايا عاصمة سيام العظمى، وكلتاهما تراث عالمي."
-    },
-    {
-      "title": "الجزر والشواطئ",
-      "text": "بوكيت وكرابي وفي في في أندامان، وساموي وفانغان في الخليج، بجروف جيرية وشعاب مرجانية."
-    },
-    {
-      "title": "المهرجانات",
-      "text": "سونغكران رأس السنة المائية ولوي كراثونغ فوانيس الأنهار والسماء في تشيانغ ماي."
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/The_Grand_Palace_%40_Bangkok.jpg/1280px-The_Grand_Palace_%40_Bangkok.jpg",
+     "author": "Kevin Poh",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Grand_Palace_@_Bangkok.jpg",
+     "placeName": "القصر الكبير ووات فرا كايو"
     }
-  ],
-  "sources": [
-    {
-      "name": "UNESCO – Thailand",
-      "url": "https://whc.unesco.org/en/statesparties/th"
+   ],
+   "culture": {
+    "clothing": {
+     "title": "تشوت تاي",
+     "text": "الزي التايلاندي التقليدي تشوت تاي بالحرير المزخرف في المناسبات والاحتفالات."
     },
-    {
-      "name": "Tourism Authority of Thailand",
-      "url": "https://www.tourismthailand.org/"
-    },
-    {
-      "name": "Wikipedia – Thailand",
-      "url": "https://en.wikipedia.org/wiki/Thailand"
+    "food": {
+     "title": "باد تاي وتوم يم",
+     "text": "نودلز باد تاي وحساء توم يم الحار الحامض من أشهر أطباق العاصمة العالمية."
     }
-  ],
-  "gallery": [
+   }
+  },
+  {
+   "name": "أيوتايا",
+   "nameEn": "Ayutthaya",
+   "capital": "أيوتايا",
+   "capitalEn": "Ayutthaya",
+   "about": "عاصمة سيام القديمة على جزيرة نهرية شمال بانكوك، أطلال معابد وقصور وبوذا في جذور شجرة، موقع تراث عالمي.",
+   "lat": 14.3532,
+   "lng": 100.5684,
+   "tagline": "عاصمة سيام القديمة وتراثها العالمي",
+   "taglineEn": "Old Siamese capital and World Heritage",
+   "images": [
     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Grand_Palace_at_a_night_in_Bangkok.jpg/1280px-Grand_Palace_at_a_night_in_Bangkok.jpg",
-      "author": "Theerapon Bunnak",
-      "license": "CC BY-SA 4.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Palace_at_a_night_in_Bangkok.jpg",
-      "placeName": "القصر الكبير ووات فرا كايو"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/02d_Wat_Mahathat_%28NgnL%29-08461.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08461.jpg",
+     "author": "No(0)GoodNamesLeft",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08461.jpg",
+     "placeName": "وات ماهاثات أيوتايا"
     },
     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Wat_Arun_2020.jpg/1280px-Wat_Arun_2020.jpg",
-      "author": "Jean pierre Grosset",
-      "license": "CC BY-SA 4.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Arun_2020.jpg",
-      "placeName": "معبد وات أرون"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/02d_Wat_Mahathat_%28NgnL%29-08463.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08463.jpg",
+     "author": "No(0)GoodNamesLeft",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08463.jpg",
+     "placeName": "وات ماهاثات أيوتايا"
     },
     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_%282%29.jpg/1280px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_%282%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 3.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_(2).jpg",
-      "placeName": "معبد وات فو وبوذا المضطجع"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/02d_Wat_Mahathat_%28NgnL%29-08461.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08461.jpg",
-      "author": "No(0)GoodNamesLeft",
-      "license": "CC BY-SA 4.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08461.jpg",
-      "placeName": "وات ماهاثات أيوتايا"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Wat_Doi_Suthep_09.jpg/1280px-Wat_Doi_Suthep_09.jpg",
-      "author": "ErwinMeier",
-      "license": "CC BY-SA 4.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Doi_Suthep_09.jpg",
-      "placeName": "معبد دوي سوتيب"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Wat_Chedi_Luang_at_night%2C_Chiang_Mai%2C_Thailand.jpg/1280px-Wat_Chedi_Luang_at_night%2C_Chiang_Mai%2C_Thailand.jpg",
-      "author": "Vyacheslav Argenberg",
-      "license": "CC BY 4.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Chedi_Luang_at_night,_Chiang_Mai,_Thailand.jpg",
-      "placeName": "وات تشيدي لوانغ"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Wat_Si_Chum_02.jpg/1280px-Wat_Si_Chum_02.jpg",
-      "author": "Kittipong khunnen",
-      "license": "CC BY-SA 3.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Si_Chum_02.jpg",
-      "placeName": "منتزه سوخوثاي التاريخي"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Big_Buddha_01.jpg/1280px-Big_Buddha_01.jpg",
-      "author": "Christophe95",
-      "license": "CC BY-SA 4.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Buddha_01.jpg",
-      "placeName": "بوذا بوكيت الكبير"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Railay_Beach_5.jpg/1280px-Railay_Beach_5.jpg",
-      "author": "kallerna",
-      "license": "CC BY-SA 3.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Railay_Beach_5.jpg",
-      "placeName": "شاطئ رايلي"
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ko_Phi_Phi_after_sunset%2C_preparing_for_the_night.JPG/1280px-Ko_Phi_Phi_after_sunset%2C_preparing_for_the_night.JPG",
-      "author": "Htkava",
-      "license": "CC BY-SA 3.0",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ko_Phi_Phi_after_sunset,_preparing_for_the_night.JPG",
-      "placeName": "جزر في في وخليج مايا"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/02d_Wat_Mahathat_%28NgnL%29-08471.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08471.jpg",
+     "author": "No(0)GoodNamesLeft",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08471.jpg",
+     "placeName": "وات ماهاثات أيوتايا"
     }
-  ],
-  "regions": [
-    {
-      "name": "بانكوك",
-      "nameEn": "Bangkok",
-      "capital": "بانكوك",
-      "capitalEn": "Bangkok",
-      "about": "عاصمة تايلاند وأكبر مدنها على نهر تشاو فرايا، فيها القصر الكبير ومعابد وات أرون ووات فو والقنوات والأسواق الليلية وناطحات السحاب.",
-      "lat": 13.7563,
-      "lng": 100.5018,
-      "tagline": "مدينة الملائكة على تشاو فرايا",
-      "taglineEn": "City of angels on the Chao Phraya",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Grand_Palace_at_a_night_in_Bangkok.jpg/1280px-Grand_Palace_at_a_night_in_Bangkok.jpg",
-          "author": "Theerapon Bunnak",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Palace_at_a_night_in_Bangkok.jpg",
-          "placeName": "القصر الكبير ووات فرا كايو"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Wat_Arun_2020.jpg/1280px-Wat_Arun_2020.jpg",
-          "author": "Jean pierre Grosset",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Arun_2020.jpg",
-          "placeName": "معبد وات أرون"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_%282%29.jpg/1280px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_%282%29.jpg",
-          "author": "กสิณธร ราชโอรส",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_(2).jpg",
-          "placeName": "معبد وات فو وبوذا المضطجع"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/The_Grand_Palace_%40_Bangkok.jpg/1280px-The_Grand_Palace_%40_Bangkok.jpg",
-          "author": "Kevin Poh",
-          "license": "CC BY 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Grand_Palace_@_Bangkok.jpg",
-          "placeName": "القصر الكبير ووات فرا كايو"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "تشوت تاي",
-          "text": "الزي التايلاندي التقليدي تشوت تاي بالحرير المزخرف في المناسبات والاحتفالات."
-        },
-        "food": {
-          "title": "باد تاي وتوم يم",
-          "text": "نودلز باد تاي وحساء توم يم الحار الحامض من أشهر أطباق العاصمة العالمية."
-        }
-      }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "تشوت تاي التقليدي",
+     "text": "حرير تايلاندي ملون يُلبس في المهرجانات وزيارة المعابد التاريخية."
     },
-    {
-      "name": "أيوتايا",
-      "nameEn": "Ayutthaya",
-      "capital": "أيوتايا",
-      "capitalEn": "Ayutthaya",
-      "about": "عاصمة سيام القديمة على جزيرة نهرية شمال بانكوك، أطلال معابد وقصور وبوذا في جذور شجرة، موقع تراث عالمي.",
-      "lat": 14.3532,
-      "lng": 100.5684,
-      "tagline": "عاصمة سيام القديمة وتراثها العالمي",
-      "taglineEn": "Old Siamese capital and World Heritage",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/02d_Wat_Mahathat_%28NgnL%29-08461.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08461.jpg",
-          "author": "No(0)GoodNamesLeft",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08461.jpg",
-          "placeName": "وات ماهاثات أيوتايا"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/02d_Wat_Mahathat_%28NgnL%29-08463.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08463.jpg",
-          "author": "No(0)GoodNamesLeft",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08463.jpg",
-          "placeName": "وات ماهاثات أيوتايا"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/02d_Wat_Mahathat_%28NgnL%29-08471.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08471.jpg",
-          "author": "No(0)GoodNamesLeft",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08471.jpg",
-          "placeName": "وات ماهاثات أيوتايا"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "تشوت تاي التقليدي",
-          "text": "حرير تايلاندي ملون يُلبس في المهرجانات وزيارة المعابد التاريخية."
-        },
-        "food": {
-          "title": "روتي ساي ماي وقوارب النودلز",
-          "text": "حلوى روتي ساي ماي بخيوط السكر ونودلز القوارب الشهيرة في أيوتايا."
-        }
-      }
-    },
-    {
-      "name": "تشيانغ ماي",
-      "nameEn": "Chiang Mai",
-      "capital": "تشيانغ ماي",
-      "capitalEn": "Chiang Mai",
-      "about": "عاصمة الشمال الجبلي وقلب مملكة لانا القديمة، مدينة قديمة بسور وخندق ومعابد ذهبية وجبل دوي سوتيب وأسواق ليلية.",
-      "lat": 18.7883,
-      "lng": 98.9853,
-      "tagline": "وردة الشمال ومملكة لانا",
-      "taglineEn": "Rose of the north and Lanna kingdom",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Wat_Doi_Suthep_09.jpg/1280px-Wat_Doi_Suthep_09.jpg",
-          "author": "ErwinMeier",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Doi_Suthep_09.jpg",
-          "placeName": "معبد دوي سوتيب"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Wat_Chedi_Luang_at_night%2C_Chiang_Mai%2C_Thailand.jpg/1280px-Wat_Chedi_Luang_at_night%2C_Chiang_Mai%2C_Thailand.jpg",
-          "author": "Vyacheslav Argenberg",
-          "license": "CC BY 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Chedi_Luang_at_night,_Chiang_Mai,_Thailand.jpg",
-          "placeName": "وات تشيدي لوانغ"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Phra_That_Doi_Suthep_01.jpg/1280px-Phra_That_Doi_Suthep_01.jpg",
-          "author": "ผู้สร้างสรรค์ผลงาน/ส่งข้อมูลเก็บในคลังข้อมูลเสรีวิกิมีเดียคอมมอนส์ - เทวประภาส มากคล้าย",
-          "license": "CC BY 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Phra_That_Doi_Suthep_01.jpg",
-          "placeName": "معبد دوي سوتيب"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Wat_Phra_That_Doi_Suthep12.JPG/1280px-Wat_Phra_That_Doi_Suthep12.JPG",
-          "author": "Millevache",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Suthep12.JPG",
-          "placeName": "معبد دوي سوتيب"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "زي اللانا",
-          "text": "أزياء لانا الشمالية بتنانير مخططة وبلوزات قطنية في المهرجانات."
-        },
-        "food": {
-          "title": "خاو سوي وساي أوا",
-          "text": "نودلز خاو سوي بالكاري ونقانق ساي أوا العشبية من مطبخ الشمال."
-        }
-      }
-    },
-    {
-      "name": "سوخوثاي",
-      "nameEn": "Sukhothai",
-      "capital": "سوخوثاي",
-      "capitalEn": "Sukhothai",
-      "about": "أول عواصم التايلانديين في القرن الثالث عشر، منتزه تاريخي ببوذات عملاقة وبحيرات ومعابد حجرية، مهد الأبجدية التايلاندية.",
-      "lat": 17.0167,
-      "lng": 99.7,
-      "tagline": "فجر السعادة وأول عاصمة تايلاندية",
-      "taglineEn": "Dawn of happiness, first Thai capital",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Wat_Si_Chum_02.jpg/1280px-Wat_Si_Chum_02.jpg",
-          "author": "Kittipong khunnen",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Si_Chum_02.jpg",
-          "placeName": "منتزه سوخوثاي التاريخي"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sukhothai_historical_park1.jpg/1280px-Sukhothai_historical_park1.jpg",
-          "author": "Ahoerstemeier",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sukhothai_historical_park1.jpg",
-          "placeName": "منتزه سوخوثاي التاريخي"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sukhothai%2C_Buddha%2C_Thailand.jpg/1280px-Sukhothai%2C_Buddha%2C_Thailand.jpg",
-          "author": "Vyacheslav Argenberg",
-          "license": "CC BY 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sukhothai,_Buddha,_Thailand.jpg",
-          "placeName": "منتزه سوخوثاي التاريخي"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "زي سوخوثاي",
-          "text": "أقمشة قطنية مخططة على طراز مملكة سوخوثاي في مهرجان لوي كراثونغ."
-        },
-        "food": {
-          "title": "نودلز سوخوثاي",
-          "text": "نودلز حلوة حامضة بالفول السوداني والخنزير المشوي طبق المدينة."
-        }
-      }
-    },
-    {
-      "name": "بوكيت",
-      "nameEn": "Phuket",
-      "capital": "مدينة بوكيت",
-      "capitalEn": "Phuket Town",
-      "about": "أكبر جزر تايلاند في بحر أندامان، شواطئ رملية وبلدة قديمة صينية برتغالية وبوذا الكبير على التل، وبوابة جزر في في.",
-      "lat": 7.8804,
-      "lng": 98.3923,
-      "tagline": "لؤلؤة أندامان وشواطئها",
-      "taglineEn": "Pearl of the Andaman and its beaches",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Big_Buddha_01.jpg/1280px-Big_Buddha_01.jpg",
-          "author": "Christophe95",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Buddha_01.jpg",
-          "placeName": "بوذا بوكيت الكبير"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Big_Buddha_02.jpg/1280px-Big_Buddha_02.jpg",
-          "author": "Christophe95",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Buddha_02.jpg",
-          "placeName": "بوذا بوكيت الكبير"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Big_Buddha_03.jpg/1280px-Big_Buddha_03.jpg",
-          "author": "Christophe95",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Buddha_03.jpg",
-          "placeName": "بوذا بوكيت الكبير"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "زي البيراناكان",
-          "text": "كيبايا مطرزة لدى مجتمع البيراناكان في بوكيت القديمة."
-        },
-        "food": {
-          "title": "مي هوكين ومأكولات بحرية",
-          "text": "نودلز مي هوكين ومشويات بحرية طازجة في أسواق بوكيت."
-        }
-      }
-    },
-    {
-      "name": "كرابي",
-      "nameEn": "Krabi",
-      "capital": "كرابي",
-      "capitalEn": "Krabi",
-      "about": "ساحل جروف جيرية شاهقة وشواطئ رايلي وجزر في في، قوارب طويلة الذيل وخلجان فيروزية في بحر أندامان.",
-      "lat": 8.0863,
-      "lng": 98.9063,
-      "tagline": "جروف جيرية وخلجان فيروزية",
-      "taglineEn": "Limestone cliffs and turquoise bays",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Railay_Beach_5.jpg/1280px-Railay_Beach_5.jpg",
-          "author": "kallerna",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Railay_Beach_5.jpg",
-          "placeName": "شاطئ رايلي"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ko_Phi_Phi_after_sunset%2C_preparing_for_the_night.JPG/1280px-Ko_Phi_Phi_after_sunset%2C_preparing_for_the_night.JPG",
-          "author": "Htkava",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ko_Phi_Phi_after_sunset,_preparing_for_the_night.JPG",
-          "placeName": "جزر في في وخليج مايا"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Railay_Beach_Panorama.jpeg/1280px-Railay_Beach_Panorama.jpeg",
-          "author": "Wikigod at en.wikipedia",
-          "license": "CC BY 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Railay_Beach_Panorama.jpeg",
-          "placeName": "شاطئ رايلي"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Railay_Beach_Limestone_Cliffs.jpg/1280px-Railay_Beach_Limestone_Cliffs.jpg",
-          "author": "Shivashanky",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Railay_Beach_Limestone_Cliffs.jpg",
-          "placeName": "شاطئ رايلي"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "سارونغ الجنوب",
-          "text": "سارونغ ملون وملابس خفيفة في قرى الصيادين الساحلية."
-        },
-        "food": {
-          "title": "كاري الجنوب الحار",
-          "text": "كاري أصفر حار بالمأكولات البحرية وأناناس كرابي الشهير."
-        }
-      }
-    },
-    {
-      "name": "تشونبوري وباتايا",
-      "nameEn": "Chonburi & Pattaya",
-      "capital": "تشونبوري",
-      "capitalEn": "Chonburi",
-      "about": "ساحل خليج تايلاند الشرقي، مدينة باتايا الشاطئية ومحمية الحقيقة الخشبية وجزيرة كوه لارن المرجانية.",
-      "lat": 12.9236,
-      "lng": 100.8825,
-      "tagline": "خليج تايلاند ومحمية الحقيقة",
-      "taglineEn": "Gulf of Thailand and the Sanctuary of Truth",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Santuaryoftruth2.jpg/1280px-Santuaryoftruth2.jpg",
-          "author": "Marlinjuice at English Wikipedia",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Santuaryoftruth2.jpg",
-          "placeName": "محمية الحقيقة"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Santuaryoftruth3.jpg/1280px-Santuaryoftruth3.jpg",
-          "author": "Marlinjuice at English Wikipedia",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Santuaryoftruth3.jpg",
-          "placeName": "محمية الحقيقة"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Sanctuary_of_Truth_Photgraph.jpg/1280px-Sanctuary_of_Truth_Photgraph.jpg",
-          "author": "Jdmalchowvega",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Truth_Photgraph.jpg",
-          "placeName": "محمية الحقيقة"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "تشوت تاي",
-          "text": "زي تايلاندي حريري في الاحتفالات والمناسبات الرسمية."
-        },
-        "food": {
-          "title": "مأكولات خليج تايلاند",
-          "text": "مشويات بحرية وسلطات حارة في أسواق باتايا الليلية."
-        }
-      }
-    },
-    {
-      "name": "كانشانابوري",
-      "nameEn": "Kanchanaburi",
-      "capital": "كانشانابوري",
-      "capitalEn": "Kanchanaburi",
-      "about": "غرب تايلاند الجبلي، جسر نهر كواي وشلالات إيراوان الزمردية وسكة حديد الموت وغابات حدود ميانمار.",
-      "lat": 14.0228,
-      "lng": 99.5328,
-      "tagline": "جسر كواي وشلالات إيراوان",
-      "taglineEn": "River Kwai bridge and Erawan falls",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bridge_over_River_Kwai.jpg/1280px-Bridge_over_River_Kwai.jpg",
-          "author": "Photo taken by User:Mjanich in mid 2004 with a Sony DSC-707. See EXIF record for details.",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Bridge_over_River_Kwai.jpg",
-          "placeName": "جسر نهر كواي"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Erawan_fall_level_2.jpg/1280px-Erawan_fall_level_2.jpg",
-          "author": "Lerdsuwa",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Erawan_fall_level_2.jpg",
-          "placeName": "شلالات إيراوان"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Bridge_of_the_River_Kwai.JPG/1280px-Bridge_of_the_River_Kwai.JPG",
-          "author": "Ninini",
-          "license": "Public domain",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Bridge_of_the_River_Kwai.JPG",
-          "placeName": "جسر نهر كواي"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Bridge_on_the_River_Kwai.jpg/1280px-Bridge_on_the_River_Kwai.jpg",
-          "author": "Gilly22",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Bridge_on_the_River_Kwai.jpg",
-          "placeName": "جسر نهر كواي"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "زي الكارين والمون",
-          "text": "أزياء قبائل الكارين والمون المنسوجة في قرى الحدود الغربية."
-        },
-        "food": {
-          "title": "سمك النهر الحار",
-          "text": "أطباق سمك نهر كواي الحارة ومشويات الأسواق الليلية."
-        }
-      }
-    },
-    {
-      "name": "سورات ثاني",
-      "nameEn": "Surat Thani",
-      "capital": "سورات ثاني",
-      "capitalEn": "Surat Thani",
-      "about": "بوابة جزر الخليج ساموي وفانغان وتاو، وفيها منتزه خاو سوك بغاباته المطيرة وبحيرة تشيو لان وأعمدة الكارست.",
-      "lat": 9.1382,
-      "lng": 99.3217,
-      "tagline": "خاو سوك وجزر الخليج",
-      "taglineEn": "Khao Sok and the Gulf islands",
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Sunrise_in_Khao_Sok_National_Park.jpg/1280px-Sunrise_in_Khao_Sok_National_Park.jpg",
-          "author": "Michel Dieben",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunrise_in_Khao_Sok_National_Park.jpg",
-          "placeName": "منتزه خاو سوك وبحيرة تشيو لان"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cheow_Lan_Lake%2C_Khao_Sok%2C_Thailand.jpg/1280px-Cheow_Lan_Lake%2C_Khao_Sok%2C_Thailand.jpg",
-          "author": "Vyacheslav Argenberg",
-          "license": "CC BY 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Cheow_Lan_Lake,_Khao_Sok,_Thailand.jpg",
-          "placeName": "منتزه خاو سوك وبحيرة تشيو لان"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Early_dawn_on_Cheow_Lan_Lake%2C_Thailand.jpg/1280px-Early_dawn_on_Cheow_Lan_Lake%2C_Thailand.jpg",
-          "author": "Vyacheslav Argenberg",
-          "license": "CC BY 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Early_dawn_on_Cheow_Lan_Lake,_Thailand.jpg",
-          "placeName": "منتزه خاو سوك وبحيرة تشيو لان"
-        }
-      ],
-      "culture": {
-        "clothing": {
-          "title": "سارونغ الجنوب",
-          "text": "سارونغ باتيك ملون في قرى الجنوب الساحلية."
-        },
-        "food": {
-          "title": "كاري سورات الحار",
-          "text": "كاري جنوبي حار بجوز الهند والمأكولات البحرية."
-        }
-      }
+    "food": {
+     "title": "روتي ساي ماي وقوارب النودلز",
+     "text": "حلوى روتي ساي ماي بخيوط السكر ونودلز القوارب الشهيرة في أيوتايا."
     }
-  ],
-  "landmarks": [
+   }
+  },
+  {
+   "name": "تشيانغ ماي",
+   "nameEn": "Chiang Mai",
+   "capital": "تشيانغ ماي",
+   "capitalEn": "Chiang Mai",
+   "about": "عاصمة الشمال الجبلي وقلب مملكة لانا القديمة، مدينة قديمة بسور وخندق ومعابد ذهبية وجبل دوي سوتيب وأسواق ليلية.",
+   "lat": 18.7883,
+   "lng": 98.9853,
+   "tagline": "وردة الشمال ومملكة لانا",
+   "taglineEn": "Rose of the north and Lanna kingdom",
+   "images": [
     {
-      "id": "th-grand-palace",
-      "type": "landmark",
-      "name": "القصر الكبير ووات فرا كايو",
-      "nameEn": "Grand Palace & Wat Phra Kaew",
-      "region": "بانكوك",
-      "regionEn": "Bangkok",
-      "city": "بانكوك",
-      "cityEn": "Bangkok",
-      "category": "تاريخي",
-      "lat": 13.75,
-      "lng": 100.4914,
-      "summary": "قصر ملوك سيام ومعبد بوذا الزمردي المقدس.",
-      "summaryEn": "Palace of Siam kings and temple of the sacred Emerald Buddha.",
-      "description": "يضم المجمع الملكي على ضفة تشاو فرايا قاعات العرش المذهبة ومعبد وات فرا كايو حيث بوذا الزمردي، أقدس تماثيل تايلاند، تحرسه تماثيل ياكشا العملاقة وجدران راماكيين المرسومة.",
-      "history": "بُني عام 1782 مع تأسيس بانكوك عاصمة لسيام.",
-      "importance": "أقدس معالم تايلاند ورمز ملكيتها.",
-      "facts": [
-        "فيه بوذا الزمردي الأقدس",
-        "تأسس عام 1782",
-        "جدرانه مرسومة بملحمة راماكيين"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Grand_Palace_at_a_night_in_Bangkok.jpg/1280px-Grand_Palace_at_a_night_in_Bangkok.jpg",
-          "author": "Theerapon Bunnak",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Palace_at_a_night_in_Bangkok.jpg",
-          "placeName": "القصر الكبير ووات فرا كايو"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/The_Grand_Palace_%40_Bangkok.jpg/1280px-The_Grand_Palace_%40_Bangkok.jpg",
-          "author": "Kevin Poh",
-          "license": "CC BY 2.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Grand_Palace_@_Bangkok.jpg",
-          "placeName": "القصر الكبير ووات فرا كايو"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/0005574_-_Wat_Phra_Kaew_006.jpg/1280px-0005574_-_Wat_Phra_Kaew_006.jpg",
-          "author": "Preecha.MJ",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:0005574_-_Wat_Phra_Kaew_006.jpg",
-          "placeName": "القصر الكبير ووات فرا كايو"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Grand Palace & Wat Phra Kaew",
-          "url": "https://en.wikipedia.org/wiki/Grand_Palace"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Wat_Doi_Suthep_09.jpg/1280px-Wat_Doi_Suthep_09.jpg",
+     "author": "ErwinMeier",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Doi_Suthep_09.jpg",
+     "placeName": "معبد دوي سوتيب"
     },
     {
-      "id": "th-wat-arun",
-      "type": "landmark",
-      "name": "معبد وات أرون",
-      "nameEn": "Wat Arun",
-      "region": "بانكوك",
-      "regionEn": "Bangkok",
-      "city": "بانكوك",
-      "cityEn": "Bangkok",
-      "category": "ديني",
-      "lat": 13.7437,
-      "lng": 100.4889,
-      "summary": "معبد الفجر ببرجه المزخرف بالخزف على نهر تشاو فرايا.",
-      "summaryEn": "Temple of Dawn, its porcelain-inlaid prang on the Chao Phraya.",
-      "description": "يرتفع برج المعبد المركزي مزخرفاً بقطع الخزف الصيني الملون على الضفة الغربية للنهر، ويُصعد درجه الشديد لإطلالة على القصر الكبير، ويتوهج ذهبياً عند الغروب.",
-      "history": "سُمي باسم إله الفجر أرونا، وجُدد في عهد راما الثاني والثالث.",
-      "importance": "أيقونة بانكوك النهرية ورمزها على عملة العشرة بات.",
-      "facts": [
-        "برجه مزخرف بالخزف الصيني",
-        "على الضفة الغربية لتشاو فرايا",
-        "يظهر على عملة 10 بات"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Wat_Arun_2020.jpg/1280px-Wat_Arun_2020.jpg",
-          "author": "Jean pierre Grosset",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Arun_2020.jpg",
-          "placeName": "معبد وات أرون"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Wat_Arun_2017-06.jpg/1280px-Wat_Arun_2017-06.jpg",
-          "author": "Z3144228",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Arun_2017-06.jpg",
-          "placeName": "معبد وات أرون"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/0000140_-_Wat_Arun_Ratchawararam_005.jpg/1280px-0000140_-_Wat_Arun_Ratchawararam_005.jpg",
-          "author": "Preecha.MJ",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:0000140_-_Wat_Arun_Ratchawararam_005.jpg",
-          "placeName": "معبد وات أرون"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Wat Arun",
-          "url": "https://en.wikipedia.org/wiki/Wat_Arun"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Wat_Chedi_Luang_at_night%2C_Chiang_Mai%2C_Thailand.jpg/1280px-Wat_Chedi_Luang_at_night%2C_Chiang_Mai%2C_Thailand.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Chedi_Luang_at_night,_Chiang_Mai,_Thailand.jpg",
+     "placeName": "وات تشيدي لوانغ"
     },
     {
-      "id": "th-wat-pho",
-      "type": "landmark",
-      "name": "معبد وات فو وبوذا المضطجع",
-      "nameEn": "Wat Pho",
-      "region": "بانكوك",
-      "regionEn": "Bangkok",
-      "city": "بانكوك",
-      "cityEn": "Bangkok",
-      "category": "ديني",
-      "lat": 13.7465,
-      "lng": 100.493,
-      "summary": "بوذا مضطجع مذهب بطول 46 متراً ومهد التدليك التايلاندي.",
-      "summaryEn": "46-metre gilded Reclining Buddha and birthplace of Thai massage.",
-      "description": "يستلقي بوذا المذهب عملاقاً داخل قاعته وباطن قدميه مطعم باللؤلؤ، وحول المعبد أبراج خزفية وتماثيل، وهو أقدم معابد بانكوك ومركز تعليم التدليك التايلاندي التقليدي.",
-      "history": "وُسع في عهد راما الثالث في القرن التاسع عشر.",
-      "importance": "مهد التدليك التايلاندي وتراث اليونسكو الوثائقي.",
-      "facts": [
-        "بوذا المضطجع بطول 46 متراً",
-        "أقدم معابد بانكوك",
-        "مركز التدليك التايلاندي التقليدي"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_%282%29.jpg/1280px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_%282%29.jpg",
-          "author": "กสิณธร ราชโอรส",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_(2).jpg",
-          "placeName": "معبد وات فو وبوذا المضطجع"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Wat_Pho%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_22.jpg/1280px-Wat_Pho%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_22.jpg",
-          "author": "Diego Delso",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Pho,_Bangkok,_Tailandia,_2013-08-22,_DD_22.jpg",
-          "placeName": "معبد وات فو وبوذا المضطجع"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Wat_Pho%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_36.jpg/1280px-Wat_Pho%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_36.jpg",
-          "author": "Diego Delso",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Pho,_Bangkok,_Tailandia,_2013-08-22,_DD_36.jpg",
-          "placeName": "معبد وات فو وبوذا المضطجع"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Wat Pho",
-          "url": "https://en.wikipedia.org/wiki/Wat_Pho"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Phra_That_Doi_Suthep_01.jpg/1280px-Phra_That_Doi_Suthep_01.jpg",
+     "author": "ผู้สร้างสรรค์ผลงาน/ส่งข้อมูลเก็บในคลังข้อมูลเสรีวิกิมีเดียคอมมอนส์ - เทวประภาส มากคล้าย",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Phra_That_Doi_Suthep_01.jpg",
+     "placeName": "معبد دوي سوتيب"
     },
     {
-      "id": "th-wat-mahathat-ayutthaya",
-      "type": "landmark",
-      "name": "وات ماهاثات أيوتايا",
-      "nameEn": "Wat Mahathat, Ayutthaya",
-      "region": "أيوتايا",
-      "regionEn": "Ayutthaya",
-      "city": "أيوتايا",
-      "cityEn": "Ayutthaya",
-      "category": "أثري",
-      "lat": 14.3573,
-      "lng": 100.5678,
-      "summary": "رأس بوذا في جذور شجرة بين أطلال عاصمة سيام.",
-      "summaryEn": "Buddha head in tree roots among old Siamese capital ruins.",
-      "description": "بين أبراج المعبد المتهدمة وتماثيل بوذا مقطوعة الرؤوس، يحتضن جذع شجرة بانيا رأس بوذا حجرياً صار أيقونة أيوتايا، شاهداً على دمار المدينة عام 1767.",
-      "history": "كان معبداً ملكياً في قلب أيوتايا منذ القرن الرابع عشر.",
-      "importance": "أشهر صور أيوتايا وموقع تراثها العالمي.",
-      "facts": [
-        "رأس بوذا في جذور شجرة",
-        "دمرت المدينة عام 1767",
-        "موقع تراث عالمي منذ 1991"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/02d_Wat_Mahathat_%28NgnL%29-08461.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08461.jpg",
-          "author": "No(0)GoodNamesLeft",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08461.jpg",
-          "placeName": "وات ماهاثات أيوتايا"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/02d_Wat_Mahathat_%28NgnL%29-08463.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08463.jpg",
-          "author": "No(0)GoodNamesLeft",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08463.jpg",
-          "placeName": "وات ماهاثات أيوتايا"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/02d_Wat_Mahathat_%28NgnL%29-08471.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08471.jpg",
-          "author": "No(0)GoodNamesLeft",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08471.jpg",
-          "placeName": "وات ماهاثات أيوتايا"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Wat Mahathat, Ayutthaya",
-          "url": "https://en.wikipedia.org/wiki/Wat_Mahathat,_Ayutthaya"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "th-doi-suthep",
-      "type": "landmark",
-      "name": "معبد دوي سوتيب",
-      "nameEn": "Wat Phra That Doi Suthep",
-      "region": "تشيانغ ماي",
-      "regionEn": "Chiang Mai",
-      "city": "تشيانغ ماي",
-      "cityEn": "Chiang Mai",
-      "category": "ديني",
-      "lat": 18.8049,
-      "lng": 98.9216,
-      "summary": "معبد ذهبي على جبل يطل على تشيانغ ماي، يصعد بدرج ناغا.",
-      "summaryEn": "Golden mountain temple overlooking Chiang Mai, reached by naga stairs.",
-      "description": "يصعد درج تحرسه أفاعي ناغا إلى معبد بستوبا ذهبية تلمع فوق تشيانغ ماي، ويُقال إن فيلاً أبيض اختار موضعه حاملاً أثراً مقدساً، ومن شرفته تُرى المدينة ووادي بينغ.",
-      "history": "تأسس عام 1383 في عهد مملكة لانا.",
-      "importance": "أقدس معابد الشمال ورمز تشيانغ ماي.",
-      "facts": [
-        "تأسس عام 1383",
-        "ستوبا ذهبية على الجبل",
-        "درج ناغا من 306 درجات"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Wat_Doi_Suthep_09.jpg/1280px-Wat_Doi_Suthep_09.jpg",
-          "author": "ErwinMeier",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Doi_Suthep_09.jpg",
-          "placeName": "معبد دوي سوتيب"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Phra_That_Doi_Suthep_01.jpg/1280px-Phra_That_Doi_Suthep_01.jpg",
-          "author": "ผู้สร้างสรรค์ผลงาน/ส่งข้อมูลเก็บในคลังข้อมูลเสรีวิกิมีเดียคอมมอนส์ - เทวประภาส มากคล้าย",
-          "license": "CC BY 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Phra_That_Doi_Suthep_01.jpg",
-          "placeName": "معبد دوي سوتيب"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Wat_Phra_That_Doi_Suthep12.JPG/1280px-Wat_Phra_That_Doi_Suthep12.JPG",
-          "author": "Millevache",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Suthep12.JPG",
-          "placeName": "معبد دوي سوتيب"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Wat Phra That Doi Suthep",
-          "url": "https://en.wikipedia.org/wiki/Wat_Phra_That_Doi_Suthep"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "th-wat-chedi-luang",
-      "type": "landmark",
-      "name": "وات تشيدي لوانغ",
-      "nameEn": "Wat Chedi Luang",
-      "region": "تشيانغ ماي",
-      "regionEn": "Chiang Mai",
-      "city": "تشيانغ ماي",
-      "cityEn": "Chiang Mai",
-      "category": "تاريخي",
-      "lat": 18.787,
-      "lng": 98.9866,
-      "summary": "ستوبا لانا ضخمة متهدمة القمة في قلب المدينة القديمة.",
-      "summaryEn": "Massive Lanna chedi with ruined top in the old city heart.",
-      "description": "تقف الستوبا الطوبية الضخمة وسط مدينة تشيانغ ماي القديمة، انهارت قمتها بزلزال في القرن السادس عشر، وكانت تأوي بوذا الزمردي قبل نقله لبانكوك، وحولها عمود المدينة المقدس.",
-      "history": "بُنيت في القرنين الرابع عشر والخامس عشر في عهد ملوك لانا.",
-      "importance": "أعظم آثار لانا في تشيانغ ماي.",
-      "facts": [
-        "كانت تأوي بوذا الزمردي",
-        "انهارت قمتها بزلزال قديم",
-        "في قلب المدينة القديمة"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Wat_Chedi_Luang_at_night%2C_Chiang_Mai%2C_Thailand.jpg/1280px-Wat_Chedi_Luang_at_night%2C_Chiang_Mai%2C_Thailand.jpg",
-          "author": "Vyacheslav Argenberg",
-          "license": "CC BY 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Chedi_Luang_at_night,_Chiang_Mai,_Thailand.jpg",
-          "placeName": "وات تشيدي لوانغ"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Wat_Chedi_Luang_Stupa.png/1280px-Wat_Chedi_Luang_Stupa.png",
-          "author": "Photogoddle",
-          "license": "CC0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Chedi_Luang_Stupa.png",
-          "placeName": "وات تشيدي لوانغ"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Wat_Chedi_Luang%2C_Stupa%2C_Chiang_Mai%2C_Thailand.jpg/1280px-Wat_Chedi_Luang%2C_Stupa%2C_Chiang_Mai%2C_Thailand.jpg",
-          "author": "Vyacheslav Argenberg",
-          "license": "CC BY 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Chedi_Luang,_Stupa,_Chiang_Mai,_Thailand.jpg",
-          "placeName": "وات تشيدي لوانغ"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Wat Chedi Luang",
-          "url": "https://en.wikipedia.org/wiki/Wat_Chedi_Luang"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "th-sukhothai-park",
-      "type": "landmark",
-      "name": "منتزه سوخوثاي التاريخي",
-      "nameEn": "Sukhothai Historical Park",
-      "region": "سوخوثاي",
-      "regionEn": "Sukhothai",
-      "city": "سوخوثاي",
-      "cityEn": "Sukhothai",
-      "category": "أثري",
-      "lat": 17.0167,
-      "lng": 99.7033,
-      "summary": "بوذات عملاقة وبحيرات في أول عاصمة تايلاندية.",
-      "summaryEn": "Giant Buddhas and lakes in the first Thai capital.",
-      "description": "يمتد المنتزه بمعابده الحجرية وبحيراته اللوتسية، وفيه وات ماهاثات ببوذاته الجالسة ووات سي تشوم ببوذا عملاق يطل من شق في الجدار، حيث وُلد الفن والأبجدية التايلاندية.",
-      "history": "كانت سوخوثاي عاصمة في القرنين الثالث عشر والرابع عشر.",
-      "importance": "مهد الحضارة التايلاندية وتراث عالمي.",
-      "facts": [
-        "أول عاصمة تايلاندية",
-        "فيها وُلدت الأبجدية التايلاندية",
-        "موقع تراث عالمي منذ 1991"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Wat_Si_Chum_02.jpg/1280px-Wat_Si_Chum_02.jpg",
-          "author": "Kittipong khunnen",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Si_Chum_02.jpg",
-          "placeName": "منتزه سوخوثاي التاريخي"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sukhothai_historical_park1.jpg/1280px-Sukhothai_historical_park1.jpg",
-          "author": "Ahoerstemeier",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sukhothai_historical_park1.jpg",
-          "placeName": "منتزه سوخوثاي التاريخي"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sukhothai%2C_Buddha%2C_Thailand.jpg/1280px-Sukhothai%2C_Buddha%2C_Thailand.jpg",
-          "author": "Vyacheslav Argenberg",
-          "license": "CC BY 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sukhothai,_Buddha,_Thailand.jpg",
-          "placeName": "منتزه سوخوثاي التاريخي"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Sukhothai Historical Park",
-          "url": "https://en.wikipedia.org/wiki/Sukhothai_Historical_Park"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "th-big-buddha-phuket",
-      "type": "landmark",
-      "name": "بوذا بوكيت الكبير",
-      "nameEn": "Big Buddha, Phuket",
-      "region": "بوكيت",
-      "regionEn": "Phuket",
-      "city": "بوكيت",
-      "cityEn": "Phuket",
-      "category": "ديني",
-      "lat": 7.8276,
-      "lng": 98.3128,
-      "summary": "تمثال بوذا رخامي أبيض على تل يطل على خليج تشالونغ.",
-      "summaryEn": "White marble Buddha on a hill above Chalong Bay.",
-      "description": "يجلس بوذا الرخامي الأبيض بارتفاع 45 متراً على تلال ناكيرد، يطل على خليج تشالونغ وبحر أندامان ومدينة بوكيت، وحوله أجراس صلاة وتماثيل ذهبية.",
-      "history": "اكتمل بناؤه بالتبرعات في العقد الثاني من القرن الحادي والعشرين.",
-      "importance": "أشهر معالم بوكيت وإطلالاتها.",
-      "facts": [
-        "ارتفاعه 45 متراً",
-        "من الرخام الأبيض",
-        "يطل على خليج تشالونغ"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Big_Buddha_01.jpg/1280px-Big_Buddha_01.jpg",
-          "author": "Christophe95",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Buddha_01.jpg",
-          "placeName": "بوذا بوكيت الكبير"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Big_Buddha_02.jpg/1280px-Big_Buddha_02.jpg",
-          "author": "Christophe95",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Buddha_02.jpg",
-          "placeName": "بوذا بوكيت الكبير"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Big_Buddha_03.jpg/1280px-Big_Buddha_03.jpg",
-          "author": "Christophe95",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Buddha_03.jpg",
-          "placeName": "بوذا بوكيت الكبير"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Big Buddha, Phuket",
-          "url": "https://en.wikipedia.org/wiki/Big_Buddha,_Phuket"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "th-railay-beach",
-      "type": "landmark",
-      "name": "شاطئ رايلي",
-      "nameEn": "Railay Beach",
-      "region": "كرابي",
-      "regionEn": "Krabi",
-      "city": "كرابي",
-      "cityEn": "Krabi",
-      "category": "طبيعي",
-      "lat": 8.0119,
-      "lng": 98.8372,
-      "summary": "شبه جزيرة جروف جيرية لا تُبلغ إلا بالقوارب.",
-      "summaryEn": "Limestone-cliff peninsula reachable only by boat.",
-      "description": "تحبس الجروف الجيرية الشاهقة شواطئ رايلي عن الطرق، فيصلها الزوار بقوارب طويلة الذيل من آو نانغ، وفيها كهف الأميرة وتسلق صخور عالمي وشاطئ فرا نانغ الرملي.",
-      "history": "قرية صيادين قديمة صارت وجهة تسلق وشواطئ عالمية.",
-      "importance": "أشهر شواطئ كرابي وجروفها الجيرية.",
-      "facts": [
-        "لا تُبلغ إلا بالقوارب",
-        "وجهة تسلق صخور عالمية",
-        "فيها شاطئ فرا نانغ"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Railay_Beach_5.jpg/1280px-Railay_Beach_5.jpg",
-          "author": "kallerna",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Railay_Beach_5.jpg",
-          "placeName": "شاطئ رايلي"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Railay_Beach_Panorama.jpeg/1280px-Railay_Beach_Panorama.jpeg",
-          "author": "Wikigod at en.wikipedia",
-          "license": "CC BY 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Railay_Beach_Panorama.jpeg",
-          "placeName": "شاطئ رايلي"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Railay_Beach_Limestone_Cliffs.jpg/1280px-Railay_Beach_Limestone_Cliffs.jpg",
-          "author": "Shivashanky",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Railay_Beach_Limestone_Cliffs.jpg",
-          "placeName": "شاطئ رايلي"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Railay Beach",
-          "url": "https://en.wikipedia.org/wiki/Railay_Beach"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "th-phi-phi-islands",
-      "type": "landmark",
-      "name": "جزر في في وخليج مايا",
-      "nameEn": "Phi Phi Islands & Maya Bay",
-      "region": "كرابي",
-      "regionEn": "Krabi",
-      "city": "كرابي",
-      "cityEn": "Krabi",
-      "category": "طبيعي",
-      "lat": 7.7407,
-      "lng": 98.7784,
-      "summary": "جزر جيرية وخليج مايا الشهير في بحر أندامان.",
-      "summaryEn": "Limestone islands and famous Maya Bay in the Andaman Sea.",
-      "description": "ترتفع جروف في في ليه حول خليج مايا الرملي الفيروزي، وبجانبها في في دون بقراها وشواطئها، وبحيرة بيليه الزمردية وكهف الفايكنغ، في منتزه هات نوبهارات ثارا الوطني.",
-      "history": "اشتهر خليج مايا عالمياً بعد فيلم الشاطئ، وأُغلق سنوات لاستعادة بيئته.",
-      "importance": "أيقونة جزر أندامان التايلاندية.",
-      "facts": [
-        "خليج مايا الأشهر عالمياً",
-        "بحيرة بيليه الزمردية",
-        "منتزه وطني بحري"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ko_Phi_Phi_after_sunset%2C_preparing_for_the_night.JPG/1280px-Ko_Phi_Phi_after_sunset%2C_preparing_for_the_night.JPG",
-          "author": "Htkava",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ko_Phi_Phi_after_sunset,_preparing_for_the_night.JPG",
-          "placeName": "جزر في في وخليج مايا"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ko_Phi_Phi_Le_4.jpg/1280px-Ko_Phi_Phi_Le_4.jpg",
-          "author": "Christophe95",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ko_Phi_Phi_Le_4.jpg",
-          "placeName": "جزر في في وخليج مايا"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Isla_Phi_Phi_Lay%2C_Tailandia%2C_2013-08-19%2C_DD_04.JPG/1280px-Isla_Phi_Phi_Lay%2C_Tailandia%2C_2013-08-19%2C_DD_04.JPG",
-          "author": "Diego Delso",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Isla_Phi_Phi_Lay,_Tailandia,_2013-08-19,_DD_04.JPG",
-          "placeName": "جزر في في وخليج مايا"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Phi Phi Islands & Maya Bay",
-          "url": "https://en.wikipedia.org/wiki/Phi_Phi_Islands"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "th-sanctuary-of-truth",
-      "type": "landmark",
-      "name": "محمية الحقيقة",
-      "nameEn": "Sanctuary of Truth",
-      "region": "تشونبوري وباتايا",
-      "regionEn": "Chonburi & Pattaya",
-      "city": "باتايا",
-      "cityEn": "Pattaya",
-      "category": "ثقافي",
-      "lat": 12.9727,
-      "lng": 100.889,
-      "summary": "معبد خشبي منحوت بالكامل على ساحل باتايا.",
-      "summaryEn": "Entirely carved wooden temple on the Pattaya coast.",
-      "description": "يرتفع البناء الخشبي الشاهق بلا مسامير معدنية، منحوتاً بآلهة وشخصيات هندوسية وبوذية تروي فلسفة الحياة، وما يزال حرفيون ينحتون أجزاءه منذ 1981 على شاطئ باتايا.",
-      "history": "بدأه رجل الأعمال ليك فيريافان عام 1981 وما يزال قيد الإكمال.",
-      "importance": "أعظم أعمال النحت الخشبي الحديث في تايلاند.",
-      "facts": [
-        "خشبي بالكامل بلا مسامير",
-        "بدأ بناؤه عام 1981",
-        "منحوتات هندوسية وبوذية"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Santuaryoftruth2.jpg/1280px-Santuaryoftruth2.jpg",
-          "author": "Marlinjuice at English Wikipedia",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Santuaryoftruth2.jpg",
-          "placeName": "محمية الحقيقة"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Santuaryoftruth3.jpg/1280px-Santuaryoftruth3.jpg",
-          "author": "Marlinjuice at English Wikipedia",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Santuaryoftruth3.jpg",
-          "placeName": "محمية الحقيقة"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Sanctuary_of_Truth_Photgraph.jpg/1280px-Sanctuary_of_Truth_Photgraph.jpg",
-          "author": "Jdmalchowvega",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Truth_Photgraph.jpg",
-          "placeName": "محمية الحقيقة"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Sanctuary of Truth",
-          "url": "https://en.wikipedia.org/wiki/Sanctuary_of_Truth"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "th-river-kwai-bridge",
-      "type": "landmark",
-      "name": "جسر نهر كواي",
-      "nameEn": "Bridge on the River Kwai",
-      "region": "كانشانابوري",
-      "regionEn": "Kanchanaburi",
-      "city": "كانشانابوري",
-      "cityEn": "Kanchanaburi",
-      "category": "تاريخي",
-      "lat": 14.0411,
-      "lng": 99.5036,
-      "summary": "جسر سكة حديد الموت في الحرب العالمية الثانية.",
-      "summaryEn": "Bridge of the Death Railway from the Second World War.",
-      "description": "يمتد الجسر الحديدي فوق نهر كواي ضمن سكة حديد الموت التي بناها أسرى الحلفاء والعمال الآسيويون لليابانيين في الحرب العالمية الثانية، وبجانبه مقبرة حرب ومتحف.",
-      "history": "بُني عام 1943 وخلّده فيلم جسر على نهر كواي.",
-      "importance": "شاهد عالمي على مأساة سكة حديد الموت.",
-      "facts": [
-        "بُني عام 1943",
-        "جزء من سكة حديد الموت",
-        "بجانبه مقبرة حرب الحلفاء"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bridge_over_River_Kwai.jpg/1280px-Bridge_over_River_Kwai.jpg",
-          "author": "Photo taken by User:Mjanich in mid 2004 with a Sony DSC-707. See EXIF record for details.",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Bridge_over_River_Kwai.jpg",
-          "placeName": "جسر نهر كواي"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Bridge_of_the_River_Kwai.JPG/1280px-Bridge_of_the_River_Kwai.JPG",
-          "author": "Ninini",
-          "license": "Public domain",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Bridge_of_the_River_Kwai.JPG",
-          "placeName": "جسر نهر كواي"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Bridge_on_the_River_Kwai.jpg/1280px-Bridge_on_the_River_Kwai.jpg",
-          "author": "Gilly22",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Bridge_on_the_River_Kwai.jpg",
-          "placeName": "جسر نهر كواي"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Bridge on the River Kwai",
-          "url": "https://en.wikipedia.org/wiki/Death_Railway"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "th-erawan-falls",
-      "type": "landmark",
-      "name": "شلالات إيراوان",
-      "nameEn": "Erawan Falls",
-      "region": "كانشانابوري",
-      "regionEn": "Kanchanaburi",
-      "city": "كانشانابوري",
-      "cityEn": "Kanchanaburi",
-      "category": "طبيعي",
-      "lat": 14.3692,
-      "lng": 99.1444,
-      "summary": "شلالات سبع طبقات ببرك زمردية في غابة كانشانابوري.",
-      "summaryEn": "Seven-tiered falls with emerald pools in Kanchanaburi forest.",
-      "description": "تتدرج الشلالات سبع طبقات بين صخور جيرية وبرك فيروزية تسبح فيها الأسماك، في منتزه إيراوان الوطني، وسُميت باسم فيل إيراوان الأسطوري ثلاثي الرؤوس.",
-      "history": "من أوائل منتزهات تايلاند الوطنية، أُنشئ عام 1975.",
-      "importance": "أشهر شلالات تايلاند وبركها الزمردية.",
-      "facts": [
-        "سبع طبقات شلالية",
-        "برك فيروزية للسباحة",
-        "منتزه وطني منذ 1975"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Erawan_fall_level_2.jpg/1280px-Erawan_fall_level_2.jpg",
-          "author": "Lerdsuwa",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Erawan_fall_level_2.jpg",
-          "placeName": "شلالات إيراوان"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Erawan_Waterfall_Level_2_P1110143.JPG/1280px-Erawan_Waterfall_Level_2_P1110143.JPG",
-          "author": "Deror Avi",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Erawan_Waterfall_Level_2_P1110143.JPG",
-          "placeName": "شلالات إيراوان"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Erawan_Waterfall_Level_2_P1110144.JPG/1280px-Erawan_Waterfall_Level_2_P1110144.JPG",
-          "author": "Deror Avi",
-          "license": "CC BY-SA 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Erawan_Waterfall_Level_2_P1110144.JPG",
-          "placeName": "شلالات إيراوان"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Erawan Falls",
-          "url": "https://en.wikipedia.org/wiki/Erawan_Falls"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "th-khao-sok",
-      "type": "landmark",
-      "name": "منتزه خاو سوك وبحيرة تشيو لان",
-      "nameEn": "Khao Sok National Park",
-      "region": "سورات ثاني",
-      "regionEn": "Surat Thani",
-      "city": "سورات ثاني",
-      "cityEn": "Surat Thani",
-      "category": "طبيعي",
-      "lat": 8.9333,
-      "lng": 98.5333,
-      "summary": "غابة مطيرة قديمة وأعمدة كارست في بحيرة تشيو لان.",
-      "summaryEn": "Ancient rainforest and karst towers in Cheow Lan Lake.",
-      "description": "تقف أعمدة جيرية خضراء في مياه بحيرة تشيو لان الزمردية، حولها غابة مطيرة أقدم من الأمازون فيها زهرة رافليسيا والجيبون، وبيوت عائمة على الماء.",
-      "history": "أُنشئ المنتزه عام 1980، والبحيرة سد كهرومائي من الثمانينيات.",
-      "importance": "أعظم غابات تايلاند المطيرة وبحيراتها.",
-      "facts": [
-        "غابة مطيرة عريقة",
-        "أعمدة كارست في البحيرة",
-        "بيوت عائمة على تشيو لان"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Sunrise_in_Khao_Sok_National_Park.jpg/1280px-Sunrise_in_Khao_Sok_National_Park.jpg",
-          "author": "Michel Dieben",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunrise_in_Khao_Sok_National_Park.jpg",
-          "placeName": "منتزه خاو سوك وبحيرة تشيو لان"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cheow_Lan_Lake%2C_Khao_Sok%2C_Thailand.jpg/1280px-Cheow_Lan_Lake%2C_Khao_Sok%2C_Thailand.jpg",
-          "author": "Vyacheslav Argenberg",
-          "license": "CC BY 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Cheow_Lan_Lake,_Khao_Sok,_Thailand.jpg",
-          "placeName": "منتزه خاو سوك وبحيرة تشيو لان"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Early_dawn_on_Cheow_Lan_Lake%2C_Thailand.jpg/1280px-Early_dawn_on_Cheow_Lan_Lake%2C_Thailand.jpg",
-          "author": "Vyacheslav Argenberg",
-          "license": "CC BY 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Early_dawn_on_Cheow_Lan_Lake,_Thailand.jpg",
-          "placeName": "منتزه خاو سوك وبحيرة تشيو لان"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Khao Sok National Park",
-          "url": "https://en.wikipedia.org/wiki/Khao_Sok_National_Park"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Wat_Phra_That_Doi_Suthep12.JPG/1280px-Wat_Phra_That_Doi_Suthep12.JPG",
+     "author": "Millevache",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Suthep12.JPG",
+     "placeName": "معبد دوي سوتيب"
     }
-  ],
-  "hotels": [
-    {
-      "id": "th-mandarin-oriental-bangkok",
-      "type": "hotel",
-      "name": "فندق ماندارين أورينتال بانكوك",
-      "nameEn": "Mandarin Oriental, Bangkok",
-      "region": "بانكوك",
-      "regionEn": "Bangkok",
-      "city": "بانكوك",
-      "cityEn": "Bangkok",
-      "category": "فندق",
-      "lat": 13.723,
-      "lng": 100.514,
-      "summary": "فندق في بانكوك ضمن منطقة بانكوك.",
-      "summaryEn": "Hotel in Bangkok, Bangkok region.",
-      "description": "يقع فندق ماندارين أورينتال بانكوك في بانكوك ضمن منطقة بانكوك، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في بانكوك يستقبل زوار منطقة بانكوك.",
-      "importance": "خيار إقامة لزوار بانكوك ومعالم بانكوك.",
-      "facts": [
-        "يقع في بانكوك",
-        "ضمن منطقة بانكوك",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Mandarin_Oriental_Bangkok_Bang_Rak.jpg/1280px-Mandarin_Oriental_Bangkok_Bang_Rak.jpg",
-          "author": "Chainwit.",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mandarin_Oriental_Bangkok_Bang_Rak.jpg",
-          "placeName": "فندق ماندارين أورينتال بانكوك"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Bangkok",
-          "url": "https://en.wikipedia.org/wiki/Bangkok"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي اللانا",
+     "text": "أزياء لانا الشمالية بتنانير مخططة وبلوزات قطنية في المهرجانات."
     },
-    {
-      "id": "th-capella-bangkok",
-      "type": "hotel",
-      "name": "فندق كابيلا بانكوك",
-      "nameEn": "Capella Bangkok",
-      "region": "بانكوك",
-      "regionEn": "Bangkok",
-      "city": "بانكوك",
-      "cityEn": "Bangkok",
-      "category": "فندق",
-      "lat": 13.705,
-      "lng": 100.507,
-      "summary": "فندق في بانكوك ضمن منطقة بانكوك.",
-      "summaryEn": "Hotel in Bangkok, Bangkok region.",
-      "description": "يقع فندق كابيلا بانكوك في بانكوك ضمن منطقة بانكوك، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في بانكوك يستقبل زوار منطقة بانكوك.",
-      "importance": "خيار إقامة لزوار بانكوك ومعالم بانكوك.",
-      "facts": [
-        "يقع في بانكوك",
-        "ضمن منطقة بانكوك",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Wikipedia – Bangkok",
-          "url": "https://en.wikipedia.org/wiki/Bangkok"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "th-four-seasons-chiang-mai",
-      "type": "hotel",
-      "name": "منتجع فور سيزونز تشيانغ ماي",
-      "nameEn": "Four Seasons Resort Chiang Mai",
-      "region": "تشيانغ ماي",
-      "regionEn": "Chiang Mai",
-      "city": "تشيانغ ماي",
-      "cityEn": "Chiang Mai",
-      "category": "فندق",
-      "lat": 18.915,
-      "lng": 98.955,
-      "summary": "فندق في تشيانغ ماي ضمن منطقة تشيانغ ماي.",
-      "summaryEn": "Hotel in Chiang Mai, Chiang Mai region.",
-      "description": "يقع منتجع فور سيزونز تشيانغ ماي في تشيانغ ماي ضمن منطقة تشيانغ ماي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في تشيانغ ماي يستقبل زوار منطقة تشيانغ ماي.",
-      "importance": "خيار إقامة لزوار تشيانغ ماي ومعالم تشيانغ ماي.",
-      "facts": [
-        "يقع في تشيانغ ماي",
-        "ضمن منطقة تشيانغ ماي",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Wikipedia – Chiang Mai",
-          "url": "https://en.wikipedia.org/wiki/Chiang_Mai"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "th-amanpuri-phuket",
-      "type": "hotel",
-      "name": "منتجع أمانبوري بوكيت",
-      "nameEn": "Amanpuri",
-      "region": "بوكيت",
-      "regionEn": "Phuket",
-      "city": "بوكيت",
-      "cityEn": "Phuket",
-      "category": "فندق",
-      "lat": 7.989,
-      "lng": 98.275,
-      "summary": "فندق في بوكيت ضمن منطقة بوكيت.",
-      "summaryEn": "Hotel in Phuket, Phuket region.",
-      "description": "يقع منتجع أمانبوري بوكيت في بوكيت ضمن منطقة بوكيت، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في بوكيت يستقبل زوار منطقة بوكيت.",
-      "importance": "خيار إقامة لزوار بوكيت ومعالم بوكيت.",
-      "facts": [
-        "يقع في بوكيت",
-        "ضمن منطقة بوكيت",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/D85_0192_Amanpuri_Phuket_Thailand_Photographed_by_Trisorn_Triboon.jpg/1280px-D85_0192_Amanpuri_Phuket_Thailand_Photographed_by_Trisorn_Triboon.jpg",
-          "author": "Tris T7",
-          "license": "CC BY 3.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:D85_0192_Amanpuri_Phuket_Thailand_Photographed_by_Trisorn_Triboon.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Phuket",
-          "url": "https://en.wikipedia.org/wiki/Phuket"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "th-rayavadee-krabi",
-      "type": "hotel",
-      "name": "منتجع رايافادي كرابي",
-      "nameEn": "Rayavadee",
-      "region": "كرابي",
-      "regionEn": "Krabi",
-      "city": "كرابي",
-      "cityEn": "Krabi",
-      "category": "فندق",
-      "lat": 8.011,
-      "lng": 98.837,
-      "summary": "فندق في كرابي ضمن منطقة كرابي.",
-      "summaryEn": "Hotel in Krabi, Krabi region.",
-      "description": "يقع منتجع رايافادي كرابي في كرابي ضمن منطقة كرابي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في كرابي يستقبل زوار منطقة كرابي.",
-      "importance": "خيار إقامة لزوار كرابي ومعالم كرابي.",
-      "facts": [
-        "يقع في كرابي",
-        "ضمن منطقة كرابي",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Wikipedia – Krabi",
-          "url": "https://en.wikipedia.org/wiki/Krabi"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "th-sala-ayutthaya",
-      "type": "hotel",
-      "name": "فندق سالا أيوتايا",
-      "nameEn": "Sala Ayutthaya",
-      "region": "أيوتايا",
-      "regionEn": "Ayutthaya",
-      "city": "أيوتايا",
-      "cityEn": "Ayutthaya",
-      "category": "فندق",
-      "lat": 14.343,
-      "lng": 100.572,
-      "summary": "فندق في أيوتايا ضمن منطقة أيوتايا.",
-      "summaryEn": "Hotel in Ayutthaya, Ayutthaya region.",
-      "description": "يقع فندق سالا أيوتايا في أيوتايا ضمن منطقة أيوتايا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في أيوتايا يستقبل زوار منطقة أيوتايا.",
-      "importance": "خيار إقامة لزوار أيوتايا ومعالم أيوتايا.",
-      "facts": [
-        "يقع في أيوتايا",
-        "ضمن منطقة أيوتايا",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Wikipedia – Ayutthaya",
-          "url": "https://en.wikipedia.org/wiki/Ayutthaya"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "th-hilton-pattaya",
-      "type": "hotel",
-      "name": "فندق هيلتون باتايا",
-      "nameEn": "Hilton Pattaya",
-      "region": "تشونبوري وباتايا",
-      "regionEn": "Chonburi & Pattaya",
-      "city": "باتايا",
-      "cityEn": "Pattaya",
-      "category": "فندق",
-      "lat": 12.934,
-      "lng": 100.883,
-      "summary": "فندق في باتايا ضمن منطقة تشونبوري وباتايا.",
-      "summaryEn": "Hotel in Pattaya, Chonburi & Pattaya region.",
-      "description": "يقع فندق هيلتون باتايا في باتايا ضمن منطقة تشونبوري وباتايا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في باتايا يستقبل زوار منطقة تشونبوري وباتايا.",
-      "importance": "خيار إقامة لزوار باتايا ومعالم تشونبوري وباتايا.",
-      "facts": [
-        "يقع في باتايا",
-        "ضمن منطقة تشونبوري وباتايا",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Hilton_Pattaya_Hotel.jpg/1280px-Hilton_Pattaya_Hotel.jpg",
-          "author": "Skaterlight2013",
-          "license": "CC BY 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hilton_Pattaya_Hotel.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Wikipedia – Pattaya",
-          "url": "https://en.wikipedia.org/wiki/Pattaya"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
-    },
-    {
-      "id": "th-anantara-riverside-bangkok",
-      "type": "hotel",
-      "name": "منتجع أنانتارا ريفرسايد بانكوك",
-      "nameEn": "Anantara Riverside Bangkok Resort",
-      "region": "بانكوك",
-      "regionEn": "Bangkok",
-      "city": "بانكوك",
-      "cityEn": "Bangkok",
-      "category": "فندق",
-      "lat": 13.702,
-      "lng": 100.491,
-      "summary": "فندق في بانكوك ضمن منطقة بانكوك.",
-      "summaryEn": "Hotel in Bangkok, Bangkok region.",
-      "description": "يقع منتجع أنانتارا ريفرسايد بانكوك في بانكوك ضمن منطقة بانكوك، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "فندق عامل في بانكوك يستقبل زوار منطقة بانكوك.",
-      "importance": "خيار إقامة لزوار بانكوك ومعالم بانكوك.",
-      "facts": [
-        "يقع في بانكوك",
-        "ضمن منطقة بانكوك",
-        "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Wikipedia – Bangkok",
-          "url": "https://en.wikipedia.org/wiki/Bangkok"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null
+    "food": {
+     "title": "خاو سوي وساي أوا",
+     "text": "نودلز خاو سوي بالكاري ونقانق ساي أوا العشبية من مطبخ الشمال."
     }
-  ],
-  "restaurants": [
+   }
+  },
+  {
+   "name": "سوخوثاي",
+   "nameEn": "Sukhothai",
+   "capital": "سوخوثاي",
+   "capitalEn": "Sukhothai",
+   "about": "أول عواصم التايلانديين في القرن الثالث عشر، منتزه تاريخي ببوذات عملاقة وبحيرات ومعابد حجرية، مهد الأبجدية التايلاندية.",
+   "lat": 17.0167,
+   "lng": 99.7,
+   "tagline": "فجر السعادة وأول عاصمة تايلاندية",
+   "taglineEn": "Dawn of happiness, first Thai capital",
+   "images": [
     {
-      "id": "th-gaggan-bangkok",
-      "type": "restaurant",
-      "name": "مطعم غاغان",
-      "nameEn": "Gaggan",
-      "region": "بانكوك",
-      "regionEn": "Bangkok",
-      "city": "بانكوك",
-      "cityEn": "Bangkok",
-      "category": "مطبخ هندي تقدمي",
-      "cuisine": "مطبخ هندي تقدمي",
-      "cuisineEn": "Progressive Indian",
-      "lat": 13.737,
-      "lng": 100.562,
-      "summary": "مطعم هندي تقدمي في بانكوك مدرج في قائمة آسيا لأفضل 50 مطعماً.",
-      "summaryEn": "Progressive Indian restaurant in Bangkok listed in Asia's 50 Best Restaurants.",
-      "description": "يقع مطعم غاغان في بانكوك ضمن منطقة بانكوك، ويقدم مطبخ هندي تقدمي. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "مطعم عامل في بانكوك يستقبل زوار منطقة بانكوك.",
-      "importance": "خيار طعام موثق لزوار بانكوك ومعالم بانكوك.",
-      "facts": [
-        "يقع في بانكوك",
-        "المطبخ: مطبخ هندي تقدمي",
-        "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
-      ],
-      "images": [
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Dessert_at_Gaggan.jpg/1280px-Dessert_at_Gaggan.jpg",
-          "author": "ZeroPointEnergyFieldManipulationAndYou",
-          "license": "CC BY-SA 4.0",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Dessert_at_Gaggan.jpg"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Asia's 50 Best Restaurants 2025",
-          "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "price": null,
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null,
-      "placement": "normal"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Wat_Si_Chum_02.jpg/1280px-Wat_Si_Chum_02.jpg",
+     "author": "Kittipong khunnen",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Si_Chum_02.jpg",
+     "placeName": "منتزه سوخوثاي التاريخي"
     },
     {
-      "id": "th-nusara-bangkok",
-      "type": "restaurant",
-      "name": "مطعم نوسارا",
-      "nameEn": "Nusara",
-      "region": "بانكوك",
-      "regionEn": "Bangkok",
-      "city": "بانكوك",
-      "cityEn": "Bangkok",
-      "category": "مطبخ تايلاندي معاصر",
-      "cuisine": "مطبخ تايلاندي معاصر",
-      "cuisineEn": "Contemporary Thai",
-      "lat": 13.746,
-      "lng": 100.492,
-      "summary": "مطعم تايلاندي معاصر قرب وات فو في بانكوك مدرج في قائمة آسيا لأفضل 50 مطعماً.",
-      "summaryEn": "Contemporary Thai restaurant near Wat Pho in Bangkok listed in Asia's 50 Best Restaurants.",
-      "description": "يقع مطعم نوسارا في بانكوك ضمن منطقة بانكوك، ويقدم مطبخ تايلاندي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "مطعم عامل في بانكوك يستقبل زوار منطقة بانكوك.",
-      "importance": "خيار طعام موثق لزوار بانكوك ومعالم بانكوك.",
-      "facts": [
-        "يقع في بانكوك",
-        "المطبخ: مطبخ تايلاندي معاصر",
-        "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Asia's 50 Best Restaurants 2025",
-          "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "price": null,
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null,
-      "placement": "normal"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sukhothai_historical_park1.jpg/1280px-Sukhothai_historical_park1.jpg",
+     "author": "Ahoerstemeier",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sukhothai_historical_park1.jpg",
+     "placeName": "منتزه سوخوثاي التاريخي"
     },
     {
-      "id": "th-le-du-bangkok",
-      "type": "restaurant",
-      "name": "مطعم لو دو",
-      "nameEn": "Le Du",
-      "region": "بانكوك",
-      "regionEn": "Bangkok",
-      "city": "بانكوك",
-      "cityEn": "Bangkok",
-      "category": "مطبخ تايلاندي معاصر",
-      "cuisine": "مطبخ تايلاندي معاصر",
-      "cuisineEn": "Contemporary Thai",
-      "lat": 13.724,
-      "lng": 100.531,
-      "summary": "مطعم تايلاندي معاصر في سيلوم ببانكوك مدرج في قائمة آسيا لأفضل 50 مطعماً.",
-      "summaryEn": "Contemporary Thai restaurant in Silom, Bangkok, listed in Asia's 50 Best Restaurants.",
-      "description": "يقع مطعم لو دو في بانكوك ضمن منطقة بانكوك، ويقدم مطبخ تايلاندي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
-      "history": "مطعم عامل في بانكوك يستقبل زوار منطقة بانكوك.",
-      "importance": "خيار طعام موثق لزوار بانكوك ومعالم بانكوك.",
-      "facts": [
-        "يقع في بانكوك",
-        "المطبخ: مطبخ تايلاندي معاصر",
-        "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "name": "Asia's 50 Best Restaurants 2025",
-          "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
-        }
-      ],
-      "stars": null,
-      "amenities": [],
-      "rooms": [],
-      "price": null,
-      "pricePerNight": null,
-      "currency": "البات التايلاندي (THB)",
-      "contact": null,
-      "officialUrl": null,
-      "mapUrl": null,
-      "googleRating": null,
-      "bookingStatus": null,
-      "placement": "normal"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sukhothai%2C_Buddha%2C_Thailand.jpg/1280px-Sukhothai%2C_Buddha%2C_Thailand.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sukhothai,_Buddha,_Thailand.jpg",
+     "placeName": "منتزه سوخوثاي التاريخي"
     }
-  ]
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي سوخوثاي",
+     "text": "أقمشة قطنية مخططة على طراز مملكة سوخوثاي في مهرجان لوي كراثونغ."
+    },
+    "food": {
+     "title": "نودلز سوخوثاي",
+     "text": "نودلز حلوة حامضة بالفول السوداني والخنزير المشوي طبق المدينة."
+    }
+   }
+  },
+  {
+   "name": "بوكيت",
+   "nameEn": "Phuket",
+   "capital": "مدينة بوكيت",
+   "capitalEn": "Phuket Town",
+   "about": "أكبر جزر تايلاند في بحر أندامان، شواطئ رملية وبلدة قديمة صينية برتغالية وبوذا الكبير على التل، وبوابة جزر في في.",
+   "lat": 7.8804,
+   "lng": 98.3923,
+   "tagline": "لؤلؤة أندامان وشواطئها",
+   "taglineEn": "Pearl of the Andaman and its beaches",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Big_Buddha_01.jpg/1280px-Big_Buddha_01.jpg",
+     "author": "Christophe95",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Buddha_01.jpg",
+     "placeName": "بوذا بوكيت الكبير"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Big_Buddha_02.jpg/1280px-Big_Buddha_02.jpg",
+     "author": "Christophe95",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Buddha_02.jpg",
+     "placeName": "بوذا بوكيت الكبير"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Big_Buddha_03.jpg/1280px-Big_Buddha_03.jpg",
+     "author": "Christophe95",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Buddha_03.jpg",
+     "placeName": "بوذا بوكيت الكبير"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي البيراناكان",
+     "text": "كيبايا مطرزة لدى مجتمع البيراناكان في بوكيت القديمة."
+    },
+    "food": {
+     "title": "مي هوكين ومأكولات بحرية",
+     "text": "نودلز مي هوكين ومشويات بحرية طازجة في أسواق بوكيت."
+    }
+   }
+  },
+  {
+   "name": "كرابي",
+   "nameEn": "Krabi",
+   "capital": "كرابي",
+   "capitalEn": "Krabi",
+   "about": "ساحل جروف جيرية شاهقة وشواطئ رايلي وجزر في في، قوارب طويلة الذيل وخلجان فيروزية في بحر أندامان.",
+   "lat": 8.0863,
+   "lng": 98.9063,
+   "tagline": "جروف جيرية وخلجان فيروزية",
+   "taglineEn": "Limestone cliffs and turquoise bays",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Railay_Beach_5.jpg/1280px-Railay_Beach_5.jpg",
+     "author": "kallerna",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Railay_Beach_5.jpg",
+     "placeName": "شاطئ رايلي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ko_Phi_Phi_after_sunset%2C_preparing_for_the_night.JPG/1280px-Ko_Phi_Phi_after_sunset%2C_preparing_for_the_night.JPG",
+     "author": "Htkava",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ko_Phi_Phi_after_sunset,_preparing_for_the_night.JPG",
+     "placeName": "جزر في في وخليج مايا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Railay_Beach_Panorama.jpeg/1280px-Railay_Beach_Panorama.jpeg",
+     "author": "Wikigod at en.wikipedia",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Railay_Beach_Panorama.jpeg",
+     "placeName": "شاطئ رايلي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Railay_Beach_Limestone_Cliffs.jpg/1280px-Railay_Beach_Limestone_Cliffs.jpg",
+     "author": "Shivashanky",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Railay_Beach_Limestone_Cliffs.jpg",
+     "placeName": "شاطئ رايلي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "سارونغ الجنوب",
+     "text": "سارونغ ملون وملابس خفيفة في قرى الصيادين الساحلية."
+    },
+    "food": {
+     "title": "كاري الجنوب الحار",
+     "text": "كاري أصفر حار بالمأكولات البحرية وأناناس كرابي الشهير."
+    }
+   }
+  },
+  {
+   "name": "تشونبوري وباتايا",
+   "nameEn": "Chonburi & Pattaya",
+   "capital": "تشونبوري",
+   "capitalEn": "Chonburi",
+   "about": "ساحل خليج تايلاند الشرقي، مدينة باتايا الشاطئية ومحمية الحقيقة الخشبية وجزيرة كوه لارن المرجانية.",
+   "lat": 12.9236,
+   "lng": 100.8825,
+   "tagline": "خليج تايلاند ومحمية الحقيقة",
+   "taglineEn": "Gulf of Thailand and the Sanctuary of Truth",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Santuaryoftruth2.jpg/1280px-Santuaryoftruth2.jpg",
+     "author": "Marlinjuice at English Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Santuaryoftruth2.jpg",
+     "placeName": "محمية الحقيقة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Santuaryoftruth3.jpg/1280px-Santuaryoftruth3.jpg",
+     "author": "Marlinjuice at English Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Santuaryoftruth3.jpg",
+     "placeName": "محمية الحقيقة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Sanctuary_of_Truth_Photgraph.jpg/1280px-Sanctuary_of_Truth_Photgraph.jpg",
+     "author": "Jdmalchowvega",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Truth_Photgraph.jpg",
+     "placeName": "محمية الحقيقة"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "تشوت تاي",
+     "text": "زي تايلاندي حريري في الاحتفالات والمناسبات الرسمية."
+    },
+    "food": {
+     "title": "مأكولات خليج تايلاند",
+     "text": "مشويات بحرية وسلطات حارة في أسواق باتايا الليلية."
+    }
+   }
+  },
+  {
+   "name": "كانشانابوري",
+   "nameEn": "Kanchanaburi",
+   "capital": "كانشانابوري",
+   "capitalEn": "Kanchanaburi",
+   "about": "غرب تايلاند الجبلي، جسر نهر كواي وشلالات إيراوان الزمردية وسكة حديد الموت وغابات حدود ميانمار.",
+   "lat": 14.0228,
+   "lng": 99.5328,
+   "tagline": "جسر كواي وشلالات إيراوان",
+   "taglineEn": "River Kwai bridge and Erawan falls",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bridge_over_River_Kwai.jpg/1280px-Bridge_over_River_Kwai.jpg",
+     "author": "Photo taken by User:Mjanich in mid 2004 with a Sony DSC-707. See EXIF record for details.",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bridge_over_River_Kwai.jpg",
+     "placeName": "جسر نهر كواي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Erawan_fall_level_2.jpg/1280px-Erawan_fall_level_2.jpg",
+     "author": "Lerdsuwa",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Erawan_fall_level_2.jpg",
+     "placeName": "شلالات إيراوان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Bridge_of_the_River_Kwai.JPG/1280px-Bridge_of_the_River_Kwai.JPG",
+     "author": "Ninini",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bridge_of_the_River_Kwai.JPG",
+     "placeName": "جسر نهر كواي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Bridge_on_the_River_Kwai.jpg/1280px-Bridge_on_the_River_Kwai.jpg",
+     "author": "Gilly22",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bridge_on_the_River_Kwai.jpg",
+     "placeName": "جسر نهر كواي"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "زي الكارين والمون",
+     "text": "أزياء قبائل الكارين والمون المنسوجة في قرى الحدود الغربية."
+    },
+    "food": {
+     "title": "سمك النهر الحار",
+     "text": "أطباق سمك نهر كواي الحارة ومشويات الأسواق الليلية."
+    }
+   }
+  },
+  {
+   "name": "سورات ثاني",
+   "nameEn": "Surat Thani",
+   "capital": "سورات ثاني",
+   "capitalEn": "Surat Thani",
+   "about": "بوابة جزر الخليج ساموي وفانغان وتاو، وفيها منتزه خاو سوك بغاباته المطيرة وبحيرة تشيو لان وأعمدة الكارست.",
+   "lat": 9.1382,
+   "lng": 99.3217,
+   "tagline": "خاو سوك وجزر الخليج",
+   "taglineEn": "Khao Sok and the Gulf islands",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Sunrise_in_Khao_Sok_National_Park.jpg/1280px-Sunrise_in_Khao_Sok_National_Park.jpg",
+     "author": "Michel Dieben",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunrise_in_Khao_Sok_National_Park.jpg",
+     "placeName": "منتزه خاو سوك وبحيرة تشيو لان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cheow_Lan_Lake%2C_Khao_Sok%2C_Thailand.jpg/1280px-Cheow_Lan_Lake%2C_Khao_Sok%2C_Thailand.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cheow_Lan_Lake,_Khao_Sok,_Thailand.jpg",
+     "placeName": "منتزه خاو سوك وبحيرة تشيو لان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Early_dawn_on_Cheow_Lan_Lake%2C_Thailand.jpg/1280px-Early_dawn_on_Cheow_Lan_Lake%2C_Thailand.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Early_dawn_on_Cheow_Lan_Lake,_Thailand.jpg",
+     "placeName": "منتزه خاو سوك وبحيرة تشيو لان"
+    }
+   ],
+   "culture": {
+    "clothing": {
+     "title": "سارونغ الجنوب",
+     "text": "سارونغ باتيك ملون في قرى الجنوب الساحلية."
+    },
+    "food": {
+     "title": "كاري سورات الحار",
+     "text": "كاري جنوبي حار بجوز الهند والمأكولات البحرية."
+    }
+   }
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "th-grand-palace",
+   "type": "landmark",
+   "name": "القصر الكبير ووات فرا كايو",
+   "nameEn": "Grand Palace & Wat Phra Kaew",
+   "region": "بانكوك",
+   "regionEn": "Bangkok",
+   "city": "بانكوك",
+   "cityEn": "Bangkok",
+   "category": "تاريخي",
+   "lat": 13.75,
+   "lng": 100.4914,
+   "summary": "قصر ملوك سيام ومعبد بوذا الزمردي المقدس.",
+   "summaryEn": "Palace of Siam kings and temple of the sacred Emerald Buddha.",
+   "description": "يضم المجمع الملكي على ضفة تشاو فرايا قاعات العرش المذهبة ومعبد وات فرا كايو حيث بوذا الزمردي، أقدس تماثيل تايلاند، تحرسه تماثيل ياكشا العملاقة وجدران راماكيين المرسومة.",
+   "history": "بُني عام 1782 مع تأسيس بانكوك عاصمة لسيام.",
+   "importance": "أقدس معالم تايلاند ورمز ملكيتها.",
+   "facts": [
+    "فيه بوذا الزمردي الأقدس",
+    "تأسس عام 1782",
+    "جدرانه مرسومة بملحمة راماكيين"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Grand_Palace_at_a_night_in_Bangkok.jpg/1280px-Grand_Palace_at_a_night_in_Bangkok.jpg",
+     "author": "Theerapon Bunnak",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Palace_at_a_night_in_Bangkok.jpg",
+     "placeName": "القصر الكبير ووات فرا كايو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/The_Grand_Palace_%40_Bangkok.jpg/1280px-The_Grand_Palace_%40_Bangkok.jpg",
+     "author": "Kevin Poh",
+     "license": "CC BY 2.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Grand_Palace_@_Bangkok.jpg",
+     "placeName": "القصر الكبير ووات فرا كايو"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/0005574_-_Wat_Phra_Kaew_006.jpg/1280px-0005574_-_Wat_Phra_Kaew_006.jpg",
+     "author": "Preecha.MJ",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:0005574_-_Wat_Phra_Kaew_006.jpg",
+     "placeName": "القصر الكبير ووات فرا كايو"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Grand Palace & Wat Phra Kaew",
+     "url": "https://en.wikipedia.org/wiki/Grand_Palace"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-wat-arun",
+   "type": "landmark",
+   "name": "معبد وات أرون",
+   "nameEn": "Wat Arun",
+   "region": "بانكوك",
+   "regionEn": "Bangkok",
+   "city": "بانكوك",
+   "cityEn": "Bangkok",
+   "category": "ديني",
+   "lat": 13.7437,
+   "lng": 100.4889,
+   "summary": "معبد الفجر ببرجه المزخرف بالخزف على نهر تشاو فرايا.",
+   "summaryEn": "Temple of Dawn, its porcelain-inlaid prang on the Chao Phraya.",
+   "description": "يرتفع برج المعبد المركزي مزخرفاً بقطع الخزف الصيني الملون على الضفة الغربية للنهر، ويُصعد درجه الشديد لإطلالة على القصر الكبير، ويتوهج ذهبياً عند الغروب.",
+   "history": "سُمي باسم إله الفجر أرونا، وجُدد في عهد راما الثاني والثالث.",
+   "importance": "أيقونة بانكوك النهرية ورمزها على عملة العشرة بات.",
+   "facts": [
+    "برجه مزخرف بالخزف الصيني",
+    "على الضفة الغربية لتشاو فرايا",
+    "يظهر على عملة 10 بات"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Wat_Arun_2020.jpg/1280px-Wat_Arun_2020.jpg",
+     "author": "Jean pierre Grosset",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Arun_2020.jpg",
+     "placeName": "معبد وات أرون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Wat_Arun_2017-06.jpg/1280px-Wat_Arun_2017-06.jpg",
+     "author": "Z3144228",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Arun_2017-06.jpg",
+     "placeName": "معبد وات أرون"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/0000140_-_Wat_Arun_Ratchawararam_005.jpg/1280px-0000140_-_Wat_Arun_Ratchawararam_005.jpg",
+     "author": "Preecha.MJ",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:0000140_-_Wat_Arun_Ratchawararam_005.jpg",
+     "placeName": "معبد وات أرون"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Wat Arun",
+     "url": "https://en.wikipedia.org/wiki/Wat_Arun"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-wat-pho",
+   "type": "landmark",
+   "name": "معبد وات فو وبوذا المضطجع",
+   "nameEn": "Wat Pho",
+   "region": "بانكوك",
+   "regionEn": "Bangkok",
+   "city": "بانكوك",
+   "cityEn": "Bangkok",
+   "category": "ديني",
+   "lat": 13.7465,
+   "lng": 100.493,
+   "summary": "بوذا مضطجع مذهب بطول 46 متراً ومهد التدليك التايلاندي.",
+   "summaryEn": "46-metre gilded Reclining Buddha and birthplace of Thai massage.",
+   "description": "يستلقي بوذا المذهب عملاقاً داخل قاعته وباطن قدميه مطعم باللؤلؤ، وحول المعبد أبراج خزفية وتماثيل، وهو أقدم معابد بانكوك ومركز تعليم التدليك التايلاندي التقليدي.",
+   "history": "وُسع في عهد راما الثالث في القرن التاسع عشر.",
+   "importance": "مهد التدليك التايلاندي وتراث اليونسكو الوثائقي.",
+   "facts": [
+    "بوذا المضطجع بطول 46 متراً",
+    "أقدم معابد بانكوك",
+    "مركز التدليك التايلاندي التقليدي"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_%282%29.jpg/1280px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_%282%29.jpg",
+     "author": "กสิณธร ราชโอรส",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%93%E0%B8%91%E0%B8%9B_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A1%E0%B8%A5%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_Wat_Pho_(2).jpg",
+     "placeName": "معبد وات فو وبوذا المضطجع"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Wat_Pho%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_22.jpg/1280px-Wat_Pho%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_22.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Pho,_Bangkok,_Tailandia,_2013-08-22,_DD_22.jpg",
+     "placeName": "معبد وات فو وبوذا المضطجع"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Wat_Pho%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_36.jpg/1280px-Wat_Pho%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_36.jpg",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Pho,_Bangkok,_Tailandia,_2013-08-22,_DD_36.jpg",
+     "placeName": "معبد وات فو وبوذا المضطجع"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Wat Pho",
+     "url": "https://en.wikipedia.org/wiki/Wat_Pho"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-wat-mahathat-ayutthaya",
+   "type": "landmark",
+   "name": "وات ماهاثات أيوتايا",
+   "nameEn": "Wat Mahathat, Ayutthaya",
+   "region": "أيوتايا",
+   "regionEn": "Ayutthaya",
+   "city": "أيوتايا",
+   "cityEn": "Ayutthaya",
+   "category": "أثري",
+   "lat": 14.3573,
+   "lng": 100.5678,
+   "summary": "رأس بوذا في جذور شجرة بين أطلال عاصمة سيام.",
+   "summaryEn": "Buddha head in tree roots among old Siamese capital ruins.",
+   "description": "بين أبراج المعبد المتهدمة وتماثيل بوذا مقطوعة الرؤوس، يحتضن جذع شجرة بانيا رأس بوذا حجرياً صار أيقونة أيوتايا، شاهداً على دمار المدينة عام 1767.",
+   "history": "كان معبداً ملكياً في قلب أيوتايا منذ القرن الرابع عشر.",
+   "importance": "أشهر صور أيوتايا وموقع تراثها العالمي.",
+   "facts": [
+    "رأس بوذا في جذور شجرة",
+    "دمرت المدينة عام 1767",
+    "موقع تراث عالمي منذ 1991"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/02d_Wat_Mahathat_%28NgnL%29-08461.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08461.jpg",
+     "author": "No(0)GoodNamesLeft",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08461.jpg",
+     "placeName": "وات ماهاثات أيوتايا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/02d_Wat_Mahathat_%28NgnL%29-08463.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08463.jpg",
+     "author": "No(0)GoodNamesLeft",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08463.jpg",
+     "placeName": "وات ماهاثات أيوتايا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/02d_Wat_Mahathat_%28NgnL%29-08471.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08471.jpg",
+     "author": "No(0)GoodNamesLeft",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08471.jpg",
+     "placeName": "وات ماهاثات أيوتايا"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Wat Mahathat, Ayutthaya",
+     "url": "https://en.wikipedia.org/wiki/Wat_Mahathat,_Ayutthaya"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-doi-suthep",
+   "type": "landmark",
+   "name": "معبد دوي سوتيب",
+   "nameEn": "Wat Phra That Doi Suthep",
+   "region": "تشيانغ ماي",
+   "regionEn": "Chiang Mai",
+   "city": "تشيانغ ماي",
+   "cityEn": "Chiang Mai",
+   "category": "ديني",
+   "lat": 18.8049,
+   "lng": 98.9216,
+   "summary": "معبد ذهبي على جبل يطل على تشيانغ ماي، يصعد بدرج ناغا.",
+   "summaryEn": "Golden mountain temple overlooking Chiang Mai, reached by naga stairs.",
+   "description": "يصعد درج تحرسه أفاعي ناغا إلى معبد بستوبا ذهبية تلمع فوق تشيانغ ماي، ويُقال إن فيلاً أبيض اختار موضعه حاملاً أثراً مقدساً، ومن شرفته تُرى المدينة ووادي بينغ.",
+   "history": "تأسس عام 1383 في عهد مملكة لانا.",
+   "importance": "أقدس معابد الشمال ورمز تشيانغ ماي.",
+   "facts": [
+    "تأسس عام 1383",
+    "ستوبا ذهبية على الجبل",
+    "درج ناغا من 306 درجات"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Wat_Doi_Suthep_09.jpg/1280px-Wat_Doi_Suthep_09.jpg",
+     "author": "ErwinMeier",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Doi_Suthep_09.jpg",
+     "placeName": "معبد دوي سوتيب"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Phra_That_Doi_Suthep_01.jpg/1280px-Phra_That_Doi_Suthep_01.jpg",
+     "author": "ผู้สร้างสรรค์ผลงาน/ส่งข้อมูลเก็บในคลังข้อมูลเสรีวิกิมีเดียคอมมอนส์ - เทวประภาส มากคล้าย",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Phra_That_Doi_Suthep_01.jpg",
+     "placeName": "معبد دوي سوتيب"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Wat_Phra_That_Doi_Suthep12.JPG/1280px-Wat_Phra_That_Doi_Suthep12.JPG",
+     "author": "Millevache",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Suthep12.JPG",
+     "placeName": "معبد دوي سوتيب"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Wat Phra That Doi Suthep",
+     "url": "https://en.wikipedia.org/wiki/Wat_Phra_That_Doi_Suthep"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-wat-chedi-luang",
+   "type": "landmark",
+   "name": "وات تشيدي لوانغ",
+   "nameEn": "Wat Chedi Luang",
+   "region": "تشيانغ ماي",
+   "regionEn": "Chiang Mai",
+   "city": "تشيانغ ماي",
+   "cityEn": "Chiang Mai",
+   "category": "تاريخي",
+   "lat": 18.787,
+   "lng": 98.9866,
+   "summary": "ستوبا لانا ضخمة متهدمة القمة في قلب المدينة القديمة.",
+   "summaryEn": "Massive Lanna chedi with ruined top in the old city heart.",
+   "description": "تقف الستوبا الطوبية الضخمة وسط مدينة تشيانغ ماي القديمة، انهارت قمتها بزلزال في القرن السادس عشر، وكانت تأوي بوذا الزمردي قبل نقله لبانكوك، وحولها عمود المدينة المقدس.",
+   "history": "بُنيت في القرنين الرابع عشر والخامس عشر في عهد ملوك لانا.",
+   "importance": "أعظم آثار لانا في تشيانغ ماي.",
+   "facts": [
+    "كانت تأوي بوذا الزمردي",
+    "انهارت قمتها بزلزال قديم",
+    "في قلب المدينة القديمة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Wat_Chedi_Luang_at_night%2C_Chiang_Mai%2C_Thailand.jpg/1280px-Wat_Chedi_Luang_at_night%2C_Chiang_Mai%2C_Thailand.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Chedi_Luang_at_night,_Chiang_Mai,_Thailand.jpg",
+     "placeName": "وات تشيدي لوانغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Wat_Chedi_Luang_Stupa.png/1280px-Wat_Chedi_Luang_Stupa.png",
+     "author": "Photogoddle",
+     "license": "CC0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Chedi_Luang_Stupa.png",
+     "placeName": "وات تشيدي لوانغ"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Wat_Chedi_Luang%2C_Stupa%2C_Chiang_Mai%2C_Thailand.jpg/1280px-Wat_Chedi_Luang%2C_Stupa%2C_Chiang_Mai%2C_Thailand.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Chedi_Luang,_Stupa,_Chiang_Mai,_Thailand.jpg",
+     "placeName": "وات تشيدي لوانغ"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Wat Chedi Luang",
+     "url": "https://en.wikipedia.org/wiki/Wat_Chedi_Luang"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-sukhothai-park",
+   "type": "landmark",
+   "name": "منتزه سوخوثاي التاريخي",
+   "nameEn": "Sukhothai Historical Park",
+   "region": "سوخوثاي",
+   "regionEn": "Sukhothai",
+   "city": "سوخوثاي",
+   "cityEn": "Sukhothai",
+   "category": "أثري",
+   "lat": 17.0167,
+   "lng": 99.7033,
+   "summary": "بوذات عملاقة وبحيرات في أول عاصمة تايلاندية.",
+   "summaryEn": "Giant Buddhas and lakes in the first Thai capital.",
+   "description": "يمتد المنتزه بمعابده الحجرية وبحيراته اللوتسية، وفيه وات ماهاثات ببوذاته الجالسة ووات سي تشوم ببوذا عملاق يطل من شق في الجدار، حيث وُلد الفن والأبجدية التايلاندية.",
+   "history": "كانت سوخوثاي عاصمة في القرنين الثالث عشر والرابع عشر.",
+   "importance": "مهد الحضارة التايلاندية وتراث عالمي.",
+   "facts": [
+    "أول عاصمة تايلاندية",
+    "فيها وُلدت الأبجدية التايلاندية",
+    "موقع تراث عالمي منذ 1991"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Wat_Si_Chum_02.jpg/1280px-Wat_Si_Chum_02.jpg",
+     "author": "Kittipong khunnen",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Wat_Si_Chum_02.jpg",
+     "placeName": "منتزه سوخوثاي التاريخي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sukhothai_historical_park1.jpg/1280px-Sukhothai_historical_park1.jpg",
+     "author": "Ahoerstemeier",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sukhothai_historical_park1.jpg",
+     "placeName": "منتزه سوخوثاي التاريخي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sukhothai%2C_Buddha%2C_Thailand.jpg/1280px-Sukhothai%2C_Buddha%2C_Thailand.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sukhothai,_Buddha,_Thailand.jpg",
+     "placeName": "منتزه سوخوثاي التاريخي"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Sukhothai Historical Park",
+     "url": "https://en.wikipedia.org/wiki/Sukhothai_Historical_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-big-buddha-phuket",
+   "type": "landmark",
+   "name": "بوذا بوكيت الكبير",
+   "nameEn": "Big Buddha, Phuket",
+   "region": "بوكيت",
+   "regionEn": "Phuket",
+   "city": "بوكيت",
+   "cityEn": "Phuket",
+   "category": "ديني",
+   "lat": 7.8276,
+   "lng": 98.3128,
+   "summary": "تمثال بوذا رخامي أبيض على تل يطل على خليج تشالونغ.",
+   "summaryEn": "White marble Buddha on a hill above Chalong Bay.",
+   "description": "يجلس بوذا الرخامي الأبيض بارتفاع 45 متراً على تلال ناكيرد، يطل على خليج تشالونغ وبحر أندامان ومدينة بوكيت، وحوله أجراس صلاة وتماثيل ذهبية.",
+   "history": "اكتمل بناؤه بالتبرعات في العقد الثاني من القرن الحادي والعشرين.",
+   "importance": "أشهر معالم بوكيت وإطلالاتها.",
+   "facts": [
+    "ارتفاعه 45 متراً",
+    "من الرخام الأبيض",
+    "يطل على خليج تشالونغ"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Big_Buddha_01.jpg/1280px-Big_Buddha_01.jpg",
+     "author": "Christophe95",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Buddha_01.jpg",
+     "placeName": "بوذا بوكيت الكبير"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Big_Buddha_02.jpg/1280px-Big_Buddha_02.jpg",
+     "author": "Christophe95",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Buddha_02.jpg",
+     "placeName": "بوذا بوكيت الكبير"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Big_Buddha_03.jpg/1280px-Big_Buddha_03.jpg",
+     "author": "Christophe95",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Big_Buddha_03.jpg",
+     "placeName": "بوذا بوكيت الكبير"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Big Buddha, Phuket",
+     "url": "https://en.wikipedia.org/wiki/Big_Buddha,_Phuket"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-railay-beach",
+   "type": "landmark",
+   "name": "شاطئ رايلي",
+   "nameEn": "Railay Beach",
+   "region": "كرابي",
+   "regionEn": "Krabi",
+   "city": "كرابي",
+   "cityEn": "Krabi",
+   "category": "طبيعي",
+   "lat": 8.0119,
+   "lng": 98.8372,
+   "summary": "شبه جزيرة جروف جيرية لا تُبلغ إلا بالقوارب.",
+   "summaryEn": "Limestone-cliff peninsula reachable only by boat.",
+   "description": "تحبس الجروف الجيرية الشاهقة شواطئ رايلي عن الطرق، فيصلها الزوار بقوارب طويلة الذيل من آو نانغ، وفيها كهف الأميرة وتسلق صخور عالمي وشاطئ فرا نانغ الرملي.",
+   "history": "قرية صيادين قديمة صارت وجهة تسلق وشواطئ عالمية.",
+   "importance": "أشهر شواطئ كرابي وجروفها الجيرية.",
+   "facts": [
+    "لا تُبلغ إلا بالقوارب",
+    "وجهة تسلق صخور عالمية",
+    "فيها شاطئ فرا نانغ"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Railay_Beach_5.jpg/1280px-Railay_Beach_5.jpg",
+     "author": "kallerna",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Railay_Beach_5.jpg",
+     "placeName": "شاطئ رايلي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Railay_Beach_Panorama.jpeg/1280px-Railay_Beach_Panorama.jpeg",
+     "author": "Wikigod at en.wikipedia",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Railay_Beach_Panorama.jpeg",
+     "placeName": "شاطئ رايلي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Railay_Beach_Limestone_Cliffs.jpg/1280px-Railay_Beach_Limestone_Cliffs.jpg",
+     "author": "Shivashanky",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Railay_Beach_Limestone_Cliffs.jpg",
+     "placeName": "شاطئ رايلي"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Railay Beach",
+     "url": "https://en.wikipedia.org/wiki/Railay_Beach"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-phi-phi-islands",
+   "type": "landmark",
+   "name": "جزر في في وخليج مايا",
+   "nameEn": "Phi Phi Islands & Maya Bay",
+   "region": "كرابي",
+   "regionEn": "Krabi",
+   "city": "كرابي",
+   "cityEn": "Krabi",
+   "category": "طبيعي",
+   "lat": 7.7407,
+   "lng": 98.7784,
+   "summary": "جزر جيرية وخليج مايا الشهير في بحر أندامان.",
+   "summaryEn": "Limestone islands and famous Maya Bay in the Andaman Sea.",
+   "description": "ترتفع جروف في في ليه حول خليج مايا الرملي الفيروزي، وبجانبها في في دون بقراها وشواطئها، وبحيرة بيليه الزمردية وكهف الفايكنغ، في منتزه هات نوبهارات ثارا الوطني.",
+   "history": "اشتهر خليج مايا عالمياً بعد فيلم الشاطئ، وأُغلق سنوات لاستعادة بيئته.",
+   "importance": "أيقونة جزر أندامان التايلاندية.",
+   "facts": [
+    "خليج مايا الأشهر عالمياً",
+    "بحيرة بيليه الزمردية",
+    "منتزه وطني بحري"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ko_Phi_Phi_after_sunset%2C_preparing_for_the_night.JPG/1280px-Ko_Phi_Phi_after_sunset%2C_preparing_for_the_night.JPG",
+     "author": "Htkava",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ko_Phi_Phi_after_sunset,_preparing_for_the_night.JPG",
+     "placeName": "جزر في في وخليج مايا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ko_Phi_Phi_Le_4.jpg/1280px-Ko_Phi_Phi_Le_4.jpg",
+     "author": "Christophe95",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Ko_Phi_Phi_Le_4.jpg",
+     "placeName": "جزر في في وخليج مايا"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Isla_Phi_Phi_Lay%2C_Tailandia%2C_2013-08-19%2C_DD_04.JPG/1280px-Isla_Phi_Phi_Lay%2C_Tailandia%2C_2013-08-19%2C_DD_04.JPG",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Isla_Phi_Phi_Lay,_Tailandia,_2013-08-19,_DD_04.JPG",
+     "placeName": "جزر في في وخليج مايا"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Phi Phi Islands & Maya Bay",
+     "url": "https://en.wikipedia.org/wiki/Phi_Phi_Islands"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-sanctuary-of-truth",
+   "type": "landmark",
+   "name": "محمية الحقيقة",
+   "nameEn": "Sanctuary of Truth",
+   "region": "تشونبوري وباتايا",
+   "regionEn": "Chonburi & Pattaya",
+   "city": "باتايا",
+   "cityEn": "Pattaya",
+   "category": "ثقافي",
+   "lat": 12.9727,
+   "lng": 100.889,
+   "summary": "معبد خشبي منحوت بالكامل على ساحل باتايا.",
+   "summaryEn": "Entirely carved wooden temple on the Pattaya coast.",
+   "description": "يرتفع البناء الخشبي الشاهق بلا مسامير معدنية، منحوتاً بآلهة وشخصيات هندوسية وبوذية تروي فلسفة الحياة، وما يزال حرفيون ينحتون أجزاءه منذ 1981 على شاطئ باتايا.",
+   "history": "بدأه رجل الأعمال ليك فيريافان عام 1981 وما يزال قيد الإكمال.",
+   "importance": "أعظم أعمال النحت الخشبي الحديث في تايلاند.",
+   "facts": [
+    "خشبي بالكامل بلا مسامير",
+    "بدأ بناؤه عام 1981",
+    "منحوتات هندوسية وبوذية"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Santuaryoftruth2.jpg/1280px-Santuaryoftruth2.jpg",
+     "author": "Marlinjuice at English Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Santuaryoftruth2.jpg",
+     "placeName": "محمية الحقيقة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Santuaryoftruth3.jpg/1280px-Santuaryoftruth3.jpg",
+     "author": "Marlinjuice at English Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Santuaryoftruth3.jpg",
+     "placeName": "محمية الحقيقة"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Sanctuary_of_Truth_Photgraph.jpg/1280px-Sanctuary_of_Truth_Photgraph.jpg",
+     "author": "Jdmalchowvega",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Truth_Photgraph.jpg",
+     "placeName": "محمية الحقيقة"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Sanctuary of Truth",
+     "url": "https://en.wikipedia.org/wiki/Sanctuary_of_Truth"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-river-kwai-bridge",
+   "type": "landmark",
+   "name": "جسر نهر كواي",
+   "nameEn": "Bridge on the River Kwai",
+   "region": "كانشانابوري",
+   "regionEn": "Kanchanaburi",
+   "city": "كانشانابوري",
+   "cityEn": "Kanchanaburi",
+   "category": "تاريخي",
+   "lat": 14.0411,
+   "lng": 99.5036,
+   "summary": "جسر سكة حديد الموت في الحرب العالمية الثانية.",
+   "summaryEn": "Bridge of the Death Railway from the Second World War.",
+   "description": "يمتد الجسر الحديدي فوق نهر كواي ضمن سكة حديد الموت التي بناها أسرى الحلفاء والعمال الآسيويون لليابانيين في الحرب العالمية الثانية، وبجانبه مقبرة حرب ومتحف.",
+   "history": "بُني عام 1943 وخلّده فيلم جسر على نهر كواي.",
+   "importance": "شاهد عالمي على مأساة سكة حديد الموت.",
+   "facts": [
+    "بُني عام 1943",
+    "جزء من سكة حديد الموت",
+    "بجانبه مقبرة حرب الحلفاء"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bridge_over_River_Kwai.jpg/1280px-Bridge_over_River_Kwai.jpg",
+     "author": "Photo taken by User:Mjanich in mid 2004 with a Sony DSC-707. See EXIF record for details.",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bridge_over_River_Kwai.jpg",
+     "placeName": "جسر نهر كواي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Bridge_of_the_River_Kwai.JPG/1280px-Bridge_of_the_River_Kwai.JPG",
+     "author": "Ninini",
+     "license": "Public domain",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bridge_of_the_River_Kwai.JPG",
+     "placeName": "جسر نهر كواي"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Bridge_on_the_River_Kwai.jpg/1280px-Bridge_on_the_River_Kwai.jpg",
+     "author": "Gilly22",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Bridge_on_the_River_Kwai.jpg",
+     "placeName": "جسر نهر كواي"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Bridge on the River Kwai",
+     "url": "https://en.wikipedia.org/wiki/Death_Railway"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-erawan-falls",
+   "type": "landmark",
+   "name": "شلالات إيراوان",
+   "nameEn": "Erawan Falls",
+   "region": "كانشانابوري",
+   "regionEn": "Kanchanaburi",
+   "city": "كانشانابوري",
+   "cityEn": "Kanchanaburi",
+   "category": "طبيعي",
+   "lat": 14.3692,
+   "lng": 99.1444,
+   "summary": "شلالات سبع طبقات ببرك زمردية في غابة كانشانابوري.",
+   "summaryEn": "Seven-tiered falls with emerald pools in Kanchanaburi forest.",
+   "description": "تتدرج الشلالات سبع طبقات بين صخور جيرية وبرك فيروزية تسبح فيها الأسماك، في منتزه إيراوان الوطني، وسُميت باسم فيل إيراوان الأسطوري ثلاثي الرؤوس.",
+   "history": "من أوائل منتزهات تايلاند الوطنية، أُنشئ عام 1975.",
+   "importance": "أشهر شلالات تايلاند وبركها الزمردية.",
+   "facts": [
+    "سبع طبقات شلالية",
+    "برك فيروزية للسباحة",
+    "منتزه وطني منذ 1975"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Erawan_fall_level_2.jpg/1280px-Erawan_fall_level_2.jpg",
+     "author": "Lerdsuwa",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Erawan_fall_level_2.jpg",
+     "placeName": "شلالات إيراوان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Erawan_Waterfall_Level_2_P1110143.JPG/1280px-Erawan_Waterfall_Level_2_P1110143.JPG",
+     "author": "Deror Avi",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Erawan_Waterfall_Level_2_P1110143.JPG",
+     "placeName": "شلالات إيراوان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Erawan_Waterfall_Level_2_P1110144.JPG/1280px-Erawan_Waterfall_Level_2_P1110144.JPG",
+     "author": "Deror Avi",
+     "license": "CC BY-SA 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Erawan_Waterfall_Level_2_P1110144.JPG",
+     "placeName": "شلالات إيراوان"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Erawan Falls",
+     "url": "https://en.wikipedia.org/wiki/Erawan_Falls"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-khao-sok",
+   "type": "landmark",
+   "name": "منتزه خاو سوك وبحيرة تشيو لان",
+   "nameEn": "Khao Sok National Park",
+   "region": "سورات ثاني",
+   "regionEn": "Surat Thani",
+   "city": "سورات ثاني",
+   "cityEn": "Surat Thani",
+   "category": "طبيعي",
+   "lat": 8.9333,
+   "lng": 98.5333,
+   "summary": "غابة مطيرة قديمة وأعمدة كارست في بحيرة تشيو لان.",
+   "summaryEn": "Ancient rainforest and karst towers in Cheow Lan Lake.",
+   "description": "تقف أعمدة جيرية خضراء في مياه بحيرة تشيو لان الزمردية، حولها غابة مطيرة أقدم من الأمازون فيها زهرة رافليسيا والجيبون، وبيوت عائمة على الماء.",
+   "history": "أُنشئ المنتزه عام 1980، والبحيرة سد كهرومائي من الثمانينيات.",
+   "importance": "أعظم غابات تايلاند المطيرة وبحيراتها.",
+   "facts": [
+    "غابة مطيرة عريقة",
+    "أعمدة كارست في البحيرة",
+    "بيوت عائمة على تشيو لان"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Sunrise_in_Khao_Sok_National_Park.jpg/1280px-Sunrise_in_Khao_Sok_National_Park.jpg",
+     "author": "Michel Dieben",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunrise_in_Khao_Sok_National_Park.jpg",
+     "placeName": "منتزه خاو سوك وبحيرة تشيو لان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cheow_Lan_Lake%2C_Khao_Sok%2C_Thailand.jpg/1280px-Cheow_Lan_Lake%2C_Khao_Sok%2C_Thailand.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Cheow_Lan_Lake,_Khao_Sok,_Thailand.jpg",
+     "placeName": "منتزه خاو سوك وبحيرة تشيو لان"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Early_dawn_on_Cheow_Lan_Lake%2C_Thailand.jpg/1280px-Early_dawn_on_Cheow_Lan_Lake%2C_Thailand.jpg",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Early_dawn_on_Cheow_Lan_Lake,_Thailand.jpg",
+     "placeName": "منتزه خاو سوك وبحيرة تشيو لان"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Khao Sok National Park",
+     "url": "https://en.wikipedia.org/wiki/Khao_Sok_National_Park"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "hotels": [
+  {
+   "id": "th-mandarin-oriental-bangkok",
+   "type": "hotel",
+   "name": "فندق ماندارين أورينتال بانكوك",
+   "nameEn": "Mandarin Oriental, Bangkok",
+   "region": "بانكوك",
+   "regionEn": "Bangkok",
+   "city": "بانكوك",
+   "cityEn": "Bangkok",
+   "category": "فندق",
+   "lat": 13.723,
+   "lng": 100.514,
+   "summary": "فندق في بانكوك ضمن منطقة بانكوك.",
+   "summaryEn": "Hotel in Bangkok, Bangkok region.",
+   "description": "يقع فندق ماندارين أورينتال بانكوك في بانكوك ضمن منطقة بانكوك، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بانكوك يستقبل زوار منطقة بانكوك.",
+   "importance": "خيار إقامة لزوار بانكوك ومعالم بانكوك.",
+   "facts": [
+    "يقع في بانكوك",
+    "ضمن منطقة بانكوك",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Mandarin_Oriental_Bangkok_Bang_Rak.jpg/1280px-Mandarin_Oriental_Bangkok_Bang_Rak.jpg",
+     "author": "Chainwit.",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Mandarin_Oriental_Bangkok_Bang_Rak.jpg",
+     "placeName": "فندق ماندارين أورينتال بانكوك"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Bangkok",
+     "url": "https://en.wikipedia.org/wiki/Bangkok"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-capella-bangkok",
+   "type": "hotel",
+   "name": "فندق كابيلا بانكوك",
+   "nameEn": "Capella Bangkok",
+   "region": "بانكوك",
+   "regionEn": "Bangkok",
+   "city": "بانكوك",
+   "cityEn": "Bangkok",
+   "category": "فندق",
+   "lat": 13.705,
+   "lng": 100.507,
+   "summary": "فندق في بانكوك ضمن منطقة بانكوك.",
+   "summaryEn": "Hotel in Bangkok, Bangkok region.",
+   "description": "يقع فندق كابيلا بانكوك في بانكوك ضمن منطقة بانكوك، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بانكوك يستقبل زوار منطقة بانكوك.",
+   "importance": "خيار إقامة لزوار بانكوك ومعالم بانكوك.",
+   "facts": [
+    "يقع في بانكوك",
+    "ضمن منطقة بانكوك",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Bangkok",
+     "url": "https://en.wikipedia.org/wiki/Bangkok"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-four-seasons-chiang-mai",
+   "type": "hotel",
+   "name": "منتجع فور سيزونز تشيانغ ماي",
+   "nameEn": "Four Seasons Resort Chiang Mai",
+   "region": "تشيانغ ماي",
+   "regionEn": "Chiang Mai",
+   "city": "تشيانغ ماي",
+   "cityEn": "Chiang Mai",
+   "category": "فندق",
+   "lat": 18.915,
+   "lng": 98.955,
+   "summary": "فندق في تشيانغ ماي ضمن منطقة تشيانغ ماي.",
+   "summaryEn": "Hotel in Chiang Mai, Chiang Mai region.",
+   "description": "يقع منتجع فور سيزونز تشيانغ ماي في تشيانغ ماي ضمن منطقة تشيانغ ماي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في تشيانغ ماي يستقبل زوار منطقة تشيانغ ماي.",
+   "importance": "خيار إقامة لزوار تشيانغ ماي ومعالم تشيانغ ماي.",
+   "facts": [
+    "يقع في تشيانغ ماي",
+    "ضمن منطقة تشيانغ ماي",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Chiang Mai",
+     "url": "https://en.wikipedia.org/wiki/Chiang_Mai"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-amanpuri-phuket",
+   "type": "hotel",
+   "name": "منتجع أمانبوري بوكيت",
+   "nameEn": "Amanpuri",
+   "region": "بوكيت",
+   "regionEn": "Phuket",
+   "city": "بوكيت",
+   "cityEn": "Phuket",
+   "category": "فندق",
+   "lat": 7.989,
+   "lng": 98.275,
+   "summary": "فندق في بوكيت ضمن منطقة بوكيت.",
+   "summaryEn": "Hotel in Phuket, Phuket region.",
+   "description": "يقع منتجع أمانبوري بوكيت في بوكيت ضمن منطقة بوكيت، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بوكيت يستقبل زوار منطقة بوكيت.",
+   "importance": "خيار إقامة لزوار بوكيت ومعالم بوكيت.",
+   "facts": [
+    "يقع في بوكيت",
+    "ضمن منطقة بوكيت",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/D85_0192_Amanpuri_Phuket_Thailand_Photographed_by_Trisorn_Triboon.jpg/1280px-D85_0192_Amanpuri_Phuket_Thailand_Photographed_by_Trisorn_Triboon.jpg",
+     "author": "Tris T7",
+     "license": "CC BY 3.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:D85_0192_Amanpuri_Phuket_Thailand_Photographed_by_Trisorn_Triboon.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Phuket",
+     "url": "https://en.wikipedia.org/wiki/Phuket"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-rayavadee-krabi",
+   "type": "hotel",
+   "name": "منتجع رايافادي كرابي",
+   "nameEn": "Rayavadee",
+   "region": "كرابي",
+   "regionEn": "Krabi",
+   "city": "كرابي",
+   "cityEn": "Krabi",
+   "category": "فندق",
+   "lat": 8.011,
+   "lng": 98.837,
+   "summary": "فندق في كرابي ضمن منطقة كرابي.",
+   "summaryEn": "Hotel in Krabi, Krabi region.",
+   "description": "يقع منتجع رايافادي كرابي في كرابي ضمن منطقة كرابي، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في كرابي يستقبل زوار منطقة كرابي.",
+   "importance": "خيار إقامة لزوار كرابي ومعالم كرابي.",
+   "facts": [
+    "يقع في كرابي",
+    "ضمن منطقة كرابي",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Krabi",
+     "url": "https://en.wikipedia.org/wiki/Krabi"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-sala-ayutthaya",
+   "type": "hotel",
+   "name": "فندق سالا أيوتايا",
+   "nameEn": "Sala Ayutthaya",
+   "region": "أيوتايا",
+   "regionEn": "Ayutthaya",
+   "city": "أيوتايا",
+   "cityEn": "Ayutthaya",
+   "category": "فندق",
+   "lat": 14.343,
+   "lng": 100.572,
+   "summary": "فندق في أيوتايا ضمن منطقة أيوتايا.",
+   "summaryEn": "Hotel in Ayutthaya, Ayutthaya region.",
+   "description": "يقع فندق سالا أيوتايا في أيوتايا ضمن منطقة أيوتايا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في أيوتايا يستقبل زوار منطقة أيوتايا.",
+   "importance": "خيار إقامة لزوار أيوتايا ومعالم أيوتايا.",
+   "facts": [
+    "يقع في أيوتايا",
+    "ضمن منطقة أيوتايا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Ayutthaya",
+     "url": "https://en.wikipedia.org/wiki/Ayutthaya"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-hilton-pattaya",
+   "type": "hotel",
+   "name": "فندق هيلتون باتايا",
+   "nameEn": "Hilton Pattaya",
+   "region": "تشونبوري وباتايا",
+   "regionEn": "Chonburi & Pattaya",
+   "city": "باتايا",
+   "cityEn": "Pattaya",
+   "category": "فندق",
+   "lat": 12.934,
+   "lng": 100.883,
+   "summary": "فندق في باتايا ضمن منطقة تشونبوري وباتايا.",
+   "summaryEn": "Hotel in Pattaya, Chonburi & Pattaya region.",
+   "description": "يقع فندق هيلتون باتايا في باتايا ضمن منطقة تشونبوري وباتايا، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في باتايا يستقبل زوار منطقة تشونبوري وباتايا.",
+   "importance": "خيار إقامة لزوار باتايا ومعالم تشونبوري وباتايا.",
+   "facts": [
+    "يقع في باتايا",
+    "ضمن منطقة تشونبوري وباتايا",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Hilton_Pattaya_Hotel.jpg/1280px-Hilton_Pattaya_Hotel.jpg",
+     "author": "Skaterlight2013",
+     "license": "CC BY 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Hilton_Pattaya_Hotel.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia – Pattaya",
+     "url": "https://en.wikipedia.org/wiki/Pattaya"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  },
+  {
+   "id": "th-anantara-riverside-bangkok",
+   "type": "hotel",
+   "name": "منتجع أنانتارا ريفرسايد بانكوك",
+   "nameEn": "Anantara Riverside Bangkok Resort",
+   "region": "بانكوك",
+   "regionEn": "Bangkok",
+   "city": "بانكوك",
+   "cityEn": "Bangkok",
+   "category": "فندق",
+   "lat": 13.702,
+   "lng": 100.491,
+   "summary": "فندق في بانكوك ضمن منطقة بانكوك.",
+   "summaryEn": "Hotel in Bangkok, Bangkok region.",
+   "description": "يقع منتجع أنانتارا ريفرسايد بانكوك في بانكوك ضمن منطقة بانكوك، ويصلح قاعدة لزيارة معالم المنطقة القريبة. يُنصح بالتحقق من الأسعار والتوفر وخدمات الإقامة من القنوات الرسمية للفندق قبل الحجز، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "فندق عامل في بانكوك يستقبل زوار منطقة بانكوك.",
+   "importance": "خيار إقامة لزوار بانكوك ومعالم بانكوك.",
+   "facts": [
+    "يقع في بانكوك",
+    "ضمن منطقة بانكوك",
+    "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Wikipedia – Bangkok",
+     "url": "https://en.wikipedia.org/wiki/Bangkok"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "th-gaggan-bangkok",
+   "type": "restaurant",
+   "name": "مطعم غاغان",
+   "nameEn": "Gaggan",
+   "region": "بانكوك",
+   "regionEn": "Bangkok",
+   "city": "بانكوك",
+   "cityEn": "Bangkok",
+   "category": "مطبخ هندي تقدمي",
+   "cuisine": "مطبخ هندي تقدمي",
+   "cuisineEn": "Progressive Indian",
+   "lat": 13.737,
+   "lng": 100.562,
+   "summary": "مطعم هندي تقدمي في بانكوك مدرج في قائمة آسيا لأفضل 50 مطعماً.",
+   "summaryEn": "Progressive Indian restaurant in Bangkok listed in Asia's 50 Best Restaurants.",
+   "description": "يقع مطعم غاغان في بانكوك ضمن منطقة بانكوك، ويقدم مطبخ هندي تقدمي. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في بانكوك يستقبل زوار منطقة بانكوك.",
+   "importance": "خيار طعام موثق لزوار بانكوك ومعالم بانكوك.",
+   "facts": [
+    "يقع في بانكوك",
+    "المطبخ: مطبخ هندي تقدمي",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Dessert_at_Gaggan.jpg/1280px-Dessert_at_Gaggan.jpg",
+     "author": "ZeroPointEnergyFieldManipulationAndYou",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:Dessert_at_Gaggan.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Asia's 50 Best Restaurants 2025",
+     "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "th-nusara-bangkok",
+   "type": "restaurant",
+   "name": "مطعم نوسارا",
+   "nameEn": "Nusara",
+   "region": "بانكوك",
+   "regionEn": "Bangkok",
+   "city": "بانكوك",
+   "cityEn": "Bangkok",
+   "category": "مطبخ تايلاندي معاصر",
+   "cuisine": "مطبخ تايلاندي معاصر",
+   "cuisineEn": "Contemporary Thai",
+   "lat": 13.746,
+   "lng": 100.492,
+   "summary": "مطعم تايلاندي معاصر قرب وات فو في بانكوك مدرج في قائمة آسيا لأفضل 50 مطعماً.",
+   "summaryEn": "Contemporary Thai restaurant near Wat Pho in Bangkok listed in Asia's 50 Best Restaurants.",
+   "description": "يقع مطعم نوسارا في بانكوك ضمن منطقة بانكوك، ويقدم مطبخ تايلاندي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في بانكوك يستقبل زوار منطقة بانكوك.",
+   "importance": "خيار طعام موثق لزوار بانكوك ومعالم بانكوك.",
+   "facts": [
+    "يقع في بانكوك",
+    "المطبخ: مطبخ تايلاندي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Asia's 50 Best Restaurants 2025",
+     "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  },
+  {
+   "id": "th-le-du-bangkok",
+   "type": "restaurant",
+   "name": "مطعم لو دو",
+   "nameEn": "Le Du",
+   "region": "بانكوك",
+   "regionEn": "Bangkok",
+   "city": "بانكوك",
+   "cityEn": "Bangkok",
+   "category": "مطبخ تايلاندي معاصر",
+   "cuisine": "مطبخ تايلاندي معاصر",
+   "cuisineEn": "Contemporary Thai",
+   "lat": 13.724,
+   "lng": 100.531,
+   "summary": "مطعم تايلاندي معاصر في سيلوم ببانكوك مدرج في قائمة آسيا لأفضل 50 مطعماً.",
+   "summaryEn": "Contemporary Thai restaurant in Silom, Bangkok, listed in Asia's 50 Best Restaurants.",
+   "description": "يقع مطعم لو دو في بانكوك ضمن منطقة بانكوك، ويقدم مطبخ تايلاندي معاصر. اختير ضمن مختارات موثقة بالمصدر المذكور أخيراً في المصادر، دون ادعاء ترتيب مطلق. يُنصح بالتحقق من ساعات العمل والحجز والأسعار من القنوات الرسمية قبل الزيارة، إذ لا تُعرض هنا أسعار أو تقييمات غير موثقة.",
+   "history": "مطعم عامل في بانكوك يستقبل زوار منطقة بانكوك.",
+   "importance": "خيار طعام موثق لزوار بانكوك ومعالم بانكوك.",
+   "facts": [
+    "يقع في بانكوك",
+    "المطبخ: مطبخ تايلاندي معاصر",
+    "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Asia's 50 Best Restaurants 2025",
+     "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
+    }
+   ],
+   "stars": null,
+   "amenities": [],
+   "rooms": [],
+   "price": null,
+   "pricePerNight": null,
+   "currency": "البات التايلاندي (THB)",
+   "contact": null,
+   "officialUrl": null,
+   "mapUrl": null,
+   "googleRating": null,
+   "bookingStatus": null,
+   "placement": "normal"
+  }
+ ]
 }
