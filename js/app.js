@@ -498,6 +498,11 @@ function drawerItem(icon, label, sub, action, extra) {
   return '<button class="drawer-item" data-action="' + action + '">' + icon +
     '<span class="grow">' + esc(label) + (sub ? "<small>" + esc(sub) + "</small>" : "") + "</span>" + (extra || "") + "</button>";
 }
+function signatureHTML(){
+ return '<div class="signature"><span class="sig-name" dir="ltr">Osama Tawfiq Al-Osaimi</span>'+
+ '<span class="sig-links"><a href="mailto:osama.t.alosaimi@gmail.com" aria-label="Email">✉ osama.t.alosaimi@gmail.com</a>'+
+ '<a href="https://www.linkedin.com/in/osama-tawfiq-alosaimi" target="_blank" rel="noopener" aria-label="LinkedIn">in LinkedIn</a></span></div>';
+}
 function renderDrawer() {
   var notif = store.get("notifications", false);
   var cur = state.country && countryMeta(state.country);
@@ -524,7 +529,7 @@ function renderDrawer() {
     drawerItem(ICON.sun, t("appearance"), state.theme === "dark" ? t("dark") : t("light"), "theme") +
     drawerItem(ICON.gear, t("settings"), "", "settings") +
     drawerItem(ICON.bell, t("advertise"), "", "advertise") +
-    drawerItem(ICON.help, t("support"), "", "support");
+    drawerItem(ICON.help, t("support"), "", "support") + signatureHTML();
   $("#drawer").querySelectorAll("[data-action]").forEach(function (b) {
     b.addEventListener("click", function () { drawerAction(b.dataset.action); });
   });
@@ -892,7 +897,7 @@ function loadOffers(){
 }
 function activeOffers(list,code){
  var today=new Date().toISOString().slice(0,10);
- return (list||[]).filter(function(o){return o.active!==false&&o.country===code&&(!o.starts||o.starts<=today)&&(!o.ends||o.ends>=today);});
+ return (list||[]).filter(function(o){var oc=String(o.country||"").toLowerCase();return o.active!==false&&(oc===String(code||"").toLowerCase()||oc==="global")&&(!o.starts||o.starts<=today)&&(!o.ends||o.ends>=today);});
 }
 function offersHTML(list,code){
  var offers=activeOffers(list,code);
@@ -959,23 +964,43 @@ function wireAds(root,ads){
  });});
 }
 function renderAdvertise(app){
- app.innerHTML='<div class="page-head"><h1>'+t("advertise")+'</h1></div><section class="panel" id="advPanel"><p class="muted">جارٍ تحميل الباقات…</p></section>';
+ app.innerHTML='<div class="page-head"><h1>'+t("advertise")+'</h1></div><section class="panel" id="advPanel"><p class="muted">جارٍ التحميل…</p></section>';
  loadAds().then(function(data){
-  var packs=data.packages.length?data.packages:[{name:"الأساسية",price:299,currency:"SAR",days:30,note:"سعر تجريبي قابل للتعديل"}];
-  $("#advPanel").innerHTML='<p>إعلانات مباشرة داخل دولة ومدينة وتصنيف جمهورك، بوسم «إعلان · مموّل» واضح. لا يظهر إعلانك إلا بعد اعتماد الإدارة وتأكيد الدفع. الدفع تحويل يدوي أولاً؛ بوابة دفع لاحقاً بموافقة الإدارة.</p>'+
-  '<div class="offers-row">'+packs.map(function(pk){return '<article class="offer-card"><b>'+esc(pk.name)+'</b><span class="offer-disc">'+esc(pk.price)+' '+esc(pk.currency)+' / '+esc(pk.days)+' يوم</span><small>'+esc(pk.note||"سعر تجريبي قابل للتعديل")+'</small></article>';}).join("")+'</div>'+
-  '<form id="adRequestForm" class="comment-form">'+
-  '<input name="company" placeholder="اسم الشركة *" required><input name="manager" placeholder="اسم المسؤول">'+
-  '<input name="whatsapp" placeholder="جوال واتساب" type="tel"><input name="email" placeholder="البريد" type="email">'+
-  '<input name="country" placeholder="الدولة" value="'+esc(state.country||"")+'"><input name="city" placeholder="المدينة"><input name="category" placeholder="التصنيف">'+
-  '<input name="image" placeholder="رابط صورة/شعار" type="url"><input name="title" placeholder="عنوان الإعلان *" required>'+
-  '<textarea name="text" placeholder="نص الإعلان" rows="3"></textarea><input name="cta" placeholder="نص الزر"><input name="url" placeholder="رابط الإعلان" type="url">'+
-  '<select name="slot"><option value="home-banner">بانر رئيسي</option><option value="sponsored-card">بطاقة مموّلة</option><option value="country">صفحة دولة/منطقة</option><option value="offers">قسم العروض</option></select>'+
-  '<label>المدة بالأيام<input name="days" type="number" value="30" min="1"></label>'+
-  '<button class="btn" type="submit">إرسال طلب الإعلان</button><p class="notice">يُحفظ الطلب على هذا الجهاز للمراجعة؛ تراجع الإدارة الطلب وتتواصل للدفع اليدوي قبل أي ظهور.</p></form>';
-  $("#adRequestForm").addEventListener("submit",function(e){e.preventDefault();var fd=new FormData(e.target);var req={};
-   fd.forEach(function(v,k){req[k]=String(v);});req.id="ad-req-"+Date.now();req.status="pending";req.payStatus="pending";req.date=new Date().toISOString();
-   var all=store.get("admin:ads",[]);all.unshift(req);store.set("admin:ads",all);toast("وصل طلب إعلانك للمراجعة — لا يظهر إلا بعد الاعتماد والدفع.");});
+  var packs=data.packages.length?data.packages:[{id:"starter",name:"الأساسية",price:299,currency:"SAR",days:30}];
+  function chips(name,opts,sel){return '<div class="choice-row" data-choice="'+name+'">'+opts.map(function(o){
+   return '<button type="button" class="choice'+(o[0]===sel?' selected':'')+'" data-val="'+esc(o[0])+'">'+esc(o[1])+'</button>';}).join("")+'</div>';}
+  $("#advPanel").innerHTML=
+  '<ol class="ad-steps"><li>اختر الباقة</li><li>اكتب إعلانك</li><li>أرسل الطلب</li></ol>'+
+  '<h3>١ · الباقة</h3>'+chips("package",packs.map(function(pk){return [pk.id,pk.name+" · "+pk.price+" "+pk.currency+" / "+pk.days+" يوم"];}),packs[0].id)+
+  '<p class="muted small">أسعار تجريبية قابلة للتعديل، والدفع تحويل يدوي بعد اعتماد الإدارة.</p>'+
+  '<h3>٢ · الموضع والمدة</h3>'+chips("slot",[["home-banner","الرئيسية"],["sponsored-card","بطاقة مموّلة"],["country","صفحة الدولة"],["offers","العروض"]],"home-banner")+
+  chips("days",[["7","٧ أيام"],["30","٣٠ يوماً"],["90","٩٠ يوماً"],["365","سنة"]],"30")+
+  '<form id="adRequestForm" class="comment-form"><h3>٣ · إعلانك</h3>'+
+  '<input name="company" placeholder="اسم الشركة *" required><input name="whatsapp" placeholder="جوال واتساب *" type="tel" required>'+
+  '<input name="title" placeholder="عنوان الإعلان *" required><input name="url" placeholder="رابط الإعلان" type="url">'+
+  '<div class="ad-preview"><span class="ad-label">'+esc(t("adLabel"))+'</span><b id="adPrevTitle">عنوان إعلانك</b><p id="adPrevCompany">اسم شركتك</p><span class="action-btn">اعرف أكثر</span></div>'+
+  '<details class="ad-more"><summary>تفاصيل إضافية (اختيارية)</summary>'+
+  '<input name="manager" placeholder="اسم المسؤول"><input name="email" placeholder="البريد" type="email">'+
+  '<input name="city" placeholder="المدينة"><input name="category" placeholder="التصنيف">'+
+  '<input name="image" placeholder="رابط صورة/شعار" type="url"><textarea name="text" placeholder="نص الإعلان" rows="2"></textarea>'+
+  '<input name="cta" placeholder="نص الزر"></details>'+
+  '<button class="btn ad-submit" type="submit">إرسال طلب الإعلان</button>'+
+  '<p class="notice">لا يظهر الإعلان إلا بعد اعتماد الإدارة وتأكيد الدفع.</p></form>';
+  var chosen={package:packs[0].id,slot:"home-banner",days:"30"};
+  document.querySelectorAll("[data-choice]").forEach(function(row){
+   row.querySelectorAll(".choice").forEach(function(b){b.addEventListener("click",function(){
+    row.querySelectorAll(".choice").forEach(function(x){x.classList.remove("selected");});
+    b.classList.add("selected");chosen[row.dataset.choice]=b.dataset.val;});});
+  });
+  var form=$("#adRequestForm");
+  form.addEventListener("input",function(){
+   $("#adPrevTitle").textContent=form.title.value||"عنوان إعلانك";
+   $("#adPrevCompany").textContent=form.company.value||"اسم شركتك";});
+  form.addEventListener("submit",function(e){e.preventDefault();var fd=new FormData(form);var req={};
+   fd.forEach(function(v,k){req[k]=String(v);});Object.assign(req,chosen);
+   req.country=state.country||"";req.id="ad-req-"+Date.now();req.status="pending";req.payStatus="pending";req.date=new Date().toISOString();
+   var all=store.get("admin:ads",[]);all.unshift(req);store.set("admin:ads",all);
+   toast("وصل طلب إعلانك — نراجعه ونتواصل معك للدفع قبل أي ظهور.");});
  });
 }
 function renderHome(app) {
@@ -1040,7 +1065,7 @@ function renderHome(app) {
                    : '<div class="empty"><p>' + (state.tab === "restaurants" && !(pack.restaurants || []).length ? t("noRestaurants") : state.tab === "offers" ? t("noOffers") : t("noResults")) + "</p></div>") +
       (state.query.trim() ? '<p style="margin-top:14px;text-align:center"><button class="action-btn" id="suggestBtn">' + ICON.plus + t("suggestPlace") + "</button></p>" : "") +
       '<p class="footer-note">' + t("app") + " · " + t("version") + " " + esc(CFG.version || "1.0.0") +
-      ' · <a href="privacy.html">' + t("privacy") + "</a></p>";
+      ' · <a href="privacy.html">' + t("privacy") + "</a></p>" + signatureHTML();
     startHero(slides);
     loadOffers().then(function (all) {
       var slot = $("#offersSlot", app);

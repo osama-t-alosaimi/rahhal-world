@@ -701,10 +701,10 @@ function renderAds(){
   esc(ad.country+" · "+ad.slot+" · "+(live?"حملة فعالة":ad.status+" · "+ad.payStatus)+" · "+(ad.starts||"—")+" ← "+(ad.ends||"—"))+'</small></div>'+
   '<div class="ad-metrics"><span><b>'+fmt(st.imp)+'</b><small>مشاهدات</small></span><span><b>'+fmt(st.click)+'</b><small>نقرات</small></span>'+
   '<span><b>'+fmt(st.dir)+'</b><small>توجهات</small></span><span><b>'+ctr+'٪</b><small>نسبة النقر</small></span></div><span class="ops">'
-  '<span class="ops"><button class="mini-btn" type="button" data-ad-approve="'+i+'">اعتماد</button>'+
+  '<details class="ad-more"><summary>التفاصيل والإجراءات</summary><span class="ops"><button class="mini-btn" type="button" data-ad-approve="'+i+'">اعتماد</button>'+
   '<button class="mini-btn" type="button" data-ad-pay="'+i+'">تأكيد الدفع</button>'+
   '<button class="mini-btn del" type="button" data-ad-stop="'+i+'">إيقاف</button>'+
-  '<button class="mini-btn" type="button" data-ad-report="'+i+'">تقرير الشركة</button></span></div>';}).join("")||'<p class="muted small">لا إعلانات بعد.</p>';
+  '<button class="mini-btn" type="button" data-ad-report="'+i+'">تقرير الشركة</button></span></details></div>';}).join("")||'<p class="muted small">لا إعلانات بعد.</p>';
  function upd(attr,fn){document.querySelectorAll("["+attr+"]").forEach(function(b){b.onclick=function(){fn(ads[+b.getAttribute(attr)]);store.set("admin:ads",ads);renderAds();};});}
  upd("data-ad-approve",function(ad){ad.status="approved";toast("اعتُمد الإعلان — يظهر بعد تأكيد الدفع والنشر.");});
  upd("data-ad-pay",function(ad){ad.payStatus="paid";toast("أُكد الدفع — صدّر ads.json وانشره ليظهر.");});
@@ -762,7 +762,8 @@ function showWindow(id){
    sec.hidden=!show; if(show)sec.open=true;
  });
  var cb=$(".country-bar"); if(cb)cb.hidden=home;
- document.querySelectorAll("[data-window]").forEach(function(b){b.classList.toggle("active",b.dataset.window===id);});
+ var st=$("#sideToggle");if(st)st.addEventListener("click",function(){$(".sidebar").classList.toggle("open");});
+  document.querySelectorAll("[data-window]").forEach(function(b){b.classList.toggle("active",b.dataset.window===id);});
  window.scrollTo({top:0,behavior:"smooth"});
 }
 function renderAll() {
@@ -1010,6 +1011,7 @@ function init() {
       b.classList.toggle("active", t === targetId);
     });
   }
+  var st=$("#sideToggle");if(st)st.addEventListener("click",function(){$(".sidebar").classList.toggle("open");});
   document.querySelectorAll("[data-window]").forEach(function(btn){btn.addEventListener("click",function(){showWindow(btn.dataset.window);});}); showWindow("home");
   document.querySelectorAll("[data-open-sec]").forEach(function (btn) {
     btn.addEventListener("click", function () {
