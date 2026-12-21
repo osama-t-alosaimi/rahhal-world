@@ -179,13 +179,23 @@
      "webFile": true,
      "duration": 10.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
-      "spriteStartSec": 40.0,
-      "spriteEndSec": 50.4,
+      "spriteUrl": "audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 40.8,
+      "spriteEndSec": 51.2,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Decale Hotel — Kashifly – Mogadishu Travel Guide: Where to Stay",
+     "url": "https://kashifly.com/en/mogadishu"
+    },
+    {
+     "name": "Liido Seafood Restaurant — Wikivoyage – Mogadishu (Eat)",
+     "url": "https://en.wikivoyage.org/wiki/Mogadishu"
+    }
+   ]
   },
   {
    "name": "صوماليلاند",
@@ -243,13 +253,19 @@
      "webFile": true,
      "duration": 14.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
-      "spriteStartSec": 50.4,
-      "spriteEndSec": 65.2,
+      "spriteUrl": "audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 51.7,
+      "spriteEndSec": 66.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ambassador Hotel Hargeisa — Kashifly – Mogadishu Travel Guide: Where to Stay",
+     "url": "https://kashifly.com/en/mogadishu"
+    }
+   ]
   },
   {
    "name": "بونتلاند",
@@ -307,13 +323,27 @@
      "webFile": true,
      "duration": 10.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
-      "spriteStartSec": 65.2,
-      "spriteEndSec": 76.0,
+      "spriteUrl": "audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 67.0,
+      "spriteEndSec": 77.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Las Khorey Old Town — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Las_Khorey"
+    },
+    {
+     "name": "Bosaso — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bosaso"
+    },
+    {
+     "name": "Eyl — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Eyl"
+    }
+   ]
   },
   {
    "name": "غلمدغ",
@@ -369,15 +399,30 @@
     "ar": {
      "file": "audio/so/region-galmudug.opus",
      "webFile": true,
-     "duration": 8.1,
+     "duration": 8.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
-      "spriteStartSec": 76.0,
-      "spriteEndSec": 84.1,
+      "spriteUrl": "audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 78.3,
+      "spriteEndSec": 86.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — UNESCO – Somalia",
+     "url": "https://whc.unesco.org/en/statesparties/so"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Wikivoyage – Mogadishu",
+     "url": "https://en.wikivoyage.org/wiki/Mogadishu"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Wikipedia – Somalia",
+     "url": "https://en.wikipedia.org/wiki/Somalia"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "هيرشبيلي",
@@ -433,15 +478,30 @@
     "ar": {
      "file": "audio/so/region-hirshabelle.opus",
      "webFile": true,
-     "duration": 10.9,
+     "duration": 10.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
-      "spriteStartSec": 84.1,
-      "spriteEndSec": 95.0,
+      "spriteUrl": "audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 86.84,
+      "spriteEndSec": 97.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — UNESCO – Somalia",
+     "url": "https://whc.unesco.org/en/statesparties/so"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Wikivoyage – Mogadishu",
+     "url": "https://en.wikivoyage.org/wiki/Mogadishu"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Wikipedia – Somalia",
+     "url": "https://en.wikipedia.org/wiki/Somalia"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "جنوب الغرب",
@@ -499,13 +559,23 @@
      "webFile": true,
      "duration": 9.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
-      "spriteStartSec": 95.0,
-      "spriteEndSec": 104.4,
+      "spriteUrl": "audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 98.22,
+      "spriteEndSec": 107.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Merca Old Town — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Merca"
+    },
+    {
+     "name": "Barawa — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Barawa"
+    }
+   ]
   },
   {
    "name": "جوبالاند",
@@ -563,13 +633,19 @@
      "webFile": true,
      "duration": 9.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
-      "spriteStartSec": 104.4,
-      "spriteEndSec": 114.0,
+      "spriteUrl": "audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 108.12,
+      "spriteEndSec": 117.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Kismayo Coast — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kismayo"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -631,13 +707,14 @@
      "webFile": true,
      "duration": 22.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
-      "spriteStartSec": 114.0,
-      "spriteEndSec": 136.8,
+      "spriteUrl": "audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 118.22,
+      "spriteEndSec": 141.02,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "so-mogadishu-cathedral",
@@ -695,11 +772,11 @@
     "ar": {
      "file": "audio/so/so-mogadishu-cathedral.opus",
      "webFile": true,
-     "duration": 26.4,
+     "duration": 26.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
-      "spriteStartSec": 136.8,
-      "spriteEndSec": 163.2,
+      "spriteUrl": "audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 141.52,
+      "spriteEndSec": 167.84,
       "spritePublishedInRepo": true
      }
     }
@@ -761,15 +838,16 @@
     "ar": {
      "file": "audio/so/so-laas-geel.opus",
      "webFile": true,
-     "duration": 23.5,
+     "duration": 23.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
-      "spriteStartSec": 163.2,
-      "spriteEndSec": 186.7,
+      "spriteUrl": "audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 168.34,
+      "spriteEndSec": 191.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "so-zeila",
@@ -827,11 +905,11 @@
     "ar": {
      "file": "audio/so/so-zeila.opus",
      "webFile": true,
-     "duration": 26.6,
+     "duration": 26.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
-      "spriteStartSec": 186.7,
-      "spriteEndSec": 213.3,
+      "spriteUrl": "audio/sprites/so-1.opus.b64",
+      "spriteStartSec": 192.32,
+      "spriteEndSec": 218.84,
       "spritePublishedInRepo": true
      }
     }
@@ -893,11 +971,11 @@
     "ar": {
      "file": "audio/so/so-berbera.opus",
      "webFile": true,
-     "duration": 25.3,
+     "duration": 25.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 25.3,
+      "spriteUrl": "audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 25.54,
       "spritePublishedInRepo": true
      }
     }
@@ -961,9 +1039,9 @@
      "webFile": true,
      "duration": 25.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
-      "spriteStartSec": 25.3,
-      "spriteEndSec": 50.9,
+      "spriteUrl": "audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 26.04,
+      "spriteEndSec": 51.64,
       "spritePublishedInRepo": true
      }
     }
@@ -1025,15 +1103,16 @@
     "ar": {
      "file": "audio/so/so-naasa-hablood.opus",
      "webFile": true,
-     "duration": 21.7,
+     "duration": 21.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
-      "spriteStartSec": 50.9,
-      "spriteEndSec": 72.6,
+      "spriteUrl": "audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 52.14,
+      "spriteEndSec": 73.78,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "so-taleh",
@@ -1074,7 +1153,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Taleh%2C_Somalia"
+     "url": "https://en.wikipedia.org/wiki/Taleh"
     }
    ],
    "stars": null,
@@ -1091,15 +1170,16 @@
     "ar": {
      "file": "audio/so/so-taleh.opus",
      "webFile": true,
-     "duration": 25.0,
+     "duration": 24.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
-      "spriteStartSec": 72.6,
-      "spriteEndSec": 97.6,
+      "spriteUrl": "audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 74.28,
+      "spriteEndSec": 99.24,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "so-las-khorey",
@@ -1157,15 +1237,16 @@
     "ar": {
      "file": "audio/so/so-las-khorey.opus",
      "webFile": true,
-     "duration": 21.1,
+     "duration": 21.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
-      "spriteStartSec": 97.6,
-      "spriteEndSec": 118.7,
+      "spriteUrl": "audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 99.74,
+      "spriteEndSec": 120.78,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "so-bosaso",
@@ -1223,11 +1304,11 @@
     "ar": {
      "file": "audio/so/so-bosaso.opus",
      "webFile": true,
-     "duration": 21.6,
+     "duration": 21.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
-      "spriteStartSec": 118.7,
-      "spriteEndSec": 140.3,
+      "spriteUrl": "audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 121.28,
+      "spriteEndSec": 142.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1291,13 +1372,14 @@
      "webFile": true,
      "duration": 20.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
-      "spriteStartSec": 140.3,
-      "spriteEndSec": 160.9,
+      "spriteUrl": "audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 143.34,
+      "spriteEndSec": 163.94,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "so-merca",
@@ -1355,11 +1437,11 @@
     "ar": {
      "file": "audio/so/so-merca.opus",
      "webFile": true,
-     "duration": 24.6,
+     "duration": 24.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
-      "spriteStartSec": 160.9,
-      "spriteEndSec": 185.5,
+      "spriteUrl": "audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 164.44,
+      "spriteEndSec": 188.96,
       "spritePublishedInRepo": true
      }
     }
@@ -1423,13 +1505,14 @@
      "webFile": true,
      "duration": 23.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
-      "spriteStartSec": 185.5,
-      "spriteEndSec": 209.1,
+      "spriteUrl": "audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 189.46,
+      "spriteEndSec": 213.06,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "so-kismayo",
@@ -1487,11 +1570,11 @@
     "ar": {
      "file": "audio/so/so-kismayo.opus",
      "webFile": true,
-     "duration": 19.7,
+     "duration": 19.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
-      "spriteStartSec": 209.1,
-      "spriteEndSec": 228.8,
+      "spriteUrl": "audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 213.56,
+      "spriteEndSec": 233.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1555,13 +1638,14 @@
      "webFile": true,
      "duration": 22.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
-      "spriteStartSec": 228.8,
-      "spriteEndSec": 250.8,
+      "spriteUrl": "audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 233.74,
+      "spriteEndSec": 255.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "hotels": [
@@ -1587,7 +1671,14 @@
     "ضمن منطقة بنادر",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://somhotels.com/wp-content/uploads/2017/06/Decale-Hotel-in-Mogadishu-20.jpg",
+     "author": "mavink.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://mavink.com/explore/Is-the-Oriental-Hotel-in-Mogadishu-in-the-Green-Zone"
+    }
+   ],
    "sources": [
     {
      "name": "Kashifly – Mogadishu Travel Guide: Where to Stay",
@@ -1608,15 +1699,16 @@
     "ar": {
      "file": "audio/so/so-hotel-decale.opus",
      "webFile": true,
-     "duration": 27.2,
+     "duration": 27.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-2.opus.b64",
-      "spriteStartSec": 250.8,
-      "spriteEndSec": 278.0,
+      "spriteUrl": "audio/sprites/so-2.opus.b64",
+      "spriteStartSec": 256.24,
+      "spriteEndSec": 283.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "so-hotel-jazeera",
@@ -1640,7 +1732,14 @@
     "ضمن منطقة بنادر",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://somhotels.com/wp-content/uploads/2017/06/Jazeera-Palace-Hotel-in-Mogadishu-3-900x600.jpg",
+     "author": "somhotels.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://somhotels.com/search-hotel-full-map/"
+    }
+   ],
    "sources": [
     {
      "name": "Kashifly – Mogadishu Travel Guide: Where to Stay",
@@ -1661,15 +1760,16 @@
     "ar": {
      "file": "audio/so/so-hotel-jazeera.opus",
      "webFile": true,
-     "duration": 27.5,
+     "duration": 27.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 27.5,
+      "spriteUrl": "audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 27.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "so-hotel-elite",
@@ -1693,7 +1793,14 @@
     "ضمن منطقة بنادر",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://northafricapost.com/wp-content/uploads/2020/08/Elite-Hotel-in-Mogadishu-420x236.jpg",
+     "author": "northafricapost.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://northafricapost.com/43138-somalia-shebabs-claim-attack-on-beachside-hotel-in-mogadishu.html"
+    }
+   ],
    "sources": [
     {
      "name": "Kashifly – Mogadishu Travel Guide: Where to Stay",
@@ -1714,11 +1821,11 @@
     "ar": {
      "file": "audio/so/so-hotel-elite.opus",
      "webFile": true,
-     "duration": 26.2,
+     "duration": 26.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
-      "spriteStartSec": 27.5,
-      "spriteEndSec": 53.7,
+      "spriteUrl": "audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 28.24,
+      "spriteEndSec": 54.4,
       "spritePublishedInRepo": true
      }
     }
@@ -1774,11 +1881,11 @@
     "ar": {
      "file": "audio/so/so-hotel-syl.opus",
      "webFile": true,
-     "duration": 26.0,
+     "duration": 25.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
-      "spriteStartSec": 53.7,
-      "spriteEndSec": 79.7,
+      "spriteUrl": "audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 54.9,
+      "spriteEndSec": 80.86,
       "spritePublishedInRepo": true
      }
     }
@@ -1806,7 +1913,14 @@
     "ضمن منطقة بنادر",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://christoph.today/wp-content/uploads/2019/05/Sahafi-Hotel.jpg",
+     "author": "christoph.today",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://christoph.today/mogadishu-somalia/"
+    }
+   ],
    "sources": [
     {
      "name": "Kashifly – Mogadishu Travel Guide: Where to Stay",
@@ -1827,15 +1941,16 @@
     "ar": {
      "file": "audio/so/so-hotel-sahafi.opus",
      "webFile": true,
-     "duration": 29.4,
+     "duration": 29.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
-      "spriteStartSec": 79.7,
-      "spriteEndSec": 109.1,
+      "spriteUrl": "audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 81.36,
+      "spriteEndSec": 110.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "so-hotel-peace",
@@ -1887,11 +2002,11 @@
     "ar": {
      "file": "audio/so/so-hotel-peace.opus",
      "webFile": true,
-     "duration": 26.3,
+     "duration": 26.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
-      "spriteStartSec": 109.1,
-      "spriteEndSec": 135.4,
+      "spriteUrl": "audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 111.18,
+      "spriteEndSec": 137.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1947,15 +2062,16 @@
     "ar": {
      "file": "audio/so/so-hotel-ambassador.opus",
      "webFile": true,
-     "duration": 28.7,
+     "duration": 28.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
-      "spriteStartSec": 135.4,
-      "spriteEndSec": 164.1,
+      "spriteUrl": "audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 137.92,
+      "spriteEndSec": 166.56,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -1983,7 +2099,14 @@
     "المطبخ: مأكولات بحرية صومالية",
     "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://im3.turbina.ru/photos.4/6/8/5/3/8/3483586/feed.photo.jpg",
+     "author": "turbinatravels.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://turbinatravels.com/guide/Mogadisho-Somali-131082/Otzyvy/Gde-poest-restorany/Restorany/3/0/Bitch-Vyu-63606/Otzyv/Beach-View-Seafood-on-the-Liido-beach-Sunday-Mogadishu-93360/photo3483588/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikivoyage – Mogadishu (Eat)",
@@ -2006,11 +2129,11 @@
     "ar": {
      "file": "audio/so/so-liido-seafood.opus",
      "webFile": true,
-     "duration": 36.5,
+     "duration": 36.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
-      "spriteStartSec": 164.1,
-      "spriteEndSec": 200.6,
+      "spriteUrl": "audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 167.06,
+      "spriteEndSec": 203.54,
       "spritePublishedInRepo": true
      }
     }
@@ -2040,7 +2163,14 @@
     "المطبخ: صومالي وتركي",
     "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://itin-dev.wanderlogstatic.com/freeImage/M51Wa1XkFb9F6kxonuPG6NYL5bffYAZ5",
+     "author": "wanderlog.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://wanderlog.com/place/details/1336895/istanbul-international-restaurant"
+    }
+   ],
    "sources": [
     {
      "name": "Wikivoyage – Mogadishu (Eat)",
@@ -2063,11 +2193,11 @@
     "ar": {
      "file": "audio/so/so-istanbul-restaurant.opus",
      "webFile": true,
-     "duration": 31.0,
+     "duration": 30.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
-      "spriteStartSec": 200.6,
-      "spriteEndSec": 231.6,
+      "spriteUrl": "audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 204.04,
+      "spriteEndSec": 235.0,
       "spritePublishedInRepo": true
      }
     }
@@ -2097,7 +2227,15 @@
     "المطبخ: عالمي",
     "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://thepointkye.com/wp-content/uploads/2017/11/mog1.jpg",
+     "author": "غير مذكور في المصدر",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://thepointkye.com/tag/somalia/",
+     "note": "واجهة فندق ناسا هبلود الحاضن للمطعم، لافتة HOTEL NAASA HABLOOD"
+    }
+   ],
    "sources": [
     {
      "name": "Wikivoyage – Mogadishu (Eat)",
@@ -2120,11 +2258,11 @@
     "ar": {
      "file": "audio/so/so-nasa-hablod-restaurant.opus",
      "webFile": true,
-     "duration": 34.2,
+     "duration": 34.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-3.opus.b64",
-      "spriteStartSec": 231.6,
-      "spriteEndSec": 265.8,
+      "spriteUrl": "audio/sprites/so-3.opus.b64",
+      "spriteStartSec": 235.5,
+      "spriteEndSec": 269.66,
       "spritePublishedInRepo": true
      }
     }
@@ -2137,9 +2275,9 @@
    "webFile": true,
    "duration": 40.0,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/so-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 40.0,
+    "spriteUrl": "audio/sprites/so-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 40.3,
     "spritePublishedInRepo": true
    }
   }

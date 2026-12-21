@@ -166,15 +166,33 @@
     "ar": {
      "file": "audio/mv/region-greater-mal.opus",
      "webFile": true,
-     "duration": 9.7,
+     "duration": 9.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-1.opus.b64",
-      "spriteStartSec": 28.3,
-      "spriteEndSec": 38.0,
+      "spriteUrl": "audio/sprites/mv-1.opus.b64",
+      "spriteStartSec": 29.04,
+      "spriteEndSec": 38.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Malé City — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mal%C3%A9"
+    },
+    {
+     "name": "Hukuru Miskiy — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hukuru_Miskiy"
+    },
+    {
+     "name": "Hulhumalé — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hulhumal%C3%A9"
+    },
+    {
+     "name": "Kurumba Maldives — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kurumba_Maldives"
+    }
+   ]
   },
   {
    "name": "كافو أتول الشمالية",
@@ -230,15 +248,26 @@
     "ar": {
      "file": "audio/mv/region-north-mal-atoll.opus",
      "webFile": true,
-     "duration": 9.4,
+     "duration": 9.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-1.opus.b64",
-      "spriteStartSec": 38.0,
-      "spriteEndSec": 47.4,
+      "spriteUrl": "audio/sprites/mv-1.opus.b64",
+      "spriteStartSec": 39.22,
+      "spriteEndSec": 48.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hurawalhi Island Resort — Hurawalhi Island Resort — official site",
+     "url": "https://www.hurawalhi.com"
+    },
+    {
+     "name": "5.8 Undersea Restaurant — Hurawalhi – 5.8",
+     "url": "https://www.hurawalhi.com/dining/5-8-undersea-restaurant/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "كافو أتول الجنوبية",
@@ -287,15 +316,22 @@
     "ar": {
      "file": "audio/mv/region-south-mal-atoll.opus",
      "webFile": true,
-     "duration": 9.8,
+     "duration": 9.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-1.opus.b64",
-      "spriteStartSec": 47.4,
-      "spriteEndSec": 57.2,
+      "spriteUrl": "audio/sprites/mv-1.opus.b64",
+      "spriteStartSec": 49.08,
+      "spriteEndSec": 58.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Maafushi — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Maafushi"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "آري أتول",
@@ -351,15 +387,22 @@
     "ar": {
      "file": "audio/mv/region-ari-atoll.opus",
      "webFile": true,
-     "duration": 8.8,
+     "duration": 8.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-1.opus.b64",
-      "spriteStartSec": 57.2,
-      "spriteEndSec": 66.0,
+      "spriteUrl": "audio/sprites/mv-1.opus.b64",
+      "spriteStartSec": 59.3,
+      "spriteEndSec": 68.06,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ithaa Undersea Restaurant — Conrad Maldives – Ithaa",
+     "url": "https://www.conradmaldives.com/dine/ithaa-undersea-restaurant/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "با أتول",
@@ -417,13 +460,24 @@
      "webFile": true,
      "duration": 8.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-1.opus.b64",
-      "spriteStartSec": 66.0,
-      "spriteEndSec": 74.6,
+      "spriteUrl": "audio/sprites/mv-1.opus.b64",
+      "spriteStartSec": 68.56,
+      "spriteEndSec": 77.16,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Anantara Kihavah Maldives Villas — Anantara — Kihavah Maldives Villas (official)",
+     "url": "https://www.anantara.com/en/kihavah-maldives"
+    },
+    {
+     "name": "SEA at Anantara Kihavah — Anantara Kihavah – SEA",
+     "url": "https://www.anantara.com/en/kihavah-maldives/restaurants/sea"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "ها أليف أتول",
@@ -472,15 +526,22 @@
     "ar": {
      "file": "audio/mv/region-haa-alif-atoll.opus",
      "webFile": true,
-     "duration": 8.4,
+     "duration": 8.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-1.opus.b64",
-      "spriteStartSec": 74.6,
-      "spriteEndSec": 83.0,
+      "spriteUrl": "audio/sprites/mv-1.opus.b64",
+      "spriteStartSec": 77.66,
+      "spriteEndSec": 85.98,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Utheemu Ganduvaru — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Utheemu_Ganduvaru"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أدو أتول",
@@ -531,13 +592,20 @@
      "webFile": true,
      "duration": 9.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-1.opus.b64",
-      "spriteStartSec": 83.0,
-      "spriteEndSec": 92.2,
+      "spriteUrl": "audio/sprites/mv-1.opus.b64",
+      "spriteStartSec": 86.48,
+      "spriteEndSec": 95.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Gan and Addu Atoll — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gan_(Addu_Atoll)"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "فوفامولا",
@@ -593,15 +661,22 @@
     "ar": {
      "file": "audio/mv/region-fuvahmulah.opus",
      "webFile": true,
-     "duration": 8.6,
+     "duration": 8.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-1.opus.b64",
-      "spriteStartSec": 92.2,
-      "spriteEndSec": 100.8,
+      "spriteUrl": "audio/sprites/mv-1.opus.b64",
+      "spriteStartSec": 96.18,
+      "spriteEndSec": 104.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Fuvahmulah Island — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Fuvahmulah"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -661,11 +736,11 @@
     "ar": {
      "file": "audio/mv/mv-male.opus",
      "webFile": true,
-     "duration": 15.7,
+     "duration": 15.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-1.opus.b64",
-      "spriteStartSec": 100.8,
-      "spriteEndSec": 116.5,
+      "spriteUrl": "audio/sprites/mv-1.opus.b64",
+      "spriteStartSec": 105.2,
+      "spriteEndSec": 120.88,
       "spritePublishedInRepo": true
      }
     }
@@ -727,11 +802,11 @@
     "ar": {
      "file": "audio/mv/mv-hukuru-miskiy.opus",
      "webFile": true,
-     "duration": 17.8,
+     "duration": 17.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-1.opus.b64",
-      "spriteStartSec": 116.5,
-      "spriteEndSec": 134.3,
+      "spriteUrl": "audio/sprites/mv-1.opus.b64",
+      "spriteStartSec": 121.38,
+      "spriteEndSec": 139.1,
       "spritePublishedInRepo": true
      }
     }
@@ -795,9 +870,9 @@
      "webFile": true,
      "duration": 16.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-1.opus.b64",
-      "spriteStartSec": 134.3,
-      "spriteEndSec": 150.7,
+      "spriteUrl": "audio/sprites/mv-1.opus.b64",
+      "spriteStartSec": 139.6,
+      "spriteEndSec": 156.0,
       "spritePublishedInRepo": true
      }
     }
@@ -859,15 +934,16 @@
     "ar": {
      "file": "audio/mv/mv-dhiffushi.opus",
      "webFile": true,
-     "duration": 15.3,
+     "duration": 15.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 15.3,
+      "spriteUrl": "audio/sprites/mv-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 15.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mv-himmafushi",
@@ -925,11 +1001,11 @@
     "ar": {
      "file": "audio/mv/mv-himmafushi.opus",
      "webFile": true,
-     "duration": 13.4,
+     "duration": 13.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-2.opus.b64",
-      "spriteStartSec": 15.3,
-      "spriteEndSec": 28.7,
+      "spriteUrl": "audio/sprites/mv-2.opus.b64",
+      "spriteStartSec": 16.08,
+      "spriteEndSec": 29.44,
       "spritePublishedInRepo": true
      }
     }
@@ -993,13 +1069,14 @@
      "webFile": true,
      "duration": 14.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-2.opus.b64",
-      "spriteStartSec": 28.7,
-      "spriteEndSec": 43.5,
+      "spriteUrl": "audio/sprites/mv-2.opus.b64",
+      "spriteStartSec": 29.94,
+      "spriteEndSec": 44.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mv-thoddoo",
@@ -1057,11 +1134,11 @@
     "ar": {
      "file": "audio/mv/mv-thoddoo.opus",
      "webFile": true,
-     "duration": 16.3,
+     "duration": 16.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-2.opus.b64",
-      "spriteStartSec": 43.5,
-      "spriteEndSec": 59.8,
+      "spriteUrl": "audio/sprites/mv-2.opus.b64",
+      "spriteStartSec": 45.24,
+      "spriteEndSec": 61.48,
       "spritePublishedInRepo": true
      }
     }
@@ -1123,11 +1200,11 @@
     "ar": {
      "file": "audio/mv/mv-ukulhas.opus",
      "webFile": true,
-     "duration": 16.1,
+     "duration": 16.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-2.opus.b64",
-      "spriteStartSec": 59.8,
-      "spriteEndSec": 75.9,
+      "spriteUrl": "audio/sprites/mv-2.opus.b64",
+      "spriteStartSec": 61.98,
+      "spriteEndSec": 78.02,
       "spritePublishedInRepo": true
      }
     }
@@ -1189,15 +1266,16 @@
     "ar": {
      "file": "audio/mv/mv-hanifaru.opus",
      "webFile": true,
-     "duration": 16.5,
+     "duration": 16.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-2.opus.b64",
-      "spriteStartSec": 75.9,
-      "spriteEndSec": 92.4,
+      "spriteUrl": "audio/sprites/mv-2.opus.b64",
+      "spriteStartSec": 78.52,
+      "spriteEndSec": 94.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mv-vaadhoo",
@@ -1209,8 +1287,8 @@
    "city": "فادو",
    "cityEn": "Vaadhoo",
    "category": "طبيعي",
-   "lat": 3.87,
-   "lng": 73.49,
+   "lat": 5.85528,
+   "lng": 72.99083,
    "summary": "شاطئ يتوهج ليلاً بعوالق مضيئة.",
    "summaryEn": "Beach glowing at night with bioluminescent plankton.",
    "description": "جزيرة في راء أتول المجاور لبا أتول يشتهر شاطئها بتوهج أزرق ليلي من عوالق مضيئة حيوياً تبدو كنجوم في الماء.",
@@ -1239,6 +1317,10 @@
     {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Vaadhoo"
+    },
+    {
+     "name": "Wikipedia — فادو، را أتول (إحداثيات)",
+     "url": "https://en.wikipedia.org/wiki/Vaadhoo_(Raa_Atoll)"
     }
    ],
    "stars": null,
@@ -1255,11 +1337,11 @@
     "ar": {
      "file": "audio/mv/mv-vaadhoo.opus",
      "webFile": true,
-     "duration": 16.3,
+     "duration": 16.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-2.opus.b64",
-      "spriteStartSec": 92.4,
-      "spriteEndSec": 108.7,
+      "spriteUrl": "audio/sprites/mv-2.opus.b64",
+      "spriteStartSec": 95.46,
+      "spriteEndSec": 111.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1323,9 +1405,9 @@
      "webFile": true,
      "duration": 17.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-2.opus.b64",
-      "spriteStartSec": 108.7,
-      "spriteEndSec": 126.1,
+      "spriteUrl": "audio/sprites/mv-2.opus.b64",
+      "spriteStartSec": 112.24,
+      "spriteEndSec": 129.64,
       "spritePublishedInRepo": true
      }
     }
@@ -1387,15 +1469,16 @@
     "ar": {
      "file": "audio/mv/mv-utheemu.opus",
      "webFile": true,
-     "duration": 16.9,
+     "duration": 16.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-2.opus.b64",
-      "spriteStartSec": 126.1,
-      "spriteEndSec": 143.0,
+      "spriteUrl": "audio/sprites/mv-2.opus.b64",
+      "spriteStartSec": 130.14,
+      "spriteEndSec": 147.02,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mv-addu-gan",
@@ -1453,11 +1536,11 @@
     "ar": {
      "file": "audio/mv/mv-addu-gan.opus",
      "webFile": true,
-     "duration": 16.0,
+     "duration": 15.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-2.opus.b64",
-      "spriteStartSec": 143.0,
-      "spriteEndSec": 159.0,
+      "spriteUrl": "audio/sprites/mv-2.opus.b64",
+      "spriteStartSec": 147.52,
+      "spriteEndSec": 163.44,
       "spritePublishedInRepo": true
      }
     }
@@ -1519,15 +1602,16 @@
     "ar": {
      "file": "audio/mv/mv-fuvahmulah.opus",
      "webFile": true,
-     "duration": 14.9,
+     "duration": 14.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-2.opus.b64",
-      "spriteStartSec": 159.0,
-      "spriteEndSec": 173.9,
+      "spriteUrl": "audio/sprites/mv-2.opus.b64",
+      "spriteStartSec": 163.94,
+      "spriteEndSec": 178.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mv-dharavandhoo",
@@ -1585,11 +1669,11 @@
     "ar": {
      "file": "audio/mv/mv-dharavandhoo.opus",
      "webFile": true,
-     "duration": 15.8,
+     "duration": 15.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-2.opus.b64",
-      "spriteStartSec": 173.9,
-      "spriteEndSec": 189.7,
+      "spriteUrl": "audio/sprites/mv-2.opus.b64",
+      "spriteStartSec": 179.32,
+      "spriteEndSec": 195.04,
       "spritePublishedInRepo": true
      }
     }
@@ -1647,15 +1731,16 @@
     "ar": {
      "file": "audio/mv/mv-hotel-conrad-rangali.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 27.7,
+      "spriteUrl": "audio/sprites/mv-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 27.98,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mv-hotel-anantara-kihavah",
@@ -1687,14 +1772,19 @@
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Spotted_Parrotfish%2C_Anantara_Kihavah%2C_Baa_Atoll%2C_Maldives_imported_from_iNaturalist_photo_296761257.jpg"
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "name": "Anantara — Kihavah Maldives Villas (official)",
+     "url": "https://www.anantara.com/en/kihavah-maldives"
+    }
+   ],
    "stars": null,
    "amenities": [],
    "rooms": [],
    "pricePerNight": null,
    "currency": "الروفيا المالديفية (MVR)",
    "contact": null,
-   "officialUrl": null,
+   "officialUrl": "https://www.anantara.com/en/kihavah-maldives",
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -1702,15 +1792,16 @@
     "ar": {
      "file": "audio/mv/mv-hotel-anantara-kihavah.opus",
      "webFile": true,
-     "duration": 25.0,
+     "duration": 24.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-3.opus.b64",
-      "spriteStartSec": 27.7,
-      "spriteEndSec": 52.7,
+      "spriteUrl": "audio/sprites/mv-3.opus.b64",
+      "spriteStartSec": 28.48,
+      "spriteEndSec": 53.4,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mv-hotel-hurawalhi",
@@ -1742,14 +1833,19 @@
      "sourcePage": "https://tripsmv.com/blog/hurawalhi-island-resort-maldives-all-inclusive-guide"
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "name": "Hurawalhi Island Resort — official site",
+     "url": "https://www.hurawalhi.com"
+    }
+   ],
    "stars": null,
    "amenities": [],
    "rooms": [],
    "pricePerNight": null,
    "currency": "الروفيا المالديفية (MVR)",
    "contact": null,
-   "officialUrl": null,
+   "officialUrl": "https://www.hurawalhi.com",
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -1757,15 +1853,16 @@
     "ar": {
      "file": "audio/mv/mv-hotel-hurawalhi.opus",
      "webFile": true,
-     "duration": 26.4,
+     "duration": 26.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-3.opus.b64",
-      "spriteStartSec": 52.7,
-      "spriteEndSec": 79.1,
+      "spriteUrl": "audio/sprites/mv-3.opus.b64",
+      "spriteStartSec": 53.9,
+      "spriteEndSec": 80.22,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mv-hotel-soneva-fushi",
@@ -1800,7 +1897,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Soneva_Fushi"
+     "url": "https://en.wikipedia.org/wiki/Soneva"
     }
    ],
    "stars": null,
@@ -1817,15 +1914,16 @@
     "ar": {
      "file": "audio/mv/mv-hotel-soneva-fushi.opus",
      "webFile": true,
-     "duration": 25.4,
+     "duration": 25.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-3.opus.b64",
-      "spriteStartSec": 79.1,
-      "spriteEndSec": 104.5,
+      "spriteUrl": "audio/sprites/mv-3.opus.b64",
+      "spriteStartSec": 80.72,
+      "spriteEndSec": 106.08,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mv-hotel-oneonly-reethi",
@@ -1877,15 +1975,16 @@
     "ar": {
      "file": "audio/mv/mv-hotel-oneonly-reethi.opus",
      "webFile": true,
-     "duration": 29.1,
+     "duration": 29.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-3.opus.b64",
-      "spriteStartSec": 104.5,
-      "spriteEndSec": 133.6,
+      "spriteUrl": "audio/sprites/mv-3.opus.b64",
+      "spriteStartSec": 106.58,
+      "spriteEndSec": 135.66,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mv-hotel-baros",
@@ -1937,15 +2036,16 @@
     "ar": {
      "file": "audio/mv/mv-hotel-baros.opus",
      "webFile": true,
-     "duration": 26.2,
+     "duration": 26.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-3.opus.b64",
-      "spriteStartSec": 133.6,
-      "spriteEndSec": 159.8,
+      "spriteUrl": "audio/sprites/mv-3.opus.b64",
+      "spriteStartSec": 136.16,
+      "spriteEndSec": 162.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mv-hotel-kurumba",
@@ -1999,13 +2099,14 @@
      "webFile": true,
      "duration": 25.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-3.opus.b64",
-      "spriteStartSec": 159.8,
-      "spriteEndSec": 185.6,
+      "spriteUrl": "audio/sprites/mv-3.opus.b64",
+      "spriteStartSec": 162.82,
+      "spriteEndSec": 188.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -2033,7 +2134,14 @@
     "المطبخ: مأكولات بحرية",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://media.gulfbusiness.com/2017/02/Conrad-Maldives_Ithaa-Undersea-Restaurant-3.jpg",
+     "author": "gulfbusiness.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://gulfbusiness.com/en/2017/travel/travel-review-maldives-green-isles/"
+    }
+   ],
    "sources": [
     {
      "name": "Conrad Maldives – Ithaa",
@@ -2056,15 +2164,16 @@
     "ar": {
      "file": "audio/mv/mv-ithaa.opus",
      "webFile": true,
-     "duration": 36.2,
+     "duration": 36.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-3.opus.b64",
-      "spriteStartSec": 185.6,
-      "spriteEndSec": 221.8,
+      "spriteUrl": "audio/sprites/mv-3.opus.b64",
+      "spriteStartSec": 189.12,
+      "spriteEndSec": 225.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mv-sea-kihavah",
@@ -2120,15 +2229,16 @@
     "ar": {
      "file": "audio/mv/mv-sea-kihavah.opus",
      "webFile": true,
-     "duration": 32.8,
+     "duration": 32.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-3.opus.b64",
-      "spriteStartSec": 221.8,
-      "spriteEndSec": 254.6,
+      "spriteUrl": "audio/sprites/mv-3.opus.b64",
+      "spriteStartSec": 225.78,
+      "spriteEndSec": 258.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mv-58-hurawalhi",
@@ -2186,24 +2296,25 @@
      "webFile": true,
      "duration": 35.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-3.opus.b64",
-      "spriteStartSec": 254.6,
-      "spriteEndSec": 290.4,
+      "spriteUrl": "audio/sprites/mv-3.opus.b64",
+      "spriteStartSec": 259.0,
+      "spriteEndSec": 294.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/mv/country.opus",
    "webFile": true,
-   "duration": 28.3,
+   "duration": 28.24,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mv-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 28.3,
+    "spriteUrl": "audio/sprites/mv-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 28.54,
     "spritePublishedInRepo": true
    }
   }

@@ -181,15 +181,29 @@
     "ar": {
      "file": "audio/mr/region-nouakchott.opus",
      "webFile": true,
-     "duration": 13.2,
+     "duration": 13.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
-      "spriteStartSec": 38.9,
-      "spriteEndSec": 52.1,
+      "spriteUrl": "audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 39.64,
+      "spriteEndSec": 52.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "La Palmeraie — iExplore — Mauritania Food and Restaurants",
+     "url": "https://www.iexplore.com/articles/travel-guides/africa/mauritania/food-and-restaurants"
+    },
+    {
+     "name": "Les Sultanes Restaurant — The Street Food Guy — Nouakchott Guide",
+     "url": "https://www.thestreetfoodguy.com/the-nouakchott-guide/"
+    },
+    {
+     "name": "Bab Marrakech — Nouakchott Place — Nightlife and dining",
+     "url": "https://nouakchottplace.com/nouakchott-nightlife/"
+    }
+   ]
   },
   {
    "name": "آدرار",
@@ -245,15 +259,34 @@
     "ar": {
      "file": "audio/mr/region-adrar.opus",
      "webFile": true,
-     "duration": 11.6,
+     "duration": 11.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
-      "spriteStartSec": 52.1,
-      "spriteEndSec": 63.7,
+      "spriteUrl": "audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 53.3,
+      "spriteEndSec": 64.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Chinguetti — Wikipedia – Chinguetti",
+     "url": "https://en.wikipedia.org/wiki/Chinguetti"
+    },
+    {
+     "name": "Ouadane — Wikipedia – Ouadane",
+     "url": "https://en.wikipedia.org/wiki/Ouadane"
+    },
+    {
+     "name": "Azougui — Wikipedia – Azougui",
+     "url": "https://en.wikipedia.org/wiki/Azougui"
+    },
+    {
+     "name": "Richat Structure (Eye of the Sahara) — Wikipedia – Richat Structure (Eye of the Sahara)",
+     "url": "https://en.wikipedia.org/wiki/Richat_Structure"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "تكانت",
@@ -309,15 +342,26 @@
     "ar": {
      "file": "audio/mr/region-tagant.opus",
      "webFile": true,
-     "duration": 10.8,
+     "duration": 10.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
-      "spriteStartSec": 63.7,
-      "spriteEndSec": 74.5,
+      "spriteUrl": "audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 65.32,
+      "spriteEndSec": 76.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Tichit — Wikipedia – Tichit",
+     "url": "https://en.wikipedia.org/wiki/Tichit"
+    },
+    {
+     "name": "Tidjikja and its Oases — Wikipedia – Tidjikja and its Oases",
+     "url": "https://en.wikipedia.org/wiki/Tidjikja"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "الحوض الشرقي",
@@ -373,15 +417,26 @@
     "ar": {
      "file": "audio/mr/region-hodh-ech-chargui.opus",
      "webFile": true,
-     "duration": 10.5,
+     "duration": 10.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
-      "spriteStartSec": 74.5,
-      "spriteEndSec": 85.0,
+      "spriteUrl": "audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 76.54,
+      "spriteEndSec": 86.98,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Oualata — Wikipedia – Oualata",
+     "url": "https://en.wikipedia.org/wiki/Oualata"
+    },
+    {
+     "name": "Koumbi Saleh — Wikipedia – Koumbi Saleh",
+     "url": "https://en.wikipedia.org/wiki/Koumbi_Saleh"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "دخلة نواذيبو",
@@ -439,13 +494,24 @@
      "webFile": true,
      "duration": 12.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
-      "spriteStartSec": 85.0,
-      "spriteEndSec": 97.4,
+      "spriteUrl": "audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 87.48,
+      "spriteEndSec": 99.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Banc d’Arguin National Park — Wikipedia – Banc d’Arguin National Park",
+     "url": "https://en.wikipedia.org/wiki/Banc_d%27Arguin_National_Park"
+    },
+    {
+     "name": "Nouadhibou and Cap Blanc — Wikipedia – Nouadhibou and Cap Blanc",
+     "url": "https://en.wikipedia.org/wiki/Nouadhibou"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "لعصابة",
@@ -496,13 +562,20 @@
      "webFile": true,
      "duration": 9.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
-      "spriteStartSec": 97.4,
-      "spriteEndSec": 106.4,
+      "spriteUrl": "audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 100.38,
+      "spriteEndSec": 109.38,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Kiffa and its Beads — Wikipedia – Kiffa and its Beads",
+     "url": "https://en.wikipedia.org/wiki/Kiffa"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "لبراكنة",
@@ -551,15 +624,22 @@
     "ar": {
      "file": "audio/mr/region-brakna.opus",
      "webFile": true,
-     "duration": 10.1,
+     "duration": 10.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
-      "spriteStartSec": 106.4,
-      "spriteEndSec": 116.5,
+      "spriteUrl": "audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 109.88,
+      "spriteEndSec": 119.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Aleg — Wikipedia – Aleg",
+     "url": "https://en.wikipedia.org/wiki/Aleg,_Mauritania"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "اترارزة",
@@ -608,15 +688,22 @@
     "ar": {
      "file": "audio/mr/region-trarza.opus",
      "webFile": true,
-     "duration": 10.9,
+     "duration": 10.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
-      "spriteStartSec": 116.5,
-      "spriteEndSec": 127.4,
+      "spriteUrl": "audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 120.46,
+      "spriteEndSec": 131.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Diawling National Park — Wikipedia – Diawling National Park",
+     "url": "https://en.wikipedia.org/wiki/Diawling_National_Park"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -684,13 +771,14 @@
      "webFile": true,
      "duration": 20.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
-      "spriteStartSec": 127.4,
-      "spriteEndSec": 147.4,
+      "spriteUrl": "audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 131.84,
+      "spriteEndSec": 151.84,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-saudi-mosque",
@@ -756,9 +844,9 @@
      "webFile": true,
      "duration": 16.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
-      "spriteStartSec": 147.4,
-      "spriteEndSec": 163.8,
+      "spriteUrl": "audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 152.34,
+      "spriteEndSec": 168.74,
       "spritePublishedInRepo": true
      }
     }
@@ -826,15 +914,16 @@
     "ar": {
      "file": "audio/mr/mr-chinguetti.opus",
      "webFile": true,
-     "duration": 20.0,
+     "duration": 19.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
-      "spriteStartSec": 163.8,
-      "spriteEndSec": 183.8,
+      "spriteUrl": "audio/sprites/mr-1.opus.b64",
+      "spriteStartSec": 169.24,
+      "spriteEndSec": 189.16,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-ouadane",
@@ -898,15 +987,16 @@
     "ar": {
      "file": "audio/mr/mr-ouadane.opus",
      "webFile": true,
-     "duration": 15.2,
+     "duration": 15.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 15.2,
+      "spriteUrl": "audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 15.46,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-azougui",
@@ -970,15 +1060,16 @@
     "ar": {
      "file": "audio/mr/mr-azougui.opus",
      "webFile": true,
-     "duration": 14.5,
+     "duration": 14.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
-      "spriteStartSec": 15.2,
-      "spriteEndSec": 29.7,
+      "spriteUrl": "audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 15.96,
+      "spriteEndSec": 30.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-richat",
@@ -1042,15 +1133,16 @@
     "ar": {
      "file": "audio/mr/mr-richat.opus",
      "webFile": true,
-     "duration": 21.0,
+     "duration": 20.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
-      "spriteStartSec": 29.7,
-      "spriteEndSec": 50.7,
+      "spriteUrl": "audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 30.94,
+      "spriteEndSec": 51.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-terjit",
@@ -1114,15 +1206,16 @@
     "ar": {
      "file": "audio/mr/mr-terjit.opus",
      "webFile": true,
-     "duration": 16.4,
+     "duration": 16.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
-      "spriteStartSec": 50.7,
-      "spriteEndSec": 67.1,
+      "spriteUrl": "audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 52.36,
+      "spriteEndSec": 68.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-tichit",
@@ -1188,13 +1281,14 @@
      "webFile": true,
      "duration": 16.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
-      "spriteStartSec": 67.1,
-      "spriteEndSec": 83.3,
+      "spriteUrl": "audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 69.22,
+      "spriteEndSec": 85.42,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-tidjikja",
@@ -1258,15 +1352,16 @@
     "ar": {
      "file": "audio/mr/mr-tidjikja.opus",
      "webFile": true,
-     "duration": 15.3,
+     "duration": 15.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
-      "spriteStartSec": 83.3,
-      "spriteEndSec": 98.6,
+      "spriteUrl": "audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 85.92,
+      "spriteEndSec": 101.2,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-oualata",
@@ -1332,13 +1427,14 @@
      "webFile": true,
      "duration": 15.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
-      "spriteStartSec": 98.6,
-      "spriteEndSec": 114.0,
+      "spriteUrl": "audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 101.7,
+      "spriteEndSec": 117.1,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-koumbi-saleh",
@@ -1396,15 +1492,16 @@
     "ar": {
      "file": "audio/mr/mr-koumbi-saleh.opus",
      "webFile": true,
-     "duration": 18.6,
+     "duration": 18.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
-      "spriteStartSec": 114.0,
-      "spriteEndSec": 132.6,
+      "spriteUrl": "audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 117.6,
+      "spriteEndSec": 136.12,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-banc-arguin",
@@ -1468,15 +1565,16 @@
     "ar": {
      "file": "audio/mr/mr-banc-arguin.opus",
      "webFile": true,
-     "duration": 18.1,
+     "duration": 18.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
-      "spriteStartSec": 132.6,
-      "spriteEndSec": 150.7,
+      "spriteUrl": "audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 136.62,
+      "spriteEndSec": 154.66,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-nouadhibou",
@@ -1540,15 +1638,16 @@
     "ar": {
      "file": "audio/mr/mr-nouadhibou.opus",
      "webFile": true,
-     "duration": 19.6,
+     "duration": 19.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
-      "spriteStartSec": 150.7,
-      "spriteEndSec": 170.3,
+      "spriteUrl": "audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 155.16,
+      "spriteEndSec": 174.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-kiffa",
@@ -1612,15 +1711,16 @@
     "ar": {
      "file": "audio/mr/mr-kiffa.opus",
      "webFile": true,
-     "duration": 16.0,
+     "duration": 15.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
-      "spriteStartSec": 170.3,
-      "spriteEndSec": 186.3,
+      "spriteUrl": "audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 175.22,
+      "spriteEndSec": 191.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-aleg",
@@ -1684,15 +1784,16 @@
     "ar": {
      "file": "audio/mr/mr-aleg.opus",
      "webFile": true,
-     "duration": 17.0,
+     "duration": 16.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-2.opus.b64",
-      "spriteStartSec": 186.3,
-      "spriteEndSec": 203.3,
+      "spriteUrl": "audio/sprites/mr-2.opus.b64",
+      "spriteStartSec": 191.64,
+      "spriteEndSec": 208.6,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-diawling",
@@ -1704,8 +1805,8 @@
    "city": "روصو",
    "cityEn": "Rosso",
    "category": "طبيعي",
-   "lat": 16.35,
-   "lng": -16.3,
+   "lat": 16.3575,
+   "lng": -16.37639,
    "summary": "أراضي نهر السنغال الرطبة والطيور.",
    "summaryEn": "Senegal River wetlands and birds.",
    "description": "دلتا نهر السنغال بمستنقعات ومانغروف وبحيرات تستقبل طيوراً مهاجرة وخنازير برية وتماسيح، وصيادون تقليديون في أحواض بيل ودياولينغ قرب روصو.",
@@ -1750,15 +1851,16 @@
     "ar": {
      "file": "audio/mr/mr-diawling.opus",
      "webFile": true,
-     "duration": 18.4,
+     "duration": 18.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 18.4,
+      "spriteUrl": "audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 18.66,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "مركز محمية دياولينغ الموثق (Ramsar) — المصدر: https://rsis.ramsar.org/sites/default/files/rsiswp_search/exports/Ramsar-Sites-annotated-summary-Mauritania.pdf"
   }
  ],
  "hotels": [
@@ -1812,15 +1914,16 @@
     "ar": {
      "file": "audio/mr/mr-sheraton-nouakchott.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
-      "spriteStartSec": 18.4,
-      "spriteEndSec": 46.1,
+      "spriteUrl": "audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 19.16,
+      "spriteEndSec": 46.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-fasq-nouakchott",
@@ -1872,11 +1975,11 @@
     "ar": {
      "file": "audio/mr/mr-fasq-nouakchott.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
-      "spriteStartSec": 46.1,
-      "spriteEndSec": 73.8,
+      "spriteUrl": "audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 47.3,
+      "spriteEndSec": 74.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1909,7 +2012,7 @@
      "url": "https://image-tc.galaxy.tf/wijpeg-3hn61n6rhkm6dk2kxxxsypf8/marhaba-reception-2.jpg?width=1920",
      "author": "www.azalai.com",
      "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
-     "sourcePage": "https://www.azalai.com/azalai-hotel-nouakchott/réunions-evenements/rfp"
+     "sourcePage": "https://www.azalai.com/azalai-hotel-nouakchott/r%C3%A9unions-evenements/rfp"
     }
    ],
    "sources": [
@@ -1932,11 +2035,11 @@
     "ar": {
      "file": "audio/mr/mr-azalai-nouakchott.opus",
      "webFile": true,
-     "duration": 29.3,
+     "duration": 29.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
-      "spriteStartSec": 73.8,
-      "spriteEndSec": 103.1,
+      "spriteUrl": "audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 75.44,
+      "spriteEndSec": 104.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1964,7 +2067,14 @@
     "ضمن منطقة نواكشوط",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.worldota.net/t/1024x768/content/aa/7f/aa7fd0799dac2fc2588ad3572e6e38b816f087e6.jpeg",
+     "author": "hotels.anywayanyday.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://hotels.anywayanyday.com/en/catalog/mauritania/nouakchott/hotel-tfeila-1/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Nouakchott",
@@ -1985,15 +2095,16 @@
     "ar": {
      "file": "audio/mr/mr-tfeila-nouakchott.opus",
      "webFile": true,
-     "duration": 27.3,
+     "duration": 27.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
-      "spriteStartSec": 103.1,
-      "spriteEndSec": 130.4,
+      "spriteUrl": "audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 105.22,
+      "spriteEndSec": 132.46,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-halima-nouakchott",
@@ -2017,7 +2128,14 @@
     "ضمن منطقة نواكشوط",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://pictures.netstorming.net/common/hotels/nouakchott/118210/panoramiques/halima.0.jpg",
+     "author": "www.hotelsclick.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.hotelsclick.com/auberges/mauritanie/nouakchott/118210/hotel-halima.html"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Nouakchott",
@@ -2038,11 +2156,11 @@
     "ar": {
      "file": "audio/mr/mr-halima-nouakchott.opus",
      "webFile": true,
-     "duration": 26.6,
+     "duration": 26.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
-      "spriteStartSec": 130.4,
-      "spriteEndSec": 157.0,
+      "spriteUrl": "audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 132.96,
+      "spriteEndSec": 159.52,
       "spritePublishedInRepo": true
      }
     }
@@ -2091,15 +2209,16 @@
     "ar": {
      "file": "audio/mr/mr-azalai-nouadhibou.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
-      "spriteStartSec": 157.0,
-      "spriteEndSec": 184.7,
+      "spriteUrl": "audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 160.02,
+      "spriteEndSec": 187.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-monotel-nouadhibou",
@@ -2123,7 +2242,14 @@
     "ضمن منطقة دخلة نواذيبو",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://assvar.com/uploads/0000/156/2026/02/26/monotel-1-600.jpg",
+     "author": "assvar.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://assvar.com/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Nouadhibou",
@@ -2144,15 +2270,16 @@
     "ar": {
      "file": "audio/mr/mr-monotel-nouadhibou.opus",
      "webFile": true,
-     "duration": 25.4,
+     "duration": 25.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
-      "spriteStartSec": 184.7,
-      "spriteEndSec": 210.1,
+      "spriteUrl": "audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 188.2,
+      "spriteEndSec": 213.56,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -2180,7 +2307,14 @@
     "المطبخ: مطبخ غرب أفريقي ومأكولات بحرية",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://avaazdo.s3.amazonaws.com/0aec9bb2cbe7a629b6b7b295a4f120c2.jpg",
+     "author": "secure.avaaz.org",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://secure.avaaz.org/community_petitions/fr/S.E.M._le_Pr_SAUVEZ_la_Palmeraie_de_SEBKHA/"
+    }
+   ],
    "sources": [
     {
      "name": "iExplore — Mauritania Food and Restaurants",
@@ -2203,15 +2337,16 @@
     "ar": {
      "file": "audio/mr/mr-la-palmeraie-nouakchott.opus",
      "webFile": true,
-     "duration": 35.6,
+     "duration": 35.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
-      "spriteStartSec": 210.1,
-      "spriteEndSec": 245.7,
+      "spriteUrl": "audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 214.06,
+      "spriteEndSec": 249.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mr-les-sultanes-nouakchott",
@@ -2237,7 +2372,14 @@
     "المطبخ: مأكولات بحرية ومشويات",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://dimg04.c-ctrip.com/images/02Y2412000aic29742249_R_1080_808_Q90.jpg",
+     "author": "www.tripadvisor.cn",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.tripadvisor.cn/Restaurants-g293815-Nouakchott.html"
+    }
+   ],
    "sources": [
     {
      "name": "The Street Food Guy — Nouakchott Guide",
@@ -2260,11 +2402,11 @@
     "ar": {
      "file": "audio/mr/mr-les-sultanes-nouakchott.opus",
      "webFile": true,
-     "duration": 33.2,
+     "duration": 33.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
-      "spriteStartSec": 245.7,
-      "spriteEndSec": 278.9,
+      "spriteUrl": "audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 250.08,
+      "spriteEndSec": 283.2,
       "spritePublishedInRepo": true
      }
     }
@@ -2324,11 +2466,11 @@
     "ar": {
      "file": "audio/mr/mr-bab-marrakech-nouakchott.opus",
      "webFile": true,
-     "duration": 32.0,
+     "duration": 31.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-3.opus.b64",
-      "spriteStartSec": 278.9,
-      "spriteEndSec": 310.9,
+      "spriteUrl": "audio/sprites/mr-3.opus.b64",
+      "spriteStartSec": 283.7,
+      "spriteEndSec": 315.66,
       "spritePublishedInRepo": true
      }
     }
@@ -2339,11 +2481,11 @@
   "ar": {
    "file": "audio/mr/country.opus",
    "webFile": true,
-   "duration": 38.9,
+   "duration": 38.84,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mr-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 38.9,
+    "spriteUrl": "audio/sprites/mr-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 39.14,
     "spritePublishedInRepo": true
    }
   }

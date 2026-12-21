@@ -170,15 +170,34 @@
     "ar": {
      "file": "audio/uz/region-tashkent.opus",
      "webFile": true,
-     "duration": 6.6,
+     "duration": 6.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 21.3,
-      "spriteEndSec": 27.9,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 22.08,
+      "spriteEndSec": 28.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hyatt Regency Tashkent — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Hyatt%20Regency%20Tashkent%20Tashkent"
+    },
+    {
+     "name": "Hilton Tashkent City — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Hilton%20Tashkent%20City%20Tashkent"
+    },
+    {
+     "name": "Besh Qozon Plov Centre — TripAdvisor search",
+     "url": "https://www.tripadvisor.com/Search?q=Besh%20Qozon%20Plov%20Centre%20Tashkent"
+    },
+    {
+     "name": "Caravan — TripAdvisor search",
+     "url": "https://www.tripadvisor.com/Search?q=Caravan%20Tashkent"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "سمرقند",
@@ -227,15 +246,26 @@
     "ar": {
      "file": "audio/uz/region-samarkand.opus",
      "webFile": true,
-     "duration": 5.1,
+     "duration": 5.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 27.9,
-      "spriteEndSec": 33.0,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 29.22,
+      "spriteEndSec": 34.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mövenpick Hotel Samarkand — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=M%C3%B6venpick%20Hotel%20Samarkand%20Samarkand"
+    },
+    {
+     "name": "Registan Plaza Hotel — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Registan%20Plaza%20Hotel%20Samarkand"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بخارى",
@@ -291,15 +321,30 @@
     "ar": {
      "file": "audio/uz/region-bukhara.opus",
      "webFile": true,
-     "duration": 6.2,
+     "duration": 6.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 33.0,
-      "spriteEndSec": 39.2,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 34.8,
+      "spriteEndSec": 40.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Wyndham Bukhara — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Wyndham%20Bukhara%20Bukhara"
+    },
+    {
+     "name": "Asia Bukhara Hotel — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Asia%20Bukhara%20Hotel%20Bukhara"
+    },
+    {
+     "name": "Minzifa — TripAdvisor search",
+     "url": "https://www.tripadvisor.com/Search?q=Minzifa%20Bukhara"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "خوارزم",
@@ -341,15 +386,22 @@
     "ar": {
      "file": "audio/uz/region-khorezm.opus",
      "webFile": true,
-     "duration": 4.7,
+     "duration": 4.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 39.2,
-      "spriteEndSec": 43.9,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 41.46,
+      "spriteEndSec": 46.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Farovon Khiva Hotel — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Farovon%20Khiva%20Hotel%20Khiva"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "فرغانة",
@@ -384,15 +436,22 @@
     "ar": {
      "file": "audio/uz/region-fergana.opus",
      "webFile": true,
-     "duration": 6.1,
+     "duration": 6.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 43.9,
-      "spriteEndSec": 50.0,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 46.64,
+      "spriteEndSec": 52.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Khudayar Khan Palace — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Khudayar_Khan_Palace"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "قشقداريا",
@@ -427,15 +486,22 @@
     "ar": {
      "file": "audio/uz/region-kashkadarya.opus",
      "webFile": true,
-     "duration": 5.6,
+     "duration": 5.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 50.0,
-      "spriteEndSec": 55.6,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 53.22,
+      "spriteEndSec": 58.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ak-Saray Palace — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ak-Saray_Palace"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "قرقلباقستان",
@@ -470,15 +536,22 @@
     "ar": {
      "file": "audio/uz/region-karakalpakstan.opus",
      "webFile": true,
-     "duration": 5.9,
+     "duration": 5.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 55.6,
-      "spriteEndSec": 61.5,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 59.36,
+      "spriteEndSec": 65.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ayaz-Kala — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ayaz-Kala"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "نافوي",
@@ -513,15 +586,22 @@
     "ar": {
      "file": "audio/uz/region-navoi.opus",
      "webFile": true,
-     "duration": 5.3,
+     "duration": 5.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 61.5,
-      "spriteEndSec": 66.8,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 65.78,
+      "spriteEndSec": 71.1,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Sarmishsay Petroglyphs — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sarmishsay"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -581,11 +661,11 @@
     "ar": {
      "file": "audio/uz/uz-registan.opus",
      "webFile": true,
-     "duration": 18.6,
+     "duration": 18.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 66.8,
-      "spriteEndSec": 85.4,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 71.6,
+      "spriteEndSec": 90.16,
       "spritePublishedInRepo": true
      }
     }
@@ -647,11 +727,11 @@
     "ar": {
      "file": "audio/uz/uz-gur-e-amir.opus",
      "webFile": true,
-     "duration": 16.2,
+     "duration": 16.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 85.4,
-      "spriteEndSec": 101.6,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 90.66,
+      "spriteEndSec": 106.82,
       "spritePublishedInRepo": true
      }
     }
@@ -715,9 +795,9 @@
      "webFile": true,
      "duration": 15.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 101.6,
-      "spriteEndSec": 117.2,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 107.32,
+      "spriteEndSec": 122.92,
       "spritePublishedInRepo": true
      }
     }
@@ -779,11 +859,11 @@
     "ar": {
      "file": "audio/uz/uz-poi-kalyan.opus",
      "webFile": true,
-     "duration": 18.8,
+     "duration": 18.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 117.2,
-      "spriteEndSec": 136.0,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 123.42,
+      "spriteEndSec": 142.18,
       "spritePublishedInRepo": true
      }
     }
@@ -845,11 +925,11 @@
     "ar": {
      "file": "audio/uz/uz-ark-bukhara.opus",
      "webFile": true,
-     "duration": 15.2,
+     "duration": 15.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 136.0,
-      "spriteEndSec": 151.2,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 142.68,
+      "spriteEndSec": 157.84,
       "spritePublishedInRepo": true
      }
     }
@@ -911,11 +991,11 @@
     "ar": {
      "file": "audio/uz/uz-chor-minor.opus",
      "webFile": true,
-     "duration": 16.3,
+     "duration": 16.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 151.2,
-      "spriteEndSec": 167.5,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 158.34,
+      "spriteEndSec": 174.62,
       "spritePublishedInRepo": true
      }
     }
@@ -977,15 +1057,16 @@
     "ar": {
      "file": "audio/uz/uz-lyabi-hauz.opus",
      "webFile": true,
-     "duration": 14.9,
+     "duration": 14.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 167.5,
-      "spriteEndSec": 182.4,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 175.12,
+      "spriteEndSec": 190.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "uz-itchan-kala",
@@ -1043,11 +1124,11 @@
     "ar": {
      "file": "audio/uz/uz-itchan-kala.opus",
      "webFile": true,
-     "duration": 16.9,
+     "duration": 16.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 182.4,
-      "spriteEndSec": 199.3,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 190.5,
+      "spriteEndSec": 207.38,
       "spritePublishedInRepo": true
      }
     }
@@ -1109,11 +1190,11 @@
     "ar": {
      "file": "audio/uz/uz-kalta-minor.opus",
      "webFile": true,
-     "duration": 14.6,
+     "duration": 14.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 199.3,
-      "spriteEndSec": 213.9,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 207.88,
+      "spriteEndSec": 222.52,
       "spritePublishedInRepo": true
      }
     }
@@ -1175,11 +1256,11 @@
     "ar": {
      "file": "audio/uz/uz-chorsu-bazaar.opus",
      "webFile": true,
-     "duration": 14.9,
+     "duration": 14.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 213.9,
-      "spriteEndSec": 228.8,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 223.02,
+      "spriteEndSec": 237.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1243,9 +1324,9 @@
      "webFile": true,
      "duration": 15.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 228.8,
-      "spriteEndSec": 244.4,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 238.44,
+      "spriteEndSec": 254.04,
       "spritePublishedInRepo": true
      }
     }
@@ -1301,11 +1382,11 @@
     "ar": {
      "file": "audio/uz/uz-tashkent-tv-tower.opus",
      "webFile": true,
-     "duration": 15.1,
+     "duration": 15.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 244.4,
-      "spriteEndSec": 259.5,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 254.54,
+      "spriteEndSec": 269.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1367,15 +1448,16 @@
     "ar": {
      "file": "audio/uz/uz-ak-saray.opus",
      "webFile": true,
-     "duration": 16.0,
+     "duration": 16.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 259.5,
-      "spriteEndSec": 275.5,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 270.12,
+      "spriteEndSec": 286.16,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "uz-ayaz-kala",
@@ -1433,11 +1515,11 @@
     "ar": {
      "file": "audio/uz/uz-ayaz-kala.opus",
      "webFile": true,
-     "duration": 15.9,
+     "duration": 15.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 275.5,
-      "spriteEndSec": 291.4,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 286.66,
+      "spriteEndSec": 302.58,
       "spritePublishedInRepo": true
      }
     }
@@ -1499,11 +1581,11 @@
     "ar": {
      "file": "audio/uz/uz-khudayar-khan.opus",
      "webFile": true,
-     "duration": 16.5,
+     "duration": 16.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-      "spriteStartSec": 291.4,
-      "spriteEndSec": 307.9,
+      "spriteUrl": "audio/sprites/uz-1.opus.b64",
+      "spriteStartSec": 303.08,
+      "spriteEndSec": 319.6,
       "spritePublishedInRepo": true
      }
     }
@@ -1559,15 +1641,16 @@
     "ar": {
      "file": "audio/uz/uz-sarmishsay.opus",
      "webFile": true,
-     "duration": 13.9,
+     "duration": 13.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 13.9,
+      "spriteUrl": "audio/sprites/uz-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 14.18,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "hotels": [
@@ -1621,11 +1704,11 @@
     "ar": {
      "file": "audio/uz/uz-hyatt-tashkent.opus",
      "webFile": true,
-     "duration": 27.9,
+     "duration": 27.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-2.opus.b64",
-      "spriteStartSec": 13.9,
-      "spriteEndSec": 41.8,
+      "spriteUrl": "audio/sprites/uz-2.opus.b64",
+      "spriteStartSec": 14.68,
+      "spriteEndSec": 42.6,
       "spritePublishedInRepo": true
      }
     }
@@ -1653,7 +1736,14 @@
     "ضمن منطقة طشقند",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.orexca.com/img/uzbekistan/hotels/tashkent/hilton/hilton-tashkent-city.jpg",
+     "author": "www.OREXCA.COM",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.OREXCA.COM/uzbekistan/hotels/tashkent/hilton.htm"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1674,11 +1764,11 @@
     "ar": {
      "file": "audio/uz/uz-hilton-tashkent.opus",
      "webFile": true,
-     "duration": 29.3,
+     "duration": 29.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-2.opus.b64",
-      "spriteStartSec": 41.8,
-      "spriteEndSec": 71.1,
+      "spriteUrl": "audio/sprites/uz-2.opus.b64",
+      "spriteStartSec": 43.1,
+      "spriteEndSec": 72.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1706,7 +1796,14 @@
     "ضمن منطقة سمرقند",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://imgcy.trivago.com/c_fill,d_dummy.jpeg,e_sharpen:60,f_auto,h_627,q_auto,w_1200/partner-images/07/3e/f2b2ad279c590ffb64145c8ef99693063d39f8c708d2f22ebacf106d24cb.jpeg",
+     "author": "www.trivago.co.th",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.trivago.co.th/en-TH/oar/hotel-m%C3%B6venpick-samarkand?search=100-31516166"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1727,15 +1824,16 @@
     "ar": {
      "file": "audio/uz/uz-movenpick-samarkand.opus",
      "webFile": true,
-     "duration": 27.4,
+     "duration": 27.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-2.opus.b64",
-      "spriteStartSec": 71.1,
-      "spriteEndSec": 98.5,
+      "spriteUrl": "audio/sprites/uz-2.opus.b64",
+      "spriteStartSec": 72.92,
+      "spriteEndSec": 100.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "uz-registan-plaza",
@@ -1759,7 +1857,14 @@
     "ضمن منطقة سمرقند",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://storage.googleapis.com/rehlatimages/images/1552978/1552978-f00fee93-e492-4638-a12a-e7ff9b4695a8.webp",
+     "author": "Rehlat",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.rehlat.fr/en/hotels/registan-plaza-hotel-samarkand-uzbekistan-htlid-1552978-90395-182"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1782,9 +1887,9 @@
      "webFile": true,
      "duration": 27.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-2.opus.b64",
-      "spriteStartSec": 98.5,
-      "spriteEndSec": 125.9,
+      "spriteUrl": "audio/sprites/uz-2.opus.b64",
+      "spriteStartSec": 100.78,
+      "spriteEndSec": 128.18,
       "spritePublishedInRepo": true
      }
     }
@@ -1812,7 +1917,14 @@
     "ضمن منطقة بخارى",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.centralasia-travel.com/upload/tiles/wyndham-b-01.jpg",
+     "author": "www.centralasia-travel.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.centralasia-travel.com/en/countries/uzbekistan/hotel/bukhara/wyndham-bukhara"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1833,11 +1945,11 @@
     "ar": {
      "file": "audio/uz/uz-wyndham-bukhara.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-2.opus.b64",
-      "spriteStartSec": 125.9,
-      "spriteEndSec": 153.6,
+      "spriteUrl": "audio/sprites/uz-2.opus.b64",
+      "spriteStartSec": 128.68,
+      "spriteEndSec": 156.4,
       "spritePublishedInRepo": true
      }
     }
@@ -1865,7 +1977,14 @@
     "ضمن منطقة بخارى",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.centralasia-travel.com/upload/tiles/asia-buxara-01.jpg",
+     "author": "www.centralasia-travel.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.centralasia-travel.com/fr/countries/uzbekistan/hotel/bukhara?hid=37"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1886,11 +2005,11 @@
     "ar": {
      "file": "audio/uz/uz-asia-bukhara.opus",
      "webFile": true,
-     "duration": 26.3,
+     "duration": 26.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-2.opus.b64",
-      "spriteStartSec": 153.6,
-      "spriteEndSec": 179.9,
+      "spriteUrl": "audio/sprites/uz-2.opus.b64",
+      "spriteStartSec": 156.9,
+      "spriteEndSec": 183.18,
       "spritePublishedInRepo": true
      }
     }
@@ -1918,7 +2037,14 @@
     "ضمن منطقة خوارزم",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.luxurylifestylemag.co.uk/wp-content/uploads/2026/04/IMG_2370-Copy-1024x470.jpg",
+     "author": "www.luxurylifestylemag.co.uk",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.luxurylifestylemag.co.uk/travel/hotel-review-hotel-farovon-khiva-khiva-in-uzbekistan/"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1939,15 +2065,16 @@
     "ar": {
      "file": "audio/uz/uz-farovon-khiva.opus",
      "webFile": true,
-     "duration": 27.8,
+     "duration": 27.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-2.opus.b64",
-      "spriteStartSec": 179.9,
-      "spriteEndSec": 207.7,
+      "spriteUrl": "audio/sprites/uz-2.opus.b64",
+      "spriteStartSec": 183.68,
+      "spriteEndSec": 211.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -1975,7 +2102,14 @@
     "مطبخ أوزباكي",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://stantours.uz/d/tashkent_plov_center_tashkent_uzbekistan.webp",
+     "author": "Stan Tours Uzbekistan",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://stantours.uz/uzbekistan/top-10-reasons-to-visit-uzbekistan"
+    }
+   ],
    "sources": [
     {
      "name": "TripAdvisor search",
@@ -2000,9 +2134,9 @@
      "webFile": true,
      "duration": 29.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-2.opus.b64",
-      "spriteStartSec": 207.7,
-      "spriteEndSec": 236.7,
+      "spriteUrl": "audio/sprites/uz-2.opus.b64",
+      "spriteStartSec": 211.94,
+      "spriteEndSec": 240.94,
       "spritePublishedInRepo": true
      }
     }
@@ -2062,15 +2196,16 @@
     "ar": {
      "file": "audio/uz/uz-caravan-tashkent.opus",
      "webFile": true,
-     "duration": 26.5,
+     "duration": 26.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-2.opus.b64",
-      "spriteStartSec": 236.7,
-      "spriteEndSec": 263.2,
+      "spriteUrl": "audio/sprites/uz-2.opus.b64",
+      "spriteStartSec": 241.44,
+      "spriteEndSec": 267.92,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "uz-minzifa-bukhara",
@@ -2096,7 +2231,14 @@
     "مطبخ أوزباكي",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/10670790.jpg?k=710c153d0a3223d53fb43171f109721f836ab3f715bd4824fc1027bcc2f7d7c8&o=&s=16x",
+     "author": "www.agoda.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.agoda.com/en-za/boutique-hotel-minzifa/hotel/bukhoro-uz.html"
+    }
+   ],
    "sources": [
     {
      "name": "TripAdvisor search",
@@ -2119,26 +2261,27 @@
     "ar": {
      "file": "audio/uz/uz-minzifa-bukhara.opus",
      "webFile": true,
-     "duration": 28.5,
+     "duration": 28.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-2.opus.b64",
-      "spriteStartSec": 263.2,
-      "spriteEndSec": 291.7,
+      "spriteUrl": "audio/sprites/uz-2.opus.b64",
+      "spriteStartSec": 268.42,
+      "spriteEndSec": 296.94,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/uz/country.opus",
    "webFile": true,
-   "duration": 21.3,
+   "duration": 21.28,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/uz-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 21.3,
+    "spriteUrl": "audio/sprites/uz-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 21.58,
     "spritePublishedInRepo": true
    }
   }

@@ -169,15 +169,29 @@
     "ar": {
      "file": "audio/tn/region-tunis.opus",
      "webFile": true,
-     "duration": 13.4,
+     "duration": 13.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-1.opus.b64",
-      "spriteStartSec": 36.7,
-      "spriteEndSec": 50.1,
+      "spriteUrl": "audio/sprites/tn-1.opus.b64",
+      "spriteStartSec": 37.44,
+      "spriteEndSec": 50.76,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Le Golfe — Middle East & North Africa's 50 Best Restaurants",
+     "url": "https://www.the50.com/restaurants/best-in-middle-east-and-north-africa/the-list/Le-Golfe.html"
+    },
+    {
+     "name": "Dar El Jeld — The Tunisia Guide — Best Restaurants in Tunis",
+     "url": "https://www.thetunisiaguide.com/eating-out/best-restaurants-tunis/"
+    },
+    {
+     "name": "Dar Zarrouk — Dar Zarrouk (official site)",
+     "url": "https://www.darzarrouk.tn/"
+    }
+   ]
   },
   {
    "name": "الشمال الغربي",
@@ -233,15 +247,26 @@
     "ar": {
      "file": "audio/tn/region-northwest.opus",
      "webFile": true,
-     "duration": 13.7,
+     "duration": 13.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-1.opus.b64",
-      "spriteStartSec": 50.1,
-      "spriteEndSec": 63.8,
+      "spriteUrl": "audio/sprites/tn-1.opus.b64",
+      "spriteStartSec": 51.26,
+      "spriteEndSec": 64.9,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Dougga — Wikipedia – Dougga",
+     "url": "https://en.wikipedia.org/wiki/Dougga"
+    },
+    {
+     "name": "Tabarka — Wikipedia – Tabarka",
+     "url": "https://en.wikipedia.org/wiki/Tabarka"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بنزرت",
@@ -297,15 +322,25 @@
     "ar": {
      "file": "audio/tn/region-bizerte.opus",
      "webFile": true,
-     "duration": 12.1,
+     "duration": 12.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-1.opus.b64",
-      "spriteStartSec": 63.8,
-      "spriteEndSec": 75.9,
+      "spriteUrl": "audio/sprites/tn-1.opus.b64",
+      "spriteStartSec": 65.4,
+      "spriteEndSec": 77.48,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lake Ichkeul — Wikipedia – Lake Ichkeul",
+     "url": "https://en.wikipedia.org/wiki/Lake_Ichkeul"
+    },
+    {
+     "name": "Old Port of Bizerte — Wikipedia – Old Port of Bizerte",
+     "url": "https://en.wikipedia.org/wiki/Bizerte"
+    }
+   ]
   },
   {
    "name": "القيروان",
@@ -354,15 +389,21 @@
     "ar": {
      "file": "audio/tn/region-kairouan.opus",
      "webFile": true,
-     "duration": 12.3,
+     "duration": 12.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-1.opus.b64",
-      "spriteStartSec": 75.9,
-      "spriteEndSec": 88.2,
+      "spriteUrl": "audio/sprites/tn-1.opus.b64",
+      "spriteStartSec": 77.98,
+      "spriteEndSec": 90.26,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Great Mosque of Kairouan — Wikipedia – Great Mosque of Kairouan",
+     "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Kairouan"
+    }
+   ]
   },
   {
    "name": "سوسة والمنستير",
@@ -418,15 +459,33 @@
     "ar": {
      "file": "audio/tn/region-sousse-monastir.opus",
      "webFile": true,
-     "duration": 13.2,
+     "duration": 13.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-1.opus.b64",
-      "spriteStartSec": 88.2,
-      "spriteEndSec": 101.4,
+      "spriteUrl": "audio/sprites/tn-1.opus.b64",
+      "spriteStartSec": 90.76,
+      "spriteEndSec": 103.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Medina and Ribat of Sousse — Wikipedia – Medina and Ribat of Sousse",
+     "url": "https://en.wikipedia.org/wiki/Medina_of_Sousse"
+    },
+    {
+     "name": "Amphitheatre of El Jem — Wikipedia – Amphitheatre of El Jem",
+     "url": "https://en.wikipedia.org/wiki/Amphitheatre_of_El_Jem"
+    },
+    {
+     "name": "Ribat of Monastir — Wikipedia – Ribat of Monastir",
+     "url": "https://en.wikipedia.org/wiki/Ribat_of_Monastir"
+    },
+    {
+     "name": "El Mouradi Palace Port El Kantaoui — Wikipedia – Port El Kantaoui",
+     "url": "https://en.wikipedia.org/wiki/Port_El_Kantaoui"
+    }
+   ]
   },
   {
    "name": "صفاقس وقابس",
@@ -475,15 +534,21 @@
     "ar": {
      "file": "audio/tn/region-sfax-gab-s.opus",
      "webFile": true,
-     "duration": 13.1,
+     "duration": 13.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-1.opus.b64",
-      "spriteStartSec": 101.4,
-      "spriteEndSec": 114.5,
+      "spriteUrl": "audio/sprites/tn-1.opus.b64",
+      "spriteStartSec": 104.38,
+      "spriteEndSec": 117.46,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Medina of Sfax — Wikipedia – Medina of Sfax",
+     "url": "https://en.wikipedia.org/wiki/Sfax"
+    }
+   ]
   },
   {
    "name": "مدنين وجربة",
@@ -541,13 +606,27 @@
      "webFile": true,
      "duration": 12.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-1.opus.b64",
-      "spriteStartSec": 114.5,
-      "spriteEndSec": 126.5,
+      "spriteUrl": "audio/sprites/tn-1.opus.b64",
+      "spriteStartSec": 117.96,
+      "spriteEndSec": 129.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Houmt Souk, Djerba — Wikipedia – Houmt Souk, Djerba",
+     "url": "https://en.wikipedia.org/wiki/Djerba"
+    },
+    {
+     "name": "Troglodyte Houses of Matmata — Wikipedia – Troglodyte Houses of Matmata",
+     "url": "https://en.wikipedia.org/wiki/Matmata,_Tunisia"
+    },
+    {
+     "name": "Chenini and the Ksour of Tataouine — Wikipedia – Chenini and the Ksour of Tataouine",
+     "url": "https://en.wikipedia.org/wiki/Chenini"
+    }
+   ]
   },
   {
    "name": "توزر وقبلي",
@@ -603,15 +682,25 @@
     "ar": {
      "file": "audio/tn/region-tozeur-kebili.opus",
      "webFile": true,
-     "duration": 11.8,
+     "duration": 11.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-1.opus.b64",
-      "spriteStartSec": 126.5,
-      "spriteEndSec": 138.3,
+      "spriteUrl": "audio/sprites/tn-1.opus.b64",
+      "spriteStartSec": 130.46,
+      "spriteEndSec": 142.22,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Tozeur Oasis and Chott el Jerid — Wikipedia – Tozeur Oasis and Chott el Jerid",
+     "url": "https://en.wikipedia.org/wiki/Tozeur"
+    },
+    {
+     "name": "Douz, Gate of the Sahara — Wikipedia – Douz, Gate of the Sahara",
+     "url": "https://en.wikipedia.org/wiki/Douz"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -677,11 +766,11 @@
     "ar": {
      "file": "audio/tn/tn-medina-tunis.opus",
      "webFile": true,
-     "duration": 25.3,
+     "duration": 25.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-1.opus.b64",
-      "spriteStartSec": 138.3,
-      "spriteEndSec": 163.6,
+      "spriteUrl": "audio/sprites/tn-1.opus.b64",
+      "spriteStartSec": 142.72,
+      "spriteEndSec": 167.96,
       "spritePublishedInRepo": true
      }
     }
@@ -749,11 +838,11 @@
     "ar": {
      "file": "audio/tn/tn-bardo-museum.opus",
      "webFile": true,
-     "duration": 19.4,
+     "duration": 19.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-1.opus.b64",
-      "spriteStartSec": 163.6,
-      "spriteEndSec": 183.0,
+      "spriteUrl": "audio/sprites/tn-1.opus.b64",
+      "spriteStartSec": 168.46,
+      "spriteEndSec": 187.78,
       "spritePublishedInRepo": true
      }
     }
@@ -823,9 +912,9 @@
      "webFile": true,
      "duration": 20.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-1.opus.b64",
-      "spriteStartSec": 183.0,
-      "spriteEndSec": 203.8,
+      "spriteUrl": "audio/sprites/tn-1.opus.b64",
+      "spriteStartSec": 188.28,
+      "spriteEndSec": 209.08,
       "spritePublishedInRepo": true
      }
     }
@@ -893,11 +982,11 @@
     "ar": {
      "file": "audio/tn/tn-sidi-bou-said.opus",
      "webFile": true,
-     "duration": 19.4,
+     "duration": 19.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 19.4,
+      "spriteUrl": "audio/sprites/tn-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 19.66,
       "spritePublishedInRepo": true
      }
     }
@@ -965,11 +1054,11 @@
     "ar": {
      "file": "audio/tn/tn-dougga.opus",
      "webFile": true,
-     "duration": 20.0,
+     "duration": 19.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-2.opus.b64",
-      "spriteStartSec": 19.4,
-      "spriteEndSec": 39.4,
+      "spriteUrl": "audio/sprites/tn-2.opus.b64",
+      "spriteStartSec": 20.16,
+      "spriteEndSec": 40.08,
       "spritePublishedInRepo": true
      }
     }
@@ -1037,11 +1126,11 @@
     "ar": {
      "file": "audio/tn/tn-tabarka.opus",
      "webFile": true,
-     "duration": 19.1,
+     "duration": 19.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-2.opus.b64",
-      "spriteStartSec": 39.4,
-      "spriteEndSec": 58.5,
+      "spriteUrl": "audio/sprites/tn-2.opus.b64",
+      "spriteStartSec": 40.58,
+      "spriteEndSec": 59.66,
       "spritePublishedInRepo": true
      }
     }
@@ -1092,7 +1181,7 @@
    "sources": [
     {
      "name": "Wikipedia – Lake Ichkeul",
-     "url": "https://en.wikipedia.org/wiki/Ichkeul_National_Park"
+     "url": "https://en.wikipedia.org/wiki/Lake_Ichkeul"
     }
    ],
    "stars": null,
@@ -1109,11 +1198,11 @@
     "ar": {
      "file": "audio/tn/tn-ichkeul.opus",
      "webFile": true,
-     "duration": 19.1,
+     "duration": 19.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-2.opus.b64",
-      "spriteStartSec": 58.5,
-      "spriteEndSec": 77.6,
+      "spriteUrl": "audio/sprites/tn-2.opus.b64",
+      "spriteStartSec": 60.16,
+      "spriteEndSec": 79.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1181,11 +1270,11 @@
     "ar": {
      "file": "audio/tn/tn-bizerte-old-port.opus",
      "webFile": true,
-     "duration": 18.8,
+     "duration": 18.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-2.opus.b64",
-      "spriteStartSec": 77.6,
-      "spriteEndSec": 96.4,
+      "spriteUrl": "audio/sprites/tn-2.opus.b64",
+      "spriteStartSec": 79.7,
+      "spriteEndSec": 98.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1253,11 +1342,11 @@
     "ar": {
      "file": "audio/tn/tn-kairouan-mosque.opus",
      "webFile": true,
-     "duration": 21.4,
+     "duration": 21.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-2.opus.b64",
-      "spriteStartSec": 96.4,
-      "spriteEndSec": 117.8,
+      "spriteUrl": "audio/sprites/tn-2.opus.b64",
+      "spriteStartSec": 98.92,
+      "spriteEndSec": 120.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1325,11 +1414,11 @@
     "ar": {
      "file": "audio/tn/tn-sousse-medina.opus",
      "webFile": true,
-     "duration": 20.2,
+     "duration": 20.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-2.opus.b64",
-      "spriteStartSec": 117.8,
-      "spriteEndSec": 138.0,
+      "spriteUrl": "audio/sprites/tn-2.opus.b64",
+      "spriteStartSec": 120.74,
+      "spriteEndSec": 140.9,
       "spritePublishedInRepo": true
      }
     }
@@ -1397,11 +1486,11 @@
     "ar": {
      "file": "audio/tn/tn-el-jem.opus",
      "webFile": true,
-     "duration": 18.7,
+     "duration": 18.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-2.opus.b64",
-      "spriteStartSec": 138.0,
-      "spriteEndSec": 156.7,
+      "spriteUrl": "audio/sprites/tn-2.opus.b64",
+      "spriteStartSec": 141.4,
+      "spriteEndSec": 160.08,
       "spritePublishedInRepo": true
      }
     }
@@ -1469,11 +1558,11 @@
     "ar": {
      "file": "audio/tn/tn-monastir-ribat.opus",
      "webFile": true,
-     "duration": 15.2,
+     "duration": 15.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-2.opus.b64",
-      "spriteStartSec": 156.7,
-      "spriteEndSec": 171.9,
+      "spriteUrl": "audio/sprites/tn-2.opus.b64",
+      "spriteStartSec": 160.58,
+      "spriteEndSec": 175.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1543,9 +1632,9 @@
      "webFile": true,
      "duration": 19.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-2.opus.b64",
-      "spriteStartSec": 171.9,
-      "spriteEndSec": 191.3,
+      "spriteUrl": "audio/sprites/tn-2.opus.b64",
+      "spriteStartSec": 176.24,
+      "spriteEndSec": 195.64,
       "spritePublishedInRepo": true
      }
     }
@@ -1613,11 +1702,11 @@
     "ar": {
      "file": "audio/tn/tn-djerba-houmt-souk.opus",
      "webFile": true,
-     "duration": 19.4,
+     "duration": 19.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-2.opus.b64",
-      "spriteStartSec": 191.3,
-      "spriteEndSec": 210.7,
+      "spriteUrl": "audio/sprites/tn-2.opus.b64",
+      "spriteStartSec": 196.14,
+      "spriteEndSec": 215.5,
       "spritePublishedInRepo": true
      }
     }
@@ -1685,11 +1774,11 @@
     "ar": {
      "file": "audio/tn/tn-matmata.opus",
      "webFile": true,
-     "duration": 20.0,
+     "duration": 19.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-2.opus.b64",
-      "spriteStartSec": 210.7,
-      "spriteEndSec": 230.7,
+      "spriteUrl": "audio/sprites/tn-2.opus.b64",
+      "spriteStartSec": 216.0,
+      "spriteEndSec": 235.92,
       "spritePublishedInRepo": true
      }
     }
@@ -1757,11 +1846,11 @@
     "ar": {
      "file": "audio/tn/tn-chenini.opus",
      "webFile": true,
-     "duration": 20.2,
+     "duration": 20.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 20.2,
+      "spriteUrl": "audio/sprites/tn-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 20.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1829,11 +1918,11 @@
     "ar": {
      "file": "audio/tn/tn-tozeur-oasis.opus",
      "webFile": true,
-     "duration": 22.4,
+     "duration": 22.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-3.opus.b64",
-      "spriteStartSec": 20.2,
-      "spriteEndSec": 42.6,
+      "spriteUrl": "audio/sprites/tn-3.opus.b64",
+      "spriteStartSec": 20.92,
+      "spriteEndSec": 43.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1901,11 +1990,11 @@
     "ar": {
      "file": "audio/tn/tn-douz-sahara.opus",
      "webFile": true,
-     "duration": 17.4,
+     "duration": 17.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-3.opus.b64",
-      "spriteStartSec": 42.6,
-      "spriteEndSec": 60.0,
+      "spriteUrl": "audio/sprites/tn-3.opus.b64",
+      "spriteStartSec": 43.78,
+      "spriteEndSec": 61.1,
       "spritePublishedInRepo": true
      }
     }
@@ -1935,7 +2024,14 @@
     "ضمن منطقة تونس",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.destinationtunisie.info/wp-content/uploads/2018/01/laico_tunis-.jpg",
+     "author": "www.destinationtunisie.info",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.destinationtunisie.info/tag/hotel-tunis/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Tunis",
@@ -1956,11 +2052,11 @@
     "ar": {
      "file": "audio/tn/tn-laico-tunis.opus",
      "webFile": true,
-     "duration": 24.9,
+     "duration": 24.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-3.opus.b64",
-      "spriteStartSec": 60.0,
-      "spriteEndSec": 84.9,
+      "spriteUrl": "audio/sprites/tn-3.opus.b64",
+      "spriteStartSec": 61.6,
+      "spriteEndSec": 86.44,
       "spritePublishedInRepo": true
      }
     }
@@ -2016,11 +2112,11 @@
     "ar": {
      "file": "audio/tn/tn-movenpick-lac.opus",
      "webFile": true,
-     "duration": 29.0,
+     "duration": 28.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-3.opus.b64",
-      "spriteStartSec": 84.9,
-      "spriteEndSec": 113.9,
+      "spriteUrl": "audio/sprites/tn-3.opus.b64",
+      "spriteStartSec": 86.94,
+      "spriteEndSec": 115.9,
       "spritePublishedInRepo": true
      }
     }
@@ -2078,9 +2174,9 @@
      "webFile": true,
      "duration": 28.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-3.opus.b64",
-      "spriteStartSec": 113.9,
-      "spriteEndSec": 141.9,
+      "spriteUrl": "audio/sprites/tn-3.opus.b64",
+      "spriteStartSec": 116.4,
+      "spriteEndSec": 144.4,
       "spritePublishedInRepo": true
      }
     }
@@ -2136,11 +2232,11 @@
     "ar": {
      "file": "audio/tn/tn-el-mouradi-kantaoui.opus",
      "webFile": true,
-     "duration": 29.2,
+     "duration": 29.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-3.opus.b64",
-      "spriteStartSec": 141.9,
-      "spriteEndSec": 171.1,
+      "spriteUrl": "audio/sprites/tn-3.opus.b64",
+      "spriteStartSec": 144.9,
+      "spriteEndSec": 174.06,
       "spritePublishedInRepo": true
      }
     }
@@ -2168,7 +2264,14 @@
     "ضمن منطقة سوسة والمنستير",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://admin.mygo.co/file_manager/source/photos/tunisie/sousse/movenpick-sousse/movenpick-sousse2.jpg",
+     "author": "www.votrevoyage.tn",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.votrevoyage.tn/hotels/hotel?hotelId=804059"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Sousse",
@@ -2189,11 +2292,11 @@
     "ar": {
      "file": "audio/tn/tn-movenpick-sousse.opus",
      "webFile": true,
-     "duration": 27.2,
+     "duration": 27.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-3.opus.b64",
-      "spriteStartSec": 171.1,
-      "spriteEndSec": 198.3,
+      "spriteUrl": "audio/sprites/tn-3.opus.b64",
+      "spriteStartSec": 174.56,
+      "spriteEndSec": 201.72,
       "spritePublishedInRepo": true
      }
     }
@@ -2249,11 +2352,11 @@
     "ar": {
      "file": "audio/tn/tn-radisson-djerba.opus",
      "webFile": true,
-     "duration": 26.6,
+     "duration": 26.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-3.opus.b64",
-      "spriteStartSec": 198.3,
-      "spriteEndSec": 224.9,
+      "spriteUrl": "audio/sprites/tn-3.opus.b64",
+      "spriteStartSec": 202.22,
+      "spriteEndSec": 228.78,
       "spritePublishedInRepo": true
      }
     }
@@ -2281,7 +2384,14 @@
     "ضمن منطقة توزر وقبلي",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.univers-vacances.fr/2024/10/anantara-sahara-tozeur-resort-villas.jpg",
+     "author": "www.univers-vacances.fr",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.univers-vacances.fr/hotel-tozeur-all-inclusive"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Tozeur",
@@ -2302,11 +2412,11 @@
     "ar": {
      "file": "audio/tn/tn-anantara-tozeur.opus",
      "webFile": true,
-     "duration": 27.5,
+     "duration": 27.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-3.opus.b64",
-      "spriteStartSec": 224.9,
-      "spriteEndSec": 252.4,
+      "spriteUrl": "audio/sprites/tn-3.opus.b64",
+      "spriteStartSec": 229.28,
+      "spriteEndSec": 256.76,
       "spritePublishedInRepo": true
      }
     }
@@ -2364,9 +2474,9 @@
      "webFile": true,
      "duration": 27.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-3.opus.b64",
-      "spriteStartSec": 252.4,
-      "spriteEndSec": 279.8,
+      "spriteUrl": "audio/sprites/tn-3.opus.b64",
+      "spriteStartSec": 257.26,
+      "spriteEndSec": 284.66,
       "spritePublishedInRepo": true
      }
     }
@@ -2430,9 +2540,9 @@
      "webFile": true,
      "duration": 33.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-3.opus.b64",
-      "spriteStartSec": 279.8,
-      "spriteEndSec": 313.0,
+      "spriteUrl": "audio/sprites/tn-3.opus.b64",
+      "spriteStartSec": 285.16,
+      "spriteEndSec": 318.36,
       "spritePublishedInRepo": true
      }
     }
@@ -2492,11 +2602,11 @@
     "ar": {
      "file": "audio/tn/tn-dar-el-jeld-tunis.opus",
      "webFile": true,
-     "duration": 33.9,
+     "duration": 33.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-4.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 33.9,
+      "spriteUrl": "audio/sprites/tn-4.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 34.14,
       "spritePublishedInRepo": true
      }
     }
@@ -2556,11 +2666,11 @@
     "ar": {
      "file": "audio/tn/tn-dar-zarrouk-sidi-bou-said.opus",
      "webFile": true,
-     "duration": 31.9,
+     "duration": 31.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-4.opus.b64",
-      "spriteStartSec": 33.9,
-      "spriteEndSec": 65.8,
+      "spriteUrl": "audio/sprites/tn-4.opus.b64",
+      "spriteStartSec": 34.64,
+      "spriteEndSec": 66.48,
       "spritePublishedInRepo": true
      }
     }
@@ -2571,11 +2681,11 @@
   "ar": {
    "file": "audio/tn/country.opus",
    "webFile": true,
-   "duration": 36.7,
+   "duration": 36.64,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tn-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 36.7,
+    "spriteUrl": "audio/sprites/tn-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 36.94,
     "spritePublishedInRepo": true
    }
   }

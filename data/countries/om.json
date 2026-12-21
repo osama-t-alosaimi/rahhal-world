@@ -173,15 +173,33 @@
     "ar": {
      "file": "audio/om/region-muscat.opus",
      "webFile": true,
-     "duration": 11.7,
+     "duration": 11.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
-      "spriteStartSec": 46.2,
-      "spriteEndSec": 57.9,
+      "spriteUrl": "audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 46.96,
+      "spriteEndSec": 58.6,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mutrah Fort — Experience Oman — official tourism — Mutrah Fort",
+     "url": "https://experienceoman.om/"
+    },
+    {
+     "name": "Roberto's Muscat — World Culinary Awards — Winners 2025",
+     "url": "https://worldculinaryawards.com/winners/2025"
+    },
+    {
+     "name": "Roberto's Muscat — World Culinary Awards — Winners 2026",
+     "url": "https://worldculinaryawards.com/winners/2026"
+    },
+    {
+     "name": "Ba Ban — The National — World Culinary Awards 2024",
+     "url": "https://www.thenationalnews.com/lifestyle/food/2024/10/02/world-culinary-awards-2024-dubai/"
+    }
+   ]
   },
   {
    "name": "ظفار",
@@ -239,13 +257,23 @@
      "webFile": true,
      "duration": 11.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
-      "spriteStartSec": 57.9,
-      "spriteEndSec": 69.1,
+      "spriteUrl": "audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 59.1,
+      "spriteEndSec": 70.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Al Baleed Archaeological Park — Experience Oman — official tourism — Al Baleed Archaeological Park",
+     "url": "https://experienceoman.om/"
+    },
+    {
+     "name": "Al Baleed Archaeological Park — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/"
+    }
+   ]
   },
   {
    "name": "الداخلية",
@@ -301,15 +329,25 @@
     "ar": {
      "file": "audio/om/region-ad-dakhiliyah.opus",
      "webFile": true,
-     "duration": 10.7,
+     "duration": 10.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
-      "spriteStartSec": 69.1,
-      "spriteEndSec": 79.8,
+      "spriteUrl": "audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 70.8,
+      "spriteEndSec": 81.48,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Bahla Fort — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/"
+    },
+    {
+     "name": "Anantara Al Jabal Al Akhdar Resort — Experience Oman — official tourism — Anantara Al Jabal Al Akhdar Resort",
+     "url": "https://experienceoman.om/"
+    }
+   ]
   },
   {
    "name": "مسندم",
@@ -365,15 +403,21 @@
     "ar": {
      "file": "audio/om/region-musandam.opus",
      "webFile": true,
-     "duration": 11.3,
+     "duration": 11.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
-      "spriteStartSec": 79.8,
-      "spriteEndSec": 91.1,
+      "spriteUrl": "audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 81.98,
+      "spriteEndSec": 93.26,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Musandam Fjords — Experience Oman — official tourism — Musandam Fjords",
+     "url": "https://experienceoman.om/"
+    }
+   ]
   },
   {
    "name": "الباطنة الجنوبية",
@@ -429,15 +473,21 @@
     "ar": {
      "file": "audio/om/region-south-al-batinah.opus",
      "webFile": true,
-     "duration": 9.9,
+     "duration": 9.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
-      "spriteStartSec": 91.1,
-      "spriteEndSec": 101.0,
+      "spriteUrl": "audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 93.76,
+      "spriteEndSec": 103.64,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Rustaq Fort — Experience Oman — official tourism — Rustaq Fort",
+     "url": "https://experienceoman.om/"
+    }
+   ]
   },
   {
    "name": "الشرقية الجنوبية",
@@ -493,15 +543,21 @@
     "ar": {
      "file": "audio/om/region-south-ash-sharqiyah.opus",
      "webFile": true,
-     "duration": 10.8,
+     "duration": 10.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
-      "spriteStartSec": 101.0,
-      "spriteEndSec": 111.8,
+      "spriteUrl": "audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 104.14,
+      "spriteEndSec": 114.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Wadi Shab — Experience Oman — official tourism — Wadi Shab",
+     "url": "https://experienceoman.om/"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -567,11 +623,11 @@
     "ar": {
      "file": "audio/om/om-sultan-qaboos-grand-mosque.opus",
      "webFile": true,
-     "duration": 38.1,
+     "duration": 38.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
-      "spriteStartSec": 111.8,
-      "spriteEndSec": 149.9,
+      "spriteUrl": "audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 115.36,
+      "spriteEndSec": 153.44,
       "spritePublishedInRepo": true
      }
     }
@@ -601,8 +657,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Mutrah_Fort"
+     "name": "Experience Oman — official tourism — Mutrah Fort",
+     "url": "https://experienceoman.om/"
     }
    ],
    "stars": null,
@@ -639,11 +695,11 @@
     "ar": {
      "file": "audio/om/om-mutrah-fort.opus",
      "webFile": true,
-     "duration": 35.1,
+     "duration": 35.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
-      "spriteStartSec": 149.9,
-      "spriteEndSec": 185.0,
+      "spriteUrl": "audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 153.94,
+      "spriteEndSec": 189.02,
       "spritePublishedInRepo": true
      }
     }
@@ -713,9 +769,9 @@
      "webFile": true,
      "duration": 34.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
-      "spriteStartSec": 185.0,
-      "spriteEndSec": 219.0,
+      "spriteUrl": "audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 189.52,
+      "spriteEndSec": 223.52,
       "spritePublishedInRepo": true
      }
     }
@@ -745,8 +801,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Al_Baleed_Archaeological_Park"
+     "name": "Experience Oman — official tourism — Al Baleed Archaeological Park",
+     "url": "https://experienceoman.om/"
     },
     {
      "name": "UNESCO World Heritage Centre",
@@ -787,11 +843,11 @@
     "ar": {
      "file": "audio/om/om-al-baleed-archaeological-park.opus",
      "webFile": true,
-     "duration": 36.2,
+     "duration": 36.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
-      "spriteStartSec": 219.0,
-      "spriteEndSec": 255.2,
+      "spriteUrl": "audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 224.02,
+      "spriteEndSec": 260.18,
       "spritePublishedInRepo": true
      }
     }
@@ -821,8 +877,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Mughsail_Beach"
+     "name": "Experience Oman — official tourism — Mughsail Beach",
+     "url": "https://experienceoman.om/"
     }
    ],
    "stars": null,
@@ -861,9 +917,9 @@
      "webFile": true,
      "duration": 32.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
-      "spriteStartSec": 255.2,
-      "spriteEndSec": 287.8,
+      "spriteUrl": "audio/sprites/om-1.opus.b64",
+      "spriteStartSec": 260.68,
+      "spriteEndSec": 293.28,
       "spritePublishedInRepo": true
      }
     }
@@ -893,8 +949,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Wadi_Darbat"
+     "name": "Experience Oman — official tourism — Wadi Darbat",
+     "url": "https://experienceoman.om/"
     }
    ],
    "stars": null,
@@ -931,11 +987,11 @@
     "ar": {
      "file": "audio/om/om-wadi-darbat.opus",
      "webFile": true,
-     "duration": 32.9,
+     "duration": 32.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 32.9,
+      "spriteUrl": "audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 33.14,
       "spritePublishedInRepo": true
      }
     }
@@ -1003,11 +1059,11 @@
     "ar": {
      "file": "audio/om/om-nizwa-fort.opus",
      "webFile": true,
-     "duration": 32.9,
+     "duration": 32.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
-      "spriteStartSec": 32.9,
-      "spriteEndSec": 65.8,
+      "spriteUrl": "audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 33.64,
+      "spriteEndSec": 66.48,
       "spritePublishedInRepo": true
      }
     }
@@ -1075,11 +1131,11 @@
     "ar": {
      "file": "audio/om/om-jabrin-castle.opus",
      "webFile": true,
-     "duration": 31.7,
+     "duration": 31.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
-      "spriteStartSec": 65.8,
-      "spriteEndSec": 97.5,
+      "spriteUrl": "audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 66.98,
+      "spriteEndSec": 98.66,
       "spritePublishedInRepo": true
      }
     }
@@ -1153,9 +1209,9 @@
      "webFile": true,
      "duration": 34.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
-      "spriteStartSec": 97.5,
-      "spriteEndSec": 131.5,
+      "spriteUrl": "audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 99.16,
+      "spriteEndSec": 133.16,
       "spritePublishedInRepo": true
      }
     }
@@ -1225,9 +1281,9 @@
      "webFile": true,
      "duration": 32.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
-      "spriteStartSec": 131.5,
-      "spriteEndSec": 163.9,
+      "spriteUrl": "audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 133.66,
+      "spriteEndSec": 166.06,
       "spritePublishedInRepo": true
      }
     }
@@ -1295,11 +1351,11 @@
     "ar": {
      "file": "audio/om/om-telegraph-island.opus",
      "webFile": true,
-     "duration": 31.6,
+     "duration": 31.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
-      "spriteStartSec": 163.9,
-      "spriteEndSec": 195.5,
+      "spriteUrl": "audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 166.56,
+      "spriteEndSec": 198.12,
       "spritePublishedInRepo": true
      }
     }
@@ -1329,8 +1385,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Musandam_Fjords"
+     "name": "Experience Oman — official tourism — Musandam Fjords",
+     "url": "https://experienceoman.om/"
     }
    ],
    "stars": null,
@@ -1367,11 +1423,11 @@
     "ar": {
      "file": "audio/om/om-musandam-fjords.opus",
      "webFile": true,
-     "duration": 34.2,
+     "duration": 34.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
-      "spriteStartSec": 195.5,
-      "spriteEndSec": 229.7,
+      "spriteUrl": "audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 198.62,
+      "spriteEndSec": 232.78,
       "spritePublishedInRepo": true
      }
     }
@@ -1401,8 +1457,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Rustaq_Fort"
+     "name": "Experience Oman — official tourism — Rustaq Fort",
+     "url": "https://experienceoman.om/"
     }
    ],
    "stars": null,
@@ -1439,11 +1495,11 @@
     "ar": {
      "file": "audio/om/om-rustaq-fort.opus",
      "webFile": true,
-     "duration": 33.0,
+     "duration": 32.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
-      "spriteStartSec": 229.7,
-      "spriteEndSec": 262.7,
+      "spriteUrl": "audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 233.28,
+      "spriteEndSec": 266.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1511,11 +1567,11 @@
     "ar": {
      "file": "audio/om/om-nakhal-fort.opus",
      "webFile": true,
-     "duration": 31.4,
+     "duration": 31.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
-      "spriteStartSec": 262.7,
-      "spriteEndSec": 294.1,
+      "spriteUrl": "audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 266.7,
+      "spriteEndSec": 298.02,
       "spritePublishedInRepo": true
      }
     }
@@ -1545,8 +1601,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Al_Hazm_Castle"
+     "name": "Experience Oman — official tourism — Al Hazm Castle",
+     "url": "https://experienceoman.om/"
     }
    ],
    "stars": null,
@@ -1583,11 +1639,11 @@
     "ar": {
      "file": "audio/om/om-al-hazm-castle.opus",
      "webFile": true,
-     "duration": 31.0,
+     "duration": 30.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
-      "spriteStartSec": 294.1,
-      "spriteEndSec": 325.1,
+      "spriteUrl": "audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 298.52,
+      "spriteEndSec": 329.44,
       "spritePublishedInRepo": true
      }
     }
@@ -1617,8 +1673,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Wadi_Shab"
+     "name": "Experience Oman — official tourism — Wadi Shab",
+     "url": "https://experienceoman.om/"
     }
    ],
    "stars": null,
@@ -1657,9 +1713,9 @@
      "webFile": true,
      "duration": 31.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
-      "spriteStartSec": 325.1,
-      "spriteEndSec": 356.7,
+      "spriteUrl": "audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 329.94,
+      "spriteEndSec": 361.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1689,8 +1745,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Ras_Al_Jinz_Turtle_Reserve"
+     "name": "Experience Oman — official tourism — Ras Al Jinz Turtle Reserve",
+     "url": "https://experienceoman.om/"
     }
    ],
    "stars": null,
@@ -1727,11 +1783,11 @@
     "ar": {
      "file": "audio/om/om-ras-al-jinz.opus",
      "webFile": true,
-     "duration": 30.3,
+     "duration": 30.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-2.opus.b64",
-      "spriteStartSec": 356.7,
-      "spriteEndSec": 387.0,
+      "spriteUrl": "audio/sprites/om-2.opus.b64",
+      "spriteStartSec": 362.04,
+      "spriteEndSec": 392.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1761,8 +1817,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Sur_Dhow_Shipyard"
+     "name": "Experience Oman — official tourism — Sur Dhow Shipyard",
+     "url": "https://experienceoman.om/"
     }
    ],
    "stars": null,
@@ -1793,11 +1849,11 @@
     "ar": {
      "file": "audio/om/om-sur-dhow-yard.opus",
      "webFile": true,
-     "duration": 33.1,
+     "duration": 33.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 33.1,
+      "spriteUrl": "audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 33.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1867,11 +1923,11 @@
     "ar": {
      "file": "audio/om/om-al-bustan-palace-hotel.opus",
      "webFile": true,
-     "duration": 30.3,
+     "duration": 30.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
-      "spriteStartSec": 33.1,
-      "spriteEndSec": 63.4,
+      "spriteUrl": "audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 33.84,
+      "spriteEndSec": 64.08,
       "spritePublishedInRepo": true
      }
     }
@@ -1901,8 +1957,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Shangri-La_Barr_Al_Jissah"
+     "name": "Experience Oman — official tourism — Shangri-La Barr Al Jissah",
+     "url": "https://experienceoman.om/"
     }
    ],
    "stars": null,
@@ -1941,9 +1997,9 @@
      "webFile": true,
      "duration": 26.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
-      "spriteStartSec": 63.4,
-      "spriteEndSec": 90.2,
+      "spriteUrl": "audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 64.58,
+      "spriteEndSec": 91.38,
       "spritePublishedInRepo": true
      }
     }
@@ -1973,8 +2029,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/The_Chedi_Muscat"
+     "name": "Experience Oman — official tourism — The Chedi Muscat",
+     "url": "https://experienceoman.om/"
     }
    ],
    "stars": null,
@@ -2013,9 +2069,9 @@
      "webFile": true,
      "duration": 26.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
-      "spriteStartSec": 90.2,
-      "spriteEndSec": 117.0,
+      "spriteUrl": "audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 91.88,
+      "spriteEndSec": 118.68,
       "spritePublishedInRepo": true
      }
     }
@@ -2045,8 +2101,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/W_Muscat"
+     "name": "Experience Oman — official tourism — W Muscat",
+     "url": "https://experienceoman.om/"
     }
    ],
    "stars": null,
@@ -2071,11 +2127,11 @@
     "ar": {
      "file": "audio/om/om-w-muscat.opus",
      "webFile": true,
-     "duration": 27.8,
+     "duration": 27.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
-      "spriteStartSec": 117.0,
-      "spriteEndSec": 144.8,
+      "spriteUrl": "audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 119.18,
+      "spriteEndSec": 146.94,
       "spritePublishedInRepo": true
      }
     }
@@ -2105,8 +2161,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Anantara_Al_Jabal_Al_Akhdar_Resort"
+     "name": "Experience Oman — official tourism — Anantara Al Jabal Al Akhdar Resort",
+     "url": "https://experienceoman.om/"
     }
    ],
    "stars": null,
@@ -2143,11 +2199,11 @@
     "ar": {
      "file": "audio/om/om-anantara-jabal-akhdar.opus",
      "webFile": true,
-     "duration": 28.9,
+     "duration": 28.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
-      "spriteStartSec": 144.8,
-      "spriteEndSec": 173.7,
+      "spriteUrl": "audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 147.44,
+      "spriteEndSec": 176.28,
       "spritePublishedInRepo": true
      }
     }
@@ -2177,8 +2233,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Salalah_Rotana_Resort"
+     "name": "Experience Oman — official tourism — Salalah Rotana Resort",
+     "url": "https://experienceoman.om/"
     }
    ],
    "stars": null,
@@ -2203,11 +2259,11 @@
     "ar": {
      "file": "audio/om/om-salalah-rotana-resort.opus",
      "webFile": true,
-     "duration": 30.5,
+     "duration": 30.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
-      "spriteStartSec": 173.7,
-      "spriteEndSec": 204.2,
+      "spriteUrl": "audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 176.78,
+      "spriteEndSec": 207.22,
       "spritePublishedInRepo": true
      }
     }
@@ -2273,15 +2329,16 @@
     "ar": {
      "file": "audio/om/om-robertos.opus",
      "webFile": true,
-     "duration": 20.7,
+     "duration": 20.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
-      "spriteStartSec": 204.2,
-      "spriteEndSec": 224.9,
+      "spriteUrl": "audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 207.72,
+      "spriteEndSec": 228.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "om-ba-ban",
@@ -2339,13 +2396,14 @@
      "webFile": true,
      "duration": 17.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
-      "spriteStartSec": 224.9,
-      "spriteEndSec": 241.9,
+      "spriteUrl": "audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 228.86,
+      "spriteEndSec": 245.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "om-peridot",
@@ -2405,26 +2463,27 @@
     "ar": {
      "file": "audio/om/om-peridot.opus",
      "webFile": true,
-     "duration": 18.7,
+     "duration": 18.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-3.opus.b64",
-      "spriteStartSec": 241.9,
-      "spriteEndSec": 260.6,
+      "spriteUrl": "audio/sprites/om-3.opus.b64",
+      "spriteStartSec": 246.36,
+      "spriteEndSec": 265.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/om/country.opus",
    "webFile": true,
-   "duration": 46.2,
+   "duration": 46.16,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/om-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 46.2,
+    "spriteUrl": "audio/sprites/om-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 46.46,
     "spritePublishedInRepo": true
    }
   }

@@ -166,15 +166,34 @@
     "ar": {
      "file": "audio/tl/region-dili.opus",
      "webFile": true,
-     "duration": 8.2,
+     "duration": 8.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 36.8,
-      "spriteEndSec": 45.0,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 37.6,
+      "spriteEndSec": 45.76,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Cristo Rei of Dili — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cristo_Rei_of_Dili"
+    },
+    {
+     "name": "Areia Branca Beach — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dili"
+    },
+    {
+     "name": "Tais Market — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tais"
+    },
+    {
+     "name": "Timorese Resistance Museum — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Timorese_Resistance_Archive_and_Museum"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "ليكيسا",
@@ -209,15 +228,22 @@
     "ar": {
      "file": "audio/tl/region-liquica.opus",
      "webFile": true,
-     "duration": 7.8,
+     "duration": 7.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 45.0,
-      "spriteEndSec": 52.8,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 46.26,
+      "spriteEndSec": 54.1,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Maubara Fort — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Maubara"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بوبونارو",
@@ -252,15 +278,22 @@
     "ar": {
      "file": "audio/tl/region-bobonaro.opus",
      "webFile": true,
-     "duration": 6.0,
+     "duration": 5.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 52.8,
-      "spriteEndSec": 58.8,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 54.6,
+      "spriteEndSec": 60.56,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Balibo Fort — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Balibo"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أينارو",
@@ -304,13 +337,24 @@
      "webFile": true,
      "duration": 6.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 58.8,
-      "spriteEndSec": 65.6,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 61.06,
+      "spriteEndSec": 67.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Tatamailau — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tatamailau"
+    },
+    {
+     "name": "Maubisse — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Maubisse"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "باوكاو",
@@ -345,15 +389,22 @@
     "ar": {
      "file": "audio/tl/region-baucau.opus",
      "webFile": true,
-     "duration": 7.5,
+     "duration": 7.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 65.6,
-      "spriteEndSec": 73.1,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 68.36,
+      "spriteEndSec": 75.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Baucau Old Town — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Baucau"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "لاوتيم",
@@ -397,13 +448,24 @@
      "webFile": true,
      "duration": 7.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 73.1,
-      "spriteEndSec": 80.1,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 76.38,
+      "spriteEndSec": 83.38,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Jaco Island — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jaco_Island"
+    },
+    {
+     "name": "Tutuala — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tutuala"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "مانوفاهي",
@@ -438,15 +500,22 @@
     "ar": {
      "file": "audio/tl/region-manufahi.opus",
      "webFile": true,
-     "duration": 5.1,
+     "duration": 5.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 80.1,
-      "spriteEndSec": 85.3,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 83.88,
+      "spriteEndSec": 89.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Betano Beach — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Manufahi_Municipality"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أويكوسي",
@@ -481,15 +550,22 @@
     "ar": {
      "file": "audio/tl/region-oecusse.opus",
      "webFile": true,
-     "duration": 7.3,
+     "duration": 7.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 85.3,
-      "spriteEndSec": 92.5,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 89.5,
+      "spriteEndSec": 96.78,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lifau, Oecusse — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Oecusse"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -551,9 +627,9 @@
      "webFile": true,
      "duration": 18.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 92.5,
-      "spriteEndSec": 110.9,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 97.28,
+      "spriteEndSec": 115.68,
       "spritePublishedInRepo": true
      }
     }
@@ -617,13 +693,14 @@
      "webFile": true,
      "duration": 15.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 110.9,
-      "spriteEndSec": 126.0,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 116.18,
+      "spriteEndSec": 131.18,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tl-tais-market",
@@ -681,11 +758,11 @@
     "ar": {
      "file": "audio/tl/tl-tais-market.opus",
      "webFile": true,
-     "duration": 15.2,
+     "duration": 15.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 126.0,
-      "spriteEndSec": 141.1,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 131.68,
+      "spriteEndSec": 146.84,
       "spritePublishedInRepo": true
      }
     }
@@ -747,11 +824,11 @@
     "ar": {
      "file": "audio/tl/tl-resistance-museum.opus",
      "webFile": true,
-     "duration": 17.7,
+     "duration": 17.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 141.1,
-      "spriteEndSec": 158.8,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 147.34,
+      "spriteEndSec": 165.02,
       "spritePublishedInRepo": true
      }
     }
@@ -815,9 +892,9 @@
      "webFile": true,
      "duration": 19.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 158.8,
-      "spriteEndSec": 178.2,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 165.52,
+      "spriteEndSec": 184.92,
       "spritePublishedInRepo": true
      }
     }
@@ -879,11 +956,11 @@
     "ar": {
      "file": "audio/tl/tl-motael-church.opus",
      "webFile": true,
-     "duration": 15.4,
+     "duration": 15.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 178.2,
-      "spriteEndSec": 193.6,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 185.42,
+      "spriteEndSec": 200.78,
       "spritePublishedInRepo": true
      }
     }
@@ -928,7 +1005,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Atauro_Island"
+     "url": "https://en.wikipedia.org/wiki/Atauro"
     }
    ],
    "stars": null,
@@ -947,13 +1024,14 @@
      "webFile": true,
      "duration": 16.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 193.6,
-      "spriteEndSec": 210.4,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 201.28,
+      "spriteEndSec": 218.08,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tl-mount-ramelau",
@@ -994,7 +1072,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Mount_Ramelau"
+     "url": "https://en.wikipedia.org/wiki/Tatamailau"
     }
    ],
    "stars": null,
@@ -1011,11 +1089,11 @@
     "ar": {
      "file": "audio/tl/tl-mount-ramelau.opus",
      "webFile": true,
-     "duration": 16.9,
+     "duration": 16.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 210.4,
-      "spriteEndSec": 227.3,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 218.58,
+      "spriteEndSec": 235.5,
       "spritePublishedInRepo": true
      }
     }
@@ -1077,15 +1155,16 @@
     "ar": {
      "file": "audio/tl/tl-maubisse.opus",
      "webFile": true,
-     "duration": 14.3,
+     "duration": 14.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 227.3,
-      "spriteEndSec": 241.6,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 236.0,
+      "spriteEndSec": 250.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tl-baucau-old-town",
@@ -1145,13 +1224,14 @@
      "webFile": true,
      "duration": 15.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 241.6,
-      "spriteEndSec": 257.4,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 250.78,
+      "spriteEndSec": 266.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tl-jaco-island",
@@ -1211,13 +1291,14 @@
      "webFile": true,
      "duration": 20.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 257.4,
-      "spriteEndSec": 277.8,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 267.08,
+      "spriteEndSec": 287.48,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tl-tutuala",
@@ -1277,13 +1358,14 @@
      "webFile": true,
      "duration": 17.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-      "spriteStartSec": 277.8,
-      "spriteEndSec": 295.4,
+      "spriteUrl": "audio/sprites/tl-1.opus.b64",
+      "spriteStartSec": 287.98,
+      "spriteEndSec": 305.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tl-maubara-fort",
@@ -1341,15 +1423,16 @@
     "ar": {
      "file": "audio/tl/tl-maubara-fort.opus",
      "webFile": true,
-     "duration": 14.8,
+     "duration": 14.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 14.8,
+      "spriteUrl": "audio/sprites/tl-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 15.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tl-balibo-fort",
@@ -1407,11 +1490,11 @@
     "ar": {
      "file": "audio/tl/tl-balibo-fort.opus",
      "webFile": true,
-     "duration": 18.6,
+     "duration": 18.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-2.opus.b64",
-      "spriteStartSec": 14.8,
-      "spriteEndSec": 33.5,
+      "spriteUrl": "audio/sprites/tl-2.opus.b64",
+      "spriteStartSec": 15.64,
+      "spriteEndSec": 34.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1475,13 +1558,14 @@
      "webFile": true,
      "duration": 15.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-2.opus.b64",
-      "spriteStartSec": 33.5,
-      "spriteEndSec": 48.7,
+      "spriteUrl": "audio/sprites/tl-2.opus.b64",
+      "spriteStartSec": 34.78,
+      "spriteEndSec": 49.98,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tl-lifau-oecusse",
@@ -1539,15 +1623,16 @@
     "ar": {
      "file": "audio/tl/tl-lifau-oecusse.opus",
      "webFile": true,
-     "duration": 17.7,
+     "duration": 17.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-2.opus.b64",
-      "spriteStartSec": 48.7,
-      "spriteEndSec": 66.4,
+      "spriteUrl": "audio/sprites/tl-2.opus.b64",
+      "spriteStartSec": 50.48,
+      "spriteEndSec": 68.16,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "hotels": [
@@ -1601,11 +1686,11 @@
     "ar": {
      "file": "audio/tl/tl-hotel-timor.opus",
      "webFile": true,
-     "duration": 13.7,
+     "duration": 13.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-2.opus.b64",
-      "spriteStartSec": 66.4,
-      "spriteEndSec": 80.1,
+      "spriteUrl": "audio/sprites/tl-2.opus.b64",
+      "spriteStartSec": 68.66,
+      "spriteEndSec": 82.38,
       "spritePublishedInRepo": true
      }
     }
@@ -1661,11 +1746,11 @@
     "ar": {
      "file": "audio/tl/tl-timor-plaza.opus",
      "webFile": true,
-     "duration": 16.8,
+     "duration": 16.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-2.opus.b64",
-      "spriteStartSec": 80.1,
-      "spriteEndSec": 97.0,
+      "spriteUrl": "audio/sprites/tl-2.opus.b64",
+      "spriteStartSec": 82.88,
+      "spriteEndSec": 99.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1721,11 +1806,11 @@
     "ar": {
      "file": "audio/tl/tl-esplanada.opus",
      "webFile": true,
-     "duration": 15.8,
+     "duration": 15.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-2.opus.b64",
-      "spriteStartSec": 97.0,
-      "spriteEndSec": 112.7,
+      "spriteUrl": "audio/sprites/tl-2.opus.b64",
+      "spriteStartSec": 100.22,
+      "spriteEndSec": 115.98,
       "spritePublishedInRepo": true
      }
     }
@@ -1783,9 +1868,9 @@
      "webFile": true,
      "duration": 13.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-2.opus.b64",
-      "spriteStartSec": 112.7,
-      "spriteEndSec": 125.7,
+      "spriteUrl": "audio/sprites/tl-2.opus.b64",
+      "spriteStartSec": 116.48,
+      "spriteEndSec": 129.48,
       "spritePublishedInRepo": true
      }
     }
@@ -1843,9 +1928,9 @@
      "webFile": true,
      "duration": 11.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-2.opus.b64",
-      "spriteStartSec": 125.7,
-      "spriteEndSec": 137.1,
+      "spriteUrl": "audio/sprites/tl-2.opus.b64",
+      "spriteStartSec": 129.98,
+      "spriteEndSec": 141.38,
       "spritePublishedInRepo": true
      }
     }
@@ -1903,13 +1988,14 @@
      "webFile": true,
      "duration": 14.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-2.opus.b64",
-      "spriteStartSec": 137.1,
-      "spriteEndSec": 151.5,
+      "spriteUrl": "audio/sprites/tl-2.opus.b64",
+      "spriteStartSec": 141.88,
+      "spriteEndSec": 156.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tl-pousada-baucau",
@@ -1961,15 +2047,16 @@
     "ar": {
      "file": "audio/tl/tl-pousada-baucau.opus",
      "webFile": true,
-     "duration": 14.7,
+     "duration": 14.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-2.opus.b64",
-      "spriteStartSec": 151.5,
-      "spriteEndSec": 166.2,
+      "spriteUrl": "audio/sprites/tl-2.opus.b64",
+      "spriteStartSec": 156.78,
+      "spriteEndSec": 171.46,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -1995,7 +2082,14 @@
     "مكونات محلية",
     "مشروع اجتماعي"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://wp.internationaltraveller.com/wp-content/uploads/2024/02/AgoraFoodStudio.jpg?quality=80&w=640",
+     "author": "www.internationaltraveller.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.internationaltraveller.com/asia/timor-leste/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -2018,9 +2112,9 @@
      "webFile": true,
      "duration": 20.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-2.opus.b64",
-      "spriteStartSec": 166.2,
-      "spriteEndSec": 186.2,
+      "spriteUrl": "audio/sprites/tl-2.opus.b64",
+      "spriteStartSec": 171.96,
+      "spriteEndSec": 191.96,
       "spritePublishedInRepo": true
      }
     }
@@ -2052,7 +2146,14 @@
     "أطباق تقليدية",
     "سمك مشوي"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://img.nen2.com/2943c579-dfc4-4d1a-9685-55c15d49c005/google-8dd4d81bfb9dbd5f-d4dd8cf63895ac19.jpg",
+     "author": "1a28.nen2.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://1a28.nen2.com/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -2075,9 +2176,9 @@
      "webFile": true,
      "duration": 14.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-2.opus.b64",
-      "spriteStartSec": 186.2,
-      "spriteEndSec": 200.8,
+      "spriteUrl": "audio/sprites/tl-2.opus.b64",
+      "spriteStartSec": 192.46,
+      "spriteEndSec": 207.06,
       "spritePublishedInRepo": true
      }
     }
@@ -2109,7 +2210,14 @@
     "على الشاطئ",
     "غروب"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://travellingcorkscrew.com.au/wp-content/uploads/2014/12/Castaway-Bar-Dili.jpg",
+     "author": "Travelling Corkscrew",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://travellingcorkscrew.com.au/blog/wining-dining-around-dili-timor-leste-week-1/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -2132,9 +2240,9 @@
      "webFile": true,
      "duration": 17.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-2.opus.b64",
-      "spriteStartSec": 200.8,
-      "spriteEndSec": 218.1,
+      "spriteUrl": "audio/sprites/tl-2.opus.b64",
+      "spriteStartSec": 207.56,
+      "spriteEndSec": 224.76,
       "spritePublishedInRepo": true
      }
     }
@@ -2151,9 +2259,9 @@
    "webFile": true,
    "duration": 36.8,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tl-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 36.8,
+    "spriteUrl": "audio/sprites/tl-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 37.1,
     "spritePublishedInRepo": true
    }
   }

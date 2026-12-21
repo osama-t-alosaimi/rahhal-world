@@ -170,15 +170,30 @@
     "ar": {
      "file": "audio/mn/region-ulaanbaatar.opus",
      "webFile": true,
-     "duration": 9.9,
+     "duration": 9.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 34.0,
-      "spriteEndSec": 43.9,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 34.8,
+      "spriteEndSec": 44.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Shangri-La Ulaanbaatar — Wikivoyage – Ulaanbaatar",
+     "url": "https://en.wikivoyage.org/wiki/Ulaanbaatar"
+    },
+    {
+     "name": "Terelj Hotel — Wikivoyage – Gorkhi-Terelj",
+     "url": "https://en.wikivoyage.org/wiki/Gorkhi-Terelj_National_Park"
+    },
+    {
+     "name": "Silk Road Bar & Grill — Shangri-La Ulaanbaatar – dining",
+     "url": "https://www.shangri-la.com/ulaanbaatar/shangrila/dining/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أوفورخانغاي",
@@ -220,15 +235,26 @@
     "ar": {
      "file": "audio/mn/region-uvurkhangai.opus",
      "webFile": true,
-     "duration": 7.7,
+     "duration": 7.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 43.9,
-      "spriteEndSec": 51.6,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 45.22,
+      "spriteEndSec": 52.94,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Erdene Zuu Monastery — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Erdene_Zuu_Monastery"
+    },
+    {
+     "name": "Orkhon Valley and Karakorum — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Orkhon_Valley"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "سيلينغي",
@@ -263,15 +289,22 @@
     "ar": {
      "file": "audio/mn/region-selenge.opus",
      "webFile": true,
-     "duration": 6.9,
+     "duration": 6.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 51.6,
-      "spriteEndSec": 58.5,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 53.44,
+      "spriteEndSec": 60.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Amarbayasgalant Monastery — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Amarbayasgalant_Monastery"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "خوفسغول",
@@ -306,15 +339,22 @@
     "ar": {
      "file": "audio/mn/region-khuvsgul.opus",
      "webFile": true,
-     "duration": 6.6,
+     "duration": 6.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 58.5,
-      "spriteEndSec": 65.1,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 60.82,
+      "spriteEndSec": 67.46,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lake Khövsgöl — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lake_Kh%C3%B6vsg%C3%B6l"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أومنوغوفي",
@@ -363,15 +403,22 @@
     "ar": {
      "file": "audio/mn/region-umnugovi.opus",
      "webFile": true,
-     "duration": 8.0,
+     "duration": 8.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 65.1,
-      "spriteEndSec": 73.1,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 67.96,
+      "spriteEndSec": 76.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Three Camel Lodge — Three Camel Lodge – official",
+     "url": "https://www.threecamellodge.com/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بايان أولغي",
@@ -406,15 +453,22 @@
     "ar": {
      "file": "audio/mn/region-bayan-ulgii.opus",
      "webFile": true,
-     "duration": 8.0,
+     "duration": 8.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 73.1,
-      "spriteEndSec": 81.1,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 76.5,
+      "spriteEndSec": 84.54,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Altai Tavan Bogd — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Altai_Tavan_Bogd_National_Park"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "خنتي",
@@ -449,15 +503,22 @@
     "ar": {
      "file": "audio/mn/region-khentii.opus",
      "webFile": true,
-     "duration": 6.8,
+     "duration": 6.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 81.1,
-      "spriteEndSec": 87.9,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 85.04,
+      "spriteEndSec": 91.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Burkhan Khaldun — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Burkhan_Khaldun"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أوفس",
@@ -494,13 +555,20 @@
      "webFile": true,
      "duration": 6.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 87.9,
-      "spriteEndSec": 94.1,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 92.38,
+      "spriteEndSec": 98.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lake Uvs — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Uvs_Lake"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -560,11 +628,11 @@
     "ar": {
      "file": "audio/mn/mn-sukhbaatar-square.opus",
      "webFile": true,
-     "duration": 21.1,
+     "duration": 21.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 94.1,
-      "spriteEndSec": 115.2,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 99.08,
+      "spriteEndSec": 120.2,
       "spritePublishedInRepo": true
      }
     }
@@ -628,9 +696,9 @@
      "webFile": true,
      "duration": 20.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 115.2,
-      "spriteEndSec": 135.2,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 120.7,
+      "spriteEndSec": 140.7,
       "spritePublishedInRepo": true
      }
     }
@@ -692,11 +760,11 @@
     "ar": {
      "file": "audio/mn/mn-bogd-khan-palace.opus",
      "webFile": true,
-     "duration": 21.3,
+     "duration": 21.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 135.2,
-      "spriteEndSec": 156.5,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 141.2,
+      "spriteEndSec": 162.52,
       "spritePublishedInRepo": true
      }
     }
@@ -758,11 +826,11 @@
     "ar": {
      "file": "audio/mn/mn-zaisan-memorial.opus",
      "webFile": true,
-     "duration": 21.4,
+     "duration": 21.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 156.5,
-      "spriteEndSec": 177.9,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 163.02,
+      "spriteEndSec": 184.46,
       "spritePublishedInRepo": true
      }
     }
@@ -826,9 +894,9 @@
      "webFile": true,
      "duration": 21.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 177.9,
-      "spriteEndSec": 199.3,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 184.96,
+      "spriteEndSec": 206.36,
       "spritePublishedInRepo": true
      }
     }
@@ -892,13 +960,14 @@
      "webFile": true,
      "duration": 22.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 199.3,
-      "spriteEndSec": 221.5,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 206.86,
+      "spriteEndSec": 229.06,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mn-erdene-zuu",
@@ -958,9 +1027,9 @@
      "webFile": true,
      "duration": 21.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 221.5,
-      "spriteEndSec": 242.7,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 229.56,
+      "spriteEndSec": 250.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1022,11 +1091,11 @@
     "ar": {
      "file": "audio/mn/mn-orkhon-valley.opus",
      "webFile": true,
-     "duration": 23.3,
+     "duration": 23.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 242.7,
-      "spriteEndSec": 266.0,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 251.26,
+      "spriteEndSec": 274.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1090,9 +1159,9 @@
      "webFile": true,
      "duration": 21.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-      "spriteStartSec": 266.0,
-      "spriteEndSec": 287.2,
+      "spriteUrl": "audio/sprites/mn-1.opus.b64",
+      "spriteStartSec": 275.04,
+      "spriteEndSec": 296.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1154,15 +1223,16 @@
     "ar": {
      "file": "audio/mn/mn-lake-khuvsgul.opus",
      "webFile": true,
-     "duration": 22.2,
+     "duration": 22.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 22.2,
+      "spriteUrl": "audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 22.46,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mn-khongoryn-els",
@@ -1220,15 +1290,16 @@
     "ar": {
      "file": "audio/mn/mn-khongoryn-els.opus",
      "webFile": true,
-     "duration": 21.3,
+     "duration": 21.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
-      "spriteStartSec": 22.2,
-      "spriteEndSec": 43.5,
+      "spriteUrl": "audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 22.96,
+      "spriteEndSec": 44.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mn-bayanzag",
@@ -1269,7 +1340,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Bayanzag"
+     "url": "https://en.wikipedia.org/wiki/Flaming_Cliffs"
     }
    ],
    "stars": null,
@@ -1286,11 +1357,11 @@
     "ar": {
      "file": "audio/mn/mn-bayanzag.opus",
      "webFile": true,
-     "duration": 20.1,
+     "duration": 20.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
-      "spriteStartSec": 43.5,
-      "spriteEndSec": 63.6,
+      "spriteUrl": "audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 44.78,
+      "spriteEndSec": 64.86,
       "spritePublishedInRepo": true
      }
     }
@@ -1352,11 +1423,11 @@
     "ar": {
      "file": "audio/mn/mn-yolyn-am.opus",
      "webFile": true,
-     "duration": 20.0,
+     "duration": 20.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
-      "spriteStartSec": 63.6,
-      "spriteEndSec": 83.6,
+      "spriteUrl": "audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 65.36,
+      "spriteEndSec": 85.4,
       "spritePublishedInRepo": true
      }
     }
@@ -1418,15 +1489,16 @@
     "ar": {
      "file": "audio/mn/mn-altai-tavan-bogd.opus",
      "webFile": true,
-     "duration": 23.7,
+     "duration": 23.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
-      "spriteStartSec": 83.6,
-      "spriteEndSec": 107.3,
+      "spriteUrl": "audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 85.9,
+      "spriteEndSec": 109.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mn-burkhan-khaldun",
@@ -1484,15 +1556,16 @@
     "ar": {
      "file": "audio/mn/mn-burkhan-khaldun.opus",
      "webFile": true,
-     "duration": 21.3,
+     "duration": 21.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
-      "spriteStartSec": 107.3,
-      "spriteEndSec": 128.6,
+      "spriteUrl": "audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 110.12,
+      "spriteEndSec": 131.4,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mn-lake-uvs",
@@ -1550,15 +1623,16 @@
     "ar": {
      "file": "audio/mn/mn-lake-uvs.opus",
      "webFile": true,
-     "duration": 23.3,
+     "duration": 23.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
-      "spriteStartSec": 128.6,
-      "spriteEndSec": 151.9,
+      "spriteUrl": "audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 131.9,
+      "spriteEndSec": 155.18,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "hotels": [
@@ -1614,13 +1688,14 @@
      "webFile": true,
      "duration": 31.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
-      "spriteStartSec": 151.9,
-      "spriteEndSec": 183.5,
+      "spriteUrl": "audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 155.68,
+      "spriteEndSec": 187.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mn-kempinski-khan-palace",
@@ -1644,7 +1719,14 @@
     "ضمن منطقة أولان باتور",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://storage.ghadiscovery.com/cdn-cgi/image/width=1920,f=auto,g=auto,fit=scale-down/img/images/9/7/0/9/89079-1-eng-GB/KempinskiKhanPalace_Exterior.jpg",
+     "author": "de.ghadiscovery.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://de.ghadiscovery.com/kempinski/kempinski-hotel-khan-palace-ulaanbaatar"
+    }
+   ],
    "sources": [
     {
      "name": "Wikivoyage – Ulaanbaatar",
@@ -1665,11 +1747,11 @@
     "ar": {
      "file": "audio/mn/mn-kempinski-khan-palace.opus",
      "webFile": true,
-     "duration": 30.8,
+     "duration": 30.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
-      "spriteStartSec": 183.5,
-      "spriteEndSec": 214.3,
+      "spriteUrl": "audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 187.78,
+      "spriteEndSec": 218.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1725,11 +1807,11 @@
     "ar": {
      "file": "audio/mn/mn-blue-sky-ub.opus",
      "webFile": true,
-     "duration": 28.9,
+     "duration": 28.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
-      "spriteStartSec": 214.3,
-      "spriteEndSec": 243.2,
+      "spriteUrl": "audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 219.04,
+      "spriteEndSec": 247.96,
       "spritePublishedInRepo": true
      }
     }
@@ -1757,7 +1839,14 @@
     "ضمن منطقة أولان باتور",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ik.imgkit.net/3vlqs5axxjf/external/https://media.iceportal.com/47718/photos/66060292_XL.jpg?tr=w-1200%2Cfo-auto",
+     "author": "www.businesstravelnews.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.businesstravelnews.com/Hotels/Ulaanbaatar-Mongolia/Best-Western-Premier-Tuushin-Hotel/Images-p57883994"
+    }
+   ],
    "sources": [
     {
      "name": "Wikivoyage – Ulaanbaatar",
@@ -1778,11 +1867,11 @@
     "ar": {
      "file": "audio/mn/mn-best-western-tuushin.opus",
      "webFile": true,
-     "duration": 32.9,
+     "duration": 32.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-2.opus.b64",
-      "spriteStartSec": 243.2,
-      "spriteEndSec": 276.1,
+      "spriteUrl": "audio/sprites/mn-2.opus.b64",
+      "spriteStartSec": 248.46,
+      "spriteEndSec": 281.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1810,7 +1899,14 @@
     "ضمن منطقة أولان باتور",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://img.cdnpth.com/media/273728/4287305-652b22a0_z_main.jpg?tx=g_auto,w_616,h_367,c_fill,q_60",
+     "author": "www.pricetravel.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.pricetravel.com/es/paquetes/ramada-by-wyndham-ulaanbaatar-citycenter_a273728/hotel-detalle"
+    }
+   ],
    "sources": [
     {
      "name": "Wikivoyage – Ulaanbaatar",
@@ -1833,9 +1929,9 @@
      "webFile": true,
      "duration": 30.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 30.0,
+      "spriteUrl": "audio/sprites/mn-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 30.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1863,7 +1959,14 @@
     "ضمن منطقة أومنوغوفي",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.staygrand.com/wp-content/uploads/2024/05/Three2520Camel2520Lodge2520@Kleinberg-1024x576.jpeg",
+     "author": "www.staygrand.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.staygrand.com/awards/fodors-finest-4/"
+    }
+   ],
    "sources": [
     {
      "name": "Three Camel Lodge – official",
@@ -1884,15 +1987,16 @@
     "ar": {
      "file": "audio/mn/mn-three-camel-lodge.opus",
      "webFile": true,
-     "duration": 31.7,
+     "duration": 31.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-3.opus.b64",
-      "spriteStartSec": 30.0,
-      "spriteEndSec": 61.7,
+      "spriteUrl": "audio/sprites/mn-3.opus.b64",
+      "spriteStartSec": 30.8,
+      "spriteEndSec": 62.52,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mn-terelj-hotel",
@@ -1944,15 +2048,16 @@
     "ar": {
      "file": "audio/mn/mn-terelj-hotel.opus",
      "webFile": true,
-     "duration": 28.7,
+     "duration": 28.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-3.opus.b64",
-      "spriteStartSec": 61.7,
-      "spriteEndSec": 90.4,
+      "spriteUrl": "audio/sprites/mn-3.opus.b64",
+      "spriteStartSec": 63.02,
+      "spriteEndSec": 91.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -1980,7 +2085,14 @@
     "مطبخ منغولي",
     "يُنصح بالتحقق من ساعات العمل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://lh3.googleusercontent.com/p/AF1QipO63FklG-srIlsC0xSbcU7HOYnAzCp38NfuKxhw=s1600-w640",
+     "author": "mapstr.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://mapstr.com/place/Uz13DSeHBzg"
+    }
+   ],
    "sources": [
     {
      "name": "Wikivoyage – Ulaanbaatar eat",
@@ -2005,9 +2117,9 @@
      "webFile": true,
      "duration": 30.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-3.opus.b64",
-      "spriteStartSec": 90.4,
-      "spriteEndSec": 121.2,
+      "spriteUrl": "audio/sprites/mn-3.opus.b64",
+      "spriteStartSec": 92.2,
+      "spriteEndSec": 123.0,
       "spritePublishedInRepo": true
      }
     }
@@ -2067,11 +2179,11 @@
     "ar": {
      "file": "audio/mn/mn-veranda-ub.opus",
      "webFile": true,
-     "duration": 28.2,
+     "duration": 28.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-3.opus.b64",
-      "spriteStartSec": 121.2,
-      "spriteEndSec": 149.4,
+      "spriteUrl": "audio/sprites/mn-3.opus.b64",
+      "spriteStartSec": 123.5,
+      "spriteEndSec": 151.66,
       "spritePublishedInRepo": true
      }
     }
@@ -2101,7 +2213,14 @@
     "مشويات عالمية",
     "يُنصح بالتحقق من ساعات العمل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.reussirsaveranda.fr/wp-content/uploads/2019/08/silk-road-bar-grill.jpg",
+     "author": "www.reussirsaveranda.fr",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.reussirsaveranda.fr/veranda-ulaanbaatar/"
+    }
+   ],
    "sources": [
     {
      "name": "Shangri-La Ulaanbaatar – dining",
@@ -2124,15 +2243,16 @@
     "ar": {
      "file": "audio/mn/mn-silk-road-ub.opus",
      "webFile": true,
-     "duration": 27.0,
+     "duration": 26.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-3.opus.b64",
-      "spriteStartSec": 149.4,
-      "spriteEndSec": 176.4,
+      "spriteUrl": "audio/sprites/mn-3.opus.b64",
+      "spriteStartSec": 152.16,
+      "spriteEndSec": 179.12,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
@@ -2141,9 +2261,9 @@
    "webFile": true,
    "duration": 34.0,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mn-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 34.0,
+    "spriteUrl": "audio/sprites/mn-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 34.3,
     "spritePublishedInRepo": true
    }
   }

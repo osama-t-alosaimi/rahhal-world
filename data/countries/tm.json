@@ -170,15 +170,34 @@
     "ar": {
      "file": "audio/tm/region-ashgabat.opus",
      "webFile": true,
-     "duration": 6.6,
+     "duration": 6.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 22.6,
-      "spriteEndSec": 29.2,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 23.4,
+      "spriteEndSec": 30.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Oguzkent Hotel — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Oguzkent%20Hotel%20Ashgabat"
+    },
+    {
+     "name": "Yyldyz Hotel — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Yyldyz%20Hotel%20Ashgabat"
+    },
+    {
+     "name": "Grand Turkmen Hotel — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Grand%20Turkmen%20Hotel%20Ashgabat"
+    },
+    {
+     "name": "Altyn Shapak — TripAdvisor search",
+     "url": "https://www.tripadvisor.com/Search?q=Altyn%20Shapak%20Ashgabat"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أخال",
@@ -229,13 +248,32 @@
      "webFile": true,
      "duration": 5.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 29.2,
-      "spriteEndSec": 35.0,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 30.54,
+      "spriteEndSec": 36.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Türkmenbaşy Ruhy Mosque — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/T%C3%BCrkmenba%C5%9Fy_Ruhy_Mosque"
+    },
+    {
+     "name": "Nisa — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nisa%2C_Turkmenistan"
+    },
+    {
+     "name": "Darvaza Gas Crater — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Darvaza_gas_crater"
+    },
+    {
+     "name": "Kow Ata Underground Lake — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kow_Ata"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "ماري",
@@ -277,15 +315,22 @@
     "ar": {
      "file": "audio/tm/region-mary.opus",
      "webFile": true,
-     "duration": 4.6,
+     "duration": 4.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 35.0,
-      "spriteEndSec": 39.6,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 36.84,
+      "spriteEndSec": 41.48,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mary Hotel — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Mary%20Hotel%20Mary"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "لباب",
@@ -320,15 +365,22 @@
     "ar": {
      "file": "audio/tm/region-lebap.opus",
      "webFile": true,
-     "duration": 5.0,
+     "duration": 4.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 39.6,
-      "spriteEndSec": 44.6,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 41.98,
+      "spriteEndSec": 46.94,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Charjew Hotel — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Charjew%20Hotel%20T%C3%BCrkmenabat"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "داشوغوز",
@@ -363,15 +415,22 @@
     "ar": {
      "file": "audio/tm/region-dashoguz.opus",
      "webFile": true,
-     "duration": 5.4,
+     "duration": 5.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 44.6,
-      "spriteEndSec": 50.0,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 47.44,
+      "spriteEndSec": 52.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Dashoguz Hotel — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Dashoguz%20Hotel%20Dashoguz"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بلقان",
@@ -413,15 +472,22 @@
     "ar": {
      "file": "audio/tm/region-balkan.opus",
      "webFile": true,
-     "duration": 6.0,
+     "duration": 5.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 50.0,
-      "spriteEndSec": 56.0,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 53.3,
+      "spriteEndSec": 59.26,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hazyna Hotel Avaza — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Hazyna%20Hotel%20Avaza%20Avaza"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -481,11 +547,11 @@
     "ar": {
      "file": "audio/tm/tm-neutrality-monument.opus",
      "webFile": true,
-     "duration": 15.6,
+     "duration": 15.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 56.0,
-      "spriteEndSec": 71.6,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 59.76,
+      "spriteEndSec": 75.4,
       "spritePublishedInRepo": true
      }
     }
@@ -541,11 +607,11 @@
     "ar": {
      "file": "audio/tm/tm-independence-monument.opus",
      "webFile": true,
-     "duration": 15.0,
+     "duration": 15.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 71.6,
-      "spriteEndSec": 86.6,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 75.9,
+      "spriteEndSec": 90.94,
       "spritePublishedInRepo": true
      }
     }
@@ -601,11 +667,11 @@
     "ar": {
      "file": "audio/tm/tm-ruhy-mosque.opus",
      "webFile": true,
-     "duration": 18.1,
+     "duration": 18.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 86.6,
-      "spriteEndSec": 104.7,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 91.44,
+      "spriteEndSec": 109.52,
       "spritePublishedInRepo": true
      }
     }
@@ -633,7 +699,14 @@
     "نجمة أوغوز",
     "افتُتحت 2012"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.afm-news.de/wp-content/uploads/2026/06/Tur-463Alem-Ferris-Wheel-scaled.jpg",
+     "author": "www.afm-news.de",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.afm-news.de/2026/06/turkmenistan-eine-reise-in-ein-kaum-bekanntes-land/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -654,11 +727,11 @@
     "ar": {
      "file": "audio/tm/tm-alem-wheel.opus",
      "webFile": true,
-     "duration": 15.6,
+     "duration": 15.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 104.7,
-      "spriteEndSec": 120.3,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 110.02,
+      "spriteEndSec": 125.58,
       "spritePublishedInRepo": true
      }
     }
@@ -720,11 +793,11 @@
     "ar": {
      "file": "audio/tm/tm-national-museum-tm.opus",
      "webFile": true,
-     "duration": 16.4,
+     "duration": 16.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 120.3,
-      "spriteEndSec": 136.7,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 126.08,
+      "spriteEndSec": 142.44,
       "spritePublishedInRepo": true
      }
     }
@@ -786,11 +859,11 @@
     "ar": {
      "file": "audio/tm/tm-nisa.opus",
      "webFile": true,
-     "duration": 18.3,
+     "duration": 18.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 136.7,
-      "spriteEndSec": 155.0,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 142.94,
+      "spriteEndSec": 161.22,
       "spritePublishedInRepo": true
      }
     }
@@ -848,9 +921,9 @@
      "webFile": true,
      "duration": 17.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 155.0,
-      "spriteEndSec": 172.4,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 161.72,
+      "spriteEndSec": 179.12,
       "spritePublishedInRepo": true
      }
     }
@@ -878,7 +951,14 @@
     "عمق 60 متراً",
     "كهف واسع"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://travel2unlimited.com/wp-content/uploads/2025/05/b625b8d5f7a282a4-845x684.jpg",
+     "author": "travel2unlimited.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://travel2unlimited.com/turkmenistan-kow-ata-underground-lake/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -899,11 +979,11 @@
     "ar": {
      "file": "audio/tm/tm-kow-ata.opus",
      "webFile": true,
-     "duration": 14.7,
+     "duration": 14.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 172.4,
-      "spriteEndSec": 187.1,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 179.62,
+      "spriteEndSec": 194.34,
       "spritePublishedInRepo": true
      }
     }
@@ -965,11 +1045,11 @@
     "ar": {
      "file": "audio/tm/tm-ancient-merv.opus",
      "webFile": true,
-     "duration": 14.5,
+     "duration": 14.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 187.1,
-      "spriteEndSec": 201.6,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 194.84,
+      "spriteEndSec": 209.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1025,11 +1105,11 @@
     "ar": {
      "file": "audio/tm/tm-gonur-tepe.opus",
      "webFile": true,
-     "duration": 13.7,
+     "duration": 13.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 201.6,
-      "spriteEndSec": 215.3,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 209.82,
+      "spriteEndSec": 223.5,
       "spritePublishedInRepo": true
      }
     }
@@ -1091,11 +1171,11 @@
     "ar": {
      "file": "audio/tm/tm-konye-urgench.opus",
      "webFile": true,
-     "duration": 17.2,
+     "duration": 17.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 215.3,
-      "spriteEndSec": 232.5,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 224.0,
+      "spriteEndSec": 241.16,
       "spritePublishedInRepo": true
      }
     }
@@ -1157,15 +1237,16 @@
     "ar": {
      "file": "audio/tm/tm-yangykala.opus",
      "webFile": true,
-     "duration": 14.3,
+     "duration": 14.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 232.5,
-      "spriteEndSec": 246.8,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 241.66,
+      "spriteEndSec": 255.94,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tm-avaza",
@@ -1223,11 +1304,11 @@
     "ar": {
      "file": "audio/tm/tm-avaza.opus",
      "webFile": true,
-     "duration": 13.8,
+     "duration": 13.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 246.8,
-      "spriteEndSec": 260.6,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 256.44,
+      "spriteEndSec": 270.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1255,7 +1336,14 @@
     "أسطورة محلية",
     "مزار شعبي"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ayan-turkmenistan.travel/wp-content/uploads/2023/09/paraw-bibi-.jpg",
+     "author": "Ayan Travel Turkmenistan",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://ayan-turkmenistan.travel/paraw-bibi-shrine.html"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1276,15 +1364,16 @@
     "ar": {
      "file": "audio/tm/tm-paraw-bibi.opus",
      "webFile": true,
-     "duration": 14.8,
+     "duration": 14.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 260.6,
-      "spriteEndSec": 275.4,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 270.7,
+      "spriteEndSec": 285.46,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tm-koytendag",
@@ -1296,8 +1385,8 @@
    "city": "كويتينداغ",
    "cityEn": "Köýtendag",
    "category": "طبيعي",
-   "lat": 37.8,
-   "lng": 66.55,
+   "lat": 37.705882,
+   "lng": 66.465029,
    "summary": "جبال شرقية بهضبة آثار أقدام الديناصورات وكهوف وأخاديد.",
    "summaryEn": "Eastern mountains with a dinosaur footprint plateau, caves and canyons.",
    "description": "محمية جبلية بأعلى قمة في البلاد وآثار أقدام ديناصورات متحجرة وكهوف جليدية.",
@@ -1342,15 +1431,16 @@
     "ar": {
      "file": "audio/tm/tm-koytendag.opus",
      "webFile": true,
-     "duration": 16.4,
+     "duration": 16.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-      "spriteStartSec": 275.4,
-      "spriteEndSec": 291.8,
+      "spriteUrl": "audio/sprites/tm-1.opus.b64",
+      "spriteStartSec": 285.96,
+      "spriteEndSec": 302.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "مركز محمية كويتينداغ الموثق — المصدر: https://en.wikipedia.org/wiki/K%C3%B6%C3%BDtendag_Nature_Reserve"
   }
  ],
  "hotels": [
@@ -1376,7 +1466,14 @@
     "ضمن منطقة عشق آباد",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://avatars.mds.yandex.net/get-altay/12838938/2a0000018fb23ffbb405f224922c8c6aaa44/XXL_height",
+     "author": "yandex.ru",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://yandex.ru/maps/org/oguzkent_oteli/94042422752/"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1397,15 +1494,16 @@
     "ar": {
      "file": "audio/tm/tm-oguzkent.opus",
      "webFile": true,
-     "duration": 28.3,
+     "duration": 28.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 28.3,
+      "spriteUrl": "audio/sprites/tm-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 28.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tm-yyldyz",
@@ -1457,15 +1555,16 @@
     "ar": {
      "file": "audio/tm/tm-yyldyz.opus",
      "webFile": true,
-     "duration": 28.4,
+     "duration": 28.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-2.opus.b64",
-      "spriteStartSec": 28.3,
-      "spriteEndSec": 56.7,
+      "spriteUrl": "audio/sprites/tm-2.opus.b64",
+      "spriteStartSec": 29.08,
+      "spriteEndSec": 57.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tm-grand-turkmen",
@@ -1489,7 +1588,14 @@
     "ضمن منطقة عشق آباد",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.centralasia-travel.com/upload/tiles/grand-turkmen-ashgabat-01.jpg",
+     "author": "www.centralasia-travel.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.centralasia-travel.com/en/countries/turkmenistan/hotel/ashgabat/grand?hid=157"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1510,11 +1616,11 @@
     "ar": {
      "file": "audio/tm/tm-grand-turkmen.opus",
      "webFile": true,
-     "duration": 30.1,
+     "duration": 30.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-2.opus.b64",
-      "spriteStartSec": 56.7,
-      "spriteEndSec": 86.8,
+      "spriteUrl": "audio/sprites/tm-2.opus.b64",
+      "spriteStartSec": 57.94,
+      "spriteEndSec": 88.06,
       "spritePublishedInRepo": true
      }
     }
@@ -1542,7 +1648,14 @@
     "ضمن منطقة ماري",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ayan-turkmenistan.travel/wp-content/uploads/2023/07/hotel-mary-4.jpg",
+     "author": "mavink.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://mavink.com/post/9881B358AAE1BCCDA1F44D7AA51BFB7042AM1CE8EA/232C1C3963A8A8CA6F7FE381F3502CE3FDAM681332"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1563,15 +1676,16 @@
     "ar": {
      "file": "audio/tm/tm-mary-hotel.opus",
      "webFile": true,
-     "duration": 26.3,
+     "duration": 26.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-2.opus.b64",
-      "spriteStartSec": 86.8,
-      "spriteEndSec": 113.1,
+      "spriteUrl": "audio/sprites/tm-2.opus.b64",
+      "spriteStartSec": 88.56,
+      "spriteEndSec": 114.84,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tm-charjew",
@@ -1616,11 +1730,11 @@
     "ar": {
      "file": "audio/tm/tm-charjew.opus",
      "webFile": true,
-     "duration": 28.3,
+     "duration": 28.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-2.opus.b64",
-      "spriteStartSec": 113.1,
-      "spriteEndSec": 141.4,
+      "spriteUrl": "audio/sprites/tm-2.opus.b64",
+      "spriteStartSec": 115.34,
+      "spriteEndSec": 143.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1648,7 +1762,14 @@
     "ضمن منطقة داشوغوز",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://eurasia.travel/wp-content/uploads/2024/08/Hotel-in-Dashoguz.jpg",
+     "author": "eurasia.travel",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://eurasia.travel/el/turkmenistan/dashoguz/"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1669,11 +1790,11 @@
     "ar": {
      "file": "audio/tm/tm-dashoguz-hotel.opus",
      "webFile": true,
-     "duration": 29.3,
+     "duration": 29.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-2.opus.b64",
-      "spriteStartSec": 141.4,
-      "spriteEndSec": 170.7,
+      "spriteUrl": "audio/sprites/tm-2.opus.b64",
+      "spriteStartSec": 144.12,
+      "spriteEndSec": 173.4,
       "spritePublishedInRepo": true
      }
     }
@@ -1722,11 +1843,11 @@
     "ar": {
      "file": "audio/tm/tm-hazyna-avaza.opus",
      "webFile": true,
-     "duration": 27.0,
+     "duration": 26.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-2.opus.b64",
-      "spriteStartSec": 170.7,
-      "spriteEndSec": 197.7,
+      "spriteUrl": "audio/sprites/tm-2.opus.b64",
+      "spriteStartSec": 173.9,
+      "spriteEndSec": 200.86,
       "spritePublishedInRepo": true
      }
     }
@@ -1737,8 +1858,8 @@
   {
    "id": "tm-altyn-shapak",
    "type": "restaurant",
-   "name": "مطعم ألتين شاباك",
-   "nameEn": "Altyn Shapak",
+   "name": "مطعم ألتين بارادايس غاردن",
+   "nameEn": "Altyn Paradise Garden",
    "region": "عشق آباد",
    "regionEn": "Ashgabat",
    "city": "عشق آباد",
@@ -1748,9 +1869,9 @@
    "cuisineEn": "Turkmen",
    "lat": 37.94,
    "lng": 58.385,
-   "summary": "مطعم تركماني تقليدي شهير في عشق آباد.",
-   "summaryEn": "Famous traditional Turkmen restaurant in Ashgabat.",
-   "description": "يقع مطعم ألتين شاباك في عشق آباد ضمن منطقة عشق آباد، ويقدم مطبخ تركماني. اختير لسمعته الموثقة في قوائم ومصادر الطعام، ويُنصح بالتحقق من ساعات العمل والحجز قبل الزيارة.",
+   "summary": "مطعم عائلي شهير في عشق آباد بموسيقى حية.",
+   "summaryEn": "Well-known family restaurant in Ashgabat with live music.",
+   "description": "يقع مطعم ألتين بارادايس غاردن في عشق آباد، ويقدم مطبخاً تركمانياً وتركياً وأوروبياً مع موسيقى حية ومساحة عائلية. استُبدل به إدخال سابق باسم لا وجود له كمطعم في المصادر، ويُنصح بالتحقق من ساعات العمل والحجز قبل الزيارة.",
    "history": "مطعم عامل في عشق آباد يستقبل زوار منطقة عشق آباد.",
    "importance": "خيار طعام موثق لزوار عشق آباد ومعالم عشق آباد.",
    "facts": [
@@ -1758,11 +1879,18 @@
     "مطبخ تركماني",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.letstrip.ai/places/restoran-altyn-paradise-garden_1779832984693935843.jpg",
+     "author": "LetsTrip / Turkmenportal",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://letstrip.ai/t/10-best-places-to-visit-in-turkmenistan"
+    }
+   ],
    "sources": [
     {
-     "name": "TripAdvisor search",
-     "url": "https://www.tripadvisor.com/Search?q=Altyn%20Shapak%20Ashgabat"
+     "name": "Turkmenportal – Altyn Paradise Garden",
+     "url": "https://turkmenportal.com/tm/news/87457-janly-aydym-we-mashgala-rahatlygy-altyn-paradise-garden-myhmanlara-ginden-gujak-achyar"
     }
    ],
    "stars": null,
@@ -1781,11 +1909,11 @@
     "ar": {
      "file": "audio/tm/tm-altyn-shapak.opus",
      "webFile": true,
-     "duration": 27.2,
+     "duration": 33.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-2.opus.b64",
-      "spriteStartSec": 197.7,
-      "spriteEndSec": 224.9,
+      "spriteUrl": "audio/sprites/tm-2.opus.b64",
+      "spriteStartSec": 201.36,
+      "spriteEndSec": 235.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1815,7 +1943,14 @@
     "مطبخ تركماني وعالمي",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://avatars.mds.yandex.net/get-altay/10953738/2a0000018b4192791b1dc4c7ce3a7e38241d/L_height",
+     "author": "yandex.lv",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://yandex.lv/maps/org/238759813690/"
+    }
+   ],
    "sources": [
     {
      "name": "TripAdvisor search",
@@ -1838,11 +1973,11 @@
     "ar": {
      "file": "audio/tm/tm-kopetdag-rest.opus",
      "webFile": true,
-     "duration": 29.2,
+     "duration": 29.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-2.opus.b64",
-      "spriteStartSec": 224.9,
-      "spriteEndSec": 254.1,
+      "spriteUrl": "audio/sprites/tm-2.opus.b64",
+      "spriteStartSec": 235.7,
+      "spriteEndSec": 264.86,
       "spritePublishedInRepo": true
      }
     }
@@ -1872,7 +2007,14 @@
     "مطبخ تركي وحلويات",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://business.com.tm/images/uploads/posts/e135edf4d263f4027ef06a863c4e8303.jpg",
+     "author": "Business Turkmenistan",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.business.com.tm/multimedia/4061/mado-opens-branch-in-ashgabat"
+    }
+   ],
    "sources": [
     {
      "name": "TripAdvisor search",
@@ -1897,13 +2039,14 @@
      "webFile": true,
      "duration": 26.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-2.opus.b64",
-      "spriteStartSec": 254.1,
-      "spriteEndSec": 280.7,
+      "spriteUrl": "audio/sprites/tm-2.opus.b64",
+      "spriteStartSec": 265.36,
+      "spriteEndSec": 291.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
@@ -1912,9 +2055,9 @@
    "webFile": true,
    "duration": 22.6,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tm-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 22.6,
+    "spriteUrl": "audio/sprites/tm-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 22.9,
     "spritePublishedInRepo": true
    }
   }

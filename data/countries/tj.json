@@ -170,15 +170,34 @@
     "ar": {
      "file": "audio/tj/region-dushanbe.opus",
      "webFile": true,
-     "duration": 6.7,
+     "duration": 6.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 22.5,
-      "spriteEndSec": 29.2,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 23.28,
+      "spriteEndSec": 30.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hyatt Regency Dushanbe — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Hyatt%20Regency%20Dushanbe%20Dushanbe"
+    },
+    {
+     "name": "Hilton Dushanbe — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Hilton%20Dushanbe%20Dushanbe"
+    },
+    {
+     "name": "Serena Hotel Dushanbe — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Serena%20Hotel%20Dushanbe%20Dushanbe"
+    },
+    {
+     "name": "Atlas Hotel Dushanbe — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Atlas%20Hotel%20Dushanbe%20Dushanbe"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "صغد",
@@ -229,13 +248,24 @@
      "webFile": true,
      "duration": 6.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 29.2,
-      "spriteEndSec": 35.4,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 30.5,
+      "spriteEndSec": 36.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hotel Sugdiyon — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Hotel%20Sugdiyon%20Khujand"
+    },
+    {
+     "name": "Khujand Deluxe Hotel — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Khujand%20Deluxe%20Hotel%20Khujand"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "وادي زرافشان",
@@ -284,15 +314,34 @@
     "ar": {
      "file": "audio/tj/region-zarafshan-valley.opus",
      "webFile": true,
-     "duration": 5.8,
+     "duration": 5.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 35.4,
-      "spriteEndSec": 41.2,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 37.2,
+      "spriteEndSec": 43.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Seven Lakes (Haft Kul) — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seven_Lakes%2C_Tajikistan"
+    },
+    {
+     "name": "Ancient Panjakent — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Panjakent"
+    },
+    {
+     "name": "Sarazm — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sarazm"
+    },
+    {
+     "name": "Fann Mountains — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Fann_Mountains"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "ختلون",
@@ -327,15 +376,22 @@
     "ar": {
      "file": "audio/tj/region-khatlon.opus",
      "webFile": true,
-     "duration": 4.7,
+     "duration": 4.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 41.2,
-      "spriteEndSec": 45.9,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 43.54,
+      "spriteEndSec": 48.26,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hulbuk Fortress — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hulbuk"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بدخشان الجبلية",
@@ -393,13 +449,20 @@
      "webFile": true,
      "duration": 7.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 45.9,
-      "spriteEndSec": 53.5,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 48.76,
+      "spriteEndSec": 56.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lal Inn — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Lal%20Inn%20Khorog"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "حصار والمناطق المركزية",
@@ -436,13 +499,20 @@
      "webFile": true,
      "duration": 5.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 53.5,
-      "spriteEndSec": 59.1,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 56.86,
+      "spriteEndSec": 62.46,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hisor Fortress — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hisor_Fortress"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -502,11 +572,11 @@
     "ar": {
      "file": "audio/tj/tj-rudaki-park.opus",
      "webFile": true,
-     "duration": 16.7,
+     "duration": 16.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 59.1,
-      "spriteEndSec": 75.8,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 62.96,
+      "spriteEndSec": 79.64,
       "spritePublishedInRepo": true
      }
     }
@@ -562,11 +632,11 @@
     "ar": {
      "file": "audio/tj/tj-national-museum.opus",
      "webFile": true,
-     "duration": 18.5,
+     "duration": 18.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 75.8,
-      "spriteEndSec": 94.3,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 80.14,
+      "spriteEndSec": 98.66,
       "spritePublishedInRepo": true
      }
     }
@@ -628,15 +698,16 @@
     "ar": {
      "file": "audio/tj/tj-navruz-palace.opus",
      "webFile": true,
-     "duration": 17.5,
+     "duration": 17.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 94.3,
-      "spriteEndSec": 111.8,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 99.16,
+      "spriteEndSec": 116.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tj-hisor-fortress",
@@ -696,9 +767,9 @@
      "webFile": true,
      "duration": 15.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 111.8,
-      "spriteEndSec": 127.6,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 117.18,
+      "spriteEndSec": 132.98,
       "spritePublishedInRepo": true
      }
     }
@@ -760,11 +831,11 @@
     "ar": {
      "file": "audio/tj/tj-iskanderkul.opus",
      "webFile": true,
-     "duration": 18.9,
+     "duration": 18.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 127.6,
-      "spriteEndSec": 146.5,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 133.48,
+      "spriteEndSec": 152.36,
       "spritePublishedInRepo": true
      }
     }
@@ -792,7 +863,14 @@
     "ألوان متدرجة",
     "قرى جبلية"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://visa-to-travel.com/la/public/images/emb/penjikent-haft-kul-seven-lakes-breathtaking-picturesque-panoramic-view.webp",
+     "author": "visa-to-travel.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://visa-to-travel.com/embassy/tajik-embassy-in-cairo-egypt/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -815,9 +893,9 @@
      "webFile": true,
      "duration": 16.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 146.5,
-      "spriteEndSec": 162.5,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 152.86,
+      "spriteEndSec": 168.86,
       "spritePublishedInRepo": true
      }
     }
@@ -879,11 +957,11 @@
     "ar": {
      "file": "audio/tj/tj-ancient-panjakent.opus",
      "webFile": true,
-     "duration": 14.3,
+     "duration": 14.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 162.5,
-      "spriteEndSec": 176.8,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 169.36,
+      "spriteEndSec": 183.64,
       "spritePublishedInRepo": true
      }
     }
@@ -899,8 +977,8 @@
    "city": "بنجكنت",
    "cityEn": "Panjakent",
    "category": "أثري",
-   "lat": 39.508,
-   "lng": 67.458,
+   "lat": 39.507889,
+   "lng": 67.458722,
    "summary": "موقع مدينة من العصر البرونزي عمره خمسة آلاف عام، تراث عالمي.",
    "summaryEn": "Bronze Age town site five thousand years old, World Heritage.",
    "description": "أطلال مستوطنة زراعية ومعدنية مبكرة على زرافشان بمعابد ومقابر.",
@@ -945,15 +1023,16 @@
     "ar": {
      "file": "audio/tj/tj-sarazm.opus",
      "webFile": true,
-     "duration": 15.7,
+     "duration": 15.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 176.8,
-      "spriteEndSec": 192.5,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 184.14,
+      "spriteEndSec": 199.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثية UNESCO الموثقة؛ قد يُكشف البلد uz بالمضلع الحدودي المبسط — لا تحريك للموقع — المصدر: https://whc.unesco.org/uploads/nominations/1141rev.pdf"
   },
   {
    "id": "tj-khujand-fortress",
@@ -1013,9 +1092,9 @@
      "webFile": true,
      "duration": 15.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 192.5,
-      "spriteEndSec": 208.1,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 200.36,
+      "spriteEndSec": 215.96,
       "spritePublishedInRepo": true
      }
     }
@@ -1077,11 +1156,11 @@
     "ar": {
      "file": "audio/tj/tj-arbob-palace.opus",
      "webFile": true,
-     "duration": 14.9,
+     "duration": 14.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 208.1,
-      "spriteEndSec": 223.0,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 216.46,
+      "spriteEndSec": 231.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1143,11 +1222,11 @@
     "ar": {
      "file": "audio/tj/tj-hulbuk.opus",
      "webFile": true,
-     "duration": 14.6,
+     "duration": 14.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 223.0,
-      "spriteEndSec": 237.6,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 231.84,
+      "spriteEndSec": 246.4,
       "spritePublishedInRepo": true
      }
     }
@@ -1209,15 +1288,16 @@
     "ar": {
      "file": "audio/tj/tj-yamchun-fortress.opus",
      "webFile": true,
-     "duration": 15.6,
+     "duration": 15.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 237.6,
-      "spriteEndSec": 253.2,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 246.9,
+      "spriteEndSec": 262.46,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tj-wakhan-corridor",
@@ -1229,8 +1309,8 @@
    "city": "لانغار",
    "cityEn": "Langar",
    "category": "طبيعي",
-   "lat": 37.05,
-   "lng": 72.7,
+   "lat": 37.05111,
+   "lng": 72.67611,
    "summary": "وادٍ ضيق بين بامير وهندوكوش بقرى وقلاع ونقوش قديمة.",
    "summaryEn": "Narrow valley between Pamir and Hindu Kush with villages, fortresses and petroglyphs.",
    "description": "شريط جبلي على نهر بانج بقرى إسماعيلية وينابيع حارة وقلاع طريق الحرير.",
@@ -1275,15 +1355,16 @@
     "ar": {
      "file": "audio/tj/tj-wakhan-corridor.opus",
      "webFile": true,
-     "duration": 15.9,
+     "duration": 15.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 253.2,
-      "spriteEndSec": 269.1,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 262.96,
+      "spriteEndSec": 278.84,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "نقطة لانغار الطاجيكية الموثقة؛ قد يُكشف البلد af بتبسيط حد النهر — المصدر: https://www.wikidata.org/wiki/Q99222676"
   },
   {
    "id": "tj-bulunkul",
@@ -1341,11 +1422,11 @@
     "ar": {
      "file": "audio/tj/tj-bulunkul.opus",
      "webFile": true,
-     "duration": 16.2,
+     "duration": 16.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 269.1,
-      "spriteEndSec": 285.3,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 279.34,
+      "spriteEndSec": 295.58,
       "spritePublishedInRepo": true
      }
     }
@@ -1407,15 +1488,16 @@
     "ar": {
      "file": "audio/tj/tj-fann-mountains.opus",
      "webFile": true,
-     "duration": 16.1,
+     "duration": 16.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-      "spriteStartSec": 285.3,
-      "spriteEndSec": 301.4,
+      "spriteUrl": "audio/sprites/tj-1.opus.b64",
+      "spriteStartSec": 296.08,
+      "spriteEndSec": 312.16,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tj-sarez-lake",
@@ -1467,11 +1549,11 @@
     "ar": {
      "file": "audio/tj/tj-sarez-lake.opus",
      "webFile": true,
-     "duration": 15.8,
+     "duration": 15.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 15.8,
+      "spriteUrl": "audio/sprites/tj-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 16.06,
       "spritePublishedInRepo": true
      }
     }
@@ -1529,11 +1611,11 @@
     "ar": {
      "file": "audio/tj/tj-hyatt-dushanbe.opus",
      "webFile": true,
-     "duration": 29.8,
+     "duration": 29.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-2.opus.b64",
-      "spriteStartSec": 15.8,
-      "spriteEndSec": 45.6,
+      "spriteUrl": "audio/sprites/tj-2.opus.b64",
+      "spriteStartSec": 16.56,
+      "spriteEndSec": 46.4,
       "spritePublishedInRepo": true
      }
     }
@@ -1561,7 +1643,14 @@
     "ضمن منطقة دوشنبه",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.hilton.com/im/en/DYUHIHI/10799577/facade.jpg?impolicy=crop&cw=5278&ch=2955&gravity=NorthWest&xposition=0&yposition=171&rw=768&rh=430",
+     "author": "www.hilton.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.hilton.com/en/hotels/dyuhihi-hilton-dushanbe/"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1582,11 +1671,11 @@
     "ar": {
      "file": "audio/tj/tj-hilton-dushanbe.opus",
      "webFile": true,
-     "duration": 28.6,
+     "duration": 28.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-2.opus.b64",
-      "spriteStartSec": 45.6,
-      "spriteEndSec": 74.2,
+      "spriteUrl": "audio/sprites/tj-2.opus.b64",
+      "spriteStartSec": 46.9,
+      "spriteEndSec": 75.46,
       "spritePublishedInRepo": true
      }
     }
@@ -1614,7 +1703,14 @@
     "ضمن منطقة دوشنبه",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://resize.prestigia.com/pics/321122/1800x900/123_featuredimage.jpg",
+     "author": "www.prestigia.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.prestigia.com/ja/dushanbe-serena-hotel.html"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1635,11 +1731,11 @@
     "ar": {
      "file": "audio/tj/tj-serena-dushanbe.opus",
      "webFile": true,
-     "duration": 27.1,
+     "duration": 27.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-2.opus.b64",
-      "spriteStartSec": 74.2,
-      "spriteEndSec": 101.3,
+      "spriteUrl": "audio/sprites/tj-2.opus.b64",
+      "spriteStartSec": 75.96,
+      "spriteEndSec": 103.04,
       "spritePublishedInRepo": true
      }
     }
@@ -1667,7 +1763,14 @@
     "ضمن منطقة دوشنبه",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://media.staticontent.com/media/pictures/d3662a77-b336-41f9-a7e8-06111b440418",
+     "author": "www.despegar.com.pa",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.despegar.com.pa/hoteles/h-7156203/atlas-hotel-dushanbe"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1690,13 +1793,14 @@
      "webFile": true,
      "duration": 26.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-2.opus.b64",
-      "spriteStartSec": 101.3,
-      "spriteEndSec": 127.7,
+      "spriteUrl": "audio/sprites/tj-2.opus.b64",
+      "spriteStartSec": 103.54,
+      "spriteEndSec": 129.94,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tj-sugdiyon-khujand",
@@ -1720,7 +1824,14 @@
     "ضمن منطقة صغد",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://widata.s3-eu-central-1.amazonaws.com/6714f0c95d6a9e35913cd3466a253396_XL_HOTEL%20SUGDIYON.jpg",
+     "author": "www.world-insight.de",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.world-insight.de/erlebnisreisen/turkmenistan-usbekistan-tadschikistan-kasachstan-und-kirgistan/"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1741,15 +1852,16 @@
     "ar": {
      "file": "audio/tj/tj-sugdiyon-khujand.opus",
      "webFile": true,
-     "duration": 28.4,
+     "duration": 28.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-2.opus.b64",
-      "spriteStartSec": 127.7,
-      "spriteEndSec": 156.1,
+      "spriteUrl": "audio/sprites/tj-2.opus.b64",
+      "spriteStartSec": 130.44,
+      "spriteEndSec": 158.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tj-khujand-deluxe",
@@ -1773,7 +1885,14 @@
     "ضمن منطقة صغد",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://hotels-cdn.onetwotrip.com/hotels/3365226/537305759_t.jpg",
+     "author": "www.onetwotrip.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.onetwotrip.com/ru/hotels/hotel/khujand-deluxe-hotel-3365226?specifySearchParams=true"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1794,11 +1913,11 @@
     "ar": {
      "file": "audio/tj/tj-khujand-deluxe.opus",
      "webFile": true,
-     "duration": 25.6,
+     "duration": 25.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-2.opus.b64",
-      "spriteStartSec": 156.1,
-      "spriteEndSec": 181.7,
+      "spriteUrl": "audio/sprites/tj-2.opus.b64",
+      "spriteStartSec": 159.3,
+      "spriteEndSec": 184.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1826,7 +1945,14 @@
     "ضمن منطقة بدخشان الجبلية",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.advantour.com/img/tajikistan/hotels/khorog/lal-hotel.jpg",
+     "author": "Advantour",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.advantour.com/tajikistan/khorog.htm"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1847,11 +1973,11 @@
     "ar": {
      "file": "audio/tj/tj-lal-inn-khorog.opus",
      "webFile": true,
-     "duration": 27.1,
+     "duration": 27.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-2.opus.b64",
-      "spriteStartSec": 181.7,
-      "spriteEndSec": 208.8,
+      "spriteUrl": "audio/sprites/tj-2.opus.b64",
+      "spriteStartSec": 185.44,
+      "spriteEndSec": 212.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1883,7 +2009,14 @@
     "مطبخ طاجيكي وآسيا الوسطى",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ariasim.com/wp-content/uploads/2025/05/72.jpg",
+     "author": "ariasim.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://ariasim.com/destinos/"
+    }
+   ],
    "sources": [
     {
      "name": "TripAdvisor search",
@@ -1906,11 +2039,11 @@
     "ar": {
      "file": "audio/tj/tj-sim-sim.opus",
      "webFile": true,
-     "duration": 27.3,
+     "duration": 27.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-2.opus.b64",
-      "spriteStartSec": 208.8,
-      "spriteEndSec": 236.1,
+      "spriteUrl": "audio/sprites/tj-2.opus.b64",
+      "spriteStartSec": 213.06,
+      "spriteEndSec": 240.38,
       "spritePublishedInRepo": true
      }
     }
@@ -1940,7 +2073,14 @@
     "بيت شاي تقليدي",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://thetravelmagazine.net/wp-content/uploads/Rokhat-Tea-House-Michael-Turtle.jpg",
+     "author": "thetravelmagazine.net",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://thetravelmagazine.net/travel-guide-48-hours-in-dushanbe-tajikstan/"
+    }
+   ],
    "sources": [
     {
      "name": "TripAdvisor search",
@@ -1963,11 +2103,11 @@
     "ar": {
      "file": "audio/tj/tj-rokhat-teahouse.opus",
      "webFile": true,
-     "duration": 26.2,
+     "duration": 26.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-2.opus.b64",
-      "spriteStartSec": 236.1,
-      "spriteEndSec": 262.3,
+      "spriteUrl": "audio/sprites/tj-2.opus.b64",
+      "spriteStartSec": 240.88,
+      "spriteEndSec": 267.04,
       "spritePublishedInRepo": true
      }
     }
@@ -1997,7 +2137,14 @@
     "مطبخ جورجي",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn3.pokupon.ua/uploaded/merchant_page_images/52224/data/main720x340/20935153_834679140034981_3664927169314951581_o.jpg",
+     "author": "pokupon.ua",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://pokupon.ua/ru/places/item/51804-tbiliso"
+    }
+   ],
    "sources": [
     {
      "name": "TripAdvisor search",
@@ -2022,9 +2169,9 @@
      "webFile": true,
      "duration": 26.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-2.opus.b64",
-      "spriteStartSec": 262.3,
-      "spriteEndSec": 288.9,
+      "spriteUrl": "audio/sprites/tj-2.opus.b64",
+      "spriteStartSec": 267.54,
+      "spriteEndSec": 294.14,
       "spritePublishedInRepo": true
      }
     }
@@ -2035,11 +2182,11 @@
   "ar": {
    "file": "audio/tj/country.opus",
    "webFile": true,
-   "duration": 22.5,
+   "duration": 22.48,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tj-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 22.5,
+    "spriteUrl": "audio/sprites/tj-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 22.78,
     "spritePublishedInRepo": true
    }
   }

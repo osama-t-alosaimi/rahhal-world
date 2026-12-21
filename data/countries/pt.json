@@ -170,15 +170,29 @@
     "ar": {
      "file": "audio/pt/region-norte.opus",
      "webFile": true,
-     "duration": 10.0,
+     "duration": 9.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
-      "spriteStartSec": 31.6,
-      "spriteEndSec": 41.6,
+      "spriteUrl": "audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 32.32,
+      "spriteEndSec": 42.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Pestana Palácio do Freixo Porto — Official website",
+     "url": "https://www.pestana.com/pt/hotel/freixo-palace"
+    },
+    {
+     "name": "Experimental Porto (formerly Infante Sagres) — Official website",
+     "url": "https://www.experimentalgroup.com/porto/experimental-porto"
+    },
+    {
+     "name": "Antiqvvm — MICHELIN Guide Portugal 2026",
+     "url": "https://lusoinsider.com/en/restaurants/michelin-star-restaurants-portugal/"
+    }
+   ]
   },
   {
    "name": "الوسط",
@@ -227,15 +241,29 @@
     "ar": {
      "file": "audio/pt/region-centro.opus",
      "webFile": true,
-     "duration": 9.1,
+     "duration": 9.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
-      "spriteStartSec": 41.6,
-      "spriteEndSec": 50.7,
+      "spriteUrl": "audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 42.78,
+      "spriteEndSec": 51.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "University of Coimbra — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/University_of_Coimbra"
+    },
+    {
+     "name": "Batalha Monastery — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Batalha_Monastery"
+    },
+    {
+     "name": "Óbidos — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/%C3%93bidos,_Portugal"
+    }
+   ]
   },
   {
    "name": "لشبونة",
@@ -284,15 +312,29 @@
     "ar": {
      "file": "audio/pt/region-lisbon.opus",
      "webFile": true,
-     "duration": 9.9,
+     "duration": 9.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
-      "spriteStartSec": 50.7,
-      "spriteEndSec": 60.6,
+      "spriteUrl": "audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 52.36,
+      "spriteEndSec": 62.2,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Four Seasons Hotel Ritz Lisbon — Official website",
+     "url": "https://www.fourseasons.com/lisbon/"
+    },
+    {
+     "name": "Hotel Avenida Palace Lisbon — Official website",
+     "url": "https://www.hotelavenidapalace.pt/"
+    },
+    {
+     "name": "Belcanto — MICHELIN Guide Portugal 2026",
+     "url": "https://lusoinsider.com/en/restaurants/michelin-star-restaurants-portugal/"
+    }
+   ]
   },
   {
    "name": "ألينتيجو",
@@ -341,15 +383,21 @@
     "ar": {
      "file": "audio/pt/region-alentejo.opus",
      "webFile": true,
-     "duration": 9.2,
+     "duration": 9.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
-      "spriteStartSec": 60.6,
-      "spriteEndSec": 69.8,
+      "spriteUrl": "audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 62.7,
+      "spriteEndSec": 71.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Roman Temple of Évora — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Roman_Temple_of_%C3%89vora"
+    }
+   ]
   },
   {
    "name": "ألغارفي",
@@ -398,15 +446,25 @@
     "ar": {
      "file": "audio/pt/region-algarve.opus",
      "webFile": true,
-     "duration": 9.5,
+     "duration": 9.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
-      "spriteStartSec": 69.8,
-      "spriteEndSec": 79.3,
+      "spriteUrl": "audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 72.32,
+      "spriteEndSec": 81.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Vila Vita Parc Algarve — Official website",
+     "url": "https://vilavitaparc.com/en"
+    },
+    {
+     "name": "Ocean — MICHELIN Guide Portugal 2026",
+     "url": "https://lusoinsider.com/en/restaurants/michelin-star-restaurants-portugal/"
+    }
+   ]
   },
   {
    "name": "ماديرا",
@@ -455,15 +513,25 @@
     "ar": {
      "file": "audio/pt/region-madeira.opus",
      "webFile": true,
-     "duration": 10.5,
+     "duration": 10.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
-      "spriteStartSec": 79.3,
-      "spriteEndSec": 89.8,
+      "spriteUrl": "audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 82.3,
+      "spriteEndSec": 92.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Pico Ruivo — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pico_Ruivo"
+    },
+    {
+     "name": "Belmond Reid's Palace Madeira — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Belmond_Reid%27s_Palace"
+    }
+   ]
   },
   {
    "name": "الأزور",
@@ -512,15 +580,21 @@
     "ar": {
      "file": "audio/pt/region-azores.opus",
      "webFile": true,
-     "duration": 9.7,
+     "duration": 9.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
-      "spriteStartSec": 89.8,
-      "spriteEndSec": 99.5,
+      "spriteUrl": "audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 93.24,
+      "spriteEndSec": 102.92,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Sete Cidades Lakes — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lagoa_das_Sete_Cidades"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -580,11 +654,11 @@
     "ar": {
      "file": "audio/pt/pt-belem-tower.opus",
      "webFile": true,
-     "duration": 21.6,
+     "duration": 21.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
-      "spriteStartSec": 99.5,
-      "spriteEndSec": 121.1,
+      "spriteUrl": "audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 103.42,
+      "spriteEndSec": 124.98,
       "spritePublishedInRepo": true
      }
     }
@@ -646,11 +720,11 @@
     "ar": {
      "file": "audio/pt/pt-jeronimos-monastery.opus",
      "webFile": true,
-     "duration": 22.0,
+     "duration": 21.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
-      "spriteStartSec": 121.1,
-      "spriteEndSec": 143.1,
+      "spriteUrl": "audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 125.48,
+      "spriteEndSec": 147.4,
       "spritePublishedInRepo": true
      }
     }
@@ -712,11 +786,11 @@
     "ar": {
      "file": "audio/pt/pt-pena-palace-sintra.opus",
      "webFile": true,
-     "duration": 22.1,
+     "duration": 22.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
-      "spriteStartSec": 143.1,
-      "spriteEndSec": 165.2,
+      "spriteUrl": "audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 147.9,
+      "spriteEndSec": 169.98,
       "spritePublishedInRepo": true
      }
     }
@@ -780,9 +854,9 @@
      "webFile": true,
      "duration": 19.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
-      "spriteStartSec": 165.2,
-      "spriteEndSec": 184.2,
+      "spriteUrl": "audio/sprites/pt-1.opus.b64",
+      "spriteStartSec": 170.48,
+      "spriteEndSec": 189.48,
       "spritePublishedInRepo": true
      }
     }
@@ -844,11 +918,11 @@
     "ar": {
      "file": "audio/pt/pt-dom-luis-bridge-porto.opus",
      "webFile": true,
-     "duration": 23.3,
+     "duration": 23.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 23.3,
+      "spriteUrl": "audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 23.58,
       "spritePublishedInRepo": true
      }
     }
@@ -910,11 +984,11 @@
     "ar": {
      "file": "audio/pt/pt-clerigos-tower-porto.opus",
      "webFile": true,
-     "duration": 21.1,
+     "duration": 21.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
-      "spriteStartSec": 23.3,
-      "spriteEndSec": 44.4,
+      "spriteUrl": "audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 24.08,
+      "spriteEndSec": 45.16,
       "spritePublishedInRepo": true
      }
     }
@@ -976,11 +1050,11 @@
     "ar": {
      "file": "audio/pt/pt-university-of-coimbra.opus",
      "webFile": true,
-     "duration": 23.5,
+     "duration": 23.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
-      "spriteStartSec": 44.4,
-      "spriteEndSec": 67.9,
+      "spriteUrl": "audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 45.66,
+      "spriteEndSec": 69.14,
       "spritePublishedInRepo": true
      }
     }
@@ -1042,11 +1116,11 @@
     "ar": {
      "file": "audio/pt/pt-batalha-monastery.opus",
      "webFile": true,
-     "duration": 20.7,
+     "duration": 20.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
-      "spriteStartSec": 67.9,
-      "spriteEndSec": 88.6,
+      "spriteUrl": "audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 69.64,
+      "spriteEndSec": 90.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1108,11 +1182,11 @@
     "ar": {
      "file": "audio/pt/pt-obidos.opus",
      "webFile": true,
-     "duration": 21.4,
+     "duration": 21.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
-      "spriteStartSec": 88.6,
-      "spriteEndSec": 110.0,
+      "spriteUrl": "audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 90.82,
+      "spriteEndSec": 112.14,
       "spritePublishedInRepo": true
      }
     }
@@ -1157,7 +1231,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Alto_Douro_Wine_Region"
+     "url": "https://en.wikipedia.org/wiki/Douro_DOC"
     }
    ],
    "stars": null,
@@ -1176,9 +1250,9 @@
      "webFile": true,
      "duration": 21.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
-      "spriteStartSec": 110.0,
-      "spriteEndSec": 131.0,
+      "spriteUrl": "audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 112.64,
+      "spriteEndSec": 133.64,
       "spritePublishedInRepo": true
      }
     }
@@ -1240,11 +1314,11 @@
     "ar": {
      "file": "audio/pt/pt-guimaraes-castle.opus",
      "webFile": true,
-     "duration": 19.2,
+     "duration": 19.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
-      "spriteStartSec": 131.0,
-      "spriteEndSec": 150.2,
+      "spriteUrl": "audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 134.14,
+      "spriteEndSec": 153.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1306,11 +1380,11 @@
     "ar": {
      "file": "audio/pt/pt-evora-roman-temple.opus",
      "webFile": true,
-     "duration": 23.4,
+     "duration": 23.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
-      "spriteStartSec": 150.2,
-      "spriteEndSec": 173.6,
+      "spriteUrl": "audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 153.8,
+      "spriteEndSec": 177.12,
       "spritePublishedInRepo": true
      }
     }
@@ -1374,9 +1448,9 @@
      "webFile": true,
      "duration": 22.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
-      "spriteStartSec": 173.6,
-      "spriteEndSec": 195.6,
+      "spriteUrl": "audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 177.62,
+      "spriteEndSec": 199.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1440,9 +1514,9 @@
      "webFile": true,
      "duration": 22.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
-      "spriteStartSec": 195.6,
-      "spriteEndSec": 218.0,
+      "spriteUrl": "audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 200.12,
+      "spriteEndSec": 222.52,
       "spritePublishedInRepo": true
      }
     }
@@ -1504,11 +1578,11 @@
     "ar": {
      "file": "audio/pt/pt-sete-cidades-azores.opus",
      "webFile": true,
-     "duration": 25.1,
+     "duration": 25.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
-      "spriteStartSec": 218.0,
-      "spriteEndSec": 243.1,
+      "spriteUrl": "audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 223.02,
+      "spriteEndSec": 248.06,
       "spritePublishedInRepo": true
      }
     }
@@ -1568,9 +1642,9 @@
      "webFile": true,
      "duration": 29.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-2.opus.b64",
-      "spriteStartSec": 243.1,
-      "spriteEndSec": 272.5,
+      "spriteUrl": "audio/sprites/pt-2.opus.b64",
+      "spriteStartSec": 248.56,
+      "spriteEndSec": 277.96,
       "spritePublishedInRepo": true
      }
     }
@@ -1626,11 +1700,11 @@
     "ar": {
      "file": "audio/pt/pt-avenida-palace-lisbon.opus",
      "webFile": true,
-     "duration": 27.8,
+     "duration": 27.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 27.8,
+      "spriteUrl": "audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 28.02,
       "spritePublishedInRepo": true
      }
     }
@@ -1686,11 +1760,11 @@
     "ar": {
      "file": "audio/pt/pt-pestana-palace-lisbon.opus",
      "webFile": true,
-     "duration": 27.4,
+     "duration": 27.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
-      "spriteStartSec": 27.8,
-      "spriteEndSec": 55.2,
+      "spriteUrl": "audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 28.52,
+      "spriteEndSec": 55.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1746,11 +1820,11 @@
     "ar": {
      "file": "audio/pt/pt-pestana-palacio-do-freixo-porto.opus",
      "webFile": true,
-     "duration": 29.4,
+     "duration": 29.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
-      "spriteStartSec": 55.2,
-      "spriteEndSec": 84.6,
+      "spriteUrl": "audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 56.34,
+      "spriteEndSec": 85.66,
       "spritePublishedInRepo": true
      }
     }
@@ -1806,11 +1880,11 @@
     "ar": {
      "file": "audio/pt/pt-hotel-infante-sagres-porto.opus",
      "webFile": true,
-     "duration": 27.2,
+     "duration": 27.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
-      "spriteStartSec": 84.6,
-      "spriteEndSec": 111.8,
+      "spriteUrl": "audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 86.16,
+      "spriteEndSec": 113.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1866,11 +1940,11 @@
     "ar": {
      "file": "audio/pt/pt-reids-palace-madeira.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
-      "spriteStartSec": 111.8,
-      "spriteEndSec": 139.5,
+      "spriteUrl": "audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 113.82,
+      "spriteEndSec": 141.5,
       "spritePublishedInRepo": true
      }
     }
@@ -1926,11 +2000,11 @@
     "ar": {
      "file": "audio/pt/pt-vila-vita-parc-algarve.opus",
      "webFile": true,
-     "duration": 29.4,
+     "duration": 29.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
-      "spriteStartSec": 139.5,
-      "spriteEndSec": 168.9,
+      "spriteUrl": "audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 142.0,
+      "spriteEndSec": 171.36,
       "spritePublishedInRepo": true
      }
     }
@@ -1962,7 +2036,14 @@
     "المطبخ: مطبخ برتغالي إبداعي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.bocadolobo.com/en/inspiration-and-ideas/wp-content/uploads/2026/08/Belcanto_Ambiente_GrupoJoseAvillez_00001-1-682x1024.jpg",
+     "author": "www.bocadolobo.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.bocadolobo.com/en/inspiration-and-ideas/michelin-experiences-in-portugal/"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Portugal 2026",
@@ -1985,11 +2066,11 @@
     "ar": {
      "file": "audio/pt/pt-belcanto-lisbon.opus",
      "webFile": true,
-     "duration": 33.2,
+     "duration": 33.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
-      "spriteStartSec": 168.9,
-      "spriteEndSec": 202.1,
+      "spriteUrl": "audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 171.86,
+      "spriteEndSec": 204.98,
       "spritePublishedInRepo": true
      }
     }
@@ -2049,11 +2130,11 @@
     "ar": {
      "file": "audio/pt/pt-antiqvvm-porto.opus",
      "webFile": true,
-     "duration": 33.6,
+     "duration": 33.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
-      "spriteStartSec": 202.1,
-      "spriteEndSec": 235.7,
+      "spriteUrl": "audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 205.48,
+      "spriteEndSec": 239.04,
       "spritePublishedInRepo": true
      }
     }
@@ -2113,11 +2194,11 @@
     "ar": {
      "file": "audio/pt/pt-ocean-porches.opus",
      "webFile": true,
-     "duration": 30.3,
+     "duration": 30.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-3.opus.b64",
-      "spriteStartSec": 235.7,
-      "spriteEndSec": 266.0,
+      "spriteUrl": "audio/sprites/pt-3.opus.b64",
+      "spriteStartSec": 239.54,
+      "spriteEndSec": 269.78,
       "spritePublishedInRepo": true
      }
     }
@@ -2128,11 +2209,11 @@
   "ar": {
    "file": "audio/pt/country.opus",
    "webFile": true,
-   "duration": 31.6,
+   "duration": 31.52,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/pt-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 31.6,
+    "spriteUrl": "audio/sprites/pt-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 31.82,
     "spritePublishedInRepo": true
    }
   }

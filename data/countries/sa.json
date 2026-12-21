@@ -33,8 +33,7 @@
    "url": "https://whc.unesco.org/en/statesparties/sa"
   },
   {
-   "name": "سكان المناطق: تعداد السعودية 2022 (الهيئة العامة للإحصاء) كما في ملف المناطق المصدر",
-   "url": ""
+   "name": "سكان المناطق: تعداد السعودية 2022 (الهيئة العامة للإحصاء) كما في ملف المناطق المصدر"
   }
  ],
  "regions": [
@@ -113,15 +112,33 @@
     "ar": {
      "file": "audio/sa/region-makkah.opus",
      "webFile": true,
-     "duration": 13.8,
+     "duration": 13.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
-      "spriteStartSec": 39.3,
-      "spriteEndSec": 53.1,
+      "spriteUrl": "audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 40.04,
+      "spriteEndSec": 53.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Jabal al-Nour & Hira Cave — وزارة الحج والعمرة",
+     "url": "https://haj.gov.sa/en/Makkah-Al-Mukarramah/Sites-to-Visit-in-Makkah"
+    },
+    {
+     "name": "Jabal al-Nour & Hira Cave — Saudipedia",
+     "url": "https://saudipedia.com/en/jabal-al-nour"
+    },
+    {
+     "name": "Historic Jeddah (Al-Balad) — هيئة التراث",
+     "url": "https://heritage.moc.gov.sa/en/Heritage-Facts/Detail?id=fd6f2660-9b39-48b5-b42e-1ba2f871227f"
+    },
+    {
+     "name": "Historic Jeddah (Al-Balad) — Saudipedia",
+     "url": "https://saudipedia.com/en/historic-jeddah"
+    }
+   ]
   },
   {
    "name": "المدينة المنورة",
@@ -200,13 +217,31 @@
      "webFile": true,
      "duration": 15.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
-      "spriteStartSec": 53.1,
-      "spriteEndSec": 68.3,
+      "spriteUrl": "audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 54.3,
+      "spriteEndSec": 69.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hegra (Madain Salih) — UNESCO",
+     "url": "https://whc.unesco.org/en/decisions/1480"
+    },
+    {
+     "name": "Elephant Rock — Saudipedia",
+     "url": "https://saudipedia.com/en/elephant-rock-jabal-alfil"
+    },
+    {
+     "name": "Quba Mosque — Islamic Architectural Heritage",
+     "url": "https://www.islamicarchitecturalheritage.com/listings/masjid-quba"
+    },
+    {
+     "name": "Hejaz Railway Station and Museum — The Hejaz Railway",
+     "url": "https://www.thehejazrailway.com/medina-station"
+    }
+   ]
   },
   {
    "name": "الرياض",
@@ -283,15 +318,33 @@
     "ar": {
      "file": "audio/sa/region-riyadh.opus",
      "webFile": true,
-     "duration": 15.4,
+     "duration": 15.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
-      "spriteStartSec": 68.3,
-      "spriteEndSec": 83.7,
+      "spriteUrl": "audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 70.0,
+      "spriteEndSec": 85.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "At-Turaif District, Diriyah — UNESCO",
+     "url": "https://whc.unesco.org/en/list/1329"
+    },
+    {
+     "name": "Ushaiqer Heritage Village — Saudipedia",
+     "url": "https://saudipedia.com/en/ushayqir-heritage-village"
+    },
+    {
+     "name": "InterContinental Riyadh — الموقع الرسمي IHG",
+     "url": "https://www.ihg.com/intercontinental/hotels/ae/ar/riyadh/ruhha/hoteldetail"
+    },
+    {
+     "name": "The Ritz-Carlton, Riyadh — الموقع الرسمي",
+     "url": "https://www.ritzcarlton.com/ar/hotels/ruhrz-the-ritz-carlton-riyadh/overview/"
+    }
+   ]
   },
   {
    "name": "القصيم",
@@ -368,15 +421,33 @@
     "ar": {
      "file": "audio/sa/region-qassim.opus",
      "webFile": true,
-     "duration": 13.6,
+     "duration": 13.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
-      "spriteStartSec": 83.7,
-      "spriteEndSec": 97.3,
+      "spriteUrl": "audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 85.86,
+      "spriteEndSec": 99.42,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Al-Shinanah Tower — سعوديبيديا",
+     "url": "https://saudipedia.com/en/visual-icons-in-al-qassim-region"
+    },
+    {
+     "name": "Buraydah Water Tower — واس",
+     "url": "https://spa.gov.sa/N2697176"
+    },
+    {
+     "name": "Al-Bassam Heritage House — سعوديبيديا",
+     "url": "https://saudipedia.com/en/al-bassam-heritage-house"
+    },
+    {
+     "name": "Al-Musawkaf Traditional Market — هيئة التراث",
+     "url": "https://heritage.moc.gov.sa/Cultural-Location/Detail?id=DC98D7DF4FA849C2ABC3BFF9F0F102A1"
+    }
+   ]
   },
   {
    "name": "عسير",
@@ -453,15 +524,33 @@
     "ar": {
      "file": "audio/sa/region-asir.opus",
      "webFile": true,
-     "duration": 12.1,
+     "duration": 12.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
-      "spriteStartSec": 97.3,
-      "spriteEndSec": 109.4,
+      "spriteUrl": "audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 99.92,
+      "spriteEndSec": 111.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Green Mountain (Jabal Thera) — Saudipedia",
+     "url": "https://saudipedia.com/en/abha-city"
+    },
+    {
+     "name": "Habala Hanging Village — Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Alhabalah_in_Aseer.jpg"
+    },
+    {
+     "name": "Rijal Almaa Heritage Village — Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Rijal_Almaa_village_2021.jpg"
+    },
+    {
+     "name": "Shada Palace (White Palace) — Saudipedia",
+     "url": "https://saudipedia.com/en/shadda-palace"
+    }
+   ]
   },
   {
    "name": "تبوك",
@@ -538,15 +627,33 @@
     "ar": {
      "file": "audio/sa/region-tabuk.opus",
      "webFile": true,
-     "duration": 10.9,
+     "duration": 10.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
-      "spriteStartSec": 109.4,
-      "spriteEndSec": 120.3,
+      "spriteUrl": "audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 112.46,
+      "spriteEndSec": 123.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ancient Tayma & Bir Haddaj — UNESCO Tentative List",
+     "url": "https://whc.unesco.org/en/tentativelists/6575"
+    },
+    {
+     "name": "Ancient Tayma & Bir Haddaj — Saudi Archaeology",
+     "url": "https://saudi-archaeology.com/sites/tayma/"
+    },
+    {
+     "name": "Georgios G Shipwreck — Arab News",
+     "url": "https://www.arabnews.com/saudi-arabia/theplace-43-year-old-shipwreck-off-tabuk-now-a-saudi-tourist-attraction-1993386"
+    },
+    {
+     "name": "Georgios G Shipwreck — Wreck Boats",
+     "url": "https://wreck.boats/wreck/georgios-g-33608"
+    }
+   ]
   },
   {
    "name": "الشرقية",
@@ -623,15 +730,33 @@
     "ar": {
      "file": "audio/sa/region-eastern-province.opus",
      "webFile": true,
-     "duration": 12.7,
+     "duration": 12.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
-      "spriteStartSec": 120.3,
-      "spriteEndSec": 133.0,
+      "spriteUrl": "audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 123.84,
+      "spriteEndSec": 136.48,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Al-Qarah Mountain — Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Jabal_Qara,_al-Ahsa_(5)_(50619817793).jpg"
+    },
+    {
+     "name": "Tarout Castle — Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:PANO_20160923_170835.jpg"
+    },
+    {
+     "name": "King Abdulaziz Center for World Culture (Ithra) — Saudipedia",
+     "url": "https://saudipedia.com/en/ithra"
+    },
+    {
+     "name": "Al-Ahsa Oasis — UNESCO",
+     "url": "https://whc.unesco.org/en/decisions/7129"
+    }
+   ]
   },
   {
    "name": "حائل",
@@ -710,13 +835,31 @@
      "webFile": true,
      "duration": 13.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
-      "spriteStartSec": 133.0,
-      "spriteEndSec": 146.0,
+      "spriteUrl": "audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 136.98,
+      "spriteEndSec": 149.98,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Jubbah Rock Art (Jabal Umm Sinman) — UNESCO",
+     "url": "https://whc.unesco.org/en/list/1472"
+    },
+    {
+     "name": "A'arif Fort — أمانة منطقة حائل",
+     "url": "https://hail.gov.sa/ar/%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%AD%D8%A7%D8%A6%D9%84/%E2%80%8B%D8%AD%D8%A7%D8%A6%D9%84-%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A7"
+    },
+    {
+     "name": "Fayd Archaeological City — Saudipedia",
+     "url": "https://saudipedia.com/en/fayd-archaeological-city"
+    },
+    {
+     "name": "Fayd Archaeological City — UNESCO Tentative List",
+     "url": "https://whc.unesco.org/en/tentativelists/6577"
+    }
+   ]
   },
   {
    "name": "الباحة",
@@ -793,15 +936,25 @@
     "ar": {
      "file": "audio/sa/region-al-baha.opus",
      "webFile": true,
-     "duration": 11.8,
+     "duration": 11.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
-      "spriteStartSec": 146.0,
-      "spriteEndSec": 157.8,
+      "spriteUrl": "audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 150.48,
+      "spriteEndSec": 162.24,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Raghadan Forest — Visit Saudi",
+     "url": "https://www.visitsaudi.com/en/al-baha/attractions/raghadan-forest-in-al-baha"
+    },
+    {
+     "name": "Khairah Forest and Waterfall — SPA",
+     "url": "https://www.spa.gov.sa/en/N2373913"
+    }
+   ]
   },
   {
    "name": "جازان",
@@ -878,15 +1031,33 @@
     "ar": {
      "file": "audio/sa/region-jazan.opus",
      "webFile": true,
-     "duration": 10.7,
+     "duration": 10.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
-      "spriteStartSec": 157.8,
-      "spriteEndSec": 168.5,
+      "spriteUrl": "audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 162.74,
+      "spriteEndSec": 173.42,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Beit Al-Rifai — Saudipedia",
+     "url": "https://saudipedia.com/en/house-of-al-rifai"
+    },
+    {
+     "name": "Al-Qassar Heritage Village — Saudipedia",
+     "url": "https://saudipedia.com/en/al-qassar-heritage-village"
+    },
+    {
+     "name": "Al-Najdi Mosque — Saudipedia",
+     "url": "https://saudipedia.com/en/al-najdi-mosque"
+    },
+    {
+     "name": "Fayfa Mountains — Arab News",
+     "url": "https://www.arabnews.com/saudi-arabia/ksas-fayfa-mountains-a-scenic-delight-at-2000-meters-above-sea-level-2561016"
+    }
+   ]
   },
   {
    "name": "نجران",
@@ -963,15 +1134,29 @@
     "ar": {
      "file": "audio/sa/region-najran.opus",
      "webFile": true,
-     "duration": 11.7,
+     "duration": 11.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
-      "spriteStartSec": 168.5,
-      "spriteEndSec": 180.2,
+      "spriteUrl": "audio/sprites/sa-1.opus.b64",
+      "spriteStartSec": 173.92,
+      "spriteEndSec": 185.6,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Historic Emirate Palace, Najran — Saudipedia",
+     "url": "https://saudipedia.com/en/list-of-the-most-notable-historical-palaces-in-najran-province"
+    },
+    {
+     "name": "Najran Valley Dam — Najran Municipality",
+     "url": "https://www.najran.gov.sa/en/AboutNajran/TouristAttractions"
+    },
+    {
+     "name": "Park Inn by Radisson Najran — الموقع الرسمي راديسون",
+     "url": "https://www.radissonhotels.com/ar-ae/hotels/park-inn-najran"
+    }
+   ]
   },
   {
    "name": "الجوف",
@@ -1041,15 +1226,33 @@
     "ar": {
      "file": "audio/sa/region-al-jouf.opus",
      "webFile": true,
-     "duration": 12.0,
+     "duration": 11.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 12.0,
+      "spriteUrl": "audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 12.22,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Rajajil Columns — سعوديبيديا",
+     "url": "https://saudipedia.com/en/list-of-ten-archaeological-sites-in-al-jawf-province"
+    },
+    {
+     "name": "Kaf Palace (Ibn Shaalan Palace) — سعوديبيديا",
+     "url": "https://saudipedia.com/%D9%82%D8%B5%D8%B1-%D9%83%D8%A7%D9%81-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A"
+    },
+    {
+     "name": "Marid Castle — واس",
+     "url": "https://www.spa.gov.sa/en/N2451554"
+    },
+    {
+     "name": "Zaabal Castle — Visit Saudi",
+     "url": "https://www.visitsaudi.com/en/destinations/al-jouf/attractions/zaabal-castle-in-al-jouf"
+    }
+   ]
   },
   {
    "name": "الحدود الشمالية",
@@ -1119,15 +1322,33 @@
     "ar": {
      "file": "audio/sa/region-northern-borders.opus",
      "webFile": true,
-     "duration": 13.1,
+     "duration": 13.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
-      "spriteStartSec": 12.0,
-      "spriteEndSec": 25.1,
+      "spriteUrl": "audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 12.72,
+      "spriteEndSec": 25.76,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Old Emirate Palace, Arar — سعوديبيديا",
+     "url": "https://saudipedia.com/%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B9%D8%B1"
+    },
+    {
+     "name": "King Abdulaziz Palace, Linah — هيئة تطوير محمية الإمام تركي بن عبدالله الملكية",
+     "url": "https://itba.gov.sa/culture"
+    },
+    {
+     "name": "Al-Thulaymah Pool — Ajel",
+     "url": "https://ajel.sa/tourism/yv8iyg3ewn"
+    },
+    {
+     "name": "Hala Inn Arar — الموقع الرسمي",
+     "url": "https://halainnhotel.sa/"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -1186,20 +1407,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/edge-of-the-world.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 47.915,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/edge-of-the-world.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 48.215,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/edge-of-the-world.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.49,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/edge-of-the-world.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 13.79,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1263,20 +1488,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/at-turaif-diriyah.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 50.333,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/at-turaif-diriyah.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 48.715,
+      "spriteEndSec": 99.048,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/at-turaif-diriyah.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 14.358,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/at-turaif-diriyah.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 14.29,
+      "spriteEndSec": 28.648,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1336,20 +1565,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/murabba-palace.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 43.45,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/murabba-palace.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 99.548,
+      "spriteEndSec": 142.998,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/murabba-palace.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 10.706,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/murabba-palace.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 29.148,
+      "spriteEndSec": 39.854,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1391,10 +1624,6 @@
     {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Al_Masmak_Palace"
-    },
-    {
-     "name": "Visit Saudi",
-     "url": "https://www.visitsaudi.com/en/riyadh/attractions/al-masmak-fortress"
     }
    ],
    "stars": null,
@@ -1413,20 +1642,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/masmak-fortress.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 40.147,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/masmak-fortress.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 143.498,
+      "spriteEndSec": 183.645,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/masmak-fortress.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 11.445,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/masmak-fortress.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 40.354,
+      "spriteEndSec": 51.798,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1486,20 +1719,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/wadi-hanifa.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 47.45,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/wadi-hanifa.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 184.145,
+      "spriteEndSec": 231.595,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/wadi-hanifa.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 10.836,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/wadi-hanifa.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 52.298,
+      "spriteEndSec": 63.134,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1553,7 +1790,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Al-Haram_Mosque"
+     "url": "https://en.wikipedia.org/wiki/Masjid_al-Haram"
     }
    ],
    "stars": null,
@@ -1572,20 +1809,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/masjid-al-haram.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 50.612,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/masjid-al-haram.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 232.095,
+      "spriteEndSec": 282.707,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/masjid-al-haram.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.098,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/masjid-al-haram.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 63.634,
+      "spriteEndSec": 75.732,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1660,20 +1901,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/jabal-al-nour.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 46.612,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/jabal-al-nour.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 283.207,
+      "spriteEndSec": 329.82,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/jabal-al-nour.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.271,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/jabal-al-nour.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 76.232,
+      "spriteEndSec": 88.503,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1707,8 +1952,8 @@
     },
     {
      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AlBalad_CoralHouses.JPG?width=1200",
-     "author": "Jpatokal",
-     "license": "CC BY-SA",
+     "author": "User:Jpatokal",
+     "license": "CC BY-SA 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:AlBalad_CoralHouses.JPG"
     }
    ],
@@ -1742,20 +1987,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/historic-jeddah.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 54.938,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/historic-jeddah.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 330.32,
+      "spriteEndSec": 385.258,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/historic-jeddah.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 14.879,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/historic-jeddah.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 89.003,
+      "spriteEndSec": 103.882,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1832,20 +2081,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/shubra-palace.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 29.357,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/shubra-palace.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 385.758,
+      "spriteEndSec": 415.114,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/shubra-palace.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.532,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/shubra-palace.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 104.382,
+      "spriteEndSec": 116.914,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1922,20 +2175,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/king-fahd-fountain.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 58.519,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/king-fahd-fountain.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 415.614,
+      "spriteEndSec": 474.134,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/king-fahd-fountain.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.401,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/king-fahd-fountain.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 117.414,
+      "spriteEndSec": 130.815,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -1989,7 +2246,7 @@
    "sources": [
     {
      "name": "UNESCO",
-     "url": "http://whc.unesco.org/en/decisions/1480"
+     "url": "https://whc.unesco.org/en/decisions/1480"
     },
     {
      "name": "Wikipedia",
@@ -2012,20 +2269,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/hegra.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 42.008,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/hegra.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 474.634,
+      "spriteEndSec": 516.641,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/hegra.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 14.618,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/hegra.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 131.315,
+      "spriteEndSec": 145.933,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2098,20 +2359,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/prophets-mosque.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 39.682,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/prophets-mosque.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 517.141,
+      "spriteEndSec": 556.823,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/prophets-mosque.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.358,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/prophets-mosque.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 146.433,
+      "spriteEndSec": 158.791,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2188,20 +2453,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/elephant-rock.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 51.45,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/elephant-rock.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 557.323,
+      "spriteEndSec": 608.773,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/elephant-rock.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 14.053,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/elephant-rock.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 159.291,
+      "spriteEndSec": 173.344,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2278,20 +2547,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/quba-mosque.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 49.589,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/quba-mosque.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 609.273,
+      "spriteEndSec": 658.862,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/quba-mosque.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 9.488,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/quba-mosque.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 173.844,
+      "spriteEndSec": 183.332,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2355,20 +2628,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/al-shinanah-tower.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 48.242,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-shinanah-tower.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 659.362,
+      "spriteEndSec": 707.604,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/al-shinanah-tower.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.879,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-shinanah-tower.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 183.832,
+      "spriteEndSec": 196.712,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2432,20 +2709,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/buraydah-water-tower.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 47.31,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/buraydah-water-tower.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 708.104,
+      "spriteEndSec": 755.414,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/buraydah-water-tower.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.184,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/buraydah-water-tower.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 197.212,
+      "spriteEndSec": 210.395,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2509,20 +2790,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/al-bassam-house.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 50.984,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-bassam-house.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 755.914,
+      "spriteEndSec": 806.899,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/al-bassam-house.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 14.879,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-bassam-house.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 210.895,
+      "spriteEndSec": 225.775,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2586,20 +2871,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/al-musawkaf-market.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 49.73,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-musawkaf-market.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 807.399,
+      "spriteEndSec": 857.129,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/al-musawkaf-market.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 14.314,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-musawkaf-market.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 226.275,
+      "spriteEndSec": 240.589,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2623,7 +2912,14 @@
     "تضم 33 دكاناً حول ساحة سوق المجلس",
     "فيها قصر باهلة من القرن العاشر الهجري ومدرسة ابن دخيل من عام 1313هـ"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.islamicarchitecturalheritage.com/wp-content/uploads/2020/09/al-mithnab-traditional-town.jpg",
+     "author": "IRCICA / Islamic Architectural Heritage",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.islamicarchitecturalheritage.com/listings/al-mithnab-traditional-town"
+    }
+   ],
    "sources": [
     {
      "name": "سعوديبيديا",
@@ -2651,20 +2947,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/al-mudhnab-heritage-village.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 49.915,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-mudhnab-heritage-village.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 857.629,
+      "spriteEndSec": 907.543,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/al-mudhnab-heritage-village.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 15.01,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-mudhnab-heritage-village.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 241.089,
+      "spriteEndSec": 256.099,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2736,20 +3036,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/jabal-al-qarah.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 50.519,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/jabal-al-qarah.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 908.043,
+      "spriteEndSec": 958.563,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/jabal-al-qarah.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.314,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/jabal-al-qarah.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 256.599,
+      "spriteEndSec": 269.913,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2809,20 +3113,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/qasr-ibrahim-al-ahsa.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 45.264,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/qasr-ibrahim-al-ahsa.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 959.063,
+      "spriteEndSec": 1004.326,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/qasr-ibrahim-al-ahsa.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.14,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/qasr-ibrahim-al-ahsa.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 270.413,
+      "spriteEndSec": 283.553,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2894,20 +3202,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/tarout-castle.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 46.426,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/tarout-castle.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 1004.826,
+      "spriteEndSec": 1051.253,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/tarout-castle.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.662,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/tarout-castle.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 284.053,
+      "spriteEndSec": 296.715,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -2983,20 +3295,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/ithra-dhahran.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 36.845,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/ithra-dhahran.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 1051.753,
+      "spriteEndSec": 1088.598,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/ithra-dhahran.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 15.662,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/ithra-dhahran.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 297.215,
+      "spriteEndSec": 312.877,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -3056,20 +3372,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/green-mountain-abha.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 48.008,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/green-mountain-abha.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 1089.098,
+      "spriteEndSec": 1137.105,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/green-mountain-abha.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 11.402,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/green-mountain-abha.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 313.377,
+      "spriteEndSec": 324.779,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -3129,20 +3449,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/jabal-sawda.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 47.078,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/jabal-sawda.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 1137.605,
+      "spriteEndSec": 1184.683,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/jabal-sawda.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.49,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/jabal-sawda.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 325.279,
+      "spriteEndSec": 338.769,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -3202,20 +3526,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/habala-village.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 44.519,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/habala-village.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 1185.183,
+      "spriteEndSec": 1229.702,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/habala-village.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.053,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/habala-village.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 339.269,
+      "spriteEndSec": 351.322,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -3287,20 +3615,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/rijal-almaa.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 39.403,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/rijal-almaa.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 1230.202,
+      "spriteEndSec": 1269.605,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/rijal-almaa.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.49,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/rijal-almaa.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 351.822,
+      "spriteEndSec": 365.312,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -3327,9 +3659,9 @@
    "images": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/%D9%82%D8%B5%D8%B1_%D8%B4%D8%AF%D8%A72.jpg/960px-%D9%82%D8%B5%D8%B1_%D8%B4%D8%AF%D8%A72.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-     "author": "Wikipedia",
-     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
-     "sourcePage": "https://en.wikipedia.org/wiki/Shadda_Palace"
+     "author": "Heritage Commission",
+     "license": "CC BY-SA 4.0",
+     "sourcePage": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%B4%D8%AF%D8%A72.jpg"
     }
    ],
    "sources": [
@@ -3359,20 +3691,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/shada-palace-abha.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 36.566,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/shada-palace-abha.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-1.opus.b64",
+      "spriteStartSec": 1270.105,
+      "spriteEndSec": 1306.671,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/shada-palace-abha.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.794,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/shada-palace-abha.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-1.opus.b64",
+      "spriteStartSec": 365.812,
+      "spriteEndSec": 378.606,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -3424,7 +3760,7 @@
     },
     {
      "name": "Wikipedia",
-     "url": "http://en.wikipedia.org/wiki/Teima"
+     "url": "https://en.wikipedia.org/wiki/Tayma"
     },
     {
      "name": "Saudi Archaeology",
@@ -3447,20 +3783,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/tayma-bir-haddaj.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 34.798,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/tayma-bir-haddaj.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 35.098,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/tayma-bir-haddaj.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 15.836,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/tayma-bir-haddaj.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 16.136,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -3520,20 +3860,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/georgios-g-wreck.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 48.938,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/georgios-g-wreck.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 35.598,
+      "spriteEndSec": 84.536,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/georgios-g-wreck.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 11.879,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/georgios-g-wreck.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 16.636,
+      "spriteEndSec": 28.515,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -3608,20 +3952,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/tabuk-castle.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 40.473,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/tabuk-castle.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 85.036,
+      "spriteEndSec": 125.509,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/tabuk-castle.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 10.879,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/tabuk-castle.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 29.015,
+      "spriteEndSec": 39.895,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -3696,20 +4044,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/maghair-shuayb.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 54.752,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/maghair-shuayb.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 126.009,
+      "spriteEndSec": 180.761,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/maghair-shuayb.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 14.575,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/maghair-shuayb.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 40.395,
+      "spriteEndSec": 54.97,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -3774,20 +4126,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/wadi-al-disah.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 36.891,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/wadi-al-disah.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 181.261,
+      "spriteEndSec": 218.153,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/wadi-al-disah.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 14.792,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/wadi-al-disah.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 55.47,
+      "spriteEndSec": 70.262,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -3851,20 +4207,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/jubbah-rock-art.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 56.287,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/jubbah-rock-art.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 218.653,
+      "spriteEndSec": 274.939,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/jubbah-rock-art.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 14.879,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/jubbah-rock-art.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 70.762,
+      "spriteEndSec": 85.641,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -3924,20 +4284,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/qishlah-palace.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 51.171,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/qishlah-palace.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 275.439,
+      "spriteEndSec": 326.61,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/qishlah-palace.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 11.445,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/qishlah-palace.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 86.141,
+      "spriteEndSec": 97.586,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -4001,20 +4365,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/aarif-fort.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 43.124,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/aarif-fort.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 327.11,
+      "spriteEndSec": 370.234,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/aarif-fort.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 10.053,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/aarif-fort.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 98.086,
+      "spriteEndSec": 108.139,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -4049,7 +4417,7 @@
    "sources": [
     {
      "name": "سعوديبيديا",
-     "url": "https://saudipedia.com/قصر-الإمارة-القديم-في-عرعر"
+     "url": "https://saudipedia.com/%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B9%D8%B1"
     },
     {
      "name": "Wikipedia",
@@ -4072,20 +4440,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/old-emirate-palace-arar.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 53.961,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/old-emirate-palace-arar.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 370.734,
+      "spriteEndSec": 424.695,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/old-emirate-palace-arar.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.445,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/old-emirate-palace-arar.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 108.639,
+      "spriteEndSec": 122.084,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -4144,20 +4516,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/king-abdulaziz-palace-linah.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 37.868,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/king-abdulaziz-palace-linah.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 425.195,
+      "spriteEndSec": 463.063,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/king-abdulaziz-palace-linah.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 14.01,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/king-abdulaziz-palace-linah.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 122.584,
+      "spriteEndSec": 136.594,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -4216,20 +4592,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/zubala-archaeological-site.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 47.078,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/zubala-archaeological-site.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 463.563,
+      "spriteEndSec": 510.641,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/zubala-archaeological-site.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 17.227,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/zubala-archaeological-site.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 137.094,
+      "spriteEndSec": 154.321,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -4289,20 +4669,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/ottoman-fort-farasan.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 49.961,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/ottoman-fort-farasan.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 511.141,
+      "spriteEndSec": 561.102,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/ottoman-fort-farasan.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.662,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/ottoman-fort-farasan.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 154.821,
+      "spriteEndSec": 167.483,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -4372,20 +4756,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/beit-al-rifai-farasan.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 43.171,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/beit-al-rifai-farasan.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 561.602,
+      "spriteEndSec": 604.773,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/beit-al-rifai-farasan.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.053,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/beit-al-rifai-farasan.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 167.983,
+      "spriteEndSec": 180.036,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -4445,20 +4833,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/al-qassar-village-farasan.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 51.496,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-qassar-village-farasan.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 605.273,
+      "spriteEndSec": 656.769,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/al-qassar-village-farasan.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 11.879,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-qassar-village-farasan.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 180.536,
+      "spriteEndSec": 192.416,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -4524,20 +4916,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/al-najdi-mosque-farasan.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 39.775,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-najdi-mosque-farasan.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 657.269,
+      "spriteEndSec": 697.044,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/al-najdi-mosque-farasan.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 11.445,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-najdi-mosque-farasan.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 192.916,
+      "spriteEndSec": 204.36,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -4609,20 +5005,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/bir-hima-najran.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 42.938,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/bir-hima-najran.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 697.544,
+      "spriteEndSec": 740.482,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/bir-hima-najran.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 15.01,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/bir-hima-najran.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 204.86,
+      "spriteEndSec": 219.87,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -4676,20 +5076,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/imarah-palace-najran.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 52.938,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/imarah-palace-najran.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 740.982,
+      "spriteEndSec": 793.92,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/imarah-palace-najran.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.053,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/imarah-palace-najran.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 220.37,
+      "spriteEndSec": 232.423,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -4755,20 +5159,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/al-ukhdood-najran.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 49.589,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-ukhdood-najran.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 794.42,
+      "spriteEndSec": 844.009,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/al-ukhdood-najran.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 10.227,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-ukhdood-najran.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 232.923,
+      "spriteEndSec": 243.151,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -4829,23 +5237,28 @@
    "audio": {
     "ar": {
      "file": "audio/sa/jabal-shada.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 35.636,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/jabal-shada.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 844.509,
+      "spriteEndSec": 880.145,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/jabal-shada.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.49,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/jabal-shada.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 243.651,
+      "spriteEndSec": 257.141,
+      "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "raghadan-forest",
@@ -4901,23 +5314,28 @@
    "audio": {
     "ar": {
      "file": "audio/sa/raghadan-forest.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 39.45,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/raghadan-forest.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 880.645,
+      "spriteEndSec": 920.094,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/raghadan-forest.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 10.271,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/raghadan-forest.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 257.641,
+      "spriteEndSec": 267.911,
+      "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "thee-ain-village",
@@ -4961,7 +5379,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "http://en.wikipedia.org/wiki/Thee_Ain"
+     "url": "https://en.wikipedia.org/wiki/Thee_Ain"
     }
    ],
    "stars": null,
@@ -4980,20 +5398,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/thee-ain-village.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 54.054,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/thee-ain-village.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 920.594,
+      "spriteEndSec": 974.648,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/thee-ain-village.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.618,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/thee-ain-village.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 268.411,
+      "spriteEndSec": 282.03,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -5057,20 +5479,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/rajajil-columns.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 47.915,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/rajajil-columns.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 975.148,
+      "spriteEndSec": 1023.063,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/rajajil-columns.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.879,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/rajajil-columns.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 282.53,
+      "spriteEndSec": 295.409,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -5128,20 +5554,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/kaf-palace.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 49.682,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/kaf-palace.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 1023.563,
+      "spriteEndSec": 1073.245,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/kaf-palace.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.532,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/kaf-palace.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 295.909,
+      "spriteEndSec": 309.441,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -5205,20 +5635,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/marid-castle.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 44.752,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/marid-castle.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 1073.745,
+      "spriteEndSec": 1118.497,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/marid-castle.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 14.227,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/marid-castle.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 309.941,
+      "spriteEndSec": 324.168,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -5285,20 +5719,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/jabal-thawr.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 52.519,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/jabal-thawr.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 1118.997,
+      "spriteEndSec": 1171.517,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/jabal-thawr.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.184,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/jabal-thawr.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 324.668,
+      "spriteEndSec": 336.852,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -5375,20 +5813,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/mount-arafat.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 56.24,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/mount-arafat.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 1172.017,
+      "spriteEndSec": 1228.257,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/mount-arafat.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 11.14,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/mount-arafat.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 337.352,
+      "spriteEndSec": 348.492,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -5461,20 +5903,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/abraj-al-bait.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 55.822,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/abraj-al-bait.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 1228.757,
+      "spriteEndSec": 1284.579,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/abraj-al-bait.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.966,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/abraj-al-bait.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 348.992,
+      "spriteEndSec": 361.958,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -5541,20 +5987,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/al-hada.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 36.287,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-hada.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-2.opus.b64",
+      "spriteStartSec": 1285.079,
+      "spriteEndSec": 1321.365,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/al-hada.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 14.227,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-hada.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-2.opus.b64",
+      "spriteStartSec": 362.458,
+      "spriteEndSec": 376.685,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -5631,20 +6081,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/al-shafa.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 48.519,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-shafa.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 48.819,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/al-shafa.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.01,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-shafa.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 12.31,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -5725,20 +6179,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/al-rahmah-mosque.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 39.124,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-rahmah-mosque.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 49.319,
+      "spriteEndSec": 88.443,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/al-rahmah-mosque.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 15.618,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-rahmah-mosque.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 12.81,
+      "spriteEndSec": 28.428,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -5813,20 +6271,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/nassif-house.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 33.31,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/nassif-house.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 88.943,
+      "spriteEndSec": 122.253,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/nassif-house.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.01,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/nassif-house.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 28.928,
+      "spriteEndSec": 40.938,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -5899,20 +6361,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/mount-uhud.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 57.915,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/mount-uhud.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 122.753,
+      "spriteEndSec": 180.668,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/mount-uhud.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 11.271,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/mount-uhud.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 41.438,
+      "spriteEndSec": 52.709,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -5966,7 +6432,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Masjid_al-Qiblatain"
+     "url": "https://en.wikipedia.org/wiki/Masjid_al-Qiblatayn"
     }
    ],
    "stars": null,
@@ -5985,20 +6451,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/masjid-al-qiblatain.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 35.078,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/masjid-al-qiblatain.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 181.168,
+      "spriteEndSec": 216.246,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/masjid-al-qiblatain.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 11.097,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/masjid-al-qiblatain.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 53.209,
+      "spriteEndSec": 64.306,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -6067,20 +6537,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/hejaz-railway-museum.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 45.636,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/hejaz-railway-museum.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 216.746,
+      "spriteEndSec": 262.381,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/hejaz-railway-museum.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.879,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/hejaz-railway-museum.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 64.806,
+      "spriteEndSec": 77.685,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -6157,20 +6631,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/alula-old-town.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 51.078,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/alula-old-town.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 262.881,
+      "spriteEndSec": 313.959,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/alula-old-town.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 15.01,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/alula-old-town.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 78.185,
+      "spriteEndSec": 93.195,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -6224,11 +6702,11 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Dedanites"
+     "url": "https://en.wikipedia.org/wiki/Lihyan"
     },
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/al-Ula"
+     "url": "https://en.wikipedia.org/wiki/Al-Ula"
     }
    ],
    "stars": null,
@@ -6247,20 +6725,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/dadan.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 55.496,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/dadan.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 314.459,
+      "spriteEndSec": 369.955,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/dadan.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.227,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/dadan.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 93.695,
+      "spriteEndSec": 106.922,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -6333,20 +6815,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/khaybar.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 43.543,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/khaybar.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 370.455,
+      "spriteEndSec": 413.998,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/khaybar.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.227,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/khaybar.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 107.422,
+      "spriteEndSec": 119.649,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -6405,20 +6891,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/yanbu-old-town.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 33.775,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/yanbu-old-town.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 414.498,
+      "spriteEndSec": 448.273,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/yanbu-old-town.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.749,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/yanbu-old-town.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 120.149,
+      "spriteEndSec": 132.898,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -6493,20 +6983,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/al-khabra-heritage-town.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 42.426,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-khabra-heritage-town.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 448.773,
+      "spriteEndSec": 491.199,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/al-khabra-heritage-town.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 14.01,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-khabra-heritage-town.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 133.398,
+      "spriteEndSec": 147.408,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -6569,20 +7063,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/hasat-al-nasla.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 52.333,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/hasat-al-nasla.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 491.699,
+      "spriteEndSec": 544.032,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/hasat-al-nasla.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 15.749,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/hasat-al-nasla.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 147.908,
+      "spriteEndSec": 163.657,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -6641,20 +7139,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/al-ghada-park.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 54.473,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-ghada-park.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 544.532,
+      "spriteEndSec": 599.005,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/al-ghada-park.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.227,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-ghada-park.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 164.157,
+      "spriteEndSec": 177.384,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -6731,20 +7233,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/wadi-al-rummah.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 38.519,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/wadi-al-rummah.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 599.505,
+      "spriteEndSec": 638.025,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/wadi-al-rummah.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.618,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/wadi-al-rummah.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 177.884,
+      "spriteEndSec": 191.503,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -6792,7 +7298,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9_%D9%84%D9%84%D8%AA%D9%85%D9%88%D8%B1"
+     "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D9%86%D9%81%D8%A7%D9%84_%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A_%D9%84%D9%84%D8%AA%D9%85%D9%88%D8%B1"
     },
     {
      "name": "Buraydah Carnival",
@@ -6815,20 +7321,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/buraydah-date-market.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 43.543,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/buraydah-date-market.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 638.525,
+      "spriteEndSec": 682.067,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/buraydah-date-market.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.575,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/buraydah-date-market.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 192.003,
+      "spriteEndSec": 205.578,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -6893,20 +7403,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/jabal-tamiyyah.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 42.798,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/jabal-tamiyyah.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 682.567,
+      "spriteEndSec": 725.366,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/jabal-tamiyyah.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.966,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/jabal-tamiyyah.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 206.078,
+      "spriteEndSec": 220.044,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -6977,20 +7491,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/ushaiqer-heritage-village.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 57.357,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/ushaiqer-heritage-village.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 725.866,
+      "spriteEndSec": 783.222,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/ushaiqer-heritage-village.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 14.01,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/ushaiqer-heritage-village.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 220.544,
+      "spriteEndSec": 234.554,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -7063,20 +7581,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/kingdom-centre.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 56.333,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/kingdom-centre.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 783.722,
+      "spriteEndSec": 840.056,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/kingdom-centre.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 9.923,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/kingdom-centre.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 235.054,
+      "spriteEndSec": 244.977,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -7153,20 +7675,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/al-ahsa-oasis.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 50.938,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-ahsa-oasis.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 840.556,
+      "spriteEndSec": 891.494,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/al-ahsa-oasis.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 16.053,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-ahsa-oasis.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 245.477,
+      "spriteEndSec": 261.53,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -7231,20 +7757,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/al-muftaha-village.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 43.543,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-muftaha-village.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 891.994,
+      "spriteEndSec": 935.536,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/al-muftaha-village.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.227,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-muftaha-village.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 262.03,
+      "spriteEndSec": 274.257,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -7269,7 +7799,14 @@
     "فيه عين ماء وبساتين نخيل",
     "قد يكون الوصول إليه مقيداً بتصاريح"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://hersaudiarabiaadventures.com/wp-content/uploads/2025/11/wadi-tayyeb-esm_6.webp",
+     "author": "hersaudiarabiaadventures.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://hersaudiarabiaadventures.com/wadi-tayyib-al-ism/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -7292,20 +7829,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/wadi-tayyib-al-ism.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 44.426,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/wadi-tayyib-al-ism.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 936.036,
+      "spriteEndSec": 980.462,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/wadi-tayyib-al-ism.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.098,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/wadi-tayyib-al-ism.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 274.757,
+      "spriteEndSec": 286.855,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -7380,20 +7921,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/fayd-archaeological-site.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 37.961,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/fayd-archaeological-site.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 980.962,
+      "spriteEndSec": 1018.924,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/fayd-archaeological-site.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.14,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/fayd-archaeological-site.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 287.355,
+      "spriteEndSec": 300.495,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -7418,7 +7963,14 @@
     "فيها مصفاة مستطيلة ودرج عرضه 6.5 متر",
     "من منشآت العصر العباسي قرب رفحاء"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.okaz.com.sa/uploads/images/2021/04/09/1771290.jpeg",
+     "author": "www.okaz.com.sa",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.okaz.com.sa/news/na/2064570"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -7445,20 +7997,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/al-thulaymah-pool.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 39.124,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-thulaymah-pool.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 1019.424,
+      "spriteEndSec": 1058.548,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/al-thulaymah-pool.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 11.923,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/al-thulaymah-pool.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 300.995,
+      "spriteEndSec": 312.918,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -7506,7 +8062,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Fifa_Mountains"
+     "url": "https://en.wikipedia.org/wiki/Fayfa_Mountains"
     },
     {
      "name": "Arab News",
@@ -7529,23 +8085,28 @@
    "audio": {
     "ar": {
      "file": "audio/sa/fayfa-mountains.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 50.24,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/fayfa-mountains.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 1059.048,
+      "spriteEndSec": 1109.288,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/fayfa-mountains.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 13.271,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/fayfa-mountains.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 313.418,
+      "spriteEndSec": 326.689,
+      "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "wadi-lajab",
@@ -7613,20 +8174,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/wadi-lajab.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 37.775,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/wadi-lajab.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 1109.788,
+      "spriteEndSec": 1147.563,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/wadi-lajab.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 15.749,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/wadi-lajab.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 327.189,
+      "spriteEndSec": 342.938,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -7685,20 +8250,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/najran-valley-dam.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 53.31,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/najran-valley-dam.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 1148.063,
+      "spriteEndSec": 1201.373,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/najran-valley-dam.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 12.794,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/najran-valley-dam.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 343.438,
+      "spriteEndSec": 356.232,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -7757,20 +8326,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/khairah-forest.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 51.636,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/khairah-forest.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 1201.873,
+      "spriteEndSec": 1253.509,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/khairah-forest.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 14.14,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/khairah-forest.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 356.732,
+      "spriteEndSec": 370.872,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -7845,20 +8418,24 @@
    "audio": {
     "ar": {
      "file": "audio/sa/zaabal-castle.ar.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 45.962,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/zaabal-castle.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-ar-3.opus.b64",
+      "spriteStartSec": 1254.009,
+      "spriteEndSec": 1299.971,
+      "spritePublishedInRepo": true
      }
     },
     "en": {
      "file": "audio/sa/zaabal-castle.en.opus",
-     "duration": null,
+     "webFile": true,
+     "duration": 14.14,
      "web": {
-      "individualFileUrl": null,
-      "note": "Saudi code references relative audio/<id>[.en].mp3 and files are tracked in the local repo, but audio/ is NOT published: verified 404 on github.io (audio/index.json and audio/edge-of-the-world.mp3) and on jsDelivr, while the site itself and update.json return 200.",
-      "documentedButUnpublishedUrl": "https://osama-t-alosaimi.github.io/saudi-tourism-app/audio/zaabal-castle.en.mp3"
+      "spriteUrl": "audio/sprites/sa-lm-en-3.opus.b64",
+      "spriteStartSec": 371.372,
+      "spriteEndSec": 385.512,
+      "spritePublishedInRepo": true
      }
     }
    }
@@ -7918,11 +8495,11 @@
     "ar": {
      "file": "audio/sa/intercontinental-riyadh.opus",
      "webFile": true,
-     "duration": 18.7,
+     "duration": 18.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
-      "spriteStartSec": 25.1,
-      "spriteEndSec": 43.8,
+      "spriteUrl": "audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 26.26,
+      "spriteEndSec": 44.9,
       "spritePublishedInRepo": true
      }
     }
@@ -7964,7 +8541,7 @@
     },
     {
      "name": "Wikimedia Commons",
-     "url": "https://commons.wikimedia.org/wiki/Category:Ritz-Carlton,_Riyadh"
+     "url": "https://commons.wikimedia.org/wiki/File:Ritz-Carlton_driveway,_Riyadh.jpg"
     }
    ],
    "stars": 5,
@@ -7991,11 +8568,11 @@
     "ar": {
      "file": "audio/sa/ritz-carlton-riyadh.opus",
      "webFile": true,
-     "duration": 18.1,
+     "duration": 18.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
-      "spriteStartSec": 43.8,
-      "spriteEndSec": 61.9,
+      "spriteUrl": "audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 45.4,
+      "spriteEndSec": 63.44,
       "spritePublishedInRepo": true
      }
     }
@@ -8055,11 +8632,11 @@
     "ar": {
      "file": "audio/sa/hyatt-regency-riyadh-olaya.opus",
      "webFile": true,
-     "duration": 17.1,
+     "duration": 17.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
-      "spriteStartSec": 61.9,
-      "spriteEndSec": 79.0,
+      "spriteUrl": "audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 63.94,
+      "spriteEndSec": 80.98,
       "spritePublishedInRepo": true
      }
     }
@@ -8073,8 +8650,8 @@
    "region": "الرياض",
    "city": "الرياض",
    "category": "فندق",
-   "lat": 24.7136,
-   "lng": 46.6753,
+   "lat": 24.711316,
+   "lng": 46.674218,
    "summary": "فندق فاخر داخل برج المملكة الشهير في العاصمة، يجمع التراث السعودي والفخامة العصرية بحسب موقعه الرسمي.",
    "description": "فندق فاخر داخل برج المملكة الشهير في العاصمة، يجمع التراث السعودي والفخامة العصرية بحسب موقعه الرسمي.",
    "history": null,
@@ -8083,8 +8660,8 @@
    "images": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kingdom_Centre_Tower_%28xiquinhosilva%29_-_Flickr.jpg/500px-Kingdom_Centre_Tower_%28xiquinhosilva%29_-_Flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260902093116",
-     "author": "Xiquinho Silva",
-     "license": "CC BY (شرط النسب كما في صفحة الملف)",
+     "author": "xiquinhosilva",
+     "license": "CC BY 4.0",
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre_Tower_(xiquinhosilva)_-_Flickr.jpg"
     }
    ],
@@ -8111,16 +8688,16 @@
    "summaryEn": "A luxury hotel inside Riyadh's famous Kingdom Centre, blending Saudi heritage with modern luxury.",
    "cityEn": "Riyadh",
    "regionEn": "Riyadh",
-   "coordNote": "تقريبية على مستوى المدينة",
+   "coordNote": "إحداثيات موثقة من المصدر الرسمي: https://www.fourseasons.com/riyadh/",
    "audio": {
     "ar": {
      "file": "audio/sa/four-seasons-riyadh-kingdom-centre.opus",
      "webFile": true,
-     "duration": 21.3,
+     "duration": 21.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
-      "spriteStartSec": 79.0,
-      "spriteEndSec": 100.3,
+      "spriteUrl": "audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 81.48,
+      "spriteEndSec": 102.76,
       "spritePublishedInRepo": true
      }
     }
@@ -8134,8 +8711,8 @@
    "region": "الرياض",
    "city": "الرياض",
    "category": "فندق",
-   "lat": 24.7136,
-   "lng": 46.6753,
+   "lat": 24.8082236,
+   "lng": 46.7167582,
    "summary": "فندق خمس نجوم في بوابة الأعمال قرب مطار الملك خالد بحسب أكور.",
    "description": "فندق خمس نجوم في بوابة الأعمال قرب مطار الملك خالد بحسب أكور.",
    "history": null,
@@ -8178,16 +8755,16 @@
    "summaryEn": "A five-star hotel in the Business Gate near King Khalid International Airport.",
    "cityEn": "Riyadh",
    "regionEn": "Riyadh",
-   "coordNote": "تقريبية على مستوى المدينة",
+   "coordNote": "إحداثيات موثقة من المصدر الرسمي: https://all.accor.com/hotel/A7X6/index.en.shtml",
    "audio": {
     "ar": {
      "file": "audio/sa/fairmont-riyadh.opus",
      "webFile": true,
-     "duration": 13.2,
+     "duration": 13.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
-      "spriteStartSec": 100.3,
-      "spriteEndSec": 113.5,
+      "spriteUrl": "audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 103.26,
+      "spriteEndSec": 116.42,
       "spritePublishedInRepo": true
      }
     }
@@ -8246,11 +8823,11 @@
     "ar": {
      "file": "audio/sa/intercontinental-taif.opus",
      "webFile": true,
-     "duration": 24.7,
+     "duration": 24.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
-      "spriteStartSec": 113.5,
-      "spriteEndSec": 138.2,
+      "spriteUrl": "audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 116.92,
+      "spriteEndSec": 141.56,
       "spritePublishedInRepo": true
      }
     }
@@ -8271,7 +8848,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://bynder.onthebeach.co.uk/cdn-cgi/image/width=1400,quality=80,fit=cover,format=auto/m/4d1672676381ecf8/original/InterContinental-Jeddah-Saudi-Arabia-JEDDAH-Lobby-10.jpg",
+     "author": "www.onthebeach.ie",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.onthebeach.ie/hotels/saudi-arabia/jeddah/intercontinental-jeddah"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي IHG",
@@ -8303,11 +8887,11 @@
     "ar": {
      "file": "audio/sa/intercontinental-jeddah.opus",
      "webFile": true,
-     "duration": 16.8,
+     "duration": 16.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
-      "spriteStartSec": 138.2,
-      "spriteEndSec": 155.0,
+      "spriteUrl": "audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 142.06,
+      "spriteEndSec": 158.78,
       "spritePublishedInRepo": true
      }
     }
@@ -8372,9 +8956,9 @@
      "webFile": true,
      "duration": 16.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
-      "spriteStartSec": 155.0,
-      "spriteEndSec": 171.6,
+      "spriteUrl": "audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 159.28,
+      "spriteEndSec": 175.88,
       "spritePublishedInRepo": true
      }
     }
@@ -8431,11 +9015,11 @@
     "ar": {
      "file": "audio/sa/rosewood-jeddah.opus",
      "webFile": true,
-     "duration": 12.5,
+     "duration": 12.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
-      "spriteStartSec": 171.6,
-      "spriteEndSec": 184.1,
+      "spriteUrl": "audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 176.38,
+      "spriteEndSec": 188.86,
       "spritePublishedInRepo": true
      }
     }
@@ -8456,7 +9040,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://zadtravelagency.com/media/hotels/makkah-clock-royal-tower-fairmont.png",
+     "author": "zadtravelagency.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://zadtravelagency.com/packages"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي",
@@ -8490,11 +9081,11 @@
     "ar": {
      "file": "audio/sa/fairmont-makkah-clock-royal-tower.opus",
      "webFile": true,
-     "duration": 18.5,
+     "duration": 18.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-2.opus.b64",
-      "spriteStartSec": 184.1,
-      "spriteEndSec": 202.6,
+      "spriteUrl": "audio/sprites/sa-2.opus.b64",
+      "spriteStartSec": 189.36,
+      "spriteEndSec": 207.84,
       "spritePublishedInRepo": true
      }
     }
@@ -8554,9 +9145,9 @@
      "webFile": true,
      "duration": 22.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 22.6,
+      "spriteUrl": "audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 22.9,
       "spritePublishedInRepo": true
      }
     }
@@ -8577,7 +9168,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://assets.hiltonstatic.com/hilton-asset-cache/image/upload/c_fill,w_768,h_440,q_80,f_auto,g_auto/Imagery/Property%20Photography/Waldorf%20Astoria/J/JEDWAWA/JEDWA_Night%20Exterior%20Cluster%201.jpg",
+     "author": "www.hilton.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.hilton.com/uk/hotels/jedwawa-waldorf-astoria-jeddah-qasr-al-sharq/gallery/"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي هيلتون",
@@ -8607,11 +9205,11 @@
     "ar": {
      "file": "audio/sa/waldorf-astoria-jeddah-qasr-al-sharq.opus",
      "webFile": true,
-     "duration": 14.3,
+     "duration": 14.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
-      "spriteStartSec": 22.6,
-      "spriteEndSec": 36.9,
+      "spriteUrl": "audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 23.4,
+      "spriteEndSec": 37.64,
       "spritePublishedInRepo": true
      }
     }
@@ -8668,11 +9266,11 @@
     "ar": {
      "file": "audio/sa/anwar-al-madinah-movenpick.opus",
      "webFile": true,
-     "duration": 17.2,
+     "duration": 17.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
-      "spriteStartSec": 36.9,
-      "spriteEndSec": 54.1,
+      "spriteUrl": "audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 38.14,
+      "spriteEndSec": 55.26,
       "spritePublishedInRepo": true
      }
     }
@@ -8737,9 +9335,9 @@
      "webFile": true,
      "duration": 17.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
-      "spriteStartSec": 54.1,
-      "spriteEndSec": 71.9,
+      "spriteUrl": "audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 55.76,
+      "spriteEndSec": 73.56,
       "spritePublishedInRepo": true
      }
     }
@@ -8804,9 +9402,9 @@
      "webFile": true,
      "duration": 25.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
-      "spriteStartSec": 71.9,
-      "spriteEndSec": 97.1,
+      "spriteUrl": "audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 74.06,
+      "spriteEndSec": 99.26,
       "spritePublishedInRepo": true
      }
     }
@@ -8864,11 +9462,11 @@
     "ar": {
      "file": "audio/sa/golden-tulip-al-waha-unaizah.opus",
      "webFile": true,
-     "duration": 25.5,
+     "duration": 25.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
-      "spriteStartSec": 97.1,
-      "spriteEndSec": 122.6,
+      "spriteUrl": "audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 99.76,
+      "spriteEndSec": 125.2,
       "spritePublishedInRepo": true
      }
     }
@@ -8931,11 +9529,11 @@
     "ar": {
      "file": "audio/sa/radisson-blu-buraidah.opus",
      "webFile": true,
-     "duration": 22.6,
+     "duration": 22.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
-      "spriteStartSec": 122.6,
-      "spriteEndSec": 145.2,
+      "spriteUrl": "audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 125.7,
+      "spriteEndSec": 148.26,
       "spritePublishedInRepo": true
      }
     }
@@ -8993,11 +9591,11 @@
     "ar": {
      "file": "audio/sa/movenpick-qassim-buraidah.opus",
      "webFile": true,
-     "duration": 14.5,
+     "duration": 14.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
-      "spriteStartSec": 145.2,
-      "spriteEndSec": 159.7,
+      "spriteUrl": "audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 148.76,
+      "spriteEndSec": 163.2,
       "spritePublishedInRepo": true
      }
     }
@@ -9056,11 +9654,11 @@
     "ar": {
      "file": "audio/sa/intercontinental-al-ahsa.opus",
      "webFile": true,
-     "duration": 21.9,
+     "duration": 21.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
-      "spriteStartSec": 159.7,
-      "spriteEndSec": 181.6,
+      "spriteUrl": "audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 163.7,
+      "spriteEndSec": 185.54,
       "spritePublishedInRepo": true
      }
     }
@@ -9121,9 +9719,9 @@
      "webFile": true,
      "duration": 18.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
-      "spriteStartSec": 181.6,
-      "spriteEndSec": 199.6,
+      "spriteUrl": "audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 186.04,
+      "spriteEndSec": 204.04,
       "spritePublishedInRepo": true
      }
     }
@@ -9181,11 +9779,11 @@
     "ar": {
      "file": "audio/sa/kempinski-al-othman-al-khobar.opus",
      "webFile": true,
-     "duration": 18.6,
+     "duration": 18.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
-      "spriteStartSec": 199.6,
-      "spriteEndSec": 218.2,
+      "spriteUrl": "audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 204.54,
+      "spriteEndSec": 223.06,
       "spritePublishedInRepo": true
      }
     }
@@ -9244,9 +9842,9 @@
      "webFile": true,
      "duration": 14.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-3.opus.b64",
-      "spriteStartSec": 218.2,
-      "spriteEndSec": 232.6,
+      "spriteUrl": "audio/sprites/sa-3.opus.b64",
+      "spriteStartSec": 223.56,
+      "spriteEndSec": 237.96,
       "spritePublishedInRepo": true
      }
     }
@@ -9260,14 +9858,21 @@
    "region": "عسير",
    "city": "أبها",
    "category": "فندق",
-   "lat": 18.2164,
-   "lng": 42.5053,
+   "lat": 18.273146,
+   "lng": 42.38433,
    "summary": "فندق في منطقة السودة الجبلية قرب أبها؛ رابط IHG القديم لم يعد يفتح صفحة الفندق فتُرك الرسمي فارغاً.",
    "description": "فندق في منطقة السودة الجبلية قرب أبها؛ رابط IHG القديم لم يعد يفتح صفحة الفندق فتُرك الرسمي فارغاً.",
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.logitravel.eu/wsimgresize/resize/730/420/s3-eu-west-1.amazonaws.com/logs3euw1cdn/cloudcontent/fotos/agregadorHotelero/0007/61762/761762/9.jpg?f=17576375",
+     "author": "www.logitravel.eu",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.logitravel.eu/hotels/saudi-arabia/abha/intercontinental-abha--hotel-761762"
+    }
+   ],
    "sources": [
     {
      "name": "دليل سعودي",
@@ -9291,16 +9896,16 @@
    "summaryEn": "A hotel in the mountainous Al-Soudah area near Abha.",
    "cityEn": "Abha",
    "regionEn": "Asir",
-   "coordNote": "تقريبية على مستوى المدينة",
+   "coordNote": "إحداثيات موثقة من المصدر الرسمي: https://www.ihg.com/intercontinental/hotels/us/en/abha/ahbha/hoteldetail",
    "audio": {
     "ar": {
      "file": "audio/sa/intercontinental-abha-al-soudah.opus",
      "webFile": true,
      "duration": 22.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 22.6,
+      "spriteUrl": "audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 22.9,
       "spritePublishedInRepo": true
      }
     }
@@ -9314,8 +9919,8 @@
    "region": "عسير",
    "city": "أبها",
    "category": "فندق",
-   "lat": 18.2164,
-   "lng": 42.5053,
+   "lat": 18.214436,
+   "lng": 42.501109,
    "summary": "فندق بوتيك بتصميم عصري على شارع الملك سعود في أبها قرب حديقة الأندلس بحسب تايم أوت الرياض؛ لم يتحقق رابط رسمي فتُرك فارغاً.",
    "description": "فندق بوتيك بتصميم عصري على شارع الملك سعود في أبها قرب حديقة الأندلس بحسب تايم أوت الرياض؛ لم يتحقق رابط رسمي فتُرك فارغاً.",
    "history": null,
@@ -9354,16 +9959,16 @@
    "summaryEn": "A boutique hotel with contemporary design on King Saud Street in Abha, near Al-Andalus Park.",
    "cityEn": "Abha",
    "regionEn": "Asir",
-   "coordNote": "تقريبية على مستوى المدينة",
+   "coordNote": "إحداثيات موثقة من المصدر الرسمي: https://blueinn.baab.com/",
    "audio": {
     "ar": {
      "file": "audio/sa/blue-inn-boutique-abha.opus",
      "webFile": true,
-     "duration": 23.9,
+     "duration": 23.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
-      "spriteStartSec": 22.6,
-      "spriteEndSec": 46.5,
+      "spriteUrl": "audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 23.4,
+      "spriteEndSec": 47.24,
       "spritePublishedInRepo": true
      }
     }
@@ -9377,8 +9982,8 @@
    "region": "عسير",
    "city": "أبها",
    "category": "فندق",
-   "lat": 18.2164,
-   "lng": 42.5053,
+   "lat": 18.24091,
+   "lng": 42.607135,
    "summary": "شقق فندقية على طريق الملك فهد في أبها قرب المطار وجبال عسير بحسب أسكوت.",
    "description": "شقق فندقية على طريق الملك فهد في أبها قرب المطار وجبال عسير بحسب أسكوت.",
    "history": null,
@@ -9416,16 +10021,16 @@
    "summaryEn": "Hotel apartments on King Fahd Road in Abha, near the airport and Asir mountains.",
    "cityEn": "Abha",
    "regionEn": "Asir",
-   "coordNote": "تقريبية على مستوى المدينة",
+   "coordNote": "إحداثيات موثقة من المصدر الرسمي: https://www.discoverasr.com/en/citadines/saudi-arabia/citadines-abha",
    "audio": {
     "ar": {
      "file": "audio/sa/citadines-abha.opus",
      "webFile": true,
      "duration": 15.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
-      "spriteStartSec": 46.5,
-      "spriteEndSec": 61.9,
+      "spriteUrl": "audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 47.74,
+      "spriteEndSec": 63.14,
       "spritePublishedInRepo": true
      }
     }
@@ -9494,11 +10099,11 @@
     "ar": {
      "file": "audio/sa/banyan-tree-alula.opus",
      "webFile": true,
-     "duration": 16.7,
+     "duration": 16.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
-      "spriteStartSec": 61.9,
-      "spriteEndSec": 78.6,
+      "spriteUrl": "audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 63.64,
+      "spriteEndSec": 80.28,
       "spritePublishedInRepo": true
      }
     }
@@ -9563,9 +10168,9 @@
      "webFile": true,
      "duration": 18.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
-      "spriteStartSec": 78.6,
-      "spriteEndSec": 97.0,
+      "spriteUrl": "audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 80.78,
+      "spriteEndSec": 99.18,
       "spritePublishedInRepo": true
      }
     }
@@ -9625,11 +10230,11 @@
     "ar": {
      "file": "audio/sa/hilton-garden-inn-tabuk.opus",
      "webFile": true,
-     "duration": 15.4,
+     "duration": 15.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
-      "spriteStartSec": 97.0,
-      "spriteEndSec": 112.4,
+      "spriteUrl": "audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 99.68,
+      "spriteEndSec": 115.04,
       "spritePublishedInRepo": true
      }
     }
@@ -9691,9 +10296,9 @@
      "webFile": true,
      "duration": 21.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
-      "spriteStartSec": 112.4,
-      "spriteEndSec": 133.6,
+      "spriteUrl": "audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 115.54,
+      "spriteEndSec": 136.74,
       "spritePublishedInRepo": true
      }
     }
@@ -9714,7 +10319,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://zen.wego.com/cdn-cgi/image/format=auto,width=1089,quality=90,fit=contain,dpr=2/hotelz/s/101931313/2203528668.jpeg",
+     "author": "www.wego.ae",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.wego.ae/en/hotels/saudi-arabia/arar/hala-inn-arar-hotel-1712123"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي",
@@ -9744,11 +10356,11 @@
     "ar": {
      "file": "audio/sa/hala-inn-arar.opus",
      "webFile": true,
-     "duration": 14.9,
+     "duration": 14.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
-      "spriteStartSec": 133.6,
-      "spriteEndSec": 148.5,
+      "spriteUrl": "audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 137.24,
+      "spriteEndSec": 152.12,
       "spritePublishedInRepo": true
      }
     }
@@ -9808,11 +10420,11 @@
     "ar": {
      "file": "audio/sa/grand-millennium-jazan.opus",
      "webFile": true,
-     "duration": 14.6,
+     "duration": 14.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
-      "spriteStartSec": 148.5,
-      "spriteEndSec": 163.1,
+      "spriteUrl": "audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 152.62,
+      "spriteEndSec": 167.14,
       "spritePublishedInRepo": true
      }
     }
@@ -9833,7 +10445,14 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.ostrovok.ru/t/640x400/content/98/72/987252ab5c2e849fb10f47283bbb1d179ab5baa9.jpeg",
+     "author": "ostrovok.ru",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://ostrovok.ru/hotel/saudi_arabia/nejran/mid8750748/park_inn_by_radisson_najran/"
+    }
+   ],
    "sources": [
     {
      "name": "الموقع الرسمي راديسون",
@@ -9863,11 +10482,11 @@
     "ar": {
      "file": "audio/sa/park-inn-najran.opus",
      "webFile": true,
-     "duration": 18.1,
+     "duration": 18.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
-      "spriteStartSec": 163.1,
-      "spriteEndSec": 181.2,
+      "spriteUrl": "audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 167.64,
+      "spriteEndSec": 185.72,
       "spritePublishedInRepo": true
      }
     }
@@ -9957,8 +10576,8 @@
    "city": "الرياض",
    "cityEn": "Riyadh",
    "category": "مطعم لحوم وستيك",
-   "lat": 24.685,
-   "lng": 46.685,
+   "lat": 24.675757,
+   "lng": 46.668073,
    "summary": "من أبرز مطاعم الرياض موثقاً في قوائم المنطقة، متخصص في اللحوم والستيك.",
    "summaryEn": "A documented standout in Riyadh, specialising in meat and steak.",
    "description": "يقدم ماربل تجربة لحوم مركزة على القطع الفاخرة والبرغر المميز في أجواء عصرية بالرياض، وهو من الأسماء السعودية الحاضرة باستمرار في قوائم المنطقة الموثقة.",
@@ -9985,6 +10604,10 @@
     {
      "name": "MENA's 50 Best Restaurants 2025 (PR Newswire)",
      "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    },
+    {
+     "name": "إحداثيات موثقة — ماربل الرياض",
+     "url": "https://exa.ai/library/place/9jn49kvx4jn"
     }
    ],
    "stars": null,
@@ -10005,11 +10628,11 @@
     "ar": {
      "file": "audio/sa/sa-marble.opus",
      "webFile": true,
-     "duration": 20.7,
+     "duration": 20.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
-      "spriteStartSec": 181.2,
-      "spriteEndSec": 201.9,
+      "spriteUrl": "audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 186.22,
+      "spriteEndSec": 206.86,
       "spritePublishedInRepo": true
      }
     }
@@ -10025,8 +10648,8 @@
    "city": "جدة",
    "cityEn": "Jeddah",
    "category": "مطبخ ياباني-بيروفي (نيكي)",
-   "lat": 21.57,
-   "lng": 39.15,
+   "lat": 21.564933,
+   "lng": 39.126928,
    "summary": "من أبرز مطاعم جدة موثقاً، يقدم مطبخ النيكي الياباني-البيروفي.",
    "summaryEn": "A documented standout in Jeddah serving Japanese-Peruvian Nikkei cuisine.",
    "description": "يجمع كورو في جدة بين تقنيات المطبخ الياباني ونكهات بيرو في أطباق بحرية ومشويات، وهو المطعم الجداوي الحاضر في قائمة المنطقة لعام 2025.",
@@ -10053,6 +10676,10 @@
     {
      "name": "MENA's 50 Best Restaurants 2025 (PR Newswire)",
      "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    },
+    {
+     "name": "إحداثيات موثقة — كورو جدة",
+     "url": "https://exa.ai/library/place/8wvxg1jl8wj"
     }
    ],
    "stars": null,
@@ -10073,11 +10700,11 @@
     "ar": {
      "file": "audio/sa/sa-kuuru.opus",
      "webFile": true,
-     "duration": 19.3,
+     "duration": 19.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-4.opus.b64",
-      "spriteStartSec": 201.9,
-      "spriteEndSec": 221.2,
+      "spriteUrl": "audio/sprites/sa-4.opus.b64",
+      "spriteStartSec": 207.36,
+      "spriteEndSec": 226.6,
       "spritePublishedInRepo": true
      }
     }
@@ -10093,8 +10720,8 @@
    "city": "الرياض",
    "cityEn": "Riyadh",
    "category": "مطبخ سعودي تقليدي",
-   "lat": 24.71,
-   "lng": 46.67,
+   "lat": 24.8126,
+   "lng": 46.627,
    "summary": "من أبرز مطاعم الرياض موثقاً في تقديم المطبخ السعودي التقليدي.",
    "summaryEn": "A documented Riyadh standout for traditional Saudi cuisine.",
    "description": "يقدم عسيب في الرياض تجربة طعام سعودية تقليدية بأطباق محلية في أجواء تراثية، ودخل قائمة المنطقة الموثقة عام 2025.",
@@ -10121,6 +10748,10 @@
     {
      "name": "Arab News — MENA's 50 Best Restaurants 2025",
      "url": "https://www.arabnews.com/the-six/menas-50-best-restaurants-2025-6-eateries-to-check-out-2588253"
+    },
+    {
+     "name": "إحداثيات موثقة — عسيب فرع الياسمين",
+     "url": "https://aroundus.com/p/172064489-aseeb-restaurant"
     }
    ],
    "stars": null,
@@ -10141,11 +10772,11 @@
     "ar": {
      "file": "audio/sa/sa-aseeb.opus",
      "webFile": true,
-     "duration": 18.2,
+     "duration": 18.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-5.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 18.2,
+      "spriteUrl": "audio/sprites/sa-5.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 18.42,
       "spritePublishedInRepo": true
      }
     }
@@ -10156,11 +10787,11 @@
   "ar": {
    "file": "audio/sa/country.opus",
    "webFile": true,
-   "duration": 39.3,
+   "duration": 39.24,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sa-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 39.3,
+    "spriteUrl": "audio/sprites/sa-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 39.54,
     "spritePublishedInRepo": true
    }
   }

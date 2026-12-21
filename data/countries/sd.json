@@ -181,15 +181,29 @@
     "ar": {
      "file": "audio/sd/region-khartoum.opus",
      "webFile": true,
-     "duration": 13.5,
+     "duration": 13.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
-      "spriteStartSec": 42.8,
-      "spriteEndSec": 56.3,
+      "spriteUrl": "audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 43.56,
+      "spriteEndSec": 57.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Assaha Restaurant — Assaha Village (official site)",
+     "url": "https://www.assahavillage.com/"
+    },
+    {
+     "name": "Al Nuba Restaurant — Tripadvisor — Al Nuba Restaurant",
+     "url": "https://www.tripadvisor.ie/Restaurant_Review-g293835-d4939953-Reviews-Al_Nuba_Restaurant-Khartoum_Khartoum_State.html"
+    },
+    {
+     "name": "Ozone — Ozone Khartoum (official page)",
+     "url": "https://web.facebook.com/OzoneKhartoum/"
+    }
+   ]
   },
   {
    "name": "نهر النيل",
@@ -245,15 +259,30 @@
     "ar": {
      "file": "audio/sd/region-river-nile.opus",
      "webFile": true,
-     "duration": 12.8,
+     "duration": 12.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
-      "spriteStartSec": 56.3,
-      "spriteEndSec": 69.1,
+      "spriteUrl": "audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 57.54,
+      "spriteEndSec": 70.26,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Pyramids of Meroe — Wikipedia – Pyramids of Meroe",
+     "url": "https://en.wikipedia.org/wiki/Mero%C3%AB"
+    },
+    {
+     "name": "Naqa — Wikipedia – Naqa",
+     "url": "https://en.wikipedia.org/wiki/Naqa"
+    },
+    {
+     "name": "Musawwarat es-Sufra — Wikipedia – Musawwarat es-Sufra",
+     "url": "https://en.wikipedia.org/wiki/Musawwarat_es-Sufra"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "الولاية الشمالية",
@@ -309,15 +338,34 @@
     "ar": {
      "file": "audio/sd/region-northern-state.opus",
      "webFile": true,
-     "duration": 13.0,
+     "duration": 12.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
-      "spriteStartSec": 69.1,
-      "spriteEndSec": 82.1,
+      "spriteUrl": "audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 70.76,
+      "spriteEndSec": 83.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Jebel Barkal — Wikipedia – Jebel Barkal",
+     "url": "https://en.wikipedia.org/wiki/Jebel_Barkal"
+    },
+    {
+     "name": "Nuri Pyramids — Wikipedia – Nuri Pyramids",
+     "url": "https://en.wikipedia.org/wiki/Nuri,_Sudan"
+    },
+    {
+     "name": "Kerma and the Western Deffufa — Wikipedia – Kerma and the Western Deffufa",
+     "url": "https://en.wikipedia.org/wiki/Kerma"
+    },
+    {
+     "name": "Soleb Temple — Wikipedia – Soleb Temple",
+     "url": "https://en.wikipedia.org/wiki/Soleb"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "البحر الأحمر",
@@ -375,13 +423,20 @@
      "webFile": true,
      "duration": 13.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
-      "spriteStartSec": 82.1,
-      "spriteEndSec": 95.1,
+      "spriteUrl": "audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 84.22,
+      "spriteEndSec": 97.22,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Coral Port Sudan Hotel — Wikivoyage – Port Sudan",
+     "url": "https://en.wikivoyage.org/wiki/Port_Sudan"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "كسلا",
@@ -432,13 +487,20 @@
      "webFile": true,
      "duration": 11.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
-      "spriteStartSec": 95.1,
-      "spriteEndSec": 106.3,
+      "spriteUrl": "audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 97.72,
+      "spriteEndSec": 108.92,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Taka Mountains and Kassala — Wikipedia – Taka Mountains and Kassala",
+     "url": "https://en.wikipedia.org/wiki/Kassala"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "الجزيرة",
@@ -487,15 +549,22 @@
     "ar": {
      "file": "audio/sd/region-gezira.opus",
      "webFile": true,
-     "duration": 10.8,
+     "duration": 10.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
-      "spriteStartSec": 106.3,
-      "spriteEndSec": 117.1,
+      "spriteUrl": "audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 109.42,
+      "spriteEndSec": 120.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Wad Madani and the Blue Nile — Wikipedia – Wad Madani and the Blue Nile",
+     "url": "https://en.wikipedia.org/wiki/Wad_Madani"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "جنوب كردفان",
@@ -544,15 +613,22 @@
     "ar": {
      "file": "audio/sd/region-south-kordofan.opus",
      "webFile": true,
-     "duration": 11.9,
+     "duration": 11.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
-      "spriteStartSec": 117.1,
-      "spriteEndSec": 129.0,
+      "spriteUrl": "audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 120.64,
+      "spriteEndSec": 132.52,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Nuba Mountains — Wikipedia – Nuba Mountains",
+     "url": "https://en.wikipedia.org/wiki/Nuba_Mountains"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -618,11 +694,11 @@
     "ar": {
      "file": "audio/sd/sd-nile-confluence.opus",
      "webFile": true,
-     "duration": 23.7,
+     "duration": 23.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
-      "spriteStartSec": 129.0,
-      "spriteEndSec": 152.7,
+      "spriteUrl": "audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 133.02,
+      "spriteEndSec": 156.7,
       "spritePublishedInRepo": true
      }
     }
@@ -690,11 +766,11 @@
     "ar": {
      "file": "audio/sd/sd-national-museum.opus",
      "webFile": true,
-     "duration": 31.4,
+     "duration": 31.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
-      "spriteStartSec": 152.7,
-      "spriteEndSec": 184.1,
+      "spriteUrl": "audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 157.2,
+      "spriteEndSec": 188.56,
       "spritePublishedInRepo": true
      }
     }
@@ -762,15 +838,16 @@
     "ar": {
      "file": "audio/sd/sd-omdurman-souq.opus",
      "webFile": true,
-     "duration": 18.2,
+     "duration": 18.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
-      "spriteStartSec": 184.1,
-      "spriteEndSec": 202.3,
+      "spriteUrl": "audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 189.06,
+      "spriteEndSec": 207.22,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-meroe-pyramids",
@@ -836,9 +913,9 @@
      "webFile": true,
      "duration": 21.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
-      "spriteStartSec": 202.3,
-      "spriteEndSec": 224.1,
+      "spriteUrl": "audio/sprites/sd-1.opus.b64",
+      "spriteStartSec": 207.72,
+      "spriteEndSec": 229.52,
       "spritePublishedInRepo": true
      }
     }
@@ -906,15 +983,16 @@
     "ar": {
      "file": "audio/sd/sd-naqa.opus",
      "webFile": true,
-     "duration": 21.1,
+     "duration": 21.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 21.1,
+      "spriteUrl": "audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 21.38,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-musawwarat",
@@ -978,15 +1056,16 @@
     "ar": {
      "file": "audio/sd/sd-musawwarat.opus",
      "webFile": true,
-     "duration": 19.8,
+     "duration": 19.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
-      "spriteStartSec": 21.1,
-      "spriteEndSec": 40.9,
+      "spriteUrl": "audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 21.88,
+      "spriteEndSec": 41.6,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-jebel-barkal",
@@ -1050,15 +1129,16 @@
     "ar": {
      "file": "audio/sd/sd-jebel-barkal.opus",
      "webFile": true,
-     "duration": 20.8,
+     "duration": 20.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
-      "spriteStartSec": 40.9,
-      "spriteEndSec": 61.7,
+      "spriteUrl": "audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 42.1,
+      "spriteEndSec": 62.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-nuri-pyramids",
@@ -1122,15 +1202,16 @@
     "ar": {
      "file": "audio/sd/sd-nuri-pyramids.opus",
      "webFile": true,
-     "duration": 17.2,
+     "duration": 17.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
-      "spriteStartSec": 61.7,
-      "spriteEndSec": 78.9,
+      "spriteUrl": "audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 63.32,
+      "spriteEndSec": 80.48,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-kerma",
@@ -1194,15 +1275,16 @@
     "ar": {
      "file": "audio/sd/sd-kerma.opus",
      "webFile": true,
-     "duration": 21.5,
+     "duration": 21.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
-      "spriteStartSec": 78.9,
-      "spriteEndSec": 100.4,
+      "spriteUrl": "audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 80.98,
+      "spriteEndSec": 102.42,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-soleb",
@@ -1266,15 +1348,16 @@
     "ar": {
      "file": "audio/sd/sd-soleb.opus",
      "webFile": true,
-     "duration": 15.5,
+     "duration": 15.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
-      "spriteStartSec": 100.4,
-      "spriteEndSec": 115.9,
+      "spriteUrl": "audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 102.92,
+      "spriteEndSec": 118.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-suakin",
@@ -1338,15 +1421,16 @@
     "ar": {
      "file": "audio/sd/sd-suakin.opus",
      "webFile": true,
-     "duration": 18.3,
+     "duration": 18.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
-      "spriteStartSec": 115.9,
-      "spriteEndSec": 134.2,
+      "spriteUrl": "audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 118.86,
+      "spriteEndSec": 137.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-sanganeb",
@@ -1404,15 +1488,16 @@
     "ar": {
      "file": "audio/sd/sd-sanganeb.opus",
      "webFile": true,
-     "duration": 21.3,
+     "duration": 21.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
-      "spriteStartSec": 134.2,
-      "spriteEndSec": 155.5,
+      "spriteUrl": "audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 137.64,
+      "spriteEndSec": 158.92,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-taka-kassala",
@@ -1476,15 +1561,16 @@
     "ar": {
      "file": "audio/sd/sd-taka-kassala.opus",
      "webFile": true,
-     "duration": 20.3,
+     "duration": 20.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
-      "spriteStartSec": 155.5,
-      "spriteEndSec": 175.8,
+      "spriteUrl": "audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 159.42,
+      "spriteEndSec": 179.66,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-wad-madani",
@@ -1550,13 +1636,14 @@
      "webFile": true,
      "duration": 17.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
-      "spriteStartSec": 175.8,
-      "spriteEndSec": 193.4,
+      "spriteUrl": "audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 180.16,
+      "spriteEndSec": 197.76,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-nuba-mountains",
@@ -1620,15 +1707,16 @@
     "ar": {
      "file": "audio/sd/sd-nuba-mountains.opus",
      "webFile": true,
-     "duration": 17.3,
+     "duration": 17.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
-      "spriteStartSec": 193.4,
-      "spriteEndSec": 210.7,
+      "spriteUrl": "audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 198.26,
+      "spriteEndSec": 215.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "hotels": [
@@ -1688,15 +1776,16 @@
     "ar": {
      "file": "audio/sd/sd-corinthia-khartoum.opus",
      "webFile": true,
-     "duration": 31.4,
+     "duration": 31.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-2.opus.b64",
-      "spriteStartSec": 210.7,
-      "spriteEndSec": 242.1,
+      "spriteUrl": "audio/sprites/sd-2.opus.b64",
+      "spriteStartSec": 216.0,
+      "spriteEndSec": 247.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-al-salam-rotana",
@@ -1720,7 +1809,14 @@
     "أُعلن تأهيله بعد النزاع",
     "يلزم التحقق من التشغيل والحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://foto.hrsstatic.com/fotos/0/2/2048/1360/100/FFFFFF/http%3A%2F%2Ffoto-origin.hrsstatic.com%2Ffoto%2F4%2F0%2F1%2F3%2F401362%2F401362_a_6728398.jpg/FRDE%2F%2FWny5eKLlpYWGqi1Q%3D%3D/1024%2C680/6/AL_SALAM-Khartoum-Aussenansicht-1-401362.jpg",
+     "author": "HolidayCheck / HRS",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.holidaycheck.at/hc/beschreibung-hotel-al-salam-rotana/f3dcdbf2-c697-3df6-a3c0-41df8511ff3a"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Khartoum",
@@ -1741,15 +1837,16 @@
     "ar": {
      "file": "audio/sd/sd-al-salam-rotana.opus",
      "webFile": true,
-     "duration": 34.0,
+     "duration": 33.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 34.0,
+      "spriteUrl": "audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 34.26,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-grand-holiday-villa",
@@ -1773,7 +1870,14 @@
     "قرب جسر شمبات",
     "يلزم التحقق من التشغيل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ethiopia-e-visa.com/images/view-at-the-grand-holiday-villa-in-khartoum-sudan.webp",
+     "author": "ethiopia-e-visa.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://ethiopia-e-visa.com/embassy/ethiopian-embassy-in-khartoum-sudan/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Khartoum",
@@ -1794,15 +1898,16 @@
     "ar": {
      "file": "audio/sd/sd-grand-holiday-villa.opus",
      "webFile": true,
-     "duration": 30.2,
+     "duration": 30.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
-      "spriteStartSec": 34.0,
-      "spriteEndSec": 64.2,
+      "spriteUrl": "audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 34.76,
+      "spriteEndSec": 64.92,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-kanon-hotel",
@@ -1854,15 +1959,16 @@
     "ar": {
      "file": "audio/sd/sd-kanon-hotel.opus",
      "webFile": true,
-     "duration": 29.8,
+     "duration": 29.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
-      "spriteStartSec": 64.2,
-      "spriteEndSec": 94.0,
+      "spriteUrl": "audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 65.42,
+      "spriteEndSec": 95.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-coral-khartoum",
@@ -1886,7 +1992,14 @@
     "حالة التشغيل غير مؤكدة",
     "يلزم التحقق المباشر قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/22050z000000mu1u20680_R_960_660_R5_D.jpg",
+     "author": "sa.trip.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://sa.trip.com/hotels/khartoum-hotel-detail-25013489/coral-khartoum-hotel/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Khartoum",
@@ -1907,15 +2020,16 @@
     "ar": {
      "file": "audio/sd/sd-coral-khartoum.opus",
      "webFile": true,
-     "duration": 28.9,
+     "duration": 28.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
-      "spriteStartSec": 94.0,
-      "spriteEndSec": 122.9,
+      "spriteUrl": "audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 95.64,
+      "spriteEndSec": 124.48,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-coral-port-sudan",
@@ -1967,11 +2081,11 @@
     "ar": {
      "file": "audio/sd/sd-coral-port-sudan.opus",
      "webFile": true,
-     "duration": 22.1,
+     "duration": 22.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
-      "spriteStartSec": 122.9,
-      "spriteEndSec": 145.0,
+      "spriteUrl": "audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 124.98,
+      "spriteEndSec": 147.06,
       "spritePublishedInRepo": true
      }
     }
@@ -1999,7 +2113,14 @@
     "قرب السوق والميناء",
     "يلزم التحقق من التوفر رسمياً"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://sudantrip.com/wp-content/uploads/baasher-palace-hotel/baasher-view2.jpg",
+     "author": "SudanTrip",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://sudantrip.com/wp-content/uploads/baasher-palace-hotel/baasher-view2.jpg"
+    }
+   ],
    "sources": [
     {
      "name": "Wikivoyage – Port Sudan",
@@ -2020,15 +2141,16 @@
     "ar": {
      "file": "audio/sd/sd-baasher-palace.opus",
      "webFile": true,
-     "duration": 15.6,
+     "duration": 15.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
-      "spriteStartSec": 145.0,
-      "spriteEndSec": 160.6,
+      "spriteUrl": "audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 147.56,
+      "spriteEndSec": 163.08,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-sudan-red-sea-resort",
@@ -2052,7 +2174,14 @@
     "قاعدة غوص لسنقنيب وأمبريا",
     "يلزم التحقق من التشغيل والتصاريح"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.youngpioneertours.com/wp-content/uploads/2025/07/photo_2025-07-12-19.34.14-1024x768.jpeg",
+     "author": "www.youngpioneertours.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.youngpioneertours.com/visiting-the-real-red-sea-diving-resort/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikivoyage – Port Sudan",
@@ -2073,15 +2202,16 @@
     "ar": {
      "file": "audio/sd/sd-sudan-red-sea-resort.opus",
      "webFile": true,
-     "duration": 20.1,
+     "duration": 20.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
-      "spriteStartSec": 160.6,
-      "spriteEndSec": 180.7,
+      "spriteUrl": "audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 163.58,
+      "spriteEndSec": 183.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -2109,11 +2239,18 @@
     "المطبخ: مطبخ لبناني",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.res-pick.com/assaha-restaurant/12829-albums-1.jpg",
+     "author": "sirtaki.res-pick.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://sirtaki.res-pick.com"
+    }
+   ],
    "sources": [
     {
      "name": "Assaha Village (official site)",
-     "url": "http://www.assahavillage.com/"
+     "url": "https://www.assahavillage.com/"
     }
    ],
    "stars": null,
@@ -2132,11 +2269,11 @@
     "ar": {
      "file": "audio/sd/sd-assaha-khartoum.opus",
      "webFile": true,
-     "duration": 29.9,
+     "duration": 29.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
-      "spriteStartSec": 180.7,
-      "spriteEndSec": 210.6,
+      "spriteUrl": "audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 184.12,
+      "spriteEndSec": 214.0,
       "spritePublishedInRepo": true
      }
     }
@@ -2168,10 +2305,10 @@
    ],
    "images": [
     {
-     "url": "https://jetlygo.com/api/images/restaurants/22640/images/photo-3.jpg?w=480",
-     "author": "jetlygo.com",
+     "url": "https://www.alsalamhotel.com/wp-content/uploads/2020/07/nuba-gallery-2.jpg",
+     "author": "www.alsalamhotel.com",
      "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
-     "sourcePage": "https://jetlygo.com/Sudan/Khartoum/things-to-do/restaurants/id/22640"
+     "sourcePage": "https://www.alsalamhotel.com/dining/nuba-restaurant"
     }
    ],
    "sources": [
@@ -2196,15 +2333,16 @@
     "ar": {
      "file": "audio/sd/sd-al-nuba-khartoum.opus",
      "webFile": true,
-     "duration": 32.6,
+     "duration": 32.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
-      "spriteStartSec": 210.6,
-      "spriteEndSec": 243.2,
+      "spriteUrl": "audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 214.5,
+      "spriteEndSec": 247.06,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sd-ozone-khartoum",
@@ -2260,11 +2398,11 @@
     "ar": {
      "file": "audio/sd/sd-ozone-khartoum.opus",
      "webFile": true,
-     "duration": 33.6,
+     "duration": 33.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-3.opus.b64",
-      "spriteStartSec": 243.2,
-      "spriteEndSec": 276.8,
+      "spriteUrl": "audio/sprites/sd-3.opus.b64",
+      "spriteStartSec": 247.56,
+      "spriteEndSec": 281.12,
       "spritePublishedInRepo": true
      }
     }
@@ -2275,11 +2413,11 @@
   "ar": {
    "file": "audio/sd/country.opus",
    "webFile": true,
-   "duration": 42.8,
+   "duration": 42.76,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sd-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 42.8,
+    "spriteUrl": "audio/sprites/sd-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 43.06,
     "spritePublishedInRepo": true
    }
   }

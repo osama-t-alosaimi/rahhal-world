@@ -177,15 +177,25 @@
     "ar": {
      "file": "audio/vn/region-hanoi-and-red-river-delta.opus",
      "webFile": true,
-     "duration": 11.7,
+     "duration": 11.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
-      "spriteStartSec": 37.2,
-      "spriteEndSec": 48.9,
+      "spriteUrl": "audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 37.96,
+      "spriteEndSec": 49.6,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Sofitel Legend Metropole Hanoi — Vietnam Tourism – Top 10 Luxurious Hotels in Vietnam",
+     "url": "https://vietnam.travel/things-to-do/top-10-luxurious-hotels-vietnam/"
+    },
+    {
+     "name": "Gia — Travel + Leisure Asia – MICHELIN Star Restaurants Vietnam 2026",
+     "url": "https://www.travelandleisureasia.com/sea/dining/michelin-star-restaurants-vietnam-2026/"
+    }
+   ]
   },
   {
    "name": "الشمال الغربي وسا با",
@@ -243,13 +253,19 @@
      "webFile": true,
      "duration": 9.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
-      "spriteStartSec": 48.9,
-      "spriteEndSec": 58.7,
+      "spriteUrl": "audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 50.1,
+      "spriteEndSec": 59.9,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Sa Pa Terraces and Fansipan — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sa_Pa"
+    }
+   ]
   },
   {
    "name": "خليج ها لونغ وكوانغ نينه",
@@ -305,15 +321,22 @@
     "ar": {
      "file": "audio/vn/region-ha-long-bay-and-quang-ninh.opus",
      "webFile": true,
-     "duration": 10.0,
+     "duration": 9.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
-      "spriteStartSec": 58.7,
-      "spriteEndSec": 68.7,
+      "spriteUrl": "audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 60.4,
+      "spriteEndSec": 70.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hạ Long Bay — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "نينه بينه",
@@ -369,15 +392,22 @@
     "ar": {
      "file": "audio/vn/region-ninh-binh.opus",
      "webFile": true,
-     "duration": 8.7,
+     "duration": 8.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
-      "spriteStartSec": 68.7,
-      "spriteEndSec": 77.4,
+      "spriteUrl": "audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 70.82,
+      "spriteEndSec": 79.46,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Trang An and Tam Coc — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tr%C3%A0ng_An_Scenic_Landscape_Complex"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "هوي والوسط الشمالي",
@@ -433,15 +463,21 @@
     "ar": {
      "file": "audio/vn/region-hue-and-north-central.opus",
      "webFile": true,
-     "duration": 11.1,
+     "duration": 11.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
-      "spriteStartSec": 77.4,
-      "spriteEndSec": 88.5,
+      "spriteUrl": "audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 79.96,
+      "spriteEndSec": 91.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Azerai La Residence, Hue — Vietnam Tourism – Top 10 Luxurious Hotels in Vietnam",
+     "url": "https://vietnam.travel/things-to-do/top-10-luxurious-hotels-vietnam/"
+    }
+   ]
   },
   {
    "name": "دا نانغ وهوي آن",
@@ -497,15 +533,25 @@
     "ar": {
      "file": "audio/vn/region-da-nang-and-hoi-an.opus",
      "webFile": true,
-     "duration": 9.2,
+     "duration": 9.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
-      "spriteStartSec": 88.5,
-      "spriteEndSec": 97.7,
+      "spriteUrl": "audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 91.5,
+      "spriteEndSec": 100.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "InterContinental Danang Sun Peninsula Resort — Vietnam Tourism – Top 10 Luxurious Hotels in Vietnam",
+     "url": "https://vietnam.travel/things-to-do/top-10-luxurious-hotels-vietnam/"
+    },
+    {
+     "name": "La Maison 1888 — Travel + Leisure Asia – MICHELIN Star Restaurants Vietnam 2026",
+     "url": "https://www.travelandleisureasia.com/sea/dining/michelin-star-restaurants-vietnam-2026/"
+    }
+   ]
   },
   {
    "name": "الساحل الجنوبي الأوسط",
@@ -561,15 +607,21 @@
     "ar": {
      "file": "audio/vn/region-south-central-coast.opus",
      "webFile": true,
-     "duration": 9.8,
+     "duration": 9.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
-      "spriteStartSec": 97.7,
-      "spriteEndSec": 107.5,
+      "spriteUrl": "audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 101.12,
+      "spriteEndSec": 110.84,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Amanoi — Vietnam Tourism – Top 10 Luxurious Hotels in Vietnam",
+     "url": "https://vietnam.travel/things-to-do/top-10-luxurious-hotels-vietnam/"
+    }
+   ]
   },
   {
    "name": "المرتفعات الوسطى ودا لات",
@@ -625,15 +677,21 @@
     "ar": {
      "file": "audio/vn/region-central-highlands-and-da-lat.opus",
      "webFile": true,
-     "duration": 10.7,
+     "duration": 10.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
-      "spriteStartSec": 107.5,
-      "spriteEndSec": 118.2,
+      "spriteUrl": "audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 111.34,
+      "spriteEndSec": 121.98,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Crazy House Da Lat — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/H%E1%BA%B1ng_Nga_Guesthouse"
+    }
+   ]
   },
   {
    "name": "مدينة هو تشي منه ودلتا ميكونغ",
@@ -691,13 +749,23 @@
      "webFile": true,
      "duration": 11.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
-      "spriteStartSec": 118.2,
-      "spriteEndSec": 130.0,
+      "spriteUrl": "audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 122.48,
+      "spriteEndSec": 134.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "JW Marriott Phu Quoc Emerald Bay — Vietnam Tourism – Top 10 Luxurious Hotels in Vietnam",
+     "url": "https://vietnam.travel/things-to-do/top-10-luxurious-hotels-vietnam/"
+    },
+    {
+     "name": "Ănăn Saigon — Travel + Leisure Asia – MICHELIN Star Restaurants Vietnam 2026",
+     "url": "https://www.travelandleisureasia.com/sea/dining/michelin-star-restaurants-vietnam-2026/"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -740,7 +808,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Ha_Long_Bay"
+     "url": "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay"
     }
    ],
    "stars": null,
@@ -757,15 +825,16 @@
     "ar": {
      "file": "audio/vn/vn-ha-long-bay.opus",
      "webFile": true,
-     "duration": 23.4,
+     "duration": 23.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
-      "spriteStartSec": 130.0,
-      "spriteEndSec": 153.4,
+      "spriteUrl": "audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 134.78,
+      "spriteEndSec": 158.1,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "vn-hoan-kiem",
@@ -823,11 +892,11 @@
     "ar": {
      "file": "audio/vn/vn-hoan-kiem.opus",
      "webFile": true,
-     "duration": 23.8,
+     "duration": 23.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
-      "spriteStartSec": 153.4,
-      "spriteEndSec": 177.2,
+      "spriteUrl": "audio/sprites/vn-1.opus.b64",
+      "spriteStartSec": 158.6,
+      "spriteEndSec": 182.32,
       "spritePublishedInRepo": true
      }
     }
@@ -889,11 +958,11 @@
     "ar": {
      "file": "audio/vn/vn-temple-of-literature.opus",
      "webFile": true,
-     "duration": 24.0,
+     "duration": 23.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 24.0,
+      "spriteUrl": "audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 24.22,
       "spritePublishedInRepo": true
      }
     }
@@ -955,11 +1024,11 @@
     "ar": {
      "file": "audio/vn/vn-sa-pa-terraces.opus",
      "webFile": true,
-     "duration": 27.4,
+     "duration": 27.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
-      "spriteStartSec": 24.0,
-      "spriteEndSec": 51.4,
+      "spriteUrl": "audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 24.72,
+      "spriteEndSec": 52.08,
       "spritePublishedInRepo": true
      }
     }
@@ -1004,7 +1073,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Tr%C3%A0ng_An"
+     "url": "https://en.wikipedia.org/wiki/Tr%C3%A0ng_An_Scenic_Landscape_Complex"
     }
    ],
    "stars": null,
@@ -1021,15 +1090,16 @@
     "ar": {
      "file": "audio/vn/vn-trang-an.opus",
      "webFile": true,
-     "duration": 22.2,
+     "duration": 22.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
-      "spriteStartSec": 51.4,
-      "spriteEndSec": 73.6,
+      "spriteUrl": "audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 52.58,
+      "spriteEndSec": 74.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "vn-hue-imperial-city",
@@ -1089,9 +1159,9 @@
      "webFile": true,
      "duration": 27.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
-      "spriteStartSec": 73.6,
-      "spriteEndSec": 101.0,
+      "spriteUrl": "audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 75.24,
+      "spriteEndSec": 102.64,
       "spritePublishedInRepo": true
      }
     }
@@ -1136,7 +1206,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Thi%C3%AAn_M%E1%BB%A5_Pagoda"
+     "url": "https://en.wikipedia.org/wiki/Thi%C3%AAn_M%E1%BB%A5_Temple"
     }
    ],
    "stars": null,
@@ -1153,11 +1223,11 @@
     "ar": {
      "file": "audio/vn/vn-thien-mu-pagoda.opus",
      "webFile": true,
-     "duration": 22.4,
+     "duration": 22.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
-      "spriteStartSec": 101.0,
-      "spriteEndSec": 123.4,
+      "spriteUrl": "audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 103.14,
+      "spriteEndSec": 125.46,
       "spritePublishedInRepo": true
      }
     }
@@ -1202,7 +1272,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Phong_Nha-K%E1%BA%BB_B%C3%A0ng_National_Park"
+     "url": "https://en.wikipedia.org/wiki/Phong_Nha%E2%80%93K%E1%BA%BB_B%C3%A0ng_National_Park"
     }
    ],
    "stars": null,
@@ -1219,15 +1289,16 @@
     "ar": {
      "file": "audio/vn/vn-phong-nha.opus",
      "webFile": true,
-     "duration": 23.2,
+     "duration": 23.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
-      "spriteStartSec": 123.4,
-      "spriteEndSec": 146.6,
+      "spriteUrl": "audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 125.96,
+      "spriteEndSec": 149.08,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "vn-hoi-an",
@@ -1285,11 +1356,11 @@
     "ar": {
      "file": "audio/vn/vn-hoi-an.opus",
      "webFile": true,
-     "duration": 27.2,
+     "duration": 27.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
-      "spriteStartSec": 146.6,
-      "spriteEndSec": 173.8,
+      "spriteUrl": "audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 149.58,
+      "spriteEndSec": 176.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1351,11 +1422,11 @@
     "ar": {
      "file": "audio/vn/vn-my-son.opus",
      "webFile": true,
-     "duration": 22.5,
+     "duration": 22.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
-      "spriteStartSec": 173.8,
-      "spriteEndSec": 196.3,
+      "spriteUrl": "audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 177.24,
+      "spriteEndSec": 199.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1417,11 +1488,11 @@
     "ar": {
      "file": "audio/vn/vn-golden-bridge.opus",
      "webFile": true,
-     "duration": 26.4,
+     "duration": 26.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
-      "spriteStartSec": 196.3,
-      "spriteEndSec": 222.7,
+      "spriteUrl": "audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 200.22,
+      "spriteEndSec": 226.58,
       "spritePublishedInRepo": true
      }
     }
@@ -1483,11 +1554,11 @@
     "ar": {
      "file": "audio/vn/vn-po-nagar.opus",
      "webFile": true,
-     "duration": 23.0,
+     "duration": 22.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
-      "spriteStartSec": 222.7,
-      "spriteEndSec": 245.7,
+      "spriteUrl": "audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 227.08,
+      "spriteEndSec": 250.04,
       "spritePublishedInRepo": true
      }
     }
@@ -1551,13 +1622,14 @@
      "webFile": true,
      "duration": 20.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
-      "spriteStartSec": 245.7,
-      "spriteEndSec": 266.1,
+      "spriteUrl": "audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 250.54,
+      "spriteEndSec": 270.94,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "vn-da-lat-crazy-house",
@@ -1598,7 +1670,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Hang_Nga_guesthouse"
+     "url": "https://en.wikipedia.org/wiki/H%E1%BA%B1ng_Nga_Guesthouse"
     }
    ],
    "stars": null,
@@ -1617,9 +1689,9 @@
      "webFile": true,
      "duration": 26.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-2.opus.b64",
-      "spriteStartSec": 266.1,
-      "spriteEndSec": 292.5,
+      "spriteUrl": "audio/sprites/vn-2.opus.b64",
+      "spriteStartSec": 271.44,
+      "spriteEndSec": 297.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1681,15 +1753,16 @@
     "ar": {
      "file": "audio/vn/vn-cu-chi-tunnels.opus",
      "webFile": true,
-     "duration": 22.0,
+     "duration": 21.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 22.0,
+      "spriteUrl": "audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 22.26,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "vn-cai-rang-floating-market",
@@ -1749,13 +1822,14 @@
      "webFile": true,
      "duration": 22.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
-      "spriteStartSec": 22.0,
-      "spriteEndSec": 44.6,
+      "spriteUrl": "audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 22.76,
+      "spriteEndSec": 45.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "hotels": [
@@ -1811,9 +1885,9 @@
      "webFile": true,
      "duration": 30.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
-      "spriteStartSec": 44.6,
-      "spriteEndSec": 74.8,
+      "spriteUrl": "audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 45.86,
+      "spriteEndSec": 76.06,
       "spritePublishedInRepo": true
      }
     }
@@ -1869,15 +1943,16 @@
     "ar": {
      "file": "audio/vn/vn-hotel-ic-danang.opus",
      "webFile": true,
-     "duration": 30.1,
+     "duration": 30.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
-      "spriteStartSec": 74.8,
-      "spriteEndSec": 104.9,
+      "spriteUrl": "audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 76.56,
+      "spriteEndSec": 106.64,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "vn-hotel-nam-hai",
@@ -1931,13 +2006,14 @@
      "webFile": true,
      "duration": 27.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
-      "spriteStartSec": 104.9,
-      "spriteEndSec": 132.1,
+      "spriteUrl": "audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 107.14,
+      "spriteEndSec": 134.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "vn-hotel-amanoi",
@@ -1991,13 +2067,14 @@
      "webFile": true,
      "duration": 28.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
-      "spriteStartSec": 132.1,
-      "spriteEndSec": 160.9,
+      "spriteUrl": "audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 134.84,
+      "spriteEndSec": 163.64,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "vn-hotel-jw-phu-quoc",
@@ -2051,13 +2128,14 @@
      "webFile": true,
      "duration": 31.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
-      "spriteStartSec": 160.9,
-      "spriteEndSec": 192.1,
+      "spriteUrl": "audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 164.14,
+      "spriteEndSec": 195.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "vn-hotel-des-arts",
@@ -2109,11 +2187,11 @@
     "ar": {
      "file": "audio/vn/vn-hotel-des-arts.opus",
      "webFile": true,
-     "duration": 31.1,
+     "duration": 31.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
-      "spriteStartSec": 192.1,
-      "spriteEndSec": 223.2,
+      "spriteUrl": "audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 195.84,
+      "spriteEndSec": 226.92,
       "spritePublishedInRepo": true
      }
     }
@@ -2169,11 +2247,11 @@
     "ar": {
      "file": "audio/vn/vn-hotel-azerai-hue.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
-      "spriteStartSec": 223.2,
-      "spriteEndSec": 250.9,
+      "spriteUrl": "audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 227.42,
+      "spriteEndSec": 255.1,
       "spritePublishedInRepo": true
      }
     }
@@ -2205,7 +2283,14 @@
     "المطبخ: فيتنامي حديث",
     "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.cathaypacific.com/content/dam/focal-point/cx/inspiration/2024/12/48_hours_in_Hanoi_Vietnams_intoxicating_capital-Gia_Restaurant-courtesyimages-3.renditionimage.900.600.jpg",
+     "author": "www.cathaypacific.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.cathaypacific.com/cx/en_ZA/inspiration/travel/guide-to-hanoi.html"
+    }
+   ],
    "sources": [
     {
      "name": "Travel + Leisure Asia – MICHELIN Star Restaurants Vietnam 2026",
@@ -2228,11 +2313,11 @@
     "ar": {
      "file": "audio/vn/vn-gia-hanoi.opus",
      "webFile": true,
-     "duration": 32.3,
+     "duration": 32.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
-      "spriteStartSec": 250.9,
-      "spriteEndSec": 283.2,
+      "spriteUrl": "audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 255.6,
+      "spriteEndSec": 287.88,
       "spritePublishedInRepo": true
      }
     }
@@ -2292,15 +2377,16 @@
     "ar": {
      "file": "audio/vn/vn-anan-saigon.opus",
      "webFile": true,
-     "duration": 36.1,
+     "duration": 36.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
-      "spriteStartSec": 283.2,
-      "spriteEndSec": 319.3,
+      "spriteUrl": "audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 288.38,
+      "spriteEndSec": 324.46,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "vn-la-maison-1888",
@@ -2356,26 +2442,27 @@
     "ar": {
      "file": "audio/vn/vn-la-maison-1888.opus",
      "webFile": true,
-     "duration": 34.9,
+     "duration": 34.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-3.opus.b64",
-      "spriteStartSec": 319.3,
-      "spriteEndSec": 354.2,
+      "spriteUrl": "audio/sprites/vn-3.opus.b64",
+      "spriteStartSec": 324.96,
+      "spriteEndSec": 359.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/vn/country.opus",
    "webFile": true,
-   "duration": 37.2,
+   "duration": 37.16,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/vn-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 37.2,
+    "spriteUrl": "audio/sprites/vn-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 37.46,
     "spritePublishedInRepo": true
    }
   }

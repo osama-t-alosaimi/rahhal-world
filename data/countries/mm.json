@@ -166,15 +166,34 @@
     "ar": {
      "file": "audio/mm/region-yangon.opus",
      "webFile": true,
-     "duration": 8.2,
+     "duration": 8.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 39.4,
-      "spriteEndSec": 47.6,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 40.16,
+      "spriteEndSec": 48.4,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Shwedagon Pagoda — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Shwedagon_Pagoda"
+    },
+    {
+     "name": "Sule Pagoda — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sule_Pagoda"
+    },
+    {
+     "name": "Kandawgyi Lake — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kandawgyi_Lake"
+    },
+    {
+     "name": "Chaukhtatgyi Buddha — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chaukhtatgyi_Buddha_Temple"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "نايبيداو",
@@ -209,15 +228,26 @@
     "ar": {
      "file": "audio/mm/region-naypyidaw.opus",
      "webFile": true,
-     "duration": 7.7,
+     "duration": 7.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 47.6,
-      "spriteEndSec": 55.3,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 48.9,
+      "spriteEndSec": 56.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Uppatasanti Pagoda — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Uppatasanti_Pagoda"
+    },
+    {
+     "name": "Hilton Nay Pyi Taw — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Naypyidaw"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "ماندلاي",
@@ -266,15 +296,34 @@
     "ar": {
      "file": "audio/mm/region-mandalay.opus",
      "webFile": true,
-     "duration": 7.2,
+     "duration": 7.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 55.3,
-      "spriteEndSec": 62.6,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 57.12,
+      "spriteEndSec": 64.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ananda Temple — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ananda_Temple"
+    },
+    {
+     "name": "Shwezigon Pagoda — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Shwezigon_Pagoda"
+    },
+    {
+     "name": "Mandalay Hill — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mandalay_Hill"
+    },
+    {
+     "name": "Mahamuni Buddha Temple — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mahamuni_Buddha_Temple"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "شان",
@@ -309,15 +358,22 @@
     "ar": {
      "file": "audio/mm/region-shan.opus",
      "webFile": true,
-     "duration": 6.9,
+     "duration": 6.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 62.6,
-      "spriteEndSec": 69.5,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 64.86,
+      "spriteEndSec": 71.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Inle Lake — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Inle_Lake"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "مون",
@@ -354,13 +410,20 @@
      "webFile": true,
      "duration": 7.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 69.5,
-      "spriteEndSec": 76.5,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 72.24,
+      "spriteEndSec": 79.24,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Kyaiktiyo Pagoda — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kyaiktiyo_Pagoda"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "كايين",
@@ -395,15 +458,22 @@
     "ar": {
      "file": "audio/mm/region-kayin.opus",
      "webFile": true,
-     "duration": 7.4,
+     "duration": 7.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 76.5,
-      "spriteEndSec": 83.8,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 79.74,
+      "spriteEndSec": 87.1,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mount Zwegabin — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mount_Zwegabin"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "راخين",
@@ -445,15 +515,26 @@
     "ar": {
      "file": "audio/mm/region-rakhine.opus",
      "webFile": true,
-     "duration": 7.1,
+     "duration": 7.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 83.8,
-      "spriteEndSec": 90.9,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 87.6,
+      "spriteEndSec": 94.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mrauk U — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mrauk_U"
+    },
+    {
+     "name": "Ngapali Beach — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ngapali_Beach"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "ساغاينغ",
@@ -488,15 +569,22 @@
     "ar": {
      "file": "audio/mm/region-sagaing.opus",
      "webFile": true,
-     "duration": 6.9,
+     "duration": 6.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 90.9,
-      "spriteEndSec": 97.9,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 95.18,
+      "spriteEndSec": 102.1,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mingun — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mingun"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -558,9 +646,9 @@
      "webFile": true,
      "duration": 21.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 97.9,
-      "spriteEndSec": 119.3,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 102.6,
+      "spriteEndSec": 124.0,
       "spritePublishedInRepo": true
      }
     }
@@ -622,11 +710,11 @@
     "ar": {
      "file": "audio/mm/mm-sule-pagoda.opus",
      "webFile": true,
-     "duration": 17.3,
+     "duration": 17.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 119.3,
-      "spriteEndSec": 136.6,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 124.5,
+      "spriteEndSec": 141.82,
       "spritePublishedInRepo": true
      }
     }
@@ -688,11 +776,11 @@
     "ar": {
      "file": "audio/mm/mm-kandawgyi.opus",
      "webFile": true,
-     "duration": 19.1,
+     "duration": 19.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 136.6,
-      "spriteEndSec": 155.7,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 142.32,
+      "spriteEndSec": 161.4,
       "spritePublishedInRepo": true
      }
     }
@@ -754,11 +842,11 @@
     "ar": {
      "file": "audio/mm/mm-chaukhtatgyi.opus",
      "webFile": true,
-     "duration": 21.2,
+     "duration": 21.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 155.7,
-      "spriteEndSec": 176.8,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 161.9,
+      "spriteEndSec": 183.06,
       "spritePublishedInRepo": true
      }
     }
@@ -820,11 +908,11 @@
     "ar": {
      "file": "audio/mm/mm-ananda-bagan.opus",
      "webFile": true,
-     "duration": 19.6,
+     "duration": 19.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 176.8,
-      "spriteEndSec": 196.5,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 183.56,
+      "spriteEndSec": 203.2,
       "spritePublishedInRepo": true
      }
     }
@@ -886,11 +974,11 @@
     "ar": {
      "file": "audio/mm/mm-shwezigon.opus",
      "webFile": true,
-     "duration": 18.4,
+     "duration": 18.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 196.5,
-      "spriteEndSec": 214.9,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 203.7,
+      "spriteEndSec": 222.14,
       "spritePublishedInRepo": true
      }
     }
@@ -952,11 +1040,11 @@
     "ar": {
      "file": "audio/mm/mm-mandalay-hill.opus",
      "webFile": true,
-     "duration": 18.2,
+     "duration": 18.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 214.9,
-      "spriteEndSec": 233.1,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 222.64,
+      "spriteEndSec": 240.8,
       "spritePublishedInRepo": true
      }
     }
@@ -1018,11 +1106,11 @@
     "ar": {
      "file": "audio/mm/mm-mahamuni.opus",
      "webFile": true,
-     "duration": 18.7,
+     "duration": 18.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 233.1,
-      "spriteEndSec": 251.8,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 241.3,
+      "spriteEndSec": 259.98,
       "spritePublishedInRepo": true
      }
     }
@@ -1084,11 +1172,11 @@
     "ar": {
      "file": "audio/mm/mm-u-bein.opus",
      "webFile": true,
-     "duration": 17.7,
+     "duration": 17.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 251.8,
-      "spriteEndSec": 269.5,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 260.48,
+      "spriteEndSec": 278.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1150,11 +1238,11 @@
     "ar": {
      "file": "audio/mm/mm-inle-lake.opus",
      "webFile": true,
-     "duration": 17.8,
+     "duration": 17.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-      "spriteStartSec": 269.5,
-      "spriteEndSec": 287.4,
+      "spriteUrl": "audio/sprites/mm-1.opus.b64",
+      "spriteStartSec": 278.7,
+      "spriteEndSec": 296.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1216,11 +1304,11 @@
     "ar": {
      "file": "audio/mm/mm-golden-rock.opus",
      "webFile": true,
-     "duration": 18.7,
+     "duration": 18.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 18.7,
+      "spriteUrl": "audio/sprites/mm-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 19.02,
       "spritePublishedInRepo": true
      }
     }
@@ -1282,15 +1370,16 @@
     "ar": {
      "file": "audio/mm/mm-zwegabin.opus",
      "webFile": true,
-     "duration": 18.4,
+     "duration": 18.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-2.opus.b64",
-      "spriteStartSec": 18.7,
-      "spriteEndSec": 37.2,
+      "spriteUrl": "audio/sprites/mm-2.opus.b64",
+      "spriteStartSec": 19.52,
+      "spriteEndSec": 37.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mm-mrauk-u",
@@ -1348,11 +1437,11 @@
     "ar": {
      "file": "audio/mm/mm-mrauk-u.opus",
      "webFile": true,
-     "duration": 19.5,
+     "duration": 19.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-2.opus.b64",
-      "spriteStartSec": 37.2,
-      "spriteEndSec": 56.7,
+      "spriteUrl": "audio/sprites/mm-2.opus.b64",
+      "spriteStartSec": 38.46,
+      "spriteEndSec": 57.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1414,11 +1503,11 @@
     "ar": {
      "file": "audio/mm/mm-ngapali.opus",
      "webFile": true,
-     "duration": 17.1,
+     "duration": 17.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-2.opus.b64",
-      "spriteStartSec": 56.7,
-      "spriteEndSec": 73.8,
+      "spriteUrl": "audio/sprites/mm-2.opus.b64",
+      "spriteStartSec": 58.44,
+      "spriteEndSec": 75.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1480,11 +1569,11 @@
     "ar": {
      "file": "audio/mm/mm-mingun.opus",
      "webFile": true,
-     "duration": 22.6,
+     "duration": 22.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-2.opus.b64",
-      "spriteStartSec": 73.8,
-      "spriteEndSec": 96.4,
+      "spriteUrl": "audio/sprites/mm-2.opus.b64",
+      "spriteStartSec": 76.06,
+      "spriteEndSec": 98.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1548,9 +1637,9 @@
      "webFile": true,
      "duration": 17.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-2.opus.b64",
-      "spriteStartSec": 96.4,
-      "spriteEndSec": 113.6,
+      "spriteUrl": "audio/sprites/mm-2.opus.b64",
+      "spriteStartSec": 99.12,
+      "spriteEndSec": 116.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1608,11 +1697,11 @@
     "ar": {
      "file": "audio/mm/mm-strand-yangon.opus",
      "webFile": true,
-     "duration": 18.7,
+     "duration": 18.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-2.opus.b64",
-      "spriteStartSec": 113.6,
-      "spriteEndSec": 132.2,
+      "spriteUrl": "audio/sprites/mm-2.opus.b64",
+      "spriteStartSec": 116.82,
+      "spriteEndSec": 135.5,
       "spritePublishedInRepo": true
      }
     }
@@ -1668,11 +1757,11 @@
     "ar": {
      "file": "audio/mm/mm-sule-shangri-la.opus",
      "webFile": true,
-     "duration": 16.1,
+     "duration": 16.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-2.opus.b64",
-      "spriteStartSec": 132.2,
-      "spriteEndSec": 148.4,
+      "spriteUrl": "audio/sprites/mm-2.opus.b64",
+      "spriteStartSec": 136.0,
+      "spriteEndSec": 152.12,
       "spritePublishedInRepo": true
      }
     }
@@ -1700,7 +1789,14 @@
     "بجانب بحيرة إنيا",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://img.oyster.com/production/Asia/Myanmar/Yangon%20Region/Yangon%20(Rangoon)/Sedona%20Hotel%20Yangon/Pool/large_pool_v17746679_nw_2000_9f219908fe.webp",
+     "author": "www.oyster.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.oyster.com/yangon/hotels/sedona-hotel-yangon/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1721,11 +1817,11 @@
     "ar": {
      "file": "audio/mm/mm-sedona-yangon.opus",
      "webFile": true,
-     "duration": 14.2,
+     "duration": 14.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-2.opus.b64",
-      "spriteStartSec": 148.4,
-      "spriteEndSec": 162.5,
+      "spriteUrl": "audio/sprites/mm-2.opus.b64",
+      "spriteStartSec": 152.62,
+      "spriteEndSec": 166.78,
       "spritePublishedInRepo": true
      }
     }
@@ -1753,7 +1849,14 @@
     "عند تلة ماندلاي",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.travelplusstyle.com/wp-content/gallery/mercure-mandalay-hill-resort-hotel/92973020-h1-a3m8_ro_00_p_3000x2250.jpg",
+     "author": "www.travelplusstyle.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.travelplusstyle.com/hotels/mercure-mandalay-hill-resort"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1776,9 +1879,9 @@
      "webFile": true,
      "duration": 12.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-2.opus.b64",
-      "spriteStartSec": 162.5,
-      "spriteEndSec": 174.9,
+      "spriteUrl": "audio/sprites/mm-2.opus.b64",
+      "spriteStartSec": 167.28,
+      "spriteEndSec": 179.68,
       "spritePublishedInRepo": true
      }
     }
@@ -1806,7 +1909,14 @@
     "قرب المعابد",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://myanmartravel.com/images/2020/07/Aureum-Palace-Hotel-Resort-Bagan.jpg",
+     "author": "myanmartravel.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://myanmartravel.com/best-hotels-in-bagan/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1827,15 +1937,16 @@
     "ar": {
      "file": "audio/mm/mm-aureum-bagan.opus",
      "webFile": true,
-     "duration": 14.2,
+     "duration": 14.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-2.opus.b64",
-      "spriteStartSec": 174.9,
-      "spriteEndSec": 189.2,
+      "spriteUrl": "audio/sprites/mm-2.opus.b64",
+      "spriteStartSec": 180.18,
+      "spriteEndSec": 194.42,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mm-novotel-inle",
@@ -1859,7 +1970,14 @@
     "قرب نياونغ شوي",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://myanmartravel.com/images/2019/07/Novotel-Inle-Lake-Myat-Min.jpg",
+     "author": "myanmartravel.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://myanmartravel.com/hotels/page/8/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1880,15 +1998,16 @@
     "ar": {
      "file": "audio/mm/mm-novotel-inle.opus",
      "webFile": true,
-     "duration": 13.5,
+     "duration": 13.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-2.opus.b64",
-      "spriteStartSec": 189.2,
-      "spriteEndSec": 202.7,
+      "spriteUrl": "audio/sprites/mm-2.opus.b64",
+      "spriteStartSec": 194.92,
+      "spriteEndSec": 208.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mm-hilton-naypyidaw",
@@ -1912,7 +2031,14 @@
     "منطقة الفنادق",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.logitravel.de/wsimgresize/resize/730/420/s3-eu-west-1.amazonaws.com/logs3euw1cdn/cloudcontent/fotos/agregadorHotelero/0022/12797/2212797/1.jpg?f=17078005'",
+     "author": "www.logitravel.de",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.logitravel.de/hotel/myanmar/naypyidaw-union-territory/hilton-nay-pyi-taw--hotel-2212797"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1933,15 +2059,16 @@
     "ar": {
      "file": "audio/mm/mm-hilton-naypyidaw.opus",
      "webFile": true,
-     "duration": 11.7,
+     "duration": 11.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-2.opus.b64",
-      "spriteStartSec": 202.7,
-      "spriteEndSec": 214.4,
+      "spriteUrl": "audio/sprites/mm-2.opus.b64",
+      "spriteStartSec": 208.94,
+      "spriteEndSec": 220.66,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -1967,7 +2094,14 @@
     "موهينغا وأطباق بورمية",
     "يُنصح بالحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/68ca67c652c29427fd1401bb/7f82579e-5eb0-450e-bcb1-7bc447be299e/DSCF1069.jpg?format=2500w",
+     "author": "www.noahmillsphotography.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.noahmillsphotography.com/portfolio/rangoon-tea-house"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1988,11 +2122,11 @@
     "ar": {
      "file": "audio/mm/mm-rangoon-tea-house.opus",
      "webFile": true,
-     "duration": 17.7,
+     "duration": 17.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-2.opus.b64",
-      "spriteStartSec": 214.4,
-      "spriteEndSec": 232.2,
+      "spriteUrl": "audio/sprites/mm-2.opus.b64",
+      "spriteStartSec": 221.16,
+      "spriteEndSec": 238.88,
       "spritePublishedInRepo": true
      }
     }
@@ -2024,7 +2158,14 @@
     "أطباق شان",
     "بيت خشبي"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.gomyanmartours.com/wp-content/uploads/2017/08/Shan-Yoe-Yar.jpg",
+     "author": "www.gomyanmartours.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.gomyanmartours.com/top-10-burmese-vegetarian-restaurants-yangon/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -2045,11 +2186,11 @@
     "ar": {
      "file": "audio/mm/mm-shan-yoe-yar.opus",
      "webFile": true,
-     "duration": 16.2,
+     "duration": 16.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-2.opus.b64",
-      "spriteStartSec": 232.2,
-      "spriteEndSec": 248.3,
+      "spriteUrl": "audio/sprites/mm-2.opus.b64",
+      "spriteStartSec": 239.38,
+      "spriteEndSec": 255.54,
       "spritePublishedInRepo": true
      }
     }
@@ -2057,7 +2198,8 @@
    "cuisine": "مطبخ شان",
    "cuisineEn": "Shan",
    "price": null,
-   "placement": "normal"
+   "placement": "normal",
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mm-feel-myanmar",
@@ -2081,7 +2223,14 @@
     "كاري بورمي متنوع",
     "بوفيه"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://migrationology.com/wp-content/uploads/2014/09/feel-restaurant-yangon-myanmar.jpg",
+     "author": "migrationology.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://migrationology.com/feel-myanmar-food-restaurant-yangon/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -2102,11 +2251,11 @@
     "ar": {
      "file": "audio/mm/mm-feel-myanmar.opus",
      "webFile": true,
-     "duration": 13.7,
+     "duration": 13.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-2.opus.b64",
-      "spriteStartSec": 248.3,
-      "spriteEndSec": 262.0,
+      "spriteUrl": "audio/sprites/mm-2.opus.b64",
+      "spriteStartSec": 256.04,
+      "spriteEndSec": 269.72,
       "spritePublishedInRepo": true
      }
     }
@@ -2114,18 +2263,19 @@
    "cuisine": "مطبخ بورمي",
    "cuisineEn": "Burmese",
    "price": null,
-   "placement": "normal"
+   "placement": "normal",
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/mm/country.opus",
    "webFile": true,
-   "duration": 39.4,
+   "duration": 39.36,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mm-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 39.4,
+    "spriteUrl": "audio/sprites/mm-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 39.66,
     "spritePublishedInRepo": true
    }
   }
