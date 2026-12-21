@@ -177,15 +177,21 @@
     "ar": {
      "file": "audio/be/region-brussels-capital-region.opus",
      "webFile": true,
-     "duration": 13.2,
+     "duration": 13.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-1.opus.b64",
-      "spriteStartSec": 32.5,
-      "spriteEndSec": 45.7,
+      "spriteUrl": "audio/sprites/be-1.opus.b64",
+      "spriteStartSec": 33.28,
+      "spriteEndSec": 46.4,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hotel Amigo — Official hotel",
+     "url": "https://www.roccofortehotels.com/hotels-and-resorts/hotel-amigo/"
+    }
+   ]
   },
   {
    "name": "مقاطعة أنتويرب",
@@ -241,15 +247,25 @@
     "ar": {
      "file": "audio/be/region-antwerp-province.opus",
      "webFile": true,
-     "duration": 11.7,
+     "duration": 11.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-1.opus.b64",
-      "spriteStartSec": 45.7,
-      "spriteEndSec": 57.4,
+      "spriteUrl": "audio/sprites/be-1.opus.b64",
+      "spriteStartSec": 46.9,
+      "spriteEndSec": 58.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Botanic Sanctuary Antwerp — Official hotel",
+     "url": "https://www.botanicsanctuaryantwerp.be/"
+    },
+    {
+     "name": "Zilte — MICHELIN Guide Belgium & Luxembourg 2025 – press release",
+     "url": "https://dgaddcosprod.blob.core.windows.net/cxf-corporate/attachments/mesrahyl88iydpq3etq91fc1-20250429-pr-michelin-guide-belux-2025-en.pdf"
+    }
+   ]
   },
   {
    "name": "فلاندرز الشرقية",
@@ -307,13 +323,23 @@
      "webFile": true,
      "duration": 13.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-1.opus.b64",
-      "spriteStartSec": 57.4,
-      "spriteEndSec": 71.0,
+      "spriteUrl": "audio/sprites/be-1.opus.b64",
+      "spriteStartSec": 59.08,
+      "spriteEndSec": 72.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Pillows Grand Boutique Hotel Reylof — Official hotel",
+     "url": "https://www.pillowshotels.com/ghent/"
+    },
+    {
+     "name": "Hof van Cleve — En Primeur Club – Best Restaurants for Wine Lovers in Belgium (2026)",
+     "url": "https://www.enprimeurclub.com/rankings/best-restaurants-for-wine-lovers-in-belgium"
+    }
+   ]
   },
   {
    "name": "فلاندرز الغربية",
@@ -369,15 +395,29 @@
     "ar": {
      "file": "audio/be/region-west-flanders.opus",
      "webFile": true,
-     "duration": 11.5,
+     "duration": 11.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-1.opus.b64",
-      "spriteStartSec": 71.0,
-      "spriteEndSec": 82.5,
+      "spriteUrl": "audio/sprites/be-1.opus.b64",
+      "spriteStartSec": 73.18,
+      "spriteEndSec": 84.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hotel Dukes' Palace — Official hotel",
+     "url": "https://hoteldukespalace.com/"
+    },
+    {
+     "name": "Hotel De Orangerie — Official hotel",
+     "url": "https://www.hoteldeorangerie.be/"
+    },
+    {
+     "name": "Boury — MICHELIN Guide Belgium & Luxembourg 2025 – press release",
+     "url": "https://dgaddcosprod.blob.core.windows.net/cxf-corporate/attachments/mesrahyl88iydpq3etq91fc1-20250429-pr-michelin-guide-belux-2025-en.pdf"
+    }
+   ]
   },
   {
    "name": "برابانت الفلمنكية",
@@ -426,15 +466,21 @@
     "ar": {
      "file": "audio/be/region-flemish-brabant.opus",
      "webFile": true,
-     "duration": 10.4,
+     "duration": 10.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-1.opus.b64",
-      "spriteStartSec": 82.5,
-      "spriteEndSec": 92.9,
+      "spriteUrl": "audio/sprites/be-1.opus.b64",
+      "spriteStartSec": 85.12,
+      "spriteEndSec": 95.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Leuven Town Hall — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Leuven_Town_Hall"
+    }
+   ]
   },
   {
    "name": "مقاطعة هينو",
@@ -490,15 +536,25 @@
     "ar": {
      "file": "audio/be/region-hainaut-province.opus",
      "webFile": true,
-     "duration": 11.3,
+     "duration": 11.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-1.opus.b64",
-      "spriteStartSec": 92.9,
-      "spriteEndSec": 104.2,
+      "spriteUrl": "audio/sprites/be-1.opus.b64",
+      "spriteStartSec": 95.94,
+      "spriteEndSec": 107.22,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Tournai Cathedral — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tournai_Cathedral"
+    },
+    {
+     "name": "Belfry of Mons — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Belfry_of_Mons"
+    }
+   ]
   },
   {
    "name": "مقاطعة لييج",
@@ -547,15 +603,21 @@
     "ar": {
      "file": "audio/be/region-li-ge-province.opus",
      "webFile": true,
-     "duration": 11.6,
+     "duration": 11.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-1.opus.b64",
-      "spriteStartSec": 104.2,
-      "spriteEndSec": 115.8,
+      "spriteUrl": "audio/sprites/be-1.opus.b64",
+      "spriteStartSec": 107.72,
+      "spriteEndSec": 119.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Van der Valk Hotel Liège Congrès — Official hotel",
+     "url": "https://www.congreshotelliege.be/"
+    }
+   ]
   },
   {
    "name": "مقاطعة نامور",
@@ -611,15 +673,25 @@
     "ar": {
      "file": "audio/be/region-namur-province.opus",
      "webFile": true,
-     "duration": 12.0,
+     "duration": 11.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-1.opus.b64",
-      "spriteStartSec": 115.8,
-      "spriteEndSec": 127.8,
+      "spriteUrl": "audio/sprites/be-1.opus.b64",
+      "spriteStartSec": 119.78,
+      "spriteEndSec": 131.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Citadel of Namur — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Citadel_of_Namur"
+    },
+    {
+     "name": "Dinant Citadel — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dinant_Citadel"
+    }
+   ]
   },
   {
    "name": "مقاطعة لوكسمبورغ البلجيكية",
@@ -668,15 +740,21 @@
     "ar": {
      "file": "audio/be/region-luxembourg-province.opus",
      "webFile": true,
-     "duration": 12.2,
+     "duration": 12.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-1.opus.b64",
-      "spriteStartSec": 127.8,
-      "spriteEndSec": 140.0,
+      "spriteUrl": "audio/sprites/be-1.opus.b64",
+      "spriteStartSec": 132.2,
+      "spriteEndSec": 144.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Bouillon Castle — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bouillon_Castle"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -736,11 +814,11 @@
     "ar": {
      "file": "audio/be/be-grand-place-brussels.opus",
      "webFile": true,
-     "duration": 24.6,
+     "duration": 24.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-1.opus.b64",
-      "spriteStartSec": 140.0,
-      "spriteEndSec": 164.6,
+      "spriteUrl": "audio/sprites/be-1.opus.b64",
+      "spriteStartSec": 144.82,
+      "spriteEndSec": 169.34,
       "spritePublishedInRepo": true
      }
     }
@@ -802,11 +880,11 @@
     "ar": {
      "file": "audio/be/be-atomium.opus",
      "webFile": true,
-     "duration": 27.5,
+     "duration": 27.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-1.opus.b64",
-      "spriteStartSec": 164.6,
-      "spriteEndSec": 192.1,
+      "spriteUrl": "audio/sprites/be-1.opus.b64",
+      "spriteStartSec": 169.84,
+      "spriteEndSec": 197.32,
       "spritePublishedInRepo": true
      }
     }
@@ -868,11 +946,11 @@
     "ar": {
      "file": "audio/be/be-manneken-pis.opus",
      "webFile": true,
-     "duration": 25.0,
+     "duration": 24.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 25.0,
+      "spriteUrl": "audio/sprites/be-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 25.22,
       "spritePublishedInRepo": true
      }
     }
@@ -934,11 +1012,11 @@
     "ar": {
      "file": "audio/be/be-antwerp-cathedral.opus",
      "webFile": true,
-     "duration": 23.8,
+     "duration": 23.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-2.opus.b64",
-      "spriteStartSec": 25.0,
-      "spriteEndSec": 48.8,
+      "spriteUrl": "audio/sprites/be-2.opus.b64",
+      "spriteStartSec": 25.72,
+      "spriteEndSec": 49.44,
       "spritePublishedInRepo": true
      }
     }
@@ -1000,11 +1078,11 @@
     "ar": {
      "file": "audio/be/be-plantin-moretus-museum.opus",
      "webFile": true,
-     "duration": 22.8,
+     "duration": 22.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-2.opus.b64",
-      "spriteStartSec": 48.8,
-      "spriteEndSec": 71.6,
+      "spriteUrl": "audio/sprites/be-2.opus.b64",
+      "spriteStartSec": 49.94,
+      "spriteEndSec": 72.66,
       "spritePublishedInRepo": true
      }
     }
@@ -1066,11 +1144,11 @@
     "ar": {
      "file": "audio/be/be-gravensteen-ghent.opus",
      "webFile": true,
-     "duration": 25.2,
+     "duration": 25.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-2.opus.b64",
-      "spriteStartSec": 71.6,
-      "spriteEndSec": 96.8,
+      "spriteUrl": "audio/sprites/be-2.opus.b64",
+      "spriteStartSec": 73.16,
+      "spriteEndSec": 98.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1132,11 +1210,11 @@
     "ar": {
      "file": "audio/be/be-st-bavos-cathedral-ghent.opus",
      "webFile": true,
-     "duration": 26.0,
+     "duration": 25.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-2.opus.b64",
-      "spriteStartSec": 96.8,
-      "spriteEndSec": 122.8,
+      "spriteUrl": "audio/sprites/be-2.opus.b64",
+      "spriteStartSec": 98.78,
+      "spriteEndSec": 124.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1198,11 +1276,11 @@
     "ar": {
      "file": "audio/be/be-bruges-belfry.opus",
      "webFile": true,
-     "duration": 25.1,
+     "duration": 25.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-2.opus.b64",
-      "spriteStartSec": 122.8,
-      "spriteEndSec": 147.9,
+      "spriteUrl": "audio/sprites/be-2.opus.b64",
+      "spriteStartSec": 125.24,
+      "spriteEndSec": 150.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1264,11 +1342,11 @@
     "ar": {
      "file": "audio/be/be-historic-centre-bruges.opus",
      "webFile": true,
-     "duration": 24.7,
+     "duration": 24.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-2.opus.b64",
-      "spriteStartSec": 147.9,
-      "spriteEndSec": 172.6,
+      "spriteUrl": "audio/sprites/be-2.opus.b64",
+      "spriteStartSec": 150.82,
+      "spriteEndSec": 175.46,
       "spritePublishedInRepo": true
      }
     }
@@ -1332,9 +1410,9 @@
      "webFile": true,
      "duration": 25.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-2.opus.b64",
-      "spriteStartSec": 172.6,
-      "spriteEndSec": 198.4,
+      "spriteUrl": "audio/sprites/be-2.opus.b64",
+      "spriteStartSec": 175.96,
+      "spriteEndSec": 201.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1396,11 +1474,11 @@
     "ar": {
      "file": "audio/be/be-tournai-cathedral.opus",
      "webFile": true,
-     "duration": 23.0,
+     "duration": 22.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-2.opus.b64",
-      "spriteStartSec": 198.4,
-      "spriteEndSec": 221.4,
+      "spriteUrl": "audio/sprites/be-2.opus.b64",
+      "spriteStartSec": 202.26,
+      "spriteEndSec": 225.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1462,11 +1540,11 @@
     "ar": {
      "file": "audio/be/be-belfry-of-mons.opus",
      "webFile": true,
-     "duration": 24.5,
+     "duration": 24.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-2.opus.b64",
-      "spriteStartSec": 221.4,
-      "spriteEndSec": 245.9,
+      "spriteUrl": "audio/sprites/be-2.opus.b64",
+      "spriteStartSec": 225.72,
+      "spriteEndSec": 250.16,
       "spritePublishedInRepo": true
      }
     }
@@ -1528,11 +1606,11 @@
     "ar": {
      "file": "audio/be/be-liege-guillemins-station.opus",
      "webFile": true,
-     "duration": 25.3,
+     "duration": 25.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-2.opus.b64",
-      "spriteStartSec": 245.9,
-      "spriteEndSec": 271.2,
+      "spriteUrl": "audio/sprites/be-2.opus.b64",
+      "spriteStartSec": 250.66,
+      "spriteEndSec": 275.9,
       "spritePublishedInRepo": true
      }
     }
@@ -1596,9 +1674,9 @@
      "webFile": true,
      "duration": 22.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-2.opus.b64",
-      "spriteStartSec": 271.2,
-      "spriteEndSec": 293.8,
+      "spriteUrl": "audio/sprites/be-2.opus.b64",
+      "spriteStartSec": 276.4,
+      "spriteEndSec": 299.0,
       "spritePublishedInRepo": true
      }
     }
@@ -1660,11 +1738,11 @@
     "ar": {
      "file": "audio/be/be-dinant-citadel.opus",
      "webFile": true,
-     "duration": 26.2,
+     "duration": 26.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 26.2,
+      "spriteUrl": "audio/sprites/be-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 26.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1726,11 +1804,11 @@
     "ar": {
      "file": "audio/be/be-bouillon-castle.opus",
      "webFile": true,
-     "duration": 27.5,
+     "duration": 27.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-3.opus.b64",
-      "spriteStartSec": 26.2,
-      "spriteEndSec": 53.7,
+      "spriteUrl": "audio/sprites/be-3.opus.b64",
+      "spriteStartSec": 26.92,
+      "spriteEndSec": 54.4,
       "spritePublishedInRepo": true
      }
     }
@@ -1788,11 +1866,11 @@
     "ar": {
      "file": "audio/be/be-hotel-amigo.opus",
      "webFile": true,
-     "duration": 26.7,
+     "duration": 26.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-3.opus.b64",
-      "spriteStartSec": 53.7,
-      "spriteEndSec": 80.4,
+      "spriteUrl": "audio/sprites/be-3.opus.b64",
+      "spriteStartSec": 54.9,
+      "spriteEndSec": 81.58,
       "spritePublishedInRepo": true
      }
     }
@@ -1848,11 +1926,11 @@
     "ar": {
      "file": "audio/be/be-hotel-metropole-brussels.opus",
      "webFile": true,
-     "duration": 26.5,
+     "duration": 26.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-3.opus.b64",
-      "spriteStartSec": 80.4,
-      "spriteEndSec": 106.9,
+      "spriteUrl": "audio/sprites/be-3.opus.b64",
+      "spriteStartSec": 82.08,
+      "spriteEndSec": 108.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1908,11 +1986,11 @@
     "ar": {
      "file": "audio/be/be-botanic-sanctuary-antwerp.opus",
      "webFile": true,
-     "duration": 27.6,
+     "duration": 27.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-3.opus.b64",
-      "spriteStartSec": 106.9,
-      "spriteEndSec": 134.5,
+      "spriteUrl": "audio/sprites/be-3.opus.b64",
+      "spriteStartSec": 109.06,
+      "spriteEndSec": 136.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1968,11 +2046,11 @@
     "ar": {
      "file": "audio/be/be-pillows-reylof-ghent.opus",
      "webFile": true,
-     "duration": 24.6,
+     "duration": 24.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-3.opus.b64",
-      "spriteStartSec": 134.5,
-      "spriteEndSec": 159.1,
+      "spriteUrl": "audio/sprites/be-3.opus.b64",
+      "spriteStartSec": 137.12,
+      "spriteEndSec": 161.64,
       "spritePublishedInRepo": true
      }
     }
@@ -2028,11 +2106,11 @@
     "ar": {
      "file": "audio/be/be-hotel-dukes-palace-bruges.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-3.opus.b64",
-      "spriteStartSec": 159.1,
-      "spriteEndSec": 186.8,
+      "spriteUrl": "audio/sprites/be-3.opus.b64",
+      "spriteStartSec": 162.14,
+      "spriteEndSec": 189.82,
       "spritePublishedInRepo": true
      }
     }
@@ -2088,11 +2166,11 @@
     "ar": {
      "file": "audio/be/be-hotel-de-orangerie-bruges.opus",
      "webFile": true,
-     "duration": 25.9,
+     "duration": 25.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-3.opus.b64",
-      "spriteStartSec": 186.8,
-      "spriteEndSec": 212.7,
+      "spriteUrl": "audio/sprites/be-3.opus.b64",
+      "spriteStartSec": 190.32,
+      "spriteEndSec": 216.16,
       "spritePublishedInRepo": true
      }
     }
@@ -2148,11 +2226,11 @@
     "ar": {
      "file": "audio/be/be-van-der-valk-liege-congres.opus",
      "webFile": true,
-     "duration": 30.3,
+     "duration": 30.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-3.opus.b64",
-      "spriteStartSec": 212.7,
-      "spriteEndSec": 243.0,
+      "spriteUrl": "audio/sprites/be-3.opus.b64",
+      "spriteStartSec": 216.66,
+      "spriteEndSec": 246.9,
       "spritePublishedInRepo": true
      }
     }
@@ -2214,11 +2292,11 @@
     "ar": {
      "file": "audio/be/be-zilte-antwerp.opus",
      "webFile": true,
-     "duration": 33.2,
+     "duration": 33.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-3.opus.b64",
-      "spriteStartSec": 243.0,
-      "spriteEndSec": 276.2,
+      "spriteUrl": "audio/sprites/be-3.opus.b64",
+      "spriteStartSec": 247.4,
+      "spriteEndSec": 280.56,
       "spritePublishedInRepo": true
      }
     }
@@ -2280,9 +2358,9 @@
      "webFile": true,
      "duration": 36.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-3.opus.b64",
-      "spriteStartSec": 276.2,
-      "spriteEndSec": 312.4,
+      "spriteUrl": "audio/sprites/be-3.opus.b64",
+      "spriteStartSec": 281.06,
+      "spriteEndSec": 317.26,
       "spritePublishedInRepo": true
      }
     }
@@ -2342,11 +2420,11 @@
     "ar": {
      "file": "audio/be/be-hof-van-cleve-kruisem.opus",
      "webFile": true,
-     "duration": 34.5,
+     "duration": 34.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-3.opus.b64",
-      "spriteStartSec": 312.4,
-      "spriteEndSec": 346.9,
+      "spriteUrl": "audio/sprites/be-3.opus.b64",
+      "spriteStartSec": 317.76,
+      "spriteEndSec": 352.2,
       "spritePublishedInRepo": true
      }
     }
@@ -2357,11 +2435,11 @@
   "ar": {
    "file": "audio/be/country.opus",
    "webFile": true,
-   "duration": 32.5,
+   "duration": 32.48,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/be-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 32.5,
+    "spriteUrl": "audio/sprites/be-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 32.78,
     "spritePublishedInRepo": true
    }
   }

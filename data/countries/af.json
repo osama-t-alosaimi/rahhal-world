@@ -172,13 +172,28 @@
      "webFile": true,
      "duration": 9.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-      "spriteStartSec": 49.0,
-      "spriteEndSec": 58.4,
+      "spriteUrl": "audio/sprites/af-1.opus.b64",
+      "spriteStartSec": 49.84,
+      "spriteEndSec": 59.24,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Kabul Grand Hotel — Tripadvisor – Afghanistan hotels",
+     "url": "https://www.tripadvisor.ca/LocalMaps-g659499-Afghanistan-Area.html"
+    },
+    {
+     "name": "Sufi Restaurant — Saiga Tours – Kabul restaurants",
+     "url": "https://www.saigatours.com/article/top-8-affordable-restaurants-in-kabul"
+    },
+    {
+     "name": "Herat Restaurant — Outlook Traveller – Kabul",
+     "url": "https://www.outlooktraveller.com/explore/features/war-and-peace"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "هرات",
@@ -220,15 +235,22 @@
     "ar": {
      "file": "audio/af/region-herat.opus",
      "webFile": true,
-     "duration": 8.0,
+     "duration": 7.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-      "spriteStartSec": 58.4,
-      "spriteEndSec": 66.4,
+      "spriteUrl": "audio/sprites/af-1.opus.b64",
+      "spriteStartSec": 59.74,
+      "spriteEndSec": 67.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Herat Star Hotel — Tripadvisor – Afghanistan hotels",
+     "url": "https://www.tripadvisor.ca/LocalMaps-g659499-Afghanistan-Area.html"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بلخ",
@@ -272,13 +294,24 @@
      "webFile": true,
      "duration": 7.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-      "spriteStartSec": 66.4,
-      "spriteEndSec": 73.6,
+      "spriteUrl": "audio/sprites/af-1.opus.b64",
+      "spriteStartSec": 68.2,
+      "spriteEndSec": 75.4,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Blue Mosque, Mazar-i-Sharif — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Imam_Ali"
+    },
+    {
+     "name": "Ancient Balkh — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Balkh"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "باميان",
@@ -320,15 +353,22 @@
     "ar": {
      "file": "audio/af/region-bamyan.opus",
      "webFile": true,
-     "duration": 7.7,
+     "duration": 7.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-      "spriteStartSec": 73.6,
-      "spriteEndSec": 81.3,
+      "spriteUrl": "audio/sprites/af-1.opus.b64",
+      "spriteStartSec": 75.9,
+      "spriteEndSec": 83.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Bamyan Royal Hotel — Tripadvisor – Afghanistan hotels",
+     "url": "https://www.tripadvisor.ca/LocalMaps-g659499-Afghanistan-Area.html"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "غور",
@@ -363,15 +403,22 @@
     "ar": {
      "file": "audio/af/region-ghor.opus",
      "webFile": true,
-     "duration": 7.1,
+     "duration": 7.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-      "spriteStartSec": 81.3,
-      "spriteEndSec": 88.4,
+      "spriteUrl": "audio/sprites/af-1.opus.b64",
+      "spriteStartSec": 84.08,
+      "spriteEndSec": 91.2,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Minaret of Jam — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Minaret_of_Jam"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "غزني",
@@ -413,15 +460,26 @@
     "ar": {
      "file": "audio/af/region-ghazni.opus",
      "webFile": true,
-     "duration": 7.1,
+     "duration": 7.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-      "spriteStartSec": 88.4,
-      "spriteEndSec": 95.5,
+      "spriteUrl": "audio/sprites/af-1.opus.b64",
+      "spriteStartSec": 91.7,
+      "spriteEndSec": 98.78,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ghazni Minarets — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ghazni_Minarets"
+    },
+    {
+     "name": "Tomb of Mahmud of Ghazni — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "قندهار",
@@ -456,15 +514,22 @@
     "ar": {
      "file": "audio/af/region-kandahar.opus",
      "webFile": true,
-     "duration": 8.0,
+     "duration": 8.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-      "spriteStartSec": 95.5,
-      "spriteEndSec": 103.5,
+      "spriteUrl": "audio/sprites/af-1.opus.b64",
+      "spriteStartSec": 99.28,
+      "spriteEndSec": 107.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mausoleum of Ahmad Shah Durrani — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ahmad_Shah_Durrani"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بدخشان",
@@ -506,15 +571,26 @@
     "ar": {
      "file": "audio/af/region-badakhshan.opus",
      "webFile": true,
-     "duration": 7.8,
+     "duration": 7.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-      "spriteStartSec": 103.5,
-      "spriteEndSec": 111.3,
+      "spriteUrl": "audio/sprites/af-1.opus.b64",
+      "spriteStartSec": 107.82,
+      "spriteEndSec": 115.66,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Wakhan Corridor — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Wakhan_Corridor"
+    },
+    {
+     "name": "Ai-Khanoum — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ai-Khanoum"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بنجشير",
@@ -549,15 +625,22 @@
     "ar": {
      "file": "audio/af/region-panjshir.opus",
      "webFile": true,
-     "duration": 7.9,
+     "duration": 7.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-      "spriteStartSec": 111.3,
-      "spriteEndSec": 119.2,
+      "spriteUrl": "audio/sprites/af-1.opus.b64",
+      "spriteStartSec": 116.16,
+      "spriteEndSec": 124.08,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Panjshir Valley — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Panjshir_Valley"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -617,11 +700,11 @@
     "ar": {
      "file": "audio/af/af-babur-gardens.opus",
      "webFile": true,
-     "duration": 25.5,
+     "duration": 25.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-      "spriteStartSec": 119.2,
-      "spriteEndSec": 144.7,
+      "spriteUrl": "audio/sprites/af-1.opus.b64",
+      "spriteStartSec": 124.58,
+      "spriteEndSec": 150.1,
       "spritePublishedInRepo": true
      }
     }
@@ -683,11 +766,11 @@
     "ar": {
      "file": "audio/af/af-darul-aman-palace.opus",
      "webFile": true,
-     "duration": 22.8,
+     "duration": 22.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-      "spriteStartSec": 144.7,
-      "spriteEndSec": 167.5,
+      "spriteUrl": "audio/sprites/af-1.opus.b64",
+      "spriteStartSec": 150.6,
+      "spriteEndSec": 173.36,
       "spritePublishedInRepo": true
      }
     }
@@ -751,9 +834,9 @@
      "webFile": true,
      "duration": 22.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-      "spriteStartSec": 167.5,
-      "spriteEndSec": 190.3,
+      "spriteUrl": "audio/sprites/af-1.opus.b64",
+      "spriteStartSec": 173.86,
+      "spriteEndSec": 196.66,
       "spritePublishedInRepo": true
      }
     }
@@ -798,7 +881,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Friday_Mosque_of_Herat"
+     "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Herat"
     }
    ],
    "stars": null,
@@ -815,11 +898,11 @@
     "ar": {
      "file": "audio/af/af-herat-friday-mosque.opus",
      "webFile": true,
-     "duration": 22.6,
+     "duration": 22.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-      "spriteStartSec": 190.3,
-      "spriteEndSec": 212.9,
+      "spriteUrl": "audio/sprites/af-1.opus.b64",
+      "spriteStartSec": 197.16,
+      "spriteEndSec": 219.72,
       "spritePublishedInRepo": true
      }
     }
@@ -883,9 +966,9 @@
      "webFile": true,
      "duration": 18.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-      "spriteStartSec": 212.9,
-      "spriteEndSec": 231.1,
+      "spriteUrl": "audio/sprites/af-1.opus.b64",
+      "spriteStartSec": 220.22,
+      "spriteEndSec": 238.42,
       "spritePublishedInRepo": true
      }
     }
@@ -947,11 +1030,11 @@
     "ar": {
      "file": "audio/af/af-minaret-of-jam.opus",
      "webFile": true,
-     "duration": 24.4,
+     "duration": 24.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-      "spriteStartSec": 231.1,
-      "spriteEndSec": 255.5,
+      "spriteUrl": "audio/sprites/af-1.opus.b64",
+      "spriteStartSec": 238.92,
+      "spriteEndSec": 263.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1013,11 +1096,11 @@
     "ar": {
      "file": "audio/af/af-buddhas-of-bamiyan.opus",
      "webFile": true,
-     "duration": 26.6,
+     "duration": 26.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-      "spriteStartSec": 255.5,
-      "spriteEndSec": 282.1,
+      "spriteUrl": "audio/sprites/af-1.opus.b64",
+      "spriteStartSec": 263.78,
+      "spriteEndSec": 290.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1079,11 +1162,11 @@
     "ar": {
      "file": "audio/af/af-band-e-amir.opus",
      "webFile": true,
-     "duration": 24.0,
+     "duration": 23.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 24.0,
+      "spriteUrl": "audio/sprites/af-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 24.26,
       "spritePublishedInRepo": true
      }
     }
@@ -1128,7 +1211,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Shrine_of_Hazrat_Ali"
+     "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Imam_Ali"
     }
    ],
    "stars": null,
@@ -1145,11 +1228,11 @@
     "ar": {
      "file": "audio/af/af-blue-mosque-mazar.opus",
      "webFile": true,
-     "duration": 25.1,
+     "duration": 25.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-2.opus.b64",
-      "spriteStartSec": 24.0,
-      "spriteEndSec": 49.1,
+      "spriteUrl": "audio/sprites/af-2.opus.b64",
+      "spriteStartSec": 24.76,
+      "spriteEndSec": 49.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1211,11 +1294,11 @@
     "ar": {
      "file": "audio/af/af-balkh-ruins.opus",
      "webFile": true,
-     "duration": 20.7,
+     "duration": 20.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-2.opus.b64",
-      "spriteStartSec": 49.1,
-      "spriteEndSec": 69.8,
+      "spriteUrl": "audio/sprites/af-2.opus.b64",
+      "spriteStartSec": 50.34,
+      "spriteEndSec": 71.02,
       "spritePublishedInRepo": true
      }
     }
@@ -1277,11 +1360,11 @@
     "ar": {
      "file": "audio/af/af-ghazni-minarets.opus",
      "webFile": true,
-     "duration": 22.1,
+     "duration": 22.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-2.opus.b64",
-      "spriteStartSec": 69.8,
-      "spriteEndSec": 91.9,
+      "spriteUrl": "audio/sprites/af-2.opus.b64",
+      "spriteStartSec": 71.52,
+      "spriteEndSec": 93.6,
       "spritePublishedInRepo": true
      }
     }
@@ -1345,9 +1428,9 @@
      "webFile": true,
      "duration": 19.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-2.opus.b64",
-      "spriteStartSec": 91.9,
-      "spriteEndSec": 110.9,
+      "spriteUrl": "audio/sprites/af-2.opus.b64",
+      "spriteStartSec": 94.1,
+      "spriteEndSec": 113.1,
       "spritePublishedInRepo": true
      }
     }
@@ -1411,9 +1494,9 @@
      "webFile": true,
      "duration": 21.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-2.opus.b64",
-      "spriteStartSec": 110.9,
-      "spriteEndSec": 132.5,
+      "spriteUrl": "audio/sprites/af-2.opus.b64",
+      "spriteStartSec": 113.6,
+      "spriteEndSec": 135.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1475,15 +1558,16 @@
     "ar": {
      "file": "audio/af/af-wakhan-corridor.opus",
      "webFile": true,
-     "duration": 23.2,
+     "duration": 23.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-2.opus.b64",
-      "spriteStartSec": 132.5,
-      "spriteEndSec": 155.7,
+      "spriteUrl": "audio/sprites/af-2.opus.b64",
+      "spriteStartSec": 135.7,
+      "spriteEndSec": 158.94,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "af-panjshir-valley",
@@ -1541,15 +1625,16 @@
     "ar": {
      "file": "audio/af/af-panjshir-valley.opus",
      "webFile": true,
-     "duration": 22.7,
+     "duration": 22.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-2.opus.b64",
-      "spriteStartSec": 155.7,
-      "spriteEndSec": 178.4,
+      "spriteUrl": "audio/sprites/af-2.opus.b64",
+      "spriteStartSec": 159.44,
+      "spriteEndSec": 182.12,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "af-ai-khanoum",
@@ -1609,9 +1694,9 @@
      "webFile": true,
      "duration": 20.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-2.opus.b64",
-      "spriteStartSec": 178.4,
-      "spriteEndSec": 198.6,
+      "spriteUrl": "audio/sprites/af-2.opus.b64",
+      "spriteStartSec": 182.62,
+      "spriteEndSec": 202.82,
       "spritePublishedInRepo": true
      }
     }
@@ -1652,7 +1737,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Kabul_Serena_Hotel"
+     "url": "https://en.wikipedia.org/wiki/Kabul_Grand_Hotel"
     }
    ],
    "stars": null,
@@ -1669,11 +1754,11 @@
     "ar": {
      "file": "audio/af/af-kabul-serena.opus",
      "webFile": true,
-     "duration": 27.0,
+     "duration": 26.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-2.opus.b64",
-      "spriteStartSec": 198.6,
-      "spriteEndSec": 225.6,
+      "spriteUrl": "audio/sprites/af-2.opus.b64",
+      "spriteStartSec": 203.32,
+      "spriteEndSec": 230.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1701,7 +1786,14 @@
     "ضمن منطقة كابل",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://lh5.googleusercontent.com/p/AF1QipPgegPh2bvjn3mQUKnEeLaKqR1hcGj4LtNd3Ju4=w276-h368-k-no",
+     "author": "www.postcard.inc",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.postcard.inc/places/safi-landmark-hotel-kabul-_tcL9T6ys2M"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1724,9 +1816,9 @@
      "webFile": true,
      "duration": 29.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-2.opus.b64",
-      "spriteStartSec": 225.6,
-      "spriteEndSec": 255.2,
+      "spriteUrl": "audio/sprites/af-2.opus.b64",
+      "spriteStartSec": 230.78,
+      "spriteEndSec": 260.38,
       "spritePublishedInRepo": true
      }
     }
@@ -1782,11 +1874,11 @@
     "ar": {
      "file": "audio/af/af-intercontinental-kabul.opus",
      "webFile": true,
-     "duration": 29.6,
+     "duration": 29.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-2.opus.b64",
-      "spriteStartSec": 255.2,
-      "spriteEndSec": 284.8,
+      "spriteUrl": "audio/sprites/af-2.opus.b64",
+      "spriteStartSec": 260.88,
+      "spriteEndSec": 290.44,
       "spritePublishedInRepo": true
      }
     }
@@ -1814,7 +1906,14 @@
     "ضمن منطقة كابل",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://static.cupid.travel/hotels/hd/229964111.jpg",
+     "author": "dubairentals.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://dubairentals.com/hotels/kabul-star-hotel-and-restaurant-lp655ae18a"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1835,11 +1934,11 @@
     "ar": {
      "file": "audio/af/af-kabul-star.opus",
      "webFile": true,
-     "duration": 26.9,
+     "duration": 26.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 26.9,
+      "spriteUrl": "audio/sprites/af-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 27.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1895,11 +1994,11 @@
     "ar": {
      "file": "audio/af/af-kabul-grand.opus",
      "webFile": true,
-     "duration": 27.1,
+     "duration": 27.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-3.opus.b64",
-      "spriteStartSec": 26.9,
-      "spriteEndSec": 54.0,
+      "spriteUrl": "audio/sprites/af-3.opus.b64",
+      "spriteStartSec": 27.72,
+      "spriteEndSec": 54.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1927,7 +2026,14 @@
     "ضمن منطقة هرات",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://imgcy.trivago.com/c_limit,d_dummy.jpeg,f_auto,h_1020,q_auto,w_2000/partner-images/b5/15/c5f365d41f500c57bfcc6ce377a038b18fc8f9f92b061c77913af1722420.jpeg",
+     "author": "www.trivago.hu",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.trivago.hu/hu/oar/herat-star-hotel?search=100-51249458"
+    }
+   ],
    "sources": [
     {
      "name": "Tripadvisor – Afghanistan hotels",
@@ -1950,9 +2056,9 @@
      "webFile": true,
      "duration": 27.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-3.opus.b64",
-      "spriteStartSec": 54.0,
-      "spriteEndSec": 81.6,
+      "spriteUrl": "audio/sprites/af-3.opus.b64",
+      "spriteStartSec": 55.34,
+      "spriteEndSec": 82.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1980,7 +2086,14 @@
     "ضمن منطقة باميان",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.pictureofafghanistan.com/_next/image?url=%2Fapi%2Fuploads%2Fhotel%2F1756708504557-Bamyan%20Royal%20(5).jpg&w=3840&q=75",
+     "author": "www.pictureofafghanistan.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.pictureofafghanistan.com/"
+    }
+   ],
    "sources": [
     {
      "name": "Tripadvisor – Afghanistan hotels",
@@ -2001,11 +2114,11 @@
     "ar": {
      "file": "audio/af/af-bamiyan-royal.opus",
      "webFile": true,
-     "duration": 26.4,
+     "duration": 26.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-3.opus.b64",
-      "spriteStartSec": 81.6,
-      "spriteEndSec": 108.0,
+      "spriteUrl": "audio/sprites/af-3.opus.b64",
+      "spriteStartSec": 83.44,
+      "spriteEndSec": 109.88,
       "spritePublishedInRepo": true
      }
     }
@@ -2067,11 +2180,11 @@
     "ar": {
      "file": "audio/af/af-sufi-kabul.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-3.opus.b64",
-      "spriteStartSec": 108.0,
-      "spriteEndSec": 135.7,
+      "spriteUrl": "audio/sprites/af-3.opus.b64",
+      "spriteStartSec": 110.38,
+      "spriteEndSec": 138.06,
       "spritePublishedInRepo": true
      }
     }
@@ -2101,7 +2214,14 @@
     "مطبخ أفغاني",
     "يُنصح بالتحقق من ساعات العمل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.saigatours.com/photos/herat-restaurant-kabul-afghanistan-960.webp",
+     "author": "www.saigatours.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.saigatours.com/article/top-8-affordable-restaurants-in-kabul"
+    }
+   ],
    "sources": [
     {
      "name": "Outlook Traveller – Kabul",
@@ -2124,11 +2244,11 @@
     "ar": {
      "file": "audio/af/af-herat-restaurant-kabul.opus",
      "webFile": true,
-     "duration": 25.9,
+     "duration": 25.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-3.opus.b64",
-      "spriteStartSec": 135.7,
-      "spriteEndSec": 161.6,
+      "spriteUrl": "audio/sprites/af-3.opus.b64",
+      "spriteStartSec": 138.56,
+      "spriteEndSec": 164.44,
       "spritePublishedInRepo": true
      }
     }
@@ -2158,7 +2278,14 @@
     "مطبخ أفغاني",
     "يُنصح بالتحقق من ساعات العمل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.theglobetrottingdetective.com/wp-content/uploads/2023/11/afghanistan-tourism-best-restaurants-in-kabul-ziyafat.jpg",
+     "author": "www.theglobetrottingdetective.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.theglobetrottingdetective.com/afghanistan-kabul-travel-guide/"
+    }
+   ],
    "sources": [
     {
      "name": "Saiga Tours – Kabul restaurants",
@@ -2181,11 +2308,11 @@
     "ar": {
      "file": "audio/af/af-ziyafat-kabul.opus",
      "webFile": true,
-     "duration": 25.9,
+     "duration": 25.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-3.opus.b64",
-      "spriteStartSec": 161.6,
-      "spriteEndSec": 187.5,
+      "spriteUrl": "audio/sprites/af-3.opus.b64",
+      "spriteStartSec": 164.94,
+      "spriteEndSec": 190.86,
       "spritePublishedInRepo": true
      }
     }
@@ -2196,11 +2323,11 @@
   "ar": {
    "file": "audio/af/country.opus",
    "webFile": true,
-   "duration": 49.0,
+   "duration": 49.04,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/af-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 49.0,
+    "spriteUrl": "audio/sprites/af-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 49.34,
     "spritePublishedInRepo": true
    }
   }

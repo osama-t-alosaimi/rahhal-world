@@ -37,90 +37,74 @@
   <symbol id="i-food" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 3v8M3.5 3v4a2.5 2.5 0 0 0 5 0V3M6 11v10M17 3c-2 2-2.5 6 0 8v10M17 3v18"/></symbol>
 <symbol id="i-offer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 12V4h8l9 9-8 8-9-9Z"/><circle cx="8" cy="9" r="1.6"/></symbol>
 <symbol id="i-invoice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21V3Z"/><path d="M9 8h6M9 12h6M9 16h4"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c.8-3.2 3-5 6-5s5.2 1.8 6 5M16.5 5.2a3.5 3.5 0 0 1 0 5.9M18.6 15.4c1.6.7 2.7 2.2 3.2 4.6"/></symbol>
 <symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></symbol>
 </defs>
 </svg>
 
 <div class="shell">
   <!-- تنقل جانبي: سطح مكتب -->
-  <aside class="sidebar" aria-label="تنقل اللوحة">
+  <aside class="sidebar" id="adminSidebar" aria-label="تنقل اللوحة">
+    <button class="side-close" id="sideClose" type="button" aria-label="إغلاق القائمة">✕</button>
     <div class="side-brand">
       <img src="icons/icon.svg" alt="">
       <div><b>رحّال العالم</b><span>لوحة المسؤول</span></div>
     </div>
-    <nav class="side-nav">
-      <button class="side-link active" type="button" data-goto="sec-stats">
-        <span class="ico"><svg aria-hidden="true"><use href="#i-chart"/></svg></span>
-        <span class="side-txt"><b>الأرقام</b><small>المثبتون والتفاعل</small></span>
-      </button>
-      <button class="side-link" type="button" data-open-sec="sec-country">
-        <span class="ico"><svg aria-hidden="true"><use href="#i-flag"/></svg></span>
-        <span class="side-txt"><b>الدولة</b><small id="navCountryHint">بياناتها وشعارها</small></span>
-      </button>
-      <button class="side-link" type="button" data-open-sec="sec-regions">
-        <span class="ico"><svg aria-hidden="true"><use href="#i-map"/></svg></span>
-        <span class="side-txt"><b>المناطق</b><small id="navRegionCount">—</small></span>
-      </button>
-      <button class="side-link" type="button" data-open-sec="sec-landmarks">
-        <span class="ico"><svg aria-hidden="true"><use href="#i-landmark"/></svg></span>
-        <span class="side-txt"><b>المعالم</b><small id="navLandmarkCount">—</small></span>
-      </button>
-      <button class="side-link" type="button" data-open-sec="sec-hotels">
-        <span class="ico"><svg aria-hidden="true"><use href="#i-hotel"/></svg></span>
-        <span class="side-txt"><b>الفنادق</b><small id="navHotelCount">—</small></span>
-      </button>
-      <button class="side-link" type="button" data-open-sec="sec-export">
-        <span class="ico"><svg aria-hidden="true"><use href="#i-export"/></svg></span>
-        <span class="side-txt"><b>تصدير / استيراد</b><small>حزمة JSON للنشر</small></span>
-      </button>
-    </nav>
+    <nav class="side-nav" aria-label="أقسام اللوحة">
+<button class="side-link active" type="button" data-window="home"><span class="ico"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><span class="side-txt"><b>الرئيسية</b><small>الأرقام فقط</small></span><span class="side-chev">‹</span></button>
+<button class="side-link" type="button" data-window="sec-country"><span class="ico"><svg aria-hidden="true"><use href="#i-flag"/></svg></span><span class="side-txt"><b>الدولة</b><small><span id="navCountryHint">بياناتها وشعارها</span></small></span><span class="side-chev">‹</span></button>
+<button class="side-link" type="button" data-window="sec-regions"><span class="ico"><svg aria-hidden="true"><use href="#i-map"/></svg></span><span class="side-txt"><b>المناطق</b><small><span id="navRegionCount">—</span></small></span><span class="side-chev">‹</span></button>
+<button class="side-link" type="button" data-window="sec-landmarks"><span class="ico"><svg aria-hidden="true"><use href="#i-landmark"/></svg></span><span class="side-txt"><b>المعالم</b><small><span id="navLandmarkCount">—</span></small></span><span class="side-chev">‹</span></button>
+<button class="side-link" type="button" data-window="sec-hotels"><span class="ico"><svg aria-hidden="true"><use href="#i-hotel"/></svg></span><span class="side-txt"><b>الفنادق</b><small><span id="navHotelCount">—</span></small></span><span class="side-chev">‹</span></button>
+<button class="side-link" type="button" data-window="sec-restaurants"><span class="ico"><svg aria-hidden="true"><use href="#i-food"/></svg></span><span class="side-txt"><b>المطاعم</b><small><span id="navRestaurantCount">—</span></small></span><span class="side-chev">‹</span></button>
+<button class="side-link" type="button" data-open-admin-offers aria-haspopup="dialog"><span class="ico"><svg aria-hidden="true"><use href="#i-offer"/></svg></span><span class="side-txt"><b>العروض</b><small>خصومات دولة الزائر</small></span><span class="side-chev">‹</span></button>
+<button class="side-link" type="button" data-window="sec-subscribers"><span class="ico"><svg aria-hidden="true"><use href="#i-users"/></svg></span><span class="side-txt"><b>المشتركين</b><small>لك وحدك · حسابات الزائرين</small></span><span class="side-chev">‹</span></button>
+<button class="side-link" type="button" data-window="sec-messages"><span class="ico"><svg aria-hidden="true"><use href="#i-comment"/></svg></span><span class="side-txt"><b>رسائل المساعدة</b><small><span id="navMsgCount">—</span></small></span><span class="side-chev">‹</span></button>
+<button class="side-link" type="button" data-window="sec-ads"><span class="ico"><svg aria-hidden="true"><use href="#i-star"/></svg></span><span class="side-txt"><b>الإعلانات المدفوعة</b><small>مشاهدات ونقرات وتوجيهات</small></span><span class="side-chev">‹</span></button>
+<button class="side-link" type="button" data-window="sec-invoices"><span class="ico"><svg aria-hidden="true"><use href="#i-invoice"/></svg></span><span class="side-txt"><b>الفواتير</b><small>اشتراكات وفواتير الفروع</small></span><span class="side-chev">‹</span></button>
+<button class="side-link" type="button" data-window="sec-settings"><span class="ico"><svg aria-hidden="true"><use href="#i-gear"/></svg></span><span class="side-txt"><b>الإعدادات</b><small>أسعار وباقات وتفضيلات</small></span><span class="side-chev">‹</span></button>
+<button class="side-link" type="button" data-window="sec-export"><span class="ico"><svg aria-hidden="true"><use href="#i-export"/></svg></span><span class="side-txt"><b>تصدير / استيراد</b><small>حزمة JSON للنشر</small></span><span class="side-chev">‹</span></button>
+</nav>
     <div class="side-foot">
+      <div class="quick-actions side-qa">
+        <button class="qa qa-gold" type="button" data-add-place><span class="qa-ico">＋</span>إضافة موقع</button>
+        <button class="qa" type="button" data-window="sec-invoices"><svg aria-hidden="true"><use href="#i-invoice"/></svg>إضافة فاتورة</button>
+        <button class="qa" type="button" data-open-branch aria-haspopup="dialog"><span class="qa-ico">＋</span>إضافة فرع</button>
+        <button class="qa" type="button" data-open-admin-offers aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-offer"/></svg>العروض</button>
+        <a class="qa" href="index.html"><svg aria-hidden="true"><use href="#i-globe"/></svg>التطبيق</a>
+        <button class="qa" id="refreshStats" type="button"><svg aria-hidden="true"><use href="#i-refresh"/></svg>تحديث الأعداد</button>
+        <button class="qa" id="installAdmin" type="button" hidden>ثبّت اللوحة</button>
+      </div>
+
       <a class="side-app" href="index.html">فتح التطبيق كزائر</a>
       <span class="side-ver">إصدار اللوحة <b dir="ltr">v1.4.2</b></span>
     </div>
   </aside>
 
+  <div class="drawer-scrim" id="drawerScrim" hidden></div>
   <div class="admin-wrap">
     <header class="hero hero-v2">
       <div class="hero-row">
+        <button class="side-toggle" id="sideToggle" type="button" aria-label="فتح قائمة الأقسام" aria-expanded="false" aria-controls="adminSidebar"><span class="burger"><i></i><i></i><i></i></span><span class="toggle-txt">الأقسام</span></button>
         <img class="logo" src="icons/icon.svg" alt="شعار رحّال العالم">
         <div class="hero-txt">
           <h1>أهلاً اسامه 👋</h1>
           <p class="sub">رحّال العالم · لوحة المسؤول <span dir="ltr">v1.4.2</span></p>
         </div>
         <span class="save-status" id="saveStatus" data-state="clean" role="status" aria-label="حالة الحفظ"><span class="dot" aria-hidden="true"></span><span id="saveStatusText">جارٍ التحميل…</span></span>
-        <button class="side-toggle" id="sideToggle" type="button" aria-label="فتح القائمة الجانبية">☰</button>
-      </div>
-      <div class="quick-actions">
-        <button class="qa qa-gold" type="button" data-open-branch aria-haspopup="dialog"><span class="qa-ico">＋</span>إضافة فرع</button>
-        <button class="qa" type="button" data-open-admin-offers aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-offer"/></svg>العروض</button>
-        <a class="qa" href="index.html"><svg aria-hidden="true"><use href="#i-globe"/></svg>التطبيق</a>
-        <button class="qa" id="refreshStats" type="button"><svg aria-hidden="true"><use href="#i-refresh"/></svg>تحديث الأعداد</button>
-        <button class="qa" id="installAdmin" type="button" hidden>ثبّت اللوحة</button>
+        
       </div>
     </header>
 
-    <details class="note">
-      <summary>كيف يعمل الحفظ والنشر هنا؟ <span class="chev" aria-hidden="true">▾</span></summary>
-      <p>لوحة مستقلة غير ظاهرة للزوار. تعديلاتك ومسوداتك تُحفظ <b>محلياً على هذا الجهاز تلقائياً</b>
-      وتظهر في التطبيق عليه للمعاينة؛ <b>لا نشر مباشر من هنا</b>: للنشر على جميع الزوار صدّر حزمة الدولة JSON ثم ارفعها إلى مستودع المشروع
-      (<span dir="ltr">data/countries/&lt;code&gt;.json</span> وحدّث <span dir="ltr">data/index.json</span>).
-      نقطة الحالة في بطاقة الترحيب تخبرك دائماً: محفوظ، جارٍ الحفظ، أو غير منشور بعد.
-      لا تضف صورة إلا مرخصة أو بإذن موثق مع اسم المصور، ولا سعراً أو رقماً إلا موثقاً.</p>
-    </details>
 
-    <section id="sec-stats" aria-label="إحصاءات رحّال العالم">
-      <h2 class="section-title">نظرة اليوم</h2>
-      <p class="section-sub">ثلاثة أرقام فقط عند الدخول: المناطق، التثبيتات، المشاهدات.</p>
-      <div class="stat-grid" id="statTiles" aria-live="polite"></div>
-
-
-      <p class="install-note"><b>عدد المثبتين بصدق:</b> هو عدد أجهزة سجّلت تثبيتها منذ تفعيل العدّ في
-      <span dir="ltr">v1.2.1</span> فقط. لا يشمل تثبيتات ما قبل العدّ، ولا ينقص عند حذف التطبيق،
-      فهو «مسجّل منذ التفعيل» وليس عدد من لديهم التطبيق الآن. إن ظهر صفر فمعناه أنه لم يُسجَّل تثبيت بعد منذ التفعيل.</p>
-      <div class="stats-meta">
-        <span id="statsUpdated">الأعداد الحية: جارٍ القراءة…</span>
-      </div>
+    <section id="sec-stats" aria-label="أرقام رحّال العالم">
+      <button class="ad-request-strip" id="adRequestStrip" type="button" data-window="sec-ads" hidden>
+        <span aria-hidden="true">📩</span><b>لديك طلب إعلان</b><span class="ad-req-count" id="adRequestCount"></span><span class="side-chev">‹</span>
+      </button>
+      <button class="ad-request-strip msg-strip" id="msgStrip" type="button" data-window="sec-messages" hidden>
+        <span aria-hidden="true">✉️</span><b>لديك رسالة مساعدة</b><span class="ad-req-count" id="msgCount"></span><span class="side-chev">‹</span>
+      </button>
+      <div class="stat-grid home-stats" id="statTiles" aria-live="polite"></div>
     </section>
 
     <div class="country-bar">
@@ -132,8 +116,6 @@
       </div>
     </div>
 
-    <h2 class="section-title">أقسام التعديل</h2>
-    <p class="section-sub">اختر قسماً من التنقل أو افتحه مباشرة. الأعداد الصغيرة هي محتوى الدولة المختارة حالياً، والمحرر مرتب بخطوات مرقمة.</p>
 
     <p id="adminMsg" role="status"></p>
 
@@ -217,18 +199,21 @@
 <div class="offers-modal-scrim" data-close-admin-offers></div>
 <section class="offers-modal" role="dialog" aria-modal="true" aria-labelledby="adminOffersTitle">
 <div class="offers-modal-head"><h2 id="adminOffersTitle"><span class="sum-ico"><svg aria-hidden="true"><use href="#i-offer"/></svg></span>العروض والخصومات<span class="count-badge" id="badgeOffers">—</span></h2><button class="offers-close" id="adminOffersClose" type="button" aria-label="إغلاق">✕</button></div>
-<div class="det-body"><p class="muted small">نافذة مخفية تظهر عند الضغط فقط. عروض تظهر للزائر داخل نافذة العروض بدولته فقط، لا قسماً دائماً في الرئيسية. الحفظ محلي للمعاينة، وصدّر offers.json للنشر. الإشعار غير مزعج: بموافقة الزائر وحد أقصى تذكيران أسبوعياً.</p><form class="adm-form" id="offerForm"></form><div class="place-grid" id="offerList"></div><div class="row-btns"><button class="btn" id="exportOffersBtn" type="button">تصدير العروض للنشر JSON</button></div></div>
+<div class="det-body"><form class="adm-form" id="offerForm"></form><div class="place-grid" id="offerList"></div><div class="row-btns"><button class="btn" id="exportOffersBtn" type="button">تصدير العروض للنشر JSON</button></div></div>
 </section></div>
-<details class="sec" id="sec-ads"><summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-offer"/></svg></span>الإعلانات المدفوعة<span class="count-badge" id="badgeAds">—</span><span class="chev">▾</span></summary><div class="det-body"><p class="muted small">إعلانات مباشرة لا عشوائية: لا يظهر إعلان إلا بعد اعتمادك وتأكيد الدفع، ويختفي عند الإيقاف أو انتهاء المدة. بيانات الشركة البنكية محلية في اللوحة فقط ولا تُصدّر للزوار. الأسعار تجريبية قابلة للتعديل وليست نهائية.</p><form class="adm-form" id="adForm"></form><div class="place-grid" id="adList"></div><div class="row-btns"><button class="btn" id="exportAdsBtn" type="button">تصدير الإعلانات المعتمدة للنشر JSON</button></div></div></details>
-<details class="sec" id="sec-invoices"><summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-invoice"/></svg></span>الفواتير والاشتراكات<span class="count-badge" id="badgeInvoices">—</span><span class="chev">▾</span></summary><div class="det-body"><p class="muted small">فواتير جميلة قابلة للطباعة والحفظ PDF وإرسالها لصاحب الفرع. لا تُعد مدفوعة إلا بعد تأكيدك الدفع. الآيبان محلي في اللوحة فقط ولا يُنشر للزوار.</p><div class="place-grid" id="invoiceList"></div></div></details>
+<details class="sec" id="sec-subscribers"><summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-users"/></svg></span>المشتركين / الزائرين<span class="count-badge" id="badgeSubscribers">لك وحدك</span><span class="chev">▾</span></summary><div class="det-body">
+<p class="muted small">لك وحدك 🔒</p>
+<div id="subsBody" aria-live="polite"><p class="muted">جارٍ التحقق من دخولك…</p></div>
+</div></details>
+<details class="sec" id="sec-messages"><summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-comment"/></svg></span>رسائل المساعدة<span class="count-badge" id="badgeMessages">—</span><span class="chev">▾</span></summary><div class="det-body"><div id="msgList"></div></div></details>
+<details class="sec" id="sec-ads"><summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-offer"/></svg></span>الإعلانات المدفوعة<span class="count-badge" id="badgeAds">—</span><span class="chev">▾</span></summary><div class="det-body"><p class="muted small">لا يظهر إعلان إلا معتمداً ومدفوعاً.</p><form class="adm-form" id="adForm"></form><div class="place-grid" id="adList"></div><div class="row-btns"><button class="btn" id="exportAdsBtn" type="button">تصدير الإعلانات المعتمدة للنشر JSON</button></div></div></details>
+<details class="sec" id="sec-invoices"><summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-invoice"/></svg></span>الفواتير والاشتراكات<span class="count-badge" id="badgeInvoices">—</span><span class="chev">▾</span></summary><div class="det-body"><div class="row-btns"><button class="btn" type="button" data-open-branch aria-haspopup="dialog">＋ إضافة فاتورة جديدة (عبر إضافة فرع)</button></div><div class="place-grid" id="invoiceList"></div></div></details>
 <details class="sec" id="sec-settings"><summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-gear"/></svg></span>الإعدادات<span class="count-badge">v1.4.2</span><span class="chev">▾</span></summary><div class="det-body"><form class="adm-form" id="settingsForm"></form></div></details>
 <details class="sec" id="sec-export">
       <summary><span class="sum-ico"><svg aria-hidden="true"><use href="#i-export"/></svg></span>تصدير / استيراد / إعادة تعيين
         <span class="count-badge">JSON</span><span class="chev" aria-hidden="true">▾</span></summary>
       <div class="det-body">
-        <p>حزمة الدولة = بيانات الدولة كاملة مع مدخلها في الفهرس. الاستيراد يقبل حزمة أو ملف حزمة دولة
-        (<span dir="ltr">pack</span>) وحده، ويُحفظ محلياً للمعاينة قبل أي نشر.
-        التصدير وحده لا ينشر؛ يبقى مؤشر الحالة «غير منشور» حتى تُرفع الحزمة إلى المستودع.</p>
+        <p class="muted small">التصدير وحده لا ينشر.</p>
         <div class="export-grid">
           <button class="btn" id="exportPackBtn" type="button">تصدير حزمة الدولة JSON</button>
           <button class="btn secondary" id="exportIndexBtn" type="button">تصدير الفهرس JSON</button>
@@ -239,7 +224,7 @@
       </div>
     </details>
 
-    <p class="footer-note">رحّال العالم — لوحة المسؤول <span dir="ltr">v1.4.2</span> · الحفظ محلي على هذا الجهاز، والنشر بتصدير JSON ورفعه للمستودع.</p>
+    
   </div>
 </div>
 
@@ -300,21 +285,11 @@
   </form>
 </section></div>
 
-<!-- تنقل سفلي: جوال -->
-<nav class="bottomnav" aria-label="تنقل اللوحة">
-<button class="bnav-link active" type="button" data-window="home"><svg><use href="#i-chart"/></svg><span>الرئيسية</span></button>
-<button class="bnav-link" type="button" data-window="sec-country"><svg><use href="#i-flag"/></svg><span>الدول/المناطق</span></button>
-<button class="bnav-link" type="button" data-window="sec-landmarks"><svg><use href="#i-landmark"/></svg><span>المعالم</span></button>
-<button class="bnav-link" type="button" data-window="sec-hotels"><svg><use href="#i-hotel"/></svg><span>الفنادق</span></button>
-<button class="bnav-link" type="button" data-window="sec-restaurants"><svg><use href="#i-food"/></svg><span>المطاعم</span></button>
-<button class="bnav-link" type="button" data-open-admin-offers aria-haspopup="dialog"><svg><use href="#i-offer"/></svg><span>العروض</span></button>
-<button class="bnav-link" type="button" data-window="sec-ads"><svg><use href="#i-offer"/></svg><span>الإعلانات</span></button>
-<button class="bnav-link" type="button" data-window="sec-invoices"><svg><use href="#i-invoice"/></svg><span>الفواتير</span></button>
-<button class="bnav-link" type="button" data-window="sec-settings"><svg><use href="#i-gear"/></svg><span>الإعدادات</span></button>
-</nav>
+<!-- لا شريط سفلي: التنقل من الأعلى والجانبية فقط -->
 
 <div id="toast" class="toast" role="status" hidden></div>
 <script src="js/config.js"></script>
+<script src="js/auth.js"></script>
 <script src="js/admin.js"></script>
 </body>
 </html>

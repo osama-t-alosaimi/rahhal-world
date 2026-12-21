@@ -166,15 +166,34 @@
     "ar": {
      "file": "audio/kp/region-pyongyang.opus",
      "webFile": true,
-     "duration": 10.5,
+     "duration": 10.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 49.2,
-      "spriteEndSec": 59.7,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 50.04,
+      "spriteEndSec": 60.52,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Kim Il Sung Square — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kim_Il_Sung_Square"
+    },
+    {
+     "name": "Juche Tower — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Juche_Tower"
+    },
+    {
+     "name": "Arch of Triumph — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Arch_of_Triumph_%28Pyongyang%29"
+    },
+    {
+     "name": "Mansudae Grand Monument — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mansudae_Grand_Monument"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "كايسونغ",
@@ -223,15 +242,34 @@
     "ar": {
      "file": "audio/kp/region-kaesong.opus",
      "webFile": true,
-     "duration": 9.7,
+     "duration": 9.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 59.7,
-      "spriteEndSec": 69.4,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 61.02,
+      "spriteEndSec": 70.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Koryo Museum — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Koryo_Museum"
+    },
+    {
+     "name": "Sonjuk Bridge — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sonjuk_Bridge"
+    },
+    {
+     "name": "Panmunjom — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Panmunjom"
+    },
+    {
+     "name": "Janamsan Hotel — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kaesong"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "كانغوون",
@@ -273,15 +311,26 @@
     "ar": {
      "file": "audio/kp/region-kangwon.opus",
      "webFile": true,
-     "duration": 7.6,
+     "duration": 7.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 69.4,
-      "spriteEndSec": 77.1,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 71.2,
+      "spriteEndSec": 78.84,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mount Kumgang — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mount_Kumgang"
+    },
+    {
+     "name": "Masikryong Ski Resort — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Masikryong_Ski_Resort"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بيونغان الشمالية",
@@ -316,15 +365,22 @@
     "ar": {
      "file": "audio/kp/region-north-pyongan.opus",
      "webFile": true,
-     "duration": 7.7,
+     "duration": 7.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 77.1,
-      "spriteEndSec": 84.8,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 79.34,
+      "spriteEndSec": 87.02,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mount Myohyang — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mount_Myohyang"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "ريانغغانغ",
@@ -359,15 +415,22 @@
     "ar": {
      "file": "audio/kp/region-ryanggang.opus",
      "webFile": true,
-     "duration": 7.4,
+     "duration": 7.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 84.8,
-      "spriteEndSec": 92.1,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 87.52,
+      "spriteEndSec": 94.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mount Paektu — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mount_Paektu"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "هامهونغ",
@@ -409,15 +472,26 @@
     "ar": {
      "file": "audio/kp/region-hamhung.opus",
      "webFile": true,
-     "duration": 6.7,
+     "duration": 6.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 92.1,
-      "spriteEndSec": 98.8,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 95.38,
+      "spriteEndSec": 102.1,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — UNESCO – North Korea",
+     "url": "https://whc.unesco.org/en/statesparties/kp"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Wikipedia – North Korea",
+     "url": "https://en.wikipedia.org/wiki/North_Korea"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "نامبو",
@@ -459,15 +533,26 @@
     "ar": {
      "file": "audio/kp/region-nampo.opus",
      "webFile": true,
-     "duration": 6.4,
+     "duration": 6.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 98.8,
-      "spriteEndSec": 105.3,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 102.6,
+      "spriteEndSec": 109.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — UNESCO – North Korea",
+     "url": "https://whc.unesco.org/en/statesparties/kp"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Wikipedia – North Korea",
+     "url": "https://en.wikipedia.org/wiki/North_Korea"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "راسون",
@@ -502,15 +587,26 @@
     "ar": {
      "file": "audio/kp/region-rason.opus",
      "webFile": true,
-     "duration": 6.6,
+     "duration": 6.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 105.3,
-      "spriteEndSec": 111.9,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 109.54,
+      "spriteEndSec": 116.18,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — UNESCO – North Korea",
+     "url": "https://whc.unesco.org/en/statesparties/kp"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Wikipedia – North Korea",
+     "url": "https://en.wikipedia.org/wiki/North_Korea"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -553,7 +649,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Kim_Il-sung_Square"
+     "url": "https://en.wikipedia.org/wiki/Kim_Il_Sung_Square"
     }
    ],
    "stars": null,
@@ -570,11 +666,11 @@
     "ar": {
      "file": "audio/kp/kp-kim-il-sung-square.opus",
      "webFile": true,
-     "duration": 15.9,
+     "duration": 15.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 111.9,
-      "spriteEndSec": 127.9,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 116.68,
+      "spriteEndSec": 132.6,
       "spritePublishedInRepo": true
      }
     }
@@ -638,9 +734,9 @@
      "webFile": true,
      "duration": 16.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 127.9,
-      "spriteEndSec": 144.5,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 133.1,
+      "spriteEndSec": 149.7,
       "spritePublishedInRepo": true
      }
     }
@@ -702,11 +798,11 @@
     "ar": {
      "file": "audio/kp/kp-arch-of-triumph.opus",
      "webFile": true,
-     "duration": 14.9,
+     "duration": 14.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 144.5,
-      "spriteEndSec": 159.4,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 150.2,
+      "spriteEndSec": 165.12,
       "spritePublishedInRepo": true
      }
     }
@@ -768,11 +864,11 @@
     "ar": {
      "file": "audio/kp/kp-mansudae-monument.opus",
      "webFile": true,
-     "duration": 19.0,
+     "duration": 19.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 159.4,
-      "spriteEndSec": 178.4,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 165.62,
+      "spriteEndSec": 184.66,
       "spritePublishedInRepo": true
      }
     }
@@ -834,11 +930,11 @@
     "ar": {
      "file": "audio/kp/kp-ryugyong-hotel.opus",
      "webFile": true,
-     "duration": 22.0,
+     "duration": 22.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 178.4,
-      "spriteEndSec": 200.5,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 185.16,
+      "spriteEndSec": 207.2,
       "spritePublishedInRepo": true
      }
     }
@@ -900,11 +996,11 @@
     "ar": {
      "file": "audio/kp/kp-pyongyang-metro.opus",
      "webFile": true,
-     "duration": 17.6,
+     "duration": 17.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 200.5,
-      "spriteEndSec": 218.1,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 207.7,
+      "spriteEndSec": 225.26,
       "spritePublishedInRepo": true
      }
     }
@@ -949,7 +1045,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Victorious_Fatherland_Liberation_War_Museum"
+     "url": "https://en.wikipedia.org/wiki/Victorious_War_Museum"
     }
    ],
    "stars": null,
@@ -966,15 +1062,16 @@
     "ar": {
      "file": "audio/kp/kp-war-museum.opus",
      "webFile": true,
-     "duration": 17.6,
+     "duration": 17.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 218.1,
-      "spriteEndSec": 235.6,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 225.76,
+      "spriteEndSec": 243.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kp-kumsusan-palace",
@@ -1032,11 +1129,11 @@
     "ar": {
      "file": "audio/kp/kp-kumsusan-palace.opus",
      "webFile": true,
-     "duration": 17.3,
+     "duration": 17.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 235.6,
-      "spriteEndSec": 253.0,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 243.82,
+      "spriteEndSec": 261.14,
       "spritePublishedInRepo": true
      }
     }
@@ -1081,7 +1178,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Moran_Hill"
+     "url": "https://en.wikipedia.org/wiki/Moranbong"
     }
    ],
    "stars": null,
@@ -1098,11 +1195,11 @@
     "ar": {
      "file": "audio/kp/kp-moran-hill.opus",
      "webFile": true,
-     "duration": 16.0,
+     "duration": 16.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 253.0,
-      "spriteEndSec": 269.0,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 261.64,
+      "spriteEndSec": 277.68,
       "spritePublishedInRepo": true
      }
     }
@@ -1164,15 +1261,16 @@
     "ar": {
      "file": "audio/kp/kp-kaesong-koryo-museum.opus",
      "webFile": true,
-     "duration": 17.3,
+     "duration": 17.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-      "spriteStartSec": 269.0,
-      "spriteEndSec": 286.3,
+      "spriteUrl": "audio/sprites/kp-1.opus.b64",
+      "spriteStartSec": 278.18,
+      "spriteEndSec": 295.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kp-sonjuk-bridge",
@@ -1232,9 +1330,9 @@
      "webFile": true,
      "duration": 18.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 18.2,
+      "spriteUrl": "audio/sprites/kp-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 18.5,
       "spritePublishedInRepo": true
      }
     }
@@ -1296,11 +1394,11 @@
     "ar": {
      "file": "audio/kp/kp-panmunjom.opus",
      "webFile": true,
-     "duration": 19.9,
+     "duration": 19.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-2.opus.b64",
-      "spriteStartSec": 18.2,
-      "spriteEndSec": 38.1,
+      "spriteUrl": "audio/sprites/kp-2.opus.b64",
+      "spriteStartSec": 19.0,
+      "spriteEndSec": 38.92,
       "spritePublishedInRepo": true
      }
     }
@@ -1362,15 +1460,16 @@
     "ar": {
      "file": "audio/kp/kp-myohyangsan.opus",
      "webFile": true,
-     "duration": 16.3,
+     "duration": 16.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-2.opus.b64",
-      "spriteStartSec": 38.1,
-      "spriteEndSec": 54.5,
+      "spriteUrl": "audio/sprites/kp-2.opus.b64",
+      "spriteStartSec": 39.42,
+      "spriteEndSec": 55.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kp-mount-kumgang",
@@ -1428,15 +1527,16 @@
     "ar": {
      "file": "audio/kp/kp-mount-kumgang.opus",
      "webFile": true,
-     "duration": 18.5,
+     "duration": 18.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-2.opus.b64",
-      "spriteStartSec": 54.5,
-      "spriteEndSec": 72.9,
+      "spriteUrl": "audio/sprites/kp-2.opus.b64",
+      "spriteStartSec": 56.24,
+      "spriteEndSec": 74.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kp-masikryong",
@@ -1494,15 +1594,16 @@
     "ar": {
      "file": "audio/kp/kp-masikryong.opus",
      "webFile": true,
-     "duration": 16.2,
+     "duration": 16.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-2.opus.b64",
-      "spriteStartSec": 72.9,
-      "spriteEndSec": 89.1,
+      "spriteUrl": "audio/sprites/kp-2.opus.b64",
+      "spriteStartSec": 75.22,
+      "spriteEndSec": 91.38,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kp-mount-paektu",
@@ -1514,8 +1615,8 @@
    "city": "سامجيون",
    "cityEn": "Samjiyon",
    "category": "جبل",
-   "lat": 42.0,
-   "lng": 128.05,
+   "lat": 41.99333,
+   "lng": 128.0775,
    "summary": "بركان مقدس ببحيرة فوهة على حدود الصين.",
    "summaryEn": "Sacred volcano with a crater lake on the China border.",
    "description": "أعلى جبال كوريا بارتفاع 2744 متراً، ببحيرة تشونجي الفيروزية في فوهته، جبل مقدس في الأساطير الكورية ورواية الدولة الرسمية.",
@@ -1560,15 +1661,16 @@
     "ar": {
      "file": "audio/kp/kp-mount-paektu.opus",
      "webFile": true,
-     "duration": 20.1,
+     "duration": 20.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-2.opus.b64",
-      "spriteStartSec": 89.1,
-      "spriteEndSec": 109.2,
+      "spriteUrl": "audio/sprites/kp-2.opus.b64",
+      "spriteStartSec": 91.88,
+      "spriteEndSec": 111.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "قمة حدودية مشتركة مع الصين؛ إحداثية موثقة دون إزاحة مصطنعة — قد يُكشف البلد cn بالمضلع المبسط — المصدر: https://en.wikipedia.org/wiki/Mount_Paektu"
   }
  ],
  "hotels": [
@@ -1622,15 +1724,16 @@
     "ar": {
      "file": "audio/kp/kp-yanggakdo.opus",
      "webFile": true,
-     "duration": 24.8,
+     "duration": 24.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-2.opus.b64",
-      "spriteStartSec": 109.2,
-      "spriteEndSec": 134.0,
+      "spriteUrl": "audio/sprites/kp-2.opus.b64",
+      "spriteStartSec": 112.46,
+      "spriteEndSec": 137.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kp-koryo-hotel",
@@ -1682,11 +1785,11 @@
     "ar": {
      "file": "audio/kp/kp-koryo-hotel.opus",
      "webFile": true,
-     "duration": 16.5,
+     "duration": 16.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-2.opus.b64",
-      "spriteStartSec": 134.0,
-      "spriteEndSec": 150.5,
+      "spriteUrl": "audio/sprites/kp-2.opus.b64",
+      "spriteStartSec": 137.8,
+      "spriteEndSec": 154.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1742,15 +1845,16 @@
     "ar": {
      "file": "audio/kp/kp-ryanggang-hotel.opus",
      "webFile": true,
-     "duration": 14.8,
+     "duration": 14.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-2.opus.b64",
-      "spriteStartSec": 150.5,
-      "spriteEndSec": 165.4,
+      "spriteUrl": "audio/sprites/kp-2.opus.b64",
+      "spriteStartSec": 154.78,
+      "spriteEndSec": 169.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kp-sosan-hotel",
@@ -1804,13 +1908,14 @@
      "webFile": true,
      "duration": 13.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-2.opus.b64",
-      "spriteStartSec": 165.4,
-      "spriteEndSec": 179.0,
+      "spriteUrl": "audio/sprites/kp-2.opus.b64",
+      "spriteStartSec": 170.12,
+      "spriteEndSec": 183.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kp-hyangsan-hotel",
@@ -1862,15 +1967,16 @@
     "ar": {
      "file": "audio/kp/kp-hyangsan-hotel.opus",
      "webFile": true,
-     "duration": 15.6,
+     "duration": 15.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-2.opus.b64",
-      "spriteStartSec": 179.0,
-      "spriteEndSec": 194.6,
+      "spriteUrl": "audio/sprites/kp-2.opus.b64",
+      "spriteStartSec": 184.22,
+      "spriteEndSec": 199.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kp-janamsan-hotel",
@@ -1922,15 +2028,16 @@
     "ar": {
      "file": "audio/kp/kp-janamsan-hotel.opus",
      "webFile": true,
-     "duration": 14.9,
+     "duration": 14.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-2.opus.b64",
-      "spriteStartSec": 194.6,
-      "spriteEndSec": 209.6,
+      "spriteUrl": "audio/sprites/kp-2.opus.b64",
+      "spriteStartSec": 200.36,
+      "spriteEndSec": 215.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kp-masikryong-hotel",
@@ -1982,15 +2089,16 @@
     "ar": {
      "file": "audio/kp/kp-masikryong-hotel.opus",
      "webFile": true,
-     "duration": 16.0,
+     "duration": 16.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-2.opus.b64",
-      "spriteStartSec": 209.6,
-      "spriteEndSec": 225.6,
+      "spriteUrl": "audio/sprites/kp-2.opus.b64",
+      "spriteStartSec": 215.78,
+      "spriteEndSec": 231.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -2044,11 +2152,11 @@
     "ar": {
      "file": "audio/kp/kp-okryu-gwan.opus",
      "webFile": true,
-     "duration": 17.4,
+     "duration": 17.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-2.opus.b64",
-      "spriteStartSec": 225.6,
-      "spriteEndSec": 243.0,
+      "spriteUrl": "audio/sprites/kp-2.opus.b64",
+      "spriteStartSec": 232.32,
+      "spriteEndSec": 249.68,
       "spritePublishedInRepo": true
      }
     }
@@ -2080,7 +2188,14 @@
     "هوتبوت كوري",
     "ضمن جولات منظمة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://koryogroup.com/uploads/blog/1095/original-tn_Chongryu_Restaurant.jpg?1588656692",
+     "author": "koryogroup.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://koryogroup.com/travel-guide/chongryugwan-north-korea-travel-guide"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -2101,11 +2216,11 @@
     "ar": {
      "file": "audio/kp/kp-chongryu.opus",
      "webFile": true,
-     "duration": 14.3,
+     "duration": 14.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-2.opus.b64",
-      "spriteStartSec": 243.0,
-      "spriteEndSec": 257.3,
+      "spriteUrl": "audio/sprites/kp-2.opus.b64",
+      "spriteStartSec": 250.18,
+      "spriteEndSec": 264.5,
       "spritePublishedInRepo": true
      }
     }
@@ -2113,7 +2228,8 @@
    "cuisine": "مطبخ كوري",
    "cuisineEn": "Korean",
    "price": null,
-   "placement": "normal"
+   "placement": "normal",
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kp-kaesong-pansanggi",
@@ -2165,11 +2281,11 @@
     "ar": {
      "file": "audio/kp/kp-kaesong-pansanggi.opus",
      "webFile": true,
-     "duration": 19.5,
+     "duration": 19.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-2.opus.b64",
-      "spriteStartSec": 257.3,
-      "spriteEndSec": 276.8,
+      "spriteUrl": "audio/sprites/kp-2.opus.b64",
+      "spriteStartSec": 265.0,
+      "spriteEndSec": 284.48,
       "spritePublishedInRepo": true
      }
     }
@@ -2177,18 +2293,19 @@
    "cuisine": "مطبخ كوري ملكي",
    "cuisineEn": "Royal Korean",
    "price": null,
-   "placement": "normal"
+   "placement": "normal",
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/kp/country.opus",
    "webFile": true,
-   "duration": 49.2,
+   "duration": 49.24,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kp-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 49.2,
+    "spriteUrl": "audio/sprites/kp-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 49.54,
     "spritePublishedInRepo": true
    }
   }

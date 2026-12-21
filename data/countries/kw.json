@@ -173,15 +173,29 @@
     "ar": {
      "file": "audio/kw/region-al-asimah.opus",
      "webFile": true,
-     "duration": 10.3,
+     "duration": 10.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
-      "spriteStartSec": 40.2,
-      "spriteEndSec": 50.5,
+      "spriteUrl": "audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 41.0,
+      "spriteEndSec": 51.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "JW Marriott Kuwait City — Visit Kuwait — official tourism (gov.kw) — JW Marriott Kuwait City",
+     "url": "https://visitkuwait.gov.kw/"
+    },
+    {
+     "name": "White Robata — CP Magazine — White Robata, MENA's 50 Best 2022",
+     "url": "https://cpmagazine.net/white-robata/"
+    },
+    {
+     "name": "Mais Alghanim — Almatar — Best Restaurants in Kuwait",
+     "url": "https://almatar.com/blog/best-restaurants-in-kuwait-you-cant-miss/"
+    }
+   ]
   },
   {
    "name": "حولي",
@@ -239,13 +253,23 @@
      "webFile": true,
      "duration": 11.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
-      "spriteStartSec": 50.5,
-      "spriteEndSec": 61.9,
+      "spriteUrl": "audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 51.78,
+      "spriteEndSec": 63.18,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "The Scientific Centre Kuwait — Visit Kuwait — official tourism (gov.kw) — The Scientific Centre Kuwait",
+     "url": "https://visitkuwait.gov.kw/"
+    },
+    {
+     "name": "Dar Hamad — World Culinary Awards — Winners 2025",
+     "url": "https://worldculinaryawards.com/winners/2025"
+    }
+   ]
   },
   {
    "name": "الفروانية",
@@ -301,15 +325,21 @@
     "ar": {
      "file": "audio/kw/region-al-farwaniyah.opus",
      "webFile": true,
-     "duration": 9.1,
+     "duration": 9.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
-      "spriteStartSec": 61.9,
-      "spriteEndSec": 71.0,
+      "spriteUrl": "audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 63.68,
+      "spriteEndSec": 72.76,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Al Ardiya Walkway — Visit Kuwait — official tourism (gov.kw) — Al Ardiya Walkway",
+     "url": "https://visitkuwait.gov.kw/"
+    }
+   ]
   },
   {
    "name": "الجهراء",
@@ -365,15 +395,21 @@
     "ar": {
      "file": "audio/kw/region-al-jahra.opus",
      "webFile": true,
-     "duration": 9.6,
+     "duration": 9.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
-      "spriteStartSec": 71.0,
-      "spriteEndSec": 80.6,
+      "spriteUrl": "audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 73.26,
+      "spriteEndSec": 82.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Jahra Nature Reserve — Visit Kuwait — official tourism (gov.kw) — Jahra Nature Reserve",
+     "url": "https://visitkuwait.gov.kw/"
+    }
+   ]
   },
   {
    "name": "الأحمدي",
@@ -429,15 +465,21 @@
     "ar": {
      "file": "audio/kw/region-al-ahmadi.opus",
      "webFile": true,
-     "duration": 11.2,
+     "duration": 11.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
-      "spriteStartSec": 80.6,
-      "spriteEndSec": 91.8,
+      "spriteUrl": "audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 83.32,
+      "spriteEndSec": 94.48,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Al Kout, Fahaheel — Visit Kuwait — official tourism (gov.kw) — Al Kout, Fahaheel",
+     "url": "https://visitkuwait.gov.kw/"
+    }
+   ]
   },
   {
    "name": "مبارك الكبير",
@@ -493,15 +535,22 @@
     "ar": {
      "file": "audio/kw/region-mubarak-al-kabeer.opus",
      "webFile": true,
-     "duration": 11.0,
+     "duration": 10.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
-      "spriteStartSec": 91.8,
-      "spriteEndSec": 102.8,
+      "spriteUrl": "audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 94.98,
+      "spriteEndSec": 105.9,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Al Qurain Martyrs Museum — Visit Kuwait — official tourism (gov.kw) — Al Qurain Martyrs Museum",
+     "url": "https://visitkuwait.gov.kw/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -567,11 +616,11 @@
     "ar": {
      "file": "audio/kw/kw-kuwait-towers.opus",
      "webFile": true,
-     "duration": 33.2,
+     "duration": 33.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
-      "spriteStartSec": 102.8,
-      "spriteEndSec": 136.0,
+      "spriteUrl": "audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 106.4,
+      "spriteEndSec": 139.56,
       "spritePublishedInRepo": true
      }
     }
@@ -641,9 +690,9 @@
      "webFile": true,
      "duration": 29.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
-      "spriteStartSec": 136.0,
-      "spriteEndSec": 165.0,
+      "spriteUrl": "audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 140.06,
+      "spriteEndSec": 169.06,
       "spritePublishedInRepo": true
      }
     }
@@ -711,11 +760,11 @@
     "ar": {
      "file": "audio/kw/kw-souk-al-mubarakiya.opus",
      "webFile": true,
-     "duration": 27.8,
+     "duration": 27.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
-      "spriteStartSec": 165.0,
-      "spriteEndSec": 192.8,
+      "spriteUrl": "audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 169.56,
+      "spriteEndSec": 197.28,
       "spritePublishedInRepo": true
      }
     }
@@ -783,11 +832,11 @@
     "ar": {
      "file": "audio/kw/kw-failaka-island.opus",
      "webFile": true,
-     "duration": 30.6,
+     "duration": 30.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
-      "spriteStartSec": 192.8,
-      "spriteEndSec": 223.4,
+      "spriteUrl": "audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 197.78,
+      "spriteEndSec": 228.34,
       "spritePublishedInRepo": true
      }
     }
@@ -817,8 +866,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/The_Scientific_Centre_Kuwait"
+     "name": "Visit Kuwait — official tourism (gov.kw) — The Scientific Centre Kuwait",
+     "url": "https://visitkuwait.gov.kw/"
     }
    ],
    "stars": null,
@@ -855,11 +904,11 @@
     "ar": {
      "file": "audio/kw/kw-scientific-centre.opus",
      "webFile": true,
-     "duration": 31.6,
+     "duration": 31.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
-      "spriteStartSec": 223.4,
-      "spriteEndSec": 255.0,
+      "spriteUrl": "audio/sprites/kw-1.opus.b64",
+      "spriteStartSec": 228.84,
+      "spriteEndSec": 260.36,
       "spritePublishedInRepo": true
      }
     }
@@ -927,11 +976,11 @@
     "ar": {
      "file": "audio/kw/kw-tareq-rajab-museum.opus",
      "webFile": true,
-     "duration": 30.1,
+     "duration": 30.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 30.1,
+      "spriteUrl": "audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 30.38,
       "spritePublishedInRepo": true
      }
     }
@@ -1001,9 +1050,9 @@
      "webFile": true,
      "duration": 30.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
-      "spriteStartSec": 30.1,
-      "spriteEndSec": 60.1,
+      "spriteUrl": "audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 30.88,
+      "spriteEndSec": 60.88,
       "spritePublishedInRepo": true
      }
     }
@@ -1071,11 +1120,11 @@
     "ar": {
      "file": "audio/kw/kw-the-avenues.opus",
      "webFile": true,
-     "duration": 30.4,
+     "duration": 30.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
-      "spriteStartSec": 60.1,
-      "spriteEndSec": 90.5,
+      "spriteUrl": "audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 61.38,
+      "spriteEndSec": 91.7,
       "spritePublishedInRepo": true
      }
     }
@@ -1105,8 +1154,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Al_Ardiya_Walkway"
+     "name": "Visit Kuwait — official tourism (gov.kw) — Al Ardiya Walkway",
+     "url": "https://visitkuwait.gov.kw/"
     }
    ],
    "stars": null,
@@ -1137,11 +1186,11 @@
     "ar": {
      "file": "audio/kw/kw-ardiya-walkway.opus",
      "webFile": true,
-     "duration": 32.1,
+     "duration": 32.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
-      "spriteStartSec": 90.5,
-      "spriteEndSec": 122.6,
+      "spriteUrl": "audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 92.2,
+      "spriteEndSec": 124.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1171,8 +1220,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Jahra_Nature_Reserve"
+     "name": "Visit Kuwait — official tourism (gov.kw) — Jahra Nature Reserve",
+     "url": "https://visitkuwait.gov.kw/"
     }
    ],
    "stars": null,
@@ -1209,11 +1258,11 @@
     "ar": {
      "file": "audio/kw/kw-jahra-nature-reserve.opus",
      "webFile": true,
-     "duration": 32.8,
+     "duration": 32.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
-      "spriteStartSec": 122.6,
-      "spriteEndSec": 155.4,
+      "spriteUrl": "audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 124.78,
+      "spriteEndSec": 157.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1243,8 +1292,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Doha_Beach%2C_Kuwait"
+     "name": "Visit Kuwait — official tourism (gov.kw) — Doha Beach, Kuwait",
+     "url": "https://visitkuwait.gov.kw/"
     }
    ],
    "stars": null,
@@ -1275,11 +1324,11 @@
     "ar": {
      "file": "audio/kw/kw-doha-beach.opus",
      "webFile": true,
-     "duration": 29.7,
+     "duration": 29.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
-      "spriteStartSec": 155.4,
-      "spriteEndSec": 185.1,
+      "spriteUrl": "audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 158.04,
+      "spriteEndSec": 187.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1309,8 +1358,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Al_Kout%2C_Fahaheel"
+     "name": "Visit Kuwait — official tourism (gov.kw) — Al Kout, Fahaheel",
+     "url": "https://visitkuwait.gov.kw/"
     }
    ],
    "stars": null,
@@ -1347,11 +1396,11 @@
     "ar": {
      "file": "audio/kw/kw-al-kout-fahaheel.opus",
      "webFile": true,
-     "duration": 29.2,
+     "duration": 29.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
-      "spriteStartSec": 185.1,
-      "spriteEndSec": 214.3,
+      "spriteUrl": "audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 188.22,
+      "spriteEndSec": 217.38,
       "spritePublishedInRepo": true
      }
     }
@@ -1381,8 +1430,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Mangaf_Beach"
+     "name": "Visit Kuwait — official tourism (gov.kw) — Mangaf Beach",
+     "url": "https://visitkuwait.gov.kw/"
     }
    ],
    "stars": null,
@@ -1413,11 +1462,11 @@
     "ar": {
      "file": "audio/kw/kw-mangaf-beach.opus",
      "webFile": true,
-     "duration": 27.4,
+     "duration": 27.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
-      "spriteStartSec": 214.3,
-      "spriteEndSec": 241.7,
+      "spriteUrl": "audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 217.88,
+      "spriteEndSec": 245.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1447,8 +1496,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Fintas_Park"
+     "name": "Visit Kuwait — official tourism (gov.kw) — Fintas Park",
+     "url": "https://visitkuwait.gov.kw/"
     }
    ],
    "stars": null,
@@ -1487,9 +1536,9 @@
      "webFile": true,
      "duration": 28.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
-      "spriteStartSec": 241.7,
-      "spriteEndSec": 270.5,
+      "spriteUrl": "audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 245.74,
+      "spriteEndSec": 274.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1519,8 +1568,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Al_Qurain_Martyrs_Museum"
+     "name": "Visit Kuwait — official tourism (gov.kw) — Al Qurain Martyrs Museum",
+     "url": "https://visitkuwait.gov.kw/"
     }
    ],
    "stars": null,
@@ -1557,11 +1606,11 @@
     "ar": {
      "file": "audio/kw/kw-qurain-martyrs-museum.opus",
      "webFile": true,
-     "duration": 28.5,
+     "duration": 28.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
-      "spriteStartSec": 270.5,
-      "spriteEndSec": 299.0,
+      "spriteUrl": "audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 275.04,
+      "spriteEndSec": 303.48,
       "spritePublishedInRepo": true
      }
     }
@@ -1591,8 +1640,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Messila_Beach"
+     "name": "Visit Kuwait — official tourism (gov.kw) — Messila Beach",
+     "url": "https://visitkuwait.gov.kw/"
     }
    ],
    "stars": null,
@@ -1623,11 +1672,11 @@
     "ar": {
      "file": "audio/kw/kw-messila-beach.opus",
      "webFile": true,
-     "duration": 27.9,
+     "duration": 27.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
-      "spriteStartSec": 299.0,
-      "spriteEndSec": 326.9,
+      "spriteUrl": "audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 303.98,
+      "spriteEndSec": 331.82,
       "spritePublishedInRepo": true
      }
     }
@@ -1685,11 +1734,11 @@
     "ar": {
      "file": "audio/kw/kw-four-seasons-burj-alshaya.opus",
      "webFile": true,
-     "duration": 32.5,
+     "duration": 32.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-2.opus.b64",
-      "spriteStartSec": 326.9,
-      "spriteEndSec": 359.4,
+      "spriteUrl": "audio/sprites/kw-2.opus.b64",
+      "spriteStartSec": 332.32,
+      "spriteEndSec": 364.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1719,8 +1768,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/JW_Marriott_Kuwait_City"
+     "name": "Visit Kuwait — official tourism (gov.kw) — JW Marriott Kuwait City",
+     "url": "https://visitkuwait.gov.kw/"
     }
    ],
    "stars": null,
@@ -1747,9 +1796,9 @@
      "webFile": true,
      "duration": 28.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 28.4,
+      "spriteUrl": "audio/sprites/kw-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 28.7,
       "spritePublishedInRepo": true
      }
     }
@@ -1779,8 +1828,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Sheraton_Kuwait%2C_a_Luxury_Collection_Hotel"
+     "name": "Visit Kuwait — official tourism (gov.kw) — Sheraton Kuwait, a Luxury Collection Hotel",
+     "url": "https://visitkuwait.gov.kw/"
     }
    ],
    "stars": null,
@@ -1807,9 +1856,9 @@
      "webFile": true,
      "duration": 29.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-3.opus.b64",
-      "spriteStartSec": 28.4,
-      "spriteEndSec": 57.4,
+      "spriteUrl": "audio/sprites/kw-3.opus.b64",
+      "spriteStartSec": 29.2,
+      "spriteEndSec": 58.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1839,8 +1888,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Jumeirah_Messilah_Beach_Hotel_%26_Spa"
+     "name": "Visit Kuwait — official tourism (gov.kw) — Jumeirah Messilah Beach Hotel & Spa",
+     "url": "https://visitkuwait.gov.kw/"
     }
    ],
    "stars": null,
@@ -1865,11 +1914,11 @@
     "ar": {
      "file": "audio/kw/kw-jumeirah-messilah-beach.opus",
      "webFile": true,
-     "duration": 27.3,
+     "duration": 27.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-3.opus.b64",
-      "spriteStartSec": 57.4,
-      "spriteEndSec": 84.7,
+      "spriteUrl": "audio/sprites/kw-3.opus.b64",
+      "spriteStartSec": 58.7,
+      "spriteEndSec": 85.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1899,8 +1948,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Hilton_Kuwait_Resort"
+     "name": "Visit Kuwait — official tourism (gov.kw) — Hilton Kuwait Resort",
+     "url": "https://visitkuwait.gov.kw/"
     }
    ],
    "stars": null,
@@ -1925,11 +1974,11 @@
     "ar": {
      "file": "audio/kw/kw-hilton-kuwait-resort.opus",
      "webFile": true,
-     "duration": 26.4,
+     "duration": 26.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-3.opus.b64",
-      "spriteStartSec": 84.7,
-      "spriteEndSec": 111.1,
+      "spriteUrl": "audio/sprites/kw-3.opus.b64",
+      "spriteStartSec": 86.44,
+      "spriteEndSec": 112.8,
       "spritePublishedInRepo": true
      }
     }
@@ -1959,8 +2008,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Crowne_Plaza_Kuwait_Al_Thuraya_City"
+     "name": "Visit Kuwait — official tourism (gov.kw) — Crowne Plaza Kuwait Al Thuraya City",
+     "url": "https://visitkuwait.gov.kw/"
     }
    ],
    "stars": null,
@@ -1985,11 +2034,11 @@
     "ar": {
      "file": "audio/kw/kw-crowne-plaza-al-thuraya.opus",
      "webFile": true,
-     "duration": 29.9,
+     "duration": 29.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-3.opus.b64",
-      "spriteStartSec": 111.1,
-      "spriteEndSec": 141.0,
+      "spriteUrl": "audio/sprites/kw-3.opus.b64",
+      "spriteStartSec": 113.3,
+      "spriteEndSec": 143.18,
       "spritePublishedInRepo": true
      }
     }
@@ -2051,15 +2100,16 @@
     "ar": {
      "file": "audio/kw/kw-white-robata.opus",
      "webFile": true,
-     "duration": 19.7,
+     "duration": 19.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-3.opus.b64",
-      "spriteStartSec": 141.0,
-      "spriteEndSec": 160.7,
+      "spriteUrl": "audio/sprites/kw-3.opus.b64",
+      "spriteStartSec": 143.68,
+      "spriteEndSec": 163.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kw-dar-hamad",
@@ -2115,15 +2165,16 @@
     "ar": {
      "file": "audio/kw/kw-dar-hamad.opus",
      "webFile": true,
-     "duration": 20.1,
+     "duration": 20.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-3.opus.b64",
-      "spriteStartSec": 160.7,
-      "spriteEndSec": 180.8,
+      "spriteUrl": "audio/sprites/kw-3.opus.b64",
+      "spriteStartSec": 163.82,
+      "spriteEndSec": 183.9,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kw-mais-alghanim",
@@ -2147,7 +2198,14 @@
     "على شارع الخليج العربي",
     "مازة لبنانية ومشويات على الفحم"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://lh5.googleusercontent.com/p/AF1QipNY7yMePLIOgWcmzh2oY0gvU7B5bjOxiOfNveMb=w492-h369-k-no",
+     "author": "www.postcard.inc",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.postcard.inc/places/mais-alghanim-restaurant-kuwait"
+    }
+   ],
    "sources": [
     {
      "name": "Almatar — Best Restaurants in Kuwait",
@@ -2172,15 +2230,16 @@
     "ar": {
      "file": "audio/kw/kw-mais-alghanim.opus",
      "webFile": true,
-     "duration": 23.2,
+     "duration": 23.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-3.opus.b64",
-      "spriteStartSec": 180.8,
-      "spriteEndSec": 204.0,
+      "spriteUrl": "audio/sprites/kw-3.opus.b64",
+      "spriteStartSec": 184.4,
+      "spriteEndSec": 207.52,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
@@ -2189,9 +2248,9 @@
    "webFile": true,
    "duration": 40.2,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kw-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 40.2,
+    "spriteUrl": "audio/sprites/kw-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 40.5,
     "spritePublishedInRepo": true
    }
   }

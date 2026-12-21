@@ -173,15 +173,34 @@
     "ar": {
      "file": "audio/lk/region-cultural-triangle.opus",
      "webFile": true,
-     "duration": 10.6,
+     "duration": 10.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
-      "spriteStartSec": 29.6,
-      "spriteEndSec": 40.2,
+      "spriteUrl": "audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 30.36,
+      "spriteEndSec": 40.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Sigiriya Rock Fortress — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sigiriya"
+    },
+    {
+     "name": "Dambulla Cave Temple — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dambulla_cave_temple"
+    },
+    {
+     "name": "Anuradhapura and Ruwanwelisaya — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Anuradhapura"
+    },
+    {
+     "name": "Ancient Polonnaruwa — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Polonnaruwa"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "المرتفعات الوسطى",
@@ -237,15 +256,34 @@
     "ar": {
      "file": "audio/lk/region-central-highlands.opus",
      "webFile": true,
-     "duration": 10.7,
+     "duration": 10.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
-      "spriteStartSec": 40.2,
-      "spriteEndSec": 50.9,
+      "spriteUrl": "audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 41.38,
+      "spriteEndSec": 52.02,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Temple of the Sacred Tooth Relic — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Temple_of_the_Tooth"
+    },
+    {
+     "name": "Nuwara Eliya Tea Country — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nuwara_Eliya"
+    },
+    {
+     "name": "Horton Plains and Worlds End — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Horton_Plains_National_Park"
+    },
+    {
+     "name": "The Grand Hotel Nuwara Eliya — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Grand_Hotel,_Nuwara_Eliya"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أوفا وإيلا",
@@ -296,13 +334,20 @@
      "webFile": true,
      "duration": 9.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
-      "spriteStartSec": 50.9,
-      "spriteEndSec": 60.5,
+      "spriteUrl": "audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 52.52,
+      "spriteEndSec": 62.12,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Nine Arch Bridge — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nine_Arch_Bridge"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "الجنوب",
@@ -358,15 +403,22 @@
     "ar": {
      "file": "audio/lk/region-southern-province.opus",
      "webFile": true,
-     "duration": 8.7,
+     "duration": 8.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
-      "spriteStartSec": 60.5,
-      "spriteEndSec": 69.2,
+      "spriteUrl": "audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 62.62,
+      "spriteEndSec": 71.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Jetwing Lighthouse — Jetwing Hotels — Jetwing Lighthouse (official)",
+     "url": "https://www.jetwinghotels.com/jetwinglighthouse/accommodation/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "الغرب وكولومبو",
@@ -422,15 +474,21 @@
     "ar": {
      "file": "audio/lk/region-western-province-and-colombo.opus",
      "webFile": true,
-     "duration": 9.8,
+     "duration": 9.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
-      "spriteStartSec": 69.2,
-      "spriteEndSec": 79.0,
+      "spriteUrl": "audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 71.8,
+      "spriteEndSec": 81.52,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ministry of Crab — Asia’s 50 Best Restaurants",
+     "url": "https://www.theworlds50best.com/asia/en/list/1-50"
+    }
+   ]
   },
   {
    "name": "ساباراغاموا وآدمز بيك",
@@ -479,15 +537,26 @@
     "ar": {
      "file": "audio/lk/region-sabaragamuwa.opus",
      "webFile": true,
-     "duration": 10.9,
+     "duration": 10.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
-      "spriteStartSec": 79.0,
-      "spriteEndSec": 89.9,
+      "spriteUrl": "audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 82.02,
+      "spriteEndSec": 92.9,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Adams Peak — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Adam%27s_Peak"
+    },
+    {
+     "name": "Sinharaja Forest Reserve — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sinharaja_Forest_Reserve"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -549,9 +618,9 @@
      "webFile": true,
      "duration": 18.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
-      "spriteStartSec": 89.9,
-      "spriteEndSec": 107.9,
+      "spriteUrl": "audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 93.4,
+      "spriteEndSec": 111.4,
       "spritePublishedInRepo": true
      }
     }
@@ -613,11 +682,11 @@
     "ar": {
      "file": "audio/lk/lk-dambulla.opus",
      "webFile": true,
-     "duration": 17.0,
+     "duration": 16.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
-      "spriteStartSec": 107.9,
-      "spriteEndSec": 124.9,
+      "spriteUrl": "audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 111.9,
+      "spriteEndSec": 128.82,
       "spritePublishedInRepo": true
      }
     }
@@ -681,9 +750,9 @@
      "webFile": true,
      "duration": 18.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
-      "spriteStartSec": 124.9,
-      "spriteEndSec": 143.1,
+      "spriteUrl": "audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 129.32,
+      "spriteEndSec": 147.52,
       "spritePublishedInRepo": true
      }
     }
@@ -745,11 +814,11 @@
     "ar": {
      "file": "audio/lk/lk-polonnaruwa.opus",
      "webFile": true,
-     "duration": 15.7,
+     "duration": 15.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
-      "spriteStartSec": 143.1,
-      "spriteEndSec": 158.8,
+      "spriteUrl": "audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 148.02,
+      "spriteEndSec": 163.7,
       "spritePublishedInRepo": true
      }
     }
@@ -811,11 +880,11 @@
     "ar": {
      "file": "audio/lk/lk-temple-tooth.opus",
      "webFile": true,
-     "duration": 17.0,
+     "duration": 16.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
-      "spriteStartSec": 158.8,
-      "spriteEndSec": 175.8,
+      "spriteUrl": "audio/sprites/lk-1.opus.b64",
+      "spriteStartSec": 164.2,
+      "spriteEndSec": 181.16,
       "spritePublishedInRepo": true
      }
     }
@@ -877,11 +946,11 @@
     "ar": {
      "file": "audio/lk/lk-nuwara-eliya.opus",
      "webFile": true,
-     "duration": 15.9,
+     "duration": 15.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 15.9,
+      "spriteUrl": "audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 16.14,
       "spritePublishedInRepo": true
      }
     }
@@ -943,11 +1012,11 @@
     "ar": {
      "file": "audio/lk/lk-horton-plains.opus",
      "webFile": true,
-     "duration": 18.8,
+     "duration": 18.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
-      "spriteStartSec": 15.9,
-      "spriteEndSec": 34.7,
+      "spriteUrl": "audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 16.64,
+      "spriteEndSec": 35.4,
       "spritePublishedInRepo": true
      }
     }
@@ -992,7 +1061,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Nine_Arch_Bridge,_Demodara"
+     "url": "https://en.wikipedia.org/wiki/Nine_Arch_Bridge"
     }
    ],
    "stars": null,
@@ -1009,11 +1078,11 @@
     "ar": {
      "file": "audio/lk/lk-nine-arch.opus",
      "webFile": true,
-     "duration": 16.9,
+     "duration": 16.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
-      "spriteStartSec": 34.7,
-      "spriteEndSec": 51.6,
+      "spriteUrl": "audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 35.9,
+      "spriteEndSec": 52.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1075,11 +1144,11 @@
     "ar": {
      "file": "audio/lk/lk-galle-fort.opus",
      "webFile": true,
-     "duration": 14.9,
+     "duration": 14.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
-      "spriteStartSec": 51.6,
-      "spriteEndSec": 66.5,
+      "spriteUrl": "audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 53.24,
+      "spriteEndSec": 68.12,
       "spritePublishedInRepo": true
      }
     }
@@ -1143,9 +1212,9 @@
      "webFile": true,
      "duration": 14.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
-      "spriteStartSec": 66.5,
-      "spriteEndSec": 81.3,
+      "spriteUrl": "audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 68.62,
+      "spriteEndSec": 83.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1209,9 +1278,9 @@
      "webFile": true,
      "duration": 15.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
-      "spriteStartSec": 81.3,
-      "spriteEndSec": 96.9,
+      "spriteUrl": "audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 83.92,
+      "spriteEndSec": 99.52,
       "spritePublishedInRepo": true
      }
     }
@@ -1273,11 +1342,11 @@
     "ar": {
      "file": "audio/lk/lk-lotus-tower.opus",
      "webFile": true,
-     "duration": 13.1,
+     "duration": 13.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
-      "spriteStartSec": 96.9,
-      "spriteEndSec": 110.0,
+      "spriteUrl": "audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 100.02,
+      "spriteEndSec": 113.1,
       "spritePublishedInRepo": true
      }
     }
@@ -1339,11 +1408,11 @@
     "ar": {
      "file": "audio/lk/lk-gangaramaya.opus",
      "webFile": true,
-     "duration": 17.1,
+     "duration": 17.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
-      "spriteStartSec": 110.0,
-      "spriteEndSec": 127.1,
+      "spriteUrl": "audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 113.6,
+      "spriteEndSec": 130.68,
       "spritePublishedInRepo": true
      }
     }
@@ -1405,11 +1474,11 @@
     "ar": {
      "file": "audio/lk/lk-pinnawala.opus",
      "webFile": true,
-     "duration": 15.0,
+     "duration": 14.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
-      "spriteStartSec": 127.1,
-      "spriteEndSec": 142.1,
+      "spriteUrl": "audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 131.18,
+      "spriteEndSec": 146.14,
       "spritePublishedInRepo": true
      }
     }
@@ -1471,11 +1540,11 @@
     "ar": {
      "file": "audio/lk/lk-adams-peak.opus",
      "webFile": true,
-     "duration": 18.4,
+     "duration": 18.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
-      "spriteStartSec": 142.1,
-      "spriteEndSec": 160.5,
+      "spriteUrl": "audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 146.64,
+      "spriteEndSec": 164.96,
       "spritePublishedInRepo": true
      }
     }
@@ -1537,15 +1606,16 @@
     "ar": {
      "file": "audio/lk/lk-sinharaja.opus",
      "webFile": true,
-     "duration": 15.8,
+     "duration": 15.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
-      "spriteStartSec": 160.5,
-      "spriteEndSec": 176.3,
+      "spriteUrl": "audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 165.46,
+      "spriteEndSec": 181.22,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "hotels": [
@@ -1599,11 +1669,11 @@
     "ar": {
      "file": "audio/lk/lk-hotel-galle-face.opus",
      "webFile": true,
-     "duration": 26.8,
+     "duration": 26.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-2.opus.b64",
-      "spriteStartSec": 176.3,
-      "spriteEndSec": 203.1,
+      "spriteUrl": "audio/sprites/lk-2.opus.b64",
+      "spriteStartSec": 181.72,
+      "spriteEndSec": 208.44,
       "spritePublishedInRepo": true
      }
     }
@@ -1659,11 +1729,11 @@
     "ar": {
      "file": "audio/lk/lk-hotel-shangri-la-colombo.opus",
      "webFile": true,
-     "duration": 24.1,
+     "duration": 24.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 24.1,
+      "spriteUrl": "audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 24.38,
       "spritePublishedInRepo": true
      }
     }
@@ -1721,9 +1791,9 @@
      "webFile": true,
      "duration": 26.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
-      "spriteStartSec": 24.1,
-      "spriteEndSec": 50.5,
+      "spriteUrl": "audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 24.88,
+      "spriteEndSec": 51.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1779,15 +1849,16 @@
     "ar": {
      "file": "audio/lk/lk-hotel-heritance-kandalama.opus",
      "webFile": true,
-     "duration": 28.2,
+     "duration": 28.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
-      "spriteStartSec": 50.5,
-      "spriteEndSec": 78.7,
+      "spriteUrl": "audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 51.78,
+      "spriteEndSec": 79.94,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "lk-hotel-amangalla",
@@ -1839,11 +1910,11 @@
     "ar": {
      "file": "audio/lk/lk-hotel-amangalla.opus",
      "webFile": true,
-     "duration": 24.9,
+     "duration": 24.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
-      "spriteStartSec": 78.7,
-      "spriteEndSec": 103.6,
+      "spriteUrl": "audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 80.44,
+      "spriteEndSec": 105.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1879,14 +1950,19 @@
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Jetwing_Lighthouse_-_panoramio.jpg"
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "name": "Jetwing Hotels — Jetwing Lighthouse (official)",
+     "url": "https://www.jetwinghotels.com/jetwinglighthouse/accommodation/"
+    }
+   ],
    "stars": null,
    "amenities": [],
    "rooms": [],
    "pricePerNight": null,
    "currency": "الروبية السريلانكية (LKR)",
    "contact": null,
-   "officialUrl": null,
+   "officialUrl": "https://www.jetwinghotels.com/jetwinglighthouse/accommodation/",
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -1894,15 +1970,16 @@
     "ar": {
      "file": "audio/lk/lk-hotel-jetwing-lighthouse.opus",
      "webFile": true,
-     "duration": 23.4,
+     "duration": 23.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
-      "spriteStartSec": 103.6,
-      "spriteEndSec": 127.0,
+      "spriteUrl": "audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 105.78,
+      "spriteEndSec": 129.1,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "lk-hotel-grand-nuwara",
@@ -1954,11 +2031,11 @@
     "ar": {
      "file": "audio/lk/lk-hotel-grand-nuwara.opus",
      "webFile": true,
-     "duration": 26.3,
+     "duration": 26.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
-      "spriteStartSec": 127.0,
-      "spriteEndSec": 153.3,
+      "spriteUrl": "audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 129.6,
+      "spriteEndSec": 155.88,
       "spritePublishedInRepo": true
      }
     }
@@ -2020,11 +2097,11 @@
     "ar": {
      "file": "audio/lk/lk-ministry-of-crab.opus",
      "webFile": true,
-     "duration": 34.0,
+     "duration": 33.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
-      "spriteStartSec": 153.3,
-      "spriteEndSec": 187.3,
+      "spriteUrl": "audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 156.38,
+      "spriteEndSec": 190.34,
       "spritePublishedInRepo": true
      }
     }
@@ -2054,7 +2131,14 @@
     "المطبخ: مطبخ ياباني",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.antyrasolutions.com/wp-content/uploads/2025/09/Nihonbashi-1024x650-1.jpg",
+     "author": "www.antyrasolutions.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.antyrasolutions.com/website-design-and-development/"
+    }
+   ],
    "sources": [
     {
      "name": "Asia’s 50 Best Restaurants",
@@ -2077,11 +2161,11 @@
     "ar": {
      "file": "audio/lk/lk-nihonbashi.opus",
      "webFile": true,
-     "duration": 31.7,
+     "duration": 31.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
-      "spriteStartSec": 187.3,
-      "spriteEndSec": 219.0,
+      "spriteUrl": "audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 190.84,
+      "spriteEndSec": 222.52,
       "spritePublishedInRepo": true
      }
     }
@@ -2111,7 +2195,14 @@
     "المطبخ: مطبخ سريلانكي حديث",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://excessallareas.com.au/wp-content/uploads/2020/04/Kaema-Sutra-decor-masks-chef-darshan-shangri-la-colombo-1160x1160.jpg",
+     "author": "excessallareas.com.au",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://excessallareas.com.au/travel/colombos-boost-juice-an-arts-led-recovery-creatives-call-the-shots/"
+    }
+   ],
    "sources": [
     {
      "name": "Asia’s 50 Best Restaurants",
@@ -2134,11 +2225,11 @@
     "ar": {
      "file": "audio/lk/lk-kaema-sutra.opus",
      "webFile": true,
-     "duration": 35.0,
+     "duration": 34.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-3.opus.b64",
-      "spriteStartSec": 219.0,
-      "spriteEndSec": 254.0,
+      "spriteUrl": "audio/sprites/lk-3.opus.b64",
+      "spriteStartSec": 223.02,
+      "spriteEndSec": 257.98,
       "spritePublishedInRepo": true
      }
     }
@@ -2149,11 +2240,11 @@
   "ar": {
    "file": "audio/lk/country.opus",
    "webFile": true,
-   "duration": 29.6,
+   "duration": 29.56,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lk-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 29.6,
+    "spriteUrl": "audio/sprites/lk-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 29.86,
     "spritePublishedInRepo": true
    }
   }

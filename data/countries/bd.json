@@ -179,13 +179,32 @@
      "webFile": true,
      "duration": 11.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
-      "spriteStartSec": 31.7,
-      "spriteEndSec": 42.7,
+      "spriteUrl": "audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 32.48,
+      "spriteEndSec": 43.48,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Pan Pacific Sonargaon Dhaka — Official hotel",
+     "url": "https://www.panpacific.com/en/hotels-and-resorts/pp-dhaka.html"
+    },
+    {
+     "name": "InterContinental Dhaka — Official hotel",
+     "url": "https://www.ihg.com/intercontinental/hotels/gb/en/dhaka/dacit/hoteldetail"
+    },
+    {
+     "name": "Radisson Blu Dhaka Water Garden — Official hotel",
+     "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-dhaka"
+    },
+    {
+     "name": "The Westin Dhaka — Official hotel",
+     "url": "https://www.marriott.com/en-us/hotels/dacwi-the-westin-dhaka/overview/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "تشاتغرام",
@@ -241,15 +260,26 @@
     "ar": {
      "file": "audio/bd/region-chattogram.opus",
      "webFile": true,
-     "duration": 10.3,
+     "duration": 10.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
-      "spriteStartSec": 42.7,
-      "spriteEndSec": 53.0,
+      "spriteUrl": "audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 43.98,
+      "spriteEndSec": 54.22,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Sayeman Beach Resort — Official hotel",
+     "url": "https://sayemanresort.com/"
+    },
+    {
+     "name": "Long Beach Hotel — Official hotel",
+     "url": "https://longbeachhotelbd.com/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "خولنا",
@@ -305,15 +335,26 @@
     "ar": {
      "file": "audio/bd/region-khulna.opus",
      "webFile": true,
-     "duration": 9.1,
+     "duration": 9.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
-      "spriteStartSec": 53.0,
-      "spriteEndSec": 62.1,
+      "spriteUrl": "audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 54.72,
+      "spriteEndSec": 63.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Sixty Dome Mosque — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sixty_Dome_Mosque"
+    },
+    {
+     "name": "Sundarbans — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sundarbans"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "راجشاهي",
@@ -369,15 +410,26 @@
     "ar": {
      "file": "audio/bd/region-rajshahi.opus",
      "webFile": true,
-     "duration": 9.4,
+     "duration": 9.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
-      "spriteStartSec": 62.1,
-      "spriteEndSec": 71.5,
+      "spriteUrl": "audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 64.3,
+      "spriteEndSec": 73.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Somapura Mahavihara — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Somapura_Mahavihara"
+    },
+    {
+     "name": "Mahasthangarh — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mahasthangarh"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "باريسال",
@@ -433,15 +485,30 @@
     "ar": {
      "file": "audio/bd/region-barishal.opus",
      "webFile": true,
-     "duration": 9.1,
+     "duration": 9.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
-      "spriteStartSec": 71.5,
-      "spriteEndSec": 80.6,
+      "spriteUrl": "audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 74.12,
+      "spriteEndSec": 83.2,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — UNESCO – Bangladesh",
+     "url": "https://whc.unesco.org/en/statesparties/bd"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Bangladesh Tourism Board",
+     "url": "https://tourismboard.gov.bd/"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Wikipedia – Bangladesh",
+     "url": "https://en.wikipedia.org/wiki/Bangladesh"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "سيلهيت",
@@ -497,15 +564,26 @@
     "ar": {
      "file": "audio/bd/region-sylhet.opus",
      "webFile": true,
-     "duration": 8.7,
+     "duration": 8.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
-      "spriteStartSec": 80.6,
-      "spriteEndSec": 89.3,
+      "spriteUrl": "audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 83.7,
+      "spriteEndSec": 92.38,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Jaflong — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jaflong"
+    },
+    {
+     "name": "Ratargul Swamp Forest — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ratargul_Swamp_Forest"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "رانغبور",
@@ -561,15 +639,22 @@
     "ar": {
      "file": "audio/bd/region-rangpur.opus",
      "webFile": true,
-     "duration": 8.6,
+     "duration": 8.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
-      "spriteStartSec": 89.3,
-      "spriteEndSec": 97.9,
+      "spriteUrl": "audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 92.88,
+      "spriteEndSec": 101.4,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Kantajew Temple — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kantajew_Temple"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "ميمينسينغ",
@@ -625,15 +710,30 @@
     "ar": {
      "file": "audio/bd/region-mymensingh.opus",
      "webFile": true,
-     "duration": 10.2,
+     "duration": 10.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
-      "spriteStartSec": 97.9,
-      "spriteEndSec": 108.1,
+      "spriteUrl": "audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 101.9,
+      "spriteEndSec": 112.06,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — UNESCO – Bangladesh",
+     "url": "https://whc.unesco.org/en/statesparties/bd"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Bangladesh Tourism Board",
+     "url": "https://tourismboard.gov.bd/"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Wikipedia – Bangladesh",
+     "url": "https://en.wikipedia.org/wiki/Bangladesh"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -695,9 +795,9 @@
      "webFile": true,
      "duration": 19.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
-      "spriteStartSec": 108.1,
-      "spriteEndSec": 127.7,
+      "spriteUrl": "audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 112.56,
+      "spriteEndSec": 132.16,
       "spritePublishedInRepo": true
      }
     }
@@ -759,11 +859,11 @@
     "ar": {
      "file": "audio/bd/bd-ahsan-manzil.opus",
      "webFile": true,
-     "duration": 18.0,
+     "duration": 17.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
-      "spriteStartSec": 127.7,
-      "spriteEndSec": 145.7,
+      "spriteUrl": "audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 132.66,
+      "spriteEndSec": 150.62,
       "spritePublishedInRepo": true
      }
     }
@@ -827,9 +927,9 @@
      "webFile": true,
      "duration": 21.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
-      "spriteStartSec": 145.7,
-      "spriteEndSec": 167.1,
+      "spriteUrl": "audio/sprites/bd-1.opus.b64",
+      "spriteStartSec": 151.12,
+      "spriteEndSec": 172.52,
       "spritePublishedInRepo": true
      }
     }
@@ -891,11 +991,11 @@
     "ar": {
      "file": "audio/bd/bd-star-mosque.opus",
      "webFile": true,
-     "duration": 17.3,
+     "duration": 17.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 17.3,
+      "spriteUrl": "audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 17.58,
       "spritePublishedInRepo": true
      }
     }
@@ -957,11 +1057,11 @@
     "ar": {
      "file": "audio/bd/bd-national-martyrs-memorial.opus",
      "webFile": true,
-     "duration": 19.7,
+     "duration": 19.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
-      "spriteStartSec": 17.3,
-      "spriteEndSec": 37.0,
+      "spriteUrl": "audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 18.08,
+      "spriteEndSec": 37.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1023,11 +1123,11 @@
     "ar": {
      "file": "audio/bd/bd-sixty-dome-mosque.opus",
      "webFile": true,
-     "duration": 19.9,
+     "duration": 19.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
-      "spriteStartSec": 37.0,
-      "spriteEndSec": 56.9,
+      "spriteUrl": "audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 38.26,
+      "spriteEndSec": 58.14,
       "spritePublishedInRepo": true
      }
     }
@@ -1089,15 +1189,16 @@
     "ar": {
      "file": "audio/bd/bd-sundarbans.opus",
      "webFile": true,
-     "duration": 21.0,
+     "duration": 20.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
-      "spriteStartSec": 56.9,
-      "spriteEndSec": 77.9,
+      "spriteUrl": "audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 58.64,
+      "spriteEndSec": 79.56,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bd-coxs-bazar",
@@ -1155,11 +1256,11 @@
     "ar": {
      "file": "audio/bd/bd-coxs-bazar.opus",
      "webFile": true,
-     "duration": 18.7,
+     "duration": 18.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
-      "spriteStartSec": 77.9,
-      "spriteEndSec": 96.6,
+      "spriteUrl": "audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 80.06,
+      "spriteEndSec": 98.7,
       "spritePublishedInRepo": true
      }
     }
@@ -1221,15 +1322,16 @@
     "ar": {
      "file": "audio/bd/bd-saint-martin-island.opus",
      "webFile": true,
-     "duration": 18.2,
+     "duration": 18.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
-      "spriteStartSec": 96.6,
-      "spriteEndSec": 114.8,
+      "spriteUrl": "audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 99.2,
+      "spriteEndSec": 117.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثية جزيرة سانت مارتن الموثقة كما هي؛ أُضيفت منطقة كشف نقطية bd في country-geo لأن المضلع المبسط لا يشمل الجزيرة — المصدر: https://en.wikipedia.org/wiki/St._Martin%27s_Island"
   },
   {
    "id": "bd-sajek-valley",
@@ -1287,11 +1389,11 @@
     "ar": {
      "file": "audio/bd/bd-sajek-valley.opus",
      "webFile": true,
-     "duration": 17.1,
+     "duration": 17.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
-      "spriteStartSec": 114.8,
-      "spriteEndSec": 131.9,
+      "spriteUrl": "audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 117.82,
+      "spriteEndSec": 134.86,
       "spritePublishedInRepo": true
      }
     }
@@ -1355,9 +1457,9 @@
      "webFile": true,
      "duration": 19.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
-      "spriteStartSec": 131.9,
-      "spriteEndSec": 151.3,
+      "spriteUrl": "audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 135.36,
+      "spriteEndSec": 154.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1419,11 +1521,11 @@
     "ar": {
      "file": "audio/bd/bd-mahasthangarh.opus",
      "webFile": true,
-     "duration": 19.8,
+     "duration": 19.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
-      "spriteStartSec": 151.3,
-      "spriteEndSec": 171.1,
+      "spriteUrl": "audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 155.26,
+      "spriteEndSec": 175.02,
       "spritePublishedInRepo": true
      }
     }
@@ -1485,11 +1587,11 @@
     "ar": {
      "file": "audio/bd/bd-kantajew-temple.opus",
      "webFile": true,
-     "duration": 16.8,
+     "duration": 16.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
-      "spriteStartSec": 171.1,
-      "spriteEndSec": 187.9,
+      "spriteUrl": "audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 175.52,
+      "spriteEndSec": 192.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1551,11 +1653,11 @@
     "ar": {
      "file": "audio/bd/bd-jaflong.opus",
      "webFile": true,
-     "duration": 18.6,
+     "duration": 18.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
-      "spriteStartSec": 187.9,
-      "spriteEndSec": 206.5,
+      "spriteUrl": "audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 192.78,
+      "spriteEndSec": 211.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1617,15 +1719,16 @@
     "ar": {
      "file": "audio/bd/bd-ratargul-swamp-forest.opus",
      "webFile": true,
-     "duration": 17.3,
+     "duration": 17.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-2.opus.b64",
-      "spriteStartSec": 206.5,
-      "spriteEndSec": 223.8,
+      "spriteUrl": "audio/sprites/bd-2.opus.b64",
+      "spriteStartSec": 211.84,
+      "spriteEndSec": 229.08,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "hotels": [
@@ -1679,11 +1782,11 @@
     "ar": {
      "file": "audio/bd/bd-pan-pacific-sonargaon.opus",
      "webFile": true,
-     "duration": 25.4,
+     "duration": 25.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 25.4,
+      "spriteUrl": "audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 25.66,
       "spritePublishedInRepo": true
      }
     }
@@ -1741,13 +1844,14 @@
      "webFile": true,
      "duration": 24.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
-      "spriteStartSec": 25.4,
-      "spriteEndSec": 49.4,
+      "spriteUrl": "audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 26.16,
+      "spriteEndSec": 50.16,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bd-radisson-blu-dhaka",
@@ -1799,11 +1903,11 @@
     "ar": {
      "file": "audio/bd/bd-radisson-blu-dhaka.opus",
      "webFile": true,
-     "duration": 24.0,
+     "duration": 23.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
-      "spriteStartSec": 49.4,
-      "spriteEndSec": 73.4,
+      "spriteUrl": "audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 50.66,
+      "spriteEndSec": 74.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1859,15 +1963,16 @@
     "ar": {
      "file": "audio/bd/bd-westin-dhaka.opus",
      "webFile": true,
-     "duration": 22.9,
+     "duration": 22.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
-      "spriteStartSec": 73.4,
-      "spriteEndSec": 96.3,
+      "spriteUrl": "audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 75.12,
+      "spriteEndSec": 98.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bd-hotel-sarina",
@@ -1919,11 +2024,11 @@
     "ar": {
      "file": "audio/bd/bd-hotel-sarina.opus",
      "webFile": true,
-     "duration": 22.4,
+     "duration": 22.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
-      "spriteStartSec": 96.3,
-      "spriteEndSec": 118.7,
+      "spriteUrl": "audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 98.5,
+      "spriteEndSec": 120.82,
       "spritePublishedInRepo": true
      }
     }
@@ -1979,15 +2084,16 @@
     "ar": {
      "file": "audio/bd/bd-sayeman-beach-resort.opus",
      "webFile": true,
-     "duration": 24.0,
+     "duration": 23.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
-      "spriteStartSec": 118.7,
-      "spriteEndSec": 142.7,
+      "spriteUrl": "audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 121.32,
+      "spriteEndSec": 145.24,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bd-long-beach-hotel",
@@ -2041,9 +2147,9 @@
      "webFile": true,
      "duration": 23.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
-      "spriteStartSec": 142.7,
-      "spriteEndSec": 166.5,
+      "spriteUrl": "audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 145.74,
+      "spriteEndSec": 169.54,
       "spritePublishedInRepo": true
      }
     }
@@ -2105,15 +2211,16 @@
     "ar": {
      "file": "audio/bd/bd-elements-dhaka.opus",
      "webFile": true,
-     "duration": 23.7,
+     "duration": 23.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
-      "spriteStartSec": 166.5,
-      "spriteEndSec": 190.2,
+      "spriteUrl": "audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 170.04,
+      "spriteEndSec": 193.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bd-seasonal-tastes-dhaka",
@@ -2139,7 +2246,14 @@
     "مطبخ آسيوي وعالمي",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.moumachi.com.bd/listings/2024-10/20357/images/logo/202410-seasonal-tastes-logo.jpg",
+     "author": "www.moumachi.com.bd",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.moumachi.com.bd/dhaka/gulshan/gulshan-2/buffet-restaurant"
+    }
+   ],
    "sources": [
     {
      "name": "Bangladesh Monitor – Highest rated restaurants in Dhaka on Tripadvisor",
@@ -2162,15 +2276,16 @@
     "ar": {
      "file": "audio/bd/bd-seasonal-tastes-dhaka.opus",
      "webFile": true,
-     "duration": 23.7,
+     "duration": 23.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
-      "spriteStartSec": 190.2,
-      "spriteEndSec": 213.9,
+      "spriteUrl": "audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 194.18,
+      "spriteEndSec": 217.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bd-izumi-dhaka",
@@ -2226,11 +2341,11 @@
     "ar": {
      "file": "audio/bd/bd-izumi-dhaka.opus",
      "webFile": true,
-     "duration": 21.9,
+     "duration": 21.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-3.opus.b64",
-      "spriteStartSec": 213.9,
-      "spriteEndSec": 235.8,
+      "spriteUrl": "audio/sprites/bd-3.opus.b64",
+      "spriteStartSec": 218.32,
+      "spriteEndSec": 240.16,
       "spritePublishedInRepo": true
      }
     }
@@ -2241,11 +2356,11 @@
   "ar": {
    "file": "audio/bd/country.opus",
    "webFile": true,
-   "duration": 31.7,
+   "duration": 31.68,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bd-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 31.7,
+    "spriteUrl": "audio/sprites/bd-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 31.98,
     "spritePublishedInRepo": true
    }
   }

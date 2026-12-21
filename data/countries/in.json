@@ -175,13 +175,19 @@
      "webFile": true,
      "duration": 11.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-1.opus.b64",
-      "spriteStartSec": 33.1,
-      "spriteEndSec": 44.1,
+      "spriteUrl": "audio/sprites/in-1.opus.b64",
+      "spriteStartSec": 33.84,
+      "spriteEndSec": 44.84,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Indian Accent — Asia's 50 Best Restaurants 2025",
+     "url": "https://www.ndtv.com/food/indian-restaurants-from-mumbai-and-delhi-make-it-to-asias-50-best-list-2025-8008418"
+    }
+   ]
   },
   {
    "name": "أوتار برديش",
@@ -237,15 +243,29 @@
     "ar": {
      "file": "audio/in/region-uttar-pradesh.opus",
      "webFile": true,
-     "duration": 11.2,
+     "duration": 11.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-1.opus.b64",
-      "spriteStartSec": 44.1,
-      "spriteEndSec": 55.3,
+      "spriteUrl": "audio/sprites/in-1.opus.b64",
+      "spriteStartSec": 45.34,
+      "spriteEndSec": 56.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Taj Mahal — Wikipedia – Taj Mahal",
+     "url": "https://en.wikipedia.org/wiki/Taj_Mahal"
+    },
+    {
+     "name": "Varanasi Ghats — Wikipedia – Varanasi Ghats",
+     "url": "https://en.wikipedia.org/wiki/Ghats_in_Varanasi"
+    },
+    {
+     "name": "The Oberoi Amarvilas — Wikipedia – Agra",
+     "url": "https://en.wikipedia.org/wiki/Agra"
+    }
+   ]
   },
   {
    "name": "راجستان",
@@ -301,15 +321,29 @@
     "ar": {
      "file": "audio/in/region-rajasthan.opus",
      "webFile": true,
-     "duration": 11.1,
+     "duration": 11.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-1.opus.b64",
-      "spriteStartSec": 55.3,
-      "spriteEndSec": 66.4,
+      "spriteUrl": "audio/sprites/in-1.opus.b64",
+      "spriteStartSec": 57.0,
+      "spriteEndSec": 68.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hawa Mahal — Wikipedia – Hawa Mahal",
+     "url": "https://en.wikipedia.org/wiki/Hawa_Mahal"
+    },
+    {
+     "name": "Amber Fort — Wikipedia – Amber Fort",
+     "url": "https://en.wikipedia.org/wiki/Amber_Fort"
+    },
+    {
+     "name": "Taj Lake Palace — Wikipedia – Udaipur",
+     "url": "https://en.wikipedia.org/wiki/Udaipur"
+    }
+   ]
   },
   {
    "name": "ماهاراشترا",
@@ -365,15 +399,21 @@
     "ar": {
      "file": "audio/in/region-maharashtra.opus",
      "webFile": true,
-     "duration": 11.8,
+     "duration": 11.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-1.opus.b64",
-      "spriteStartSec": 66.4,
-      "spriteEndSec": 78.2,
+      "spriteUrl": "audio/sprites/in-1.opus.b64",
+      "spriteStartSec": 68.54,
+      "spriteEndSec": 80.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Masque — Asia's 50 Best Restaurants 2025",
+     "url": "https://www.ndtv.com/food/indian-restaurants-from-mumbai-and-delhi-make-it-to-asias-50-best-list-2025-8008418"
+    }
+   ]
   },
   {
    "name": "كارناتاكا",
@@ -429,15 +469,29 @@
     "ar": {
      "file": "audio/in/region-karnataka.opus",
      "webFile": true,
-     "duration": 11.1,
+     "duration": 11.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-1.opus.b64",
-      "spriteStartSec": 78.2,
-      "spriteEndSec": 89.3,
+      "spriteUrl": "audio/sprites/in-1.opus.b64",
+      "spriteStartSec": 80.8,
+      "spriteEndSec": 91.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hampi — Wikipedia – Hampi",
+     "url": "https://en.wikipedia.org/wiki/Hampi"
+    },
+    {
+     "name": "Mysore Palace — Wikipedia – Mysore Palace",
+     "url": "https://en.wikipedia.org/wiki/Mysore_Palace"
+    },
+    {
+     "name": "Taj West End — Wikipedia – Bengaluru",
+     "url": "https://en.wikipedia.org/wiki/Bengaluru"
+    }
+   ]
   },
   {
    "name": "تاميل نادو",
@@ -493,15 +547,21 @@
     "ar": {
      "file": "audio/in/region-tamil-nadu.opus",
      "webFile": true,
-     "duration": 11.0,
+     "duration": 10.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-1.opus.b64",
-      "spriteStartSec": 89.3,
-      "spriteEndSec": 100.3,
+      "spriteUrl": "audio/sprites/in-1.opus.b64",
+      "spriteStartSec": 92.38,
+      "spriteEndSec": 103.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Avartana — Asia's 50 Best Restaurants",
+     "url": "https://www.dnaindia.com/viral/report-3-indian-restaurants-featured-on-asia-s-50-best-list-2025-check-if-you-ve-eaten-there-3137567/amp"
+    }
+   ]
   },
   {
    "name": "كيرلا",
@@ -557,15 +617,29 @@
     "ar": {
      "file": "audio/in/region-kerala.opus",
      "webFile": true,
-     "duration": 12.3,
+     "duration": 12.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-1.opus.b64",
-      "spriteStartSec": 100.3,
-      "spriteEndSec": 112.6,
+      "spriteUrl": "audio/sprites/in-1.opus.b64",
+      "spriteStartSec": 103.8,
+      "spriteEndSec": 116.08,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Alleppey Backwaters — Wikipedia – Alleppey Backwaters",
+     "url": "https://en.wikipedia.org/wiki/Alappuzha"
+    },
+    {
+     "name": "Fort Kochi Chinese Fishing Nets — Wikipedia – Fort Kochi Chinese Fishing Nets",
+     "url": "https://en.wikipedia.org/wiki/Fort_Kochi"
+    },
+    {
+     "name": "Kumarakom Lake Resort — Wikipedia – Kumarakom",
+     "url": "https://en.wikipedia.org/wiki/Kerala"
+    }
+   ]
   },
   {
    "name": "البنغال الغربية",
@@ -623,13 +697,27 @@
      "webFile": true,
      "duration": 12.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-1.opus.b64",
-      "spriteStartSec": 112.6,
-      "spriteEndSec": 125.0,
+      "spriteUrl": "audio/sprites/in-1.opus.b64",
+      "spriteStartSec": 116.58,
+      "spriteEndSec": 128.98,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Victoria Memorial — Wikipedia – Victoria Memorial",
+     "url": "https://en.wikipedia.org/wiki/Victoria_Memorial,_Kolkata"
+    },
+    {
+     "name": "Howrah Bridge — Wikipedia – Howrah Bridge",
+     "url": "https://en.wikipedia.org/wiki/Howrah_Bridge"
+    },
+    {
+     "name": "Taj Bengal — Wikipedia – Kolkata",
+     "url": "https://en.wikipedia.org/wiki/Kolkata"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -689,11 +777,11 @@
     "ar": {
      "file": "audio/in/in-taj-mahal.opus",
      "webFile": true,
-     "duration": 22.3,
+     "duration": 22.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-1.opus.b64",
-      "spriteStartSec": 125.0,
-      "spriteEndSec": 147.3,
+      "spriteUrl": "audio/sprites/in-1.opus.b64",
+      "spriteStartSec": 129.48,
+      "spriteEndSec": 151.72,
       "spritePublishedInRepo": true
      }
     }
@@ -755,11 +843,11 @@
     "ar": {
      "file": "audio/in/in-varanasi-ghats.opus",
      "webFile": true,
-     "duration": 20.7,
+     "duration": 20.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-1.opus.b64",
-      "spriteStartSec": 147.3,
-      "spriteEndSec": 168.0,
+      "spriteUrl": "audio/sprites/in-1.opus.b64",
+      "spriteStartSec": 152.22,
+      "spriteEndSec": 172.9,
       "spritePublishedInRepo": true
      }
     }
@@ -821,11 +909,11 @@
     "ar": {
      "file": "audio/in/in-red-fort-delhi.opus",
      "webFile": true,
-     "duration": 20.2,
+     "duration": 20.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-1.opus.b64",
-      "spriteStartSec": 168.0,
-      "spriteEndSec": 188.2,
+      "spriteUrl": "audio/sprites/in-1.opus.b64",
+      "spriteStartSec": 173.4,
+      "spriteEndSec": 193.52,
       "spritePublishedInRepo": true
      }
     }
@@ -887,11 +975,11 @@
     "ar": {
      "file": "audio/in/in-qutub-minar.opus",
      "webFile": true,
-     "duration": 22.2,
+     "duration": 22.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 22.2,
+      "spriteUrl": "audio/sprites/in-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 22.46,
       "spritePublishedInRepo": true
      }
     }
@@ -953,11 +1041,11 @@
     "ar": {
      "file": "audio/in/in-india-gate.opus",
      "webFile": true,
-     "duration": 20.8,
+     "duration": 20.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-2.opus.b64",
-      "spriteStartSec": 22.2,
-      "spriteEndSec": 43.0,
+      "spriteUrl": "audio/sprites/in-2.opus.b64",
+      "spriteStartSec": 22.96,
+      "spriteEndSec": 43.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1019,11 +1107,11 @@
     "ar": {
      "file": "audio/in/in-hawa-mahal.opus",
      "webFile": true,
-     "duration": 22.2,
+     "duration": 22.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-2.opus.b64",
-      "spriteStartSec": 43.0,
-      "spriteEndSec": 65.2,
+      "spriteUrl": "audio/sprites/in-2.opus.b64",
+      "spriteStartSec": 44.22,
+      "spriteEndSec": 66.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1085,11 +1173,11 @@
     "ar": {
      "file": "audio/in/in-amber-fort.opus",
      "webFile": true,
-     "duration": 20.0,
+     "duration": 19.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-2.opus.b64",
-      "spriteStartSec": 65.2,
-      "spriteEndSec": 85.2,
+      "spriteUrl": "audio/sprites/in-2.opus.b64",
+      "spriteStartSec": 66.84,
+      "spriteEndSec": 86.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1151,11 +1239,11 @@
     "ar": {
      "file": "audio/in/in-gateway-of-india.opus",
      "webFile": true,
-     "duration": 21.0,
+     "duration": 20.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-2.opus.b64",
-      "spriteStartSec": 85.2,
-      "spriteEndSec": 106.2,
+      "spriteUrl": "audio/sprites/in-2.opus.b64",
+      "spriteStartSec": 87.26,
+      "spriteEndSec": 108.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1219,9 +1307,9 @@
      "webFile": true,
      "duration": 21.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-2.opus.b64",
-      "spriteStartSec": 106.2,
-      "spriteEndSec": 127.8,
+      "spriteUrl": "audio/sprites/in-2.opus.b64",
+      "spriteStartSec": 108.72,
+      "spriteEndSec": 130.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1283,11 +1371,11 @@
     "ar": {
      "file": "audio/in/in-hampi.opus",
      "webFile": true,
-     "duration": 22.3,
+     "duration": 22.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-2.opus.b64",
-      "spriteStartSec": 127.8,
-      "spriteEndSec": 150.1,
+      "spriteUrl": "audio/sprites/in-2.opus.b64",
+      "spriteStartSec": 130.82,
+      "spriteEndSec": 153.06,
       "spritePublishedInRepo": true
      }
     }
@@ -1349,11 +1437,11 @@
     "ar": {
      "file": "audio/in/in-mysore-palace.opus",
      "webFile": true,
-     "duration": 24.7,
+     "duration": 24.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-2.opus.b64",
-      "spriteStartSec": 150.1,
-      "spriteEndSec": 174.8,
+      "spriteUrl": "audio/sprites/in-2.opus.b64",
+      "spriteStartSec": 153.56,
+      "spriteEndSec": 178.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1417,9 +1505,9 @@
      "webFile": true,
      "duration": 22.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-2.opus.b64",
-      "spriteStartSec": 174.8,
-      "spriteEndSec": 197.2,
+      "spriteUrl": "audio/sprites/in-2.opus.b64",
+      "spriteStartSec": 178.74,
+      "spriteEndSec": 201.14,
       "spritePublishedInRepo": true
      }
     }
@@ -1463,8 +1551,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia – Brihadeeswarar Temple",
-     "url": "https://en.wikipedia.org/wiki/Brihadeeswarar_Temple"
+     "name": "Wikipedia – Brihadisvara Temple",
+     "url": "https://en.wikipedia.org/wiki/Brihadisvara_Temple"
     }
    ],
    "stars": null,
@@ -1481,11 +1569,11 @@
     "ar": {
      "file": "audio/in/in-brihadeeswarar.opus",
      "webFile": true,
-     "duration": 21.0,
+     "duration": 20.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-2.opus.b64",
-      "spriteStartSec": 197.2,
-      "spriteEndSec": 218.2,
+      "spriteUrl": "audio/sprites/in-2.opus.b64",
+      "spriteStartSec": 201.64,
+      "spriteEndSec": 222.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1549,9 +1637,9 @@
      "webFile": true,
      "duration": 20.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-2.opus.b64",
-      "spriteStartSec": 218.2,
-      "spriteEndSec": 238.6,
+      "spriteUrl": "audio/sprites/in-2.opus.b64",
+      "spriteStartSec": 223.06,
+      "spriteEndSec": 243.46,
       "spritePublishedInRepo": true
      }
     }
@@ -1613,11 +1701,11 @@
     "ar": {
      "file": "audio/in/in-fort-kochi.opus",
      "webFile": true,
-     "duration": 22.4,
+     "duration": 22.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-2.opus.b64",
-      "spriteStartSec": 238.6,
-      "spriteEndSec": 261.0,
+      "spriteUrl": "audio/sprites/in-2.opus.b64",
+      "spriteStartSec": 243.96,
+      "spriteEndSec": 266.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1679,11 +1767,11 @@
     "ar": {
      "file": "audio/in/in-victoria-memorial.opus",
      "webFile": true,
-     "duration": 21.1,
+     "duration": 21.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 21.1,
+      "spriteUrl": "audio/sprites/in-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 21.38,
       "spritePublishedInRepo": true
      }
     }
@@ -1745,11 +1833,11 @@
     "ar": {
      "file": "audio/in/in-howrah-bridge.opus",
      "webFile": true,
-     "duration": 20.9,
+     "duration": 20.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-3.opus.b64",
-      "spriteStartSec": 21.1,
-      "spriteEndSec": 42.0,
+      "spriteUrl": "audio/sprites/in-3.opus.b64",
+      "spriteStartSec": 21.88,
+      "spriteEndSec": 42.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1807,11 +1895,11 @@
     "ar": {
      "file": "audio/in/in-itc-maurya.opus",
      "webFile": true,
-     "duration": 26.8,
+     "duration": 26.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-3.opus.b64",
-      "spriteStartSec": 42.0,
-      "spriteEndSec": 68.8,
+      "spriteUrl": "audio/sprites/in-3.opus.b64",
+      "spriteStartSec": 43.22,
+      "spriteEndSec": 69.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1839,7 +1927,14 @@
     "ضمن منطقة أوتار برديش",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://oberoiamarvilasagra.agrahotelsweb.com/data/Images/OriginalPhoto/17098/1709859/1709859335/agra-uttar-pradesh-the-oberoi-amarvilas-agra-image-90.JPEG",
+     "author": "oberoiamarvilasagra.agrahotelsweb.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://oberoiamarvilasagra.agrahotelsweb.com/en/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Agra",
@@ -1860,11 +1955,11 @@
     "ar": {
      "file": "audio/in/in-oberoi-amarvilas.opus",
      "webFile": true,
-     "duration": 25.2,
+     "duration": 25.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-3.opus.b64",
-      "spriteStartSec": 68.8,
-      "spriteEndSec": 94.0,
+      "spriteUrl": "audio/sprites/in-3.opus.b64",
+      "spriteStartSec": 70.44,
+      "spriteEndSec": 95.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1920,11 +2015,11 @@
     "ar": {
      "file": "audio/in/in-taj-lake-palace.opus",
      "webFile": true,
-     "duration": 27.4,
+     "duration": 27.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-3.opus.b64",
-      "spriteStartSec": 94.0,
-      "spriteEndSec": 121.4,
+      "spriteUrl": "audio/sprites/in-3.opus.b64",
+      "spriteStartSec": 96.06,
+      "spriteEndSec": 123.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1980,11 +2075,11 @@
     "ar": {
      "file": "audio/in/in-taj-mahal-palace-mumbai.opus",
      "webFile": true,
-     "duration": 26.6,
+     "duration": 26.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-3.opus.b64",
-      "spriteStartSec": 121.4,
-      "spriteEndSec": 148.0,
+      "spriteUrl": "audio/sprites/in-3.opus.b64",
+      "spriteStartSec": 123.92,
+      "spriteEndSec": 150.48,
       "spritePublishedInRepo": true
      }
     }
@@ -2040,11 +2135,11 @@
     "ar": {
      "file": "audio/in/in-taj-west-end.opus",
      "webFile": true,
-     "duration": 24.9,
+     "duration": 24.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-3.opus.b64",
-      "spriteStartSec": 148.0,
-      "spriteEndSec": 172.9,
+      "spriteUrl": "audio/sprites/in-3.opus.b64",
+      "spriteStartSec": 150.98,
+      "spriteEndSec": 175.82,
       "spritePublishedInRepo": true
      }
     }
@@ -2102,9 +2197,9 @@
      "webFile": true,
      "duration": 26.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-3.opus.b64",
-      "spriteStartSec": 172.9,
-      "spriteEndSec": 199.3,
+      "spriteUrl": "audio/sprites/in-3.opus.b64",
+      "spriteStartSec": 176.32,
+      "spriteEndSec": 202.72,
       "spritePublishedInRepo": true
      }
     }
@@ -2160,11 +2255,11 @@
     "ar": {
      "file": "audio/in/in-kumarakom-lake-resort.opus",
      "webFile": true,
-     "duration": 28.2,
+     "duration": 28.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-3.opus.b64",
-      "spriteStartSec": 199.3,
-      "spriteEndSec": 227.5,
+      "spriteUrl": "audio/sprites/in-3.opus.b64",
+      "spriteStartSec": 203.22,
+      "spriteEndSec": 231.34,
       "spritePublishedInRepo": true
      }
     }
@@ -2220,11 +2315,11 @@
     "ar": {
      "file": "audio/in/in-taj-bengal.opus",
      "webFile": true,
-     "duration": 26.2,
+     "duration": 26.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-3.opus.b64",
-      "spriteStartSec": 227.5,
-      "spriteEndSec": 253.7,
+      "spriteUrl": "audio/sprites/in-3.opus.b64",
+      "spriteStartSec": 231.84,
+      "spriteEndSec": 258.0,
       "spritePublishedInRepo": true
      }
     }
@@ -2288,9 +2383,9 @@
      "webFile": true,
      "duration": 33.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-3.opus.b64",
-      "spriteStartSec": 253.7,
-      "spriteEndSec": 286.7,
+      "spriteUrl": "audio/sprites/in-3.opus.b64",
+      "spriteStartSec": 258.5,
+      "spriteEndSec": 291.5,
       "spritePublishedInRepo": true
      }
     }
@@ -2350,11 +2445,11 @@
     "ar": {
      "file": "audio/in/in-indian-accent-delhi.opus",
      "webFile": true,
-     "duration": 32.8,
+     "duration": 32.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-3.opus.b64",
-      "spriteStartSec": 286.7,
-      "spriteEndSec": 319.5,
+      "spriteUrl": "audio/sprites/in-3.opus.b64",
+      "spriteStartSec": 292.0,
+      "spriteEndSec": 324.72,
       "spritePublishedInRepo": true
      }
     }
@@ -2414,26 +2509,27 @@
     "ar": {
      "file": "audio/in/in-avartana-chennai.opus",
      "webFile": true,
-     "duration": 34.0,
+     "duration": 33.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-4.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 34.0,
+      "spriteUrl": "audio/sprites/in-4.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 34.22,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/in/country.opus",
    "webFile": true,
-   "duration": 33.1,
+   "duration": 33.04,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/in-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 33.1,
+    "spriteUrl": "audio/sprites/in-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 33.34,
     "spritePublishedInRepo": true
    }
   }

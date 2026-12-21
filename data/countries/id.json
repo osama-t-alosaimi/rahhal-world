@@ -177,15 +177,21 @@
     "ar": {
      "file": "audio/id/region-jakarta.opus",
      "webFile": true,
-     "duration": 14.5,
+     "duration": 14.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
-      "spriteStartSec": 31.2,
-      "spriteEndSec": 45.7,
+      "spriteUrl": "audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 31.96,
+      "spriteEndSec": 46.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "August — Asia's 50 Best Restaurants 2025 — official list",
+     "url": "https://www.the50.com/restaurants/best-in-asia/list/1-50"
+    }
+   ]
   },
   {
    "name": "يوجياكارتا وجاوة الوسطى",
@@ -241,15 +247,33 @@
     "ar": {
      "file": "audio/id/region-yogyakarta-central-java.opus",
      "webFile": true,
-     "duration": 13.9,
+     "duration": 13.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
-      "spriteStartSec": 45.7,
-      "spriteEndSec": 59.6,
+      "spriteUrl": "audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 46.94,
+      "spriteEndSec": 60.78,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Borobudur — Wikipedia – Borobudur",
+     "url": "https://en.wikipedia.org/wiki/Borobudur"
+    },
+    {
+     "name": "Prambanan — Wikipedia – Prambanan",
+     "url": "https://en.wikipedia.org/wiki/Prambanan"
+    },
+    {
+     "name": "Kraton Ngayogyakarta Hadiningrat — Wikipedia – Kraton Ngayogyakarta Hadiningrat",
+     "url": "https://en.wikipedia.org/wiki/Kraton_Ngayogyakarta_Hadiningrat"
+    },
+    {
+     "name": "Amanjiwo — Wikipedia – Magelang",
+     "url": "https://en.wikipedia.org/wiki/Magelang"
+    }
+   ]
   },
   {
    "name": "جاوة الشرقية",
@@ -298,15 +322,29 @@
     "ar": {
      "file": "audio/id/region-east-java.opus",
      "webFile": true,
-     "duration": 11.1,
+     "duration": 11.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
-      "spriteStartSec": 59.6,
-      "spriteEndSec": 70.7,
+      "spriteUrl": "audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 61.28,
+      "spriteEndSec": 72.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mount Bromo — Wikipedia – Mount Bromo",
+     "url": "https://en.wikipedia.org/wiki/Mount_Bromo"
+    },
+    {
+     "name": "Plataran Bromo — Wikipedia – Pasuruan",
+     "url": "https://en.wikipedia.org/wiki/Pasuruan"
+    },
+    {
+     "name": "Hotel Majapahit Surabaya — Wikipedia – Surabaya",
+     "url": "https://en.wikipedia.org/wiki/Surabaya"
+    }
+   ]
   },
   {
    "name": "بالي",
@@ -362,15 +400,25 @@
     "ar": {
      "file": "audio/id/region-bali.opus",
      "webFile": true,
-     "duration": 11.8,
+     "duration": 11.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
-      "spriteStartSec": 70.7,
-      "spriteEndSec": 82.5,
+      "spriteUrl": "audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 72.86,
+      "spriteEndSec": 84.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Locavore NXT — Asia's 50 Best Restaurants — Locavore NXT",
+     "url": "https://www.the50.com/restaurants/best-in-asia/the-list/Locavore-NXT.html"
+    },
+    {
+     "name": "Mozaic — Standard Abroad — Best Restaurants in Bali lists",
+     "url": "https://www.standardabroad.com/city/bali/articles/best-restaurants-bali-2027"
+    }
+   ]
   },
   {
    "name": "سومطرة الشمالية",
@@ -419,15 +467,25 @@
     "ar": {
      "file": "audio/id/region-north-sumatra.opus",
      "webFile": true,
-     "duration": 13.6,
+     "duration": 13.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
-      "spriteStartSec": 82.5,
-      "spriteEndSec": 96.1,
+      "spriteUrl": "audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 85.12,
+      "spriteEndSec": 98.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lake Toba — Wikipedia – Lake Toba",
+     "url": "https://en.wikipedia.org/wiki/Lake_Toba"
+    },
+    {
+     "name": "Niagara Hotel Parapat — Wikipedia – Parapat",
+     "url": "https://en.wikipedia.org/wiki/Parapat"
+    }
+   ]
   },
   {
    "name": "نوسا تنغارا الشرقية",
@@ -476,15 +534,21 @@
     "ar": {
      "file": "audio/id/region-east-nusa-tenggara.opus",
      "webFile": true,
-     "duration": 12.4,
+     "duration": 12.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
-      "spriteStartSec": 96.1,
-      "spriteEndSec": 108.5,
+      "spriteUrl": "audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 99.18,
+      "spriteEndSec": 111.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Komodo National Park — Wikipedia – Komodo National Park",
+     "url": "https://en.wikipedia.org/wiki/Komodo_National_Park"
+    }
+   ]
   },
   {
    "name": "نوسا تنغارا الغربية",
@@ -533,15 +597,21 @@
     "ar": {
      "file": "audio/id/region-west-nusa-tenggara.opus",
      "webFile": true,
-     "duration": 10.7,
+     "duration": 10.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
-      "spriteStartSec": 108.5,
-      "spriteEndSec": 119.2,
+      "spriteUrl": "audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 112.0,
+      "spriteEndSec": 122.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mount Rinjani — Wikipedia – Mount Rinjani",
+     "url": "https://en.wikipedia.org/wiki/Mount_Rinjani"
+    }
+   ]
   },
   {
    "name": "سولاوسي الجنوبية",
@@ -590,15 +660,21 @@
     "ar": {
      "file": "audio/id/region-south-sulawesi.opus",
      "webFile": true,
-     "duration": 12.6,
+     "duration": 12.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
-      "spriteStartSec": 119.2,
-      "spriteEndSec": 131.8,
+      "spriteUrl": "audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 123.18,
+      "spriteEndSec": 135.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Tana Toraja Regency — Wikipedia – Tana Toraja Regency",
+     "url": "https://en.wikipedia.org/wiki/Tana_Toraja_Regency"
+    }
+   ]
   },
   {
    "name": "بابوا الغربية",
@@ -649,13 +725,19 @@
      "webFile": true,
      "duration": 12.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
-      "spriteStartSec": 131.8,
-      "spriteEndSec": 143.8,
+      "spriteUrl": "audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 136.24,
+      "spriteEndSec": 148.24,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Raja Ampat Islands — Wikipedia – Raja Ampat Islands",
+     "url": "https://en.wikipedia.org/wiki/Raja_Ampat_Islands"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -706,8 +788,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia – National Monument (Monas)",
-     "url": "https://en.wikipedia.org/wiki/Monas"
+     "name": "Wikipedia – National Monument (National Monument (Indonesia))",
+     "url": "https://en.wikipedia.org/wiki/National_Monument_(Indonesia)"
     }
    ],
    "stars": null,
@@ -726,9 +808,9 @@
      "webFile": true,
      "duration": 22.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
-      "spriteStartSec": 143.8,
-      "spriteEndSec": 166.4,
+      "spriteUrl": "audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 148.74,
+      "spriteEndSec": 171.34,
       "spritePublishedInRepo": true
      }
     }
@@ -801,9 +883,9 @@
      "webFile": true,
      "duration": 19.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
-      "spriteStartSec": 166.4,
-      "spriteEndSec": 185.8,
+      "spriteUrl": "audio/sprites/id-1.opus.b64",
+      "spriteStartSec": 171.84,
+      "spriteEndSec": 191.24,
       "spritePublishedInRepo": true
      }
     }
@@ -876,9 +958,9 @@
      "webFile": true,
      "duration": 19.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 19.6,
+      "spriteUrl": "audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 19.9,
       "spritePublishedInRepo": true
      }
     }
@@ -949,11 +1031,11 @@
     "ar": {
      "file": "audio/id/id-prambanan.opus",
      "webFile": true,
-     "duration": 20.6,
+     "duration": 20.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
-      "spriteStartSec": 19.6,
-      "spriteEndSec": 40.2,
+      "spriteUrl": "audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 20.4,
+      "spriteEndSec": 40.92,
       "spritePublishedInRepo": true
      }
     }
@@ -1026,9 +1108,9 @@
      "webFile": true,
      "duration": 23.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
-      "spriteStartSec": 40.2,
-      "spriteEndSec": 64.0,
+      "spriteUrl": "audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 41.42,
+      "spriteEndSec": 65.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1099,11 +1181,11 @@
     "ar": {
      "file": "audio/id/id-uluwatu-temple.opus",
      "webFile": true,
-     "duration": 20.3,
+     "duration": 20.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
-      "spriteStartSec": 64.0,
-      "spriteEndSec": 84.3,
+      "spriteUrl": "audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 65.72,
+      "spriteEndSec": 85.96,
       "spritePublishedInRepo": true
      }
     }
@@ -1174,11 +1256,11 @@
     "ar": {
      "file": "audio/id/id-tanah-lot.opus",
      "webFile": true,
-     "duration": 18.5,
+     "duration": 18.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
-      "spriteStartSec": 84.3,
-      "spriteEndSec": 102.8,
+      "spriteUrl": "audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 86.46,
+      "spriteEndSec": 104.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1251,9 +1333,9 @@
      "webFile": true,
      "duration": 21.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
-      "spriteStartSec": 102.8,
-      "spriteEndSec": 123.8,
+      "spriteUrl": "audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 105.44,
+      "spriteEndSec": 126.44,
       "spritePublishedInRepo": true
      }
     }
@@ -1324,11 +1406,11 @@
     "ar": {
      "file": "audio/id/id-lake-toba.opus",
      "webFile": true,
-     "duration": 21.9,
+     "duration": 21.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
-      "spriteStartSec": 123.8,
-      "spriteEndSec": 145.7,
+      "spriteUrl": "audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 126.94,
+      "spriteEndSec": 148.82,
       "spritePublishedInRepo": true
      }
     }
@@ -1399,11 +1481,11 @@
     "ar": {
      "file": "audio/id/id-komodo-national-park.opus",
      "webFile": true,
-     "duration": 22.6,
+     "duration": 22.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
-      "spriteStartSec": 145.7,
-      "spriteEndSec": 168.3,
+      "spriteUrl": "audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 149.32,
+      "spriteEndSec": 171.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1474,11 +1556,11 @@
     "ar": {
      "file": "audio/id/id-mount-rinjani.opus",
      "webFile": true,
-     "duration": 21.0,
+     "duration": 20.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
-      "spriteStartSec": 168.3,
-      "spriteEndSec": 189.3,
+      "spriteUrl": "audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 172.34,
+      "spriteEndSec": 193.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1531,8 +1613,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia – Tana Toraja",
-     "url": "https://en.wikipedia.org/wiki/Tana_Toraja"
+     "name": "Wikipedia – Tana Toraja Regency",
+     "url": "https://en.wikipedia.org/wiki/Tana_Toraja_Regency"
     }
    ],
    "stars": null,
@@ -1549,11 +1631,11 @@
     "ar": {
      "file": "audio/id/id-tana-toraja.opus",
      "webFile": true,
-     "duration": 22.6,
+     "duration": 22.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
-      "spriteStartSec": 189.3,
-      "spriteEndSec": 211.9,
+      "spriteUrl": "audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 193.8,
+      "spriteEndSec": 216.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1606,8 +1688,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia – Raja Ampat",
-     "url": "https://en.wikipedia.org/wiki/Raja_Ampat"
+     "name": "Wikipedia – Raja Ampat Islands",
+     "url": "https://en.wikipedia.org/wiki/Raja_Ampat_Islands"
     }
    ],
    "stars": null,
@@ -1624,11 +1706,11 @@
     "ar": {
      "file": "audio/id/id-raja-ampat.opus",
      "webFile": true,
-     "duration": 21.6,
+     "duration": 21.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
-      "spriteStartSec": 211.9,
-      "spriteEndSec": 233.5,
+      "spriteUrl": "audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 216.82,
+      "spriteEndSec": 238.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1701,9 +1783,9 @@
      "webFile": true,
      "duration": 21.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-2.opus.b64",
-      "spriteStartSec": 233.5,
-      "spriteEndSec": 254.9,
+      "spriteUrl": "audio/sprites/id-2.opus.b64",
+      "spriteStartSec": 238.84,
+      "spriteEndSec": 260.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1761,11 +1843,11 @@
     "ar": {
      "file": "audio/id/id-hotel-indonesia-kempinski.opus",
      "webFile": true,
-     "duration": 27.8,
+     "duration": 27.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 27.8,
+      "spriteUrl": "audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 28.06,
       "spritePublishedInRepo": true
      }
     }
@@ -1827,11 +1909,11 @@
     "ar": {
      "file": "audio/id/id-mulia-bali.opus",
      "webFile": true,
-     "duration": 25.3,
+     "duration": 25.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
-      "spriteStartSec": 27.8,
-      "spriteEndSec": 53.1,
+      "spriteUrl": "audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 28.56,
+      "spriteEndSec": 53.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1887,11 +1969,11 @@
     "ar": {
      "file": "audio/id/id-ayana-bali.opus",
      "webFile": true,
-     "duration": 26.0,
+     "duration": 25.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
-      "spriteStartSec": 53.1,
-      "spriteEndSec": 79.1,
+      "spriteUrl": "audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 54.34,
+      "spriteEndSec": 80.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1919,7 +2001,14 @@
     "ضمن منطقة بالي",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://r2imghtlak.mmtcdn.com/r2-mmt-htl-image/htl-imgs/201805220852555783-686f89ac4b8e11e9a15b0242ac110003.jpg",
+     "author": "www.makemytrip.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.makemytrip.com/hotels-international/indonesia/bali-hotels/rooms-in-padma_resort_ubud-details.html"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Ubud",
@@ -1940,15 +2029,16 @@
     "ar": {
      "file": "audio/id/id-padma-ubud.opus",
      "webFile": true,
-     "duration": 23.9,
+     "duration": 23.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
-      "spriteStartSec": 79.1,
-      "spriteEndSec": 103.0,
+      "spriteUrl": "audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 80.8,
+      "spriteEndSec": 104.64,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "id-amanjiwo",
@@ -2001,11 +2091,11 @@
     "ar": {
      "file": "audio/id/id-amanjiwo.opus",
      "webFile": true,
-     "duration": 27.9,
+     "duration": 27.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
-      "spriteStartSec": 103.0,
-      "spriteEndSec": 130.9,
+      "spriteUrl": "audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 105.14,
+      "spriteEndSec": 133.02,
       "spritePublishedInRepo": true
      }
     }
@@ -2061,15 +2151,16 @@
     "ar": {
      "file": "audio/id/id-plataran-bromo.opus",
      "webFile": true,
-     "duration": 29.4,
+     "duration": 29.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
-      "spriteStartSec": 130.9,
-      "spriteEndSec": 160.3,
+      "spriteUrl": "audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 133.52,
+      "spriteEndSec": 162.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "id-majapahit-surabaya",
@@ -2122,11 +2213,11 @@
     "ar": {
      "file": "audio/id/id-majapahit-surabaya.opus",
      "webFile": true,
-     "duration": 27.4,
+     "duration": 27.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
-      "spriteStartSec": 160.3,
-      "spriteEndSec": 187.7,
+      "spriteUrl": "audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 163.38,
+      "spriteEndSec": 190.74,
       "spritePublishedInRepo": true
      }
     }
@@ -2154,7 +2245,14 @@
     "ضمن منطقة سومطرة الشمالية",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://wonderfultoba.com/storage/gallery/uploads/outbound-medan-wonderfultoba-niagara-hotel-parapat-1787243657.webp",
+     "author": "wonderfultoba.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://wonderfultoba.com/outbound"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia – Parapat",
@@ -2175,11 +2273,11 @@
     "ar": {
      "file": "audio/id/id-niagara-parapat.opus",
      "webFile": true,
-     "duration": 28.0,
+     "duration": 27.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
-      "spriteStartSec": 187.7,
-      "spriteEndSec": 215.7,
+      "spriteUrl": "audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 191.24,
+      "spriteEndSec": 219.2,
       "spritePublishedInRepo": true
      }
     }
@@ -2221,8 +2319,8 @@
    ],
    "sources": [
     {
-     "name": "Asia's 50 Best Restaurants 2025",
-     "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
+     "name": "Asia's 50 Best Restaurants 2025 — official list",
+     "url": "https://www.the50.com/restaurants/best-in-asia/list/1-50"
     }
    ],
    "stars": null,
@@ -2241,11 +2339,11 @@
     "ar": {
      "file": "audio/id/id-august-jakarta.opus",
      "webFile": true,
-     "duration": 34.4,
+     "duration": 34.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
-      "spriteStartSec": 215.7,
-      "spriteEndSec": 250.1,
+      "spriteUrl": "audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 219.7,
+      "spriteEndSec": 254.02,
       "spritePublishedInRepo": true
      }
     }
@@ -2305,11 +2403,11 @@
     "ar": {
      "file": "audio/id/id-locavore-nxt-ubud.opus",
      "webFile": true,
-     "duration": 37.9,
+     "duration": 37.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
-      "spriteStartSec": 250.1,
-      "spriteEndSec": 288.0,
+      "spriteUrl": "audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 254.52,
+      "spriteEndSec": 292.36,
       "spritePublishedInRepo": true
      }
     }
@@ -2369,11 +2467,11 @@
     "ar": {
      "file": "audio/id/id-mozaic-ubud.opus",
      "webFile": true,
-     "duration": 34.5,
+     "duration": 34.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-3.opus.b64",
-      "spriteStartSec": 288.0,
-      "spriteEndSec": 322.5,
+      "spriteUrl": "audio/sprites/id-3.opus.b64",
+      "spriteStartSec": 292.86,
+      "spriteEndSec": 327.3,
       "spritePublishedInRepo": true
      }
     }
@@ -2384,11 +2482,11 @@
   "ar": {
    "file": "audio/id/country.opus",
    "webFile": true,
-   "duration": 31.2,
+   "duration": 31.16,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/id-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 31.2,
+    "spriteUrl": "audio/sprites/id-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 31.46,
     "spritePublishedInRepo": true
    }
   }

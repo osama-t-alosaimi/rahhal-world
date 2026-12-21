@@ -173,15 +173,21 @@
     "ar": {
      "file": "audio/ir/region-tehran.opus",
      "webFile": true,
-     "duration": 13.2,
+     "duration": 13.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
-      "spriteStartSec": 33.5,
-      "spriteEndSec": 46.7,
+      "spriteUrl": "audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 34.24,
+      "spriteEndSec": 47.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Moslem Restaurant — Tehran culinary guide — top traditional restaurants",
+     "url": "https://airport.online/tehran-airport/en/top-ten-restaurants"
+    }
+   ]
   },
   {
    "name": "أصفهان",
@@ -237,15 +243,29 @@
     "ar": {
      "file": "audio/ir/region-isfahan.opus",
      "webFile": true,
-     "duration": 13.3,
+     "duration": 13.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
-      "spriteStartSec": 46.7,
-      "spriteEndSec": 60.0,
+      "spriteUrl": "audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 47.86,
+      "spriteEndSec": 61.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Naqsh-e Jahan Square — Wikipedia – Naqsh-e Jahan Square",
+     "url": "https://en.wikipedia.org/wiki/Naqsh-e_Jahan_Square"
+    },
+    {
+     "name": "Si-o-se-pol — Wikipedia – Si-o-se-pol",
+     "url": "https://en.wikipedia.org/wiki/Si-o-se-pol"
+    },
+    {
+     "name": "Abbasi Hotel — Wikipedia – Isfahan",
+     "url": "https://en.wikipedia.org/wiki/Isfahan"
+    }
+   ]
   },
   {
    "name": "فارس",
@@ -301,15 +321,33 @@
     "ar": {
      "file": "audio/ir/region-fars.opus",
      "webFile": true,
-     "duration": 10.7,
+     "duration": 10.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
-      "spriteStartSec": 60.0,
-      "spriteEndSec": 70.7,
+      "spriteUrl": "audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 61.64,
+      "spriteEndSec": 72.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Persepolis — Wikipedia – Persepolis",
+     "url": "https://en.wikipedia.org/wiki/Persepolis"
+    },
+    {
+     "name": "Pasargadae — Wikipedia – Pasargadae",
+     "url": "https://en.wikipedia.org/wiki/Pasargadae"
+    },
+    {
+     "name": "Nasir-ol-Molk Mosque — Wikipedia – Nasir-ol-Molk Mosque",
+     "url": "https://en.wikipedia.org/wiki/Nasir-ol-Molk_Mosque"
+    },
+    {
+     "name": "Tomb of Hafez — Wikipedia – Tomb of Hafez",
+     "url": "https://en.wikipedia.org/wiki/Tomb_of_Hafez"
+    }
+   ]
   },
   {
    "name": "يزد",
@@ -365,15 +403,29 @@
     "ar": {
      "file": "audio/ir/region-yazd.opus",
      "webFile": true,
-     "duration": 12.3,
+     "duration": 12.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
-      "spriteStartSec": 70.7,
-      "spriteEndSec": 83.0,
+      "spriteUrl": "audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 72.82,
+      "spriteEndSec": 85.06,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Amir Chakhmaq Complex — Wikipedia – Amir Chakhmaq Complex",
+     "url": "https://en.wikipedia.org/wiki/Amir_Chakhmaq_Complex"
+    },
+    {
+     "name": "Dowlat Abad Garden — Wikipedia – Dowlat Abad Garden",
+     "url": "https://en.wikipedia.org/wiki/Dowlat_Abad_Garden"
+    },
+    {
+     "name": "Safaiyeh Hotel Yazd — Wikipedia – Yazd",
+     "url": "https://en.wikipedia.org/wiki/Yazd"
+    }
+   ]
   },
   {
    "name": "خراسان رضوي",
@@ -429,15 +481,29 @@
     "ar": {
      "file": "audio/ir/region-razavi-khorasan.opus",
      "webFile": true,
-     "duration": 14.5,
+     "duration": 14.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
-      "spriteStartSec": 83.0,
-      "spriteEndSec": 97.5,
+      "spriteUrl": "audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 85.56,
+      "spriteEndSec": 100.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Imam Reza Shrine — Wikipedia – Imam Reza Shrine",
+     "url": "https://en.wikipedia.org/wiki/Imam_Reza_Shrine"
+    },
+    {
+     "name": "Tomb of Ferdowsi — Wikipedia – Tomb of Ferdowsi",
+     "url": "https://en.wikipedia.org/wiki/Tomb_of_Ferdowsi"
+    },
+    {
+     "name": "Darvish Grand Hotel — Wikipedia – Mashhad",
+     "url": "https://en.wikipedia.org/wiki/Mashhad"
+    }
+   ]
   },
   {
    "name": "خوزستان",
@@ -493,15 +559,25 @@
     "ar": {
      "file": "audio/ir/region-khuzestan.opus",
      "webFile": true,
-     "duration": 12.1,
+     "duration": 12.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
-      "spriteStartSec": 97.5,
-      "spriteEndSec": 109.6,
+      "spriteUrl": "audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 100.5,
+      "spriteEndSec": 112.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Chogha Zanbil — Wikipedia – Chogha Zanbil",
+     "url": "https://en.wikipedia.org/wiki/Chogha_Zanbil"
+    },
+    {
+     "name": "Shoushtar Historical Hydraulic System — Wikipedia – Shoushtar Historical Hydraulic System",
+     "url": "https://en.wikipedia.org/wiki/Shoushtar_Historical_Hydraulic_System"
+    }
+   ]
   },
   {
    "name": "كرمان",
@@ -557,15 +633,25 @@
     "ar": {
      "file": "audio/ir/region-kerman.opus",
      "webFile": true,
-     "duration": 11.1,
+     "duration": 11.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
-      "spriteStartSec": 109.6,
-      "spriteEndSec": 120.7,
+      "spriteUrl": "audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 113.08,
+      "spriteEndSec": 124.12,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Arg-e Bam — Wikipedia – Arg-e Bam",
+     "url": "https://en.wikipedia.org/wiki/Arg-e_Bam"
+    },
+    {
+     "name": "Shah Nematollah Vali Shrine — Wikipedia – Shah Nematollah Vali Shrine",
+     "url": "https://en.wikipedia.org/wiki/Shah_Nematollah_Vali_Shrine"
+    }
+   ]
   },
   {
    "name": "آذربيجان الشرقية",
@@ -621,15 +707,29 @@
     "ar": {
      "file": "audio/ir/region-east-azerbaijan.opus",
      "webFile": true,
-     "duration": 13.6,
+     "duration": 13.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
-      "spriteStartSec": 120.7,
-      "spriteEndSec": 134.3,
+      "spriteUrl": "audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 124.62,
+      "spriteEndSec": 138.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Tabriz Grand Bazaar — Wikipedia – Tabriz Grand Bazaar",
+     "url": "https://en.wikipedia.org/wiki/Bazaar_of_Tabriz"
+    },
+    {
+     "name": "Kandovan Village — Wikipedia – Kandovan Village",
+     "url": "https://en.wikipedia.org/wiki/Kandovan,_East_Azerbaijan"
+    },
+    {
+     "name": "Pars Hotel Tabriz — Wikipedia – Tabriz",
+     "url": "https://en.wikipedia.org/wiki/Tabriz"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -689,11 +789,11 @@
     "ar": {
      "file": "audio/ir/ir-azadi-tower.opus",
      "webFile": true,
-     "duration": 27.6,
+     "duration": 27.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
-      "spriteStartSec": 134.3,
-      "spriteEndSec": 161.9,
+      "spriteUrl": "audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 138.64,
+      "spriteEndSec": 166.2,
       "spritePublishedInRepo": true
      }
     }
@@ -755,11 +855,11 @@
     "ar": {
      "file": "audio/ir/ir-golestan-palace.opus",
      "webFile": true,
-     "duration": 24.4,
+     "duration": 24.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
-      "spriteStartSec": 161.9,
-      "spriteEndSec": 186.3,
+      "spriteUrl": "audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 166.7,
+      "spriteEndSec": 191.06,
       "spritePublishedInRepo": true
      }
     }
@@ -821,11 +921,11 @@
     "ar": {
      "file": "audio/ir/ir-naqsh-e-jahan.opus",
      "webFile": true,
-     "duration": 25.7,
+     "duration": 25.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
-      "spriteStartSec": 186.3,
-      "spriteEndSec": 212.0,
+      "spriteUrl": "audio/sprites/ir-1.opus.b64",
+      "spriteStartSec": 191.56,
+      "spriteEndSec": 217.2,
       "spritePublishedInRepo": true
      }
     }
@@ -887,11 +987,11 @@
     "ar": {
      "file": "audio/ir/ir-si-o-se-pol.opus",
      "webFile": true,
-     "duration": 24.1,
+     "duration": 24.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 24.1,
+      "spriteUrl": "audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 24.34,
       "spritePublishedInRepo": true
      }
     }
@@ -953,11 +1053,11 @@
     "ar": {
      "file": "audio/ir/ir-persepolis.opus",
      "webFile": true,
-     "duration": 25.9,
+     "duration": 25.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
-      "spriteStartSec": 24.1,
-      "spriteEndSec": 50.0,
+      "spriteUrl": "audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 24.84,
+      "spriteEndSec": 50.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1019,11 +1119,11 @@
     "ar": {
      "file": "audio/ir/ir-pasargadae.opus",
      "webFile": true,
-     "duration": 22.8,
+     "duration": 22.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
-      "spriteStartSec": 50.0,
-      "spriteEndSec": 72.8,
+      "spriteUrl": "audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 51.22,
+      "spriteEndSec": 73.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1067,8 +1167,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia – Nasir al-Mulk Mosque",
-     "url": "https://en.wikipedia.org/wiki/Nasir_al-Mulk_Mosque"
+     "name": "Wikipedia – Nasir-ol-Molk Mosque",
+     "url": "https://en.wikipedia.org/wiki/Nasir-ol-Molk_Mosque"
     }
    ],
    "stars": null,
@@ -1085,11 +1185,11 @@
     "ar": {
      "file": "audio/ir/ir-nasir-al-mulk.opus",
      "webFile": true,
-     "duration": 25.1,
+     "duration": 25.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
-      "spriteStartSec": 72.8,
-      "spriteEndSec": 97.9,
+      "spriteUrl": "audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 74.44,
+      "spriteEndSec": 99.48,
       "spritePublishedInRepo": true
      }
     }
@@ -1151,11 +1251,11 @@
     "ar": {
      "file": "audio/ir/ir-hafez-tomb.opus",
      "webFile": true,
-     "duration": 25.7,
+     "duration": 25.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
-      "spriteStartSec": 97.9,
-      "spriteEndSec": 123.6,
+      "spriteUrl": "audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 99.98,
+      "spriteEndSec": 125.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1219,9 +1319,9 @@
      "webFile": true,
      "duration": 26.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
-      "spriteStartSec": 123.6,
-      "spriteEndSec": 149.8,
+      "spriteUrl": "audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 126.12,
+      "spriteEndSec": 152.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1283,11 +1383,11 @@
     "ar": {
      "file": "audio/ir/ir-dowlat-abad.opus",
      "webFile": true,
-     "duration": 20.4,
+     "duration": 20.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
-      "spriteStartSec": 149.8,
-      "spriteEndSec": 170.2,
+      "spriteUrl": "audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 152.82,
+      "spriteEndSec": 173.14,
       "spritePublishedInRepo": true
      }
     }
@@ -1332,7 +1432,7 @@
    "sources": [
     {
      "name": "Wikipedia – Imam Reza Shrine",
-     "url": "https://en.wikipedia.org/wiki/Imam_Reza_shrine"
+     "url": "https://en.wikipedia.org/wiki/Imam_Reza_Shrine"
     }
    ],
    "stars": null,
@@ -1349,11 +1449,11 @@
     "ar": {
      "file": "audio/ir/ir-imam-reza-shrine.opus",
      "webFile": true,
-     "duration": 22.7,
+     "duration": 22.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
-      "spriteStartSec": 170.2,
-      "spriteEndSec": 192.9,
+      "spriteUrl": "audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 173.64,
+      "spriteEndSec": 196.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1415,11 +1515,11 @@
     "ar": {
      "file": "audio/ir/ir-ferdowsi-tomb.opus",
      "webFile": true,
-     "duration": 23.2,
+     "duration": 23.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
-      "spriteStartSec": 192.9,
-      "spriteEndSec": 216.1,
+      "spriteUrl": "audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 196.78,
+      "spriteEndSec": 219.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1481,11 +1581,11 @@
     "ar": {
      "file": "audio/ir/ir-chogha-zanbil.opus",
      "webFile": true,
-     "duration": 22.4,
+     "duration": 22.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
-      "spriteStartSec": 216.1,
-      "spriteEndSec": 238.5,
+      "spriteUrl": "audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 220.44,
+      "spriteEndSec": 242.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1529,8 +1629,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia – Shushtar Historical Hydraulic System",
-     "url": "https://en.wikipedia.org/wiki/Shushtar_Historical_Hydraulic_System"
+     "name": "Wikipedia – Shoushtar Historical Hydraulic System",
+     "url": "https://en.wikipedia.org/wiki/Shoushtar_Historical_Hydraulic_System"
     }
    ],
    "stars": null,
@@ -1547,11 +1647,11 @@
     "ar": {
      "file": "audio/ir/ir-shushtar.opus",
      "webFile": true,
-     "duration": 19.1,
+     "duration": 19.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
-      "spriteStartSec": 238.5,
-      "spriteEndSec": 257.6,
+      "spriteUrl": "audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 243.26,
+      "spriteEndSec": 262.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1615,9 +1715,9 @@
      "webFile": true,
      "duration": 22.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-2.opus.b64",
-      "spriteStartSec": 257.6,
-      "spriteEndSec": 279.8,
+      "spriteUrl": "audio/sprites/ir-2.opus.b64",
+      "spriteStartSec": 262.8,
+      "spriteEndSec": 285.0,
       "spritePublishedInRepo": true
      }
     }
@@ -1679,11 +1779,11 @@
     "ar": {
      "file": "audio/ir/ir-mahan-shrine.opus",
      "webFile": true,
-     "duration": 21.2,
+     "duration": 21.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 21.2,
+      "spriteUrl": "audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 21.46,
       "spritePublishedInRepo": true
      }
     }
@@ -1745,11 +1845,11 @@
     "ar": {
      "file": "audio/ir/ir-tabriz-bazaar.opus",
      "webFile": true,
-     "duration": 21.4,
+     "duration": 21.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
-      "spriteStartSec": 21.2,
-      "spriteEndSec": 42.6,
+      "spriteUrl": "audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 21.96,
+      "spriteEndSec": 43.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1811,11 +1911,11 @@
     "ar": {
      "file": "audio/ir/ir-kandovan.opus",
      "webFile": true,
-     "duration": 21.4,
+     "duration": 21.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
-      "spriteStartSec": 42.6,
-      "spriteEndSec": 64.0,
+      "spriteUrl": "audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 43.82,
+      "spriteEndSec": 65.18,
       "spritePublishedInRepo": true
      }
     }
@@ -1875,13 +1975,14 @@
      "webFile": true,
      "duration": 24.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
-      "spriteStartSec": 64.0,
-      "spriteEndSec": 88.0,
+      "spriteUrl": "audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 65.68,
+      "spriteEndSec": 89.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "ir-parsian-azadi",
@@ -1933,11 +2034,11 @@
     "ar": {
      "file": "audio/ir/ir-parsian-azadi.opus",
      "webFile": true,
-     "duration": 26.7,
+     "duration": 26.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
-      "spriteStartSec": 88.0,
-      "spriteEndSec": 114.7,
+      "spriteUrl": "audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 90.18,
+      "spriteEndSec": 116.86,
       "spritePublishedInRepo": true
      }
     }
@@ -1993,11 +2094,11 @@
     "ar": {
      "file": "audio/ir/ir-abbasi-isfahan.opus",
      "webFile": true,
-     "duration": 26.8,
+     "duration": 26.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
-      "spriteStartSec": 114.7,
-      "spriteEndSec": 141.5,
+      "spriteUrl": "audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 117.36,
+      "spriteEndSec": 144.12,
       "spritePublishedInRepo": true
      }
     }
@@ -2053,15 +2154,16 @@
     "ar": {
      "file": "audio/ir/ir-homa-shiraz.opus",
      "webFile": true,
-     "duration": 25.5,
+     "duration": 25.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
-      "spriteStartSec": 141.5,
-      "spriteEndSec": 167.0,
+      "spriteUrl": "audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 144.62,
+      "spriteEndSec": 170.06,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "ir-darvish-mashhad",
@@ -2113,11 +2215,11 @@
     "ar": {
      "file": "audio/ir/ir-darvish-mashhad.opus",
      "webFile": true,
-     "duration": 26.7,
+     "duration": 26.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
-      "spriteStartSec": 167.0,
-      "spriteEndSec": 193.7,
+      "spriteUrl": "audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 170.56,
+      "spriteEndSec": 197.24,
       "spritePublishedInRepo": true
      }
     }
@@ -2175,13 +2277,14 @@
      "webFile": true,
      "duration": 26.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
-      "spriteStartSec": 193.7,
-      "spriteEndSec": 220.5,
+      "spriteUrl": "audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 197.74,
+      "spriteEndSec": 224.54,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "ir-pars-tabriz",
@@ -2233,15 +2336,16 @@
     "ar": {
      "file": "audio/ir/ir-pars-tabriz.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
-      "spriteStartSec": 220.5,
-      "spriteEndSec": 248.2,
+      "spriteUrl": "audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 225.04,
+      "spriteEndSec": 252.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -2269,7 +2373,14 @@
     "المطبخ: مطبخ فارسي تقليدي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://biotehran.ir/wp-content/uploads/2024/03/moslem-kabab.jpg",
+     "author": "biotehran.ir",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://biotehran.ir/best-kabab-tehran/"
+    }
+   ],
    "sources": [
     {
      "name": "Tehran culinary guide — top traditional restaurants",
@@ -2292,11 +2403,11 @@
     "ar": {
      "file": "audio/ir/ir-moslem-tehran.opus",
      "webFile": true,
-     "duration": 30.3,
+     "duration": 30.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
-      "spriteStartSec": 248.2,
-      "spriteEndSec": 278.5,
+      "spriteUrl": "audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 253.18,
+      "spriteEndSec": 283.42,
       "spritePublishedInRepo": true
      }
     }
@@ -2358,9 +2469,9 @@
      "webFile": true,
      "duration": 33.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-3.opus.b64",
-      "spriteStartSec": 278.5,
-      "spriteEndSec": 311.7,
+      "spriteUrl": "audio/sprites/ir-3.opus.b64",
+      "spriteStartSec": 283.92,
+      "spriteEndSec": 317.12,
       "spritePublishedInRepo": true
      }
     }
@@ -2390,7 +2501,14 @@
     "المطبخ: مشويات فارسية",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://blog.rahbal.com/wp-content/uploads/2020/12/The-main-hall-of-Shandiz-Jordan-Restaurant.jpg",
+     "author": "blog.rahbal.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://blog.rahbal.com/tehran-top-restaurant-for-parties/"
+    }
+   ],
    "sources": [
     {
      "name": "Tehran culinary guide — top traditional restaurants",
@@ -2413,11 +2531,11 @@
     "ar": {
      "file": "audio/ir/ir-shandiz-jordan-tehran.opus",
      "webFile": true,
-     "duration": 33.3,
+     "duration": 33.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-4.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 33.3,
+      "spriteUrl": "audio/sprites/ir-4.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 33.54,
       "spritePublishedInRepo": true
      }
     }
@@ -2428,11 +2546,11 @@
   "ar": {
    "file": "audio/ir/country.opus",
    "webFile": true,
-   "duration": 33.5,
+   "duration": 33.44,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ir-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 33.5,
+    "spriteUrl": "audio/sprites/ir-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 33.74,
     "spritePublishedInRepo": true
    }
   }

@@ -177,15 +177,25 @@
     "ar": {
      "file": "audio/cy/region-nicosia.opus",
      "webFile": true,
-     "duration": 9.5,
+     "duration": 9.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
-      "spriteStartSec": 38.0,
-      "spriteEndSec": 47.5,
+      "spriteUrl": "audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 38.8,
+      "spriteEndSec": 48.24,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hilton Nicosia — The Hotel Guru – Best Luxury Hotels in Cyprus",
+     "url": "https://www.thehotelguru.com/best-hotels/cyprus/luxury-hotels"
+    },
+    {
+     "name": "Rous Restaurant — Expatify – Fine Dining in Cyprus",
+     "url": "https://expatifyguide.com/living/fine-dining-and-tasting-menus-in-cyprus/"
+    }
+   ]
   },
   {
    "name": "ليماسول",
@@ -241,15 +251,25 @@
     "ar": {
      "file": "audio/cy/region-limassol.opus",
      "webFile": true,
-     "duration": 9.9,
+     "duration": 9.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
-      "spriteStartSec": 47.5,
-      "spriteEndSec": 57.4,
+      "spriteUrl": "audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 48.74,
+      "spriteEndSec": 58.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Four Seasons Hotel Limassol — The Hotel Guru – Best Luxury Hotels in Cyprus",
+     "url": "https://www.thehotelguru.com/best-hotels/cyprus/luxury-hotels"
+    },
+    {
+     "name": "Cor Gastronomy — Expatify – Fine Dining in Cyprus",
+     "url": "https://expatifyguide.com/living/fine-dining-and-tasting-menus-in-cyprus/"
+    }
+   ]
   },
   {
    "name": "لارناكا",
@@ -305,15 +325,21 @@
     "ar": {
      "file": "audio/cy/region-larnaca.opus",
      "webFile": true,
-     "duration": 10.5,
+     "duration": 10.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
-      "spriteStartSec": 57.4,
-      "spriteEndSec": 67.9,
+      "spriteUrl": "audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 59.08,
+      "spriteEndSec": 69.56,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "To Patrikon — Expatify – Fine Dining in Cyprus",
+     "url": "https://expatifyguide.com/living/fine-dining-and-tasting-menus-in-cyprus/"
+    }
+   ]
   },
   {
    "name": "بافوس",
@@ -369,15 +395,21 @@
     "ar": {
      "file": "audio/cy/region-paphos.opus",
      "webFile": true,
-     "duration": 9.8,
+     "duration": 9.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
-      "spriteStartSec": 67.9,
-      "spriteEndSec": 77.7,
+      "spriteUrl": "audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 70.06,
+      "spriteEndSec": 79.78,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Anassa Hotel — The Hotel Guru – Best Luxury Hotels in Cyprus",
+     "url": "https://www.thehotelguru.com/best-hotels/cyprus/luxury-hotels"
+    }
+   ]
   },
   {
    "name": "فاماغوستا",
@@ -433,15 +465,29 @@
     "ar": {
      "file": "audio/cy/region-famagusta.opus",
      "webFile": true,
-     "duration": 9.9,
+     "duration": 9.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
-      "spriteStartSec": 77.7,
-      "spriteEndSec": 87.6,
+      "spriteUrl": "audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 80.28,
+      "spriteEndSec": 90.12,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Cape Greco — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cape_Greco"
+    },
+    {
+     "name": "Ancient Salamis — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Salamis%2C_Cyprus"
+    },
+    {
+     "name": "Famagusta Old Town — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Famagusta"
+    }
+   ]
   },
   {
    "name": "كيرينيا",
@@ -497,15 +543,26 @@
     "ar": {
      "file": "audio/cy/region-kyrenia.opus",
      "webFile": true,
-     "duration": 12.2,
+     "duration": 12.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
-      "spriteStartSec": 87.6,
-      "spriteEndSec": 99.8,
+      "spriteUrl": "audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 90.62,
+      "spriteEndSec": 102.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Kyrenia Castle and Harbour — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kyrenia_Castle"
+    },
+    {
+     "name": "St Hilarion Castle — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Saint_Hilarion_Castle"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -548,7 +605,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Paphos_Archaeological_Park"
+     "url": "https://en.wikipedia.org/wiki/Nea_Paphos_(ancient_city)"
     }
    ],
    "stars": null,
@@ -565,11 +622,11 @@
     "ar": {
      "file": "audio/cy/cy-paphos-archaeological-park.opus",
      "webFile": true,
-     "duration": 23.9,
+     "duration": 23.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
-      "spriteStartSec": 99.8,
-      "spriteEndSec": 123.7,
+      "spriteUrl": "audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 103.24,
+      "spriteEndSec": 127.08,
       "spritePublishedInRepo": true
      }
     }
@@ -631,11 +688,11 @@
     "ar": {
      "file": "audio/cy/cy-tombs-of-kings.opus",
      "webFile": true,
-     "duration": 21.1,
+     "duration": 21.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
-      "spriteStartSec": 123.7,
-      "spriteEndSec": 144.8,
+      "spriteUrl": "audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 127.58,
+      "spriteEndSec": 148.66,
       "spritePublishedInRepo": true
      }
     }
@@ -697,11 +754,11 @@
     "ar": {
      "file": "audio/cy/cy-petra-tou-romiou.opus",
      "webFile": true,
-     "duration": 21.4,
+     "duration": 21.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
-      "spriteStartSec": 144.8,
-      "spriteEndSec": 166.2,
+      "spriteUrl": "audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 149.16,
+      "spriteEndSec": 170.48,
       "spritePublishedInRepo": true
      }
     }
@@ -763,11 +820,11 @@
     "ar": {
      "file": "audio/cy/cy-kourion.opus",
      "webFile": true,
-     "duration": 19.5,
+     "duration": 19.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
-      "spriteStartSec": 166.2,
-      "spriteEndSec": 185.7,
+      "spriteUrl": "audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 170.98,
+      "spriteEndSec": 190.46,
       "spritePublishedInRepo": true
      }
     }
@@ -831,9 +888,9 @@
      "webFile": true,
      "duration": 21.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
-      "spriteStartSec": 185.7,
-      "spriteEndSec": 206.9,
+      "spriteUrl": "audio/sprites/cy-1.opus.b64",
+      "spriteStartSec": 190.96,
+      "spriteEndSec": 212.16,
       "spritePublishedInRepo": true
      }
     }
@@ -895,11 +952,11 @@
     "ar": {
      "file": "audio/cy/cy-troodos-olympus.opus",
      "webFile": true,
-     "duration": 23.3,
+     "duration": 23.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 23.3,
+      "spriteUrl": "audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 23.58,
       "spritePublishedInRepo": true
      }
     }
@@ -961,11 +1018,11 @@
     "ar": {
      "file": "audio/cy/cy-kykkos-monastery.opus",
      "webFile": true,
-     "duration": 22.9,
+     "duration": 22.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
-      "spriteStartSec": 23.3,
-      "spriteEndSec": 46.2,
+      "spriteUrl": "audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 24.08,
+      "spriteEndSec": 46.96,
       "spritePublishedInRepo": true
      }
     }
@@ -1027,11 +1084,11 @@
     "ar": {
      "file": "audio/cy/cy-lefkara.opus",
      "webFile": true,
-     "duration": 24.3,
+     "duration": 24.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
-      "spriteStartSec": 46.2,
-      "spriteEndSec": 70.5,
+      "spriteUrl": "audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 47.46,
+      "spriteEndSec": 71.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1076,7 +1133,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Choirokoitia"
+     "url": "https://en.wikipedia.org/wiki/Khirokitia"
     }
    ],
    "stars": null,
@@ -1093,11 +1150,11 @@
     "ar": {
      "file": "audio/cy/cy-choirokoitia.opus",
      "webFile": true,
-     "duration": 22.6,
+     "duration": 22.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
-      "spriteStartSec": 70.5,
-      "spriteEndSec": 93.1,
+      "spriteUrl": "audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 72.24,
+      "spriteEndSec": 94.8,
       "spritePublishedInRepo": true
      }
     }
@@ -1161,9 +1218,9 @@
      "webFile": true,
      "duration": 25.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
-      "spriteStartSec": 93.1,
-      "spriteEndSec": 118.5,
+      "spriteUrl": "audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 95.3,
+      "spriteEndSec": 120.7,
       "spritePublishedInRepo": true
      }
     }
@@ -1225,11 +1282,11 @@
     "ar": {
      "file": "audio/cy/cy-hala-sultan-tekke.opus",
      "webFile": true,
-     "duration": 25.9,
+     "duration": 25.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
-      "spriteStartSec": 118.5,
-      "spriteEndSec": 144.4,
+      "spriteUrl": "audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 121.2,
+      "spriteEndSec": 147.08,
       "spritePublishedInRepo": true
      }
     }
@@ -1291,11 +1348,11 @@
     "ar": {
      "file": "audio/cy/cy-cape-greco.opus",
      "webFile": true,
-     "duration": 22.8,
+     "duration": 22.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
-      "spriteStartSec": 144.4,
-      "spriteEndSec": 167.2,
+      "spriteUrl": "audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 147.58,
+      "spriteEndSec": 170.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1357,11 +1414,11 @@
     "ar": {
      "file": "audio/cy/cy-salamis.opus",
      "webFile": true,
-     "duration": 24.2,
+     "duration": 24.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
-      "spriteStartSec": 167.2,
-      "spriteEndSec": 191.4,
+      "spriteUrl": "audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 170.84,
+      "spriteEndSec": 195.0,
       "spritePublishedInRepo": true
      }
     }
@@ -1425,9 +1482,9 @@
      "webFile": true,
      "duration": 24.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
-      "spriteStartSec": 191.4,
-      "spriteEndSec": 215.4,
+      "spriteUrl": "audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 195.5,
+      "spriteEndSec": 219.5,
       "spritePublishedInRepo": true
      }
     }
@@ -1489,11 +1546,11 @@
     "ar": {
      "file": "audio/cy/cy-kyrenia-castle.opus",
      "webFile": true,
-     "duration": 24.9,
+     "duration": 24.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
-      "spriteStartSec": 215.4,
-      "spriteEndSec": 240.3,
+      "spriteUrl": "audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 220.0,
+      "spriteEndSec": 244.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1555,11 +1612,11 @@
     "ar": {
      "file": "audio/cy/cy-st-hilarion.opus",
      "webFile": true,
-     "duration": 25.2,
+     "duration": 25.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
-      "spriteStartSec": 240.3,
-      "spriteEndSec": 265.5,
+      "spriteUrl": "audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 245.34,
+      "spriteEndSec": 270.46,
       "spritePublishedInRepo": true
      }
     }
@@ -1619,13 +1676,14 @@
      "webFile": true,
      "duration": 29.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-2.opus.b64",
-      "spriteStartSec": 265.5,
-      "spriteEndSec": 294.5,
+      "spriteUrl": "audio/sprites/cy-2.opus.b64",
+      "spriteStartSec": 270.96,
+      "spriteEndSec": 299.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "cy-hotel-amara",
@@ -1677,15 +1735,16 @@
     "ar": {
      "file": "audio/cy/cy-hotel-amara.opus",
      "webFile": true,
-     "duration": 26.7,
+     "duration": 26.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 26.7,
+      "spriteUrl": "audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 26.94,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "cy-hotel-parklane",
@@ -1709,7 +1768,14 @@
     "ضمن منطقة ليماسول",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.mediolana.es/wp-content/uploads/2026/12/mediolana-cyprus-limassol-parklane-luxury-collection-resort-spa-limassol-hero-01.jpg",
+     "author": "www.mediolana.es",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.mediolana.es/ru/cyprus/limassol/parklane-luxury-collection-resort-spa-limassol/"
+    }
+   ],
    "sources": [
     {
      "name": "The Hotel Guru – Best Luxury Hotels in Cyprus",
@@ -1730,15 +1796,16 @@
     "ar": {
      "file": "audio/cy/cy-hotel-parklane.opus",
      "webFile": true,
-     "duration": 26.7,
+     "duration": 26.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
-      "spriteStartSec": 26.7,
-      "spriteEndSec": 53.4,
+      "spriteUrl": "audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 27.44,
+      "spriteEndSec": 54.12,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "cy-hotel-anassa",
@@ -1790,11 +1857,11 @@
     "ar": {
      "file": "audio/cy/cy-hotel-anassa.opus",
      "webFile": true,
-     "duration": 25.9,
+     "duration": 25.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
-      "spriteStartSec": 53.4,
-      "spriteEndSec": 79.3,
+      "spriteUrl": "audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 54.62,
+      "spriteEndSec": 80.46,
       "spritePublishedInRepo": true
      }
     }
@@ -1850,15 +1917,16 @@
     "ar": {
      "file": "audio/cy/cy-hotel-elysium.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
-      "spriteStartSec": 79.3,
-      "spriteEndSec": 107.0,
+      "spriteUrl": "audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 80.96,
+      "spriteEndSec": 108.6,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "cy-hotel-hilton-nicosia",
@@ -1910,15 +1978,16 @@
     "ar": {
      "file": "audio/cy/cy-hotel-hilton-nicosia.opus",
      "webFile": true,
-     "duration": 26.8,
+     "duration": 26.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
-      "spriteStartSec": 107.0,
-      "spriteEndSec": 133.8,
+      "spriteUrl": "audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 109.1,
+      "spriteEndSec": 135.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "cy-hotel-cap-st-georges",
@@ -1972,13 +2041,14 @@
      "webFile": true,
      "duration": 25.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
-      "spriteStartSec": 133.8,
-      "spriteEndSec": 158.8,
+      "spriteUrl": "audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 136.32,
+      "spriteEndSec": 161.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -2036,11 +2106,11 @@
     "ar": {
      "file": "audio/cy/cy-cor-gastronomy.opus",
      "webFile": true,
-     "duration": 31.5,
+     "duration": 31.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
-      "spriteStartSec": 158.8,
-      "spriteEndSec": 190.3,
+      "spriteUrl": "audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 161.82,
+      "spriteEndSec": 193.3,
       "spritePublishedInRepo": true
      }
     }
@@ -2100,11 +2170,11 @@
     "ar": {
      "file": "audio/cy/cy-rous.opus",
      "webFile": true,
-     "duration": 35.3,
+     "duration": 35.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
-      "spriteStartSec": 190.3,
-      "spriteEndSec": 225.6,
+      "spriteUrl": "audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 193.8,
+      "spriteEndSec": 229.08,
       "spritePublishedInRepo": true
      }
     }
@@ -2164,15 +2234,16 @@
     "ar": {
      "file": "audio/cy/cy-to-patrikon.opus",
      "webFile": true,
-     "duration": 31.8,
+     "duration": 31.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-3.opus.b64",
-      "spriteStartSec": 225.6,
-      "spriteEndSec": 257.4,
+      "spriteUrl": "audio/sprites/cy-3.opus.b64",
+      "spriteStartSec": 229.58,
+      "spriteEndSec": 261.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
@@ -2181,9 +2252,9 @@
    "webFile": true,
    "duration": 38.0,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/cy-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 38.0,
+    "spriteUrl": "audio/sprites/cy-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 38.3,
     "spritePublishedInRepo": true
    }
   }

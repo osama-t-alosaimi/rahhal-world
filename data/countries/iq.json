@@ -165,15 +165,25 @@
     "ar": {
      "file": "audio/iq/region-baghdad.opus",
      "webFile": true,
-     "duration": 9.0,
+     "duration": 8.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-1.opus.b64",
-      "spriteStartSec": 27.7,
-      "spriteEndSec": 36.7,
+      "spriteUrl": "audio/sprites/iq-1.opus.b64",
+      "spriteStartSec": 28.48,
+      "spriteEndSec": 37.4,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Babylon Rotana Hotel — الموقع الرسمي",
+     "url": "https://www.rotana.com/babylonrotana"
+    },
+    {
+     "name": "Samad Restaurant — Samad Iraqi Restaurant (official)",
+     "url": "https://samadaliraqirestaurant.com/"
+    }
+   ]
   },
   {
    "name": "بابل",
@@ -231,13 +241,19 @@
      "webFile": true,
      "duration": 9.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-1.opus.b64",
-      "spriteStartSec": 36.7,
-      "spriteEndSec": 46.5,
+      "spriteUrl": "audio/sprites/iq-1.opus.b64",
+      "spriteStartSec": 37.9,
+      "spriteEndSec": 47.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ancient Babylon — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/278"
+    }
+   ]
   },
   {
    "name": "نينوى",
@@ -293,15 +309,22 @@
     "ar": {
      "file": "audio/iq/region-nineveh.opus",
      "webFile": true,
-     "duration": 9.6,
+     "duration": 9.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-1.opus.b64",
-      "spriteStartSec": 46.5,
-      "spriteEndSec": 56.1,
+      "spriteUrl": "audio/sprites/iq-1.opus.b64",
+      "spriteStartSec": 48.2,
+      "spriteEndSec": 57.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hatra — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/277"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أربيل",
@@ -357,15 +380,33 @@
     "ar": {
      "file": "audio/iq/region-erbil.opus",
      "webFile": true,
-     "duration": 8.5,
+     "duration": 8.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-1.opus.b64",
-      "spriteStartSec": 56.1,
-      "spriteEndSec": 64.6,
+      "spriteUrl": "audio/sprites/iq-1.opus.b64",
+      "spriteStartSec": 58.22,
+      "spriteEndSec": 66.66,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Erbil Citadel — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1437"
+    },
+    {
+     "name": "Erbil Rotana Hotel — الموقع الرسمي",
+     "url": "https://www.rotana.com/erbilrotana"
+    },
+    {
+     "name": "Basilico @ Erbil Rotana — World Culinary Awards — Winners 2026",
+     "url": "https://worldculinaryawards.com/winners/2026"
+    },
+    {
+     "name": "Basilico @ Erbil Rotana — Erbil Rotana (Rotana)",
+     "url": "https://www.rotana.com/rotanahotelandresorts/iraq/erbil/erbilrotana"
+    }
+   ]
   },
   {
    "name": "البصرة",
@@ -421,15 +462,21 @@
     "ar": {
      "file": "audio/iq/region-basra.opus",
      "webFile": true,
-     "duration": 8.5,
+     "duration": 8.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-1.opus.b64",
-      "spriteStartSec": 64.6,
-      "spriteEndSec": 73.1,
+      "spriteUrl": "audio/sprites/iq-1.opus.b64",
+      "spriteStartSec": 67.16,
+      "spriteEndSec": 75.6,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Grand Millennium Al Seef Basra — Millennium Hotels — Grand Millennium Al Seef Basra (official)",
+     "url": "https://www.millenniumhotels.com/en/basra/grand-millennium-al-seef-basra/"
+    }
+   ]
   },
   {
    "name": "كربلاء",
@@ -487,13 +534,19 @@
      "webFile": true,
      "duration": 9.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-1.opus.b64",
-      "spriteStartSec": 73.1,
-      "spriteEndSec": 82.3,
+      "spriteUrl": "audio/sprites/iq-1.opus.b64",
+      "spriteStartSec": 76.1,
+      "spriteEndSec": 85.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Karbala Rayhaan by Rotana — Sindibad — Karbala Rayhaan by Rotana listing",
+     "url": "https://sindibad.iq/hotels/karbala/69771"
+    }
+   ]
   },
   {
    "name": "النجف",
@@ -549,15 +602,21 @@
     "ar": {
      "file": "audio/iq/region-najaf.opus",
      "webFile": true,
-     "duration": 8.1,
+     "duration": 8.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-1.opus.b64",
-      "spriteStartSec": 82.3,
-      "spriteEndSec": 90.4,
+      "spriteUrl": "audio/sprites/iq-1.opus.b64",
+      "spriteStartSec": 85.8,
+      "spriteEndSec": 93.84,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Qasr Al Dur Hotel Najaf — Qasr Al-Dur Hotel — official site",
+     "url": "https://www.qasraldur.com/"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -625,9 +684,9 @@
      "webFile": true,
      "duration": 43.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-1.opus.b64",
-      "spriteStartSec": 90.4,
-      "spriteEndSec": 134.0,
+      "spriteUrl": "audio/sprites/iq-1.opus.b64",
+      "spriteStartSec": 94.34,
+      "spriteEndSec": 137.94,
       "spritePublishedInRepo": true
      }
     }
@@ -678,7 +737,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Mustansiriya_Madrasa"
+     "url": "https://en.wikipedia.org/wiki/Mustansiriyya_Madrasa"
     }
    ],
    "stars": null,
@@ -695,11 +754,11 @@
     "ar": {
      "file": "audio/iq/iq-mustansiriya-madrasa.opus",
      "webFile": true,
-     "duration": 38.9,
+     "duration": 38.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-1.opus.b64",
-      "spriteStartSec": 134.0,
-      "spriteEndSec": 172.9,
+      "spriteUrl": "audio/sprites/iq-1.opus.b64",
+      "spriteStartSec": 138.44,
+      "spriteEndSec": 177.28,
       "spritePublishedInRepo": true
      }
     }
@@ -771,11 +830,11 @@
     "ar": {
      "file": "audio/iq/iq-babylon.opus",
      "webFile": true,
-     "duration": 38.8,
+     "duration": 38.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-1.opus.b64",
-      "spriteStartSec": 172.9,
-      "spriteEndSec": 211.7,
+      "spriteUrl": "audio/sprites/iq-1.opus.b64",
+      "spriteStartSec": 177.78,
+      "spriteEndSec": 216.5,
       "spritePublishedInRepo": true
      }
     }
@@ -843,11 +902,11 @@
     "ar": {
      "file": "audio/iq/iq-borsippa.opus",
      "webFile": true,
-     "duration": 38.2,
+     "duration": 38.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-1.opus.b64",
-      "spriteStartSec": 211.7,
-      "spriteEndSec": 249.9,
+      "spriteUrl": "audio/sprites/iq-1.opus.b64",
+      "spriteStartSec": 217.0,
+      "spriteEndSec": 255.16,
       "spritePublishedInRepo": true
      }
     }
@@ -919,11 +978,11 @@
     "ar": {
      "file": "audio/iq/iq-hatra.opus",
      "webFile": true,
-     "duration": 36.3,
+     "duration": 36.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 36.3,
+      "spriteUrl": "audio/sprites/iq-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 36.58,
       "spritePublishedInRepo": true
      }
     }
@@ -991,11 +1050,11 @@
     "ar": {
      "file": "audio/iq/iq-al-hadba-minaret.opus",
      "webFile": true,
-     "duration": 38.9,
+     "duration": 38.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-2.opus.b64",
-      "spriteStartSec": 36.3,
-      "spriteEndSec": 75.2,
+      "spriteUrl": "audio/sprites/iq-2.opus.b64",
+      "spriteStartSec": 37.08,
+      "spriteEndSec": 75.96,
       "spritePublishedInRepo": true
      }
     }
@@ -1067,11 +1126,11 @@
     "ar": {
      "file": "audio/iq/iq-erbil-citadel.opus",
      "webFile": true,
-     "duration": 38.7,
+     "duration": 38.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-2.opus.b64",
-      "spriteStartSec": 75.2,
-      "spriteEndSec": 113.9,
+      "spriteUrl": "audio/sprites/iq-2.opus.b64",
+      "spriteStartSec": 76.46,
+      "spriteEndSec": 115.14,
       "spritePublishedInRepo": true
      }
     }
@@ -1139,11 +1198,11 @@
     "ar": {
      "file": "audio/iq/iq-mudhafaria-minaret.opus",
      "webFile": true,
-     "duration": 37.6,
+     "duration": 37.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-2.opus.b64",
-      "spriteStartSec": 113.9,
-      "spriteEndSec": 151.5,
+      "spriteUrl": "audio/sprites/iq-2.opus.b64",
+      "spriteStartSec": 115.64,
+      "spriteEndSec": 153.16,
       "spritePublishedInRepo": true
      }
     }
@@ -1213,9 +1272,9 @@
      "webFile": true,
      "duration": 37.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-2.opus.b64",
-      "spriteStartSec": 151.5,
-      "spriteEndSec": 189.1,
+      "spriteUrl": "audio/sprites/iq-2.opus.b64",
+      "spriteStartSec": 153.66,
+      "spriteEndSec": 191.26,
       "spritePublishedInRepo": true
      }
     }
@@ -1266,7 +1325,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Shanasheel"
+     "url": "https://en.wikipedia.org/wiki/Mashrabiya"
     }
    ],
    "stars": null,
@@ -1283,11 +1342,11 @@
     "ar": {
      "file": "audio/iq/iq-basra-shanasheel.opus",
      "webFile": true,
-     "duration": 42.3,
+     "duration": 42.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-2.opus.b64",
-      "spriteStartSec": 189.1,
-      "spriteEndSec": 231.4,
+      "spriteUrl": "audio/sprites/iq-2.opus.b64",
+      "spriteStartSec": 191.76,
+      "spriteEndSec": 234.0,
       "spritePublishedInRepo": true
      }
     }
@@ -1349,11 +1408,11 @@
     "ar": {
      "file": "audio/iq/iq-imam-husayn-shrine.opus",
      "webFile": true,
-     "duration": 35.4,
+     "duration": 35.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-2.opus.b64",
-      "spriteStartSec": 231.4,
-      "spriteEndSec": 266.8,
+      "spriteUrl": "audio/sprites/iq-2.opus.b64",
+      "spriteStartSec": 234.5,
+      "spriteEndSec": 269.82,
       "spritePublishedInRepo": true
      }
     }
@@ -1421,11 +1480,11 @@
     "ar": {
      "file": "audio/iq/iq-al-abbas-shrine.opus",
      "webFile": true,
-     "duration": 35.2,
+     "duration": 35.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-2.opus.b64",
-      "spriteStartSec": 266.8,
-      "spriteEndSec": 302.0,
+      "spriteUrl": "audio/sprites/iq-2.opus.b64",
+      "spriteStartSec": 270.32,
+      "spriteEndSec": 305.44,
       "spritePublishedInRepo": true
      }
     }
@@ -1495,9 +1554,9 @@
      "webFile": true,
      "duration": 36.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-2.opus.b64",
-      "spriteStartSec": 302.0,
-      "spriteEndSec": 338.2,
+      "spriteUrl": "audio/sprites/iq-2.opus.b64",
+      "spriteStartSec": 305.94,
+      "spriteEndSec": 342.14,
       "spritePublishedInRepo": true
      }
     }
@@ -1565,11 +1624,11 @@
     "ar": {
      "file": "audio/iq/iq-wadi-al-salam.opus",
      "webFile": true,
-     "duration": 40.0,
+     "duration": 39.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-2.opus.b64",
-      "spriteStartSec": 338.2,
-      "spriteEndSec": 378.2,
+      "spriteUrl": "audio/sprites/iq-2.opus.b64",
+      "spriteStartSec": 342.64,
+      "spriteEndSec": 382.6,
       "spritePublishedInRepo": true
      }
     }
@@ -1625,9 +1684,9 @@
      "webFile": true,
      "duration": 11.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-2.opus.b64",
-      "spriteStartSec": 378.2,
-      "spriteEndSec": 389.2,
+      "spriteUrl": "audio/sprites/iq-2.opus.b64",
+      "spriteStartSec": 383.1,
+      "spriteEndSec": 394.1,
       "spritePublishedInRepo": true
      }
     }
@@ -1679,11 +1738,11 @@
     "ar": {
      "file": "audio/iq/iq-baghdad-hotel.opus",
      "webFile": true,
-     "duration": 12.0,
+     "duration": 11.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-2.opus.b64",
-      "spriteStartSec": 389.2,
-      "spriteEndSec": 401.2,
+      "spriteUrl": "audio/sprites/iq-2.opus.b64",
+      "spriteStartSec": 394.6,
+      "spriteEndSec": 406.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1735,11 +1794,11 @@
     "ar": {
      "file": "audio/iq/iq-erbil-rotana.opus",
      "webFile": true,
-     "duration": 12.4,
+     "duration": 12.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 12.4,
+      "spriteUrl": "audio/sprites/iq-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 12.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1763,15 +1822,27 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
-   "sources": [],
+   "images": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/0205312000d4lj25v7137_R_960_660_R5_D.jpg",
+     "author": "pk.trip.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://pk.trip.com/hotels/basra-hotel-detail-101946456/grand-millennium-al-seef-basra/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Millennium Hotels — Grand Millennium Al Seef Basra (official)",
+     "url": "https://www.millenniumhotels.com/en/basra/grand-millennium-al-seef-basra/"
+    }
+   ],
    "stars": 5,
    "amenities": [],
    "rooms": [],
    "pricePerNight": null,
    "currency": "الدينار العراقي",
    "contact": null,
-   "officialUrl": null,
+   "officialUrl": "https://www.millenniumhotels.com/en/basra/grand-millennium-al-seef-basra/",
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -1779,11 +1850,11 @@
     "ar": {
      "file": "audio/iq/iq-grand-millennium-basra.opus",
      "webFile": true,
-     "duration": 11.2,
+     "duration": 11.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-3.opus.b64",
-      "spriteStartSec": 12.4,
-      "spriteEndSec": 23.6,
+      "spriteUrl": "audio/sprites/iq-3.opus.b64",
+      "spriteStartSec": 13.12,
+      "spriteEndSec": 24.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1807,11 +1878,18 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.faza24.ir/uploads/hotels/karbala/rayhaan%20rotana/rayhaanrotana-hotel-karbala-18.webp",
+     "author": "www.faza24.ir",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.faza24.ir/en/hotel/karbala/rayhaanrotana-hotel-karbala"
+    }
+   ],
    "sources": [
     {
-     "name": "الموقع الرسمي",
-     "url": "https://www.rotana.com/rayhaanbyrotana/karbalarayhaanbyrotana"
+     "name": "Sindibad — Karbala Rayhaan by Rotana listing",
+     "url": "https://sindibad.iq/hotels/karbala/69771"
     }
    ],
    "stars": 5,
@@ -1820,7 +1898,7 @@
    "pricePerNight": null,
    "currency": "الدينار العراقي",
    "contact": null,
-   "officialUrl": "https://www.rotana.com/rayhaanbyrotana/karbalarayhaanbyrotana",
+   "officialUrl": null,
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -1828,11 +1906,11 @@
     "ar": {
      "file": "audio/iq/iq-karbala-rayhaan-rotana.opus",
      "webFile": true,
-     "duration": 13.5,
+     "duration": 13.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-3.opus.b64",
-      "spriteStartSec": 23.6,
-      "spriteEndSec": 37.1,
+      "spriteUrl": "audio/sprites/iq-3.opus.b64",
+      "spriteStartSec": 24.78,
+      "spriteEndSec": 38.26,
       "spritePublishedInRepo": true
      }
     }
@@ -1864,14 +1942,19 @@
      "sourcePage": "https://iraqiguide.com/hotel/qasr-al-dur"
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "name": "Qasr Al-Dur Hotel — official site",
+     "url": "https://www.qasraldur.com/"
+    }
+   ],
    "stars": null,
    "amenities": [],
    "rooms": [],
    "pricePerNight": null,
    "currency": "الدينار العراقي",
    "contact": null,
-   "officialUrl": null,
+   "officialUrl": "https://www.qasraldur.com/",
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -1879,11 +1962,11 @@
     "ar": {
      "file": "audio/iq/iq-qasr-al-dur-najaf.opus",
      "webFile": true,
-     "duration": 12.0,
+     "duration": 11.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-3.opus.b64",
-      "spriteStartSec": 37.1,
-      "spriteEndSec": 49.1,
+      "spriteUrl": "audio/sprites/iq-3.opus.b64",
+      "spriteStartSec": 38.76,
+      "spriteEndSec": 50.68,
       "spritePublishedInRepo": true
      }
     }
@@ -1951,13 +2034,14 @@
      "webFile": true,
      "duration": 21.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-3.opus.b64",
-      "spriteStartSec": 49.1,
-      "spriteEndSec": 70.5,
+      "spriteUrl": "audio/sprites/iq-3.opus.b64",
+      "spriteStartSec": 51.18,
+      "spriteEndSec": 72.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "iq-onyx",
@@ -1981,7 +2065,14 @@
     "على شارع غولان في أربيل",
     "دمج كردي ومتوسطي"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.raniamagazine.com/catalogs/fullPic/1732.jpg",
+     "author": "www.raniamagazine.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.raniamagazine.com/erbil-lebanon/49/%D9%85%D9%86-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%B4%D8%B1%D9%83%D8%A9-%D9%81%D9%8A%D8%B1%D9%88%D8%B2-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D9%85%D8%B7%D8%B9%D9%85--ONYX-%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF-%D9%85%D9%86-%D9%86%D9%88%D8%B9%D9%87-%D8%B1%D8%AC%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%84%D9%87-%D9%86%D9%87%D8%A7%D8%B1--%D9%85%D8%B7%D8%B9%D9%85-ONYX-%D8%B9%D9%84%D8%A7%D9%85%D8%A9-%D9%81%D8%A7%D8%B1%D9%82%D8%A9-%D9%81%D9%8A-%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B9%D9%85-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A7%D9%8B/511"
+    }
+   ],
    "sources": [
     {
      "name": "World Culinary Awards — Winners 2023",
@@ -2006,15 +2097,16 @@
     "ar": {
      "file": "audio/iq/iq-onyx.opus",
      "webFile": true,
-     "duration": 19.4,
+     "duration": 19.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-3.opus.b64",
-      "spriteStartSec": 70.5,
-      "spriteEndSec": 89.9,
+      "spriteUrl": "audio/sprites/iq-3.opus.b64",
+      "spriteStartSec": 73.08,
+      "spriteEndSec": 92.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "iq-samad",
@@ -2038,7 +2130,14 @@
     "فرع المنصور في بغداد منذ أواخر التسعينيات",
     "مشهور بالكباب والقوزي"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://img.eatoutmap.com/venues/3152814/4958406f8203ff03.jpg",
+     "author": "eatoutmap.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://eatoutmap.com/en/iraq/baghdad/bestoon-samad-restaurant"
+    }
+   ],
    "sources": [
     {
      "name": "Samad Iraqi Restaurant (official)",
@@ -2063,11 +2162,11 @@
     "ar": {
      "file": "audio/iq/iq-samad.opus",
      "webFile": true,
-     "duration": 19.1,
+     "duration": 19.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-3.opus.b64",
-      "spriteStartSec": 89.9,
-      "spriteEndSec": 109.0,
+      "spriteUrl": "audio/sprites/iq-3.opus.b64",
+      "spriteStartSec": 92.94,
+      "spriteEndSec": 112.02,
       "spritePublishedInRepo": true
      }
     }
@@ -2078,11 +2177,11 @@
   "ar": {
    "file": "audio/iq/country.opus",
    "webFile": true,
-   "duration": 27.7,
+   "duration": 27.68,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/iq-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 27.7,
+    "spriteUrl": "audio/sprites/iq-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 27.98,
     "spritePublishedInRepo": true
    }
   }

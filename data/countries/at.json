@@ -170,15 +170,25 @@
     "ar": {
      "file": "audio/at/region-vienna.opus",
      "webFile": true,
-     "duration": 11.3,
+     "duration": 11.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
-      "spriteStartSec": 33.7,
-      "spriteEndSec": 45.0,
+      "spriteUrl": "audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 34.44,
+      "spriteEndSec": 45.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hotel Imperial Vienna — Official website",
+     "url": "https://www.marriott.com/en-us/hotels/vieil-hotel-imperial-a-luxury-collection-hotel-vienna/overview/"
+    },
+    {
+     "name": "Steirereck im Stadtpark — MICHELIN Guide Austria 2026",
+     "url": "https://agngnconpm.cloudimg.io/v7/https:/dgaddcosprod.blob.core.windows.net/cxf-corporate/attachments/o8qli22iyof9gu7t2ml64mge-20250320-pr-michelinguide-austria-2026.pdf"
+    }
+   ]
   },
   {
    "name": "النمسا السفلى",
@@ -227,15 +237,25 @@
     "ar": {
      "file": "audio/at/region-lower-austria.opus",
      "webFile": true,
-     "duration": 11.2,
+     "duration": 11.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
-      "spriteStartSec": 45.0,
-      "spriteEndSec": 56.2,
+      "spriteUrl": "audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 46.18,
+      "spriteEndSec": 57.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Melk Abbey — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Melk_Abbey"
+    },
+    {
+     "name": "Dürnstein — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/D%C3%BCrnstein"
+    }
+   ]
   },
   {
    "name": "بورغنلاند",
@@ -284,15 +304,21 @@
     "ar": {
      "file": "audio/at/region-burgenland.opus",
      "webFile": true,
-     "duration": 10.6,
+     "duration": 10.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
-      "spriteStartSec": 56.2,
-      "spriteEndSec": 66.8,
+      "spriteUrl": "audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 57.8,
+      "spriteEndSec": 68.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lake Neusiedl — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lake_Neusiedl"
+    }
+   ]
   },
   {
    "name": "شتايرمارك",
@@ -343,13 +369,19 @@
      "webFile": true,
      "duration": 10.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
-      "spriteStartSec": 66.8,
-      "spriteEndSec": 77.4,
+      "spriteUrl": "audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 68.82,
+      "spriteEndSec": 79.42,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hotel Weitzer Graz — Official website",
+     "url": "https://hotelweitzer.com/"
+    }
+   ]
   },
   {
    "name": "كارينثيا",
@@ -398,15 +430,25 @@
     "ar": {
      "file": "audio/at/region-carinthia.opus",
      "webFile": true,
-     "duration": 10.2,
+     "duration": 10.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
-      "spriteStartSec": 77.4,
-      "spriteEndSec": 87.6,
+      "spriteUrl": "audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 79.92,
+      "spriteEndSec": 90.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Grossglockner — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Grossglockner"
+    },
+    {
+     "name": "Wörthersee — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/W%C3%B6rthersee"
+    }
+   ]
   },
   {
    "name": "النمسا العليا",
@@ -455,15 +497,21 @@
     "ar": {
      "file": "audio/at/region-upper-austria.opus",
      "webFile": true,
-     "duration": 9.6,
+     "duration": 9.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
-      "spriteStartSec": 87.6,
-      "spriteEndSec": 97.2,
+      "spriteUrl": "audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 90.54,
+      "spriteEndSec": 100.1,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hallstatt — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hallstatt"
+    }
+   ]
   },
   {
    "name": "سالزبورغ",
@@ -512,15 +560,25 @@
     "ar": {
      "file": "audio/at/region-salzburg.opus",
      "webFile": true,
-     "duration": 11.1,
+     "duration": 11.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
-      "spriteStartSec": 97.2,
-      "spriteEndSec": 108.3,
+      "spriteUrl": "audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 100.6,
+      "spriteEndSec": 111.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hotel Schloss Mönchstein Salzburg — Official website",
+     "url": "https://monchstein.at/"
+    },
+    {
+     "name": "Obauer — MICHELIN Guide Austria 2026",
+     "url": "https://agngnconpm.cloudimg.io/v7/https:/dgaddcosprod.blob.core.windows.net/cxf-corporate/attachments/o8qli22iyof9gu7t2ml64mge-20250320-pr-michelinguide-austria-2026.pdf"
+    }
+   ]
   },
   {
    "name": "تيرول",
@@ -571,13 +629,19 @@
      "webFile": true,
      "duration": 9.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
-      "spriteStartSec": 108.3,
-      "spriteEndSec": 117.7,
+      "spriteUrl": "audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 112.18,
+      "spriteEndSec": 121.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "aDLERS Hotel Innsbruck — Official website",
+     "url": "https://www.adlers-innsbruck.com/"
+    }
+   ]
   },
   {
    "name": "فورارلبرغ",
@@ -628,13 +692,19 @@
      "webFile": true,
      "duration": 11.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
-      "spriteStartSec": 117.7,
-      "spriteEndSec": 129.3,
+      "spriteUrl": "audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 122.08,
+      "spriteEndSec": 133.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Bregenz and Lake Constance — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bregenz"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -694,11 +764,11 @@
     "ar": {
      "file": "audio/at/at-st-stephens-cathedral.opus",
      "webFile": true,
-     "duration": 22.3,
+     "duration": 22.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
-      "spriteStartSec": 129.3,
-      "spriteEndSec": 151.6,
+      "spriteUrl": "audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 134.18,
+      "spriteEndSec": 156.46,
       "spritePublishedInRepo": true
      }
     }
@@ -762,9 +832,9 @@
      "webFile": true,
      "duration": 22.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
-      "spriteStartSec": 151.6,
-      "spriteEndSec": 174.0,
+      "spriteUrl": "audio/sprites/at-1.opus.b64",
+      "spriteStartSec": 156.96,
+      "spriteEndSec": 179.36,
       "spritePublishedInRepo": true
      }
     }
@@ -828,9 +898,9 @@
      "webFile": true,
      "duration": 20.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 20.0,
+      "spriteUrl": "audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 20.3,
       "spritePublishedInRepo": true
      }
     }
@@ -894,9 +964,9 @@
      "webFile": true,
      "duration": 21.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
-      "spriteStartSec": 20.0,
-      "spriteEndSec": 41.0,
+      "spriteUrl": "audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 20.8,
+      "spriteEndSec": 41.8,
       "spritePublishedInRepo": true
      }
     }
@@ -958,11 +1028,11 @@
     "ar": {
      "file": "audio/at/at-hallstatt.opus",
      "webFile": true,
-     "duration": 22.1,
+     "duration": 22.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
-      "spriteStartSec": 41.0,
-      "spriteEndSec": 63.1,
+      "spriteUrl": "audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 42.3,
+      "spriteEndSec": 64.38,
       "spritePublishedInRepo": true
      }
     }
@@ -1024,11 +1094,11 @@
     "ar": {
      "file": "audio/at/at-melk-abbey.opus",
      "webFile": true,
-     "duration": 22.0,
+     "duration": 21.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
-      "spriteStartSec": 63.1,
-      "spriteEndSec": 85.1,
+      "spriteUrl": "audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 64.88,
+      "spriteEndSec": 86.8,
       "spritePublishedInRepo": true
      }
     }
@@ -1090,11 +1160,11 @@
     "ar": {
      "file": "audio/at/at-durnstein-wachau.opus",
      "webFile": true,
-     "duration": 20.2,
+     "duration": 20.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
-      "spriteStartSec": 85.1,
-      "spriteEndSec": 105.3,
+      "spriteUrl": "audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 87.3,
+      "spriteEndSec": 107.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1156,11 +1226,11 @@
     "ar": {
      "file": "audio/at/at-graz-clock-tower.opus",
      "webFile": true,
-     "duration": 20.8,
+     "duration": 20.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
-      "spriteStartSec": 105.3,
-      "spriteEndSec": 126.1,
+      "spriteUrl": "audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 107.92,
+      "spriteEndSec": 128.64,
       "spritePublishedInRepo": true
      }
     }
@@ -1222,11 +1292,11 @@
     "ar": {
      "file": "audio/at/at-golden-roof-innsbruck.opus",
      "webFile": true,
-     "duration": 22.3,
+     "duration": 22.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
-      "spriteStartSec": 126.1,
-      "spriteEndSec": 148.4,
+      "spriteUrl": "audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 129.14,
+      "spriteEndSec": 151.38,
       "spritePublishedInRepo": true
      }
     }
@@ -1290,9 +1360,9 @@
      "webFile": true,
      "duration": 22.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
-      "spriteStartSec": 148.4,
-      "spriteEndSec": 170.8,
+      "spriteUrl": "audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 151.88,
+      "spriteEndSec": 174.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1354,11 +1424,11 @@
     "ar": {
      "file": "audio/at/at-lake-neusiedl.opus",
      "webFile": true,
-     "duration": 21.4,
+     "duration": 21.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
-      "spriteStartSec": 170.8,
-      "spriteEndSec": 192.2,
+      "spriteUrl": "audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 174.78,
+      "spriteEndSec": 196.1,
       "spritePublishedInRepo": true
      }
     }
@@ -1420,11 +1490,11 @@
     "ar": {
      "file": "audio/at/at-worthersee.opus",
      "webFile": true,
-     "duration": 20.6,
+     "duration": 20.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
-      "spriteStartSec": 192.2,
-      "spriteEndSec": 212.8,
+      "spriteUrl": "audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 196.6,
+      "spriteEndSec": 217.12,
       "spritePublishedInRepo": true
      }
     }
@@ -1486,11 +1556,11 @@
     "ar": {
      "file": "audio/at/at-krimml-waterfalls.opus",
      "webFile": true,
-     "duration": 19.9,
+     "duration": 19.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
-      "spriteStartSec": 212.8,
-      "spriteEndSec": 232.7,
+      "spriteUrl": "audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 217.62,
+      "spriteEndSec": 237.5,
       "spritePublishedInRepo": true
      }
     }
@@ -1552,11 +1622,11 @@
     "ar": {
      "file": "audio/at/at-bregenz-lake-constance.opus",
      "webFile": true,
-     "duration": 21.6,
+     "duration": 21.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-2.opus.b64",
-      "spriteStartSec": 232.7,
-      "spriteEndSec": 254.3,
+      "spriteUrl": "audio/sprites/at-2.opus.b64",
+      "spriteStartSec": 238.0,
+      "spriteEndSec": 259.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1618,11 +1688,11 @@
     "ar": {
      "file": "audio/at/at-dachstein.opus",
      "webFile": true,
-     "duration": 24.1,
+     "duration": 24.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 24.1,
+      "spriteUrl": "audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 24.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1680,11 +1750,11 @@
     "ar": {
      "file": "audio/at/at-hotel-sacher-vienna.opus",
      "webFile": true,
-     "duration": 26.4,
+     "duration": 26.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
-      "spriteStartSec": 24.1,
-      "spriteEndSec": 50.5,
+      "spriteUrl": "audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 24.84,
+      "spriteEndSec": 51.16,
       "spritePublishedInRepo": true
      }
     }
@@ -1740,11 +1810,11 @@
     "ar": {
      "file": "audio/at/at-hotel-imperial-vienna.opus",
      "webFile": true,
-     "duration": 25.4,
+     "duration": 25.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
-      "spriteStartSec": 50.5,
-      "spriteEndSec": 75.9,
+      "spriteUrl": "audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 51.66,
+      "spriteEndSec": 77.02,
       "spritePublishedInRepo": true
      }
     }
@@ -1800,11 +1870,11 @@
     "ar": {
      "file": "audio/at/at-palais-coburg-vienna.opus",
      "webFile": true,
-     "duration": 25.3,
+     "duration": 25.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
-      "spriteStartSec": 75.9,
-      "spriteEndSec": 101.2,
+      "spriteUrl": "audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 77.52,
+      "spriteEndSec": 102.8,
       "spritePublishedInRepo": true
      }
     }
@@ -1860,11 +1930,11 @@
     "ar": {
      "file": "audio/at/at-hotel-goldener-hirsch-salzburg.opus",
      "webFile": true,
-     "duration": 30.6,
+     "duration": 30.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
-      "spriteStartSec": 101.2,
-      "spriteEndSec": 131.8,
+      "spriteUrl": "audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 103.3,
+      "spriteEndSec": 133.86,
       "spritePublishedInRepo": true
      }
     }
@@ -1920,11 +1990,11 @@
     "ar": {
      "file": "audio/at/at-schloss-monchstein-salzburg.opus",
      "webFile": true,
-     "duration": 27.2,
+     "duration": 27.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
-      "spriteStartSec": 131.8,
-      "spriteEndSec": 159.0,
+      "spriteUrl": "audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 134.36,
+      "spriteEndSec": 161.48,
       "spritePublishedInRepo": true
      }
     }
@@ -1980,11 +2050,11 @@
     "ar": {
      "file": "audio/at/at-adlers-hotel-innsbruck.opus",
      "webFile": true,
-     "duration": 26.3,
+     "duration": 26.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
-      "spriteStartSec": 159.0,
-      "spriteEndSec": 185.3,
+      "spriteUrl": "audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 161.98,
+      "spriteEndSec": 188.26,
       "spritePublishedInRepo": true
      }
     }
@@ -2040,11 +2110,11 @@
     "ar": {
      "file": "audio/at/at-hotel-weitzer-graz.opus",
      "webFile": true,
-     "duration": 25.9,
+     "duration": 25.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
-      "spriteStartSec": 185.3,
-      "spriteEndSec": 211.2,
+      "spriteUrl": "audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 188.76,
+      "spriteEndSec": 214.64,
       "spritePublishedInRepo": true
      }
     }
@@ -2106,11 +2176,11 @@
     "ar": {
      "file": "audio/at/at-steirereck-vienna.opus",
      "webFile": true,
-     "duration": 33.0,
+     "duration": 32.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
-      "spriteStartSec": 211.2,
-      "spriteEndSec": 244.2,
+      "spriteUrl": "audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 215.14,
+      "spriteEndSec": 248.1,
       "spritePublishedInRepo": true
      }
     }
@@ -2172,9 +2242,9 @@
      "webFile": true,
      "duration": 32.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
-      "spriteStartSec": 244.2,
-      "spriteEndSec": 276.4,
+      "spriteUrl": "audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 248.6,
+      "spriteEndSec": 280.8,
       "spritePublishedInRepo": true
      }
     }
@@ -2234,11 +2304,11 @@
     "ar": {
      "file": "audio/at/at-obauer-werfen.opus",
      "webFile": true,
-     "duration": 33.2,
+     "duration": 33.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-3.opus.b64",
-      "spriteStartSec": 276.4,
-      "spriteEndSec": 309.6,
+      "spriteUrl": "audio/sprites/at-3.opus.b64",
+      "spriteStartSec": 281.3,
+      "spriteEndSec": 314.42,
       "spritePublishedInRepo": true
      }
     }
@@ -2249,11 +2319,11 @@
   "ar": {
    "file": "audio/at/country.opus",
    "webFile": true,
-   "duration": 33.7,
+   "duration": 33.64,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/at-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 33.7,
+    "spriteUrl": "audio/sprites/at-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 33.94,
     "spritePublishedInRepo": true
    }
   }

@@ -170,15 +170,30 @@
     "ar": {
      "file": "audio/la/region-vientiane.opus",
      "webFile": true,
-     "duration": 9.7,
+     "duration": 9.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 31.1,
-      "spriteEndSec": 40.8,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 31.92,
+      "spriteEndSec": 41.64,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Settha Palace Hotel — Settha Palace – official",
+     "url": "https://www.setthapalace.com/"
+    },
+    {
+     "name": "Crowne Plaza Vientiane — IHG – Crowne Plaza Vientiane",
+     "url": "https://www.ihg.com/crowneplaza/hotels/us/en/vientiane/vtecp/hoteldetail"
+    },
+    {
+     "name": "Makphet Restaurant — Friends International – Makphet",
+     "url": "https://friends-international.org/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "لوانغ برابانغ",
@@ -227,15 +242,34 @@
     "ar": {
      "file": "audio/la/region-luang-prabang.opus",
      "webFile": true,
-     "duration": 9.5,
+     "duration": 9.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 40.8,
-      "spriteEndSec": 50.3,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 42.14,
+      "spriteEndSec": 51.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Amantaka — Aman – Amantaka",
+     "url": "https://www.aman.com/resorts/amantaka"
+    },
+    {
+     "name": "Sofitel Luang Prabang — Sofitel – Luang Prabang",
+     "url": "https://all.accor.com/hotel/9649/index.en.shtml"
+    },
+    {
+     "name": "Rosewood Luang Prabang — Rosewood – Luang Prabang",
+     "url": "https://www.rosewoodhotels.com/en/luang-prabang"
+    },
+    {
+     "name": "3 Nagas Luang Prabang — 3 Nagas – official",
+     "url": "https://www.3nagas.com/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "شيانغ خوانغ",
@@ -270,15 +304,22 @@
     "ar": {
      "file": "audio/la/region-xieng-khouang.opus",
      "webFile": true,
-     "duration": 6.6,
+     "duration": 6.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 50.3,
-      "spriteEndSec": 56.9,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 52.12,
+      "spriteEndSec": 58.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Plain of Jars — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Plain_of_Jars"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "تشامباساك",
@@ -320,15 +361,22 @@
     "ar": {
      "file": "audio/la/region-champasak.opus",
      "webFile": true,
-     "duration": 8.5,
+     "duration": 8.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 56.9,
-      "spriteEndSec": 65.4,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 59.18,
+      "spriteEndSec": 67.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Champasak Grand Hotel — Champasak Grand – official",
+     "url": "https://www.champasakgrand.com/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "خاموان",
@@ -363,15 +411,22 @@
     "ar": {
      "file": "audio/la/region-khammouane.opus",
      "webFile": true,
-     "duration": 6.1,
+     "duration": 6.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 65.4,
-      "spriteEndSec": 71.5,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 68.2,
+      "spriteEndSec": 74.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Konglor Cave — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Konglor_Cave"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "هوافان",
@@ -408,13 +463,20 @@
      "webFile": true,
      "duration": 6.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 71.5,
-      "spriteEndSec": 77.7,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 74.82,
+      "spriteEndSec": 81.02,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Vieng Xai Caves — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vieng_Xai"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "سافاناكيت",
@@ -422,8 +484,8 @@
    "capital": "سافاناكيت",
    "capitalEn": "Savannakhet",
    "about": "ثاني مدن لاوس على ميكونغ بستوبا ثات إينغ هانغ وعمارة استعمارية.",
-   "lat": 16.56,
-   "lng": 104.75,
+   "lat": 16.5703,
+   "lng": 104.7622,
    "tagline": "سافاناكيت على ميكونغ",
    "taglineEn": "Savannakhet on the Mekong",
    "images": [
@@ -451,13 +513,20 @@
      "webFile": true,
      "duration": 6.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 77.7,
-      "spriteEndSec": 84.5,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 81.52,
+      "spriteEndSec": 88.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "That Ing Hang — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/That_Ing_Hang"
+    }
+   ],
+   "coordNote": "نقطة مدينة سافاناكيت الموثقة على الضفة الشرقية لميكونغ — المصدر: https://en.wikipedia.org/wiki/Savannakhet"
   },
   {
    "name": "لوانغ نامثا",
@@ -499,15 +568,30 @@
     "ar": {
      "file": "audio/la/region-luang-namtha.opus",
      "webFile": true,
-     "duration": 7.7,
+     "duration": 7.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 84.5,
-      "spriteEndSec": 92.2,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 88.82,
+      "spriteEndSec": 96.54,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — UNESCO – Laos",
+     "url": "https://whc.unesco.org/en/statesparties/la"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Tourism Laos – official",
+     "url": "https://www.tourismlaos.org/"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Wikipedia – Laos",
+     "url": "https://en.wikipedia.org/wiki/Laos"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -567,11 +651,11 @@
     "ar": {
      "file": "audio/la/la-pha-that-luang.opus",
      "webFile": true,
-     "duration": 21.2,
+     "duration": 21.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 92.2,
-      "spriteEndSec": 113.4,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 97.04,
+      "spriteEndSec": 118.2,
       "spritePublishedInRepo": true
      }
     }
@@ -633,11 +717,11 @@
     "ar": {
      "file": "audio/la/la-patuxai.opus",
      "webFile": true,
-     "duration": 20.0,
+     "duration": 20.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 113.4,
-      "spriteEndSec": 133.4,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 118.7,
+      "spriteEndSec": 138.74,
       "spritePublishedInRepo": true
      }
     }
@@ -699,11 +783,11 @@
     "ar": {
      "file": "audio/la/la-wat-sisaket.opus",
      "webFile": true,
-     "duration": 21.4,
+     "duration": 21.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 133.4,
-      "spriteEndSec": 154.8,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 139.24,
+      "spriteEndSec": 160.68,
       "spritePublishedInRepo": true
      }
     }
@@ -765,11 +849,11 @@
     "ar": {
      "file": "audio/la/la-buddha-park.opus",
      "webFile": true,
-     "duration": 22.8,
+     "duration": 22.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 154.8,
-      "spriteEndSec": 177.6,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 161.18,
+      "spriteEndSec": 183.94,
       "spritePublishedInRepo": true
      }
     }
@@ -831,11 +915,11 @@
     "ar": {
      "file": "audio/la/la-wat-xieng-thong.opus",
      "webFile": true,
-     "duration": 19.6,
+     "duration": 19.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 177.6,
-      "spriteEndSec": 197.2,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 184.44,
+      "spriteEndSec": 204.08,
       "spritePublishedInRepo": true
      }
     }
@@ -897,11 +981,11 @@
     "ar": {
      "file": "audio/la/la-mount-phousi.opus",
      "webFile": true,
-     "duration": 21.4,
+     "duration": 21.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 197.2,
-      "spriteEndSec": 218.6,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 204.58,
+      "spriteEndSec": 225.94,
       "spritePublishedInRepo": true
      }
     }
@@ -963,11 +1047,11 @@
     "ar": {
      "file": "audio/la/la-kuang-si-falls.opus",
      "webFile": true,
-     "duration": 18.2,
+     "duration": 18.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 218.6,
-      "spriteEndSec": 236.8,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 226.44,
+      "spriteEndSec": 244.68,
       "spritePublishedInRepo": true
      }
     }
@@ -1029,11 +1113,11 @@
     "ar": {
      "file": "audio/la/la-pak-ou-caves.opus",
      "webFile": true,
-     "duration": 21.9,
+     "duration": 21.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 236.8,
-      "spriteEndSec": 258.7,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 245.18,
+      "spriteEndSec": 267.1,
       "spritePublishedInRepo": true
      }
     }
@@ -1095,15 +1179,16 @@
     "ar": {
      "file": "audio/la/la-plain-of-jars.opus",
      "webFile": true,
-     "duration": 19.6,
+     "duration": 19.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 258.7,
-      "spriteEndSec": 278.3,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 267.6,
+      "spriteEndSec": 287.24,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "la-wat-phou",
@@ -1144,7 +1229,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Wat_Phou"
+     "url": "https://en.wikipedia.org/wiki/Vat_Phou"
     }
    ],
    "stars": null,
@@ -1161,11 +1246,11 @@
     "ar": {
      "file": "audio/la/la-wat-phou.opus",
      "webFile": true,
-     "duration": 20.9,
+     "duration": 20.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-      "spriteStartSec": 278.3,
-      "spriteEndSec": 299.2,
+      "spriteUrl": "audio/sprites/la-1.opus.b64",
+      "spriteStartSec": 287.74,
+      "spriteEndSec": 308.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1229,13 +1314,14 @@
      "webFile": true,
      "duration": 23.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 23.2,
+      "spriteUrl": "audio/sprites/la-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 23.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "la-konglor-cave",
@@ -1293,11 +1379,11 @@
     "ar": {
      "file": "audio/la/la-konglor-cave.opus",
      "webFile": true,
-     "duration": 19.5,
+     "duration": 19.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-2.opus.b64",
-      "spriteStartSec": 23.2,
-      "spriteEndSec": 42.7,
+      "spriteUrl": "audio/sprites/la-2.opus.b64",
+      "spriteStartSec": 24.0,
+      "spriteEndSec": 43.52,
       "spritePublishedInRepo": true
      }
     }
@@ -1359,11 +1445,11 @@
     "ar": {
      "file": "audio/la/la-vieng-xai-caves.opus",
      "webFile": true,
-     "duration": 22.6,
+     "duration": 22.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-2.opus.b64",
-      "spriteStartSec": 42.7,
-      "spriteEndSec": 65.3,
+      "spriteUrl": "audio/sprites/la-2.opus.b64",
+      "spriteStartSec": 44.02,
+      "spriteEndSec": 66.66,
       "spritePublishedInRepo": true
      }
     }
@@ -1427,9 +1513,9 @@
      "webFile": true,
      "duration": 19.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-2.opus.b64",
-      "spriteStartSec": 65.3,
-      "spriteEndSec": 84.7,
+      "spriteUrl": "audio/sprites/la-2.opus.b64",
+      "spriteStartSec": 67.16,
+      "spriteEndSec": 86.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1491,11 +1577,11 @@
     "ar": {
      "file": "audio/la/la-vang-vieng.opus",
      "webFile": true,
-     "duration": 21.4,
+     "duration": 21.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-2.opus.b64",
-      "spriteStartSec": 84.7,
-      "spriteEndSec": 106.1,
+      "spriteUrl": "audio/sprites/la-2.opus.b64",
+      "spriteStartSec": 87.06,
+      "spriteEndSec": 108.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1557,11 +1643,11 @@
     "ar": {
      "file": "audio/la/la-luang-prabang-old-town.opus",
      "webFile": true,
-     "duration": 23.6,
+     "duration": 23.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-2.opus.b64",
-      "spriteStartSec": 106.1,
-      "spriteEndSec": 129.7,
+      "spriteUrl": "audio/sprites/la-2.opus.b64",
+      "spriteStartSec": 108.92,
+      "spriteEndSec": 132.48,
       "spritePublishedInRepo": true
      }
     }
@@ -1591,7 +1677,14 @@
     "ضمن منطقة فيينتيان",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://autourasia.fr/uploads/Travel-Guide-Laos/centre-laos/700x467-Settha-Palace-Hotel.jpg",
+     "author": "autourasia.fr",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://autourasia.fr/voyage-centre-laos-incontournables-au-centre-du-laos-b1119.html"
+    }
+   ],
    "sources": [
     {
      "name": "Settha Palace – official",
@@ -1612,11 +1705,11 @@
     "ar": {
      "file": "audio/la/la-settha-palace.opus",
      "webFile": true,
-     "duration": 31.1,
+     "duration": 31.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-2.opus.b64",
-      "spriteStartSec": 129.7,
-      "spriteEndSec": 160.8,
+      "spriteUrl": "audio/sprites/la-2.opus.b64",
+      "spriteStartSec": 132.98,
+      "spriteEndSec": 164.1,
       "spritePublishedInRepo": true
      }
     }
@@ -1672,11 +1765,11 @@
     "ar": {
      "file": "audio/la/la-crowne-plaza-vientiane.opus",
      "webFile": true,
-     "duration": 29.9,
+     "duration": 29.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-2.opus.b64",
-      "spriteStartSec": 160.8,
-      "spriteEndSec": 190.7,
+      "spriteUrl": "audio/sprites/la-2.opus.b64",
+      "spriteStartSec": 164.6,
+      "spriteEndSec": 194.52,
       "spritePublishedInRepo": true
      }
     }
@@ -1732,11 +1825,11 @@
     "ar": {
      "file": "audio/la/la-amantaka.opus",
      "webFile": true,
-     "duration": 30.3,
+     "duration": 30.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-2.opus.b64",
-      "spriteStartSec": 190.7,
-      "spriteEndSec": 221.0,
+      "spriteUrl": "audio/sprites/la-2.opus.b64",
+      "spriteStartSec": 195.02,
+      "spriteEndSec": 225.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1764,7 +1857,14 @@
     "ضمن منطقة لوانغ برابانغ",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://d19lgisewk9l6l.cloudfront.net/assetbank/Sofitel_Luang_Prabang_-_Exterior_shot_Swimming_pool_672443.jpg",
+     "author": "www.theluxuryholidaycompany.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.theluxuryholidaycompany.com/destinations/asia/laos/accommodation/sofitel-luang-prabang-168317"
+    }
+   ],
    "sources": [
     {
      "name": "Sofitel – Luang Prabang",
@@ -1787,9 +1887,9 @@
      "webFile": true,
      "duration": 30.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-2.opus.b64",
-      "spriteStartSec": 221.0,
-      "spriteEndSec": 251.2,
+      "spriteUrl": "audio/sprites/la-2.opus.b64",
+      "spriteStartSec": 225.84,
+      "spriteEndSec": 256.04,
       "spritePublishedInRepo": true
      }
     }
@@ -1817,7 +1917,14 @@
     "ضمن منطقة لوانغ برابانغ",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.hotelplease.co/cuts/profile_display-0d146f39/hotels/3824/corpus/1e8dca896b6770d5b50a4a2fa755e8faf5bb54759308dfec2875d8a09750c6d4/447d039732c3c9f9283c326a2cb80da09d9256420b07a9c6692e9a1170ac2487.webp",
+     "author": "hotelplease.co",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://hotelplease.co/rosewood-luang-prabang-3824"
+    }
+   ],
    "sources": [
     {
      "name": "Rosewood – Luang Prabang",
@@ -1838,15 +1945,16 @@
     "ar": {
      "file": "audio/la/la-rosewood-luang-prabang.opus",
      "webFile": true,
-     "duration": 32.1,
+     "duration": 32.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-2.opus.b64",
-      "spriteStartSec": 251.2,
-      "spriteEndSec": 283.3,
+      "spriteUrl": "audio/sprites/la-2.opus.b64",
+      "spriteStartSec": 256.54,
+      "spriteEndSec": 288.66,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "la-3-nagas",
@@ -1900,9 +2008,9 @@
      "webFile": true,
      "duration": 32.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 32.8,
+      "spriteUrl": "audio/sprites/la-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 33.1,
       "spritePublishedInRepo": true
      }
     }
@@ -1930,7 +2038,14 @@
     "ضمن منطقة تشامباساك",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://photos.hotelbeds.com/giata/original/31/315891/315891a_hb_a_002.jpg",
+     "author": "stworld.jp",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://stworld.jp/area/laos/hotel/pakse/CPMK"
+    }
+   ],
    "sources": [
     {
      "name": "Champasak Grand – official",
@@ -1951,11 +2066,11 @@
     "ar": {
      "file": "audio/la/la-champasak-grand.opus",
      "webFile": true,
-     "duration": 29.7,
+     "duration": 29.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-3.opus.b64",
-      "spriteStartSec": 32.8,
-      "spriteEndSec": 62.5,
+      "spriteUrl": "audio/sprites/la-3.opus.b64",
+      "spriteStartSec": 33.6,
+      "spriteEndSec": 63.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1987,7 +2102,14 @@
     "مطبخ لاوسي حديث",
     "يُنصح بالتحقق من ساعات العمل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://images.happycow.net/venues/1024/19/10/hcmp191077_802082.jpeg",
+     "author": "www.happycow.net",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.happycow.net/reviews/mini-makphet-vientiane-191077"
+    }
+   ],
    "sources": [
     {
      "name": "Friends International – Makphet",
@@ -2010,11 +2132,11 @@
     "ar": {
      "file": "audio/la/la-makphet.opus",
      "webFile": true,
-     "duration": 28.6,
+     "duration": 28.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-3.opus.b64",
-      "spriteStartSec": 62.5,
-      "spriteEndSec": 91.1,
+      "spriteUrl": "audio/sprites/la-3.opus.b64",
+      "spriteStartSec": 63.78,
+      "spriteEndSec": 92.34,
       "spritePublishedInRepo": true
      }
     }
@@ -2044,7 +2166,14 @@
     "مطبخ لاوسي تقليدي",
     "يُنصح بالتحقق من ساعات العمل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://andrestgt.github.io/photos/laos/luang-prabang/tamarind-1.jpg",
+     "author": "andrestgt.github.io",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://andrestgt.github.io/food/laos/luang-prabang/restaurants/tamarind/"
+    }
+   ],
    "sources": [
     {
      "name": "Tamarind – official",
@@ -2067,11 +2196,11 @@
     "ar": {
      "file": "audio/la/la-tamarind-luang-prabang.opus",
      "webFile": true,
-     "duration": 28.4,
+     "duration": 28.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-3.opus.b64",
-      "spriteStartSec": 91.1,
-      "spriteEndSec": 119.5,
+      "spriteUrl": "audio/sprites/la-3.opus.b64",
+      "spriteStartSec": 92.84,
+      "spriteEndSec": 121.28,
       "spritePublishedInRepo": true
      }
     }
@@ -2101,7 +2230,14 @@
     "مطبخ فرنسي لاوسي",
     "يُنصح بالتحقق من ساعات العمل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://media.evendo.com/locations-resized/RestaurantImages/1200x886/14f25fa9-d3b7-445c-b5ff-c50f1945f7cc",
+     "author": "evendo.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://evendo.com/locations/laos/khammouane-limestone-forest/restaurant/l-elephant"
+    }
+   ],
    "sources": [
     {
      "name": "L'Éléphant – official",
@@ -2124,26 +2260,27 @@
     "ar": {
      "file": "audio/la/la-le-elephant.opus",
      "webFile": true,
-     "duration": 28.4,
+     "duration": 28.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-3.opus.b64",
-      "spriteStartSec": 119.5,
-      "spriteEndSec": 147.9,
+      "spriteUrl": "audio/sprites/la-3.opus.b64",
+      "spriteStartSec": 121.78,
+      "spriteEndSec": 150.22,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "imageNote": "الصورة الحالية مكسورة (404 من media.evendo.com، فُحص 2026-12-21) ولا بديل موثق في ملف الإصلاحات؛ المكان باقٍ ظاهراً بانتظار صورة موثقة/قرار اسامه."
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/la/country.opus",
    "webFile": true,
-   "duration": 31.1,
+   "duration": 31.12,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/la-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 31.1,
+    "spriteUrl": "audio/sprites/la-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 31.42,
     "spritePublishedInRepo": true
    }
   }

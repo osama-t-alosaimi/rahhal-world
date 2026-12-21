@@ -170,15 +170,21 @@
     "ar": {
      "file": "audio/it/region-lazio.opus",
      "webFile": true,
-     "duration": 11.8,
+     "duration": 11.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
-      "spriteStartSec": 28.3,
-      "spriteEndSec": 40.1,
+      "spriteUrl": "audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 29.04,
+      "spriteEndSec": 40.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "La Pergola — MICHELIN Guide Italy 2026",
+     "url": "https://dgaddcosprod.blob.core.windows.net/cxf-corporate/attachments/brguk4ogk65u1xudxul2n6x4-20251120-pr-michelinguide-italy-2026.pdf"
+    }
+   ]
   },
   {
    "name": "فينيتو",
@@ -229,13 +235,19 @@
      "webFile": true,
      "duration": 11.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
-      "spriteStartSec": 40.1,
-      "spriteEndSec": 51.5,
+      "spriteUrl": "audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 41.3,
+      "spriteEndSec": 52.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Le Calandre — MICHELIN Guide Italy 2026",
+     "url": "https://dgaddcosprod.blob.core.windows.net/cxf-corporate/attachments/brguk4ogk65u1xudxul2n6x4-20251120-pr-michelinguide-italy-2026.pdf"
+    }
+   ]
   },
   {
    "name": "توسكانا",
@@ -286,13 +298,27 @@
      "webFile": true,
      "duration": 11.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
-      "spriteStartSec": 51.5,
-      "spriteEndSec": 63.3,
+      "spriteUrl": "audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 53.2,
+      "spriteEndSec": 65.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Florence Cathedral — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Florence_Cathedral"
+    },
+    {
+     "name": "Leaning Tower of Pisa — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+    },
+    {
+     "name": "Piazza del Campo — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Piazza_del_Campo"
+    }
+   ]
   },
   {
    "name": "لومبارديا",
@@ -341,15 +367,21 @@
     "ar": {
      "file": "audio/it/region-lombardy.opus",
      "webFile": true,
-     "duration": 11.1,
+     "duration": 11.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
-      "spriteStartSec": 63.3,
-      "spriteEndSec": 74.4,
+      "spriteUrl": "audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 65.5,
+      "spriteEndSec": 76.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Enrico Bartolini al Mudec — MICHELIN Guide Italy 2026",
+     "url": "https://dgaddcosprod.blob.core.windows.net/cxf-corporate/attachments/brguk4ogk65u1xudxul2n6x4-20251120-pr-michelinguide-italy-2026.pdf"
+    }
+   ]
   },
   {
    "name": "كامبانيا",
@@ -398,15 +430,33 @@
     "ar": {
      "file": "audio/it/region-campania.opus",
      "webFile": true,
-     "duration": 9.2,
+     "duration": 9.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
-      "spriteStartSec": 74.4,
-      "spriteEndSec": 83.6,
+      "spriteUrl": "audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 77.08,
+      "spriteEndSec": 86.2,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Pompeii — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pompeii"
+    },
+    {
+     "name": "Positano — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Positano"
+    },
+    {
+     "name": "Grand Hotel Vesuvio — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Grand_Hotel_Vesuvio"
+    },
+    {
+     "name": "Grand Hotel Excelsior Vittoria — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Grand_Hotel_Excelsior_Vittoria"
+    }
+   ]
   },
   {
    "name": "ليغوريا",
@@ -455,15 +505,21 @@
     "ar": {
      "file": "audio/it/region-liguria.opus",
      "webFile": true,
-     "duration": 9.8,
+     "duration": 9.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
-      "spriteStartSec": 83.6,
-      "spriteEndSec": 93.4,
+      "spriteUrl": "audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 86.7,
+      "spriteEndSec": 96.46,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Manarola — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Manarola"
+    }
+   ]
   },
   {
    "name": "ترينتينو جنوب تيرول",
@@ -512,15 +568,21 @@
     "ar": {
      "file": "audio/it/region-trentino-south-tyrol.opus",
      "webFile": true,
-     "duration": 13.5,
+     "duration": 13.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
-      "spriteStartSec": 93.4,
-      "spriteEndSec": 106.9,
+      "spriteUrl": "audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 96.96,
+      "spriteEndSec": 110.4,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Tre Cime di Lavaredo — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tre_Cime_di_Lavaredo"
+    }
+   ]
   },
   {
    "name": "صقلية",
@@ -569,15 +631,21 @@
     "ar": {
      "file": "audio/it/region-sicily.opus",
      "webFile": true,
-     "duration": 11.7,
+     "duration": 11.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
-      "spriteStartSec": 106.9,
-      "spriteEndSec": 118.6,
+      "spriteUrl": "audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 110.9,
+      "spriteEndSec": 122.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Valley of the Temples — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Valley_of_the_Temples"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -637,11 +705,11 @@
     "ar": {
      "file": "audio/it/it-colosseum.opus",
      "webFile": true,
-     "duration": 25.1,
+     "duration": 25.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
-      "spriteStartSec": 118.6,
-      "spriteEndSec": 143.7,
+      "spriteUrl": "audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 123.08,
+      "spriteEndSec": 148.16,
       "spritePublishedInRepo": true
      }
     }
@@ -703,11 +771,11 @@
     "ar": {
      "file": "audio/it/it-roman-forum.opus",
      "webFile": true,
-     "duration": 22.5,
+     "duration": 22.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
-      "spriteStartSec": 143.7,
-      "spriteEndSec": 166.2,
+      "spriteUrl": "audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 148.66,
+      "spriteEndSec": 171.1,
       "spritePublishedInRepo": true
      }
     }
@@ -771,9 +839,9 @@
      "webFile": true,
      "duration": 23.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
-      "spriteStartSec": 166.2,
-      "spriteEndSec": 189.6,
+      "spriteUrl": "audio/sprites/it-1.opus.b64",
+      "spriteStartSec": 171.6,
+      "spriteEndSec": 195.0,
       "spritePublishedInRepo": true
      }
     }
@@ -835,11 +903,11 @@
     "ar": {
      "file": "audio/it/it-st-marks-basilica.opus",
      "webFile": true,
-     "duration": 24.1,
+     "duration": 24.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 24.1,
+      "spriteUrl": "audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 24.34,
       "spritePublishedInRepo": true
      }
     }
@@ -901,11 +969,11 @@
     "ar": {
      "file": "audio/it/it-grand-canal-venice.opus",
      "webFile": true,
-     "duration": 20.8,
+     "duration": 20.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
-      "spriteStartSec": 24.1,
-      "spriteEndSec": 44.9,
+      "spriteUrl": "audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 24.84,
+      "spriteEndSec": 45.6,
       "spritePublishedInRepo": true
      }
     }
@@ -967,11 +1035,11 @@
     "ar": {
      "file": "audio/it/it-florence-cathedral.opus",
      "webFile": true,
-     "duration": 22.8,
+     "duration": 22.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
-      "spriteStartSec": 44.9,
-      "spriteEndSec": 67.7,
+      "spriteUrl": "audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 46.1,
+      "spriteEndSec": 68.86,
       "spritePublishedInRepo": true
      }
     }
@@ -1033,11 +1101,11 @@
     "ar": {
      "file": "audio/it/it-leaning-tower-pisa.opus",
      "webFile": true,
-     "duration": 23.7,
+     "duration": 23.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
-      "spriteStartSec": 67.7,
-      "spriteEndSec": 91.4,
+      "spriteUrl": "audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 69.36,
+      "spriteEndSec": 93.04,
       "spritePublishedInRepo": true
      }
     }
@@ -1099,11 +1167,11 @@
     "ar": {
      "file": "audio/it/it-piazza-del-campo.opus",
      "webFile": true,
-     "duration": 23.3,
+     "duration": 23.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
-      "spriteStartSec": 91.4,
-      "spriteEndSec": 114.7,
+      "spriteUrl": "audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 93.54,
+      "spriteEndSec": 116.78,
       "spritePublishedInRepo": true
      }
     }
@@ -1165,11 +1233,11 @@
     "ar": {
      "file": "audio/it/it-milan-cathedral.opus",
      "webFile": true,
-     "duration": 22.4,
+     "duration": 22.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
-      "spriteStartSec": 114.7,
-      "spriteEndSec": 137.1,
+      "spriteUrl": "audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 117.28,
+      "spriteEndSec": 139.64,
       "spritePublishedInRepo": true
      }
     }
@@ -1233,9 +1301,9 @@
      "webFile": true,
      "duration": 21.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
-      "spriteStartSec": 137.1,
-      "spriteEndSec": 158.3,
+      "spriteUrl": "audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 140.14,
+      "spriteEndSec": 161.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1297,11 +1365,11 @@
     "ar": {
      "file": "audio/it/it-pompeii.opus",
      "webFile": true,
-     "duration": 23.8,
+     "duration": 23.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
-      "spriteStartSec": 158.3,
-      "spriteEndSec": 182.1,
+      "spriteUrl": "audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 161.84,
+      "spriteEndSec": 185.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1363,11 +1431,11 @@
     "ar": {
      "file": "audio/it/it-positano.opus",
      "webFile": true,
-     "duration": 24.1,
+     "duration": 24.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
-      "spriteStartSec": 182.1,
-      "spriteEndSec": 206.2,
+      "spriteUrl": "audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 186.06,
+      "spriteEndSec": 210.1,
       "spritePublishedInRepo": true
      }
     }
@@ -1429,11 +1497,11 @@
     "ar": {
      "file": "audio/it/it-manarola.opus",
      "webFile": true,
-     "duration": 23.1,
+     "duration": 23.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
-      "spriteStartSec": 206.2,
-      "spriteEndSec": 229.3,
+      "spriteUrl": "audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 210.6,
+      "spriteEndSec": 233.68,
       "spritePublishedInRepo": true
      }
     }
@@ -1495,11 +1563,11 @@
     "ar": {
      "file": "audio/it/it-tre-cime.opus",
      "webFile": true,
-     "duration": 22.7,
+     "duration": 22.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
-      "spriteStartSec": 229.3,
-      "spriteEndSec": 252.0,
+      "spriteUrl": "audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 234.18,
+      "spriteEndSec": 256.82,
       "spritePublishedInRepo": true
      }
     }
@@ -1563,9 +1631,9 @@
      "webFile": true,
      "duration": 22.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-2.opus.b64",
-      "spriteStartSec": 252.0,
-      "spriteEndSec": 274.2,
+      "spriteUrl": "audio/sprites/it-2.opus.b64",
+      "spriteStartSec": 257.32,
+      "spriteEndSec": 279.52,
       "spritePublishedInRepo": true
      }
     }
@@ -1623,11 +1691,11 @@
     "ar": {
      "file": "audio/it/it-hotel-danieli.opus",
      "webFile": true,
-     "duration": 28.0,
+     "duration": 27.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 28.0,
+      "spriteUrl": "audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 28.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1683,11 +1751,11 @@
     "ar": {
      "file": "audio/it/it-hotel-cipriani.opus",
      "webFile": true,
-     "duration": 27.4,
+     "duration": 27.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
-      "spriteStartSec": 28.0,
-      "spriteEndSec": 55.4,
+      "spriteUrl": "audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 28.72,
+      "spriteEndSec": 56.08,
       "spritePublishedInRepo": true
      }
     }
@@ -1743,11 +1811,11 @@
     "ar": {
      "file": "audio/it/it-hotel-hassler.opus",
      "webFile": true,
-     "duration": 26.3,
+     "duration": 26.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
-      "spriteStartSec": 55.4,
-      "spriteEndSec": 81.7,
+      "spriteUrl": "audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 56.58,
+      "spriteEndSec": 82.86,
       "spritePublishedInRepo": true
      }
     }
@@ -1803,11 +1871,11 @@
     "ar": {
      "file": "audio/it/it-grand-hotel-milan.opus",
      "webFile": true,
-     "duration": 27.5,
+     "duration": 27.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
-      "spriteStartSec": 81.7,
-      "spriteEndSec": 109.2,
+      "spriteUrl": "audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 83.36,
+      "spriteEndSec": 110.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1865,9 +1933,9 @@
      "webFile": true,
      "duration": 28.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
-      "spriteStartSec": 109.2,
-      "spriteEndSec": 137.6,
+      "spriteUrl": "audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 111.34,
+      "spriteEndSec": 139.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1923,11 +1991,11 @@
     "ar": {
      "file": "audio/it/it-excelsior-vittoria.opus",
      "webFile": true,
-     "duration": 31.4,
+     "duration": 31.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
-      "spriteStartSec": 137.6,
-      "spriteEndSec": 169.0,
+      "spriteUrl": "audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 140.24,
+      "spriteEndSec": 171.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1983,11 +2051,11 @@
     "ar": {
      "file": "audio/it/it-grand-hotel-tremezzo.opus",
      "webFile": true,
-     "duration": 29.1,
+     "duration": 29.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
-      "spriteStartSec": 169.0,
-      "spriteEndSec": 198.1,
+      "spriteUrl": "audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 172.06,
+      "spriteEndSec": 201.14,
       "spritePublishedInRepo": true
      }
     }
@@ -2049,11 +2117,11 @@
     "ar": {
      "file": "audio/it/it-enrico-bartolini-al-mudec-milan.opus",
      "webFile": true,
-     "duration": 39.1,
+     "duration": 39.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
-      "spriteStartSec": 198.1,
-      "spriteEndSec": 237.2,
+      "spriteUrl": "audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 201.64,
+      "spriteEndSec": 240.68,
       "spritePublishedInRepo": true
      }
     }
@@ -2113,11 +2181,11 @@
     "ar": {
      "file": "audio/it/it-le-calandre-rubano.opus",
      "webFile": true,
-     "duration": 32.4,
+     "duration": 32.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
-      "spriteStartSec": 237.2,
-      "spriteEndSec": 269.6,
+      "spriteUrl": "audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 241.18,
+      "spriteEndSec": 273.54,
       "spritePublishedInRepo": true
      }
     }
@@ -2147,7 +2215,14 @@
     "المطبخ: مطبخ متوسطي",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.fodors.com/wp-content/uploads/2018/03/Italy-Michelin-Restaurants-La-Pergola-3.jpg",
+     "author": "www.fodors.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.fodors.com/world/europe/italy/experiences/news/photos/eating-at-italys-michelin-starred-restaurants-left-me-fat-broke-and-seeing-god"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Italy 2026",
@@ -2170,11 +2245,11 @@
     "ar": {
      "file": "audio/it/it-la-pergola-rome.opus",
      "webFile": true,
-     "duration": 32.4,
+     "duration": 32.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-3.opus.b64",
-      "spriteStartSec": 269.6,
-      "spriteEndSec": 302.0,
+      "spriteUrl": "audio/sprites/it-3.opus.b64",
+      "spriteStartSec": 274.04,
+      "spriteEndSec": 306.4,
       "spritePublishedInRepo": true
      }
     }
@@ -2185,11 +2260,11 @@
   "ar": {
    "file": "audio/it/country.opus",
    "webFile": true,
-   "duration": 28.3,
+   "duration": 28.24,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/it-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 28.3,
+    "spriteUrl": "audio/sprites/it-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 28.54,
     "spritePublishedInRepo": true
    }
   }

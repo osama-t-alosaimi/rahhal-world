@@ -172,13 +172,32 @@
      "webFile": true,
      "duration": 9.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 34.9,
-      "spriteEndSec": 44.3,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 35.68,
+      "spriteEndSec": 45.08,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Taj Tashi, Thimphu — Taj Hotels – Taj Tashi",
+     "url": "https://www.tajhotels.com/en-in/hotels/taj-tashi-bhutan/"
+    },
+    {
+     "name": "Le Meridien Thimphu — Marriott – Le Meridien Thimphu",
+     "url": "https://www.marriott.com/en-us/hotels/pbhmd-le-meridien-thimphu/overview/"
+    },
+    {
+     "name": "Terma Linca Resort & Spa — Terma Linca – official",
+     "url": "https://www.termalinca.com/"
+    },
+    {
+     "name": "Babesa Village Restaurant — Daily Bhutan – Thimphu restaurants",
+     "url": "https://www.dailybhutan.com/article/most-popular-restaurants-in-thimphu"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بارو",
@@ -227,15 +246,30 @@
     "ar": {
      "file": "audio/bt/region-paro.opus",
      "webFile": true,
-     "duration": 8.1,
+     "duration": 8.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 44.3,
-      "spriteEndSec": 52.4,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 45.58,
+      "spriteEndSec": 53.66,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Zhiwa Ling Heritage, Paro — Zhiwa Ling – official",
+     "url": "https://www.zhiwalinghotel.com/"
+    },
+    {
+     "name": "COMO Uma Paro — COMO Hotels – Uma Paro",
+     "url": "https://www.comohotels.com/bhutan/como-uma-paro"
+    },
+    {
+     "name": "Amankora Paro — Aman – Amankora",
+     "url": "https://www.aman.com/resorts/amankora"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بوناخا",
@@ -272,13 +306,20 @@
      "webFile": true,
      "duration": 7.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 52.4,
-      "spriteEndSec": 59.8,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 54.16,
+      "spriteEndSec": 61.56,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Dhensa Boutique Resort, Punakha — Dhensa – official",
+     "url": "https://www.dhensa.com/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بومثانغ",
@@ -320,15 +361,26 @@
     "ar": {
      "file": "audio/bt/region-bumthang.opus",
      "webFile": true,
-     "duration": 6.6,
+     "duration": 6.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 59.8,
-      "spriteEndSec": 66.4,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 62.06,
+      "spriteEndSec": 68.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Jampa Lhakhang — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jampa_Lhakhang"
+    },
+    {
+     "name": "Kurjey Lhakhang — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kurjey_Lhakhang"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "ترونغسا",
@@ -363,15 +415,22 @@
     "ar": {
      "file": "audio/bt/region-trongsa.opus",
      "webFile": true,
-     "duration": 7.1,
+     "duration": 7.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 66.4,
-      "spriteEndSec": 73.5,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 69.2,
+      "spriteEndSec": 76.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Trongsa Dzong — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Trongsa_Dzong"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "وانغدو فودرانغ",
@@ -406,15 +465,22 @@
     "ar": {
      "file": "audio/bt/region-wangdue-phodrang.opus",
      "webFile": true,
-     "duration": 7.4,
+     "duration": 7.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 73.5,
-      "spriteEndSec": 80.9,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 76.78,
+      "spriteEndSec": 84.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Gangteng Monastery and Phobjikha Valley — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gangteng_Monastery"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "ها",
@@ -449,15 +515,22 @@
     "ar": {
      "file": "audio/bt/region-haa.opus",
      "webFile": true,
-     "duration": 7.3,
+     "duration": 7.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 80.9,
-      "spriteEndSec": 88.2,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 84.64,
+      "spriteEndSec": 91.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Haa Valley — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Haa_Valley"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "تراشيغانغ",
@@ -492,15 +565,22 @@
     "ar": {
      "file": "audio/bt/region-trashigang.opus",
      "webFile": true,
-     "duration": 6.8,
+     "duration": 6.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 88.2,
-      "spriteEndSec": 95.0,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 92.46,
+      "spriteEndSec": 99.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Trashigang Dzong — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Trashigang"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -560,11 +640,11 @@
     "ar": {
      "file": "audio/bt/bt-tigers-nest.opus",
      "webFile": true,
-     "duration": 23.8,
+     "duration": 23.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 95.0,
-      "spriteEndSec": 118.8,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 99.8,
+      "spriteEndSec": 123.64,
       "spritePublishedInRepo": true
      }
     }
@@ -626,11 +706,11 @@
     "ar": {
      "file": "audio/bt/bt-rinpung-dzong.opus",
      "webFile": true,
-     "duration": 22.0,
+     "duration": 21.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 118.8,
-      "spriteEndSec": 140.8,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 124.14,
+      "spriteEndSec": 146.1,
       "spritePublishedInRepo": true
      }
     }
@@ -692,11 +772,11 @@
     "ar": {
      "file": "audio/bt/bt-kyichu-lhakhang.opus",
      "webFile": true,
-     "duration": 22.1,
+     "duration": 22.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 140.8,
-      "spriteEndSec": 162.9,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 146.6,
+      "spriteEndSec": 168.68,
       "spritePublishedInRepo": true
      }
     }
@@ -760,9 +840,9 @@
      "webFile": true,
      "duration": 21.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 162.9,
-      "spriteEndSec": 184.7,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 169.18,
+      "spriteEndSec": 190.98,
       "spritePublishedInRepo": true
      }
     }
@@ -824,11 +904,11 @@
     "ar": {
      "file": "audio/bt/bt-punakha-dzong.opus",
      "webFile": true,
-     "duration": 20.9,
+     "duration": 20.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 184.7,
-      "spriteEndSec": 205.6,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 191.48,
+      "spriteEndSec": 212.4,
       "spritePublishedInRepo": true
      }
     }
@@ -890,11 +970,11 @@
     "ar": {
      "file": "audio/bt/bt-buddha-dordenma.opus",
      "webFile": true,
-     "duration": 23.6,
+     "duration": 23.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 205.6,
-      "spriteEndSec": 229.2,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 212.9,
+      "spriteEndSec": 236.46,
       "spritePublishedInRepo": true
      }
     }
@@ -956,11 +1036,11 @@
     "ar": {
      "file": "audio/bt/bt-memorial-chorten.opus",
      "webFile": true,
-     "duration": 19.8,
+     "duration": 19.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 229.2,
-      "spriteEndSec": 249.0,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 236.96,
+      "spriteEndSec": 256.8,
       "spritePublishedInRepo": true
      }
     }
@@ -1022,11 +1102,11 @@
     "ar": {
      "file": "audio/bt/bt-tashichho-dzong.opus",
      "webFile": true,
-     "duration": 23.3,
+     "duration": 23.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 249.0,
-      "spriteEndSec": 272.3,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 257.3,
+      "spriteEndSec": 280.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1088,11 +1168,11 @@
     "ar": {
      "file": "audio/bt/bt-dochula-pass.opus",
      "webFile": true,
-     "duration": 23.2,
+     "duration": 23.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-      "spriteStartSec": 272.3,
-      "spriteEndSec": 295.5,
+      "spriteUrl": "audio/sprites/bt-1.opus.b64",
+      "spriteStartSec": 281.12,
+      "spriteEndSec": 304.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1154,11 +1234,11 @@
     "ar": {
      "file": "audio/bt/bt-trongsa-dzong.opus",
      "webFile": true,
-     "duration": 21.0,
+     "duration": 20.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 21.0,
+      "spriteUrl": "audio/sprites/bt-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 21.26,
       "spritePublishedInRepo": true
      }
     }
@@ -1203,7 +1283,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Jambay_Lhakhang"
+     "url": "https://en.wikipedia.org/wiki/Jampa_Lhakhang"
     }
    ],
    "stars": null,
@@ -1220,11 +1300,11 @@
     "ar": {
      "file": "audio/bt/bt-jambay-lhakhang.opus",
      "webFile": true,
-     "duration": 21.2,
+     "duration": 21.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-2.opus.b64",
-      "spriteStartSec": 21.0,
-      "spriteEndSec": 42.2,
+      "spriteUrl": "audio/sprites/bt-2.opus.b64",
+      "spriteStartSec": 21.76,
+      "spriteEndSec": 43.0,
       "spritePublishedInRepo": true
      }
     }
@@ -1286,11 +1366,11 @@
     "ar": {
      "file": "audio/bt/bt-kurjey-lhakhang.opus",
      "webFile": true,
-     "duration": 21.4,
+     "duration": 21.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-2.opus.b64",
-      "spriteStartSec": 42.2,
-      "spriteEndSec": 63.6,
+      "spriteUrl": "audio/sprites/bt-2.opus.b64",
+      "spriteStartSec": 43.5,
+      "spriteEndSec": 64.86,
       "spritePublishedInRepo": true
      }
     }
@@ -1335,7 +1415,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Gangtey_Monastery"
+     "url": "https://en.wikipedia.org/wiki/Gangteng_Monastery"
     }
    ],
    "stars": null,
@@ -1352,11 +1432,11 @@
     "ar": {
      "file": "audio/bt/bt-gangtey-monastery.opus",
      "webFile": true,
-     "duration": 24.6,
+     "duration": 24.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-2.opus.b64",
-      "spriteStartSec": 63.6,
-      "spriteEndSec": 88.2,
+      "spriteUrl": "audio/sprites/bt-2.opus.b64",
+      "spriteStartSec": 65.36,
+      "spriteEndSec": 89.92,
       "spritePublishedInRepo": true
      }
     }
@@ -1418,11 +1498,11 @@
     "ar": {
      "file": "audio/bt/bt-haa-valley.opus",
      "webFile": true,
-     "duration": 23.3,
+     "duration": 23.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-2.opus.b64",
-      "spriteStartSec": 88.2,
-      "spriteEndSec": 111.5,
+      "spriteUrl": "audio/sprites/bt-2.opus.b64",
+      "spriteStartSec": 90.42,
+      "spriteEndSec": 113.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1486,9 +1566,9 @@
      "webFile": true,
      "duration": 19.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-2.opus.b64",
-      "spriteStartSec": 111.5,
-      "spriteEndSec": 130.9,
+      "spriteUrl": "audio/sprites/bt-2.opus.b64",
+      "spriteStartSec": 114.24,
+      "spriteEndSec": 133.64,
       "spritePublishedInRepo": true
      }
     }
@@ -1533,7 +1613,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Mount_Jomolhari"
+     "url": "https://en.wikipedia.org/wiki/Jomolhari"
     }
    ],
    "stars": null,
@@ -1550,11 +1630,11 @@
     "ar": {
      "file": "audio/bt/bt-jomolhari-view.opus",
      "webFile": true,
-     "duration": 22.6,
+     "duration": 22.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-2.opus.b64",
-      "spriteStartSec": 130.9,
-      "spriteEndSec": 153.5,
+      "spriteUrl": "audio/sprites/bt-2.opus.b64",
+      "spriteStartSec": 134.14,
+      "spriteEndSec": 156.78,
       "spritePublishedInRepo": true
      }
     }
@@ -1614,9 +1694,9 @@
      "webFile": true,
      "duration": 27.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-2.opus.b64",
-      "spriteStartSec": 153.5,
-      "spriteEndSec": 181.1,
+      "spriteUrl": "audio/sprites/bt-2.opus.b64",
+      "spriteStartSec": 157.28,
+      "spriteEndSec": 184.88,
       "spritePublishedInRepo": true
      }
     }
@@ -1644,7 +1724,14 @@
     "ضمن منطقة تيمبو",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://onebhutan.com/assets/images/imageSlider/Thimphu/le/W/2.jpg",
+     "author": "onebhutan.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://onebhutan.com/mle-meridien-thimphu"
+    }
+   ],
    "sources": [
     {
      "name": "Marriott – Le Meridien Thimphu",
@@ -1667,9 +1754,9 @@
      "webFile": true,
      "duration": 29.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-2.opus.b64",
-      "spriteStartSec": 181.1,
-      "spriteEndSec": 210.7,
+      "spriteUrl": "audio/sprites/bt-2.opus.b64",
+      "spriteStartSec": 185.38,
+      "spriteEndSec": 214.98,
       "spritePublishedInRepo": true
      }
     }
@@ -1697,7 +1784,14 @@
     "ضمن منطقة تيمبو",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://dcvrfpttsu6tk.cloudfront.net/images/hotel/images/2024-10-22-11-51-53-6717448122dfa-2.jpg",
+     "author": "staging.boutindia.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://staging.boutindia.com/hotel/terma-linca-resort-spa"
+    }
+   ],
    "sources": [
     {
      "name": "Terma Linca – official",
@@ -1718,15 +1812,16 @@
     "ar": {
      "file": "audio/bt/bt-terma-linca.opus",
      "webFile": true,
-     "duration": 27.0,
+     "duration": 27.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-2.opus.b64",
-      "spriteStartSec": 210.7,
-      "spriteEndSec": 237.7,
+      "spriteUrl": "audio/sprites/bt-2.opus.b64",
+      "spriteStartSec": 215.48,
+      "spriteEndSec": 242.52,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bt-zhiwa-ling-paro",
@@ -1750,7 +1845,14 @@
     "ضمن منطقة بارو",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://img.easemytrip.com/EMTHotel-1590897/32/a/lg/24912979_42.jpg",
+     "author": "www.easemytrip.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.easemytrip.com/hotels/zhiwa-ling-heritage-1590897/"
+    }
+   ],
    "sources": [
     {
      "name": "Zhiwa Ling – official",
@@ -1771,15 +1873,16 @@
     "ar": {
      "file": "audio/bt/bt-zhiwa-ling-paro.opus",
      "webFile": true,
-     "duration": 29.5,
+     "duration": 29.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-2.opus.b64",
-      "spriteStartSec": 237.7,
-      "spriteEndSec": 267.2,
+      "spriteUrl": "audio/sprites/bt-2.opus.b64",
+      "spriteStartSec": 243.02,
+      "spriteEndSec": 272.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bt-como-uma-paro",
@@ -1803,7 +1906,14 @@
     "ضمن منطقة بارو",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.mahlatini.com/_2400x1350_crop_center-center_none/11375018/Como-Uma-Paro-hero.webp",
+     "author": "www.mahlatini.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.mahlatini.com/bhutan/paro/como-uma-paro"
+    }
+   ],
    "sources": [
     {
      "name": "COMO Hotels – Uma Paro",
@@ -1826,13 +1936,14 @@
      "webFile": true,
      "duration": 26.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-2.opus.b64",
-      "spriteStartSec": 267.2,
-      "spriteEndSec": 293.2,
+      "spriteUrl": "audio/sprites/bt-2.opus.b64",
+      "spriteStartSec": 273.0,
+      "spriteEndSec": 299.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bt-amankora-paro",
@@ -1856,7 +1967,14 @@
     "ضمن منطقة بارو",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://anbuviajes.com/wp-content/uploads/2024/07/Los-mejores-hoteles-en-Butan-Amankora-Paro-01-2048x1536.jpg",
+     "author": "anbuviajes.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://anbuviajes.com/los-mejores-hoteles-en-butan/"
+    }
+   ],
    "sources": [
     {
      "name": "Aman – Amankora",
@@ -1877,11 +1995,11 @@
     "ar": {
      "file": "audio/bt/bt-amankora-paro.opus",
      "webFile": true,
-     "duration": 28.2,
+     "duration": 28.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 28.2,
+      "spriteUrl": "audio/sprites/bt-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 28.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1909,7 +2027,14 @@
     "ضمن منطقة بوناخا",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://data.tibettravel.org/assets/images/bhutan/dhensa-boutique-resort%2C-punakha.jpg",
+     "author": "www.tibettravel.org",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.tibettravel.org/bhutan-tour/top-luxury-hotels-in-bhutan.html"
+    }
+   ],
    "sources": [
     {
      "name": "Dhensa – official",
@@ -1930,15 +2055,16 @@
     "ar": {
      "file": "audio/bt/bt-dhensa-punakha.opus",
      "webFile": true,
-     "duration": 29.7,
+     "duration": 29.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-3.opus.b64",
-      "spriteStartSec": 28.2,
-      "spriteEndSec": 57.9,
+      "spriteUrl": "audio/sprites/bt-3.opus.b64",
+      "spriteStartSec": 29.04,
+      "spriteEndSec": 58.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -1966,7 +2092,14 @@
     "مطبخ بوتاني تقليدي",
     "يُنصح بالتحقق من ساعات العمل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://tourbhutan.travel/wp-content/uploads/2024/12/Authentic-Bhutanese-Restaurant-Babesa-Village-Restaurant.jpg",
+     "author": "tourbhutan.travel",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://tourbhutan.travel/bhutan-thimphu-tourism/"
+    }
+   ],
    "sources": [
     {
      "name": "Daily Bhutan – Thimphu restaurants",
@@ -1989,15 +2122,16 @@
     "ar": {
      "file": "audio/bt/bt-babesa-village.opus",
      "webFile": true,
-     "duration": 28.4,
+     "duration": 28.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-3.opus.b64",
-      "spriteStartSec": 57.9,
-      "spriteEndSec": 86.3,
+      "spriteUrl": "audio/sprites/bt-3.opus.b64",
+      "spriteStartSec": 59.22,
+      "spriteEndSec": 87.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bt-ambient-cafe",
@@ -2023,7 +2157,14 @@
     "مقهى ومطبخ عالمي",
     "يُنصح بالتحقق من ساعات العمل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://wanderon-images.gumlet.io/gallery/new/2025/10/29/1761750437489-ambient-cafe-in-bhutan.webp",
+     "author": "wanderon.in",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://wanderon.in/blogs/ambient-cafe?utm_source=insta&utm_medium=insta_static&utm_content=dynamic_payal&adset=Meghalaya_BP_Sales_Lead_"
+    }
+   ],
    "sources": [
     {
      "name": "Bhutan Travel Advisor – Thimphu food",
@@ -2046,11 +2187,11 @@
     "ar": {
      "file": "audio/bt/bt-ambient-cafe.opus",
      "webFile": true,
-     "duration": 25.7,
+     "duration": 25.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-3.opus.b64",
-      "spriteStartSec": 86.3,
-      "spriteEndSec": 112.0,
+      "spriteUrl": "audio/sprites/bt-3.opus.b64",
+      "spriteStartSec": 88.08,
+      "spriteEndSec": 113.76,
       "spritePublishedInRepo": true
      }
     }
@@ -2080,7 +2221,14 @@
     "مطبخ بوتاني",
     "يُنصح بالتحقق من ساعات العمل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.triptobhutan.com/img-resta/bhutan-kitchen-thimphu%20(3).jpg",
+     "author": "www.triptobhutan.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.triptobhutan.com/bhutan-kitchen-thimphu.html"
+    }
+   ],
    "sources": [
     {
      "name": "Go Bhutan Tours – Thimphu restaurants",
@@ -2103,11 +2251,11 @@
     "ar": {
      "file": "audio/bt/bt-bhutan-kitchen.opus",
      "webFile": true,
-     "duration": 28.4,
+     "duration": 28.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-3.opus.b64",
-      "spriteStartSec": 112.0,
-      "spriteEndSec": 140.4,
+      "spriteUrl": "audio/sprites/bt-3.opus.b64",
+      "spriteStartSec": 114.26,
+      "spriteEndSec": 142.62,
       "spritePublishedInRepo": true
      }
     }
@@ -2118,11 +2266,11 @@
   "ar": {
    "file": "audio/bt/country.opus",
    "webFile": true,
-   "duration": 34.9,
+   "duration": 34.88,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bt-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 34.9,
+    "spriteUrl": "audio/sprites/bt-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 35.18,
     "spritePublishedInRepo": true
    }
   }
