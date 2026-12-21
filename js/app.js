@@ -9,20 +9,41 @@ var esc = function (v) {
     return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
   });
 };
+/* أخطاء غير قاتلة لا تُبتلع صامتة: تُسجَّل بسياقها في وحدة التحكم */
+function logWarn(ctx, e) {
+  if (window.console && console.warn) console.warn("[rahhal-world] " + ctx, e || "");
+}
 var store = {
-  get: function (k, d) { try { var v = localStorage.getItem("rahhal-world:" + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
-  set: function (k, v) { try { localStorage.setItem("rahhal-world:" + k, JSON.stringify(v)); } catch (e) {} },
-  del: function (k) { try { localStorage.removeItem("rahhal-world:" + k); } catch (e) {} }
+  get: function (k, d) { try { var v = localStorage.getItem("rahhal-world:" + k); return v == null ? d : JSON.parse(v); } catch (e) { logWarn("store.get " + k, e); return d; } },
+  set: function (k, v) { try { localStorage.setItem("rahhal-world:" + k, JSON.stringify(v)); return true; } catch (e) { logWarn("store.set " + k + " (quota/private mode?)", e); return false; } },
+  del: function (k) { try { localStorage.removeItem("rahhal-world:" + k); } catch (e) { logWarn("store.del " + k, e); } }
 };
+/* تجاوزات الإدارة المحلية (معاينة على جهاز اسامه) لا تُقرأ صامتة:
+   أي استعمال لها يُظهر شريط «معاينة إدارة محلية غير منشورة» أعلى الصفحة */
+var adminPreviewOn = false;
+/* داخل دولة: لا تظهر أماكن/صور دول أخرى في الأخيرة والمفضلة والقوائم */
+function currentCountryKeys(keys) {
+  if (!state.country) return keys || [];
+  return (keys || []).filter(function (k) { return String(k).split(":")[0] === state.country; });
+}
+function markAdminPreview() {
+  if (adminPreviewOn) return;
+  adminPreviewOn = true;
+  var bar = document.getElementById("adminPreview");
+  if (bar) {
+    bar.textContent = "⚠ معاينة إدارة محلية غير منشورة — المعروض من تعديلات هذا الجهاز فقط، وليس ما يراه الزوار";
+    bar.hidden = false;
+  }
+}
 
 /* ---------- اللغة ---------- */
 var T = {
   ar: {
     app: "رحّال العالم", loading: "جارٍ التحميل…", countries: "اختر دولتك", comingSoon: "قادمة قريباً",
-    landmarks: "المعالم", hotels: "الفنادق", restaurants: "المطاعم", offers: "العروض والخصومات", offersBtn: "العروض", featuredBadge: "مميز", noRestaurants: "لا مطاعم مضافة في هذه الدولة بعد.", noOffers: "لا عروض فعالة في هذه الدولة حالياً.", offerUntil: "حتى", branchLink: "رابط الفرع", offersSub: "عروض الدولة التي أنت فيها فقط، بتذكير غير مزعج", smartDay: "✨ خطة يوم ذكية من موقعي", smartDayNote: "معالم ومطعم وفندق قريبة منك في دولتك الحالية مرتبة بالمسافة والوقت", sharePlan: "مشاركة الخطة", copied: "نُسخت الخطة", advertise: "أعلن معنا", adLabel: "إعلان · مموّل", regions: "المناطق", photos: "صورة",
+    landmarks: "المعالم", hotels: "الفنادق", restaurants: "المطاعم", offers: "العروض والخصومات", offersBtn: "العروض", featuredBadge: "مميز", noRestaurants: "لا مطاعم مضافة في هذه الدولة بعد.", noOffers: "لا عروض فعالة في هذه الدولة حالياً.", offerUntil: "حتى", branchLink: "رابط الفرع", offersSub: "عروض الدولة المفتوحة أمامك فقط، بتذكير غير مزعج", smartDay: "✨ خطة يوم ذكية من موقعي", smartDayNote: "تحتاج موقعك في دولتك نفسها؛ معالم ومطعم وفندق ضمن 75 كم، والمسافات خط مستقيم تقريبي", sharePlan: "مشاركة الخطة", copied: "نُسخت الخطة", advertise: "أعلن معنا", adLabel: "إعلان · مموّل", regions: "المناطق", photos: "صورة",
     search: "ابحث عن معلم…", allRegions: "كل المناطق", allCats: "كل التصنيفات",
     sortFeatured: "الأبرز", sortNearest: "الأقرب إليّ", sortName: "الاسم",
-    locate: "حدد موقعي", located: "تم تحديد موقعك — تُعرض المسافات الآن",
+    locate: "حدد موقعي", locAskShort: "قريب منك؟", locDeniedShort: "الموقع غير مفعّل", located: "تم تحديد موقعك — تُعرض المسافات الآن",
     locateFail: "تعذّر تحديد الموقع", results: "نتيجة", noResults: "لا نتائج مطابقة — جرّب كلمة أخرى أو غيّر الفلاتر.",
     aboutCountry: "عن الدولة", heritage: "التراث والحضارات", regionsCities: "المناطق والمدن",
     explore: "استكشف", capital: "العاصمة", priceOnContact: "السعر عند التواصل", perNight: "/ ليلة",
@@ -65,10 +86,10 @@ var T = {
   },
   en: {
     app: "Rahhal World", loading: "Loading…", countries: "Choose your country", comingSoon: "Coming soon",
-    landmarks: "Landmarks", hotels: "Hotels", restaurants: "Restaurants", offers: "Offers & discounts", offersBtn: "Offers", featuredBadge: "Featured", noRestaurants: "No restaurants added in this country yet.", noOffers: "No active offers in this country right now.", offerUntil: "until", branchLink: "Branch link", offersSub: "Offers for the country you are in only, with gentle reminders", smartDay: "✨ Smart day plan from my location", smartDayNote: "Nearby landmarks, a restaurant and a hotel in your current country, ordered by distance and time", sharePlan: "Share plan", copied: "Plan copied", advertise: "Advertise with us", adLabel: "Ad · Sponsored", regions: "Regions", photos: "photos",
+    landmarks: "Landmarks", hotels: "Hotels", restaurants: "Restaurants", offers: "Offers & discounts", offersBtn: "Offers", featuredBadge: "Featured", noRestaurants: "No restaurants added in this country yet.", noOffers: "No active offers in this country right now.", offerUntil: "until", branchLink: "Branch link", offersSub: "Offers for the country you have open only, with gentle reminders", smartDay: "✨ Smart day plan from my location", smartDayNote: "Needs your location in that country; places within 75 km, straight-line approximate distances", sharePlan: "Share plan", copied: "Plan copied", advertise: "Advertise with us", adLabel: "Ad · Sponsored", regions: "Regions", photos: "photos",
     search: "Search a place or city…", allRegions: "All regions", allCats: "All categories",
     sortFeatured: "Featured", sortNearest: "Nearest", sortName: "Name",
-    locate: "My location", located: "Location set — distances are shown now",
+    locate: "My location", locAskShort: "Near you?", locDeniedShort: "Location off", located: "Location set — distances are shown now",
     locateFail: "Could not get your location", results: "results", noResults: "No matches — try another word or filter.",
     aboutCountry: "About the country", heritage: "Heritage & civilizations", regionsCities: "Regions & cities",
     explore: "Explore", capital: "Capital", priceOnContact: "Price on request", perNight: "/ night",
@@ -219,7 +240,13 @@ var ICON = {
   bookmark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3.5h12V21l-6-4.2L6 21z"/></svg>',
   qr: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><path d="M13.5 13.5h3v3h-3zM20.5 13.5v.01M13.5 20.5v.01M17.5 17.5h3v3h-3z" stroke-linecap="round"/></svg>',
   plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>',
-  target: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3" stroke-linecap="round"/></svg>'
+  target: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3" stroke-linecap="round"/></svg>',
+  landmark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 21h18M5 21v-9M9.5 21v-9M14.5 21v-9M19 21v-9M2.5 12L12 4l9.5 8z"/></svg>',
+  hotel: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M2.5 21h19M16 9h3a1.5 1.5 0 0 1 1.5 1.5V21M8 7h.01M11 7h.01M8 11h.01M11 11h.01"/></svg>',
+  food: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 3v7M3.5 3v4a2.5 2.5 0 0 0 5 0V3M6 13v8M17.5 3c-1.8 1.6-2.6 4-2.6 6.4 0 2 .9 3.1 2.6 3.1V21M17.5 3v18"/></svg>',
+  region: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 4L3.5 6v14L9 18l6 2 5.5-2V4L15 6 9 4zM9 4v14M15 6v14"/></svg>',
+  gift: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5.5 12v8.5h13V12M12 8v12.5"/></svg>',
+  chev: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M14.5 5L8 12l6.5 7"/></svg>'
 };
 
 /* ---------- تحميل البيانات (كسول + كاش محلي) ---------- */
@@ -231,10 +258,11 @@ function fetchJSON(url) {
 }
 function loadIndex() {
   var adminIndex = store.get("admin:index", null);
-  if (adminIndex && adminIndex.countries) { state.index = adminIndex; return Promise.resolve(adminIndex); }
+  if (adminIndex && adminIndex.countries) { markAdminPreview(); state.index = adminIndex; return Promise.resolve(adminIndex); }
   return fetchJSON("data/index.json").then(function (idx) {
     state.index = idx; store.set("cache:index", idx); return idx;
   }).catch(function (e) {
+    logWarn("loadIndex: network failed, trying local cache", e);
     var cached = store.get("cache:index", null);
     if (cached) { state.index = cached; return cached; }
     throw e;
@@ -243,12 +271,13 @@ function loadIndex() {
 function loadPack(code) {
   if (state.packs[code]) return Promise.resolve(state.packs[code]);
   var adminPack = store.get("admin:pack:" + code, null);
-  if (adminPack && adminPack.code === code) { state.packs[code] = adminPack; return Promise.resolve(adminPack); }
+  if (adminPack && adminPack.code === code) { markAdminPreview(); state.packs[code] = adminPack; return Promise.resolve(adminPack); }
   var meta = (state.index.countries || []).filter(function (c) { return c.code === code; })[0];
   var url = (meta && meta.pack) || ("data/countries/" + code + ".json");
   return fetchJSON(url).then(function (pack) {
     state.packs[code] = pack; store.set("cache:pack:" + code, pack); return pack;
   }).catch(function (e) {
+    logWarn("loadPack " + code + ": network failed, trying local cache", e);
     var cached = store.get("cache:pack:" + code, null);
     if (cached) { state.packs[code] = cached; return cached; }
     throw e;
@@ -390,56 +419,83 @@ function openLightbox(gallery, startImg) {
     if (cnt) cnt.textContent = (idx + 1) + " / " + items.length;
   }
   show(idx);
-  el.querySelector(".lb-close").addEventListener("click", closeLightbox);
+  el.querySelector(".lb-close").addEventListener("click", requestCloseLightbox);
   var pv = el.querySelector(".lb-prev"), nx = el.querySelector(".lb-next");
   if (pv) pv.addEventListener("click", function () { show(idx - 1); });
   if (nx) nx.addEventListener("click", function () { show(idx + 1); });
-  el.addEventListener("click", function (e) { if (e.target === el) closeLightbox(); });
-  try { history.pushState({ depth: stack.length, lightbox: true }, "", location.pathname + location.search); } catch (e) {}
+  el.addEventListener("click", function (e) { if (e.target === el) requestCloseLightbox(); });
+  pushHist({ depth: stack.length, lightbox: true });
+  lightboxHist = true;
 }
-function closeLightbox() {
+var lightboxHist = false;
+function closeLightbox() { /* إزالة فعلية فقط؛ تُستدعى من popstate أو إعادة الفتح */
   if (lightbox) { lightbox.remove(); lightbox = null; }
+  lightboxHist = false;
+}
+function requestCloseLightbox() {
+  /* إغلاق بالواجهة يستهلك إدخال السجل نفسه، فلا يبقى رجوع شبحي بعده */
+  if (lightbox && lightboxHist && histEntries > 0) { lightboxHist = false; history.back(); }
+  else closeLightbox();
 }
 function isLightboxOpen() { return !!lightbox; }
 
-/* ---------- تنقّل خطوة بخطوة ---------- */
+/* ---------- تنقّل خطوة بخطوة ----------
+   مصدر واحد للحقيقة: كل خطوة (صفحة/قسم مفتوح/Lightbox) إدخال سجل واحد،
+   وزر الرجوع العلوي ورجوع الهاتف/المتصفح يمران بالمسار نفسه (history.back
+   ثم popstate) فلا رجوع مزدوج ولا خطوة شبحية. */
 var stack = [{ view: "home" }];
+var histEntries = 0;
 function current() { return stack[stack.length - 1]; }
+function pushHist(st) {
+  try { history.pushState(st || { depth: stack.length }, "", location.pathname + location.search); histEntries++; }
+  catch (e) { logWarn("history.pushState", e); }
+}
+function replaceHist(st) {
+  try { history.replaceState(st || { depth: stack.length }, "", location.pathname + location.search); }
+  catch (e) { logWarn("history.replaceState", e); }
+}
 function nav(route, replace) {
-  if (replace) stack[stack.length - 1] = route; else stack.push(route);
-  try { history.pushState({ depth: stack.length }, "", location.pathname + location.search); } catch (e) {}
+  if (replace) { stack[stack.length - 1] = route; replaceHist(); }
+  else { stack.push(route); pushHist(); }
   render();
 }
+/* فتح قسم من الرئيسية خطوة رجوع حقيقية؛ التنقل بين تبويباته ليس خطوات */
+var pendingSectionScroll = false, forceTopScroll = false, lastRouteKey = null;
+function openSection(id) {
+  pendingSectionScroll = true; /* فتح القسم يمرّر إلى عنوانه، لا يبقى أعلى الصفحة */
+  var wasOpen = !!state.section;
+  state.section = id;
+  if (id !== "regions") state.tab = id;
+  if (wasOpen) replaceHist({ depth: stack.length, section: id });
+  else pushHist({ depth: stack.length, section: id });
+  render();
+}
+function backStep() { /* خطوة واحدة فقط: قسم مفتوح أولاً، ثم صفحة */
+  if (current().view === "home" && state.section) { state.section = null; render(); return true; }
+  if (stack.length > 1) { stack.pop(); render(); return true; }
+  if (state.section) { state.section = null; render(); return true; }
+  return false;
+}
 function goBack() {
-  if (stack.length > 1) { stack.pop(); render(); }
-  /* من الرئيسية لا خروج */
+  if (isLightboxOpen()) { requestCloseLightbox(); return; }
+  if (!$("#offersWrap").hidden) { closeOffers(); return; }
+  if (isDrawerOpen() || !$("#sheetWrap").hidden) { closeDrawer(); closeSheet(); return; }
+  if (stack.length <= 1 && !state.section) return; /* من الرئيسية لا خروج */
+  if (histEntries > 0) history.back(); /* popstate ينفّذ backStep مرة واحدة */
+  else backStep();
 }
 /* عقد أندرويد: true إن استهلكت الواجهة زر رجوع الهاتف، false من الرئيسية فقط */
 window.__rahhalBack = function () {
-  if (isLightboxOpen()) { closeLightbox(); return true; }
-  if (!$("#offersWrap").hidden) { closeOffers(); return true; }
-  if (isDrawerOpen() || !$("#sheetWrap").hidden) { closeDrawer(); closeSheet(); return true; }
-  if (stack.length > 1) { stack.pop(); render(); return true; }
+  if (isLightboxOpen() || !$("#offersWrap").hidden || isDrawerOpen() ||
+      !$("#sheetWrap").hidden || stack.length > 1 || state.section) { goBack(); return true; }
   return false;
 };
 window.addEventListener("popstate", function () {
-  if (isLightboxOpen()) {
-    closeLightbox();
-    try { history.pushState({ depth: stack.length }, "", location.pathname + location.search); } catch (e) {}
-    return;
-  }
-  if (!$("#offersWrap").hidden) {
-    closeOffers();
-    try { history.pushState({ depth: stack.length }, "", location.pathname + location.search); } catch (e) {}
-    return;
-  }
-  if (isDrawerOpen() || !$("#sheetWrap").hidden) {
-    closeDrawer(); closeSheet();
-    try { history.pushState({ depth: stack.length }, "", location.pathname + location.search); } catch (e) {}
-    return;
-  }
-  if (stack.length > 1) { stack.pop(); render(); }
-  else { try { history.pushState({ depth: 1 }, "", location.pathname + location.search); } catch (e) {} }
+  if (histEntries > 0) histEntries--;
+  if (isLightboxOpen()) { closeLightbox(); return; }
+  if (!$("#offersWrap").hidden) { closeOffers(); pushHist(); return; }
+  if (isDrawerOpen() || !$("#sheetWrap").hidden) { closeDrawer(); closeSheet(); pushHist(); return; }
+  if (!backStep()) pushHist({ depth: 1 }); /* الرئيسية: لا خروج بضغطة رجوع */
 });
 function applyChrome() {
   document.documentElement.lang = state.lang;
@@ -448,7 +504,7 @@ function applyChrome() {
   document.documentElement.dataset.wallpaper = state.wallpaper || "sand";
   $("#brandName").textContent = t("app");
   document.title = state.lang === "ar" ? t("app") + " | Rahhal World" : "Rahhal World";
-  $("#btnBack").hidden = stack.length <= 1;
+  $("#btnBack").hidden = stack.length <= 1 && !state.section;
   var meta = state.country && countryMeta(state.country);
   $("#globeLabel").textContent = meta ? nameOf(meta) : "";
   /* زر الشريط العلوي هو «تغيير الدولة» صراحة لقارئ الشاشة والتلميح؛
@@ -465,6 +521,12 @@ function applyChrome() {
     else gf.hidden = true;
   }
   $("#loadingText") && ($("#loadingText").textContent = t("loading"));
+  /* التذييل يتبع لغة الواجهة كلها، لا يبقى عربياً في غير العربية */
+  var fs = $("#footerLinksSummary"); if (fs) fs.textContent = t("footerLinks");
+  var fb = $("#footerLinksBody");
+  if (fb) fb.innerHTML = esc(t("footerAbout")) + ' <a href="privacy.html">' + esc(t("privacy")) + "</a> · " + esc(t("footerAds"));
+  document.querySelectorAll("[data-store-soon]").forEach(function (el) { el.textContent = t("comingSoon"); });
+  var oc = $("#offersClose"); if (oc) oc.setAttribute("aria-label", t("close"));
 }
 
 /* ---------- القائمة الجانبية ---------- */
@@ -502,8 +564,12 @@ function authErr(err) {
   return ar ? "حدث خطأ غير متوقع (" + code + ") — حاول مجدداً." : "Unexpected error (" + code + ") — please retry.";
 }
 function drawerItem(icon, label, sub, action, extra) {
-  return '<button class="drawer-item" data-action="' + action + '">' + icon +
-    '<span class="grow">' + esc(label) + (sub ? "<small>" + esc(sub) + "</small>" : "") + "</span>" + (extra || "") + "</button>";
+  /* العدّاد الرقمي شارة واضحة في نهاية السطر، لا نص باهت تحت العنوان */
+  var isCount = sub != null && /^\d+$/.test(String(sub));
+  return '<button class="drawer-item" data-action="' + action + '"><span class="drawer-ico">' + icon + '</span>' +
+    '<span class="grow"><b class="drawer-label">' + esc(label) + "</b>" + (sub && !isCount ? "<small>" + esc(sub) + "</small>" : "") + "</span>" +
+    (isCount ? '<span class="drawer-count" aria-label="' + esc(sub) + '">' + esc(sub) + "</span>" : "") +
+    (extra || "") + '<span class="drawer-chev" aria-hidden="true">' + ICON.chev + "</span></button>";
 }
 
 function wallpaperLabel(){var m={sand:["رمال ذهبية","Golden sand"],sea:["بحر فيروزي","Turquoise sea"],night:["ليل النجوم","Starry night"],palm:["واحة خضراء","Green oasis"]};return (m[state.wallpaper]||m.sand)[state.lang==="ar"?0:1];}
@@ -513,7 +579,7 @@ function drawerAchievementsHTML(){
   var nc=Object.keys(countries).length, score=visited.length*10+fav.length*3+plans.length*15+nc*20;
   var lvl=score>=300?["رحّال أسطوري","Legendary traveller"]:score>=150?["رحّال خبير","Expert traveller"]:score>=60?["مستكشف نشط","Active explorer"]:score>0?["بداية الرحلة","Journey begun"]:["رحلتك تبدأ هنا","Your journey starts here"];
   var pct=Math.min(100,score/3);
-  var recent=store.get("recentPlaces",[]).slice(0,4);
+  var recent=store.get("recentPlaces",[]).filter(function(r){return !state.country||r.code===state.country;}).slice(0,4);
   return '<div class="ach-card"><div class="ach-top"><span class="ach-badge">🏅</span><span class="grow"><b>'+esc(lvl[state.lang==="ar"?0:1])+'</b><small>'+score+' '+(state.lang==="ar"?"نقطة سفر":"travel points")+'</small></span></div>'+
   '<div class="ach-bar"><i style="width:'+pct+'%"></i></div>'+
   '<div class="ach-stats"><span>🌍 '+nc+'<small>'+(state.lang==="ar"?"دولة":"countries")+'</small></span><span>📍 '+visited.length+'<small>'+(state.lang==="ar"?"معلم زاره":"visited")+'</small></span><span>🧭 '+plans.length+'<small>'+(state.lang==="ar"?"خطة":"plans")+'</small></span></div>'+
@@ -528,14 +594,21 @@ function renderDrawer() {
       (cur ? flagHTML(cur, "flag-drawer") : "") + "</div>" +
     drawerItem(ICON.user, AUTH_ON && RahhalAuth.user() ? RahhalAuth.displayName() : t("login"), AUTH_ON ? (RahhalAuth.user() ? RahhalAuth.user().email : t("loginSub")) : t("loginSub"), "login") +
     drawerItem(ICON.globe, t("changeCountry"), cur ? t("currentCountry") + ": " + nameOf(cur) : "", "country", cur ? flagHTML(cur, "flag-mini") : "") +
+    '<div class="drawer-group">' + esc(state.lang === "ar" ? "أقسام " + (cur ? nameOf(cur) : "") : "Sections") + "</div>" +
+    drawerItem(ICON.landmark, t("landmarks"), cur && cur.counts && cur.counts.landmarks != null ? String(cur.counts.landmarks) : "", "section:landmarks") +
+    drawerItem(ICON.hotel, t("hotels"), cur && cur.counts && cur.counts.hotels != null ? String(cur.counts.hotels) : "", "section:hotels") +
+    drawerItem(ICON.food, t("restaurants"), cur && cur.counts && cur.counts.restaurants != null ? String(cur.counts.restaurants) : "", "section:restaurants") +
+    drawerItem(ICON.region, t("regions"), cur && cur.counts && cur.counts.regions != null ? String(cur.counts.regions) : "", "section:regions") +
+    drawerItem(ICON.gift, t("offersBtn"), t("offersSub"), "offers") +
+    '<div class="drawer-sep"></div>' +
     /* موقع الزائر يبقى، لكن اسم دولة أخرى لا يظهر في القائمة؛ يُسمّى فقط
        إن كان هو الدولة الحالية المعروضة أصلاً */
-    '<div class="drawer-item">' + ICON.bell + '<span class="grow">' + t("notifications") + "<small>" + t("notifSub") + '</small></span>' +
+    '<div class="drawer-item"><span class="drawer-ico">' + ICON.bell + '</span><span class="grow"><b class="drawer-label">' + t("notifications") + "</b><small>" + t("notifSub") + '</small></span>' +
       '<label class="switch"><input type="checkbox" id="notifToggle"' + (notif ? " checked" : "") + '><i></i></label></div>' +
     drawerAchievementsHTML() +
     '<div class="drawer-sep"></div>' +
     drawerItem(ICON.plan, t("myPlans"), String(store.get("plans", []).length), "plans") +
-    drawerItem(ICON.bookmark, t("myFavorites"), String(store.get("favorites", []).length), "favorites") +
+    drawerItem(ICON.bookmark, t("myFavorites"), String(currentCountryKeys(store.get("favorites", [])).length), "favorites") +
     drawerItem(ICON.heart, t("myLikes"), String(store.get("likes", []).length), "likes") +
     drawerItem(ICON.plus, t("mySuggestions"), String(store.get("suggestions", []).length), "suggestions") +
     drawerItem(ICON.check, t("myVisited"), String(store.get("visited", []).length), "visited") +
@@ -546,7 +619,7 @@ function renderDrawer() {
     drawerItem(ICON.globe, state.lang === "ar" ? "الخلفية والرسومات" : "Background & art", wallpaperLabel(), "wallpaper") +
     drawerItem(ICON.gear, t("settings"), "", "settings") +
     drawerItem(ICON.bell, t("advertise"), "", "advertise") +
-    drawerItem(ICON.help, t("support"), "", "support");
+    drawerItem(ICON.help, state.lang==="ar"?"مساعدة 🤖":"Help 🤖", state.lang==="ar"?"مساعد ذكي + مراسلة الإدارة":"AI assistant + contact admin", "support");
   $("#drawer").querySelectorAll("[data-action]").forEach(function (b) {
     b.addEventListener("click", function () { drawerAction(b.dataset.action); });
   });
@@ -555,7 +628,8 @@ function renderDrawer() {
 }
 function drawerAction(a) {
   if (a === "locate") { closeDrawer(); locate(false); return; }
-  if (a === "country" || a === "language") { closeDrawer(); openSheet(); return; }
+  if (a === "country") { closeDrawer(); openSheet(); return; }
+  if (a === "language") { closeDrawer(); openLangSheet(); return; }
   if (a === "wallpaper") {
     var ws=["sand","sea","night","palm"]; state.wallpaper=ws[(ws.indexOf(state.wallpaper)+1)%ws.length];
     store.set("wallpaper", state.wallpaper); applyChrome(); renderDrawer(); toast(wallpaperLabel()); return;
@@ -565,16 +639,56 @@ function drawerAction(a) {
     store.set("theme", state.theme); applyChrome(); renderDrawer(); return;
   }
   closeDrawer();
+  if (a.indexOf("section:") === 0) { openSection(a.slice(8)); return; }
   if (a === "offers") { openOffers(); return; }
   nav({ view: a });
 }
+/* ملف المشترك الخاص: يُزامَن لحسابه فقط (دولة/منطقة بلا إحداثيات،
+   موافقة إشعارات، آخر دخول) ليظهر لاسامه وحده في خانة «المشتركين».
+   المنطقة = أقرب منطقة موثقة لموقعه داخل دولته إن حُمّلت حزمتها. */
+function nearestRegionName(){
+ if(!state.pos||!state.geoCountry)return "";
+ var pack=state.packs[state.geoCountry]; if(!pack)return state.country===state.geoCountry?(state.region||""):"";
+ var best="",bd=1e9;
+ (pack.regions||[]).forEach(function(r){
+   if(typeof r.lat!=="number"||typeof r.lng!=="number")return;
+   var d=Math.hypot(r.lat-state.pos.lat,r.lng-state.pos.lng);
+   if(d<bd){bd=d;best=r.name||"";}
+ });
+ return best;
+}
+function syncMyProfile(){
+ if(!AUTH_ON||!RahhalAuth.user()||!RahhalAuth.syncProfile)return;
+ RahhalAuth.syncProfile({
+   country:state.geoCountry||"",
+   region:nearestRegionName(),
+   notifConsent:!!store.get("notifications",false)
+ }).catch(function(e){logWarn("syncProfile",e);});
+}
+/* رسائل تسويقية وصلت حسابي أنا فقط: تظهر عند فتح التطبيق،
+   وبإشعار جهاز فقط إن وافقت على الإشعارات. لا رسائل لغيري عندي. */
+var inboxShown=false;
+function checkMyInbox(){
+ if(inboxShown||!AUTH_ON||!RahhalAuth.user()||!RahhalAuth.fetchInbox)return;
+ inboxShown=true;
+ RahhalAuth.fetchInbox().then(function(msgs){
+   var fresh=msgs.filter(function(m){return !m.read;});
+   if(!fresh.length)return;
+   var m=fresh[0];
+   toast("🎁 "+m.title+(m.body?" — "+m.body:""));
+   if(store.get("notifications",false)&&"Notification" in window&&Notification.permission==="granted"){
+     try{new Notification(m.title,{body:m.body||"",icon:"icons/icon-192.png"});}catch(e){logWarn("Notification (inbox)",e);}
+   }
+   fresh.forEach(function(x){RahhalAuth.markInboxRead(x.id);});
+ }).catch(function(e){logWarn("fetchInbox",e);});
+}
 function setNotifications(on, input) {
-  if (!on) { store.set("notifications", false); toast(t("notifOff")); return; }
-  if (!("Notification" in window)) { store.set("notifications", true); toast(t("notifOn")); return; }
+  if (!on) { store.set("notifications", false); toast(t("notifOff")); syncMyProfile(); return; }
+  if (!("Notification" in window)) { store.set("notifications", true); toast(t("notifOn")); syncMyProfile(); syncMyProfile(); return; }
   Notification.requestPermission().then(function (perm) {
     if (perm === "granted") {
       store.set("notifications", true); toast(t("notifOn"));
-      try { new Notification(t("app"), { body: t("notifOn"), icon: "icons/icon-192.png" }); } catch (e) {}
+      try { new Notification(t("app"), { body: t("notifOn"), icon: "icons/icon-192.png" }); } catch (e) { logWarn("Notification (enable)", e); }
     } else {
       store.set("notifications", false); if (input) input.checked = false; toast(t("notifDenied"));
     }
@@ -598,9 +712,9 @@ function countryNamesHTML(c) {
     (secondary && secondary !== primary ? '<span class="country-alt">' + esc(secondary) + "</span>" : "");
 }
 function openSheet(filter, limit) {
-  var countries = ((state.index && state.index.countries) || []).slice().sort(function (a, b) {
-    return (b.code === state.country) - (a.code === state.country);
-  });
+  /* ترتيب الفهرس كما هو دائماً (السعودية، اليمن، تشاد ثالثة…)؛
+     الدولة الحالية تُعلَّم بعلامة ولا تُقدَّم على غيرها */
+  var countries = ((state.index && state.index.countries) || []).slice();
   var soon = (state.index && state.index.comingSoon) || [];
   if (typeof filter !== "string") filter = "";
   var q = normSearch(filter);
@@ -615,7 +729,8 @@ function openSheet(filter, limit) {
   $("#sheet").innerHTML = '<div class="grab"></div>' +
     '<div class="sheet-head">' + (cur ? flagHTML(cur, "flag-sheet") : "") +
     '<span class="grow"><h2>' + t("countries") + "</h2>" +
-    (cur ? "<small>" + t("currentCountry") + ": <b>" + esc(nameOf(cur)) + "</b></small>" : "") + "</span></div>" +
+    (cur ? "<small>" + t("currentCountry") + ": <b>" + esc(nameOf(cur)) + "</b></small>" : "") + "</span>" +
+    '<button class="action-btn sheet-lang-btn" id="sheetLangBtn" aria-haspopup="dialog">' + ICON.lang + esc(t("language")) + " · " + esc(langMeta().label) + "</button></div>" +
     '<label class="search-box country-search">' + ICON.search +
     '<input id="countrySearch" type="search" placeholder="' + esc(t("searchCountry")) + '" value="' + esc(filter || "") + '"></label>' +
     (countries.length ? '<h3 class="sheet-section">' + t("availableCountries") + " · " + countries.length + "</h3>" : "") +
@@ -640,26 +755,36 @@ function openSheet(filter, limit) {
     (!q && shownSoon.length < soonTotal
       ? '<p style="text-align:center;margin:6px 0 2px"><button class="action-btn" id="moreCountries">' +
         t("showMoreCountries") + " (" + shownSoon.length + "/" + soonTotal + ")</button></p>" : "") +
-    (!countries.length && !soon.length ? '<div class="empty">' + t("noResults") + "</div>" : "") +
-    '<h2 style="margin-top:18px">' + t("language") + '</h2><div class="lang-row lang-grid">' +
-    LANGS.map(function (l) {
-      return '<button data-lang="' + l.code + '" class="' + (state.lang === l.code ? "selected" : "") + '">' + esc(l.label) + "</button>";
-    }).join("") + "</div>";
+    (!countries.length && !soon.length ? '<div class="empty">' + t("noResults") + "</div>" : "");
+  $("#sheet").setAttribute("aria-label", t("countries"));
   $("#sheetWrap").hidden = false;
+  var slb = $("#sheetLangBtn", $("#sheet"));
+  if (slb) slb.addEventListener("click", openLangSheet);
   var input = $("#countrySearch", $("#sheet"));
   if (input) input.addEventListener("input", function () {
     var v = input.value, pos = input.selectionStart;
     openSheet(v);
     var again = $("#countrySearch", $("#sheet"));
-    if (again) { again.focus(); try { again.setSelectionRange(pos, pos); } catch (e) {} }
+    if (again) { again.focus(); try { again.setSelectionRange(pos, pos); } catch (e) { logWarn("country search caret restore", e); } }
   });
   $("#sheet").querySelectorAll("[data-country]").forEach(function (b) {
     b.addEventListener("click", function () { selectCountry(b.dataset.country); closeSheet(); });
   });
   var more = $("#moreCountries", $("#sheet"));
   if (more) more.addEventListener("click", function () { openSheet(filter, (limit || 48) + 72); });
+}
+/* ورقة لغة مستقلة قصيرة: تفتح وحدها وتغلق فور الاختيار */
+function openLangSheet() {
+  $("#sheet").innerHTML = '<div class="grab"></div><h2>' + t("language") + '</h2>' +
+    '<div class="lang-row lang-grid">' +
+    LANGS.map(function (l) {
+      return '<button data-lang="' + l.code + '" class="' + (state.lang === l.code ? "selected" : "") +
+        '" aria-pressed="' + (state.lang === l.code) + '">' + esc(l.label) + "</button>";
+    }).join("") + "</div>";
+  $("#sheet").setAttribute("aria-label", t("language"));
+  $("#sheetWrap").hidden = false;
   $("#sheet").querySelectorAll("[data-lang]").forEach(function (b) {
-    b.addEventListener("click", function () { setLang(b.dataset.lang); openSheet(filter); });
+    b.addEventListener("click", function () { setLang(b.dataset.lang); closeSheet(); });
   });
 }
 function closeSheet() { $("#sheetWrap").hidden = true; }
@@ -672,6 +797,7 @@ function selectCountry(code) {
   state.region = ""; state.category = ""; state.query = ""; state.section = null;
   applyChrome();
   if (current().view !== "home") stack = [{ view: "home" }];
+  forceTopScroll = true;
   render();
 }
 /* دخول صفحة دولة/منطقة/مكان يجعلها الدولة الحالية، فلا يبقى في الشريط
@@ -699,10 +825,49 @@ function haversine(a, b, c, d) {
   var h = Math.sin((c - a) * p / 2) ** 2 + Math.cos(a * p) * Math.cos(c * p) * Math.sin((d - b) * p / 2) ** 2;
   return 2 * R * Math.asin(Math.sqrt(h));
 }
+/* إحداثيات صالحة فقط: أرقام منتهية داخل النطاق، وليست (0,0) الافتراضية */
+function validCoords(p) {
+  if (!p || p.lat == null || p.lng == null || p.lat === "" || p.lng === "") return false;
+  var la = +p.lat, ln = +p.lng;
+  return isFinite(la) && isFinite(ln) && la >= -90 && la <= 90 && ln >= -180 && ln <= 180 && !(la === 0 && ln === 0);
+}
+function geoText(k) {
+  var m = {
+    straightNote: ["المسافات تقريبية بخط مستقيم، لا مسار قيادة.", "Distances are approximate straight lines, not driving routes."],
+    nearCap: ["تُعرض فقط الأماكن ضمن 100 كم منك.", "Only places within 100 km of you are shown."],
+    nearNone: ["لا أماكن موثقة ضمن 100 كم من موقعك في الدولة المعروضة.", "No documented places within 100 km of you in the country shown."],
+    nearRestaurants: ["أقرب المطاعم", "Nearest restaurants"],
+    offersNeedLoc: ["افتح دولة أولاً لعرض عروضها وباقاتها.", "Open a country first to see its offers and packages."],
+    smartNeedLoc: ["خطة اليوم من موقعك تحتاج تحديد الموقع أولاً، وفي دولتك نفسها.", "A day plan from your location needs your location first, in that same country."],
+    smartFar: ["لا معالم كافية ضمن 75 كم من موقعك لبناء خطة يوم صادقة.", "Not enough landmarks within 75 km of you for an honest day plan."],
+    locApprox: ["دقة الموقع منخفضة — لم نبدّل الدولة تلقائياً.", "Location accuracy is low — country was not switched automatically."],
+    locTimeout: ["انتهت مهلة تحديد الموقع — حاول مجدداً في مكان مفتوح.", "Location timed out — try again outdoors."],
+    locUnavailable: ["الموقع غير متاح حالياً على هذا الجهاز.", "Location is currently unavailable on this device."],
+    coarseCoords: ["إحداثيات تقريبية (نقطة منطقة/مدينة، لا مدخل المكان)", "Approximate coordinates (area/city point, not the entrance)"],
+    samePoint: ["نفس النقطة التقريبية", "same approximate point"],
+    dirGoogle: ["الاتجاهات في خرائط جوجل", "Directions in Google Maps"]
+  };
+  var v = m[k] || [k, k];
+  return state.lang === "ar" ? v[0] : v[1];
+}
+function kmLabel(km) {
+  return "≈ " + (km < 1 ? Math.round(km * 1000) + " " + t("m") : (km < 10 ? km.toFixed(1) : Math.round(km)) + " " + t("km"));
+}
 function distLabel(p) {
-  if (!state.pos || p.lat == null || p.lng == null) return "";
-  var km = haversine(state.pos.lat, state.pos.lng, +p.lat, +p.lng);
-  return km < 1 ? Math.round(km * 1000) + " " + t("m") : (km < 10 ? km.toFixed(1) : Math.round(km)) + " " + t("km");
+  if (!state.pos || !validCoords(p)) return "";
+  return kmLabel(haversine(state.pos.lat, state.pos.lng, +p.lat, +p.lng));
+}
+/* زر جوجل واحد: اتجاهات لوجهة بالإحداثيات (روابط mapUrl البحثية/المختصرة في
+   البيانات، ومنها 12 رابطاً يمنياً، لا تُستخدم وجهةً)، والبحث بالاسم احتياط فقط */
+function coordDecimals(v) {
+  var str = String(v), dot = str.indexOf(".");
+  return dot === -1 ? 0 : str.length - dot - 1;
+}
+function coarseCoords(p) { return coordDecimals(p.lat) <= 2 && coordDecimals(p.lng) <= 2; }
+function fmtCoord(v) { return (+v).toFixed(Math.min(5, Math.max(2, coordDecimals(v)))); }
+function directionsUrl(p, query) {
+  var dest = validCoords(p) ? (+p.lat) + "," + (+p.lng) : (query || "");
+  return "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(dest);
 }
 function starsHTML(n) {
   if (!n) return "";
@@ -728,7 +893,7 @@ function cardHTML(p, code) {
     (p.summary && state.lang === "ar" ? '<span class="sum">' + esc(p.summary) + "</span>" : "") +
     '<span class="card-foot">' + starsHTML(p.stars || p.googleRating) +
     (p.type === "hotel" ? priceHTML(p) : "") +
-    (placeImages(p).length > 1 ? '<span class="muted">' + placeImages(p).length + " " + t("photos") + "</span>" : "") +
+    (placeImages(p).length > 1 ? '<span class="muted">' + placeImages(p).length + " " + t("photos") + "</span>" : "") + (im && im.author ? '<span class="muted card-credit">' + esc(t('photoBy') + ': ' + im.author) + '</span>' : '') +
     "</span></span></button>";
 }
 function wireCards(root) {
@@ -744,27 +909,73 @@ function heroSlides(pack) {
   var slides = [];
   (pack.landmarks || []).forEach(function (p) {
     var im = placeImages(p)[0];
-    if (im && slides.length < 8) slides.push({ url: im.url, title: nameOf(p), sub: whereOf(p, pack) });
+    if (im && slides.length < 8) slides.push({ url: im.url, title: nameOf(p), sub: whereOf(p, pack), credit: im.author ? (t('photoBy') + ': ' + im.author + (im.license ? ' · ' + im.license : '')) : '' });
   });
   if (!slides.length) {
     countryGallery(pack).slice(0, 8).forEach(function (im) {
-      slides.push({ url: im.url, title: im.caption || nameOf(pack), sub: "" });
+      slides.push({ url: im.url, title: im.caption || nameOf(pack), sub: '', credit: im.author ? (t('photoBy') + ': ' + im.author + (im.license ? ' · ' + im.license : '')) : '' });
     });
   }
   return slides;
 }
+/* صورة الهيرو بمصغرة ~960 بدل الأصل الكامل: ويكيميديا ترفض عروضاً غير قياسية
+   (800 يعيد 400)، والمقاسات المسموحة حولها 500/960/1280 فالأقرب لهدف ~800 هو 960 */
+function heroUrl(url) {
+  var u = String(url || "");
+  if (/[?&]width=\d+/.test(u)) return u.replace(/([?&]width=)\d+/, "$1960");
+  if (/\/\d+px-/.test(u)) return u.replace(/\/\d+px-/, "/960px-");
+  var m = u.match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/commons)\/([0-9a-f]\/[0-9a-f]{2})\/([^?#]+)$/);
+  if (m && !/\.svg$/i.test(m[3])) return m[1] + "/thumb/" + m[2] + "/" + m[3] + "/960px-" + m[3];
+  return u;
+}
+/* شريحة أولى فقط في HTML (فورية)، والبقية تُبنى كسولاً واحدة تلو الأخرى
+   عند الحاجة، وعنوانها اسم المكان لا اسم الدولة */
+function heroHTML(slides) {
+  if (!slides.length) return "";
+  var first = slides[0];
+  return '<section class="hero"><div class="hero-media">' +
+    '<img src="' + esc(heroUrl(first.url)) + '" data-fallback="' + esc(first.url) + '" alt="' + esc(first.title) +
+    '" class="show" fetchpriority="high" decoding="async" ' +
+    'onerror="if(this.dataset.fallback&&this.src!==this.dataset.fallback){this.src=this.dataset.fallback}else{this.remove()}">' +
+    '<div class="hero-caption">' + esc(first.title) +
+    (first.sub ? "<small>" + esc(first.sub) + "</small>" : "") + (first.credit ? '<small class="hero-credit">' + esc(first.credit) + '</small>' : '') + "</div></div></section>";
+}
 function startHero(slides) {
   clearInterval(state.heroTimer);
   if (slides.length < 2) return;
-  var i = 0;
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var media = $(".hero-media"), cap = $(".hero-caption");
+  if (!media || !cap) return;
+  var imgs = [media.querySelector("img")], i = 0;
+  function ensure(idx) {
+    if (imgs[idx]) return imgs[idx];
+    var img = document.createElement("img");
+    img.alt = slides[idx].title; img.loading = "lazy"; img.decoding = "async";
+    img.onerror = function () {
+      if (img.src !== slides[idx].url) { img.src = slides[idx].url; return; }
+      img.dataset.failed = "1"; img.remove();
+    };
+    img.src = heroUrl(slides[idx].url);
+    media.insertBefore(img, cap);
+    imgs[idx] = img;
+    return img;
+  }
+  function show(idx) {
+    imgs.forEach(function (im, j) { if (im) im.classList.toggle("show", j === idx); });
+    cap.innerHTML = esc(slides[idx].title) + (slides[idx].sub ? "<small>" + esc(slides[idx].sub) + "</small>" : "") +
+      (slides[idx].credit ? '<small class="hero-credit">' + esc(slides[idx].credit) + "</small>" : "");
+    i = idx;
+  }
+  /* تجهيز الشريحة التالية فقط بعد أول رسم، لا الثماني دفعة واحدة */
+  setTimeout(function () { if (document.contains(media)) ensure(1); }, 2500);
   state.heroTimer = setInterval(function () {
-    var imgs = document.querySelectorAll(".hero-media img");
-    var cap = $(".hero-caption");
-    if (!imgs.length || !cap) { clearInterval(state.heroTimer); return; }
-    imgs[i % imgs.length].classList.remove("show");
-    i = (i + 1) % slides.length;
-    imgs[i].classList.add("show");
-    cap.innerHTML = esc(slides[i].title) + (slides[i].sub ? "<small>" + esc(slides[i].sub) + "</small>" : "");
+    if (!document.contains(media)) { clearInterval(state.heroTimer); return; }
+    if (document.hidden) return;
+    var next = (i + 1) % slides.length, guard = 0;
+    while (imgs[next] && imgs[next].dataset.failed && guard++ < slides.length) next = (next + 1) % slides.length;
+    var img = ensure(next);
+    if (img.complete && img.naturalWidth) show(next);
+    else img.onload = function () { if (document.contains(media)) show(next); };
   }, 6000);
 }
 /* ---------- بحث ذكي: تطبيع عربي + مرادفات متعددة اللغات ---------- */
@@ -829,11 +1040,44 @@ function sectionPlaces(pack, tab) {
   return ((tab || state.tab) === "hotels" ? pack.hotels
     : (tab || state.tab) === "restaurants" ? pack.restaurants : pack.landmarks) || [];
 }
+/* تصنيفات المطاعم الخام 175 تصنيفاً ل225 مطعماً (كل مطعم تصنيفه الخاص تقريباً)
+   فلا تصلح فلتراً؛ تُجمَّع في مجموعات واسعة، والتصنيف الخام يبقى على البطاقة */
+var REST_GROUPS = [
+  { id: "grp:seafood", ar: "مأكولات بحرية", en: "Seafood", re: /بحري|مأكولات بحرية|سمك/ },
+  { id: "grp:grill", ar: "مشويات ولحوم", en: "Grill & meat", re: /مشويات|ستيك|لحوم|كباب/ },
+  { id: "grp:cafe", ar: "مقهى وحلويات", en: "Café & desserts", re: /مقهى|بيت شاي|حلويات|قهوة/ },
+  { id: "grp:asian", ar: "مطبخ آسيوي", en: "Asian", re: /ياباني|صيني|هندي|كوري|تايلاندي|فيتنامي|آسيوي|نيبالي|سريلانكي|خميري|لاوسي|بورمي|ماليزي|إندونيسي|بروناوي|تيموري|بوتاني|منغولي|رامن|روباتا|نيكي|شان/ },
+  { id: "grp:european", ar: "مطبخ أوروبي", en: "European", re: /فرنسي|إيطالي|نوردي|دنماركي|فنلندي|نرويجي|هولندي|ألماني|نمساوي|فلمنكي|أيرلندي|برتغالي|إسباني|باسكي|أوروبي|مالطي|قبرصي|يوناني/ },
+  { id: "grp:regional", ar: "مطابخ إقليمية", en: "Regional", re: /شرق أوسطي|لبناني|شامي|متوسطي|مغربي|فلسطيني|يمني|صومالي|تركي|أناضولي|أذربيجاني|فارسي|أرميني|آسيا الوسطى|أوزباكي|قيرغيزي|طاجيكي|جورجي|تركماني|أفغاني|مغولي|باكستاني|عراقي|كردي|كويتي|بحريني|سعودي|مصري|تونسي|جزائري|ليبي|قمري|جيبوتي/ },
+  { id: "grp:local", ar: "محلي وتقليدي", en: "Local & traditional", re: /تقليدي|محلي|شعبي|بيتي|تراثي|تاريخي|حمص|طعام شارع/ },
+  { id: "grp:modern", ar: "عالمي ومعاصر", en: "Global & modern", re: /معاصر|حديث|إبداعي|مبتكر|عالمي|راقٍ|فاخر|تجريبي|تقدمي|مدمج|جديد/ },
+  { id: "grp:other", ar: "مطابخ أخرى", en: "Other cuisines", re: /./ }
+];
+function categoryGroupOf(pl, tab) {
+  if ((tab || state.tab) !== "restaurants" || !pl.category) return pl.category || "";
+  for (var i = 0; i < REST_GROUPS.length; i++)
+    if (REST_GROUPS[i].re.test(pl.category)) return REST_GROUPS[i].id;
+  return "grp:other";
+}
+function categoryLabel(c) {
+  if (c && c.indexOf("grp:") === 0) {
+    var g = REST_GROUPS.filter(function (x) { return x.id === c; })[0];
+    if (g) return state.lang === "ar" ? g.ar : g.en;
+  }
+  return catOf(c);
+}
 function sectionCategories(pack, tab) {
   var cats = [];
   sectionPlaces(pack, tab).forEach(function (pl) {
-    if (pl.category && cats.indexOf(pl.category) === -1) cats.push(pl.category);
+    var c = categoryGroupOf(pl, tab);
+    if (c && cats.indexOf(c) === -1) cats.push(c);
   });
+  if ((tab || state.tab) === "restaurants")
+    cats.sort(function (a, b) {
+      var ia = REST_GROUPS.findIndex(function (g) { return g.id === a; });
+      var ib = REST_GROUPS.findIndex(function (g) { return g.id === b; });
+      return ia - ib;
+    });
   return cats;
 }
 function hasActiveFilters() {
@@ -855,7 +1099,7 @@ function filteredPlaces(pack) {
   var list = sectionPlaces(pack);
   list = list.filter(function (p) {
     if (state.region && p.region !== state.region) return false;
-    if (state.category && p.category !== state.category) return false;
+    if (state.category && categoryGroupOf(p) !== state.category) return false;
     return matchesQuery(p, pack, state.query);
   });
   if (state.sort === "featured" && (state.tab === "hotels" || state.tab === "restaurants")) {
@@ -865,8 +1109,8 @@ function filteredPlaces(pack) {
   else if (state.sort === "name") list = list.slice().sort(function (a, b) { return nameOf(a).localeCompare(nameOf(b), state.lang); });
   else if (state.sort === "nearest" && state.pos) {
     list = list.slice().sort(function (a, b) {
-      var da = a.lat == null ? 1e9 : haversine(state.pos.lat, state.pos.lng, +a.lat, +a.lng);
-      var db = b.lat == null ? 1e9 : haversine(state.pos.lat, state.pos.lng, +b.lat, +b.lng);
+      var da = validCoords(a) ? haversine(state.pos.lat, state.pos.lng, +a.lat, +a.lng) : 1e9;
+      var db = validCoords(b) ? haversine(state.pos.lat, state.pos.lng, +b.lat, +b.lng) : 1e9;
       return da - db;
     });
   }
@@ -874,21 +1118,27 @@ function filteredPlaces(pack) {
 }
 
 /* ---------- قريب منك ---------- */
+function locBannerVisible() {
+  return !state.pos && (state.locDenied || !store.get("locAsked", false));
+}
 function locBannerHTML() {
   if (state.pos) return "";
+  /* شريط صغير مختصر: نص قصير وزر تحديد واضح */
   if (state.locDenied) {
-    return '<section class="loc-banner"><div class="grow"><b>' + esc(t("locate")) + "</b><p>" + esc(t("locDenied")) +
-      '</p></div><div class="loc-actions"><button class="btn" id="locAskBtn">' + ICON.target + esc(t("locate")) +
-      '</button><button class="btn secondary" id="locManualBtn">' + esc(t("chooseManually")) + "</button></div></section>";
+    return '<section class="loc-banner"><span class="loc-txt">📍 ' + esc(t("locDeniedShort")) +
+      '</span><div class="loc-actions"><button class="btn loc-btn" id="locAskBtn">' + ICON.target + esc(t("locate")) +
+      '</button><button class="btn secondary loc-btn" id="locManualBtn">' + esc(t("chooseManually")) + "</button></div></section>";
   }
   if (store.get("locAsked", false)) return "";
-  return '<section class="loc-banner"><div class="grow"><b>' + esc(t("locAskTitle")) + "</b><p>" + esc(t("locAskText")) +
-    '</p></div><div class="loc-actions"><button class="btn" id="locAskBtn">' + ICON.target + esc(t("locate")) +
-    '</button><button class="btn secondary" id="locLaterBtn">' + esc(t("locLater")) + "</button></div></section>";
+  return '<section class="loc-banner"><span class="loc-txt">📍 ' + esc(t("locAskShort")) +
+    '</span><div class="loc-actions"><button class="btn loc-btn" id="locAskBtn">' + ICON.target + esc(t("locate")) +
+    '</button><button class="btn secondary loc-btn" id="locLaterBtn">' + esc(t("locLater")) + "</button></div></section>";
 }
+var NEAR_MAX_KM = 100;
 function nearSorted(list) {
-  return (list || []).filter(function (p) { return p.lat != null && p.lng != null; })
+  return (list || []).filter(validCoords)
     .map(function (p) { return { p: p, km: haversine(state.pos.lat, state.pos.lng, +p.lat, +p.lng) }; })
+    .filter(function (it) { return it.km <= NEAR_MAX_KM; })
     .sort(function (a, b) { return a.km - b.km; });
 }
 function nearRowHTML(item, code) {
@@ -897,8 +1147,7 @@ function nearRowHTML(item, code) {
     (im ? '<img src="' + esc(im.url) + '" alt="" loading="lazy" onerror="this.remove()">' : '<span class="near-ph">' + esc(nameOf(p).slice(0, 1)) + "</span>") +
     '<button class="grow near-main" data-near-place="' + esc(p.id) + '" data-near-code="' + esc(code) + '"><b>' + esc(nameOf(p)) +
     '</b><small>' + esc(whereOf(p, state.packs[code])) + " · " + esc(distLabel(p)) + "</small></button>" +
-    '<a class="near-dir" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=' +
-    encodeURIComponent(p.lat + "," + p.lng) + '">' + esc(t("directions")) + "</a></div>";
+    '<a class="near-dir" target="_blank" rel="noopener" href="' + esc(directionsUrl(p)) + '">' + esc(t("directions")) + "</a></div>";
 }
 function nearGroupHTML(title, items, code) {
   if (!items.length) return "";
@@ -916,17 +1165,26 @@ function nearSectionHTML(pack) {
       ? '<p class="muted">' + esc(t("locComing")) + "</p>" : "");
   var hotels = nearSorted(pack.hotels).slice(0, 4);
   var landmarks = nearSorted(pack.landmarks).slice(0, 4);
-  var regions = nearSorted(pack.regions).slice(0, 3);
+  var restaurants = nearSorted(pack.restaurants).slice(0, 4);
+  /* أقرب المناطق: مناطق فيها أماكن فعلاً فقط (11 منطقة فارغة في البيانات تُستبعد) */
+  var filled = {};
+  allPlaces(pack).forEach(function (pl) { if (pl.region) filled[pl.region] = true; });
+  var regions = nearSorted((pack.regions || []).filter(function (r) { return filled[r.name]; })).slice(0, 3);
+  var anyNear = hotels.length || landmarks.length || restaurants.length || regions.length;
+  var acc = state.posAccuracy && state.posAccuracy > 1000
+    ? " · ±" + kmLabel(state.posAccuracy / 1000).replace("≈ ", "") : "";
   return head +
-    nearGroupHTML(t("nearHotels"), hotels, pack.code) +
+    '<p class="muted small">' + esc(geoText("straightNote") + " " + geoText("nearCap") + acc) + "</p>" +
+    (anyNear ? "" : '<p class="muted">' + esc(geoText("nearNone")) + "</p>") +
     nearGroupHTML(t("nearLandmarks"), landmarks, pack.code) +
+    nearGroupHTML(t("nearHotels"), hotels, pack.code) +
+    nearGroupHTML(geoText("nearRestaurants"), restaurants, pack.code) +
     (regions.length ? "<h3 class=\"near-title\">" + esc(t("nearRegions")) + '</h3><div class="near-rows">' +
       regions.map(function (it) {
         return '<div class="near-row"><button class="grow near-main" data-near-region="' + esc(it.p.name) +
           '" data-near-code="' + esc(pack.code) + '"><b>' + esc(nameOf(it.p)) + '</b><small>' +
           esc(regionTaglineOf(it.p) || capitalOf(it.p)) + " · " + esc(distLabel(it.p)) + "</small></button>" +
-          '<a class="near-dir" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=' +
-          encodeURIComponent(it.p.lat + "," + it.p.lng) + '">' + esc(t("directions")) + "</a></div>";
+          '<a class="near-dir" target="_blank" rel="noopener" href="' + esc(directionsUrl(it.p)) + '">' + esc(t("directions")) + "</a></div>";
       }).join("") + "</div>" : "") + "</section>";
 }
 function wireNear(root) {
@@ -944,12 +1202,17 @@ function loadOffers(){
  var local=store.get("admin:offers",[]);
  return fetchJSON("data/offers.json").then(function(d){
    var pub=(d&&d.offers)||[]; var ids={}; pub.forEach(function(o){ids[o.id]=1;});
-   offersCache=pub.concat(local.filter(function(o){return o.active&&!ids[o.id];})); return offersCache;
- }).catch(function(){offersCache=local.filter(function(o){return o.active;});return offersCache;});
+   var extra=local.filter(function(o){return o.active&&!ids[o.id];});
+   if(extra.length)markAdminPreview();
+   offersCache=pub.concat(extra); return offersCache;
+ }).catch(function(e){logWarn("loadOffers: published offers unavailable, local fallback",e);
+   offersCache=local.filter(function(o){return o.active;});
+   if(offersCache.length)markAdminPreview();
+   return offersCache;});
 }
 function activeOffers(list,code){
  var today=new Date().toISOString().slice(0,10);
- return (list||[]).filter(function(o){var oc=String(o.country||"").toLowerCase();return o.active!==false&&oc===String(code||"").toLowerCase()&&(!o.starts||o.starts<=today)&&(!o.ends||o.ends>=today);});
+ return (list||[]).filter(function(o){var oc=String(o.country||"").toLowerCase();var cc=String(code||"").toLowerCase();return o.active!==false&&!!cc&&oc===cc /* حرفياً دولة موقع الزائر فقط، بلا عروض global */&&(!o.starts||o.starts<=today)&&(!o.ends||o.ends>=today);});
 }
 function offersHTML(list,code){
  var offers=activeOffers(list,code);
@@ -961,20 +1224,38 @@ function offersHTML(list,code){
   (o.branchUrl?'<a class="action-btn" target="_blank" rel="noopener" href="'+esc(o.branchUrl)+'">'+esc(t("branchLink"))+'</a>':"")+'</article>';
  }).join("")+'</div>';
 }
+/* العروض والباقات لدولة الصفحة المفتوحة: من في اليمن لا يرى عروض
+   السعودية، وحين يدخل موقع اليمن تظهر له باقات اليمن وخصوماته.
+   أما التذكير بالإشعار فلا يكون إلا لعروض دولة موقع الزائر نفسه. */
+function visitorOffersCode(){
+ var open=state.country && countryMeta(state.country) ? state.country : null;
+ return open || (state.geoCountry && countryMeta(state.geoCountry) ? state.geoCountry : null);
+}
+function geoOffersCode(){
+ return state.geoCountry && countryMeta(state.geoCountry) ? state.geoCountry : null;
+}
 /* العروض نافذة مخفية لا تظهر إلا بضغط زر العروض أو من القائمة */
 function openOffers(){
  var wrap=$("#offersWrap"), body=$("#offersBody");
- var meta=countryMeta(state.country); $("#offersTitle").textContent="🎁 "+t("offers")+(meta?" · "+nameOf(meta):"");
- body.innerHTML='<p class="muted">'+esc(t("loading"))+'</p>';
+ var code=visitorOffersCode();
+ var meta=code&&countryMeta(code); $("#offersTitle").textContent="🎁 "+t("offers")+(meta?" · "+nameOf(meta):"");
  wrap.hidden=false;
- loadOffers().then(function(all){
-   body.innerHTML=offersHTML(all,state.country)||'<div class="empty"><p>'+esc(t("noOffers"))+'</p></div>';
- });
+ if(!code){
+   body.innerHTML='<div class="empty"><p>'+esc(geoText("offersNeedLoc"))+'</p>'+
+     '<p style="margin-top:12px"><button class="btn" id="offersLocateBtn">'+ICON.target+esc(t("locate"))+'</button></p></div>';
+   var lb=$("#offersLocateBtn",body);
+   if(lb)lb.addEventListener("click",function(){closeOffers();locate(false);});
+ }else{
+   body.innerHTML='<p class="muted">'+esc(t("loading"))+'</p>';
+   loadOffers().then(function(all){
+     body.innerHTML=offersHTML(all,code)||'<div class="empty"><p>'+esc(t("noOffers"))+'</p></div>';
+   });
+ }
  var c=$("#offersClose"); if(c)c.focus();
 }
 function closeOffers(){ $("#offersWrap").hidden=true; }
 function maybeOfferReminder(list,code){
- if(!store.get("notifications",false))return;
+ if(!store.get("notifications",false)||code!==geoOffersCode())return;
  var offers=activeOffers(list,code); if(!offers.length)return;
  var now=Date.now(), log=store.get("offerNotifLog",[]).filter(function(x){return now-x<7*864e5;});
  var seen=store.get("offerNotifSeen",[]);
@@ -984,7 +1265,7 @@ function maybeOfferReminder(list,code){
  store.set("offerNotifLog",log); store.set("offerNotifSeen",seen.slice(-50));
  toast("🎁 "+fresh[0].title+(fresh[0].discount?" · "+fresh[0].discount:""));
  if("Notification" in window&&Notification.permission==="granted"){
-   try{new Notification(t("offers"),{body:fresh[0].title,icon:"icons/icon-192.png"});}catch(e){}
+   try{new Notification(t("offers"),{body:fresh[0].title,icon:"icons/icon-192.png"});}catch(e){logWarn("Notification (offers)",e);}
  }
 }
 
@@ -994,8 +1275,13 @@ function loadAds(){
  var local=store.get("admin:ads",[]);
  return fetchJSON("data/ads.json").then(function(d){
   var pub=(d&&d.ads)||[];var ids={};pub.forEach(function(a){ids[a.id]=1;});
+  var extra=local.filter(function(a){return !ids[a.id]&&a.status==="approved"&&a.payStatus==="paid";});
+  if(extra.length)markAdminPreview();
   adsCache={packages:(d&&d.packages)||[],ads:pub.concat(local.filter(function(a){return !ids[a.id];}))};return adsCache;
- }).catch(function(){adsCache={packages:[],ads:local};return adsCache;});
+ }).catch(function(e){logWarn("loadAds: published ads unavailable, local fallback",e);
+  adsCache={packages:[],ads:local};
+  if(local.some(function(a){return a.status==="approved"&&a.payStatus==="paid";}))markAdminPreview();
+  return adsCache;});
 }
 function liveAds(list,code,slot){
  var today=new Date().toISOString().slice(0,10);
@@ -1020,51 +1306,89 @@ function wireAds(root,ads){
   var id=el.dataset.ad; var key="adFreq:"+id+":"+new Date().toISOString().slice(0,10);
   store.set(key,store.get(key,0)+1);
   var st=store.get("adStats:"+id,{imp:0,click:0});st.imp++;store.set("adStats:"+id,st);
-  if(window.RahhalAuth&&RahhalAuth.recordVisit)RahhalAuth.recordVisit("__ad_imp__:"+id).catch(function(){});
+  if(window.RahhalAuth&&RahhalAuth.recordVisit)RahhalAuth.recordVisit("__ad_imp__:"+id).catch(function(e){logWarn("ad impression record",e);});
  });
  root.querySelectorAll("[data-ad-click]").forEach(function(a){a.addEventListener("click",function(){
   var id=a.dataset.adClick;var st=store.get("adStats:"+id,{imp:0,click:0,dir:0});st.click++;st.dir=(st.dir||0)+1;store.set("adStats:"+id,st);
-  if(window.RahhalAuth&&RahhalAuth.recordVisit)RahhalAuth.recordVisit("__ad_dir__:"+id).catch(function(){});
+  if(window.RahhalAuth&&RahhalAuth.recordVisit)RahhalAuth.recordVisit("__ad_dir__:"+id).catch(function(e){logWarn("ad click record",e);});
  });});
 }
 function renderAdvertise(app){
  app.innerHTML='<div class="page-head"><h1>'+t("advertise")+'</h1></div><section class="panel" id="advPanel"><p class="muted">جارٍ التحميل…</p></section>';
  loadAds().then(function(data){
   var packs=data.packages.length?data.packages:[{id:"starter",name:"الأساسية",price:299,currency:"SAR",days:30}];
+  var base=packs[0];
+  var mine=store.get("myAdRequest",null);
   function chips(name,opts,sel){return '<div class="choice-row" data-choice="'+name+'">'+opts.map(function(o){
-   return '<button type="button" class="choice'+(o[0]===sel?' selected':'')+'" data-val="'+esc(o[0])+'">'+esc(o[1])+'</button>';}).join("")+'</div>';}
-  $("#advPanel").innerHTML=
-  '<ol class="ad-steps"><li>اختر الباقة</li><li>اكتب إعلانك</li><li>أرسل الطلب</li></ol>'+
-  '<h3>١ · الباقة</h3>'+chips("package",packs.map(function(pk){return [pk.id,pk.name+" · "+pk.price+" "+pk.currency+" / "+pk.days+" يوم"];}),packs[0].id)+
-  '<p class="muted small">أسعار تجريبية قابلة للتعديل، والدفع تحويل يدوي بعد الاعتماد.</p>'+
-  '<h3>٢ · الموضع والمدة</h3>'+chips("slot",[["home-banner","الرئيسية"],["sponsored-card","بطاقة مموّلة"],["country","صفحة الدولة"],["offers","العروض"]],"home-banner")+
-  chips("days",[["7","٧ أيام"],["30","٣٠ يوماً"],["90","٩٠ يوماً"],["365","سنة"]],"30")+
-  '<form id="adRequestForm" class="comment-form"><h3>٣ · إعلانك</h3>'+
-  '<input name="company" placeholder="اسم الشركة *" required><input name="whatsapp" placeholder="جوال واتساب *" type="tel" required>'+
-  '<input name="title" placeholder="عنوان الإعلان *" required><input name="url" placeholder="رابط الإعلان" type="url">'+
-  '<div class="ad-preview"><span class="ad-label">'+esc(t("adLabel"))+'</span><b id="adPrevTitle">عنوان إعلانك</b><p id="adPrevCompany">اسم شركتك</p><span class="action-btn">اعرف أكثر</span></div>'+
-  '<details class="ad-more"><summary>تفاصيل إضافية (اختيارية)</summary>'+
-  '<input name="manager" placeholder="اسم المسؤول"><input name="email" placeholder="البريد" type="email">'+
-  '<input name="city" placeholder="المدينة"><input name="category" placeholder="التصنيف">'+
-  '<input name="image" placeholder="رابط صورة/شعار" type="url"><textarea name="text" placeholder="نص الإعلان" rows="2"></textarea>'+
-  '<input name="cta" placeholder="نص الزر"></details>'+
-  '<button class="btn ad-submit" type="submit">إرسال طلب الإعلان</button>'+
-  '<p class="notice">لا يظهر الإعلان إلا بعد الاعتماد وتأكيد الدفع.</p></form>';
-  var chosen={package:packs[0].id,slot:"home-banner",days:"30"};
-  document.querySelectorAll("[data-choice]").forEach(function(row){
-   row.querySelectorAll(".choice").forEach(function(b){b.addEventListener("click",function(){
-    row.querySelectorAll(".choice").forEach(function(x){x.classList.remove("selected");});
-    b.classList.add("selected");chosen[row.dataset.choice]=b.dataset.val;});});
-  });
-  var form=$("#adRequestForm");
-  form.addEventListener("input",function(){
-   $("#adPrevTitle").textContent=form.title.value||"عنوان إعلانك";
-   $("#adPrevCompany").textContent=form.company.value||"اسم شركتك";});
-  form.addEventListener("submit",function(e){e.preventDefault();var fd=new FormData(form);var req={};
-   fd.forEach(function(v,k){req[k]=String(v);});Object.assign(req,chosen);
-   req.country=state.country||"";req.id="ad-req-"+Date.now();req.status="pending";req.payStatus="pending";req.date=new Date().toISOString();
-   var all=store.get("admin:ads",[]);all.unshift(req);store.set("admin:ads",all);
-   toast("وصل طلب إعلانك — نراجعه ونتواصل معك للدفع قبل أي ظهور.");});
+   return '<button type="button" class="choice'+(String(o[0])===String(sel)?' selected':'')+'" data-val="'+esc(o[0])+'">'+esc(o[1])+'</button>';}).join("")+'</div>';}
+  function priceFor(days){return Math.round(base.price*days/base.days);}
+  function statusHTML(req){
+   return '<div class="ad-status"><span class="ad-status-badge">⏳ قيد مراجعة الطلب</span>'+
+   '<button class="btn secondary ad-edit-btn" type="button" id="adEditBtn">✏️ تعديل</button></div>'+
+   '<div class="ad-preview"><span class="ad-label">'+esc(t("adLabel"))+'</span>'+
+   (req.image?'<img class="ad-img" src="'+esc(req.image)+'" alt="" onerror="this.remove()">':"")+
+   '<b>'+esc(req.title||"")+'</b><p>'+esc(req.company||"")+'</p>'+
+   '<p class="muted small">'+esc(req.days||30)+' يوم · '+esc(priceFor(+req.days||30))+' '+esc(base.currency||"SAR")+
+   ' · واتساب <span dir="ltr">'+esc(req.whatsapp||"")+'</span></p></div>'+
+   '<p class="notice">وصل طلبك للمسؤول جاهزاً. نراجعه ونتواصل معك، ولا يظهر الإعلان إلا بعد الاعتماد وتأكيد الدفع.</p>'+
+   '<button class="btn secondary" type="button" id="adNewBtn">طلب جديد</button>';
+  }
+  function formHTML(req){
+   req=req||{};
+   return '<ol class="ad-steps"><li>المدة</li><li>الموضع</li><li>المتطلبات</li><li>إرسال</li></ol>'+
+   '<h3>١ · مدة الاشتراك</h3>'+
+   chips("days",[["7","أسبوع · "+priceFor(7)],["30","شهر · "+priceFor(30)],["90","٣ أشهر · "+priceFor(90)],["365","سنة · "+priceFor(365)]],req.days||"30")+
+   '<p class="muted small">الأسعار بـ'+esc(base.currency||"SAR")+' تجريبية، والدفع بعد الاعتماد.</p>'+
+   '<h3>٢ · موضع الإعلان</h3>'+
+   chips("slot",[["home-banner","الرئيسية"],["sponsored-card","بطاقة مموّلة"],["country","صفحة الدولة"],["offers","العروض"]],req.slot||"home-banner")+
+   '<form id="adRequestForm" class="comment-form"><h3>٣ · المتطلبات</h3>'+
+   '<ul class="ad-reqs"><li>اسم المتجر/الشركة *</li><li>رقم واتساب للتواصل *</li>'+
+   '<li>عنوان الإعلان *</li><li>صورة أو شعار (اختياري)</li><li>رابط المتجر (اختياري)</li></ul>'+
+   '<input name="company" placeholder="اسم المتجر/الشركة *" required value="'+esc(req.company||"")+'">'+
+   '<input name="whatsapp" placeholder="جوال واتساب *" type="tel" required value="'+esc(req.whatsapp||"")+'">'+
+   '<input name="title" placeholder="عنوان الإعلان *" required value="'+esc(req.title||"")+'">'+
+   '<input name="image" placeholder="رابط صورة/شعار (اختياري)" type="url" value="'+esc(req.image||"")+'">'+
+   '<input name="url" placeholder="رابط المتجر (اختياري)" type="url" value="'+esc(req.url||"")+'">'+
+   '<details class="ad-more"><summary>إضافي (اختياري)</summary>'+
+   '<input name="city" placeholder="المدينة" value="'+esc(req.city||"")+'">'+
+   '<textarea name="text" placeholder="نص الإعلان" rows="2">'+esc(req.text||"")+'</textarea></details>'+
+   '<div class="ad-preview"><span class="ad-label">'+esc(t("adLabel"))+'</span><b id="adPrevTitle">'+esc(req.title||"عنوان إعلانك")+'</b><p id="adPrevCompany">'+esc(req.company||"اسم متجرك")+'</p><span class="action-btn">اعرف أكثر</span></div>'+
+   '<button class="btn ad-submit" type="submit">'+(req.id?"حفظ التعديل وإعادة الإرسال":"٤ · إرسال الطلب")+'</button>'+
+   '<p class="notice">يصل طلبك لوحة المسؤول جاهزاً، ولا يظهر إلا بعد الاعتماد وتأكيد الدفع.</p></form>';
+  }
+  function showStatus(){
+   $("#advPanel").innerHTML=statusHTML(mine);
+   $("#adEditBtn").addEventListener("click",function(){showForm(mine);});
+   $("#adNewBtn").addEventListener("click",function(){showForm(null);});
+  }
+  function showForm(req){
+   $("#advPanel").innerHTML=formHTML(req);
+   var chosen={days:String((req&&req.days)||"30"),slot:(req&&req.slot)||"home-banner"};
+   document.querySelectorAll("[data-choice]").forEach(function(row){
+    row.querySelectorAll(".choice").forEach(function(b){b.addEventListener("click",function(){
+     row.querySelectorAll(".choice").forEach(function(x){x.classList.remove("selected");});
+     b.classList.add("selected");chosen[row.dataset.choice]=b.dataset.val;});});
+   });
+   var form=$("#adRequestForm");
+   form.addEventListener("input",function(){
+    $("#adPrevTitle").textContent=form.title.value||"عنوان إعلانك";
+    $("#adPrevCompany").textContent=form.company.value||"اسم متجرك";});
+   form.addEventListener("submit",function(e){e.preventDefault();
+    var fd=new FormData(form);var out={};
+    fd.forEach(function(v,k){out[k]=String(v).trim();});
+    if(!out.company||!out.whatsapp||!out.title){toast("أكمل المتطلبات الأساسية: الاسم والواتساب والعنوان.");return;}
+    Object.assign(out,chosen);
+    out.package=base.id;out.price=priceFor(+chosen.days);out.currency=base.currency||"SAR";
+    out.country=state.country||"";out.id=(req&&req.id)||("ad-req-"+Date.now());
+    out.status="pending";out.payStatus="pending";out.date=new Date().toISOString();
+    var all=store.get("admin:ads",[]);
+    var i=all.findIndex(function(a){return a.id===out.id;});
+    if(i===-1)all.unshift(out);else all[i]=Object.assign({},all[i],out);
+    store.set("admin:ads",all);store.set("myAdRequest",out);mine=out;
+    toast("وصل طلبك للمسؤول — قيد مراجعة الطلب.");
+    showStatus();});
+  }
+  if(mine&&mine.id)showStatus();else showForm(null);
  });
 }
 function renderHome(app) {
@@ -1087,29 +1411,35 @@ function renderHome(app) {
     var meta0 = countryMeta(state.country) || pack;
     if (!state.section) {
       var counts0 = meta0.counts || {};
-      function secCard(id, icon, label, n) {
-        return '<button class="sec-card" data-section="' + id + '"><span class="sec-ico">' + icon + '</span><b>' + esc(label) + '</b>' +
-          (n != null ? '<small>' + n + '</small>' : '') + '</button>';
+      /* لوحة الأقسام المعتمدة: أربعة أزرار دائرية كبيرة بأيقونات خطية،
+         الاسم أسفل كل أيقونة، باتجاه عربي من اليمين */
+      var SEC_ICON = {
+        landmarks: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8 6.5 0 0 1 16 0"/><path d="M12 3.5v.01M3 10h18M5 10v8M9 10v8M15 10v8M19 10v8M3.5 18h17M3 21h18"/></svg>',
+        hotels: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V5.5A1.5 1.5 0 0 1 6.5 4h7A1.5 1.5 0 0 1 15 5.5V21M3 21h18M15 10h2.5A1.5 1.5 0 0 1 19 11.5V21"/><path d="M8 7.5h.01M11.5 7.5h.01M8 11h.01M11.5 11h.01M10 21v-3.5h3V21"/></svg>',
+        restaurants: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7.5a8 8 0 0 1 8 8H4a8 8 0 0 1 8-8z"/><path d="M12 7.5V6M10.8 5h2.4M2.5 19.5h19M5 21.5h14"/></svg>',
+        offers: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12.6 3.5H5a1.5 1.5 0 0 0-1.5 1.5v7.6a2 2 0 0 0 .6 1.4l7.5 7.5a2 2 0 0 0 2.8 0l6-6a2 2 0 0 0 0-2.8l-7.5-7.5a2 2 0 0 0-1.3-.7z"/><path d="M8 8h.01M9.5 15.5l5-5M10 11h.01M14.5 15.5h.01"/></svg>'
+      };
+      function secCard(id, label) {
+        return '<button class="sec-card sec-' + id + '" data-section="' + id + '" aria-label="' + esc(label) + '">' +
+          '<span class="sec-ico" aria-hidden="true">' + SEC_ICON[id] + '</span><b>' + esc(label) + '</b></button>';
       }
       app.innerHTML =
-        (slides.length ? '<section class="hero"><div class="hero-media">' +
-          slides.map(function (sl, i) { return '<img src="' + esc(sl.url) + '" alt="" class="' + (i ? "" : "show") + '" onerror="this.remove()">'; }).join("") +
-          '<div class="hero-caption">' + esc(nameOf(meta0)) + '</div></div></section>' : '') +
-        locBannerHTML() + '<div id="adSlot"></div>' +
+        heroHTML(slides) +
+        locBannerHTML() + '<div id="adSlot"></div>' + nearSectionHTML(pack) +
         '<section class="current-country">' + flagHTML(meta0, "flag-card") +
         '<div class="grow">' + countryNamesHTML(meta0) + '</div>' +
         '<div class="current-country-actions"><button class="action-btn" data-view-country>' + t("viewCountry") + '</button>' +
         changeCountryBtnHTML() + '</div></section>' +
         '<div class="search-row"><label class="search-box">' + ICON.search +
         '<input id="quickSearch" type="search" placeholder="' + esc(t("search")) + '"></label>' +
-        '<button id="locateBtn" class="locate-btn' + (state.pos ? " on" : "") + '">' + ICON.target + t("locate") + '</button></div>' +
+        /* «حدد موقعي» مرة واحدة في الشاشة: إن ظهرت بطاقة الموقع فهي صاحبة الزر */
+        (locBannerVisible() ? "" : '<button id="locateBtn" class="locate-btn' + (state.pos ? " on" : "") + '">' + ICON.target + t("locate") + "</button>") + "</div>" +
+        '<div id="homeSearchResults" aria-live="polite"></div>' +
         '<nav class="sec-grid" aria-label="' + esc(t("menu")) + '">' +
-        secCard("landmarks", "🏛️", t("landmarks"), counts0.landmarks) +
-        secCard("hotels", "🏨", t("hotels"), counts0.hotels) +
-        secCard("restaurants", "🍽️", t("restaurants"), (pack.restaurants || []).length) +
-        secCard("regions", "🗺️", t("regions"), counts0.regions) +
-        secCard("offers", "🎁", t("offersBtn"), null) +
-        secCard("plans", "🧭", t("myPlans"), store.get("plans", []).length) +
+        secCard("landmarks", t("landmarks")) +
+        secCard("hotels", t("hotels")) +
+        secCard("restaurants", t("restaurants")) +
+        secCard("offers", t("offersBtn")) +
         '</nav>' +
         '<p class="footer-note">' + t("app") + " · " + t("version") + " " + esc(CFG.version || "") +
         ' · <a href="privacy.html">' + t("privacy") + "</a></p>";
@@ -1120,27 +1450,43 @@ function renderHome(app) {
         if (slot && ads.length) { slot.innerHTML = '<section class="section">' + ads.map(adHTML).join("") + "</section>"; wireAds(slot, ads); }
       });
       loadOffers().then(function (all) {
-        var n = activeOffers(all, state.country).length;
-        var el = $('[data-section="offers"] small', app);
+        var n = visitorOffersCode() ? activeOffers(all, visitorOffersCode()).length : 0;
+        if (geoOffersCode()) maybeOfferReminder(all, geoOffersCode());
         var card = $('[data-section="offers"]', app);
-        if (card && n) card.insertAdjacentHTML("beforeend", "<small>" + n + "</small>");
+        if (card && n) card.insertAdjacentHTML("beforeend", '<small class="sec-badge">' + n + "</small>");
       });
       wireChangeCountry(app);
+      wireNear(app);
       $("[data-view-country]", app).addEventListener("click", function () { nav({ view: "country", code: state.country }); });
       app.querySelectorAll("[data-section]").forEach(function (b) {
         b.addEventListener("click", function () {
           var id = b.dataset.section;
           if (id === "offers") { openOffers(); return; }
           if (id === "plans") { nav({ view: "plans" }); return; }
-          state.section = id; if (id !== "regions") state.tab = id; render();
+          openSection(id);
         });
       });
-      var qs = $("#quickSearch", app);
-      qs.addEventListener("change", function () {
-        state.query = qs.value.trim(); state.region = ""; state.category = "";
-        state.section = "landmarks"; state.tab = "landmarks"; render();
+      /* بحث الرئيسية حيّ أثناء الكتابة: نتائج فورية من كل أقسام الدولة الحالية */
+      var qs = $("#quickSearch", app), qsTimer = null;
+      function runHomeSearch() {
+        var box = $("#homeSearchResults", app); if (!box) return;
+        var q = qs.value.trim();
+        if (q.length < 2) { box.innerHTML = ""; return; }
+        var hits = searchPack(pack, q, 12);
+        box.innerHTML = '<div class="section-head"><h2>' + esc(resultsLabel(hits.length)) + " · " + esc(nameOf(meta0)) + "</h2></div>" +
+          (hits.length ? '<div class="grid">' + hits.map(function (pl) { return cardHTML(pl, pack.code); }).join("") + "</div>"
+                       : '<div class="empty"><p>' + t("noResults") + "</p></div>");
+        wireCards(box);
+      }
+      qs.addEventListener("input", function () { clearTimeout(qsTimer); qsTimer = setTimeout(runHomeSearch, 160); });
+      qs.addEventListener("keydown", function (e) {
+        if (e.key !== "Enter") return;
+        e.preventDefault(); clearTimeout(qsTimer); runHomeSearch();
+        var box = $("#homeSearchResults", app);
+        if (box && box.innerHTML) box.scrollIntoView({ behavior: "smooth", block: "start" });
       });
-      $("#locateBtn", app).addEventListener("click", function () { locate(false); });
+      var homeLocate = $("#locateBtn", app);
+      if (homeLocate) homeLocate.addEventListener("click", function () { locate(false); });
       var la = $("#locAskBtn", app); if (la) la.addEventListener("click", function () { locate(false); });
       var ll = $("#locLaterBtn", app); if (ll) ll.addEventListener("click", function () { store.set("locAsked", true); render(); });
       var lm = $("#locManualBtn", app); if (lm) lm.addEventListener("click", function () { openSheet(); });
@@ -1151,10 +1497,7 @@ function renderHome(app) {
     var meta = countryMeta(state.country) || pack;
     var counts = meta.counts || {};
     app.innerHTML =
-      (slides.length ?
-        '<section class="hero"><div class="hero-media">' +
-        slides.map(function (s, i) { return '<img src="' + esc(s.url) + '" alt="" class="' + (i ? "" : "show") + '" onerror="this.remove()">'; }).join("") +
-        '<div class="hero-caption">' + esc(slides[0].title) + (slides[0].sub ? "<small>" + esc(slides[0].sub) + "</small>" : "") + "</div></div></section>" : "") +
+      heroHTML(slides) +
       locBannerHTML() + '<div id="adSlot"></div>' + nearSectionHTML(pack) +
       /* داخل الدولة: علم/اسم الدولة الحالية فقط، بلا بطاقات دول أخرى؛
          قائمة الدول لا تظهر إلا بضغط «تغيير الدولة» */
@@ -1171,7 +1514,7 @@ function renderHome(app) {
       '<button class="action-btn" data-view-country>' + t("viewCountry") + "</button>" +
       '<button class="action-btn offers-open-btn" data-open-offers aria-haspopup="dialog">🎁 ' + t("offersBtn") + ' <span class="offers-count" id="offersCount"></span></button>' +
       changeCountryBtnHTML() + "</div></section>" +
-      '<div class="section-head"><button class="action-btn" id="backHome">← ' + t("menu") + '</button><h2>' +
+      '<div class="section-head"><h2>' +
       esc(state.section === "regions" ? t("regions") : t(state.tab)) + ' · ' + esc(nameOf(meta)) + '</h2></div>' +
       (state.section === "regions" ?
         '<div class="grid">' + (pack.regions || []).map(function (r) {
@@ -1193,23 +1536,23 @@ function renderHome(app) {
       "</div>" +
       '<div class="search-row"><label class="search-box">' + ICON.search +
       '<input id="searchInput" type="search" placeholder="' + esc(t("search")) + '" value="' + esc(state.query) + '"></label>' +
-      '<button id="locateBtn" class="locate-btn' + (state.pos ? " on" : "") + '">' + ICON.target + t("locate") + "</button></div>" +
+      (locBannerVisible() ? "" : '<button id="locateBtn" class="locate-btn' + (state.pos ? " on" : "") + '">' + ICON.target + t("locate") + "</button>") + "</div>" +
       '<div class="filter-row">' +
       '<select id="regionSel" aria-label="' + esc(t("allRegions")) + '"><option value="">' + t("allRegions") + "</option>" +
       (pack.regions || []).map(function (r) {
         var n = sectionPlaces(pack).filter(function (pl) {
           return pl.region === r.name && (!state.category || pl.category === state.category);
         }).length;
-        return '<option' + (state.region === r.name ? " selected" : "") + ' value="' + esc(r.name) + '">' +
+        return '<option' + (state.region === r.name ? " selected" : "") + (n ? "" : " disabled") + ' value="' + esc(r.name) + '">' +
           esc(nameOf(r)) + " (" + n + ")</option>";
       }).join("") + "</select>" +
       '<select id="catSel" aria-label="' + esc(t("allCats")) + '"><option value="">' + t("allCats") + "</option>" +
       cats.map(function (c) {
         var n = sectionPlaces(pack).filter(function (pl) {
-          return pl.category === c && (!state.region || pl.region === state.region);
+          return categoryGroupOf(pl) === c && (!state.region || pl.region === state.region);
         }).length;
         return '<option' + (state.category === c ? " selected" : "") + ' value="' + esc(c) + '">' +
-          esc(catOf(c)) + " (" + n + ")</option>";
+          esc(categoryLabel(c)) + " (" + n + ")</option>";
       }).join("") + "</select>" +
       '<select id="sortSel">' +
       '<option value="featured"' + (state.sort === "featured" ? " selected" : "") + ">" + t("sortFeatured") + "</option>" +
@@ -1218,11 +1561,10 @@ function renderHome(app) {
       '<p class="result-line"><b>' + resultsLabel(list.length) + " / " + sectionPlaces(pack).length + "</b> · " +
       esc(t(state.tab)) + " · " + esc(nameOf(pack)) +
       (state.region ? " · " + esc(regionNameOf(pack, state.region)) : "") +
-      (state.category ? " · " + esc(catOf(state.category)) : "") +
+      (state.category ? " · " + esc(categoryLabel(state.category)) : "") +
       (state.query.trim() ? " · «" + esc(state.query.trim()) + "»" : "") +
       (hasActiveFilters() ? ' <button type="button" class="clear-filters-btn" data-clear-filters>✕ ' +
-        esc(clearFiltersLabel()) + "</button>" : "") +
-      ' <span class="muted">· ' + esc(t("searchHint")) + "</span></p></section>" +
+        esc(clearFiltersLabel()) + "</button>" : "") + "</p></section>" +
       (list.length ? '<div class="grid">' + list.map(function (p) { return cardHTML(p, pack.code); }).join("") + "</div>"
                    : '<div class="empty"><p>' + (state.tab === "restaurants" && !(pack.restaurants || []).length && !hasActiveFilters() ? t("noRestaurants") : t("noResults")) + "</p>" +
                      (hasActiveFilters() ? '<p style="margin-top:12px"><button type="button" class="btn" data-clear-filters>' +
@@ -1238,14 +1580,13 @@ function renderHome(app) {
     });
     wireChangeCountry(app);
     var ob=$("[data-open-offers]", app); if(ob) ob.addEventListener("click", openOffers);
-    loadOffers().then(function(all){var n=activeOffers(all,state.country).length;var el=$("#offersCount",app);if(el)el.textContent=n?("("+n+")"):"";});
+    loadOffers().then(function(all){var n=visitorOffersCode()?activeOffers(all,visitorOffersCode()).length:0;var el=$("#offersCount",app);if(el)el.textContent=n?("("+n+")"):"";});
     $("[data-view-country]", app).addEventListener("click", function () { nav({ view: "country", code: state.country }); });
-    var bh = $("#backHome", app); if (bh) bh.addEventListener("click", function () { state.section = null; render(); });
     app.querySelectorAll("[data-region]").forEach(function (b) {
       b.addEventListener("click", function () { nav({ view: "region", code: state.country, region: b.dataset.region }); });
     });
     app.querySelectorAll("[data-tab]").forEach(function (b) {
-      b.addEventListener("click", function () { state.tab = b.dataset.tab; state.section = b.dataset.tab; render(); });
+      b.addEventListener("click", function () { openSection(b.dataset.tab); });
     });
     var si = $("#searchInput", app);
     if (si) si.addEventListener("input", function () {
@@ -1271,6 +1612,11 @@ function renderHome(app) {
     if (locManualBtn) locManualBtn.addEventListener("click", function () { openSheet(); });
     wireNear(app);
     wireCards(app);
+    if (pendingSectionScroll) {
+      pendingSectionScroll = false;
+      var head = $(".section-head", app);
+      if (head) requestAnimationFrame(function () { head.scrollIntoView({ behavior: "smooth", block: "start" }); });
+    }
     var suggestBtn = $("#suggestBtn", app);
     if (suggestBtn) suggestBtn.addEventListener("click", function () { openSuggestSheet(); });
   }).catch(function () {
@@ -1340,7 +1686,7 @@ function renderHomeKeepFocus(pos) {
   searchTimer = setTimeout(function () {
     render();
     var si = $("#searchInput");
-    if (si) { si.focus(); try { si.setSelectionRange(pos, pos); } catch (e) {} }
+    if (si) { si.focus(); try { si.setSelectionRange(pos, pos); } catch (e) { logWarn("search caret restore", e); } }
   }, 220);
 }
 /* ---------- موقع الزائر: تحديد الدولة على الجهاز فقط ----------
@@ -1352,7 +1698,7 @@ function loadGeo() {
     geoDataPromise = fetch("data/country-geo.json").then(function (r) {
       if (!r.ok) throw new Error("geo " + r.status);
       return r.json();
-    }).catch(function () { geoDataPromise = null; return { polys: {}, points: {} }; });
+    }).catch(function (e) { logWarn("loadGeo failed; country detection off", e); geoDataPromise = null; return { polys: {}, points: {} }; });
   }
   return geoDataPromise;
 }
@@ -1368,30 +1714,119 @@ function pointInRing(lat, lng, ring) {
   }
   return inside;
 }
-function detectCountry(lat, lng, geo) {
-  var polys = (geo && geo.polys) || {}, points = (geo && geo.points) || {};
-  /* فلسطين أولاً بمضلعها/نقطتها حتى لا تبتلعها حدود مبسطة مجاورة */
-  var order = Object.keys(polys).sort(function (a, b) { return (a === "ps" ? -1 : b === "ps" ? 1 : 0); });
-  for (var i = 0; i < order.length; i++) {
-    var rings = polys[order[i]];
-    for (var k = 0; k < rings.length; k++) if (pointInRing(lat, lng, rings[k])) return order[i];
+/* فك ترميز الحدود: v2 حلقات مسطحة بدلتا سنتيدرجة [lng,lat,dlng,dlat...]،
+   والصيغة القديمة [[lng,lat],...] مدعومة. points: [[lat,lng,نصف قطر كم]].
+   تُحسب صناديق الإحاطة مرة واحدة لفرز الجيوب الصغيرة وتسريع البحث. */
+function decodeGeo(geo) {
+  if (!geo || geo._dec) return geo && geo._dec;
+  var polys = {}, bbox = {};
+  Object.keys(geo.polys || {}).forEach(function (code) {
+    var rings = (geo.polys[code] || []).map(function (ring) {
+      if (!ring.length || typeof ring[0] !== "number") return ring;
+      var pts = [], x = 0, y = 0;
+      for (var i = 0; i + 1 < ring.length; i += 2) {
+        x += ring[i]; y += ring[i + 1];
+        pts.push([x / 100, y / 100]);
+      }
+      return pts;
+    }).filter(function (r) { return r.length >= 4; });
+    if (!rings.length) return;
+    polys[code] = rings;
+    var x0 = 999, y0 = 999, x1 = -999, y1 = -999;
+    rings.forEach(function (r) { r.forEach(function (pt) {
+      if (pt[0] < x0) x0 = pt[0]; if (pt[0] > x1) x1 = pt[0];
+      if (pt[1] < y0) y0 = pt[1]; if (pt[1] > y1) y1 = pt[1];
+    }); });
+    bbox[code] = [x0, y0, x1, y1];
+  });
+  var points = {};
+  Object.keys(geo.points || {}).forEach(function (code) {
+    var v = geo.points[code];
+    points[code] = (v && typeof v[0] === "number") ? [v] : (v || []);
+  });
+  var order = Object.keys(polys).sort(function (a, b) {
+    return (bbox[a][2] - bbox[a][0]) * (bbox[a][3] - bbox[a][1]) -
+           (bbox[b][2] - bbox[b][0]) * (bbox[b][3] - bbox[b][1]);
+  });
+  geo._dec = { polys: polys, points: points, bbox: bbox, order: order };
+  return geo._dec;
+}
+function segKm(lat, lng, a, b) {
+  var kx = 111.32 * Math.cos(lat * Math.PI / 180);
+  function xy(pt) {
+    var dl = ((pt[0] - lng + 540) % 360) - 180;
+    return [dl * kx, (pt[1] - lat) * 110.57];
   }
-  var best = null, bestKm = 1e9;
-  Object.keys(points).forEach(function (code) {
-    var p = points[code], km = haversine(lat, lng, p[0], p[1]);
-    if (km <= p[2] && km < bestKm) { best = code; bestKm = km; }
+  var A = xy(a), B = xy(b), dx = B[0] - A[0], dy = B[1] - A[1];
+  var tt = (dx * dx + dy * dy) === 0 ? 0 :
+    Math.max(0, Math.min(1, -(A[0] * dx + A[1] * dy) / (dx * dx + dy * dy)));
+  return Math.hypot(A[0] + tt * dx, A[1] + tt * dy);
+}
+function edgeKm(lat, lng, rings) {
+  var best = 1e9;
+  rings.forEach(function (r) {
+    for (var i = 0; i + 1 < r.length; i++) {
+      var d = segKm(lat, lng, r[i], r[i + 1]);
+      if (d < best) best = d;
+    }
   });
   return best;
 }
-function applyPosition(lat, lng) {
+/* كشف الدولة: ١) مناطق نقطية للدول الصغيرة/الجزر المفقودة أولاً (الفاتيكان
+   وموناكو وسان مارينو داخل مضلعات جيرانها)، ٢) احتواء المضلع (جيب صغير
+   يسبق الكبير، وعند تداخل حدودي متقارب الأعمق داخلاً)، ٣) أقرب حد ضمن
+   25 كم للسواحل والجزر التي تقصّها المضلعات المبسطة. فلسطين تشمل القدس
+   ولا وجود لـil في البيانات. */
+function detectCountry(lat, lng, geo) {
+  if (!validCoords({ lat: lat, lng: lng })) return null;
+  var dec = decodeGeo(geo || {});
+  if (!dec) return null;
+  var best = null, bestRatio = 9;
+  Object.keys(dec.points).forEach(function (code) {
+    dec.points[code].forEach(function (z) {
+      var km = haversine(lat, lng, z[0], z[1]);
+      if (km <= z[2] && km / z[2] < bestRatio) { best = code; bestRatio = km / z[2]; }
+    });
+  });
+  if (best) return best;
+  var hits = dec.order.filter(function (code) {
+    var b = dec.bbox[code];
+    return lng >= b[0] && lng <= b[2] && lat >= b[1] && lat <= b[3] &&
+      dec.polys[code].some(function (r) { return pointInRing(lat, lng, r); });
+  });
+  if (hits.length === 1) return hits[0];
+  if (hits.length > 1) {
+    function area(c) { var b = dec.bbox[c]; return (b[2] - b[0]) * (b[3] - b[1]); }
+    if (area(hits[0]) * 20 < area(hits[1])) return hits[0];
+    return hits.reduce(function (a, c) {
+      return edgeKm(lat, lng, dec.polys[c]) > edgeKm(lat, lng, dec.polys[a]) ? c : a;
+    });
+  }
+  var near = null, nearKm = 25;
+  dec.order.forEach(function (code) {
+    var b = dec.bbox[code];
+    if (lng < b[0] - 0.35 || lng > b[2] + 0.35 || lat < b[1] - 0.3 || lat > b[3] + 0.3) return;
+    var d = edgeKm(lat, lng, dec.polys[code]);
+    if (d < nearKm) { nearKm = d; near = code; }
+  });
+  return near;
+}
+function applyPosition(lat, lng, accuracy) {
+  if (!validCoords({ lat: lat, lng: lng })) { toast(t("locUnknown")); return Promise.resolve(null); }
   state.pos = { lat: lat, lng: lng };
+  state.posAccuracy = (accuracy != null && isFinite(accuracy) && accuracy > 0) ? accuracy : null;
+  state.posAt = Date.now();
   state.locDenied = false;
   store.set("locAsked", true);
   return loadGeo().then(function (geo) {
     var code = detectCountry(lat, lng, geo);
-    state.geoCountry = code;
+    var lowAcc = state.posAccuracy && state.posAccuracy > 25000;
+    /* دقة أضعف من 25 كم: لا تبديل دولة ولا عروض على تخمين */
+    state.geoCountry = lowAcc ? null : code;
     var meta = code && countryAny(code);
-    if (code && countryMeta(code)) {
+    if (lowAcc) {
+      toast(geoText("locApprox"));
+    } else if (code && countryMeta(code)) {
       if (state.country !== code) {
         state.country = code; store.set("country", code);
         state.region = ""; state.category = ""; state.query = ""; state.section = null;
@@ -1404,23 +1839,27 @@ function applyPosition(lat, lng) {
       toast(t("locUnknown"));
     }
     applyChrome();
+    syncMyProfile();
     if (current().view !== "home") stack = [{ view: "home" }];
     render();
-    return code;
+    return state.geoCountry;
   });
 }
 window.__rahhalSetPos = applyPosition; /* خطاف اختبار بمحاكاة المواقع */
 function locate(thenRender) {
   if (!navigator.geolocation) {
     state.locDenied = true; store.set("locAsked", true);
-    toast(t("locDenied")); render(); return;
+    toast(geoText("locUnavailable")); render(); return;
   }
   navigator.geolocation.getCurrentPosition(function (pos) {
-    applyPosition(pos.coords.latitude, pos.coords.longitude);
-  }, function () {
-    state.locDenied = true; store.set("locAsked", true);
-    toast(t("locDenied")); render();
-  }, { timeout: 10000 });
+    applyPosition(pos.coords.latitude, pos.coords.longitude, pos.coords.accuracy);
+  }, function (err) {
+    store.set("locAsked", true);
+    if (err && err.code === 1) { state.locDenied = true; toast(t("locDenied")); }
+    else if (err && err.code === 3) toast(geoText("locTimeout"));
+    else toast(geoText("locUnavailable"));
+    render();
+  }, { enableHighAccuracy: true, timeout: 15000, maximumAge: 60000 });
 }
 
 /* ---------- صفحة دولة ---------- */
@@ -1463,10 +1902,17 @@ function renderCountry(app, code) {
       sourcesHTML(pack.sources);
     wireGalleries(app); wireChangeCountry(app);
     var clb = $("#countryListenBtn", app);
-    if (clb) clb.addEventListener("click", function () {
-      if (pack.audio && pack.audio.ar) playFileAudio(pack.audio.ar.file, clb, pack.audio.ar);
-      else speak(state.lang === "ar" ? [pack.name, pack.about].filter(Boolean).join(". ") : [pack.nameEn || pack.name].join(". "));
-    });
+    if (clb) {
+      var countryText = state.lang === "ar" ? [pack.name, pack.about].filter(Boolean).join(". ") : [pack.nameEn || pack.name].join(". ");
+      if (pack.audio && pack.audio.ar) {
+        warmAudioObj(pack.audio.ar);
+        clb.addEventListener("pointerdown", function () { warmAudioObj(pack.audio.ar); }, { passive: true });
+      }
+      clb.addEventListener("click", function () {
+        if (pack.audio && pack.audio.ar) playFileAudio(pack.audio.ar.file, clb, pack.audio.ar, countryText);
+        else speak(countryText);
+      });
+    }
     app.querySelectorAll("[data-region]").forEach(function (b) {
       b.addEventListener("click", function () { nav({ view: "region", code: code, region: b.dataset.region }); });
     });
@@ -1518,19 +1964,26 @@ function renderRegion(app, code, regionName) {
         }).join("")
                      : '<div class="empty">' + t("noResults") + "</div>") + "</section>" +
       '<p style="margin-top:16px"><button class="action-btn" id="regionListenBtn">' + ICON.sound + t("listen") + "</button> " + '<button class="action-btn" data-filter-home>' + t("explore") + "</button></p>" +
-      sourcesHTML(pack.sources);
+      sourcesHTML(region.sources && region.sources.length ? region.sources : pack.sources);
     wireGalleries(app); wireCards(app);
     var rlb = $("#regionListenBtn", app);
-    if (rlb) rlb.addEventListener("click", function () {
+    if (rlb) {
       var prof = region.profile || {};
-      speak(state.lang === "ar" ? [region.name, region.about, prof.summary, prof.history].filter(Boolean).join(". ")
-                                : [region.nameEn || region.name, prof.aboutEn].filter(Boolean).join(". "));
-    });
+      var regionText = state.lang === "ar" ? [region.name, region.about, prof.summary, prof.history].filter(Boolean).join(". ")
+                                : [region.nameEn || region.name, prof.aboutEn].filter(Boolean).join(". ");
+      if (region.audio && region.audio.ar) {
+        warmAudioObj(region.audio.ar);
+        rlb.addEventListener("pointerdown", function () { warmAudioObj(region.audio.ar); }, { passive: true });
+      }
+      rlb.addEventListener("click", function () {
+        if (region.audio && region.audio.ar) { playFileAudio(region.audio.ar.file, rlb, region.audio.ar, regionText); return; }
+        speak(regionText);
+      });
+    }
     $("[data-filter-home]", app).addEventListener("click", function () {
       state.country = code; store.set("country", code);
       state.region = regionName; state.category = ""; state.query = "";
-      state.section = "landmarks"; state.tab = "landmarks";
-      stack = [{ view: "home" }]; render();
+      state.section = null; stack = [{ view: "home" }]; openSection("landmarks");
     });
   }).catch(function () { app.innerHTML = '<div class="empty">' + t("loadError") + "</div>"; });
 }
@@ -1686,14 +2139,16 @@ function speakPlace(p) {
   else speak([p.nameEn || p.name, p.summaryEn || p.summary].filter(Boolean).join(". "));
 }
 function nearestHTML(pack, p, code) {
-  if (p.lat == null || p.lng == null) return "";
-  var near = allPlaces(pack).filter(function (x) { return x.id !== p.id && x.lat != null && x.lng != null; })
+  if (!validCoords(p)) return "";
+  var near = allPlaces(pack).filter(function (x) { return x.id !== p.id && validCoords(x); })
     .map(function (x) { return { p: x, km: haversine(+p.lat, +p.lng, +x.lat, +x.lng) }; })
+    .filter(function (n) { return n.km <= NEAR_MAX_KM; })
     .sort(function (a, b) { return a.km - b.km; }).slice(0, 3);
   if (!near.length) return "";
-  return '<h2 style="margin-top:16px">' + t("nearestPlaces") + '</h2><div class="near-list">' +
+  return '<h2 style="margin-top:16px">' + t("nearestPlaces") + '</h2>' +
+    '<p class="muted small">' + esc(geoText("straightNote")) + '</p><div class="near-list">' +
     near.map(function (n) {
-      var d = n.km < 1 ? Math.round(n.km * 1000) + " " + t("m") : (n.km < 10 ? n.km.toFixed(1) : Math.round(n.km)) + " " + t("km");
+      var d = n.km < 0.05 ? geoText("samePoint") : kmLabel(n.km);
       return '<button data-place="' + esc(n.p.id) + '" data-code="' + esc(code) + '"><span>' + esc(nameOf(n.p)) +
         '</span><b>' + esc(d) + "</b></button>";
     }).join("") + "</div>";
@@ -1713,40 +2168,153 @@ function openShareSheet(code, p) {
   $("#sheetWrap").hidden = false;
   var nb = $("#shareNativeBtn");
   if (nb) nb.addEventListener("click", function () {
-    navigator.share({ title: nameOf(p), text: nameOf(p) + " — " + t("app"), url: url }).catch(function () {});
+    navigator.share({ title: nameOf(p), text: nameOf(p) + " — " + t("app"), url: url })
+      .catch(function (e) { if (!e || e.name !== "AbortError") { logWarn("navigator.share place", e); toast(url); } });
   });
   $("#shareCopyBtn").addEventListener("click", function () {
-    if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { toast(t("linkCopied")); });
+    if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { toast(t("linkCopied")); })
+      .catch(function (e) { logWarn("clipboard copy place link", e); toast(url); });
     else toast(url);
   });
 }
 
 
-var spriteCache={};
-function resolveAudioSrc(src){
-  if(!/\.b64($|\?)/.test(src)) return Promise.resolve(src);
-  if(spriteCache[src]) return spriteCache[src];
-  spriteCache[src]=fetch(src).then(function(r){if(!r.ok)throw new Error(r.status);return r.text();}).then(function(txt){
-    var bin=atob(txt.trim()),bytes=new Uint8Array(bin.length);
-    for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
-    return URL.createObjectURL(new Blob([bytes],{type:"audio/ogg; codecs=opus"}));
-  });
-  return spriteCache[src];
+/* ---------- مشغل الصوت: sprite مضغوط base64 يُفك مرة ويُكاش بإصدار التطبيق ----------
+   مفتاح الكاش يحمل إصدار التطبيق، فاستبدال sprite مع إصدار جديد لا يقدّم
+   الصوت القديم، وsw.js يحفظ كاش الـsprites الحالي عند تحديث الهيكل. */
+var spriteCache = {};
+var SPRITE_CACHE = "rahhal-sprites-v" + (CFG.version || "1");
+function inAppShell() {
+  return location.protocol === "file:" || location.hostname === "appassets.androidplatform.net";
 }
-var fileAudio=null,fileAudioBtn=null;
-function playFileAudio(src,btn,audioObj){
-  var start=0,end=0;
-  if(audioObj&&audioObj.web&&audioObj.web.spriteUrl){src=audioObj.web.spriteUrl;start=audioObj.web.spriteStartSec||0;end=audioObj.web.spriteEndSec||0;}
-  if(fileAudio && fileAudioBtn===btn && !fileAudio.paused){fileAudio.pause();btn.innerHTML=ICON.sound+t("listen");return;}
-  if(fileAudio && fileAudioBtn===btn && fileAudio.paused && fileAudio.src){fileAudio.play();btn.innerHTML=ICON.sound+t("stop");return;}
-  stopAudio(); if(fileAudio)fileAudio.pause();
-  fileAudio=new Audio(); fileAudio.preload="none"; fileAudioBtn=btn;
-  resolveAudioSrc(src).then(function(u){if(fileAudioBtn===btn){fileAudio.src=u;fileAudio.play().catch(function(){});}}).catch(function(){btn.innerHTML=ICON.sound+t("listen");toast(state.lang==="ar"?"تعذر تحميل الصوت":"Audio failed");});
-  btn.innerHTML=ICON.sound+t("stop");
-  fileAudio.addEventListener("ended",function(){btn.innerHTML=ICON.sound+t("listen");});
-  fileAudio.addEventListener("error",function(){btn.innerHTML=ICON.sound+t("listen");toast(state.lang==="ar"?"تعذر تحميل الصوت، تحقق من الاتصال":"Audio failed to load");});
-  if(start)fileAudio.addEventListener("loadedmetadata",function(){try{fileAudio.currentTime=start;}catch(e){}});
-  if(end)fileAudio.addEventListener("timeupdate",function(){if(fileAudio.currentTime>=end){fileAudio.pause();btn.innerHTML=ICON.sound+t("listen");}});
+function resolveAudioSrc(src) {
+  if (!/\.b64($|\?)/.test(src)) return Promise.resolve(src);
+  if (spriteCache[src]) return spriteCache[src];
+  var versioned = src + (src.indexOf("?") === -1 ? "?" : "&") + "v=" + encodeURIComponent(CFG.version || "1");
+  /* داخل التطبيق المثبّت (file:) الاستعلام قد يكسر قراءة الأصل، فيُجلب بلا استعلام
+     ويبقى مفتاح كاش المتصفح (حيث يوجد) مُصدَّراً */
+  var fetchUrl = inAppShell() ? src : versioned;
+  var promise = (window.caches
+    ? caches.open(SPRITE_CACHE).then(function (c) {
+        return c.match(versioned).then(function (hit) {
+          if (hit) return hit;
+          return fetch(fetchUrl).then(function (r) { if (r.ok) c.put(versioned, r.clone()); return r; });
+        });
+      }).catch(function (e) { logWarn("sprite cache unavailable, direct fetch", e); return fetch(fetchUrl); })
+    : fetch(fetchUrl)
+  ).then(function (r) {
+    if (!r.ok) throw new Error("sprite " + r.status + " " + src);
+    return r.text();
+  }).then(function (txt) {
+    var bin = atob(txt.trim()), bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return URL.createObjectURL(new Blob([bytes], { type: "audio/ogg; codecs=opus" }));
+  });
+  spriteCache[src] = promise;
+  /* وعد فاشل لا يبقى مخزّناً طوال الجلسة: إعادة المحاولة تجلب من جديد */
+  promise.catch(function () { if (spriteCache[src] === promise) delete spriteCache[src]; });
+  return promise;
+}
+/* تسخين مسبق عند عرض الصفحة (خاملاً) حتى لا تنتظر أول ضغطة جلباً وفكاً؛
+   يُتخطى مع توفير البيانات أو اتصال بطيء جداً */
+function warmAudioSrc(src) {
+  if (!src || !/\.b64($|\?)/.test(src)) return;
+  var conn = navigator.connection;
+  if (conn && (conn.saveData || /(^|-)2g$/.test(conn.effectiveType || ""))) return;
+  var go = function () { resolveAudioSrc(src).catch(function (e) { logWarn("sprite warm failed (retry on tap)", e); }); };
+  if (window.requestIdleCallback) requestIdleCallback(go, { timeout: 2500 });
+  else setTimeout(go, 700);
+}
+function warmAudioObj(audioObj) {
+  var w = audioObj && audioObj.web;
+  if (w && w.spriteUrl && w.spritePublishedInRepo !== false) warmAudioSrc(w.spriteUrl);
+}
+/* تفعيل عنصر الصوت داخل إيماءة المستخدم نفسها بصوت صامت قصير، حتى يقبل
+   المتصفح (خصوصاً iOS) التشغيل بعد اكتمال الجلب غير المتزامن */
+var SILENT_SRC = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=";
+function unlockAudio(audio) {
+  if (!audio || audio.dataset.unlocked) return;
+  audio.dataset.unlocked = "1";
+  try {
+    if (!audio.src) audio.src = SILENT_SRC;
+    var pr = audio.play();
+    if (pr && pr.catch) pr.catch(function (e) { logWarn("audio unlock", e); });
+  } catch (e) { logWarn("audio unlock", e); }
+}
+function audioTapAgainMsg() {
+  return state.lang === "ar" ? "اضغط تشغيل مرة أخرى لبدء الصوت" : "Tap play again to start the audio";
+}
+/* صوت الدولة/المنطقة: sprite ثم الملف الفردي ثم نطق الجهاز، والتسمية من
+   أحداث التشغيل الفعلية لا من وعد play() */
+var fileAudio = null, fileAudioBtn = null;
+function playFileAudio(src, btn, audioObj, fallbackText) {
+  if (fileAudio && fileAudioBtn === btn && !fileAudio.paused && fileAudio.dataset.real) {
+    fileAudio.pause(); return;
+  }
+  if (fileAudio && fileAudioBtn === btn && fileAudio.paused && fileAudio.dataset.real) {
+    fileAudio.play().catch(function (e) {
+      logWarn("fileAudio resume", e);
+      if (e && e.name === "NotAllowedError") toast(audioTapAgainMsg());
+    });
+    return;
+  }
+  stopAudio(); if (fileAudio) fileAudio.pause();
+  var web = (audioObj && audioObj.web) || {};
+  var sources = [];
+  var spriteSrc = (web.spriteUrl && web.spritePublishedInRepo !== false)
+    ? { src: web.spriteUrl, start: Math.max(0, (web.spriteStartSec || 0) - 0.25), end: web.spriteEndSec || 0 } : null;
+  var fileSrc = (audioObj && audioObj.file) ? { src: audioObj.file, start: 0, end: 0 }
+    : (src && src !== (spriteSrc && spriteSrc.src) ? { src: src, start: 0, end: 0 } : null);
+  /* داخل التطبيق الملف الفردي في الأصول والـsprite قد لا يكون، وعلى الويب العكس */
+  if (inAppShell()) { if (fileSrc) sources.push(fileSrc); if (spriteSrc) sources.push(spriteSrc); }
+  else { if (spriteSrc) sources.push(spriteSrc); if (fileSrc) sources.push(fileSrc); }
+  if (web.url) sources.push({ src: web.url, start: 0, end: 0 });
+  if (!sources.length) { if (fallbackText) speak(fallbackText); return; }
+
+  var audio = new Audio(); audio.preload = "auto";
+  fileAudio = audio; fileAudioBtn = btn;
+  var idx = -1, cur = null, wantPlay = true;
+  function setBtn(key) { btn.innerHTML = ICON.sound + t(key); }
+  audio.addEventListener("play", function () { if (audio.dataset.real) setBtn("stop"); });
+  audio.addEventListener("pause", function () { if (audio.dataset.real) setBtn("listen"); });
+  audio.addEventListener("ended", function () { setBtn("listen"); });
+  audio.addEventListener("loadedmetadata", function () {
+    if (cur && cur.start && audio.currentTime < cur.start) { try { audio.currentTime = cur.start; } catch (e) { logWarn("fileAudio seek", e); } }
+  });
+  audio.addEventListener("timeupdate", function () {
+    if (cur && cur.end && audio.currentTime >= cur.end) { wantPlay = false; audio.pause(); setBtn("listen"); }
+  });
+  audio.addEventListener("error", function () {
+    if (!audio.dataset.real) return; /* خطأ صوت التفعيل الصامت لا يقدّم المصادر */
+    logWarn("fileAudio source failed", cur && cur.src);
+    next();
+  });
+  function tryPlay() {
+    if (cur && cur.start && audio.currentTime < cur.start) { try { audio.currentTime = cur.start; } catch (e) { logWarn("fileAudio seek", e); } }
+    audio.play().catch(function (e) {
+      if (e && e.name === "NotAllowedError") {
+        /* لا ابتلاع صامت: التسمية تعود والزائر يعرف أن ضغطة أخرى تشغّل */
+        wantPlay = false; setBtn("listen"); toast(audioTapAgainMsg()); logWarn("fileAudio NotAllowedError", e);
+      } else if (e && e.name !== "AbortError") logWarn("fileAudio play", e);
+    });
+  }
+  function next() {
+    idx++;
+    if (idx >= sources.length) {
+      setBtn("listen");
+      if (fallbackText) speak(fallbackText);
+      else toast(state.lang === "ar" ? "تعذر تحميل الصوت، تحقق من الاتصال" : "Audio failed to load");
+      return;
+    }
+    cur = sources[idx];
+    resolveAudioSrc(cur.src).then(function (u) {
+      if (fileAudio !== audio) return;
+      audio.dataset.real = "1"; audio.src = u;
+      if (wantPlay) tryPlay();
+    }).catch(function (e) { logWarn("fileAudio resolve failed", e); if (fileAudio === audio) next(); });
+  }
+  unlockAudio(audio); /* داخل الضغطة نفسها قبل أي جلب */
+  next();
 }
 var currentAudio = null;
 function fmtTime(sec) { sec = Math.max(0, Math.floor(sec || 0)); return Math.floor(sec / 60) + ":" + ("0" + (sec % 60)).slice(-2); }
@@ -1762,7 +2330,7 @@ function wireAudio(p, pack) {
      الـsprite المنشور مباشرة (الملف المحلي غير منشور هناك، فلا ضغطة أولى
      تضيع في 404 ثم تشغيل صامت بتسمية «تشغيل»). */
   var web = a.web || {};
-  var inApp = location.protocol === "file:" || location.hostname === "appassets.androidplatform.net";
+  var inApp = inAppShell();
   /* duration فارغة (null) في بيانات الدول لكل المقاطع، فتُشتق المدة دون
      اختراعها: للـsprite من نهاية المقطع ناقص بدايته — النهاية صريحة إن
      وُجدت (spriteEndSec)، وإلا بداية المقطع التالي في الـsprite نفسه
@@ -1784,10 +2352,14 @@ function wireAudio(p, pack) {
     return next === null ? 0 : next - start;
   }
   var sources = [];
+  /* sprite أولاً دائماً: الملف الفردي غير منشور على الويب (404) */
+  if (web.spriteUrl && web.spritePublishedInRepo) {
+    var knownDur = a.duration || spriteDuration();
+    sources.push({ src: web.spriteUrl, offset: Math.max(0, (web.spriteStartSec || 0) - 0.25), dur: knownDur ? knownDur + 0.25 : 0 });
+  }
+  /* الملف الفردي بديل عند فشل الـsprite (داخل التطبيق دائماً، وعلى الويب إن كان منشوراً) */
+  if (a.file && (inApp || a.webFile)) sources.push({ src: a.file, offset: 0, dur: a.duration || 0 });
   if (web.url) sources.push({ src: web.url, offset: 0, dur: a.duration || 0 });
-  else if (a.file && a.webFile) sources.push({ src: a.file, offset: 0, dur: a.duration || 0 });
-  if (inApp && a.file && !a.webFile) sources.push({ src: a.file, offset: 0, dur: a.duration || 0 });
-  if (web.spriteUrl && web.spritePublishedInRepo) sources.push({ src: web.spriteUrl, offset: web.spriteStartSec || 0, dur: a.duration || spriteDuration() });
   var srcIdx = -1, offset = 0, dur = sources.length ? sources[0].dur : 0, wantPlay = false, ttsMode = !sources.length;
   function showTime(cur) {
     if (seek && dur) seek.value = Math.min(100, Math.max(0, cur / dur * 100));
@@ -1805,8 +2377,15 @@ function wireAudio(p, pack) {
     resolveAudioSrc(sources[i].src).then(function(u){audio.src=u;if(wantPlay)tryPlay();}).catch(function(){audio.dispatchEvent(new Event("error"));});
   }
   function tryPlay() {
-    if (offset && audio.currentTime < offset) { try { audio.currentTime = offset; } catch (e) {} }
-    audio.play().catch(function () { /* حدث error/المصدر التالي يتولى الباقي */ });
+    if (!audio.src || audio.src.indexOf("data:") === 0) return; /* المصدر الحقيقي لم يصل بعد */
+    if (offset && audio.currentTime < offset) { try { audio.currentTime = offset; } catch (e) { logWarn("audio seek", e); } }
+    audio.play().catch(function (e) {
+      if (e && e.name === "NotAllowedError") {
+        /* انتهى تفعيل المستخدم أثناء الجلب: لا صمت ولا تسمية كاذبة */
+        wantPlay = false; setLabel("play", false); toast(audioTapAgainMsg());
+        logWarn("audio NotAllowedError", e);
+      } else if (e && e.name !== "AbortError") logWarn("audio play", e);
+    });
   }
   function onMetadata() {
     /* مدة الملف المحلي، أو المقطع الأخير في الـsprite: طول الملف ناقص البداية */
@@ -1820,6 +2399,7 @@ function wireAudio(p, pack) {
   audio.addEventListener("loadedmetadata", onMetadata);
   audio.addEventListener("durationchange", onMetadata);
   audio.addEventListener("error", function () {
+    if (srcIdx === -1) return; /* صوت التفعيل الصامت */
     if (srcIdx + 1 < sources.length) {
       loadSource(srcIdx + 1);
       if (wantPlay) tryPlay();
@@ -1849,6 +2429,7 @@ function wireAudio(p, pack) {
     if (ttsMode) { speakPlace(p); return; }
     if (audio.paused) {
       wantPlay = true;
+      unlockAudio(audio); /* تفعيل داخل الضغطة قبل الجلب */
       if (srcIdx === -1) loadSource(0);
       else if (audio.ended || (dur && audio.currentTime - offset >= dur)) {
         /* إعادة من بداية المقطع بعد بلوغ نهايته */
@@ -1858,7 +2439,27 @@ function wireAudio(p, pack) {
       tryPlay();
     } else { wantPlay = false; audio.pause(); }
   });
+  /* تسخين الـsprite عند عرض الصفحة وعند أول لمس للزر، لا بعد الضغط فقط */
+  if (sources.length) {
+    warmAudioSrc(sources[0].src);
+    btn.addEventListener("pointerdown", function () { warmAudioSrc(sources[0].src); }, { passive: true });
+  }
   showTime(0);
+}
+/* قسم ثانوي مطوي في صفحة المكان: عنوان يفتح عند الضغط، لا تكديس لوحات */
+function detailsPanel(title, inner) {
+  return '<details class="panel place-details"><summary><h2>' + title +
+    '</h2></summary><div class="place-details-body">' + inner + "</div></details>";
+}
+function wirePlaceDetails(root) {
+  root.querySelectorAll(".place-details").forEach(function (d) {
+    d.addEventListener("toggle", function () {
+      if (!d.open) return;
+      d.querySelectorAll("iframe[data-src]").forEach(function (f) {
+        if (!f.getAttribute("src")) f.setAttribute("src", f.getAttribute("data-src"));
+      });
+    });
+  });
 }
 function renderPlace(app, code, id) {
   enterCountry(code);
@@ -1875,16 +2476,15 @@ function renderPlace(app, code, id) {
     var vis = store.get("visited", []).indexOf(key) !== -1;
     var images = placeImages(p);
     var isHotel = p.type === "hotel";
-    var gQuery = encodeURIComponent([p.nameEn || p.name, p.cityEn || p.city, pack.nameEn || pack.name].filter(Boolean).join(" "));
-    var mapUrl = "https://www.google.com/maps/search/?api=1&query=" + gQuery + (p.lat != null && p.lng != null ? "&center=" + p.lat + "," + p.lng : "");
-    var dirUrl = p.lat != null && p.lng != null ? "https://www.google.com/maps/dir/?api=1&destination=" + p.lat + "," + p.lng : mapUrl;
+    var gQuery = [p.nameEn || p.name, p.cityEn || p.city, pack.nameEn || pack.name].filter(Boolean).join(" ");
+    var dirUrl = directionsUrl(p, gQuery);
     var phone = String(p.contact || "").replace(/[^\d+]/g, "");
     var waNum = phone.replace(/\D/g, "");
     var waOk = p.whatsappUrl || /^(9677|9665)\d{8}$/.test(waNum);
     var wa = waOk ? "https://wa.me/" + waNum + "?text=" + encodeURIComponent((state.lang === "ar" ? "مرحباً، أرغب بالحجز في " : "Hello, I would like to book at ") + p.name) : "";
     var ratings = store.get("ratings", {}); var myRate = ratings[key] || 0;
     var comments = (store.get("comments", {})[key]) || [];
-    var osm = p.lat != null && p.lng != null
+    var osm = validCoords(p)
       ? "https://www.openstreetmap.org/export/embed.html?bbox=" + (+p.lng - 0.03) + "," + (+p.lat - 0.02) + "," + (+p.lng + 0.03) + "," + (+p.lat + 0.02) + "&layer=mapnik&marker=" + p.lat + "," + p.lng : "";
     app.innerHTML =
       galleryHTML(images, nameOf(p)) +
@@ -1899,6 +2499,8 @@ function renderPlace(app, code, id) {
         (p.googleRating ? ' <span class="muted small">' + t("googleRating") + ": " + esc(p.googleRating) + "</span>" : "") + "</p>" : "") +
       "</div>" +
       '<div class="actions">' +
+      /* زر الخريطة/الاتجاهات الوحيد الظاهر أعلى صفحة المكان */
+      '<a class="action-btn primary" id="placeDirBtn" href="' + esc(dirUrl) + '" target="_blank" rel="noopener">' + ICON.pin + esc(geoText("dirGoogle")) + "</a>" +
       '<button class="action-btn' + (fav ? " on" : "") + '" id="favBtn">' + ICON.bookmark + t("favorite") + "</button>" +
       '<button class="action-btn like-btn' + (liked ? " on" : "") + '" id="likeBtn">' + ICON.heart + t("like") + "</button>" +
       '<button class="action-btn' + (vis ? " on" : "") + '" id="visBtn">' + ICON.check + t("visited") + "</button>" +
@@ -1916,30 +2518,30 @@ function renderPlace(app, code, id) {
         '<button class="btn" id="audioBtn" aria-pressed="false">' + ICON.sound + '<span id="audioBtnLabel">' + t("play") + "</span></button>" +
         '<input type="range" id="audioSeek" min="0" max="100" step="0.1" value="0" aria-label="seek">' +
         '<span class="muted small" id="audioTime" dir="ltr">0:00</span></div></section>' : "") +
-      ((p.videos || []).length ? '<section class="panel"><h2>' + t("videos") + '</h2><div class="video-list">' +
+      ((p.videos || []).length ? detailsPanel(t("videos"), '<div class="video-list">' +
         p.videos.map(function (v) {
           var m = String(v.url || "").match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]+)/);
-          return m ? '<div class="video-embed"><iframe loading="lazy" allowfullscreen title="' + esc(v.title || "") + '" src="https://www.youtube-nocookie.com/embed/' + m[1] + '"></iframe><p class="muted small">' + esc(v.title || "") + (v.source ? " · " + esc(v.source) : "") + "</p></div>"
+          return m ? '<div class="video-embed"><iframe loading="lazy" allowfullscreen title="' + esc(v.title || "") + '" data-src="https://www.youtube-nocookie.com/embed/' + m[1] + '"></iframe><p class="muted small">' + esc(v.title || "") + (v.source ? " · " + esc(v.source) : "") + "</p></div>"
                    : '<p><a class="action-btn" href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(v.title || v.url) + (v.source ? " · " + esc(v.source) : "") + "</a></p>";
-        }).join("") + "</div></section>" : "") +
-      ((p.socialLinks || []).length ? '<section class="panel"><h2>' + t("social") + '</h2><div class="actions">' +
+        }).join("") + "</div>") : "") +
+      ((p.socialLinks || []).length ? detailsPanel(t("social"), '<div class="actions">' +
         p.socialLinks.slice(0, 12).map(function (l) {
           return '<a class="action-btn" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc((l.platform || "") + (l.author ? " · " + l.author : "")) + "</a>";
-        }).join("") + "</div></section>" : "") +
-      (p.history ? '<section class="panel"><h2>' + t("history") + "</h2><p>" + esc(p.history) + "</p></section>" : "") +
-      (p.importance ? '<section class="panel"><h2>' + t("importance") + "</h2><p>" + esc(p.importance) + "</p></section>" : "") +
-      ((p.facts || []).length ? '<section class="panel"><h2>' + t("facts") + '</h2><ul class="facts">' +
-        p.facts.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul></section>" : "") +
-      (isHotel && (p.amenities || []).length ? '<section class="panel"><h2>' + t("amenities") + '</h2><div class="amenities">' +
-        p.amenities.map(function (a) { return "<span>" + esc(amenOf(a)) + "</span>"; }).join("") + "</div></section>" : "") +
-      (isHotel && (p.rooms || []).length ? '<section class="panel"><h2>' + t("rooms") + '</h2><div class="rooms">' +
+        }).join("") + "</div>") : "") +
+      (p.history ? detailsPanel(t("history"), "<p>" + esc(p.history) + "</p>") : "") +
+      (p.importance ? detailsPanel(t("importance"), "<p>" + esc(p.importance) + "</p>") : "") +
+      ((p.facts || []).length ? detailsPanel(t("facts"), '<ul class="facts">' +
+        p.facts.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>") : "") +
+      (isHotel && (p.amenities || []).length ? detailsPanel(t("amenities"), '<div class="amenities">' +
+        p.amenities.map(function (a) { return "<span>" + esc(amenOf(a)) + "</span>"; }).join("") + "</div>") : "") +
+      (isHotel && (p.rooms || []).length ? detailsPanel(t("rooms"), '<div class="rooms">' +
         p.rooms.map(function (r) {
           return '<div class="room"><span><b>' + esc(r.name || "") + "</b>" +
             (r.capacity ? ' <span class="muted small">· ' + esc(r.capacity) + " " + t("capacity") + "</span>" : "") + "</span>" +
             (r.price == null ? '<span class="price">' + t("priceOnContact") + "</span>"
                              : '<span class="price">' + esc(r.price) + " " + esc(p.currency || "") + "</span>") + "</div>";
-        }).join("") + "</div></section>" : "") +
-      (isHotel ? '<section class="panel"><h2>' + t("bookTitle") + "</h2>" +
+        }).join("") + "</div>") : "") +
+      (isHotel ? detailsPanel(t("bookTitle"), "" +
         (wa ? '<form id="bookForm" class="book-form">' +
           '<label>' + t("guestName") + '<input name="gname" required maxlength="60" autocomplete="name"></label>' +
           '<label>' + t("phone") + '<input name="gphone" required maxlength="20" inputmode="tel" autocomplete="tel"></label>' +
@@ -1955,22 +2557,21 @@ function renderPlace(app, code, id) {
         ((p.contact || p.officialUrl) ? '<h2 style="margin-top:16px">' + t("contact") + "</h2>" +
           (p.contact ? '<p dir="ltr" style="text-align:start">' + esc(p.contact) + "</p>" : "") +
           "" : "") +
-        "</section>" : "") +
-      (osm || mapUrl ? '<section class="panel"><h2>' + t("location") + "</h2>" +
+        "") : "") +
+      (osm || dirUrl ? detailsPanel(t("location"), "" +
         (state.pos && distLabel(p) ? '<p class="muted">' + esc(distLabel(p)) + " " + t("awayFromYou") + "</p>"
           : '<p style="margin-bottom:10px"><button class="action-btn" id="placeLocateBtn">' + ICON.target + t("locateMe") + "</button></p>") +
-        (osm ? '<iframe class="map-frame" id="osmFrame" loading="lazy" title="' + esc(t("location")) + '" src="' + esc(osm) + '"></iframe>' +
+        (osm ? '<iframe class="map-frame" id="osmFrame" loading="lazy" title="' + esc(t("location")) + '" data-src="' + esc(osm) + '"></iframe>' +
           '<div class="map-fallback" id="mapFallback" hidden><p>' + t("mapFail") + "</p></div>" : "") +
-        (p.lat != null && p.lng != null ? '<p class="coords" dir="ltr">' + t("coords") + ": " + (+p.lat).toFixed(5) + ", " + (+p.lng).toFixed(5) + "</p>" : "") +
+        (validCoords(p) ? '<p class="coords" dir="ltr">' + t("coords") + ": " + fmtCoord(p.lat) + ", " + fmtCoord(p.lng) + "</p>" +
+          (coarseCoords(p) ? '<p class="muted small">' + esc(geoText("coarseCoords")) + "</p>" : "") : "") +
         '<div class="actions">' +
-        ((dirUrl || mapUrl) ? '<a class="action-btn primary" href="' + esc(dirUrl || mapUrl) + '" target="_blank" rel="noopener">' + ICON.pin + t("openMap") + "</a>" : "") +
-        '<a class="action-btn" target="_blank" rel="noopener" href="https://www.google.com/search?q=' + gQuery + '">' + (state.lang === "ar" ? "بحث جوجل عن المكان" : "Google search") + "</a>" +
-        (p.lat != null ? '<button class="action-btn" id="copyCoordsBtn">' + t("copyCoords") + "</button>" : "") +
+        (validCoords(p) ? '<button class="action-btn" id="copyCoordsBtn">' + t("copyCoords") + "</button>" : "") +
         (osm ? '<button class="action-btn" id="mapFailBtn">' + t("mapFailBtn") + "</button>" : "") +
         "</div>" +
         (nearestHTML(pack, p, code)) +
-        "</section>" : "") +
-      '<section class="panel"><h2>' + t("rate") + '</h2><div class="rate-row" id="rateRow">' +
+        "") : "") +
+      detailsPanel(t("rate"), '<div class="rate-row" id="rateRow">' +
       [1, 2, 3, 4, 5].map(function (n) { return '<button data-rate="' + n + '" class="' + (n <= myRate ? "on" : "") + '" aria-label="' + n + '">★</button>'; }).join("") +
       '</div><h2 style="margin-top:16px">' + t("comments") + " (" + comments.length + ")</h2>" +
       '<div id="commentList">' + comments.map(function (c) {
@@ -1979,9 +2580,9 @@ function renderPlace(app, code, id) {
       '<form class="comment-form" id="commentForm"><input name="name" placeholder="' + esc(t("yourName")) + '" maxlength="60">' +
       '<textarea name="text" rows="3" placeholder="' + esc(t("yourComment")) + '" maxlength="600" required></textarea>' +
       '<button class="btn" type="submit">' + t("publish") + "</button></form>" +
-      '<p class="notice">' + t("localNote") + "</p></section>" +
+      '<p class="notice">' + t("localNote") + "</p>") +
       sourcesHTML(p.sources);
-    wireGalleries(app);
+    wireGalleries(app); wirePlaceDetails(app);
     $("#favBtn").addEventListener("click", function () { toast(toggleList("favorites", key) ? t("addedFav") : t("removedFav")); render(); });
     $("#likeBtn").addEventListener("click", function () { toggleLike(key); });
     wireCards(app);
@@ -2008,8 +2609,9 @@ function renderPlace(app, code, id) {
     });
     var copyCoordsBtn = $("#copyCoordsBtn");
     if (copyCoordsBtn) copyCoordsBtn.addEventListener("click", function () {
-      var txt = (+p.lat).toFixed(5) + ", " + (+p.lng).toFixed(5);
-      if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function () { toast(t("linkCopied")); });
+      var txt = fmtCoord(p.lat) + ", " + fmtCoord(p.lng);
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function () { toast(t("linkCopied")); })
+        .catch(function (e) { logWarn("clipboard copy coords", e); toast(txt); });
       else toast(txt);
     });
     var placeLocateBtn = $("#placeLocateBtn");
@@ -2024,7 +2626,7 @@ function renderPlace(app, code, id) {
     });
     wireAudio(p, pack);
     if (AUTH_ON) {
-      RahhalAuth.recordVisit(key).catch(function () {});
+      RahhalAuth.recordVisit(key).catch(function (e) { logWarn("recordVisit place", e); });
       RahhalAuth.getPlaceSocial(key).then(function (soc) {
         /* قلب هذا الجهاز يُحسب في العدّاد حتى قبل مزامنته مشتركاً (دخول/شبكة) */
         var likedNow = store.get("likes", []).indexOf(key) !== -1;
@@ -2039,7 +2641,7 @@ function renderPlace(app, code, id) {
               (c.mine ? '<button class="action-btn" data-del-comment="' + esc(c.id) + '">' + t("deleteMine") + "</button>"
                       : '<button class="action-btn" data-report-comment="' + esc(c.id) + '">' + t("report") + "</button>") + "</div>";
           }).join("");
-        var ratePanel = $("#rateRow"); if (ratePanel) ratePanel.closest("section").after(sec);
+        var ratePanel = $("#rateRow"); if (ratePanel) ratePanel.closest("details,section").after(sec);
         var hb = $("#sharedHeartBtn", sec);
         if (hb) hb.addEventListener("click", function () { toggleLike(key); });
         sec.querySelectorAll("[data-del-comment]").forEach(function (b) {
@@ -2051,7 +2653,7 @@ function renderPlace(app, code, id) {
             RahhalAuth.reportComment(key, b.dataset.reportComment, "").then(function () { toast(t("report")); }).catch(function (e) { toast(authErr(e)); });
           });
         });
-      }).catch(function () {});
+      }).catch(function (e) { logWarn("getPlaceSocial (shared ratings/comments unavailable)", e); });
     }
 
     app.querySelectorAll("[data-rate]").forEach(function (b) {
@@ -2111,7 +2713,7 @@ function openPlanSheet(code, p) {
 function resolveKeys(keys) {
   var codes = {};
   keys.forEach(function (k) { codes[k.split(":")[0]] = true; });
-  return Promise.all(Object.keys(codes).map(function (c) { return loadPack(c).catch(function () { return null; }); }))
+  return Promise.all(Object.keys(codes).map(function (c) { return loadPack(c).catch(function (e) { logWarn("resolveKeys loadPack " + c, e); return null; }); }))
     .then(function () {
       return keys.map(function (k) {
         var parts = k.split(":"); var code = parts[0], id = parts.slice(1).join(":");
@@ -2121,9 +2723,12 @@ function resolveKeys(keys) {
     });
 }
 function renderListPage(app, listName, title, emptyText) {
-  app.innerHTML = '<div class="page-head"><h1>' + esc(title) + '</h1></div><div class="loading"><p>' + t("loading") + "</p></div>";
-  resolveKeys(store.get(listName, [])).then(function (items) {
-    app.innerHTML = '<div class="page-head"><h1>' + esc(title) + "</h1></div>" +
+  var meta = state.country && countryMeta(state.country);
+  var head = '<div class="page-head"><h1>' + esc(title) + "</h1>" +
+    (meta ? '<p class="muted">' + esc(nameOf(meta)) + "</p>" : "") + "</div>";
+  app.innerHTML = head + '<div class="loading"><p>' + t("loading") + "</p></div>";
+  resolveKeys(currentCountryKeys(store.get(listName, []))).then(function (items) {
+    app.innerHTML = head +
       (items.length ? '<div class="grid">' + items.map(function (it) { return cardHTML(it.p, it.code); }).join("") + "</div>"
                     : '<div class="empty">' + esc(emptyText) + "</div>");
     wireCards(app);
@@ -2137,7 +2742,7 @@ function dayDistanceKm(items, byKey) {
   var total = 0, prev = null;
   items.forEach(function (k) {
     var it = byKey[k];
-    if (it && it.p.lat != null && it.p.lng != null) {
+    if (it && validCoords(it.p)) {
       if (prev) total += haversine(prev.lat, prev.lng, +it.p.lat, +it.p.lng);
       prev = { lat: +it.p.lat, lng: +it.p.lng };
     }
@@ -2147,22 +2752,37 @@ function dayDistanceKm(items, byKey) {
 
 function smartDayPlan(){
  var code=state.country; if(!code)return;
+ /* بلا موقع، أو موقع في دولة أخرى: لا خطة «من موقعي» مخترعة */
+ if(!state.pos||state.geoCountry!==code){toast(geoText("smartNeedLoc"));locate(false);return;}
  loadPack(code).then(function(pack){
-  var origin=(state.pos&&(!state.geoCountry||state.geoCountry===code))?state.pos:null;
-  function near(list,n){return (list||[]).filter(function(p){return p.lat!=null&&p.lng!=null;})
-   .map(function(p){return {p:p,km:origin?haversine(origin.lat,origin.lng,+p.lat,+p.lng):0};})
-   .sort(function(a,b){return a.km-b.km;}).slice(0,n);}
-  var lm=near(pack.landmarks,3), rs=near(pack.restaurants,1), ht=near(pack.hotels,1);
-  var seq=[]; if(lm[0])seq.push(lm[0]); if(lm[1])seq.push(lm[1]);
-  if(rs[0])seq.push(rs[0]); if(lm[2])seq.push(lm[2]); if(ht[0])seq.push(ht[0]);
-  if(!seq.length){toast(t("noResults"));return;}
+  var origin=state.pos, MAX=75;
+  function near(list){return (list||[]).filter(validCoords)
+   .map(function(p){return {p:p,km:haversine(origin.lat,origin.lng,+p.lat,+p.lng)};})
+   .filter(function(x){return x.km<=MAX;})
+   .sort(function(a,b){return a.km-b.km;});}
+  var lm=near(pack.landmarks), rs=near(pack.restaurants), ht=near(pack.hotels);
+  if(lm.length<2){toast(geoText("smartFar"));return;}
+  /* مرشحون: ٣ معالم + مطعم + فندق، مرتبة بأقرب جار من موقع الزائر،
+     بلا تكرار نفس النقطة التقريبية، وكل تنقل ضمن 60 كم خطاً مستقيماً */
+  var cand=lm.slice(0,3).concat(rs.slice(0,1),ht.slice(0,1));
+  var seq=[],seenPt={},cur={lat:origin.lat,lng:origin.lng};
+  while(cand.length){
+   cand.sort(function(a,b){
+     return haversine(cur.lat,cur.lng,+a.p.lat,+a.p.lng)-haversine(cur.lat,cur.lng,+b.p.lat,+b.p.lng);});
+   var nxt=cand.shift();
+   var pt=(+nxt.p.lat).toFixed(4)+","+(+nxt.p.lng).toFixed(4);
+   if(seenPt[pt])continue;
+   if(seq.length&&haversine(cur.lat,cur.lng,+nxt.p.lat,+nxt.p.lng)>60)continue;
+   seenPt[pt]=true;seq.push(nxt);cur={lat:+nxt.p.lat,lng:+nxt.p.lng};
+  }
+  if(seq.length<2){toast(geoText("smartFar"));return;}
   var times=["09:00","11:00","13:00","15:30","18:00"];
   var meta=countryMeta(code);
   var plan={name:t("smartDay")+" · "+(meta?nameOf(meta):code),days:1,assign:{},times:{},
     items:seq.map(function(x){return keyOf(code,x.p.id);})};
   seq.forEach(function(x,i){plan.times[keyOf(code,x.p.id)]=times[i]||"";});
   var all=store.get("plans",[]); all.unshift(plan); store.set("plans",all);
-  toast(t("addedPlan")); render();
+  toast(t("addedPlan")+" · "+geoText("straightNote")); render();
  });
 }
 function sharePlanText(pl,byKey){
@@ -2201,15 +2821,15 @@ function renderPlans(app) {
           var dist = dayDistanceKm(dayItems, byKey);
           dayBlocks += '<div class="plan-day"><h3>' + (state.lang === "zh" ? t("day") + d + "天" : t("day") + " " + d) +
             (dayItems.length > 1 ? ' <span class="muted small">· ' + t("approxTotal") + ": " +
-              (dist < 10 ? dist.toFixed(1) : Math.round(dist)) + " " + t("km") + "</span>" : "") + "</h3>" +
+              "≈ " + (dist < 10 ? dist.toFixed(1) : Math.round(dist)) + " " + t("km") + "</span>" : "") + "</h3>" +
             (dayItems.length ? "<ol>" + dayItems.map(function (k, j) {
               var it = byKey[k];
               var leg = "";
               if (j > 0) {
                 var prevIt = byKey[dayItems[j - 1]];
-                if (it && prevIt && it.p.lat != null && prevIt.p.lat != null) {
+                if (it && prevIt && validCoords(it.p) && validCoords(prevIt.p)) {
                   var km = haversine(+prevIt.p.lat, +prevIt.p.lng, +it.p.lat, +it.p.lng);
-                  leg = ' <span class="muted small">(' + (km < 10 ? km.toFixed(1) : Math.round(km)) + " " + t("km") + ")</span>";
+                  leg = ' <span class="muted small">(≈ ' + (km < 10 ? km.toFixed(1) : Math.round(km)) + " " + t("km") + ")</span>";
                 }
               }
               return "<li>" + ((pl.times&&pl.times[k])?'<b class="plan-time">'+esc(pl.times[k])+'</b> ':"") + (it ? '<button data-place="' + esc(it.p.id) + '" data-code="' + esc(it.code) + '" class="plan-place">' + esc(nameOf(it.p)) + "</button>" : esc(k)) + leg +
@@ -2235,8 +2855,8 @@ function renderPlans(app) {
     var sd=$("#smartDayBtn"); if(sd)sd.addEventListener("click",smartDayPlan);
     app.querySelectorAll("[data-share-plan]").forEach(function(b){b.addEventListener("click",function(){
       var txt=sharePlanText(plans[+b.dataset.sharePlan],byKey);
-      if(navigator.share)navigator.share({title:plans[+b.dataset.sharePlan].name,text:txt}).catch(function(){});
-      else if(navigator.clipboard)navigator.clipboard.writeText(txt).then(function(){toast(t("copied"));});
+      if(navigator.share)navigator.share({title:plans[+b.dataset.sharePlan].name,text:txt}).catch(function(e){if(!e||e.name!=="AbortError")logWarn("navigator.share plan",e);});
+      else if(navigator.clipboard)navigator.clipboard.writeText(txt).then(function(){toast(t("copied"));}).catch(function(e){logWarn("clipboard copy plan",e);});
     });});
     var fromFav = $("#planFromFav");
     if (fromFav) fromFav.addEventListener("click", function () {
@@ -2291,7 +2911,7 @@ function renderPlans(app) {
             var curIt = byKey[cur], bestIdx = 0, bestKm = Infinity;
             remaining.forEach(function (k, idx) {
               var it = byKey[k];
-              var km = (curIt && it && curIt.p.lat != null && it.p.lat != null)
+              var km = (curIt && it && validCoords(curIt.p) && validCoords(it.p))
                 ? haversine(+curIt.p.lat, +curIt.p.lng, +it.p.lat, +it.p.lng) : idx;
               if (km < bestKm) { bestKm = km; bestIdx = idx; }
             });
@@ -2449,20 +3069,165 @@ function renderSettings(app) {
     toast(t("cleared")); render();
   });
 }
+/* ---------- مساعدة: مساعد محلي من بيانات التطبيق + مراسلة الإدارة ----------
+   بصدق: هذا مساعد محلي يبحث في بيانات التطبيق نفسها (دول/معالم/فنادق/
+   مطاعم/عروض) ويجيب فوراً بلا خادم. نموذج AI خارجي (محادثة حرة) يحتاج
+   خدمة مدفوعة ومفتاحاً خادمياً لاحقاً، ولا يُدّعى وجوده الآن. */
+function helpNorm(x){return String(x||"").toLowerCase()
+ .replace(/[\u064B-\u0652]/g,"").replace(/ة/g,"ه").replace(/ى/g,"ي")
+ .replace(/[إأآ]/g,"ا").replace(/[^a-z0-9\u0600-\u06FF ]/g," ").replace(/\s+/g," ").trim();}
+function helpPlaceBtn(p,code){
+ return '<button class="help-place" type="button" data-help-place="'+esc(code)+":"+esc(p.id)+'">📍 '+
+  esc(p.name)+(p.city?" · "+esc(p.city):"")+'</button>';
+}
+function helpAnswer(q){
+ var nq=helpNorm(q), code=state.country, pack=state.packs[code];
+ var meta=code&&countryMeta(code);
+ function top(list,label){
+  var items=(list||[]).slice(0,3);
+  if(!items.length)return Promise.resolve({text:"لا "+label+" موثقة في "+(meta?nameOf(meta):"هذه الدولة")+" بعد."});
+  return Promise.resolve({text:"أبرز "+label+" في "+nameOf(meta)+":",
+   html:items.map(function(p){return helpPlaceBtn(p,code);}).join("")});
+ }
+ if(/^(سلام|مرحبا|هلا|اهلا|hi|hello)/.test(nq))
+  return Promise.resolve({text:"أهلاً بك 👋 اسألني عن معلم أو فندق أو مطعم أو عرض، أو اضغط أحد الاقتراحات."});
+ if(/اعلان|اعلن|متجر|اشتراك|advertis/.test(nq))
+  return Promise.resolve({text:"للإعلان: اختر المدة والموضع، اكتب اسم متجرك وواتساب وعنوان الإعلان، وأرسل — يصل المسؤول جاهزاً ويبقى «قيد مراجعة الطلب» حتى الاعتماد.",
+   html:'<button class="help-place" type="button" data-help-go="advertise">📣 افتح «أعلن معنا»</button>'});
+ if(/عرض|عروض|خصم|باقه|offer/.test(nq))
+  return loadOffers().then(function(all){
+   var offers=activeOffers(all,visitorOffersCode());
+   if(!offers.length)return {text:"لا عروض فعالة في "+(meta?nameOf(meta):"دولتك")+" حالياً."};
+   return {text:"عروض "+nameOf(meta)+" الفعالة:",html:offers.slice(0,3).map(function(o){
+    return '<div class="help-offer">🎁 <b>'+esc(o.title)+'</b> '+esc(o.discount||"")+
+     (o.ends?' <small>حتى '+esc(o.ends)+'</small>':"")+'</div>';}).join("")};
+  });
+ if(/سعر|اسعار|بكم|price/.test(nq))
+  return Promise.resolve({text:"لا نعرض أسعاراً غير موثقة؛ الفنادق والمطاعم بلا سعر مؤكد تظهر «السعر عند التواصل»."});
+ if(/دخول|تسجيل|حساب|login/.test(nq))
+  return Promise.resolve({text:"الدخول ببريدك: يصلك رمز من ٦ أرقام، بلا كلمة مرور.",
+   html:'<button class="help-place" type="button" data-help-go="login">👤 تسجيل الدخول</button>'});
+ if(/قريب|موقعي|near/.test(nq))
+  return Promise.resolve({text:state.pos?"موقعك محدد — قسم «قريب منك» في الرئيسية يعرض الأقرب ضمن ١٠٠ كم.":
+   "اضغط «حدد موقعي» في الشريط أعلى الرئيسية، وسأعرض أقرب المعالم والفنادق والمطاعم. موقعك يبقى على جهازك."});
+ /* دولة مذكورة بالاسم؟ */
+ var countries=(state.index&&state.index.countries)||[];
+ var hitC=countries.filter(function(c){return c.available!==false&&
+  (nq.indexOf(helpNorm(c.name))!==-1||nq.indexOf(helpNorm(c.nameEn))!==-1);})[0];
+ if(hitC&&hitC.code!==code)
+  return loadPack(hitC.code).then(function(pk){
+   return {text:nameOf(hitC)+": "+(pk.landmarks||[]).length+" معلم · "+(pk.hotels||[]).length+
+    " فندق · "+(pk.restaurants||[]).length+" مطعم. أبرز معالمها:",
+    html:(pk.landmarks||[]).slice(0,3).map(function(p){return helpPlaceBtn(p,hitC.code);}).join("")+
+     '<button class="help-place" type="button" data-help-country="'+esc(hitC.code)+'">🌍 افتح '+esc(nameOf(hitC))+'</button>'};
+  }).catch(function(){return {text:"تعذّر تحميل بيانات "+nameOf(hitC)+" الآن."};});
+ if(!pack)return loadPack(code).then(function(){return helpAnswer(q);})
+  .catch(function(){return {text:"تعذّر تحميل بيانات الدولة الآن — حاول مجدداً."};});
+ if(/فندق|فنادق|hotel/.test(nq)&&!/قريب/.test(nq))return top(pack.hotels,"الفنادق");
+ if(/مطعم|مطاعم|اكل|restaurant/.test(nq))return top(pack.restaurants,"المطاعم");
+ if(/معلم|معالم|اثار|سياح|landmark/.test(nq))return top(pack.landmarks,"المعالم");
+ /* بحث حر في أماكن الدولة الحالية */
+ var words=nq.split(" ").filter(function(w){return w.length>2;});
+ var all=(pack.landmarks||[]).concat(pack.hotels||[],pack.restaurants||[]);
+ var scored=all.map(function(p){
+  var hay=helpNorm([p.name,p.nameEn,p.city,p.region,p.category].join(" "));
+  var sc=words.reduce(function(s,w){return s+(hay.indexOf(w)!==-1?1:0);},0);
+  return {p:p,sc:sc};}).filter(function(x){return x.sc>0;})
+  .sort(function(a,b){return b.sc-a.sc;}).slice(0,3);
+ if(scored.length)
+  return Promise.resolve({text:"وجدت لك في "+nameOf(meta)+":",
+   html:scored.map(function(x){return helpPlaceBtn(x.p,code);}).join("")});
+ return Promise.resolve({text:"لم أجد إجابة مؤكدة من بيانات التطبيق. جرّب اسم معلم أو فندق أو دولة، أو راسل الإدارة وسيساعدك اسامه بنفسه."});
+}
 function renderSupport(app) {
-  app.innerHTML = '<div class="page-head"><h1>' + t("support") + "</h1></div>" +
-    '<section class="panel"><p>' + t("supportText") + "</p>" +
-    '<p style="margin-top:12px"><a class="action-btn" href="privacy.html">' + t("privacy") + "</a></p>" + "</section>";
+ var ar=state.lang==="ar";
+ app.innerHTML='<div class="page-head"><h1>'+(ar?"مساعدة 🤖":"Help 🤖")+'</h1></div>'+
+  '<section class="panel help-panel"><div class="help-msgs" id="helpMsgs" aria-live="polite"></div>'+
+  '<div class="help-chips">'+
+  ["أبرز المعالم","أبرز الفنادق","عروض اليوم","كيف أعلن؟"].map(function(c){
+   return '<button class="choice help-chip" type="button" data-help-q="'+esc(c)+'">'+esc(c)+'</button>';}).join("")+
+  '<button class="choice help-chip help-admin-chip" type="button" id="helpAdminBtn">✉️ مراسلة الإدارة</button></div>'+
+  '<form class="help-form" id="helpForm"><input name="q" placeholder="اسأل المساعد…" autocomplete="off" required>'+
+  '<button class="btn" type="submit" aria-label="إرسال">➤</button></form>'+
+  '<div id="helpAdminBox" hidden></div>'+
+  '<p class="muted small">مساعد محلي يجيب من بيانات التطبيق فوراً. محادثة AI حرة تحتاج خدمة خارجية لاحقاً.</p></section>';
+ var msgsEl=$("#helpMsgs");
+ var history=store.get("helpChat",[]);
+ function bubble(who,text,html){
+  var d=document.createElement("div");
+  d.className="help-msg "+who;
+  d.innerHTML='<div class="help-bubble">'+(who==="bot"?"🤖 ":"")+esc(text)+(html||"")+"</div>";
+  msgsEl.appendChild(d); msgsEl.scrollTop=msgsEl.scrollHeight;
+  d.querySelectorAll("[data-help-place]").forEach(function(b){
+   b.addEventListener("click",function(){var p=b.dataset.helpPlace.split(":");
+    nav({view:"place",code:p[0],id:p.slice(1).join(":")});});});
+  d.querySelectorAll("[data-help-go]").forEach(function(b){
+   b.addEventListener("click",function(){nav({view:b.dataset.helpGo});});});
+  d.querySelectorAll("[data-help-country]").forEach(function(b){
+   b.addEventListener("click",function(){state.country=b.dataset.helpCountry;
+    store.set("country",state.country);nav({view:"home"});});});
+  return d;
+ }
+ if(!history.length)bubble("bot","أهلاً 👋 أنا مساعد رحّال العالم. اسألني عن المعالم والفنادق والمطاعم والعروض والإعلان.");
+ else history.slice(-20).forEach(function(m){bubble(m.who,m.text);});
+ /* رد الإدارة إن وصل */
+ var myReq=store.get("myHelpRequest",null);
+ if(myReq){
+  var rec=store.get("admin:messages",[]).filter(function(m){return m.id===myReq.id;})[0];
+  if(rec&&rec.reply&&!myReq.replySeen){
+   bubble("bot","رد الإدارة: "+rec.reply);
+   myReq.replySeen=true;store.set("myHelpRequest",myReq);
+  }else if(rec&&!rec.reply)bubble("bot","رسالتك للإدارة ⏳ قيد المراجعة، وسنرد عليك هنا.");
+ }
+ function ask(q){
+  bubble("me",q);
+  history.push({who:"me",text:q});store.set("helpChat",history.slice(-30));
+  var typing=bubble("bot","يكتب…");
+  helpAnswer(q).then(function(ans){
+   typing.remove();bubble("bot",ans.text,ans.html);
+   history.push({who:"bot",text:ans.text});store.set("helpChat",history.slice(-30));
+  }).catch(function(){typing.remove();bubble("bot","تعذّرت الإجابة الآن — حاول مجدداً أو راسل الإدارة.");});
+ }
+ $("#helpForm").addEventListener("submit",function(e){e.preventDefault();
+  var q=e.target.q.value.trim();if(!q)return;e.target.q.value="";ask(q);});
+ app.querySelectorAll("[data-help-q]").forEach(function(b){
+  b.addEventListener("click",function(){ask(b.dataset.helpQ);});});
+ $("#helpAdminBtn").addEventListener("click",function(){
+  var box=$("#helpAdminBox");box.hidden=!box.hidden;
+  if(box.hidden||box.innerHTML)return;
+  box.innerHTML='<form class="comment-form help-admin-form" id="helpAdminForm">'+
+   '<h3>✉️ مراسلة الإدارة</h3>'+
+   '<input name="name" placeholder="اسمك *" required>'+
+   '<input name="contact" placeholder="واتساب أو بريد للرد *" required>'+
+   '<textarea name="message" placeholder="ما الذي تحتاجه؟ *" rows="3" required></textarea>'+
+   '<button class="btn ad-submit" type="submit">إرسال للإدارة</button></form>';
+  $("#helpAdminForm").addEventListener("submit",function(e){e.preventDefault();
+   var fd=new FormData(e.target);
+   var req={id:"help-"+Date.now(),name:String(fd.get("name")).trim(),
+    contact:String(fd.get("contact")).trim(),message:String(fd.get("message")).trim(),
+    country:state.country||"",status:"pending",date:new Date().toISOString(),reply:""};
+   if(!req.name||!req.contact||!req.message){toast("أكمل الاسم ووسيلة التواصل والرسالة.");return;}
+   var all=store.get("admin:messages",[]);all.unshift(req);store.set("admin:messages",all);
+   store.set("myHelpRequest",{id:req.id});
+   box.hidden=true;
+   bubble("bot","وصلت رسالتك للإدارة ✓ ⏳ قيد المراجعة — سيرد عليك اسامه هنا أو على وسيلة التواصل.");
+   toast("أُرسلت رسالتك للإدارة.");});
+ });
 }
 
 /* ---------- الموجّه ---------- */
-function render() { stopAudio();
+function render() { stopAudio(); if (fileAudio) { fileAudio.pause(); fileAudio = null; fileAudioBtn = null; }
   clearInterval(state.heroTimer);
   if (state.speaking && "speechSynthesis" in window) { speechSynthesis.cancel(); state.speaking = false; }
   applyChrome();
   var app = $("#app");
   var r = current();
-  window.scrollTo(0, 0);
+  /* إعادة رسم العرض نفسه (فلتر/بحث/مفضلة) تحفظ موضع التمرير؛
+     التنقل لعرض آخر يبدأ من الأعلى، وفتح قسم يمرّر إلى عنوانه بعد رسمه */
+  var routeKey = r.view + ":" + (r.code || "") + ":" + (r.id || "") + ":" + (state.section || "");
+  if (forceTopScroll || (routeKey !== lastRouteKey && !pendingSectionScroll)) window.scrollTo(0, 0);
+  if (r.view !== "home") pendingSectionScroll = false;
+  lastRouteKey = routeKey; forceTopScroll = false;
   if (!state.index) { app.innerHTML = '<div class="loading"><p>' + t("loading") + "</p></div>"; return; }
   if (r.view === "home") renderHome(app);
   else if (r.view === "country") renderCountry(app, r.code);
@@ -2487,21 +3252,25 @@ function init() {
   $("#btnMenu").addEventListener("click", openDrawer);
   $("#btnBack").addEventListener("click", goBack);
   $("#btnGlobe").addEventListener("click", function () { openSheet(); });
-  $("#brand").addEventListener("click", function () { stack = [{ view: "home" }]; render(); });
+  $("#brand").addEventListener("click", function () { stack = [{ view: "home" }]; state.section = null; forceTopScroll = true; render(); });
   $("#scrim").addEventListener("click", closeDrawer);
   document.querySelector("[data-close-sheet]").addEventListener("click", closeSheet);
   document.querySelector("[data-close-offers]").addEventListener("click", closeOffers);
   $("#offersClose").addEventListener("click", closeOffers);
   if (location.hash === "#offers") setTimeout(openOffers, 1500);
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") { if (isLightboxOpen()) closeLightbox(); else { closeDrawer(); closeSheet(); closeOffers(); } }
+    if (e.key === "Escape") { if (isLightboxOpen()) requestCloseLightbox(); else { closeDrawer(); closeSheet(); closeOffers(); } }
   });
-  try { history.replaceState({ depth: 1 }, "", location.pathname + location.search); } catch (e) {}
-  if (AUTH_ON) { RahhalAuth.onChange(function () { renderDrawer(); }); RahhalAuth.refreshUser().catch(function () {}); }
+  replaceHist({ depth: 1 });
+  if (AUTH_ON) { RahhalAuth.onChange(function () { renderDrawer(); syncMyProfile(); checkMyInbox(); }); RahhalAuth.refreshUser().catch(function (e) { logWarn("auth refreshUser", e); }); }
   /* عدّ التثبيت مرة واحدة لكل جهاز، داخل تطبيق أندرويد المثبّت فقط
      لا على الويب، وبشكل مجهول تماماً (انظر recordInstall). */
   if (AUTH_ON && (location.protocol === "file:" || location.hostname === "appassets.androidplatform.net") &&
-      RahhalAuth.recordInstall) RahhalAuth.recordInstall().catch(function () {});
+      RahhalAuth.recordInstall) RahhalAuth.recordInstall().catch(function (e) { logWarn("recordInstall", e); });
+  window.addEventListener("appinstalled", function () {
+    if (window.RahhalAuth && RahhalAuth.recordDownload)
+      RahhalAuth.recordDownload().catch(function (e) { logWarn("recordDownload", e); });
+  });
   loadIndex().then(function () {
     try {
       var q = new URLSearchParams(location.search);
@@ -2510,16 +3279,16 @@ function init() {
         state.country = dc; store.set("country", dc);
         if (dp) stack = [{ view: "home" }, { view: "place", code: dc, id: dp }];
       }
-    } catch (e) {}
+    } catch (e) { logWarn("deep-link parse", e); }
+    if (stack.length > 1) pushHist({ depth: stack.length });
     render();
   }).catch(function () {
     $("#app").innerHTML = '<div class="empty"><p>' + t("loadError") + '</p><p style="margin-top:12px"><button class="btn" onclick="location.reload()">' + t("retry") + "</button></p></div>";
   });
   if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) {
-    navigator.serviceWorker.register("sw.js").catch(function () {});
+    navigator.serviceWorker.register("sw.js").catch(function (e) { logWarn("serviceWorker register", e); });
   }
 }
 document.addEventListener("DOMContentLoaded", init);
 })();
 
-document.querySelectorAll("[data-copy-app]").forEach(function(b){b.addEventListener("click",function(e){e.preventDefault();var u="https://osama-t-alosaimi.github.io/rahhal-world/";if(navigator.clipboard)navigator.clipboard.writeText(u);toast(state.lang==="ar"?"الحساب قريباً، نُسخ رابط التطبيق":"Account coming soon, app link copied");});});

@@ -58,3 +58,30 @@ Row security مفعّل. لا update/delete لأي دور.
   متكررة قد تضخّمه؛ حدود معدل Appwrite تخفف ولا تمنع تماماً.
 - متوسط التقييم يُحسب من أحدث 100 تقييم للمكان (حد الاستعلام)؛ عند تجاوز
   ذلك يلزم تجميع خادمي لاحقاً.
+
+### profiles (ملف المشترك الخاص — خانة «المشتركين» لاسامه وحده)
+| userId | varchar 36 | نعم |
+| displayName | varchar 60 | لا |
+| email | varchar 120 | لا |
+| phone | varchar 20 | لا |
+| country | varchar 2 | لا |
+| region | varchar 80 | لا |
+| notifConsent | boolean | نعم |
+| lastSeen | datetime | لا |
+
+معرّف الصف = userId نفسه. فهارس: country، region، lastSeen.
+الصلاحيات: create=Users فقط، **لا قراءة على مستوى الجدول لأي دور**،
+Row security مفعّل وصلاحية الصف read/update/delete لصاحبه فقط.
+قراءة كل الصفوف لاسامه وحده عبر الدالة الخادمية (`admin-function.js`)
+بمفتاح داخل بيئتها، بعد تحققها من بريده بجلسة JWT.
+
+### inbox (إشعارات تسويقية لحساب واحد)
+| userId | varchar 36 | نعم |
+| title | varchar 80 | نعم |
+| body | varchar 300 | لا |
+| url | varchar 300 | لا |
+| read | boolean | نعم |
+
+فهرس: userId. الصلاحيات: **لا create/read على مستوى الجدول لأي عميل**؛
+الدالة الخادمية وحدها تكتب، وصلاحية الصف read/update لصاحبه فقط،
+فلا يرى أي مشترك رسائل غيره.

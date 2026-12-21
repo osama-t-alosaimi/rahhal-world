@@ -225,7 +225,7 @@
   }
   function deleteAccount() {
     requireUser();
-    return ["comments", "ratings", "hearts", "reports"].reduce(function (chain, table) {
+    return ["comments", "ratings", "hearts", "reports", "profiles", "inbox"].reduce(function (chain, table) {
       return chain.then(function () { return deleteMyRows(table); });
     }, Promise.resolve()).then(function () {
       return api("DELETE", "/account");
@@ -341,6 +341,50 @@
       }).catch(function () { return false; });
   }
 
+  /* ---------------- ملف المشترك الخاص ----------------
+     صف واحد لكل حساب مسجّل، صلاحيته لصاحبه فقط (لا read("any") أبداً):
+     لا يراه زائر آخر ولا يظهر في أي بيانات عامة. قراءة كل المشتركين
+     لاسامه وحده تتم خادمياً عبر دالة تتحقق من بريده (انظر config).
+     يُكتب فقط ما يلزم للتخصيص: الحساب/الجوال، دولة الزائر ومنطقته
+     (بلا إحداثيات)، موافقته على الإشعارات، وآخر دخول. */
+  function syncProfile(extra) {
+    if (!enabled || !currentUser) return Promise.resolve(false);
+    extra = extra || {};
+    var u = currentUser;
+    var data = {
+      userId: u.$id,
+      displayName: displayName().slice(0, 60),
+      email: String(u.email || "").slice(0, 120),
+      phone: String(u.phone || extra.phone || "").slice(0, 20),
+      country: String(extra.country || "").toLowerCase().slice(0, 2),
+      region: String(extra.region || "").slice(0, 80),
+      notifConsent: !!extra.notifConsent,
+      lastSeen: new Date().toISOString()
+    };
+    var perms = ownerPerms(u.$id, false); /* خاص بصاحبه فقط */
+    return createRow("profiles", u.$id, data, perms).then(function () { return true; })
+      .catch(function (e) {
+        if (e.code === 409) return updateRow("profiles", u.$id, data, perms).then(function () { return true; });
+        return false; /* جدول غير منشأ بعد/شبكة: لا نكسر التصفح ولا ندّعي حفظاً */
+      });
+  }
+  /* صندوق إشعاراتي: صفوف كتبتها الدالة الخادمية لحسابي أنا فقط،
+     وصلاحية قراءتها لصاحبها فقط؛ لا أستطيع رؤية رسائل غيري. */
+  function fetchInbox() {
+    if (!enabled || !currentUser) return Promise.resolve([]);
+    return listRows("inbox", [Q.equal("userId", currentUser.$id), Q.orderDesc("$createdAt"), Q.limit(20)])
+      .then(function (res) {
+        return ((res && res.rows) || []).map(function (r) {
+          return { id: r.$id, title: r.title, body: r.body, url: r.url || "", read: !!r.read, date: r.$createdAt };
+        });
+      }).catch(function () { return []; });
+  }
+  function markInboxRead(id) {
+    if (!enabled || !currentUser) return Promise.resolve(false);
+    return updateRow("inbox", id, { read: true }).then(function () { return true; })
+      .catch(function () { return false; });
+  }
+
   window.RahhalAuth = {
     enabled: enabled,
     provider: "appwrite",
@@ -363,6 +407,16 @@
     setRating: setRating,
     toggleHeart: toggleHeart,
     recordVisit: recordVisit,
-    recordInstall: recordInstall
+    recordInstall: recordInstall,
+    recordDownload: recordDownload,
+    /* رمز جلسة قصير تمرره اللوحة للدالة الخادمية لتتحقق أن الطالب
+       هو اسامه نفسه قبل إرجاع أي حساب مشترك. */
+    createJWT: function () {
+      requireUser();
+      return api("POST", "/account/jwts", {}).then(function (d) { return d && d.jwt; });
+    },
+    syncProfile: syncProfile,
+    fetchInbox: fetchInbox,
+    markInboxRead: markInboxRead
   };
 })();

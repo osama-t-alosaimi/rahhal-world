@@ -12,6 +12,13 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
+<!-- اتصال مسبق بمصادر الصور والدخول حتى لا تنتظر أول صورة/طلب المصافحة -->
+<link rel="preconnect" href="https://upload.wikimedia.org" crossorigin>
+<link rel="preconnect" href="https://thumb.wikimedia.org" crossorigin>
+<link rel="preconnect" href="https://commons.wikimedia.org" crossorigin>
+<link rel="preconnect" href="https://fra.cloud.appwrite.io" crossorigin>
+<link rel="dns-prefetch" href="https://www.openstreetmap.org">
+<link rel="dns-prefetch" href="https://www.google.com">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -27,12 +34,13 @@
     <span id="brandName">رحّال العالم</span>
   </button>
   <span class="spacer"></span>
-  <button id="btnGlobe" class="icon-btn globe-btn" aria-label="اختيار الدولة واللغة" aria-haspopup="dialog">
+  <button id="btnGlobe" class="icon-btn globe-btn" aria-label="تغيير الدولة" aria-haspopup="dialog">
     <img id="globeFlag" class="flag flag-top" src="flags/sa.svg" alt="" dir="ltr">
     <span id="globeLabel" class="globe-label"></span>
     <svg class="globe-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </button>
 </header>
+<div id="adminPreview" class="admin-preview" role="status" hidden></div>
 
 <div id="scrim" class="scrim" hidden></div>
 
@@ -40,7 +48,7 @@
 
 <div id="sheetWrap" class="sheet-wrap" hidden>
   <div class="sheet-scrim" data-close-sheet></div>
-  <section id="sheet" class="sheet" role="dialog" aria-modal="true" aria-label="اختيار الدولة واللغة"></section>
+  <section id="sheet" class="sheet" role="dialog" aria-modal="true" aria-label="اختر دولتك"></section>
 </div>
 
 <div id="offersWrap" class="offers-wrap" hidden>
@@ -60,20 +68,11 @@
 
 <footer class="app-footer">
   <div class="store-badges">
-    <span class="store-badge" aria-label="Google Play قريباً"><b>▶ Google Play</b><small>قريباً · Coming soon</small></span>
-    <span class="store-badge" aria-label="App Store قريباً"><b> App Store</b><small>قريباً · Coming soon</small></span>
+    <span class="store-badge" dir="ltr" aria-label="Google Play"><b>▶ Google Play</b><small data-store-soon>قريباً</small></span>
+    <span class="store-badge" dir="ltr" aria-label="App Store"><b>App Store</b><small data-store-soon>قريباً</small></span>
   </div>
-  <nav class="social-row" aria-label="روابط اجتماعية">
-    <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fosama-t-alosaimi.github.io%2Frahhal-world%2F" target="_blank" rel="noopener" aria-label="مشاركة فيسبوك" title="Facebook">f</a>
-    <a href="#" data-copy-app aria-label="إنستغرام قريباً، انسخ رابط التطبيق" title="Instagram · قريباً">◎</a>
-    <a href="https://twitter.com/intent/tweet?text=%D8%B1%D8%AD%D9%91%D8%A7%D9%84%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85&url=https%3A%2F%2Fosama-t-alosaimi.github.io%2Frahhal-world%2F" target="_blank" rel="noopener" aria-label="مشاركة X" title="X">𝕏</a>
-    <a href="#" data-copy-app aria-label="يوتيوب قريباً، انسخ رابط التطبيق" title="YouTube · قريباً">▶</a>
-    <a href="https://www.linkedin.com/in/osama-tawfiq-alosaimi" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">in</a>
-    <a href="mailto:osama.t.alosaimi@gmail.com" aria-label="Email" title="Email">✉</a>
-  </nav>
-  <details class="footer-links"><summary>الشركة والدعم والشروط والخصوصية</summary>
-    <p>رحّال العالم مشروع سياحي مستقل. <a href="privacy.html">سياسة الخصوصية</a> ·
-    <a href="mailto:osama.t.alosaimi@gmail.com">الدعم والتواصل</a> ·
+  <details class="footer-links"><summary id="footerLinksSummary">الشركة والدعم والشروط والخصوصية</summary>
+    <p id="footerLinksBody">رحّال العالم مشروع سياحي مستقل. <a href="privacy.html">سياسة الخصوصية</a> ·
     الأسعار عند التواصل ما لم تُؤكد، والإعلانات موسومة «إعلان».</p>
   </details>
   <div class="sig-bar" dir="ltr">

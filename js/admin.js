@@ -22,7 +22,7 @@ var index = null, pack = null, code = null;
 var editing = { region: null, landmark: null, hotel: null, restaurant: null, offer: null };
 var devicePhoto = { region: "", landmark: "", hotel: "", restaurant: "" };
 /* null = لم تُقرأ بعد، "error" = تعذّرت القراءة، رقم = عدد حقيقي مقروء */
-var live = { installs: null, visits: null, comments: null, ratings: null, hearts: null };
+var live = { installs: null, visits: null, downloads: null, comments: null, ratings: null, hearts: null };
 var liveUpdatedAt = null;
 
 function fmt(n) {
@@ -264,8 +264,8 @@ function regionFormHTML() {
       field("tagline", "شعار قصير", r.tagline, "text", true) +
       field("taglineEn", "الشعار بالإنجليزية", r.taglineEn, "text", true)) +
     step(2, "الموقع والتعريف",
-      field("lat", "خط العرض", r.lat, "number", false, 'step="any"') +
-      field("lng", "خط الطول", r.lng, "number", false, 'step="any"') +
+      field("lat", "خط العرض (-90 إلى 90)", r.lat, "number", false, 'step="any" min="-90" max="90"') +
+      field("lng", "خط الطول (-180 إلى 180)", r.lng, "number", false, 'step="any" min="-180" max="180"') +
       area("about", "عن المنطقة", r.about)) +
     step(3, "الصورة الموثقة", photoFields("region", (r.images || [])[0])) +
     '<div class="row-btns"><button class="btn" type="submit">' + (editing.region != null ? "حفظ تعديل المنطقة" : "إضافة المنطقة") + "</button>" +
@@ -278,7 +278,7 @@ function bizFields(kind,p){
  if(kind!=="hotel"&&kind!=="restaurant")return "";
  var b=bizGet(kind,p.id);
  function sel(name,label,val,opts){return '<label>'+label+'<select name="'+name+'">'+opts.map(function(o){return '<option value="'+o[0]+'"'+(val===o[0]?' selected':'')+'>'+o[1]+'</option>';}).join("")+'</select></label>';}
- return step(5,"حجز ظهور الفرع والاشتراك (خاص باللوحة)", 
+ return '<details class="more-fields biz-fields"><summary>الفرع والاشتراك (خاص)</summary><div class="step-grid">' +
   field("branchUrl","رابط الفرع (حجز/موقع/واتساب)",p.branchUrl||p.officialUrl,"url",true)+
   field("ownerName","اسم صاحب الفرع",b.ownerName)+field("ownerPhone","جوال صاحب الفرع",b.ownerPhone,"tel")+
   field("ownerEmail","بريد صاحب الفرع",b.ownerEmail,"email")+
@@ -288,42 +288,202 @@ function bizFields(kind,p){
   sel("placement","ترتيب الظهور المحجوز",p.placement||"normal",[["first","الأول — مميز"],["middle","الأوسط — مميز"],["normal","عادي"]])+
   sel("payStatus","حالة الدفع",b.payStatus||"pending",[["pending","بانتظار الدفع"],["paid","مدفوع — مؤكد"],["overdue","متأخر"]])+
   field("subStart","بداية الاشتراك",b.subStart,"date")+field("subEnd","نهاية الاشتراك",b.subEnd,"date")+
-  '<p class="muted small">الآيبان وبيانات المالك تُحفظ في لوحة هذا الجهاز فقط، ولا تدخل حزمة الزوار ولا تظهر للعامة.</p>');
+  '<p class="muted small">الآيبان محلي فقط، لا يُنشر.</p></div></details>';
 }
 function placeFormHTML(kind) {
   var list = kind === "hotel" ? pack.hotels : kind === "restaurant" ? (pack.restaurants = pack.restaurants || []) : pack.landmarks;
   var p = editing[kind] != null ? list[editing[kind]] : {};
-  var isHotel = kind === "hotel"; var isBiz = isHotel || kind === "restaurant"; var noun = isHotel ? "الفندق" : kind === "restaurant" ? "المطعم" : "المعلم";
+  var isHotel = kind === "hotel"; var isBiz = isHotel || kind === "restaurant";
+  var noun = isHotel ? "الفندق" : kind === "restaurant" ? "المطعم" : "المعلم";
+  /* نموذج مختصر: الاسم والرابط فقط، والمساعد يعبئ الباقي.
+     كل الحقول القديمة باقية داخل «التفاصيل» مطوية للتعديل عند الحاجة. */
   return editingBanner(editing[kind] != null ? p : null, noun) +
-    step(1, "البيانات الأساسية",
-      field("name", "اسم " + noun + " *", p.name, "text", false, "required") +
+    '<div class="ai-box">' +
+      field("name", "اسم " + noun + " *", p.name, "text", true, "required") +
+      '<label class="full">الرابط أو الموقع' +
+      '<input name="aiLink" type="text" dir="ltr" placeholder="https://… رابط خرائط أو موقع أو ويكيبيديا" value="' +
+      esc(p.officialUrl || p.branchUrl || "") + '"></label>' +
+      '<button class="btn ai-btn" type="button" data-ai-fill="' + kind + '">✨ عبّئ الباقي بالذكاء</button>' +
+      '<div class="ai-preview" data-ai-preview="' + kind + '" hidden></div>' +
+    "</div>" +
+    '<details class="more-fields"><summary>التفاصيل — عبّاها المساعد، عدّل إن لزم</summary><div class="step-grid">' +
       field("nameEn", "الاسم بالإنجليزية", p.nameEn) +
       regionSelect(p.region) +
       field("city", "المدينة", p.city) +
       field("category", kind === "restaurant" ? "المطبخ/التصنيف" : "التصنيف", p.category || (isHotel ? "فندق" : kind === "restaurant" ? "مطعم" : "")) +
-      field("id", "المعرّف الإنجليزي (id) — اتركه فارغاً للتوليد", p.id)) +
-    step(2, "الموقع",
-      field("lat", "خط العرض", p.lat, "number", false, 'step="any"') +
-      field("lng", "خط الطول", p.lng, "number", false, 'step="any"')) +
-    step(3, isBiz ? "المحتوى والتفاصيل الموثقة" : "المحتوى والتاريخ",
+      field("id", "المعرّف الإنجليزي (id)", p.id) +
+      field("lat", "خط العرض", p.lat, "number", false, 'step="any" min="-90" max="90"') +
+      field("lng", "خط الطول", p.lng, "number", false, 'step="any" min="-180" max="180"') +
       area("summary", "ملخص قصير", p.summary, 2) +
       area("description", "الوصف", p.description, 4) +
       (isBiz ? "" : area("history", "التاريخ", p.history, 3) + area("importance", "الأهمية", p.importance, 2) +
         area("facts", "حقائق سريعة (كل حقيقة في سطر)", (p.facts || []).join("\n"), 3)) +
       (isBiz ?
         field("stars", "النجوم (إن موثقة)", p.stars, "number", false, 'min="1" max="5"') +
-        field("pricePerNight", "سعر الليلة (إن موثق فقط)", p.pricePerNight, "number", false, 'step="any"') +
+        field("pricePerNight", "سعر الليلة (إن موثق فقط — وإلا: السعر عند التواصل)", p.pricePerNight, "number", false, 'step="any"') +
         field("currency", "العملة", p.currency) +
-        field("contact", "رقم التواصل/واتساب الموثق (دولياً)", p.contact, "tel") +
+        field("contact", "رقم التواصل الموثق", p.contact, "tel") +
         field("officialUrl", "الموقع الرسمي", p.officialUrl, "url", true) +
         field("amenities", "المرافق (مفصولة بفاصلة)", (p.amenities || []).join("، "), "text", true) +
         area("rooms", "الغرف: كل سطر «الاسم | السعر | السعة»", (p.rooms || []).map(function (r) {
           return [r.name, r.price == null ? "" : r.price, r.capacity == null ? "" : r.capacity].join(" | ");
-        }).join("\n"), 3) : "")) +
-    step(4, "الصورة الموثقة", photoFields(kind, (p.images || [])[0])) + bizFields(kind,p) +
+        }).join("\n"), 3) : "") +
+      photoFields(kind, (p.images || [])[0]) +
+    "</div>" + bizFields(kind, p) + "</details>" +
     '<div class="row-btns"><button class="btn" type="submit">' +
     (editing[kind] != null ? "حفظ التعديل" : "إضافة " + noun) + "</button>" +
     '<button class="btn secondary" type="button" data-clear="' + kind + '">نموذج جديد</button></div>';
+}
+
+/* ---------- مساعد التعبئة بالذكاء ----------
+   من الاسم/الرابط فقط: إحداثيات من رابط خرائط أو OpenStreetMap،
+   وصف وصورة ومصدر من ويكيبيديا/كومنز. لا أسعار مخترعة أبداً:
+   السعر يبقى فارغاً = «السعر عند التواصل». معاينة قبل الحفظ دائماً. */
+function aiFetch(url, ms) {
+  var ctrl = ("AbortController" in window) ? new AbortController() : null;
+  var t = ctrl ? setTimeout(function () { ctrl.abort(); }, ms || 9000) : null;
+  return fetch(url, { signal: ctrl ? ctrl.signal : undefined })
+    .then(function (r) { if (t) clearTimeout(t); if (!r.ok) throw new Error(r.status); return r.json(); });
+}
+function aiCoordsFromLink(link) {
+  var m = /@(-?\d{1,3}\.\d+),(-?\d{1,3}\.\d+)/.exec(link) ||
+          /!3d(-?\d{1,3}\.\d+)!4d(-?\d{1,3}\.\d+)/.exec(link) ||
+          /[?&](?:q|ll|center)=(-?\d{1,3}\.\d+),(-?\d{1,3}\.\d+)/.exec(link);
+  if (!m) return null;
+  var lat = +m[1], lng = +m[2];
+  return validCoordPair(lat, lng) ? { lat: lat, lng: lng } : null;
+}
+function aiWiki(lang, q) {
+  var url = "https://" + lang + ".wikipedia.org/w/api.php?action=query&format=json&origin=*" +
+    "&generator=search&gsrsearch=" + encodeURIComponent(q) + "&gsrlimit=1" +
+    "&prop=extracts|pageimages|coordinates|info&exintro=1&explaintext=1&exchars=900" +
+    "&piprop=original|name&inprop=url&colimit=1";
+  return aiFetch(url).then(function (d) {
+    var pages = d && d.query && d.query.pages;
+    if (!pages) return null;
+    var pg = pages[Object.keys(pages)[0]];
+    if (!pg || pg.missing !== undefined) return null;
+    return {
+      title: pg.title, extract: (pg.extract || "").trim(),
+      image: pg.original && pg.original.source, imageName: pg.pageimage,
+      lat: pg.coordinates && pg.coordinates[0] && pg.coordinates[0].lat,
+      lng: pg.coordinates && pg.coordinates[0] && pg.coordinates[0].lon,
+      url: pg.fullurl
+    };
+  }).catch(function () { return null; });
+}
+function aiCommonsCredit(fileName) {
+  if (!fileName) return Promise.resolve(null);
+  var url = "https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*" +
+    "&titles=" + encodeURIComponent("File:" + fileName) +
+    "&prop=imageinfo&iiprop=extmetadata|url";
+  return aiFetch(url).then(function (d) {
+    var pages = d && d.query && d.query.pages; if (!pages) return null;
+    var pg = pages[Object.keys(pages)[0]];
+    var ii = pg && pg.imageinfo && pg.imageinfo[0]; if (!ii) return null;
+    var md = ii.extmetadata || {};
+    var clean = function (v) { return String((v && v.value) || "").replace(/<[^>]+>/g, "").trim(); };
+    return { author: clean(md.Artist), license: clean(md.LicenseShortName), sourcePage: ii.descriptionurl || "" };
+  }).catch(function () { return null; });
+}
+function aiOsm(q) {
+  var url = "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&addressdetails=1&q=" +
+    encodeURIComponent(q);
+  return aiFetch(url).then(function (rows) {
+    var r = rows && rows[0]; if (!r) return null;
+    var a = r.address || {};
+    return { lat: +r.lat, lng: +r.lon, display: r.display_name || "",
+      city: a.city || a.town || a.village || a.county || "",
+      state: a.state || a.region || a.province || "" };
+  }).catch(function () { return null; });
+}
+function aiFill(kind, form, btn) {
+  var get = function (n) { var el = form.elements[n]; return el ? String(el.value || "").trim() : ""; };
+  var set = function (n, v) {
+    var el = form.elements[n];
+    if (el && v != null && v !== "") { el.value = v; return true; } return false;
+  };
+  var name = get("name"), link = get("aiLink");
+  var prev = form.querySelector('[data-ai-preview="' + kind + '"]');
+  if (!name && !link) { toast("اكتب الاسم أو الصق الرابط أولاً."); return; }
+  btn.disabled = true; btn.textContent = "✨ جارٍ التعبئة…";
+  if (prev) { prev.hidden = false; prev.innerHTML = "<p>يبحث المساعد في المصادر…</p>"; }
+  var countryName = pack.name || "";
+  var linkName = "";
+  var pm = /\/place\/([^/@]+)/.exec(link) || /\/wiki\/([^?#]+)/.exec(link);
+  if (pm) { try { linkName = decodeURIComponent(pm[1].replace(/_/g, " ")); } catch (e) { linkName = pm[1]; } }
+  if (!name && linkName) { name = linkName; set("name", name); filled.push("الاسم من الرابط"); }
+  var wikiQ = name || link.replace(/^https?:\/\/(www\.)?/, "").split("/")[0];
+  var filled = [], missing = [], sources = [], matchedRegion = "";
+  var coords = aiCoordsFromLink(link);
+  if (coords) { set("lat", coords.lat); set("lng", coords.lng); filled.push("الإحداثيات من الرابط"); }
+  if (/^https?:\/\//.test(link) && kind !== "landmark" && !get("officialUrl")) set("officialUrl", link);
+  var osmP = aiOsm((name || wikiQ) + " " + countryName);
+  Promise.all([aiWiki("ar", wikiQ), osmP])
+    .then(function (res) {
+      var wiki = res[0], osm = res[1];
+      if (!wiki || !wiki.extract) return aiWiki("en", wikiQ).then(function (en) { return [en || wiki, osm]; });
+      return [wiki, osm];
+    })
+    .then(function (res) {
+      var wiki = res[0], osm = res[1];
+      if (wiki) {
+        if (wiki.extract) {
+          var first = wiki.extract.split(/(?<=[.。])\s+/)[0] || wiki.extract;
+          if (set("summary", first.slice(0, 220))) filled.push("الملخص");
+          if (set("description", wiki.extract)) filled.push("الوصف");
+        }
+        if (wiki.image && set("imgUrl", wiki.image)) filled.push("الصورة");
+        if (wiki.url) { set("imgSource", wiki.url); sources.push(wiki.url); }
+        if (!coords && validCoordPair(wiki.lat, wiki.lng)) {
+          set("lat", wiki.lat); set("lng", wiki.lng); coords = { lat: wiki.lat, lng: wiki.lng };
+          filled.push("الإحداثيات");
+        }
+        return aiCommonsCredit(wiki.imageName).then(function (cr) {
+          if (cr) { set("imgAuthor", cr.author); set("imgLicense", cr.license);
+            if (cr.sourcePage) set("imgSource", cr.sourcePage); }
+        });
+      }
+    })
+    .then(function () { return osmP; })
+    .then(function (osm) {
+      if (osm) {
+        if (!coords && validCoordPair(osm.lat, osm.lng)) {
+          set("lat", osm.lat); set("lng", osm.lng); coords = osm; filled.push("الإحداثيات من الخريطة");
+        }
+        if (osm.city && set("city", osm.city)) filled.push("المدينة");
+        var hay = (osm.state + " " + osm.display);
+        var region = (pack.regions || []).filter(function (r) {
+          return r.name && hay.indexOf(r.name.replace(/^منطقة\s+/, "")) !== -1;
+        })[0];
+        if (region && set("region", region.name)) { matchedRegion = region.name; filled.push("المنطقة: " + region.name); }
+      }
+      if (!get("lat")) missing.push("الإحداثيات");
+      if (!get("imgUrl") && !devicePhoto[kind]) missing.push("الصورة");
+      if (!get("description")) missing.push("الوصف");
+      var img = get("imgUrl");
+      if (prev) prev.innerHTML =
+        (img ? '<img class="ai-thumb" src="' + esc(img) + '" alt="">' : "") +
+        "<b>" + esc(name || wikiQ) + "</b>" +
+        (get("summary") ? "<p>" + esc(get("summary")) + "</p>" : "") +
+        "<p>" + [matchedRegion, get("city"),
+          get("lat") ? "📍 " + esc(get("lat")) + ", " + esc(get("lng")) : "",
+          kind === "landmark" ? "" : "السعر عند التواصل"].filter(Boolean).join(" · ") + "</p>" +
+        (filled.length ? '<p class="ai-ok">✓ عبّأ: ' + esc(filled.join("، ")) + "</p>" : "") +
+        (missing.length ? '<p class="ai-miss">ناقص: ' + esc(missing.join("، ")) +
+          " — أضفه من «التفاصيل» أو اتركه، لا نخترع شيئاً.</p>" : "") +
+        (sources.length ? '<p><a href="' + esc(sources[0]) + '" target="_blank" rel="noopener">المصدر</a></p>' : "") +
+        '<p class="muted small">راجع المعاينة ثم اضغط «إضافة» للحفظ محلياً.</p>';
+      scheduleDraftSave(form, kind);
+      toast(filled.length ? "عبّأ المساعد: " + filled.join("، ") : "لم يجد المساعد مصدراً كافياً — أكمل من التفاصيل.");
+    })
+    .catch(function () { toast("تعذّرت التعبئة — تحقق من الاتصال أو أكمل يدوياً من التفاصيل."); })
+    .then(function () { btn.disabled = false; btn.textContent = "✨ عبّئ الباقي بالذكاء"; });
+}
+function wireAiFill(root) {
+  root.querySelectorAll("[data-ai-fill]").forEach(function (btn) {
+    btn.addEventListener("click", function () { aiFill(btn.dataset.aiFill, btn.closest("form"), btn); });
+  });
 }
 function renderForms() {
   $("#countryForm").innerHTML = countryFormHTML();
@@ -343,6 +503,7 @@ function renderForms() {
     }
   });
   wirePhotoInputs(document);
+  wireAiFill(document);
   document.querySelectorAll("[data-clear]").forEach(function (b) {
     b.addEventListener("click", function () {
       clearTimeout(draftTimer);
@@ -487,7 +648,7 @@ function statCard(icon, value, label, hint, cls) {
   var num;
   if (value === null) num = '<span class="num loading">…</span>';
   else if (value === "error") num = '<span class="num unavailable">غير متاح الآن</span>';
-  else num = '<span class="num">' + fmt(value) + "</span>";
+  else num = '<span class="num" data-count="' + value + '">' + fmt(value) + "</span>";
   return '<div class="stat-card ' + (cls || "") + '">' +
     '<span class="ico"><svg aria-hidden="true"><use href="#' + icon + '"/></svg></span>' +
     num + '<span class="lbl">' + label + "</span>" +
@@ -514,13 +675,63 @@ function renderStats() {
     }
     Object.keys(totals).forEach(function (k) { totals[k] += Number(counts[k]) || 0; });
   });
+  var subs = (typeof subsAll !== "undefined" && subsAll.length) ? subsAll.length : "error";
   $("#statTiles").innerHTML =
-    statCard("i-map", totals.regions, "عدد المناطق", "في الدول المتاحة", "hero-stat") +
-    statCard("i-phone", live.installs, "عدد التثبيتات", "مسجلة منذ تفعيل العدّ", "gold hero-stat") +
-    statCard("i-eye", live.visits, "عدد المشاهدات", "زيارات أماكن مسجلة", "hero-stat");
-  $("#statsUpdated").textContent = liveUpdatedAt
-    ? "آخر قراءة للأعداد الحية من Appwrite: " + liveUpdatedAt + " — إن تعذّرت قراءة عدد ظهر «غير متاح الآن» بدل أي رقم مخترع."
-    : "الأعداد الحية: جارٍ القراءة من Appwrite…";
+    statCard("i-phone", live.installs, "التثبيتات", "", "gold hero-stat") +
+    statCard("i-eye", live.visits, "الظهور", "", "hero-stat") +
+    statCard("i-export", live.downloads, "التنزيلات", "", "hero-stat") +
+    statCard("i-users", subs, "المشتركين", "", "gold hero-stat");
+  renderAdRequestStrip(); renderMsgStrip();
+  animateCounters();
+}
+function messagesAll(){return store.get("admin:messages",[]);}
+function renderMsgStrip(){
+ var strip=$("#msgStrip"); if(!strip)return;
+ var pending=messagesAll().filter(function(m){return m.status==="pending";});
+ strip.hidden=!pending.length;
+ var c=$("#msgCount");
+ if(c)c.textContent=pending.length>1?fmt(pending.length):(pending[0]&&pending[0].name)||"";
+ var nav=$("#navMsgCount"); if(nav)nav.textContent=fmt(messagesAll().length)+" رسالة";
+ var badge=$("#badgeMessages"); if(badge)badge.textContent=fmt(pending.length)+" بانتظار الرد";
+}
+function renderMessages(){
+ var host=$("#msgList"); if(!host)return;
+ var msgs=messagesAll(); renderMsgStrip();
+ host.innerHTML=msgs.length?msgs.map(function(m,i){
+  return '<div class="msg-card"><b>'+esc(m.name)+'</b> <small dir="ltr">'+esc(m.contact)+'</small>'+
+   '<small> · '+esc(String(m.date||"").slice(0,10))+(m.country?" · "+esc(m.country.toUpperCase()):"")+
+   (m.status==="pending"?' · ⏳ بانتظار ردك':' · ✓ رُدّ عليها')+'</small>'+
+   '<p>'+esc(m.message)+'</p>'+
+   (m.reply?'<p class="msg-reply">ردك: '+esc(m.reply)+'</p>':"")+
+   '<form class="msg-reply-form" data-msg-reply="'+i+'"><input name="reply" placeholder="اكتب ردك…" required>'+
+   '<button class="btn" type="submit">رد</button></form></div>';
+ }).join(""):'<p class="muted small">لا رسائل بعد.</p>';
+ host.querySelectorAll("[data-msg-reply]").forEach(function(f){
+  f.addEventListener("submit",function(e){e.preventDefault();
+   var msgs=messagesAll();var m=msgs[+f.dataset.msgReply];if(!m)return;
+   m.reply=String(new FormData(f).get("reply")||"").trim();
+   if(!m.reply)return;
+   m.status="answered";store.set("admin:messages",msgs);
+   renderMessages();toast("حُفظ ردك — يظهر للزائر في محادثة المساعدة.");});
+ });
+}
+function renderAdRequestStrip() {
+  var strip = $("#adRequestStrip"); if (!strip) return;
+  var pending = adsAll().filter(function (a) { return a.status === "pending"; });
+  strip.hidden = !pending.length;
+  var c = $("#adRequestCount");
+  if (c) c.textContent = pending.length > 1 ? fmt(pending.length) : (pending[0] && pending[0].company) || "";
+}
+function animateCounters(){
+  if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  document.querySelectorAll("#statTiles .num[data-count]").forEach(function(el){
+    var target=+el.dataset.count; if(!isFinite(target)||target<=0)return;
+    var t0=null,dur=750;
+    function step(ts){ if(!t0)t0=ts; var k=Math.min(1,(ts-t0)/dur);
+      el.textContent=fmt(Math.round(target*(1-Math.pow(1-k,3))));
+      if(k<1)requestAnimationFrame(step); else el.textContent=fmt(target); }
+    requestAnimationFrame(step);
+  });
 }
 
 /* رسوم بصرية SVG/CSS بلا مكتبات: أعمدة تفاعل حية، حلقة دول متاحة/قادمة،
@@ -586,7 +797,7 @@ function fetchLiveStats() {
   var cfg = (window.RAHHAL_CONFIG && window.RAHHAL_CONFIG.appwrite) || {};
   var tables = cfg.tables || {};
   if (!cfg.endpoint || !cfg.projectId || !cfg.databaseId) {
-    live = { installs: "error", visits: "error", comments: "error", ratings: "error", hearts: "error" };
+    live = { installs: "error", visits: "error", downloads: "error", comments: "error", ratings: "error", hearts: "error" };
     liveUpdatedAt = timeNow();
     if (index && pack) renderStats();
     return Promise.resolve();
@@ -613,6 +824,7 @@ function fetchLiveStats() {
   var jobs = [
     ["installs", total("visits", [{ method: "equal", attribute: "placeKey", values: ["__install__"] }, limit1])],
     ["visits", total("visits", [{ method: "notEqual", attribute: "placeKey", values: ["__install__"] }, limit1])],
+    ["downloads", total("visits", [{ method: "equal", attribute: "placeKey", values: ["__download__"] }, limit1])],
     ["comments", total("comments", [limit1])],
     ["ratings", total("ratings", [limit1])],
     ["hearts", total("hearts", [limit1])]
@@ -621,6 +833,8 @@ function fetchLiveStats() {
     return job[1].then(function (n) { live[job[0]] = n; })
       .catch(function () { live[job[0]] = "error"; });
   })).then(function () {
+    if (typeof live.visits === "number" && typeof live.downloads === "number")
+      live.visits = Math.max(0, live.visits - live.downloads);
     liveUpdatedAt = timeNow();
     if (index && pack) renderStats();
   });
@@ -660,8 +874,8 @@ function openInvoice(i){
 function adsAll(){return store.get("admin:ads",[]);}
 function adStats(id){var st=store.get("adStats:"+id,{imp:0,click:0,dir:0});st.dir=st.dir||0;return st;}
 function renderAds(){
- var form=$("#adForm"); if(!form)return; var ads=adsAll();
- $("#badgeAds").textContent=fmt(ads.length);
+ var form=$("#adForm"); if(!form)return; var ads=adsAll(); renderAdRequestStrip(); renderMessages();
+ $("#badgeAds").textContent=fmt(ads.length);var ta=$("#tileAds");if(ta)ta.textContent=fmt(ads.length)+" إعلان";
  function sel(name,label,opts){return '<label>'+label+'<select name="'+name+'">'+opts.map(function(o){return '<option value="'+o[0]+'">'+o[1]+'</option>';}).join("")+'</select></label>';}
  form.innerHTML=step(1,"الشركة والمسؤول",
   field("company","اسم الشركة *","","text",false,"required")+field("manager","اسم المسؤول")+
@@ -723,6 +937,7 @@ function renderCommerce(){
  renderAds(); var of=$("#offerForm"); if(!of)return;
  var offers=offersAll(), invs=invoicesAll();
  $("#badgeOffers").textContent=fmt(offers.length); $("#badgeInvoices").textContent=fmt(invs.length);
+ var to=$("#tileOffers");if(to)to.textContent=fmt(offers.length)+" عرض";var ti=$("#tileInvoices");if(ti)ti.textContent=fmt(invs.length)+" فاتورة";
  of.innerHTML=step(1,"عرض جديد داخل الدولة الحالية",
   field("title","عنوان العرض *","","text",true,"required")+field("discount","الخصم (مثال 20٪)")+
   field("branch","اسم الفرع")+field("branchUrl","رابط الفرع","","url",true)+
@@ -757,16 +972,29 @@ function renderCommerce(){
 /* العروض نافذة مخفية في اللوحة: تفتح بزر صغير فقط وتغلق بوضوح */
 function openAdminOffers(){var w=$("#offersModalWrap");if(!w)return;w.hidden=false;var c=$("#adminOffersClose");if(c)c.focus();}
 function closeAdminOffers(){var w=$("#offersModalWrap");if(w)w.hidden=true;}
+function closeDrawer(){
+ var sb=$(".sidebar"); if(sb)sb.classList.remove("open");
+ var sc=$("#drawerScrim"); if(sc)sc.hidden=true;
+ var st=$("#sideToggle"); if(st)st.setAttribute("aria-expanded","false");
+ document.body.classList.remove("drawer-open");
+}
+function openDrawer(){
+ var sb=$(".sidebar"); if(sb)sb.classList.add("open");
+ var sc=$("#drawerScrim"); if(sc)sc.hidden=false;
+ var st=$("#sideToggle"); if(st)st.setAttribute("aria-expanded","true");
+ document.body.classList.add("drawer-open");
+}
 function showWindow(id){
- var home=id==="home";
+ var home=id==="home"; document.body.dataset.window=id;
  ["sec-stats"].forEach(function(x){var el=document.getElementById(x);if(el)el.hidden=!home;});
  document.querySelectorAll("details.sec").forEach(function(sec){
    var show=!home&&(sec.id===id||(id==="sec-country"&&(sec.id==="sec-country"||sec.id==="sec-regions"))||(id==="sec-settings"&&(sec.id==="sec-settings"||sec.id==="sec-export")));
-   sec.hidden=!show; if(show)sec.open=true;
+   sec.hidden=!show; if(show){sec.open=true;sec.classList.remove("win-in");void sec.offsetWidth;sec.classList.add("win-in");}
  });
  var cb=$(".country-bar"); if(cb)cb.hidden=home;
- var st=$("#sideToggle");if(st)st.addEventListener("click",function(){$(".sidebar").classList.toggle("open");});
-  document.querySelectorAll("[data-window]").forEach(function(b){b.classList.toggle("active",b.dataset.window===id);});
+ document.querySelectorAll(".edit-only").forEach(function(el){el.hidden=home;});
+ document.querySelectorAll("[data-window]").forEach(function(b){b.classList.toggle("active",b.dataset.window===id);});
+ closeDrawer();
  window.scrollTo({top:0,behavior:"smooth"});
 }
 function renderAll() {
@@ -793,6 +1021,12 @@ function renderAll() {
   $("#badgeLandmarks").textContent = fmt((pack.landmarks || []).length);
   $("#badgeHotels").textContent = fmt((pack.hotels || []).length);
   $("#badgeRestaurants").textContent = fmt((pack.restaurants || []).length);
+  var setTxt=function(id,v){var e=$(id);if(e)e.textContent=v;};
+  setTxt("#navRestaurantCount",fmt((pack.restaurants||[]).length)+" مطعم");
+  setTxt("#tileRegions",fmt((pack.regions||[]).length)+" منطقة");
+  setTxt("#tileLandmarks",fmt((pack.landmarks||[]).length)+" معلم");
+  setTxt("#tileHotels",fmt((pack.hotels||[]).length)+" فندق");
+  setTxt("#tileRestaurants",fmt((pack.restaurants||[]).length)+" مطعم");
   renderStats();
   renderForms();
   renderLists();
@@ -800,6 +1034,36 @@ function renderAll() {
 
 /* ---------- حفظ النماذج ---------- */
 function num(v) { var n = parseFloat(v); return isNaN(n) ? null : n; }
+/* تحقق إحداثيات: زوج كامل أو فارغ، داخل النطاق، ليست (0,0).
+   يرجع {lat,lng} أو {error} — لا تُحفظ إحداثيات فاسدة أبداً. */
+function coordsFrom(fd) {
+  var la = String(fd.get("lat") == null ? "" : fd.get("lat")).trim();
+  var ln = String(fd.get("lng") == null ? "" : fd.get("lng")).trim();
+  if (!la && !ln) return { lat: null, lng: null };
+  if (!la || !ln) return { error: "الإحداثيات ناقصة: أدخل خط العرض وخط الطول معاً أو اتركهما فارغين." };
+  var lat = Number(la), lng = Number(ln);
+  if (!isFinite(lat) || !isFinite(lng)) return { error: "الإحداثيات ليست أرقاماً صالحة." };
+  if (lat < -90 || lat > 90) return { error: "خط العرض خارج النطاق (-90 إلى 90) — هل بُدّل مع خط الطول؟" };
+  if (lng < -180 || lng > 180) return { error: "خط الطول خارج النطاق (-180 إلى 180)." };
+  if (lat === 0 && lng === 0) return { error: "الإحداثيات (0,0) نقطة افتراضية في المحيط — أدخل موقعاً حقيقياً أو اتركها فارغة." };
+  return { lat: lat, lng: lng };
+}
+function validCoordPair(lat, lng) {
+  if (lat == null && lng == null) return true;
+  var la = +lat, ln = +lng;
+  return lat != null && lng != null && isFinite(la) && isFinite(ln) &&
+    la >= -90 && la <= 90 && ln >= -180 && ln <= 180 && !(la === 0 && ln === 0);
+}
+function coordWarnings(lat, lng, selfId) {
+  var warns = [];
+  if (lat == null) return warns;
+  var dec = function (v) { var str = String(v), d = str.indexOf("."); return d === -1 ? 0 : str.length - d - 1; };
+  if (dec(lat) <= 2 && dec(lng) <= 2) warns.push("إحداثيات خشنة (منزلتان عشريتان أو أقل) — ستظهر للزائر تقريبية");
+  var dup = (pack.landmarks || []).concat(pack.hotels || [], pack.restaurants || [])
+    .filter(function (x) { return x.id !== selfId && +x.lat === lat && +x.lng === lng; });
+  if (dup.length) warns.push("نفس نقطة «" + dup[0].name + "» تماماً — تحقق أنها ليست نسخاً");
+  return warns;
+}
 function bindForms() {
   $("#countrySel").addEventListener("change", function (e) { loadCountry(e.target.value); });
   $("#countryForm").addEventListener("submit", function (e) {
@@ -810,6 +1074,7 @@ function bindForms() {
     var newCode = String(fd.get("code") || code).trim().toLowerCase();
     if (newCode !== code) {
       if (!/^[a-z]{2}$/.test(newCode)) { toast("رمز الدولة حرفان إنجليزيان."); return; }
+      if (newCode === "il") { toast("هذا الرمز غير معتمد في رحّال العالم."); return; }
       if ((index.countries || []).some(function (c) { return c.code === newCode; })) { toast("الرمز مستخدم لدولة أخرى."); return; }
       meta().code = newCode;
       store.del("admin:pack:" + code);
@@ -828,12 +1093,14 @@ function bindForms() {
   $("#regionForm").addEventListener("submit", function (e) {
     e.preventDefault();
     var fd = new FormData(e.target);
+    var rc = coordsFrom(fd);
+    if (rc.error) { toast(rc.error); return; }
     var existing = editing.region != null ? pack.regions[editing.region] : {};
     var region = Object.assign({}, existing, {
       name: String(fd.get("name") || "").trim(), nameEn: String(fd.get("nameEn") || "").trim(),
       capital: String(fd.get("capital") || "").trim(), capitalEn: String(fd.get("capitalEn") || "").trim(),
       tagline: String(fd.get("tagline") || "").trim(), taglineEn: String(fd.get("taglineEn") || "").trim(),
-      lat: num(fd.get("lat")), lng: num(fd.get("lng")),
+      lat: rc.lat, lng: rc.lng,
       about: String(fd.get("about") || "").trim(),
       images: imagesFrom(fd, "region", existing)
     });
@@ -855,6 +1122,8 @@ function bindForms() {
     return function (e) {
       e.preventDefault();
       var fd = new FormData(e.target);
+      var pc = coordsFrom(fd);
+      if (pc.error) { toast(pc.error); return; }
       var list = kind === "hotel" ? pack.hotels : kind === "restaurant" ? (pack.restaurants = pack.restaurants || []) : pack.landmarks;
       var existing = editing[kind] != null ? list[editing[kind]] : {};
       var nameEn = String(fd.get("nameEn") || "").trim();
@@ -863,7 +1132,7 @@ function bindForms() {
         type: kind, name: String(fd.get("name") || "").trim(), nameEn: nameEn,
         region: String(fd.get("region") || ""), city: String(fd.get("city") || "").trim(),
         category: String(fd.get("category") || "").trim(),
-        lat: num(fd.get("lat")), lng: num(fd.get("lng")),
+        lat: pc.lat, lng: pc.lng,
         summary: String(fd.get("summary") || "").trim(),
         description: String(fd.get("description") || "").trim(),
         images: imagesFrom(fd, kind, existing),
@@ -896,10 +1165,12 @@ function bindForms() {
         store.set(bizKey(kind, place.id), biz);
         if (biz.annualAmount) upsertInvoice(kind, place, biz);
       }
+      var warns = coordWarnings(pc.lat, pc.lng, place.id);
       clearTimeout(draftTimer);
       clearDraft(kind);
       editing[kind] = null; devicePhoto[kind] = "";
       saveAll();
+      if (warns.length) toast("تنبيه إحداثيات: " + warns.join("؛ "));
     };
   }
   $("#landmarkForm").addEventListener("submit", placeSubmit("landmark"));
@@ -952,6 +1223,13 @@ function bindExportImport() {
       var data = JSON.parse(text);
       var importedPack = data.pack || (data.landmarks ? data : null);
       if (!importedPack || !importedPack.code) { toast("ملف غير صالح: لا حزمة دولة فيه."); return; }
+      if (String(importedPack.code).toLowerCase() === "il") { toast("حزمة برمز غير معتمد في رحّال العالم — رُفض الاستيراد."); return; }
+      var badCoords = 0;
+      ["regions", "landmarks", "hotels", "restaurants"].forEach(function (k) {
+        (importedPack[k] || []).forEach(function (x) {
+          if (!validCoordPair(x.lat, x.lng)) { x.lat = null; x.lng = null; badCoords++; }
+        });
+      });
       code = importedPack.code;
       pack = importedPack;
       pack.regions = pack.regions || []; pack.landmarks = pack.landmarks || [];
@@ -962,7 +1240,8 @@ function bindExportImport() {
       index.comingSoon = (index.comingSoon || []).filter(function (c) { return c.code !== code; });
       editing = { region: null, landmark: null, hotel: null, restaurant: null, offer: null };
       ["country", "region", "landmark", "hotel"].forEach(clearDraftsFor);
-      saveAll("استُوردت الحزمة وحُفظت محلياً للمعاينة — لم تُنشر بعد.");
+      saveAll("استُوردت الحزمة وحُفظت محلياً للمعاينة — لم تُنشر بعد." +
+        (badCoords ? " صُفّرت إحداثيات " + badCoords + " عنصر فاسدة." : ""));
     }).catch(function () { toast("تعذّرت قراءة الملف — تأكد أنه JSON صالح."); });
     e.target.value = "";
   });
@@ -1071,14 +1350,209 @@ function bindBranch(){
  });
 }
 
+/* ---------- المشتركين: خانة واحدة لاسامه وحده ----------
+   الخصوصية: لا بيانات مشتركين في ملفات عامة ولا في تطبيق الزائر.
+   البوابة هنا واجهة فقط؛ الحماية الحقيقية دالة خادمية (adminApi)
+   تتحقق من JWT جلسة اسامه قبل إرجاع أي حساب أو إرسال حملة،
+   وصف كل مشترك في Appwrite صلاحيته لصاحبه فقط. */
+var subsAll=[], subsSel={}, subsDemo=false;
+function subsOwner(){return String((window.RAHHAL_CONFIG||{}).ownerEmail||"").toLowerCase();}
+function subsEndpoint(){return String(((window.RAHHAL_CONFIG||{}).adminApi||{}).endpoint||"").replace(/\/$/,"");}
+function subsCountryName(c){
+ var m=(index&&index.countries||[]).filter(function(x){return x.code===c;})[0];
+ return m?(m.name||c):(c?c.toUpperCase():"غير معروفة");
+}
+function subsDemoData(){
+ /* معاينة محلية فقط (?demo=1): أسماء تجريبية صريحة، ليست مشتركين حقيقيين */
+ return [
+  {userId:"demo1",displayName:"مشترك تجريبي ١",email:"demo1@example.com",phone:"",country:"sa",region:"منطقة الرياض",notifConsent:true,lastSeen:"2026-12-22T08:00:00Z"},
+  {userId:"demo2",displayName:"مشترك تجريبي ٢",email:"",phone:"+966500000002",country:"sa",region:"منطقة مكة المكرمة",notifConsent:true,lastSeen:"2026-12-21T20:00:00Z"},
+  {userId:"demo3",displayName:"مشترك تجريبي ٣",email:"demo3@example.com",phone:"",country:"sa",region:"منطقة الرياض",notifConsent:false,lastSeen:"2026-12-20T12:00:00Z"},
+  {userId:"demo4",displayName:"مشترك تجريبي ٤",email:"demo4@example.com",phone:"",country:"ye",region:"إب",notifConsent:true,lastSeen:"2026-12-22T07:00:00Z"},
+  {userId:"demo5",displayName:"مشترك تجريبي ٥",email:"",phone:"+967700000005",country:"ye",region:"أمانة العاصمة",notifConsent:true,lastSeen:"2026-12-19T09:00:00Z"},
+  {userId:"demo6",displayName:"مشترك تجريبي ٦",email:"demo6@example.com",phone:"",country:"qa",region:"الدوحة",notifConsent:true,lastSeen:"2026-12-18T09:00:00Z"}
+ ];
+}
+function subsFiltered(){
+ var c=($("#subsCountry")||{}).value||"", r=($("#subsRegion")||{}).value||"",
+     q=String(($("#subsSearch")||{}).value||"").trim().toLowerCase(),
+     consentOnly=!!($("#subsConsentOnly")||{}).checked;
+ return subsAll.filter(function(s){
+  if(c&&s.country!==c)return false;
+  if(r&&s.region!==r)return false;
+  if(consentOnly&&!s.notifConsent)return false;
+  if(q&&[s.displayName,s.email,s.phone,s.region].join(" ").toLowerCase().indexOf(q)===-1)return false;
+  return true;
+ });
+}
+function subsSelectedList(){return subsAll.filter(function(s){return subsSel[s.userId];});}
+function renderSubsList(){
+ var rows=subsFiltered(), sel=subsSelectedList(),
+     selConsent=sel.filter(function(s){return s.notifConsent;}).length;
+ var el=$("#subsList"); if(!el)return;
+ $("#subsCount").textContent=fmt(rows.length)+"/"+fmt(subsAll.length)+" · محدد "+fmt(sel.length);
+ $("#badgeSubscribers").textContent=fmt(subsAll.length)+" مشترك";
+ el.innerHTML=rows.length?rows.map(function(s){
+  var acct=s.email||s.phone||"—";
+  var where=subsCountryName(s.country)+(s.region?" · "+s.region:"");
+  return '<label class="sub-row" title="'+esc((s.displayName||"")+" · "+acct+" · "+where+
+   " · آخر دخول "+String(s.lastSeen||"—").slice(0,10))+'">'+
+   '<input type="checkbox" data-sub="'+esc(s.userId)+'"'+(subsSel[s.userId]?" checked":"")+'>'+
+   '<b>'+esc(s.displayName||"مشترك")+'</b>'+
+   '<span class="sub-acct" dir="ltr">'+esc(acct)+'</span>'+
+   '<span class="sub-where">'+esc(where)+'</span>'+
+   '<span aria-hidden="true">'+(s.notifConsent?"🔔":"🔕")+'</span></label>';
+ }).join(""):'<p class="muted small">لا مطابقين.</p>';
+ el.querySelectorAll("[data-sub]").forEach(function(cb){
+  cb.addEventListener("change",function(){subsSel[cb.dataset.sub]=cb.checked;renderSubsList();});
+ });
+ var open=$("#subsNotifyOpen");
+ if(open){open.disabled=!selConsent;open.textContent="📣 إشعار ("+fmt(selConsent)+")";}
+ var send=$("#subsSendBtn"); if(send)send.disabled=!selConsent;
+}
+function renderSubsPanel(){
+ if(index&&pack)renderStats();
+ var countries={},regions={};
+ subsAll.forEach(function(s){if(s.country)countries[s.country]=1;if(s.region)regions[s.region]=1;});
+ $("#subsBody").innerHTML=
+  (subsDemo?'<p class="subs-demo-note">⚠ بيانات تجريبية للمعاينة فقط.</p>':"")+
+  '<div class="subs-filters">'+
+  '<input class="adm-search subs-search" id="subsSearch" type="search" placeholder="🔍 بحث…" aria-label="بحث">'+
+  '<div class="subs-filter-row">'+
+  '<select class="adm-search" id="subsCountry" aria-label="الدولة"><option value="">كل الدول</option>'+
+   Object.keys(countries).sort().map(function(c){return '<option value="'+esc(c)+'">'+esc(subsCountryName(c))+"</option>";}).join("")+"</select>"+
+  '<select class="adm-search" id="subsRegion" aria-label="المنطقة"><option value="">كل المناطق</option>'+
+   Object.keys(regions).sort().map(function(r){return '<option value="'+esc(r)+'">'+esc(r)+"</option>";}).join("")+"</select>"+
+  '<label class="subs-check" title="الموافقون على الإشعارات فقط"><input type="checkbox" id="subsConsentOnly">🔔</label>'+
+  '<button class="mini-btn" type="button" id="subsSelectFiltered" title="تحديد المعروضين">☑ الكل</button>'+
+  '<button class="mini-btn" type="button" id="subsClearSel" title="إلغاء التحديد">✕</button>'+
+  '<button class="mini-btn" type="button" id="subsRefresh" title="تحديث">↻</button>'+
+  "</div></div>"+
+  '<div class="subs-bar"><span class="list-count" id="subsCount"></span>'+
+  '<button class="btn subs-notify-btn" type="button" id="subsNotifyOpen" disabled>📣 إشعار (0)</button></div>'+
+  '<div class="subs-list" id="subsList"></div>'+
+  '<div class="subs-modal-wrap" id="subsModalWrap" hidden>'+
+  '<div class="offers-modal-scrim" data-close-subs-modal></div>'+
+  '<section class="subs-modal" role="dialog" aria-modal="true" aria-label="إرسال إشعار">'+
+  '<div class="offers-modal-head"><h2>📣 إشعار للمحددين</h2>'+
+  '<button class="offers-close" type="button" data-close-subs-modal aria-label="إغلاق">✕</button></div>'+
+  '<form class="adm-form" id="subsCampaignForm">'+
+  field("title","العنوان *","","text",true,"required maxlength=\"80\"")+
+  area("body","النص","",2)+
+  field("url","رابط (اختياري)","","url",true,'dir="ltr" placeholder="https://…"')+
+  '<p class="muted small">للمحددين الموافقين 🔔 فقط، داخل التطبيق.</p>'+
+  '<div class="row-btns"><button class="btn" type="submit" id="subsSendBtn" disabled>إرسال</button></div>'+
+  "</form></section></div>";
+ var modal=$("#subsModalWrap");
+ var openBtn=$("#subsNotifyOpen");
+ if(openBtn)openBtn.addEventListener("click",function(){modal.hidden=false;
+  var t=modal.querySelector('input[name="title"]'); if(t)t.focus();});
+ modal.querySelectorAll("[data-close-subs-modal]").forEach(function(el){
+  el.addEventListener("click",function(){modal.hidden=true;});});
+ ["subsSearch","subsCountry","subsRegion","subsConsentOnly"].forEach(function(id){
+  $("#"+id).addEventListener("input",renderSubsList);
+  $("#"+id).addEventListener("change",renderSubsList);
+ });
+ $("#subsSelectFiltered").addEventListener("click",function(){
+  subsFiltered().forEach(function(s){subsSel[s.userId]=true;});renderSubsList();
+ });
+ $("#subsClearSel").addEventListener("click",function(){subsSel={};renderSubsList();});
+ $("#subsRefresh").addEventListener("click",loadSubscribers);
+ $("#subsCampaignForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var fd=new FormData(e.target);
+  var title=String(fd.get("title")||"").trim(), body=String(fd.get("body")||"").trim(),
+      url=String(fd.get("url")||"").trim();
+  var targets=subsSelectedList().filter(function(s){return s.notifConsent;});
+  if(!title||!targets.length)return;
+  if(!confirm("إرسال «"+title+"» إلى "+targets.length+" مشترك محدد موافق على الإشعارات فقط؟"))return;
+  if(subsDemo){toast("معاينة فقط: لم يُرسل شيء.");var m=$("#subsModalWrap");if(m)m.hidden=true;return;}
+  var btn=$("#subsSendBtn"); btn.disabled=true; btn.textContent="جارٍ الإرسال…";
+  RahhalAuth.createJWT().then(function(jwt){
+   return fetch(subsEndpoint()+"/campaign",{method:"POST",
+    headers:{"Content-Type":"application/json","X-Appwrite-User-JWT":jwt},
+    body:JSON.stringify({title:title,body:body,url:url,userIds:targets.map(function(s){return s.userId;})})});
+  }).then(function(r){if(!r.ok)throw new Error("http-"+r.status);return r.json();})
+   .then(function(d){toast("أُرسل الإشعار إلى "+fmt(d.sent||targets.length)+" مشترك محدد.");})
+   .catch(function(){toast("تعذّر الإرسال — لم يُدّعَ وصوله. تحقق من تفعيل الدالة الخادمية.");})
+   .then(function(){btn.textContent="إرسال";var m=$("#subsModalWrap");if(m)m.hidden=true;renderSubsList();});
+ });
+ renderSubsList();
+}
+function subsGateHTML(){
+ var u=window.RahhalAuth&&RahhalAuth.user();
+ if(!u){
+  return '<p class="muted">هذه الخانة مقفلة: سجّل دخولك ببريدك أنت فقط لفتحها.</p>'+
+   '<form class="adm-form" id="subsLoginForm">'+
+   field("email","بريد المسؤول",subsOwner(),"email",true,'dir="ltr" required')+
+   '<div class="row-btns"><button class="btn" type="submit">إرسال رمز الدخول</button></div></form>'+
+   '<form class="adm-form" id="subsCodeForm" hidden>'+
+   field("code","رمز الدخول (6 أرقام)","","text",true,'dir="ltr" inputmode="numeric" maxlength="6" required')+
+   '<div class="row-btns"><button class="btn" type="submit">تأكيد الدخول</button></div></form>';
+ }
+ if(String(u.email||"").toLowerCase()!==subsOwner()){
+  return '<p class="muted">⛔ هذا الحساب ليس حساب المسؤول، فلا تُعرض هنا أي بيانات مشتركين.</p>'+
+   '<div class="row-btns"><button class="btn secondary" type="button" id="subsLogout">تسجيل الخروج</button></div>';
+ }
+ if(!subsEndpoint()){
+  return '<p class="muted">دخلت بحسابك يا اسامه ✓ — بقيت خطوة تفعيل واحدة حتى تظهر الحسابات هنا فعلياً: إنشاء جدولي <span dir="ltr">profiles/inbox</span> والدالة الخادمية في Appwrite (مفتاحها داخلها هي فقط) ثم وضع رابطها في الإعدادات. حتى ذلك الحين لا تُعرض أي بيانات، ولا يُدّعى أن القائمة تعمل.</p>'+
+   '<div class="row-btns"><a class="btn secondary" href="admin.html?demo=1#sec-subscribers">معاينة شكل الخانة ببيانات تجريبية</a></div>';
+ }
+ return '<p class="muted">جارٍ قراءة المشتركين من الدالة الخادمية…</p>';
+}
+function wireSubsGate(){
+ var lf=$("#subsLoginForm");
+ if(lf)lf.addEventListener("submit",function(e){
+  e.preventDefault();
+  var email=String(new FormData(lf).get("email")||"").trim();
+  RahhalAuth.sendCode(email).then(function(){
+   $("#subsCodeForm").hidden=false;toast("أُرسل رمز الدخول إلى بريدك.");
+  }).catch(function(){toast("تعذّر إرسال الرمز — تحقق من البريد والاتصال.");});
+ });
+ var cf=$("#subsCodeForm");
+ if(cf)cf.addEventListener("submit",function(e){
+  e.preventDefault();
+  RahhalAuth.verifyCode(String(new FormData(cf).get("code")||"")).then(loadSubscribers)
+   .catch(function(){toast("الرمز غير صحيح أو منتهٍ.");});
+ });
+ var lo=$("#subsLogout");
+ if(lo)lo.addEventListener("click",function(){RahhalAuth.logout().then(loadSubscribers);});
+}
+function loadSubscribers(){
+ var body=$("#subsBody"); if(!body)return;
+ try{subsDemo=new URLSearchParams(location.search).get("demo")==="1";}catch(e){subsDemo=false;}
+ if(subsDemo){subsAll=subsDemoData();renderSubsPanel();return;}
+ if(!window.RahhalAuth||!RahhalAuth.enabled){
+  body.innerHTML='<p class="muted">الدخول غير مهيأ في الإعدادات، فلا تُعرض أي بيانات مشتركين.</p>';return;
+ }
+ Promise.race([RahhalAuth.refreshUser().catch(function(){return null;}),
+  new Promise(function(r){setTimeout(r,6000);})]).then(function(){
+  var u=RahhalAuth.user();
+  if(!u||String(u.email||"").toLowerCase()!==subsOwner()||!subsEndpoint()){
+   body.innerHTML=subsGateHTML();wireSubsGate();return;
+  }
+  body.innerHTML=subsGateHTML();
+  RahhalAuth.createJWT().then(function(jwt){
+   return fetch(subsEndpoint()+"/subscribers",{headers:{"X-Appwrite-User-JWT":jwt}});
+  }).then(function(r){if(!r.ok)throw new Error("http-"+r.status);return r.json();})
+   .then(function(d){subsAll=(d&&d.subscribers)||[];renderSubsPanel();})
+   .catch(function(){
+    body.innerHTML='<p class="muted">تعذّرت قراءة المشتركين من الدالة الخادمية — لا بيانات معروضة، ولم يُدّعَ نجاح القراءة.</p>'+
+     '<div class="row-btns"><button class="btn secondary" type="button" id="subsRetry">إعادة المحاولة</button></div>';
+    $("#subsRetry").addEventListener("click",loadSubscribers);
+   });
+ });
+}
+
 function init() {
   bindBranch();
+  loadSubscribers();
   bindForms();
   bindExportImport();
   refreshStatus();
   fetchLiveStats();
   $("#refreshStats").addEventListener("click", function () {
-    live = { installs: null, visits: null, comments: null, ratings: null, hearts: null };
+    live = { installs: null, visits: null, downloads: null, comments: null, ratings: null, hearts: null };
     liveUpdatedAt = null;
     if (index && pack) renderStats();
     fetchLiveStats().then(function () { toast("حُدّثت الأعداد الحية من Appwrite."); });
@@ -1089,27 +1563,30 @@ function init() {
       b.classList.toggle("active", t === targetId);
     });
   }
-  var st=$("#sideToggle");if(st)st.addEventListener("click",function(){$(".sidebar").classList.toggle("open");});
-  document.querySelectorAll("[data-window]").forEach(function(btn){btn.addEventListener("click",function(){showWindow(btn.dataset.window);});}); showWindow("home");
+  var st=$("#sideToggle");if(st)st.addEventListener("click",function(){
+    $(".sidebar").classList.contains("open")?closeDrawer():openDrawer();});
+  var scx=$("#sideClose");if(scx)scx.addEventListener("click",closeDrawer);
+  var scr=$("#drawerScrim");if(scr)scr.addEventListener("click",closeDrawer);
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")closeDrawer();});
+  document.querySelectorAll("[data-window]").forEach(function(btn){btn.addEventListener("click",function(){showWindow(btn.dataset.window);});});
+  document.querySelectorAll("[data-add-place]").forEach(function(btn){btn.addEventListener("click",function(){
+    showWindow("sec-landmarks");
+    setTimeout(function(){var f=$("#landmarkForm");if(f){f.scrollIntoView({behavior:"smooth",block:"start"});
+      var first=f.querySelector('input[name="name"]');if(first)first.focus({preventScroll:true});}},350);
+    toast("اكتب الاسم أو الصق الرابط، والمساعد يعبئ الباقي.");
+  });});
+  showWindow("home");
+  if(location.hash&&document.getElementById(location.hash.slice(1))){showWindow(location.hash.slice(1));setTimeout(function(){window.scrollTo(0,0);var sec=document.getElementById(location.hash.slice(1));if(sec)sec.scrollIntoView({block:"start"});},60);}
   document.querySelectorAll("[data-open-admin-offers]").forEach(function(btn){btn.addEventListener("click",openAdminOffers);});
   var aoc=$("#adminOffersClose"); if(aoc)aoc.addEventListener("click",closeAdminOffers);
   document.querySelectorAll("[data-close-admin-offers]").forEach(function(el){el.addEventListener("click",closeAdminOffers);});
   document.addEventListener("keydown",function(e){if(e.key==="Escape")closeAdminOffers();});
   document.querySelectorAll("[data-open-sec]").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var sec = document.getElementById(btn.dataset.openSec);
-      if (!sec) return;
-      sec.open = true;
-      markNavActive(btn.dataset.openSec);
-      sec.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
+    btn.addEventListener("click", function () { showWindow(btn.dataset.openSec); });
   });
   document.querySelectorAll("[data-goto]").forEach(function (btn) {
     btn.addEventListener("click", function () {
-      var el = document.getElementById(btn.dataset.goto);
-      if (!el) return;
-      markNavActive(btn.dataset.goto);
-      el.scrollIntoView({ behavior: "smooth", block: "start" });
+      showWindow(btn.dataset.goto==="sec-stats"?"home":btn.dataset.goto);
     });
   });
   var localIndex = store.get("admin:index", null);
@@ -1118,6 +1595,7 @@ function init() {
     var first = (index.countries || [])[0];
     if (!first) { toast("لا دول في الفهرس."); return; }
     loadCountry(first.code);
+    if(subsAll.length)renderSubsPanel();
   };
   if (localIndex && localIndex.countries) start(localIndex);
   else fetchJSON("data/index.json").then(start).catch(function () { toast("تعذّر تحميل الفهرس."); });
@@ -1133,4 +1611,42 @@ function init() {
   }
 }
 document.addEventListener("DOMContentLoaded", init);
+document.addEventListener("DOMContentLoaded", function(){
+  var wm=/[?&]win=([a-z-]+)/.exec(location.search);
+  if(wm){setTimeout(function(){showWindow(wm[1]);document.documentElement.style.scrollBehavior="auto";window.scrollTo(0,0);},700);return;}
+  if(/[?&]drawer=1/.test(location.search)){setTimeout(function(){var sb=$(".sidebar");if(sb)sb.style.transition="none";openDrawer();
+   if(/[?&]dbgrect=1/.test(location.search))setTimeout(function(){
+     var sb=$(".sidebar"),lk=$(".side-link"),ic=$(".side-link .ico");
+     var pre=document.createElement("pre");pre.id="dbg";
+     pre.textContent=JSON.stringify({sb:sb.getBoundingClientRect().toJSON(),lk:lk.getBoundingClientRect().toJSON(),ic:ic.getBoundingClientRect().toJSON(),iw:innerWidth,dir:document.dir});
+     document.body.appendChild(pre);},600);},150);return;}
+  if(!/[?&]navtest=1/.test(location.search))return;
+  setTimeout(function(){
+    var out=[], seen={};
+    function visible(id){var e=document.getElementById(id);return !!e&&!e.hidden;}
+    document.querySelectorAll("[data-window]").forEach(function(b){
+      var w=b.dataset.window; if(seen[w])return; seen[w]=1;
+      b.click();
+      var ok = w==="home" ? visible("sec-stats") : visible(w);
+      out.push((ok?"PASS":"FAIL")+" window:"+w+" label:"+(b.textContent||"").trim().slice(0,30));
+    });
+    var add=document.querySelector("[data-add-place]");
+    if(add){add.click();out.push((visible("sec-landmarks")?"PASS":"FAIL")+" add-place->sec-landmarks");}
+    var inv=document.querySelector('.qa[data-window="sec-invoices"]');
+    if(inv){inv.click();out.push((visible("sec-invoices")?"PASS":"FAIL")+" add-invoice->sec-invoices");}
+    var off=document.querySelector("[data-open-admin-offers]");
+    if(off){off.click();var m=$("#offersModalWrap");out.push((m&&!m.hidden?"PASS":"FAIL")+" offers-modal");
+      var c=$("#adminOffersClose");if(c)c.click();}
+    var br=document.querySelector("[data-open-branch]");
+    if(br){br.click();var bw=$("#branchWrap");out.push((bw&&!bw.hidden?"PASS":"FAIL")+" branch-wizard");
+      var bc=$("#branchClose");if(bc)bc.click();}
+    out.push((document.querySelector(".bottomnav")?"FAIL":"PASS")+" no-bottomnav");
+    var tg=$("#sideToggle"); if(tg){tg.click();
+      out.push(($(".sidebar").classList.contains("open")?"PASS":"FAIL")+" drawer-open");
+      var sc=$("#sideClose"); if(sc)sc.click();
+      out.push((!$(".sidebar").classList.contains("open")?"PASS":"FAIL")+" drawer-close");}
+    var pre=document.createElement("pre");pre.id="navtest-results";pre.textContent=out.join("\n");
+    document.body.appendChild(pre);
+  },1600);
+});
 })();
