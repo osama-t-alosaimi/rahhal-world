@@ -29,7 +29,7 @@ import java.util.regex.Pattern;
 public final class OtaUpdater {
 
     public static final String MIRROR_BASE =
-            "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/";
+            "https://osama-t-alosaimi.github.io/rahhal-world/";
 
     private static final Pattern SAFE_PATH =
             Pattern.compile("^[A-Za-z0-9._/-]+$");

@@ -21,3 +21,7 @@ tools/commons-cache.json
 android/audio-src/
 android/audio-src-v130/
 audio/**/*.mp3
+
+# Sprite .opus siblings are local sources; only the .opus.b64 files are published
+# (web references audio/sprites/*.opus.b64). Do not ignore the .b64 files.
+audio/sprites/*.opus
