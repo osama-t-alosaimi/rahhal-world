@@ -213,15 +213,33 @@
     "ar": {
      "file": "audio/td/region-n-djamena.opus",
      "webFile": true,
-     "duration": 16.1,
+     "duration": 16.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
-      "spriteStartSec": 39.6,
-      "spriteEndSec": 55.7,
+      "spriteUrl": "audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 40.4,
+      "spriteEndSec": 56.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Radisson Blu Hotel, N'Djamena — Tripadvisor – N'Djamena hotels",
+     "url": "https://www.tripadvisor.co.za/Hotels-g293779-N_Djamena-Hotels.html"
+    },
+    {
+     "name": "Hotel l'Amitie N'Djamena (formerly Ledger Plaza) — Momondo – N'Djamena hotels",
+     "url": "https://www.momondo.com/hotels/ndjamena-chad.ksp"
+    },
+    {
+     "name": "Mercure N'Djamena Le Chari — Traveloka – Chad hotels",
+     "url": "https://www.traveloka.com/en-sg/hotel/chad"
+    },
+    {
+     "name": "Le Carnivore — iExplore — Chad Food and Restaurants",
+     "url": "https://www.iexplore.com/travel-guides/africa/chad/food-and-restaurants"
+    }
+   ]
   },
   {
    "name": "بحيرة تشاد (لاك)",
@@ -291,15 +309,25 @@
     "ar": {
      "file": "audio/td/region-lake-chad-lac.opus",
      "webFile": true,
-     "duration": 18.3,
+     "duration": 18.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
-      "spriteStartSec": 55.7,
-      "spriteEndSec": 74.0,
+      "spriteUrl": "audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 56.94,
+      "spriteEndSec": 75.22,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lake Chad — Wikipedia – Chad",
+     "url": "https://en.wikipedia.org/wiki/Chad"
+    },
+    {
+     "name": "Lake Chad — Wikipedia – Lake Chad",
+     "url": "https://en.wikipedia.org/wiki/Lake_Chad"
+    }
+   ]
   },
   {
    "name": "إنيدي",
@@ -369,15 +397,21 @@
     "ar": {
      "file": "audio/td/region-ennedi.opus",
      "webFile": true,
-     "duration": 16.8,
+     "duration": 16.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
-      "spriteStartSec": 74.0,
-      "spriteEndSec": 90.8,
+      "spriteUrl": "audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 75.72,
+      "spriteEndSec": 92.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ennedi Massif and its arches — UNESCO – Ennedi Massif",
+     "url": "https://whc.unesco.org/en/list/1475"
+    }
+   ]
   },
   {
    "name": "تيبستي",
@@ -447,15 +481,22 @@
     "ar": {
      "file": "audio/td/region-tibesti.opus",
      "webFile": true,
-     "duration": 13.1,
+     "duration": 13.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
-      "spriteStartSec": 90.8,
-      "spriteEndSec": 103.9,
+      "spriteUrl": "audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 92.94,
+      "spriteEndSec": 105.98,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Tibesti and Emi Koussi — Wikipedia – Emi Koussi",
+     "url": "https://en.wikipedia.org/wiki/Emi_Koussi"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بوركو وأونيانغا",
@@ -525,15 +566,22 @@
     "ar": {
      "file": "audio/td/region-borkou-and-ounianga.opus",
      "webFile": true,
-     "duration": 15.6,
+     "duration": 15.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
-      "spriteStartSec": 103.9,
-      "spriteEndSec": 119.5,
+      "spriteUrl": "audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 106.48,
+      "spriteEndSec": 122.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lakes of Ounianga — UNESCO – Lakes of Ounianga",
+     "url": "https://whc.unesco.org/en/list/1400"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "واداي (أبيشي)",
@@ -603,15 +651,21 @@
     "ar": {
      "file": "audio/td/region-ouadda-ab-ch.opus",
      "webFile": true,
-     "duration": 13.1,
+     "duration": 13.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
-      "spriteStartSec": 119.5,
-      "spriteEndSec": 132.6,
+      "spriteUrl": "audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 122.54,
+      "spriteEndSec": 135.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ouara Palace Hotel, Abéché — Abéché guide – where to stay",
+     "url": "https://viajacongus.com/en/chad/abeche/"
+    }
+   ]
   },
   {
    "name": "شاري الأوسط (سار)",
@@ -681,15 +735,21 @@
     "ar": {
      "file": "audio/td/region-moyen-chari-sarh.opus",
      "webFile": true,
-     "duration": 12.3,
+     "duration": 12.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
-      "spriteStartSec": 132.6,
-      "spriteEndSec": 144.9,
+      "spriteUrl": "audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 136.12,
+      "spriteEndSec": 148.4,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Sarh and the Chari River — Wikipedia – Chad",
+     "url": "https://en.wikipedia.org/wiki/Chad"
+    }
+   ]
   },
   {
    "name": "سلامات وزاكوما",
@@ -761,13 +821,19 @@
      "webFile": true,
      "duration": 13.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
-      "spriteStartSec": 144.9,
-      "spriteEndSec": 158.5,
+      "spriteUrl": "audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 148.9,
+      "spriteEndSec": 162.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Zakouma National Park — African Parks – Zakouma",
+     "url": "https://www.africanparks.org/the-parks/zakouma"
+    }
+   ]
   },
   {
    "name": "بحر الغزال (موسورو)",
@@ -839,13 +905,19 @@
      "webFile": true,
      "duration": 15.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
-      "spriteStartSec": 158.5,
-      "spriteEndSec": 173.5,
+      "spriteUrl": "audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 163.0,
+      "spriteEndSec": 178.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Moussoro camel market — Wikipedia – Chad",
+     "url": "https://en.wikipedia.org/wiki/Chad"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -915,15 +987,16 @@
     "ar": {
      "file": "audio/td/td-lake-chad.opus",
      "webFile": true,
-     "duration": 37.2,
+     "duration": 37.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
-      "spriteStartSec": 173.5,
-      "spriteEndSec": 210.7,
+      "spriteUrl": "audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 178.5,
+      "spriteEndSec": 215.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-ounianga-lakes",
@@ -989,13 +1062,14 @@
      "webFile": true,
      "duration": 32.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
-      "spriteStartSec": 210.7,
-      "spriteEndSec": 243.5,
+      "spriteUrl": "audio/sprites/td-1.opus.b64",
+      "spriteStartSec": 216.12,
+      "spriteEndSec": 248.92,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-ennedi-plateau",
@@ -1059,15 +1133,16 @@
     "ar": {
      "file": "audio/td/td-ennedi-plateau.opus",
      "webFile": true,
-     "duration": 32.5,
+     "duration": 32.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 32.5,
+      "spriteUrl": "audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 32.78,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-guelta-archei",
@@ -1133,13 +1208,14 @@
      "webFile": true,
      "duration": 29.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
-      "spriteStartSec": 32.5,
-      "spriteEndSec": 62.1,
+      "spriteUrl": "audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 33.28,
+      "spriteEndSec": 62.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-ennedi-rock-art",
@@ -1203,15 +1279,16 @@
     "ar": {
      "file": "audio/td/td-ennedi-rock-art.opus",
      "webFile": true,
-     "duration": 29.8,
+     "duration": 29.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
-      "spriteStartSec": 62.1,
-      "spriteEndSec": 91.9,
+      "spriteUrl": "audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 63.38,
+      "spriteEndSec": 93.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-demi-salt-caravan",
@@ -1275,11 +1352,11 @@
     "ar": {
      "file": "audio/td/td-demi-salt-caravan.opus",
      "webFile": true,
-     "duration": 34.2,
+     "duration": 34.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
-      "spriteStartSec": 91.9,
-      "spriteEndSec": 126.1,
+      "spriteUrl": "audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 93.64,
+      "spriteEndSec": 127.8,
       "spritePublishedInRepo": true
      }
     }
@@ -1347,15 +1424,16 @@
     "ar": {
      "file": "audio/td/td-emi-koussi.opus",
      "webFile": true,
-     "duration": 32.1,
+     "duration": 32.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
-      "spriteStartSec": 126.1,
-      "spriteEndSec": 158.2,
+      "spriteUrl": "audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 128.3,
+      "spriteEndSec": 160.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-zakouma",
@@ -1419,15 +1497,16 @@
     "ar": {
      "file": "audio/td/td-zakouma.opus",
      "webFile": true,
-     "duration": 30.4,
+     "duration": 30.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
-      "spriteStartSec": 158.2,
-      "spriteEndSec": 188.6,
+      "spriteUrl": "audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 160.84,
+      "spriteEndSec": 191.16,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-grand-marche",
@@ -1491,15 +1570,16 @@
     "ar": {
      "file": "audio/td/td-grand-marche.opus",
      "webFile": true,
-     "duration": 28.8,
+     "duration": 28.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
-      "spriteStartSec": 188.6,
-      "spriteEndSec": 217.4,
+      "spriteUrl": "audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 191.66,
+      "spriteEndSec": 220.42,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-cathedral-ndjamena",
@@ -1563,15 +1643,16 @@
     "ar": {
      "file": "audio/td/td-cathedral-ndjamena.opus",
      "webFile": true,
-     "duration": 29.0,
+     "duration": 28.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
-      "spriteStartSec": 217.4,
-      "spriteEndSec": 246.4,
+      "spriteUrl": "audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 220.92,
+      "spriteEndSec": 249.84,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-king-faisal-mosque",
@@ -1637,13 +1718,14 @@
      "webFile": true,
      "duration": 37.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
-      "spriteStartSec": 246.4,
-      "spriteEndSec": 283.6,
+      "spriteUrl": "audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 250.34,
+      "spriteEndSec": 287.54,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-national-museum",
@@ -1709,13 +1791,14 @@
      "webFile": true,
      "duration": 30.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
-      "spriteStartSec": 283.6,
-      "spriteEndSec": 314.4,
+      "spriteUrl": "audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 288.04,
+      "spriteEndSec": 318.84,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-gaoui",
@@ -1779,15 +1862,16 @@
     "ar": {
      "file": "audio/td/td-gaoui.opus",
      "webFile": true,
-     "duration": 31.3,
+     "duration": 31.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
-      "spriteStartSec": 314.4,
-      "spriteEndSec": 345.7,
+      "spriteUrl": "audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 319.34,
+      "spriteEndSec": 350.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-ouara-abeche",
@@ -1851,15 +1935,16 @@
     "ar": {
      "file": "audio/td/td-ouara-abeche.opus",
      "webFile": true,
-     "duration": 32.8,
+     "duration": 32.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-2.opus.b64",
-      "spriteStartSec": 345.7,
-      "spriteEndSec": 378.5,
+      "spriteUrl": "audio/sprites/td-2.opus.b64",
+      "spriteStartSec": 351.08,
+      "spriteEndSec": 383.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-moussoro-camel-market",
@@ -1923,11 +2008,11 @@
     "ar": {
      "file": "audio/td/td-moussoro-camel-market.opus",
      "webFile": true,
-     "duration": 31.6,
+     "duration": 31.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 31.6,
+      "spriteUrl": "audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 31.82,
       "spritePublishedInRepo": true
      }
     }
@@ -1995,11 +2080,11 @@
     "ar": {
      "file": "audio/td/td-sarh.opus",
      "webFile": true,
-     "duration": 29.0,
+     "duration": 28.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
-      "spriteStartSec": 31.6,
-      "spriteEndSec": 60.6,
+      "spriteUrl": "audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 32.32,
+      "spriteEndSec": 61.24,
       "spritePublishedInRepo": true
      }
     }
@@ -2067,15 +2152,16 @@
     "ar": {
      "file": "audio/td/td-chari-river.opus",
      "webFile": true,
-     "duration": 32.4,
+     "duration": 32.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
-      "spriteStartSec": 60.6,
-      "spriteEndSec": 93.0,
+      "spriteUrl": "audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 61.74,
+      "spriteEndSec": 94.06,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "hotels": [
@@ -2101,7 +2187,14 @@
     "قرب نهر شاري",
     "الأسعار والتوفر يُتحقق منهما رسمياً"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ik.imgkit.net/3vlqs5axxjf/external/https://media.iceportal.com/114181/photos/73074826_XL.jpg?tr=w-1200%2Cfo-auto",
+     "author": "www.businesstravelnews.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.businesstravelnews.com/Hotels/NDjamena-Chad/Radisson-Blu-Hotel-NDjamena-p52805052"
+    }
+   ],
    "sources": [
     {
      "name": "Tripadvisor – N'Djamena hotels",
@@ -2122,15 +2215,16 @@
     "ar": {
      "file": "audio/td/td-radisson-blu-ndjamena.opus",
      "webFile": true,
-     "duration": 25.0,
+     "duration": 24.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
-      "spriteStartSec": 93.0,
-      "spriteEndSec": 118.0,
+      "spriteUrl": "audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 94.56,
+      "spriteEndSec": 119.48,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-hilton-ndjamena",
@@ -2154,7 +2248,14 @@
     "ضمن سلسلة هيلتون",
     "الأسعار والتوفر يُتحقق منهما رسمياً"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.chadyp.com/img/td/l/1543838089-92-hilton-n-djamena.jpg",
+     "author": "www.chadyp.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.chadyp.com/company/1965/Hilton_NDjamena"
+    }
+   ],
    "sources": [
     {
      "name": "Tripadvisor – N'Djamena hotels",
@@ -2177,13 +2278,14 @@
      "webFile": true,
      "duration": 19.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
-      "spriteStartSec": 118.0,
-      "spriteEndSec": 137.8,
+      "spriteUrl": "audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 119.98,
+      "spriteEndSec": 139.78,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-la-residence-ndjamena",
@@ -2207,7 +2309,14 @@
     "يقصده الدبلوماسيون",
     "الأسعار والتوفر يُتحقق منهما رسمياً"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://im3.turbina.ru/photos.4/1/6/3/5/8/3185361/super.photo.jpg",
+     "author": "turbinatravels.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://turbinatravels.com/guide/Ndzhamena-Tchad-104728/Otzyvy/Gde-zhit-oteli/Oteli/3/0/Otel-La-Rezidens-57822/Otzyv/A-iz-nashego-okoshka-aeroport-vidat-nemnozhko-86592/?feed=1"
+    }
+   ],
    "sources": [
     {
      "name": "Tripadvisor – N'Djamena hotels",
@@ -2228,15 +2337,16 @@
     "ar": {
      "file": "audio/td/td-la-residence-ndjamena.opus",
      "webFile": true,
-     "duration": 21.9,
+     "duration": 21.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
-      "spriteStartSec": 137.8,
-      "spriteEndSec": 159.7,
+      "spriteUrl": "audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 140.28,
+      "spriteEndSec": 162.12,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-hotel-lamitie-ndjamena",
@@ -2260,7 +2370,14 @@
     "كان كمبينسكي ثم ليدجر بلازا",
     "الأسعار والتوفر يُتحقق منهما رسمياً"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://static.where-e.com/Chad/Hotel-Lamitie-Formerly-Known-As-Ledger-Plaza_ef7a6a1f01d0275d61bb2ae362a57989.jpg",
+     "author": "static.where-e.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://where-e.com/"
+    }
+   ],
    "sources": [
     {
      "name": "Momondo – N'Djamena hotels",
@@ -2281,15 +2398,16 @@
     "ar": {
      "file": "audio/td/td-hotel-lamitie-ndjamena.opus",
      "webFile": true,
-     "duration": 29.2,
+     "duration": 29.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
-      "spriteStartSec": 159.7,
-      "spriteEndSec": 188.9,
+      "spriteUrl": "audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 162.62,
+      "spriteEndSec": 191.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-mercure-le-chari",
@@ -2341,11 +2459,11 @@
     "ar": {
      "file": "audio/td/td-mercure-le-chari.opus",
      "webFile": true,
-     "duration": 20.6,
+     "duration": 20.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
-      "spriteStartSec": 188.9,
-      "spriteEndSec": 209.5,
+      "spriteUrl": "audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 192.24,
+      "spriteEndSec": 212.76,
       "spritePublishedInRepo": true
      }
     }
@@ -2413,15 +2531,16 @@
     "ar": {
      "file": "audio/td/td-tinga-camp-zakouma.opus",
      "webFile": true,
-     "duration": 25.0,
+     "duration": 24.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
-      "spriteStartSec": 209.5,
-      "spriteEndSec": 234.5,
+      "spriteUrl": "audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 213.26,
+      "spriteEndSec": 238.22,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-ouara-palace-abeche",
@@ -2445,7 +2564,15 @@
     "من فنادقها القديمة المعروفة",
     "يُتحقق من حالته وأسعاره محلياً"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=20.824,13.821000000000002,20.84,13.837&bboxSR=4326&imageSR=4326&size=1200,800&format=jpg&f=image",
+     "author": "Esri World Imagery (صورة جوية لموقع المكان بإحداثياته)",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+     "note": "صورة جوية/قمر صناعي للموقع نفسه بانتظار صورة أرضية موثقة"
+    }
+   ],
    "sources": [
     {
      "name": "Abéché guide – where to stay",
@@ -2466,11 +2593,11 @@
     "ar": {
      "file": "audio/td/td-ouara-palace-abeche.opus",
      "webFile": true,
-     "duration": 26.2,
+     "duration": 26.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
-      "spriteStartSec": 234.5,
-      "spriteEndSec": 260.7,
+      "spriteUrl": "audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 238.72,
+      "spriteEndSec": 264.88,
       "spritePublishedInRepo": true
      }
     }
@@ -2501,7 +2628,14 @@
     "مذكور في أدلة طعام تشاد",
     "في نجامينا"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://lh3.googleusercontent.com/p/AF1QipPvDM8Xoinkg_lIPQ2rICpyE6QwHHaanmGiMar2=s1600-w2436",
+     "author": "tripifyapp.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://tripifyapp.com/venue/n-djamena-chad/le-carnivore/091bd452-d5db-4c6b-b62a-5cfe5293c8c8"
+    }
+   ],
    "sources": [
     {
      "name": "iExplore — Chad Food and Restaurants",
@@ -2526,15 +2660,16 @@
     "ar": {
      "file": "audio/td/td-le-carnivore.opus",
      "webFile": true,
-     "duration": 21.0,
+     "duration": 20.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
-      "spriteStartSec": 260.7,
-      "spriteEndSec": 281.7,
+      "spriteUrl": "audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 265.38,
+      "spriteEndSec": 286.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "td-la-promenade",
@@ -2546,8 +2681,8 @@
    "city": "نجامينا",
    "cityEn": "N'Djamena",
    "category": "مطبخ عالمي ومحلي",
-   "lat": 12.086,
-   "lng": 15.032,
+   "lat": 12.088931,
+   "lng": 15.071234,
    "summary": "المطعم الرئيسي في راديسون بلو نجامينا على ضفة نهر شاري، بوفيه وقائمة عالمية ومحلية.",
    "summaryEn": "The main restaurant of Radisson Blu N'Djamena on the Chari River, with buffet and local/international menus.",
    "description": "يقدم لا بروميناد وجبات طوال اليوم ببوفيهات وقائمة انتقائية تجمع نكهات محلية وعالمية، داخل فندق راديسون بلو في حي سابانغالي على ضفة نهر شاري.",
@@ -2583,15 +2718,16 @@
     "ar": {
      "file": "audio/td/td-la-promenade.opus",
      "webFile": true,
-     "duration": 22.6,
+     "duration": 22.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-3.opus.b64",
-      "spriteStartSec": 281.7,
-      "spriteEndSec": 304.3,
+      "spriteUrl": "audio/sprites/td-3.opus.b64",
+      "spriteStartSec": 286.84,
+      "spriteEndSec": 309.4,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "موقع فندق Radisson Blu نجامينا الموثق شرق نهر شاري — المصدر: https://www.radissonhotels.com/en-us/hotels/radisson-blu-ndjamena"
   },
   {
    "id": "td-merkato",
@@ -2640,15 +2776,16 @@
     "ar": {
      "file": "audio/td/td-merkato.opus",
      "webFile": true,
-     "duration": 18.3,
+     "duration": 18.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-4.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 18.3,
+      "spriteUrl": "audio/sprites/td-4.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 18.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
@@ -2657,9 +2794,9 @@
    "webFile": true,
    "duration": 39.6,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/td-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 39.6,
+    "spriteUrl": "audio/sprites/td-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 39.9,
     "spritePublishedInRepo": true
    }
   }

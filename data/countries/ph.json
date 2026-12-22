@@ -173,15 +173,21 @@
     "ar": {
      "file": "audio/ph/region-metro-manila.opus",
      "webFile": true,
-     "duration": 10.5,
+     "duration": 10.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
-      "spriteStartSec": 29.8,
-      "spriteEndSec": 40.3,
+      "spriteUrl": "audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 30.52,
+      "spriteEndSec": 41.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Toyo Eatery — Asia’s 50 Best Restaurants",
+     "url": "https://www.theworlds50best.com/asia/en/list/1-50"
+    }
+   ]
   },
   {
    "name": "لوزون الشمالية",
@@ -237,15 +243,30 @@
     "ar": {
      "file": "audio/ph/region-northern-luzon.opus",
      "webFile": true,
-     "duration": 9.9,
+     "duration": 9.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
-      "spriteStartSec": 40.3,
-      "spriteEndSec": 50.2,
+      "spriteUrl": "audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 41.5,
+      "spriteEndSec": 51.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Banaue Rice Terraces — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Banaue_Rice_Terraces"
+    },
+    {
+     "name": "Vigan Old Town — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vigan"
+    },
+    {
+     "name": "Batanes Islands — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Batanes"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "كالابارزون",
@@ -303,13 +324,20 @@
      "webFile": true,
      "duration": 9.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
-      "spriteStartSec": 50.2,
-      "spriteEndSec": 59.4,
+      "spriteUrl": "audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 51.84,
+      "spriteEndSec": 61.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Taal Volcano — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Taal_Volcano"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بيكول",
@@ -365,15 +393,22 @@
     "ar": {
      "file": "audio/ph/region-bicol.opus",
      "webFile": true,
-     "duration": 9.1,
+     "duration": 9.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
-      "spriteStartSec": 59.4,
-      "spriteEndSec": 68.5,
+      "spriteUrl": "audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 61.54,
+      "spriteEndSec": 70.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mayon Volcano — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mayon"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "فيساياس الوسطى",
@@ -431,13 +466,32 @@
      "webFile": true,
      "duration": 9.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
-      "spriteStartSec": 68.5,
-      "spriteEndSec": 78.1,
+      "spriteUrl": "audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 71.12,
+      "spriteEndSec": 80.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Chocolate Hills — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chocolate_Hills"
+    },
+    {
+     "name": "Magellan Cross and Santo Nino Basilica — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Magellan's_Cross_Pavilion"
+    },
+    {
+     "name": "Kawasan Falls — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kawasan_Falls"
+    },
+    {
+     "name": "Shangri-La Mactan, Cebu — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Shangri-La_Mactan_Resort_%26_Spa"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "فيساياس الغربية",
@@ -493,15 +547,26 @@
     "ar": {
      "file": "audio/ph/region-western-visayas.opus",
      "webFile": true,
-     "duration": 9.5,
+     "duration": 9.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
-      "spriteStartSec": 78.1,
-      "spriteEndSec": 87.6,
+      "spriteUrl": "audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 81.22,
+      "spriteEndSec": 90.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "The Lind Boracay — The Lind Hotels — official site",
+     "url": "https://www.thelindhotels.com/offer/"
+    },
+    {
+     "name": "Discovery Shores Boracay — Discovery Shores Boracay — official site",
+     "url": "https://www.discoveryshoresboracay.com/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بالاوان",
@@ -557,15 +622,26 @@
     "ar": {
      "file": "audio/ph/region-palawan.opus",
      "webFile": true,
-     "duration": 9.4,
+     "duration": 9.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
-      "spriteStartSec": 87.6,
-      "spriteEndSec": 97.0,
+      "spriteUrl": "audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 91.2,
+      "spriteEndSec": 100.56,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "El Nido Lagoons — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/El_Nido,_Palawan"
+    },
+    {
+     "name": "Puerto Princesa Underground River — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Puerto_Princesa_Subterranean_River_National_Park"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "كاراغا وسيارغاو",
@@ -621,15 +697,22 @@
     "ar": {
      "file": "audio/ph/region-caraga-and-siargao.opus",
      "webFile": true,
-     "duration": 8.4,
+     "duration": 8.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
-      "spriteStartSec": 97.0,
-      "spriteEndSec": 105.4,
+      "spriteUrl": "audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 101.06,
+      "spriteEndSec": 109.38,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Siargao and Cloud 9 — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Siargao"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -689,11 +772,11 @@
     "ar": {
      "file": "audio/ph/ph-intramuros.opus",
      "webFile": true,
-     "duration": 17.5,
+     "duration": 17.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
-      "spriteStartSec": 105.4,
-      "spriteEndSec": 122.9,
+      "spriteUrl": "audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 109.88,
+      "spriteEndSec": 127.32,
       "spritePublishedInRepo": true
      }
     }
@@ -757,9 +840,9 @@
      "webFile": true,
      "duration": 17.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
-      "spriteStartSec": 122.9,
-      "spriteEndSec": 140.3,
+      "spriteUrl": "audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 127.82,
+      "spriteEndSec": 145.22,
       "spritePublishedInRepo": true
      }
     }
@@ -821,11 +904,11 @@
     "ar": {
      "file": "audio/ph/ph-rizal-park.opus",
      "webFile": true,
-     "duration": 15.7,
+     "duration": 15.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
-      "spriteStartSec": 140.3,
-      "spriteEndSec": 156.0,
+      "spriteUrl": "audio/sprites/ph-1.opus.b64",
+      "spriteStartSec": 145.72,
+      "spriteEndSec": 161.4,
       "spritePublishedInRepo": true
      }
     }
@@ -889,9 +972,9 @@
      "webFile": true,
      "duration": 16.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 16.8,
+      "spriteUrl": "audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 17.1,
       "spritePublishedInRepo": true
      }
     }
@@ -955,9 +1038,9 @@
      "webFile": true,
      "duration": 16.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
-      "spriteStartSec": 16.8,
-      "spriteEndSec": 32.8,
+      "spriteUrl": "audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 17.6,
+      "spriteEndSec": 33.6,
       "spritePublishedInRepo": true
      }
     }
@@ -1019,11 +1102,11 @@
     "ar": {
      "file": "audio/ph/ph-vigan.opus",
      "webFile": true,
-     "duration": 15.2,
+     "duration": 15.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
-      "spriteStartSec": 32.8,
-      "spriteEndSec": 48.0,
+      "spriteUrl": "audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 34.1,
+      "spriteEndSec": 49.26,
       "spritePublishedInRepo": true
      }
     }
@@ -1085,11 +1168,11 @@
     "ar": {
      "file": "audio/ph/ph-taal.opus",
      "webFile": true,
-     "duration": 15.8,
+     "duration": 15.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
-      "spriteStartSec": 48.0,
-      "spriteEndSec": 63.8,
+      "spriteUrl": "audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 49.76,
+      "spriteEndSec": 65.48,
       "spritePublishedInRepo": true
      }
     }
@@ -1151,11 +1234,11 @@
     "ar": {
      "file": "audio/ph/ph-mayon.opus",
      "webFile": true,
-     "duration": 15.8,
+     "duration": 15.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
-      "spriteStartSec": 63.8,
-      "spriteEndSec": 79.6,
+      "spriteUrl": "audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 65.98,
+      "spriteEndSec": 81.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1219,9 +1302,9 @@
      "webFile": true,
      "duration": 16.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
-      "spriteStartSec": 79.6,
-      "spriteEndSec": 96.0,
+      "spriteUrl": "audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 82.24,
+      "spriteEndSec": 98.64,
       "spritePublishedInRepo": true
      }
     }
@@ -1266,7 +1349,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Magellan%27s_Cross"
+     "url": "https://en.wikipedia.org/wiki/Magellan's_Cross_Pavilion"
     }
    ],
    "stars": null,
@@ -1283,11 +1366,11 @@
     "ar": {
      "file": "audio/ph/ph-magellans-cross.opus",
      "webFile": true,
-     "duration": 18.1,
+     "duration": 18.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
-      "spriteStartSec": 96.0,
-      "spriteEndSec": 114.1,
+      "spriteUrl": "audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 99.14,
+      "spriteEndSec": 117.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1351,9 +1434,9 @@
      "webFile": true,
      "duration": 15.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
-      "spriteStartSec": 114.1,
-      "spriteEndSec": 129.3,
+      "spriteUrl": "audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 117.72,
+      "spriteEndSec": 132.92,
       "spritePublishedInRepo": true
      }
     }
@@ -1415,11 +1498,11 @@
     "ar": {
      "file": "audio/ph/ph-boracay.opus",
      "webFile": true,
-     "duration": 18.4,
+     "duration": 18.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
-      "spriteStartSec": 129.3,
-      "spriteEndSec": 147.7,
+      "spriteUrl": "audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 133.42,
+      "spriteEndSec": 151.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1481,11 +1564,11 @@
     "ar": {
      "file": "audio/ph/ph-el-nido.opus",
      "webFile": true,
-     "duration": 18.1,
+     "duration": 18.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
-      "spriteStartSec": 147.7,
-      "spriteEndSec": 165.8,
+      "spriteUrl": "audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 152.24,
+      "spriteEndSec": 170.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1547,11 +1630,11 @@
     "ar": {
      "file": "audio/ph/ph-underground-river.opus",
      "webFile": true,
-     "duration": 18.1,
+     "duration": 18.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
-      "spriteStartSec": 165.8,
-      "spriteEndSec": 183.9,
+      "spriteUrl": "audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 170.82,
+      "spriteEndSec": 188.86,
       "spritePublishedInRepo": true
      }
     }
@@ -1613,11 +1696,11 @@
     "ar": {
      "file": "audio/ph/ph-siargao.opus",
      "webFile": true,
-     "duration": 17.4,
+     "duration": 17.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-2.opus.b64",
-      "spriteStartSec": 183.9,
-      "spriteEndSec": 201.3,
+      "spriteUrl": "audio/sprites/ph-2.opus.b64",
+      "spriteStartSec": 189.36,
+      "spriteEndSec": 206.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1679,15 +1762,16 @@
     "ar": {
      "file": "audio/ph/ph-batanes.opus",
      "webFile": true,
-     "duration": 17.1,
+     "duration": 17.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 17.1,
+      "spriteUrl": "audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 17.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "hotels": [
@@ -1743,9 +1827,9 @@
      "webFile": true,
      "duration": 26.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
-      "spriteStartSec": 17.1,
-      "spriteEndSec": 43.5,
+      "spriteUrl": "audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 17.84,
+      "spriteEndSec": 44.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1801,11 +1885,11 @@
     "ar": {
      "file": "audio/ph/ph-hotel-manila-hotel.opus",
      "webFile": true,
-     "duration": 25.2,
+     "duration": 25.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
-      "spriteStartSec": 43.5,
-      "spriteEndSec": 68.7,
+      "spriteUrl": "audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 44.74,
+      "spriteEndSec": 69.86,
       "spritePublishedInRepo": true
      }
     }
@@ -1861,11 +1945,11 @@
     "ar": {
      "file": "audio/ph/ph-hotel-shangri-la-makati.opus",
      "webFile": true,
-     "duration": 25.5,
+     "duration": 25.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
-      "spriteStartSec": 68.7,
-      "spriteEndSec": 94.2,
+      "spriteUrl": "audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 70.36,
+      "spriteEndSec": 95.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1923,9 +2007,9 @@
      "webFile": true,
      "duration": 27.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
-      "spriteStartSec": 94.2,
-      "spriteEndSec": 121.8,
+      "spriteUrl": "audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 96.34,
+      "spriteEndSec": 123.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1981,11 +2065,11 @@
     "ar": {
      "file": "audio/ph/ph-hotel-shangri-la-mactan.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
-      "spriteStartSec": 121.8,
-      "spriteEndSec": 149.5,
+      "spriteUrl": "audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 124.44,
+      "spriteEndSec": 152.08,
       "spritePublishedInRepo": true
      }
     }
@@ -2013,15 +2097,27 @@
     "ضمن منطقة فيساياس الغربية",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
-   "sources": [],
+   "images": [
+    {
+     "url": "https://cdn.prod.website-files.com/6968db106ab50434b085c54b/69f0ce2bf1bb57c8491f2c34_exterior-the-lind-boracay-luftaufnahme-61484.jpeg",
+     "author": "www.tischler-reisen.de",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.tischler-reisen.de/hotel/the-lind-boracay-boracay"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Lind Hotels — official site",
+     "url": "https://www.thelindhotels.com/offer/"
+    }
+   ],
    "stars": null,
    "amenities": [],
    "rooms": [],
    "pricePerNight": null,
    "currency": "البيزو الفلبيني (PHP)",
    "contact": null,
-   "officialUrl": null,
+   "officialUrl": "https://www.thelindhotels.com/offer/",
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -2029,11 +2125,11 @@
     "ar": {
      "file": "audio/ph/ph-hotel-lind-boracay.opus",
      "webFile": true,
-     "duration": 26.8,
+     "duration": 26.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
-      "spriteStartSec": 149.5,
-      "spriteEndSec": 176.3,
+      "spriteUrl": "audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 152.58,
+      "spriteEndSec": 179.3,
       "spritePublishedInRepo": true
      }
     }
@@ -2069,14 +2165,19 @@
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Discovery_Shores_Boracay_-_panoramio.jpg"
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "name": "Discovery Shores Boracay — official site",
+     "url": "https://www.discoveryshoresboracay.com/"
+    }
+   ],
    "stars": null,
    "amenities": [],
    "rooms": [],
    "pricePerNight": null,
    "currency": "البيزو الفلبيني (PHP)",
    "contact": null,
-   "officialUrl": null,
+   "officialUrl": "https://www.discoveryshoresboracay.com/",
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -2086,13 +2187,14 @@
      "webFile": true,
      "duration": 25.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
-      "spriteStartSec": 176.3,
-      "spriteEndSec": 202.1,
+      "spriteUrl": "audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 179.8,
+      "spriteEndSec": 205.6,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -2150,11 +2252,11 @@
     "ar": {
      "file": "audio/ph/ph-toyo-eatery.opus",
      "webFile": true,
-     "duration": 34.6,
+     "duration": 34.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
-      "spriteStartSec": 202.1,
-      "spriteEndSec": 236.7,
+      "spriteUrl": "audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 206.1,
+      "spriteEndSec": 240.62,
       "spritePublishedInRepo": true
      }
     }
@@ -2214,11 +2316,11 @@
     "ar": {
      "file": "audio/ph/ph-gallery-by-chele.opus",
      "webFile": true,
-     "duration": 34.6,
+     "duration": 34.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
-      "spriteStartSec": 236.7,
-      "spriteEndSec": 271.3,
+      "spriteUrl": "audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 241.12,
+      "spriteEndSec": 275.64,
       "spritePublishedInRepo": true
      }
     }
@@ -2278,26 +2380,27 @@
     "ar": {
      "file": "audio/ph/ph-hapag.opus",
      "webFile": true,
-     "duration": 33.2,
+     "duration": 33.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-3.opus.b64",
-      "spriteStartSec": 271.3,
-      "spriteEndSec": 304.5,
+      "spriteUrl": "audio/sprites/ph-3.opus.b64",
+      "spriteStartSec": 276.14,
+      "spriteEndSec": 309.26,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/ph/country.opus",
    "webFile": true,
-   "duration": 29.8,
+   "duration": 29.72,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ph-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 29.8,
+    "spriteUrl": "audio/sprites/ph-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 30.02,
     "spritePublishedInRepo": true
    }
   }

@@ -173,15 +173,21 @@
     "ar": {
      "file": "audio/sg/region-marina-bay-and-central.opus",
      "webFile": true,
-     "duration": 10.8,
+     "duration": 10.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
-      "spriteStartSec": 32.9,
-      "spriteEndSec": 43.7,
+      "spriteUrl": "audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 33.68,
+      "spriteEndSec": 44.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Odette — MICHELIN Guide – Singapore",
+     "url": "https://guide.michelin.com/sg/en"
+    }
+   ]
   },
   {
    "name": "الأحياء التراثية",
@@ -237,15 +243,21 @@
     "ar": {
      "file": "audio/sg/region-heritage-quarters.opus",
      "webFile": true,
-     "duration": 12.5,
+     "duration": 12.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
-      "spriteStartSec": 43.7,
-      "spriteEndSec": 56.2,
+      "spriteUrl": "audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 44.94,
+      "spriteEndSec": 57.38,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Zén — MICHELIN Guide – Singapore",
+     "url": "https://guide.michelin.com/sg/en"
+    }
+   ]
   },
   {
    "name": "سنتوسا",
@@ -301,15 +313,29 @@
     "ar": {
      "file": "audio/sg/region-sentosa.opus",
      "webFile": true,
-     "duration": 10.5,
+     "duration": 10.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
-      "spriteStartSec": 56.2,
-      "spriteEndSec": 66.7,
+      "spriteUrl": "audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 57.88,
+      "spriteEndSec": 68.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Sentosa — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sentosa"
+    },
+    {
+     "name": "Universal Studios Singapore — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Universal_Studios_Singapore"
+    },
+    {
+     "name": "Capella Resort, Singapore — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Capella_Resort,_Singapore"
+    }
+   ]
   },
   {
    "name": "الشرق",
@@ -365,15 +391,25 @@
     "ar": {
      "file": "audio/sg/region-east.opus",
      "webFile": true,
-     "duration": 9.9,
+     "duration": 9.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
-      "spriteStartSec": 66.7,
-      "spriteEndSec": 76.6,
+      "spriteUrl": "audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 68.86,
+      "spriteEndSec": 78.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Jewel Changi Airport — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jewel_Changi_Airport"
+    },
+    {
+     "name": "East Coast Park — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/East_Coast_Park"
+    }
+   ]
   },
   {
    "name": "الشمال والطبيعة",
@@ -429,15 +465,33 @@
     "ar": {
      "file": "audio/sg/region-north-and-nature.opus",
      "webFile": true,
-     "duration": 10.4,
+     "duration": 10.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
-      "spriteStartSec": 76.6,
-      "spriteEndSec": 87.0,
+      "spriteUrl": "audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 79.24,
+      "spriteEndSec": 89.56,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Singapore Botanic Gardens — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens"
+    },
+    {
+     "name": "Singapore Zoo — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Singapore_Zoo"
+    },
+    {
+     "name": "Pulau Ubin — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pulau_Ubin"
+    },
+    {
+     "name": "Shangri-La Hotel, Singapore — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Shangri-La_Hotel,_Singapore"
+    }
+   ]
   },
   {
    "name": "الغرب",
@@ -493,15 +547,21 @@
     "ar": {
      "file": "audio/sg/region-west.opus",
      "webFile": true,
-     "duration": 9.1,
+     "duration": 9.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
-      "spriteStartSec": 87.0,
-      "spriteEndSec": 96.1,
+      "spriteUrl": "audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 90.06,
+      "spriteEndSec": 99.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Haw Par Villa — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Haw_Par_Villa"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -561,15 +621,16 @@
     "ar": {
      "file": "audio/sg/sg-marina-bay-sands.opus",
      "webFile": true,
-     "duration": 17.1,
+     "duration": 17.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
-      "spriteStartSec": 96.1,
-      "spriteEndSec": 113.2,
+      "spriteUrl": "audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 99.64,
+      "spriteEndSec": 116.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sg-gardens-by-bay",
@@ -629,9 +690,9 @@
      "webFile": true,
      "duration": 17.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
-      "spriteStartSec": 113.2,
-      "spriteEndSec": 130.6,
+      "spriteUrl": "audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 117.22,
+      "spriteEndSec": 134.62,
       "spritePublishedInRepo": true
      }
     }
@@ -693,11 +754,11 @@
     "ar": {
      "file": "audio/sg/sg-merlion.opus",
      "webFile": true,
-     "duration": 14.6,
+     "duration": 14.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
-      "spriteStartSec": 130.6,
-      "spriteEndSec": 145.2,
+      "spriteUrl": "audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 135.12,
+      "spriteEndSec": 149.68,
       "spritePublishedInRepo": true
      }
     }
@@ -761,9 +822,9 @@
      "webFile": true,
      "duration": 17.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
-      "spriteStartSec": 145.2,
-      "spriteEndSec": 162.4,
+      "spriteUrl": "audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 150.18,
+      "spriteEndSec": 167.38,
       "spritePublishedInRepo": true
      }
     }
@@ -825,15 +886,16 @@
     "ar": {
      "file": "audio/sg/sg-national-gallery.opus",
      "webFile": true,
-     "duration": 18.9,
+     "duration": 18.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
-      "spriteStartSec": 162.4,
-      "spriteEndSec": 181.3,
+      "spriteUrl": "audio/sprites/sg-1.opus.b64",
+      "spriteStartSec": 167.88,
+      "spriteEndSec": 186.76,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sg-buddha-tooth",
@@ -893,9 +955,9 @@
      "webFile": true,
      "duration": 16.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 16.0,
+      "spriteUrl": "audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 16.3,
       "spritePublishedInRepo": true
      }
     }
@@ -957,11 +1019,11 @@
     "ar": {
      "file": "audio/sg/sg-sri-veeramakaliamman.opus",
      "webFile": true,
-     "duration": 15.2,
+     "duration": 15.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
-      "spriteStartSec": 16.0,
-      "spriteEndSec": 31.2,
+      "spriteUrl": "audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 16.8,
+      "spriteEndSec": 31.96,
       "spritePublishedInRepo": true
      }
     }
@@ -1006,7 +1068,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Masjid_Sultan"
+     "url": "https://en.wikipedia.org/wiki/Sultan_Mosque"
     }
    ],
    "stars": null,
@@ -1023,11 +1085,11 @@
     "ar": {
      "file": "audio/sg/sg-sultan-mosque.opus",
      "webFile": true,
-     "duration": 16.2,
+     "duration": 16.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
-      "spriteStartSec": 31.2,
-      "spriteEndSec": 47.4,
+      "spriteUrl": "audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 32.46,
+      "spriteEndSec": 48.58,
       "spritePublishedInRepo": true
      }
     }
@@ -1072,7 +1134,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Siloso_Beach"
+     "url": "https://en.wikipedia.org/wiki/Sentosa"
     }
    ],
    "stars": null,
@@ -1089,11 +1151,11 @@
     "ar": {
      "file": "audio/sg/sg-siloso-beach.opus",
      "webFile": true,
-     "duration": 15.9,
+     "duration": 15.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
-      "spriteStartSec": 47.4,
-      "spriteEndSec": 63.3,
+      "spriteUrl": "audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 49.08,
+      "spriteEndSec": 64.92,
       "spritePublishedInRepo": true
      }
     }
@@ -1157,9 +1219,9 @@
      "webFile": true,
      "duration": 15.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
-      "spriteStartSec": 63.3,
-      "spriteEndSec": 79.1,
+      "spriteUrl": "audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 65.42,
+      "spriteEndSec": 81.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1221,11 +1283,11 @@
     "ar": {
      "file": "audio/sg/sg-jewel-changi.opus",
      "webFile": true,
-     "duration": 16.8,
+     "duration": 16.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
-      "spriteStartSec": 79.1,
-      "spriteEndSec": 95.9,
+      "spriteUrl": "audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 81.72,
+      "spriteEndSec": 98.48,
       "spritePublishedInRepo": true
      }
     }
@@ -1287,11 +1349,11 @@
     "ar": {
      "file": "audio/sg/sg-east-coast-park.opus",
      "webFile": true,
-     "duration": 17.7,
+     "duration": 17.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
-      "spriteStartSec": 95.9,
-      "spriteEndSec": 113.6,
+      "spriteUrl": "audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 98.98,
+      "spriteEndSec": 116.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1353,11 +1415,11 @@
     "ar": {
      "file": "audio/sg/sg-botanic-gardens.opus",
      "webFile": true,
-     "duration": 18.6,
+     "duration": 18.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
-      "spriteStartSec": 113.6,
-      "spriteEndSec": 132.2,
+      "spriteUrl": "audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 117.12,
+      "spriteEndSec": 135.68,
       "spritePublishedInRepo": true
      }
     }
@@ -1421,9 +1483,9 @@
      "webFile": true,
      "duration": 16.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
-      "spriteStartSec": 132.2,
-      "spriteEndSec": 148.4,
+      "spriteUrl": "audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 136.18,
+      "spriteEndSec": 152.38,
       "spritePublishedInRepo": true
      }
     }
@@ -1485,15 +1547,16 @@
     "ar": {
      "file": "audio/sg/sg-pulau-ubin.opus",
      "webFile": true,
-     "duration": 17.6,
+     "duration": 17.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
-      "spriteStartSec": 148.4,
-      "spriteEndSec": 166.0,
+      "spriteUrl": "audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 152.88,
+      "spriteEndSec": 170.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sg-haw-par-villa",
@@ -1553,9 +1616,9 @@
      "webFile": true,
      "duration": 14.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
-      "spriteStartSec": 166.0,
-      "spriteEndSec": 180.6,
+      "spriteUrl": "audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 170.94,
+      "spriteEndSec": 185.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1613,11 +1676,11 @@
     "ar": {
      "file": "audio/sg/sg-hotel-raffles.opus",
      "webFile": true,
-     "duration": 26.6,
+     "duration": 26.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-2.opus.b64",
-      "spriteStartSec": 180.6,
-      "spriteEndSec": 207.2,
+      "spriteUrl": "audio/sprites/sg-2.opus.b64",
+      "spriteStartSec": 186.04,
+      "spriteEndSec": 212.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1675,13 +1738,14 @@
      "webFile": true,
      "duration": 26.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 26.8,
+      "spriteUrl": "audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 27.1,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sg-hotel-fullerton",
@@ -1733,11 +1797,11 @@
     "ar": {
      "file": "audio/sg/sg-hotel-fullerton.opus",
      "webFile": true,
-     "duration": 25.9,
+     "duration": 25.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
-      "spriteStartSec": 26.8,
-      "spriteEndSec": 52.7,
+      "spriteUrl": "audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 27.6,
+      "spriteEndSec": 53.44,
       "spritePublishedInRepo": true
      }
     }
@@ -1776,7 +1840,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Capella_Singapore"
+     "url": "https://en.wikipedia.org/wiki/Capella_Resort,_Singapore"
     }
    ],
    "stars": null,
@@ -1793,11 +1857,11 @@
     "ar": {
      "file": "audio/sg/sg-hotel-capella.opus",
      "webFile": true,
-     "duration": 28.0,
+     "duration": 27.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
-      "spriteStartSec": 52.7,
-      "spriteEndSec": 80.7,
+      "spriteUrl": "audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 53.94,
+      "spriteEndSec": 81.9,
       "spritePublishedInRepo": true
      }
     }
@@ -1836,7 +1900,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Shangri-La_Singapore"
+     "url": "https://en.wikipedia.org/wiki/Shangri-La_Hotel,_Singapore"
     }
    ],
    "stars": null,
@@ -1853,11 +1917,11 @@
     "ar": {
      "file": "audio/sg/sg-hotel-shangri-la.opus",
      "webFile": true,
-     "duration": 26.0,
+     "duration": 25.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
-      "spriteStartSec": 80.7,
-      "spriteEndSec": 106.7,
+      "spriteUrl": "audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 82.4,
+      "spriteEndSec": 108.36,
       "spritePublishedInRepo": true
      }
     }
@@ -1913,11 +1977,11 @@
     "ar": {
      "file": "audio/sg/sg-hotel-ritz-millenia.opus",
      "webFile": true,
-     "duration": 27.6,
+     "duration": 27.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
-      "spriteStartSec": 106.7,
-      "spriteEndSec": 134.3,
+      "spriteUrl": "audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 108.86,
+      "spriteEndSec": 136.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1956,7 +2020,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Pan_Pacific_Singapore"
+     "url": "https://en.wikipedia.org/wiki/Pan_Pacific_Singapore_Hotel"
     }
    ],
    "stars": null,
@@ -1975,9 +2039,9 @@
      "webFile": true,
      "duration": 28.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
-      "spriteStartSec": 134.3,
-      "spriteEndSec": 162.3,
+      "spriteUrl": "audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 136.92,
+      "spriteEndSec": 164.92,
       "spritePublishedInRepo": true
      }
     }
@@ -2039,15 +2103,16 @@
     "ar": {
      "file": "audio/sg/sg-odette.opus",
      "webFile": true,
-     "duration": 34.1,
+     "duration": 34.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
-      "spriteStartSec": 162.3,
-      "spriteEndSec": 196.4,
+      "spriteUrl": "audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 165.42,
+      "spriteEndSec": 199.46,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sg-les-amis",
@@ -2103,11 +2168,11 @@
     "ar": {
      "file": "audio/sg/sg-les-amis.opus",
      "webFile": true,
-     "duration": 32.4,
+     "duration": 32.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
-      "spriteStartSec": 196.4,
-      "spriteEndSec": 228.8,
+      "spriteUrl": "audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 199.96,
+      "spriteEndSec": 232.32,
       "spritePublishedInRepo": true
      }
     }
@@ -2169,9 +2234,9 @@
      "webFile": true,
      "duration": 33.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-3.opus.b64",
-      "spriteStartSec": 228.8,
-      "spriteEndSec": 262.0,
+      "spriteUrl": "audio/sprites/sg-3.opus.b64",
+      "spriteStartSec": 232.82,
+      "spriteEndSec": 266.02,
       "spritePublishedInRepo": true
      }
     }
@@ -2182,11 +2247,11 @@
   "ar": {
    "file": "audio/sg/country.opus",
    "webFile": true,
-   "duration": 32.9,
+   "duration": 32.88,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sg-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 32.9,
+    "spriteUrl": "audio/sprites/sg-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 33.18,
     "spritePublishedInRepo": true
    }
   }

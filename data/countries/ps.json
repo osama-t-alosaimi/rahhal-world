@@ -165,15 +165,29 @@
     "ar": {
      "file": "audio/ps/region-jerusalem.opus",
      "webFile": true,
-     "duration": 11.1,
+     "duration": 11.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
-      "spriteStartSec": 28.9,
-      "spriteEndSec": 40.0,
+      "spriteUrl": "audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 29.68,
+      "spriteEndSec": 40.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Dome of the Rock — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/148"
+    },
+    {
+     "name": "American Colony Hotel — الموقع الرسمي",
+     "url": "https://www.americancolony.com"
+    },
+    {
+     "name": "Abu Shukri — Gulf News — The best hummus in Palestine",
+     "url": "https://gulfnews.com/food/the-best-hummus-in-palestine-1.1967691"
+    }
+   ]
   },
   {
    "name": "بيت لحم",
@@ -229,15 +243,29 @@
     "ar": {
      "file": "audio/ps/region-bethlehem.opus",
      "webFile": true,
-     "duration": 8.8,
+     "duration": 8.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
-      "spriteStartSec": 40.0,
-      "spriteEndSec": 48.8,
+      "spriteUrl": "audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 41.22,
+      "spriteEndSec": 49.98,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Church of the Nativity — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1433"
+    },
+    {
+     "name": "Jacir Palace Hotel — Visit Palestine — Jacir Palace Hotel listing",
+     "url": "https://tourpalestine.ps/es/listing/jacir-palace-hotel"
+    },
+    {
+     "name": "Fawda Restaurant — Bethlehem Municipality — Fawda Certificate of Excellence 2018",
+     "url": "https://bethlehem-city.org/en/fawda-restaurant-earns-2018-tripadvisor-certificate-of-excellence"
+    }
+   ]
   },
   {
    "name": "الخليل",
@@ -295,13 +323,23 @@
      "webFile": true,
      "duration": 8.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
-      "spriteStartSec": 48.8,
-      "spriteEndSec": 57.2,
+      "spriteUrl": "audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 50.48,
+      "spriteEndSec": 58.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ibrahimi Mosque (Cave of the Patriarchs) — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1565"
+    },
+    {
+     "name": "Queen Plaza Hotel Hebron — Destinia — Queen Plaza Hotel Hebron listing",
+     "url": "https://destinia.com/de/hotels/mittlerer-orient-nordafrika/palastina/hebron/hebron/queen-plaza/ho-514909"
+    }
+   ]
   },
   {
    "name": "نابلس",
@@ -357,15 +395,21 @@
     "ar": {
      "file": "audio/ps/region-nablus.opus",
      "webFile": true,
-     "duration": 8.7,
+     "duration": 8.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
-      "spriteStartSec": 57.2,
-      "spriteEndSec": 65.9,
+      "spriteUrl": "audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 59.38,
+      "spriteEndSec": 68.06,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Al-Yasmeen Hotel Nablus — Palestinian Heritage Trail — Al-Yasmeen Hotel partner",
+     "url": "https://phtrail.org/ar/content/partners/nablus-al-yasmeen-hotel.html"
+    }
+   ]
   },
   {
    "name": "أريحا",
@@ -421,15 +465,25 @@
     "ar": {
      "file": "audio/ps/region-jericho.opus",
      "webFile": true,
-     "duration": 8.5,
+     "duration": 8.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
-      "spriteStartSec": 65.9,
-      "spriteEndSec": 74.4,
+      "spriteUrl": "audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 68.56,
+      "spriteEndSec": 77.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Tell es-Sultan (Ancient Jericho) — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1687"
+    },
+    {
+     "name": "Oasis Hotel Jericho — Oasis Jericho — official site",
+     "url": "https://www.oasis-jericho.ps/"
+    }
+   ]
   },
   {
    "name": "غزة",
@@ -487,13 +541,19 @@
      "webFile": true,
      "duration": 7.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
-      "spriteStartSec": 74.4,
-      "spriteEndSec": 82.2,
+      "spriteUrl": "audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 77.5,
+      "spriteEndSec": 85.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Al-Mashtal Hotel Gaza — MAS — Gaza's five-star hotel (Al-Mashtal)",
+     "url": "https://mas.ps/en/news/10772.html"
+    }
+   ]
   },
   {
    "name": "رام الله",
@@ -549,15 +609,29 @@
     "ar": {
      "file": "audio/ps/region-ramallah.opus",
      "webFile": true,
-     "duration": 9.2,
+     "duration": 9.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
-      "spriteStartSec": 82.2,
-      "spriteEndSec": 91.4,
+      "spriteUrl": "audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 85.8,
+      "spriteEndSec": 94.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Grand Park Hotel Ramallah — Luxury Escapes — Grand Park Hotel Ramallah",
+     "url": "https://luxuryescapes.com/il/partner/grand-park-hotel/cc3b8dc4-163d-48e2-95b3-ab9a7346138f"
+    },
+    {
+     "name": "Darna Restaurant — Darna Restaurant (official)",
+     "url": "https://www.darna.ps/"
+    },
+    {
+     "name": "Darna Restaurant — Wikivoyage — Ramallah",
+     "url": "https://en.wikivoyage.org/w/index.php?oldid=4820180&title=Ramallah&useparsoid=0"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -627,11 +701,11 @@
     "ar": {
      "file": "audio/ps/ps-dome-of-the-rock.opus",
      "webFile": true,
-     "duration": 37.0,
+     "duration": 36.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
-      "spriteStartSec": 91.4,
-      "spriteEndSec": 128.4,
+      "spriteUrl": "audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 95.46,
+      "spriteEndSec": 132.38,
       "spritePublishedInRepo": true
      }
     }
@@ -703,11 +777,11 @@
     "ar": {
      "file": "audio/ps/ps-holy-sepulchre.opus",
      "webFile": true,
-     "duration": 34.4,
+     "duration": 34.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
-      "spriteStartSec": 128.4,
-      "spriteEndSec": 162.8,
+      "spriteUrl": "audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 132.88,
+      "spriteEndSec": 167.2,
       "spritePublishedInRepo": true
      }
     }
@@ -779,11 +853,11 @@
     "ar": {
      "file": "audio/ps/ps-church-of-nativity.opus",
      "webFile": true,
-     "duration": 31.6,
+     "duration": 31.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
-      "spriteStartSec": 162.8,
-      "spriteEndSec": 194.4,
+      "spriteUrl": "audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 167.7,
+      "spriteEndSec": 199.26,
       "spritePublishedInRepo": true
      }
     }
@@ -851,11 +925,11 @@
     "ar": {
      "file": "audio/ps/ps-mar-saba.opus",
      "webFile": true,
-     "duration": 31.3,
+     "duration": 31.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
-      "spriteStartSec": 194.4,
-      "spriteEndSec": 225.7,
+      "spriteUrl": "audio/sprites/ps-1.opus.b64",
+      "spriteStartSec": 199.76,
+      "spriteEndSec": 231.0,
       "spritePublishedInRepo": true
      }
     }
@@ -927,11 +1001,11 @@
     "ar": {
      "file": "audio/ps/ps-ibrahimi-mosque.opus",
      "webFile": true,
-     "duration": 32.3,
+     "duration": 32.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 32.3,
+      "spriteUrl": "audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 32.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1003,11 +1077,11 @@
     "ar": {
      "file": "audio/ps/ps-hebron-old-city.opus",
      "webFile": true,
-     "duration": 33.3,
+     "duration": 33.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
-      "spriteStartSec": 32.3,
-      "spriteEndSec": 65.6,
+      "spriteUrl": "audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 33.04,
+      "spriteEndSec": 66.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1075,11 +1149,11 @@
     "ar": {
      "file": "audio/ps/ps-nablus-old-city.opus",
      "webFile": true,
-     "duration": 34.9,
+     "duration": 34.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
-      "spriteStartSec": 65.6,
-      "spriteEndSec": 100.5,
+      "spriteUrl": "audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 66.78,
+      "spriteEndSec": 101.66,
       "spritePublishedInRepo": true
      }
     }
@@ -1149,9 +1223,9 @@
      "webFile": true,
      "duration": 33.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
-      "spriteStartSec": 100.5,
-      "spriteEndSec": 133.9,
+      "spriteUrl": "audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 102.16,
+      "spriteEndSec": 135.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1219,11 +1293,11 @@
     "ar": {
      "file": "audio/ps/ps-hisham-palace.opus",
      "webFile": true,
-     "duration": 35.6,
+     "duration": 35.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
-      "spriteStartSec": 133.9,
-      "spriteEndSec": 169.5,
+      "spriteUrl": "audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 136.06,
+      "spriteEndSec": 171.58,
       "spritePublishedInRepo": true
      }
     }
@@ -1295,11 +1369,11 @@
     "ar": {
      "file": "audio/ps/ps-tell-es-sultan.opus",
      "webFile": true,
-     "duration": 32.3,
+     "duration": 32.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
-      "spriteStartSec": 169.5,
-      "spriteEndSec": 201.8,
+      "spriteUrl": "audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 172.08,
+      "spriteEndSec": 204.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1367,11 +1441,11 @@
     "ar": {
      "file": "audio/ps/ps-omari-mosque-gaza.opus",
      "webFile": true,
-     "duration": 37.4,
+     "duration": 37.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
-      "spriteStartSec": 201.8,
-      "spriteEndSec": 239.2,
+      "spriteUrl": "audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 204.82,
+      "spriteEndSec": 242.18,
       "spritePublishedInRepo": true
      }
     }
@@ -1439,11 +1513,11 @@
     "ar": {
      "file": "audio/ps/ps-qasr-al-basha.opus",
      "webFile": true,
-     "duration": 33.9,
+     "duration": 33.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
-      "spriteStartSec": 239.2,
-      "spriteEndSec": 273.1,
+      "spriteUrl": "audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 242.68,
+      "spriteEndSec": 276.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1511,11 +1585,11 @@
     "ar": {
      "file": "audio/ps/ps-darwish-museum.opus",
      "webFile": true,
-     "duration": 36.7,
+     "duration": 36.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
-      "spriteStartSec": 273.1,
-      "spriteEndSec": 309.8,
+      "spriteUrl": "audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 277.06,
+      "spriteEndSec": 313.7,
       "spritePublishedInRepo": true
      }
     }
@@ -1579,9 +1653,9 @@
      "webFile": true,
      "duration": 33.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
-      "spriteStartSec": 309.8,
-      "spriteEndSec": 342.8,
+      "spriteUrl": "audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 314.2,
+      "spriteEndSec": 347.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1647,11 +1721,11 @@
     "ar": {
      "file": "audio/ps/ps-american-colony.opus",
      "webFile": true,
-     "duration": 14.9,
+     "duration": 14.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
-      "spriteStartSec": 342.8,
-      "spriteEndSec": 357.7,
+      "spriteUrl": "audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 347.7,
+      "spriteEndSec": 362.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1689,14 +1763,19 @@
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Jacir_Palace.jpg"
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "name": "Visit Palestine — Jacir Palace Hotel listing",
+     "url": "https://tourpalestine.ps/es/listing/jacir-palace-hotel"
+    }
+   ],
    "stars": 5,
    "amenities": [],
    "rooms": [],
    "pricePerNight": null,
    "currency": "شيكل",
    "contact": null,
-   "officialUrl": null,
+   "officialUrl": "https://tourpalestine.ps/es/listing/jacir-palace-hotel",
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -1704,11 +1783,11 @@
     "ar": {
      "file": "audio/ps/ps-jacir-palace.opus",
      "webFile": true,
-     "duration": 12.9,
+     "duration": 12.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-2.opus.b64",
-      "spriteStartSec": 357.7,
-      "spriteEndSec": 370.6,
+      "spriteUrl": "audio/sprites/ps-2.opus.b64",
+      "spriteStartSec": 363.04,
+      "spriteEndSec": 375.92,
       "spritePublishedInRepo": true
      }
     }
@@ -1732,15 +1811,27 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
-   "sources": [],
+   "images": [
+    {
+     "url": "https://images.luxuryescapes.com/fl_progressive,q_auto:eco,c_scale,w_650/p5in323kc99tmcpv2jtb.jpeg",
+     "author": "luxuryescapes.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://luxuryescapes.com/ca/partner/grand-park-hotel/cc3b8dc4-163d-48e2-95b3-ab9a7346138f"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Luxury Escapes — Grand Park Hotel Ramallah",
+     "url": "https://luxuryescapes.com/il/partner/grand-park-hotel/cc3b8dc4-163d-48e2-95b3-ab9a7346138f"
+    }
+   ],
    "stars": 5,
    "amenities": [],
    "rooms": [],
    "pricePerNight": null,
    "currency": "شيكل",
    "contact": null,
-   "officialUrl": null,
+   "officialUrl": "https://luxuryescapes.com/il/partner/grand-park-hotel/cc3b8dc4-163d-48e2-95b3-ab9a7346138f",
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -1750,9 +1841,9 @@
      "webFile": true,
      "duration": 11.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 11.8,
+      "spriteUrl": "audio/sprites/ps-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 12.1,
       "spritePublishedInRepo": true
      }
     }
@@ -1776,15 +1867,27 @@
    "history": null,
    "importance": null,
    "facts": [],
-   "images": [],
-   "sources": [],
+   "images": [
+    {
+     "url": "https://content.r9cdn.net/himg/f1/5f/28/sembo-2228501-c60813-091258.jpg",
+     "author": "www.travelmyth.co.uk",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.travelmyth.co.uk/Nablus-Nablus/Hotels/Al-Yasmeen-Hotel_tmid990868"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Palestinian Heritage Trail — Al-Yasmeen Hotel partner",
+     "url": "https://phtrail.org/ar/content/partners/nablus-al-yasmeen-hotel.html"
+    }
+   ],
    "stars": null,
    "amenities": [],
    "rooms": [],
    "pricePerNight": null,
    "currency": "شيكل",
    "contact": null,
-   "officialUrl": null,
+   "officialUrl": "https://phtrail.org/ar/content/partners/nablus-al-yasmeen-hotel.html",
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -1792,11 +1895,11 @@
     "ar": {
      "file": "audio/ps/ps-al-yasmeen-nablus.opus",
      "webFile": true,
-     "duration": 10.8,
+     "duration": 10.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-3.opus.b64",
-      "spriteStartSec": 11.8,
-      "spriteEndSec": 22.6,
+      "spriteUrl": "audio/sprites/ps-3.opus.b64",
+      "spriteStartSec": 12.6,
+      "spriteEndSec": 23.36,
       "spritePublishedInRepo": true
      }
     }
@@ -1828,14 +1931,19 @@
      "sourcePage": "https://www.oasis-jericho.ps/"
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "name": "Oasis Jericho — official site",
+     "url": "https://www.oasis-jericho.ps/"
+    }
+   ],
    "stars": null,
    "amenities": [],
    "rooms": [],
    "pricePerNight": null,
    "currency": "شيكل",
    "contact": null,
-   "officialUrl": null,
+   "officialUrl": "https://www.oasis-jericho.ps/",
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -1843,11 +1951,11 @@
     "ar": {
      "file": "audio/ps/ps-oasis-jericho.opus",
      "webFile": true,
-     "duration": 13.0,
+     "duration": 12.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-3.opus.b64",
-      "spriteStartSec": 22.6,
-      "spriteEndSec": 35.6,
+      "spriteUrl": "audio/sprites/ps-3.opus.b64",
+      "spriteStartSec": 23.86,
+      "spriteEndSec": 36.78,
       "spritePublishedInRepo": true
      }
     }
@@ -1891,14 +1999,19 @@
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Gaza_before_2023_-_2025_war_IMG_9477.jpg"
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "name": "MAS — Gaza's five-star hotel (Al-Mashtal)",
+     "url": "https://mas.ps/en/news/10772.html"
+    }
+   ],
    "stars": 5,
    "amenities": [],
    "rooms": [],
    "pricePerNight": null,
    "currency": "شيكل",
    "contact": null,
-   "officialUrl": null,
+   "officialUrl": "https://mas.ps/en/news/10772.html",
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -1906,11 +2019,11 @@
     "ar": {
      "file": "audio/ps/ps-al-mashtal-gaza.opus",
      "webFile": true,
-     "duration": 10.0,
+     "duration": 9.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-3.opus.b64",
-      "spriteStartSec": 35.6,
-      "spriteEndSec": 45.6,
+      "spriteUrl": "audio/sprites/ps-3.opus.b64",
+      "spriteStartSec": 37.28,
+      "spriteEndSec": 47.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1942,14 +2055,19 @@
      "sourcePage": "https://www.tripening.com/hotels/ps-hbn-hebron/6586479-queen-plaza-hotel"
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "name": "Destinia — Queen Plaza Hotel Hebron listing",
+     "url": "https://destinia.com/de/hotels/mittlerer-orient-nordafrika/palastina/hebron/hebron/queen-plaza/ho-514909"
+    }
+   ],
    "stars": null,
    "amenities": [],
    "rooms": [],
    "pricePerNight": null,
    "currency": "شيكل",
    "contact": null,
-   "officialUrl": null,
+   "officialUrl": "https://destinia.com/de/hotels/mittlerer-orient-nordafrika/palastina/hebron/hebron/queen-plaza/ho-514909",
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -1957,11 +2075,11 @@
     "ar": {
      "file": "audio/ps/ps-queen-plaza-hebron.opus",
      "webFile": true,
-     "duration": 12.4,
+     "duration": 12.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-3.opus.b64",
-      "spriteStartSec": 45.6,
-      "spriteEndSec": 58.0,
+      "spriteUrl": "audio/sprites/ps-3.opus.b64",
+      "spriteStartSec": 47.7,
+      "spriteEndSec": 60.06,
       "spritePublishedInRepo": true
      }
     }
@@ -2023,11 +2141,11 @@
     "ar": {
      "file": "audio/ps/ps-fawda.opus",
      "webFile": true,
-     "duration": 21.6,
+     "duration": 21.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-3.opus.b64",
-      "spriteStartSec": 58.0,
-      "spriteEndSec": 79.6,
+      "spriteUrl": "audio/sprites/ps-3.opus.b64",
+      "spriteStartSec": 60.56,
+      "spriteEndSec": 82.08,
       "spritePublishedInRepo": true
      }
     }
@@ -2087,11 +2205,11 @@
     "ar": {
      "file": "audio/ps/ps-abu-shukri.opus",
      "webFile": true,
-     "duration": 20.6,
+     "duration": 20.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-3.opus.b64",
-      "spriteStartSec": 79.6,
-      "spriteEndSec": 100.2,
+      "spriteUrl": "audio/sprites/ps-3.opus.b64",
+      "spriteStartSec": 82.58,
+      "spriteEndSec": 103.1,
       "spritePublishedInRepo": true
      }
     }
@@ -2155,26 +2273,27 @@
     "ar": {
      "file": "audio/ps/ps-darna.opus",
      "webFile": true,
-     "duration": 17.5,
+     "duration": 17.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-3.opus.b64",
-      "spriteStartSec": 100.2,
-      "spriteEndSec": 117.7,
+      "spriteUrl": "audio/sprites/ps-3.opus.b64",
+      "spriteStartSec": 103.6,
+      "spriteEndSec": 121.08,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/ps/country.opus",
    "webFile": true,
-   "duration": 28.9,
+   "duration": 28.88,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ps-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 28.9,
+    "spriteUrl": "audio/sprites/ps-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 29.18,
     "spritePublishedInRepo": true
    }
   }

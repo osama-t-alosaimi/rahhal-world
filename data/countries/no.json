@@ -177,15 +177,29 @@
     "ar": {
      "file": "audio/no/region-oslo.opus",
      "webFile": true,
-     "duration": 13.8,
+     "duration": 13.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
-      "spriteStartSec": 28.4,
-      "spriteEndSec": 42.2,
+      "spriteUrl": "audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 29.12,
+      "spriteEndSec": 42.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hotel Continental Oslo — Official hotel website",
+     "url": "https://hotelcontinental.no/en/"
+    },
+    {
+     "name": "Grand Hotel Oslo — Official hotel website",
+     "url": "https://grand.no/en/"
+    },
+    {
+     "name": "Maaemo — MICHELIN Guide Nordic Countries 2026 (Visit Norway)",
+     "url": "https://www.visitnorway.com/things-to-do/food-and-drink/restaurants/here-are-the-norwegian-michelin-restaurants/"
+    }
+   ]
   },
   {
    "name": "فيستلاند",
@@ -241,15 +255,25 @@
     "ar": {
      "file": "audio/no/region-vestland.opus",
      "webFile": true,
-     "duration": 14.1,
+     "duration": 14.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
-      "spriteStartSec": 42.2,
-      "spriteEndSec": 56.3,
+      "spriteUrl": "audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 43.38,
+      "spriteEndSec": 57.42,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hotel Norge Bergen — Scandic Hotels (official)",
+     "url": "https://www.scandichotels.com/en/hotels/hotel-norge-by-scandic"
+    },
+    {
+     "name": "Gaptrast — MICHELIN Guide Nordic Countries 2026 (Visit Norway)",
+     "url": "https://www.visitnorway.com/things-to-do/food-and-drink/restaurants/here-are-the-norwegian-michelin-restaurants/"
+    }
+   ]
   },
   {
    "name": "موره أوغ رومسدال",
@@ -305,15 +329,21 @@
     "ar": {
      "file": "audio/no/region-more-og-romsdal.opus",
      "webFile": true,
-     "duration": 12.3,
+     "duration": 12.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
-      "spriteStartSec": 56.3,
-      "spriteEndSec": 68.6,
+      "spriteUrl": "audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 57.92,
+      "spriteEndSec": 70.2,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hotel Union Geiranger — Official hotel website",
+     "url": "https://www.uniongeiranger.com/"
+    }
+   ]
   },
   {
    "name": "تروندلاغ",
@@ -371,13 +401,19 @@
      "webFile": true,
      "duration": 13.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
-      "spriteStartSec": 68.6,
-      "spriteEndSec": 81.6,
+      "spriteUrl": "audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 70.7,
+      "spriteEndSec": 83.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Britannia Hotel Trondheim — Official hotel website",
+     "url": "https://britannia.no/"
+    }
+   ]
   },
   {
    "name": "روغالاند",
@@ -433,15 +469,21 @@
     "ar": {
      "file": "audio/no/region-rogaland.opus",
      "webFile": true,
-     "duration": 11.8,
+     "duration": 11.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
-      "spriteStartSec": 81.6,
-      "spriteEndSec": 93.4,
+      "spriteUrl": "audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 84.2,
+      "spriteEndSec": 95.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "RE-NAA — MICHELIN Guide Nordic Countries 2026 (Visit Norway)",
+     "url": "https://www.visitnorway.com/things-to-do/food-and-drink/restaurants/here-are-the-norwegian-michelin-restaurants/"
+    }
+   ]
   },
   {
    "name": "نوردلاند",
@@ -499,13 +541,19 @@
      "webFile": true,
      "duration": 10.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
-      "spriteStartSec": 93.4,
-      "spriteEndSec": 103.8,
+      "spriteUrl": "audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 96.46,
+      "spriteEndSec": 106.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Thon Hotel Lofoten — Thon Hotels (official)",
+     "url": "https://www.thonhotels.com/hotels/norway/lofoten/thon-hotel-lofoten/"
+    }
+   ]
   },
   {
    "name": "ترومس",
@@ -561,15 +609,21 @@
     "ar": {
      "file": "audio/no/region-troms.opus",
      "webFile": true,
-     "duration": 11.8,
+     "duration": 11.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
-      "spriteStartSec": 103.8,
-      "spriteEndSec": 115.6,
+      "spriteUrl": "audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 107.36,
+      "spriteEndSec": 119.12,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Scandic Ishavshotel Tromso — Scandic Hotels (official)",
+     "url": "https://www.scandichotels.com/en/hotels/scandic-ishavshotel"
+    }
+   ]
   },
   {
    "name": "فينمارك",
@@ -625,15 +679,25 @@
     "ar": {
      "file": "audio/no/region-finnmark.opus",
      "webFile": true,
-     "duration": 11.3,
+     "duration": 11.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
-      "spriteStartSec": 115.6,
-      "spriteEndSec": 126.9,
+      "spriteUrl": "audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 119.62,
+      "spriteEndSec": 130.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Alta Rock Art — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rock_carvings_at_Alta"
+    },
+    {
+     "name": "North Cape — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/North_Cape_%28Norway%29"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -695,9 +759,9 @@
      "webFile": true,
      "duration": 23.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
-      "spriteStartSec": 126.9,
-      "spriteEndSec": 150.3,
+      "spriteUrl": "audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 131.36,
+      "spriteEndSec": 154.76,
       "spritePublishedInRepo": true
      }
     }
@@ -759,11 +823,11 @@
     "ar": {
      "file": "audio/no/no-vigeland-park.opus",
      "webFile": true,
-     "duration": 22.7,
+     "duration": 22.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
-      "spriteStartSec": 150.3,
-      "spriteEndSec": 173.0,
+      "spriteUrl": "audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 155.26,
+      "spriteEndSec": 177.94,
       "spritePublishedInRepo": true
      }
     }
@@ -827,9 +891,9 @@
      "webFile": true,
      "duration": 22.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
-      "spriteStartSec": 173.0,
-      "spriteEndSec": 195.8,
+      "spriteUrl": "audio/sprites/no-1.opus.b64",
+      "spriteStartSec": 178.44,
+      "spriteEndSec": 201.24,
       "spritePublishedInRepo": true
      }
     }
@@ -891,11 +955,11 @@
     "ar": {
      "file": "audio/no/no-bryggen-bergen.opus",
      "webFile": true,
-     "duration": 25.2,
+     "duration": 25.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 25.2,
+      "spriteUrl": "audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 25.42,
       "spritePublishedInRepo": true
      }
     }
@@ -957,15 +1021,16 @@
     "ar": {
      "file": "audio/no/no-naeroyfjord.opus",
      "webFile": true,
-     "duration": 25.1,
+     "duration": 25.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
-      "spriteStartSec": 25.2,
-      "spriteEndSec": 50.3,
+      "spriteUrl": "audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 25.92,
+      "spriteEndSec": 50.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "no-urnes-stave-church",
@@ -1023,11 +1088,11 @@
     "ar": {
      "file": "audio/no/no-urnes-stave-church.opus",
      "webFile": true,
-     "duration": 23.9,
+     "duration": 23.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
-      "spriteStartSec": 50.3,
-      "spriteEndSec": 74.2,
+      "spriteUrl": "audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 51.46,
+      "spriteEndSec": 75.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1089,11 +1154,11 @@
     "ar": {
      "file": "audio/no/no-geirangerfjord.opus",
      "webFile": true,
-     "duration": 24.1,
+     "duration": 24.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
-      "spriteStartSec": 74.2,
-      "spriteEndSec": 98.3,
+      "spriteUrl": "audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 75.84,
+      "spriteEndSec": 99.92,
       "spritePublishedInRepo": true
      }
     }
@@ -1155,11 +1220,11 @@
     "ar": {
      "file": "audio/no/no-trollstigen.opus",
      "webFile": true,
-     "duration": 21.6,
+     "duration": 21.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
-      "spriteStartSec": 98.3,
-      "spriteEndSec": 119.9,
+      "spriteUrl": "audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 100.42,
+      "spriteEndSec": 121.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1223,9 +1288,9 @@
      "webFile": true,
      "duration": 24.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
-      "spriteStartSec": 119.9,
-      "spriteEndSec": 144.5,
+      "spriteUrl": "audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 122.44,
+      "spriteEndSec": 147.04,
       "spritePublishedInRepo": true
      }
     }
@@ -1287,11 +1352,11 @@
     "ar": {
      "file": "audio/no/no-roros.opus",
      "webFile": true,
-     "duration": 26.4,
+     "duration": 26.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
-      "spriteStartSec": 144.5,
-      "spriteEndSec": 170.9,
+      "spriteUrl": "audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 147.54,
+      "spriteEndSec": 173.9,
       "spritePublishedInRepo": true
      }
     }
@@ -1355,9 +1420,9 @@
      "webFile": true,
      "duration": 24.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
-      "spriteStartSec": 170.9,
-      "spriteEndSec": 195.7,
+      "spriteUrl": "audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 174.4,
+      "spriteEndSec": 199.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1421,9 +1486,9 @@
      "webFile": true,
      "duration": 22.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
-      "spriteStartSec": 195.7,
-      "spriteEndSec": 218.3,
+      "spriteUrl": "audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 199.7,
+      "spriteEndSec": 222.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1485,11 +1550,11 @@
     "ar": {
      "file": "audio/no/no-arctic-cathedral.opus",
      "webFile": true,
-     "duration": 26.0,
+     "duration": 25.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
-      "spriteStartSec": 218.3,
-      "spriteEndSec": 244.3,
+      "spriteUrl": "audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 222.8,
+      "spriteEndSec": 248.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1553,9 +1618,9 @@
      "webFile": true,
      "duration": 26.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
-      "spriteStartSec": 244.3,
-      "spriteEndSec": 270.5,
+      "spriteUrl": "audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 249.22,
+      "spriteEndSec": 275.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1617,11 +1682,11 @@
     "ar": {
      "file": "audio/no/no-north-cape.opus",
      "webFile": true,
-     "duration": 26.2,
+     "duration": 26.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-2.opus.b64",
-      "spriteStartSec": 270.5,
-      "spriteEndSec": 296.7,
+      "spriteUrl": "audio/sprites/no-2.opus.b64",
+      "spriteStartSec": 275.92,
+      "spriteEndSec": 302.08,
       "spritePublishedInRepo": true
      }
     }
@@ -1683,11 +1748,11 @@
     "ar": {
      "file": "audio/no/no-preikestolen.opus",
      "webFile": true,
-     "duration": 23.7,
+     "duration": 23.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 23.7,
+      "spriteUrl": "audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 23.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1745,11 +1810,11 @@
     "ar": {
      "file": "audio/no/no-hotel-continental-oslo.opus",
      "webFile": true,
-     "duration": 28.0,
+     "duration": 27.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
-      "spriteStartSec": 23.7,
-      "spriteEndSec": 51.7,
+      "spriteUrl": "audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 24.44,
+      "spriteEndSec": 52.4,
       "spritePublishedInRepo": true
      }
     }
@@ -1805,11 +1870,11 @@
     "ar": {
      "file": "audio/no/no-grand-hotel-oslo.opus",
      "webFile": true,
-     "duration": 26.7,
+     "duration": 26.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
-      "spriteStartSec": 51.7,
-      "spriteEndSec": 78.4,
+      "spriteUrl": "audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 52.9,
+      "spriteEndSec": 79.58,
       "spritePublishedInRepo": true
      }
     }
@@ -1865,11 +1930,11 @@
     "ar": {
      "file": "audio/no/no-hotel-norge-bergen.opus",
      "webFile": true,
-     "duration": 27.8,
+     "duration": 27.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
-      "spriteStartSec": 78.4,
-      "spriteEndSec": 106.2,
+      "spriteUrl": "audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 80.08,
+      "spriteEndSec": 107.8,
       "spritePublishedInRepo": true
      }
     }
@@ -1925,11 +1990,11 @@
     "ar": {
      "file": "audio/no/no-britannia-hotel-trondheim.opus",
      "webFile": true,
-     "duration": 27.2,
+     "duration": 27.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
-      "spriteStartSec": 106.2,
-      "spriteEndSec": 133.4,
+      "spriteUrl": "audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 108.3,
+      "spriteEndSec": 135.46,
       "spritePublishedInRepo": true
      }
     }
@@ -1987,9 +2052,9 @@
      "webFile": true,
      "duration": 30.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
-      "spriteStartSec": 133.4,
-      "spriteEndSec": 164.0,
+      "spriteUrl": "audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 135.96,
+      "spriteEndSec": 166.56,
       "spritePublishedInRepo": true
      }
     }
@@ -2047,9 +2112,9 @@
      "webFile": true,
      "duration": 26.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
-      "spriteStartSec": 164.0,
-      "spriteEndSec": 190.2,
+      "spriteUrl": "audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 167.06,
+      "spriteEndSec": 193.26,
       "spritePublishedInRepo": true
      }
     }
@@ -2105,11 +2170,11 @@
     "ar": {
      "file": "audio/no/no-hotel-union-geiranger.opus",
      "webFile": true,
-     "duration": 26.8,
+     "duration": 26.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
-      "spriteStartSec": 190.2,
-      "spriteEndSec": 217.0,
+      "spriteUrl": "audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 193.76,
+      "spriteEndSec": 220.52,
       "spritePublishedInRepo": true
      }
     }
@@ -2171,11 +2236,11 @@
     "ar": {
      "file": "audio/no/no-maaemo-oslo.opus",
      "webFile": true,
-     "duration": 39.7,
+     "duration": 39.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
-      "spriteStartSec": 217.0,
-      "spriteEndSec": 256.7,
+      "spriteUrl": "audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 221.02,
+      "spriteEndSec": 260.66,
       "spritePublishedInRepo": true
      }
     }
@@ -2235,11 +2300,11 @@
     "ar": {
      "file": "audio/no/no-re-naa-stavanger.opus",
      "webFile": true,
-     "duration": 42.1,
+     "duration": 42.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
-      "spriteStartSec": 256.7,
-      "spriteEndSec": 298.8,
+      "spriteUrl": "audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 261.16,
+      "spriteEndSec": 303.2,
       "spritePublishedInRepo": true
      }
     }
@@ -2301,9 +2366,9 @@
      "webFile": true,
      "duration": 41.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-3.opus.b64",
-      "spriteStartSec": 298.8,
-      "spriteEndSec": 340.0,
+      "spriteUrl": "audio/sprites/no-3.opus.b64",
+      "spriteStartSec": 303.7,
+      "spriteEndSec": 344.9,
       "spritePublishedInRepo": true
      }
     }
@@ -2314,11 +2379,11 @@
   "ar": {
    "file": "audio/no/country.opus",
    "webFile": true,
-   "duration": 28.4,
+   "duration": 28.32,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/no-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 28.4,
+    "spriteUrl": "audio/sprites/no-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 28.62,
     "spritePublishedInRepo": true
    }
   }

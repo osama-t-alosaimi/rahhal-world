@@ -169,15 +169,33 @@
     "ar": {
      "file": "audio/sy/region-damascus.opus",
      "webFile": true,
-     "duration": 16.9,
+     "duration": 16.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
-      "spriteStartSec": 43.1,
-      "spriteEndSec": 60.0,
+      "spriteUrl": "audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 43.84,
+      "spriteEndSec": 60.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Umayyad Mosque, Damascus — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/20/"
+    },
+    {
+     "name": "Naranj — Syria Scope Travel — Restaurants in Syria",
+     "url": "https://syriascopetravel.com/syria-travel-guide/syria-places/restaurants-in-syria-bars-and-cafe/"
+    },
+    {
+     "name": "Beit Jabri — The Irish Times — dining in Damascus",
+     "url": "https://irishtimes-irishtimes-staging.cdn.arcpublishing.com/food/2025/12/29/whats-the-best-meal-sally-hayden-can-get-for-120-in-damascus-syria/"
+    },
+    {
+     "name": "Al-Khawali — Koryo Tours — Damascus travel guide",
+     "url": "https://koryogroup.com/travel-guide/damascus-syria"
+    }
+   ]
   },
   {
    "name": "ريف دمشق",
@@ -235,13 +253,23 @@
      "webFile": true,
      "duration": 18.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
-      "spriteStartSec": 60.0,
-      "spriteEndSec": 78.2,
+      "spriteUrl": "audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 61.18,
+      "spriteEndSec": 79.38,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Maaloula and its Monasteries — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Maaloula"
+    },
+    {
+     "name": "Convent of Our Lady of Saidnaya — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Saidnaya"
+    }
+   ]
   },
   {
    "name": "حلب",
@@ -297,15 +325,25 @@
     "ar": {
      "file": "audio/sy/region-aleppo.opus",
      "webFile": true,
-     "duration": 18.2,
+     "duration": 18.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
-      "spriteStartSec": 78.2,
-      "spriteEndSec": 96.4,
+      "spriteUrl": "audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 79.88,
+      "spriteEndSec": 98.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Citadel of Aleppo — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/21/"
+    },
+    {
+     "name": "Church of Saint Simeon Stylites — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1348/"
+    }
+   ]
   },
   {
    "name": "حمص",
@@ -361,15 +399,25 @@
     "ar": {
      "file": "audio/sy/region-homs.opus",
      "webFile": true,
-     "duration": 15.7,
+     "duration": 15.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
-      "spriteStartSec": 96.4,
-      "spriteEndSec": 112.1,
+      "spriteUrl": "audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 98.5,
+      "spriteEndSec": 114.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ancient Palmyra — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/23/"
+    },
+    {
+     "name": "Krak des Chevaliers — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1229/"
+    }
+   ]
   },
   {
    "name": "حماة",
@@ -425,15 +473,25 @@
     "ar": {
      "file": "audio/sy/region-hama.opus",
      "webFile": true,
-     "duration": 16.3,
+     "duration": 16.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
-      "spriteStartSec": 112.1,
-      "spriteEndSec": 128.4,
+      "spriteUrl": "audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 114.64,
+      "spriteEndSec": 130.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Norias of Hama — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Norias_of_Hama"
+    },
+    {
+     "name": "Ancient Apamea — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Apamea,_Syria"
+    }
+   ]
   },
   {
    "name": "اللاذقية",
@@ -489,15 +547,21 @@
     "ar": {
      "file": "audio/sy/region-latakia.opus",
      "webFile": true,
-     "duration": 17.0,
+     "duration": 16.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
-      "spriteStartSec": 128.4,
-      "spriteEndSec": 145.4,
+      "spriteUrl": "audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 131.38,
+      "spriteEndSec": 148.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Saladin Castle — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1229/"
+    }
+   ]
   },
   {
    "name": "درعا",
@@ -553,15 +617,21 @@
     "ar": {
      "file": "audio/sy/region-daraa.opus",
      "webFile": true,
-     "duration": 17.5,
+     "duration": 17.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
-      "spriteStartSec": 145.4,
-      "spriteEndSec": 162.9,
+      "spriteUrl": "audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 148.84,
+      "spriteEndSec": 166.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ancient Bosra — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/22/"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -627,11 +697,11 @@
     "ar": {
      "file": "audio/sy/sy-umayyad-mosque-damascus.opus",
      "webFile": true,
-     "duration": 38.2,
+     "duration": 38.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
-      "spriteStartSec": 162.9,
-      "spriteEndSec": 201.1,
+      "spriteUrl": "audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 166.78,
+      "spriteEndSec": 204.9,
       "spritePublishedInRepo": true
      }
     }
@@ -682,7 +752,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Azm_Palace"
+     "url": "https://en.wikipedia.org/wiki/Al-Azm_Palace"
     }
    ],
    "stars": null,
@@ -699,11 +769,11 @@
     "ar": {
      "file": "audio/sy/sy-azm-palace.opus",
      "webFile": true,
-     "duration": 37.2,
+     "duration": 37.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
-      "spriteStartSec": 201.1,
-      "spriteEndSec": 238.3,
+      "spriteUrl": "audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 205.4,
+      "spriteEndSec": 242.56,
       "spritePublishedInRepo": true
      }
     }
@@ -771,11 +841,11 @@
     "ar": {
      "file": "audio/sy/sy-damascus-citadel.opus",
      "webFile": true,
-     "duration": 37.0,
+     "duration": 36.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
-      "spriteStartSec": 238.3,
-      "spriteEndSec": 275.3,
+      "spriteUrl": "audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 243.06,
+      "spriteEndSec": 279.98,
       "spritePublishedInRepo": true
      }
     }
@@ -843,11 +913,11 @@
     "ar": {
      "file": "audio/sy/sy-maaloula.opus",
      "webFile": true,
-     "duration": 35.3,
+     "duration": 35.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
-      "spriteStartSec": 275.3,
-      "spriteEndSec": 310.6,
+      "spriteUrl": "audio/sprites/sy-1.opus.b64",
+      "spriteStartSec": 280.48,
+      "spriteEndSec": 315.76,
       "spritePublishedInRepo": true
      }
     }
@@ -915,11 +985,11 @@
     "ar": {
      "file": "audio/sy/sy-saidnaya-convent.opus",
      "webFile": true,
-     "duration": 34.8,
+     "duration": 34.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 34.8,
+      "spriteUrl": "audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 35.02,
       "spritePublishedInRepo": true
      }
     }
@@ -989,9 +1059,9 @@
      "webFile": true,
      "duration": 32.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
-      "spriteStartSec": 34.8,
-      "spriteEndSec": 67.4,
+      "spriteUrl": "audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 35.52,
+      "spriteEndSec": 68.12,
       "spritePublishedInRepo": true
      }
     }
@@ -1059,11 +1129,11 @@
     "ar": {
      "file": "audio/sy/sy-aleppo-great-mosque.opus",
      "webFile": true,
-     "duration": 34.6,
+     "duration": 34.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
-      "spriteStartSec": 67.4,
-      "spriteEndSec": 102.0,
+      "spriteUrl": "audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 68.62,
+      "spriteEndSec": 103.14,
       "spritePublishedInRepo": true
      }
     }
@@ -1131,11 +1201,11 @@
     "ar": {
      "file": "audio/sy/sy-saint-simeon.opus",
      "webFile": true,
-     "duration": 36.1,
+     "duration": 36.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
-      "spriteStartSec": 102.0,
-      "spriteEndSec": 138.1,
+      "spriteUrl": "audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 103.64,
+      "spriteEndSec": 139.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1203,11 +1273,11 @@
     "ar": {
      "file": "audio/sy/sy-palmyra.opus",
      "webFile": true,
-     "duration": 39.2,
+     "duration": 39.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
-      "spriteStartSec": 138.1,
-      "spriteEndSec": 177.3,
+      "spriteUrl": "audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 140.22,
+      "spriteEndSec": 179.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1275,11 +1345,11 @@
     "ar": {
      "file": "audio/sy/sy-krak-des-chevaliers.opus",
      "webFile": true,
-     "duration": 35.2,
+     "duration": 35.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
-      "spriteStartSec": 177.3,
-      "spriteEndSec": 212.5,
+      "spriteUrl": "audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 179.84,
+      "spriteEndSec": 214.96,
       "spritePublishedInRepo": true
      }
     }
@@ -1347,11 +1417,11 @@
     "ar": {
      "file": "audio/sy/sy-hama-norias.opus",
      "webFile": true,
-     "duration": 31.2,
+     "duration": 31.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
-      "spriteStartSec": 212.5,
-      "spriteEndSec": 243.7,
+      "spriteUrl": "audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 215.46,
+      "spriteEndSec": 246.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1419,11 +1489,11 @@
     "ar": {
      "file": "audio/sy/sy-apamea.opus",
      "webFile": true,
-     "duration": 34.8,
+     "duration": 34.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
-      "spriteStartSec": 243.7,
-      "spriteEndSec": 278.5,
+      "spriteUrl": "audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 247.12,
+      "spriteEndSec": 281.88,
       "spritePublishedInRepo": true
      }
     }
@@ -1485,11 +1555,11 @@
     "ar": {
      "file": "audio/sy/sy-ugarit.opus",
      "webFile": true,
-     "duration": 38.3,
+     "duration": 38.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
-      "spriteStartSec": 278.5,
-      "spriteEndSec": 316.8,
+      "spriteUrl": "audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 282.38,
+      "spriteEndSec": 320.66,
       "spritePublishedInRepo": true
      }
     }
@@ -1557,11 +1627,11 @@
     "ar": {
      "file": "audio/sy/sy-saladin-castle.opus",
      "webFile": true,
-     "duration": 35.2,
+     "duration": 35.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
-      "spriteStartSec": 316.8,
-      "spriteEndSec": 352.0,
+      "spriteUrl": "audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 321.16,
+      "spriteEndSec": 356.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1629,11 +1699,11 @@
     "ar": {
      "file": "audio/sy/sy-latakia-corniche.opus",
      "webFile": true,
-     "duration": 33.2,
+     "duration": 33.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
-      "spriteStartSec": 352.0,
-      "spriteEndSec": 385.2,
+      "spriteUrl": "audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 356.82,
+      "spriteEndSec": 389.98,
       "spritePublishedInRepo": true
      }
     }
@@ -1707,11 +1777,11 @@
     "ar": {
      "file": "audio/sy/sy-bosra.opus",
      "webFile": true,
-     "duration": 35.7,
+     "duration": 35.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-2.opus.b64",
-      "spriteStartSec": 385.2,
-      "spriteEndSec": 420.9,
+      "spriteUrl": "audio/sprites/sy-2.opus.b64",
+      "spriteStartSec": 390.48,
+      "spriteEndSec": 426.12,
       "spritePublishedInRepo": true
      }
     }
@@ -1777,9 +1847,9 @@
      "webFile": true,
      "duration": 26.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 26.4,
+      "spriteUrl": "audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 26.7,
       "spritePublishedInRepo": true
      }
     }
@@ -1841,11 +1911,11 @@
     "ar": {
      "file": "audio/sy/sy-sheraton-damascus.opus",
      "webFile": true,
-     "duration": 25.0,
+     "duration": 24.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
-      "spriteStartSec": 26.4,
-      "spriteEndSec": 51.4,
+      "spriteUrl": "audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 27.2,
+      "spriteEndSec": 52.16,
       "spritePublishedInRepo": true
      }
     }
@@ -1907,11 +1977,11 @@
     "ar": {
      "file": "audio/sy/sy-cham-palace-damascus.opus",
      "webFile": true,
-     "duration": 25.3,
+     "duration": 25.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
-      "spriteStartSec": 51.4,
-      "spriteEndSec": 76.7,
+      "spriteUrl": "audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 52.66,
+      "spriteEndSec": 77.9,
       "spritePublishedInRepo": true
      }
     }
@@ -1973,11 +2043,11 @@
     "ar": {
      "file": "audio/sy/sy-baron-hotel-aleppo.opus",
      "webFile": true,
-     "duration": 24.9,
+     "duration": 24.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
-      "spriteStartSec": 76.7,
-      "spriteEndSec": 101.6,
+      "spriteUrl": "audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 78.4,
+      "spriteEndSec": 103.28,
       "spritePublishedInRepo": true
      }
     }
@@ -2039,11 +2109,11 @@
     "ar": {
      "file": "audio/sy/sy-sheraton-aleppo.opus",
      "webFile": true,
-     "duration": 23.8,
+     "duration": 23.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
-      "spriteStartSec": 101.6,
-      "spriteEndSec": 125.4,
+      "spriteUrl": "audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 103.78,
+      "spriteEndSec": 127.54,
       "spritePublishedInRepo": true
      }
     }
@@ -2101,9 +2171,9 @@
      "webFile": true,
      "duration": 25.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
-      "spriteStartSec": 125.4,
-      "spriteEndSec": 150.4,
+      "spriteUrl": "audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 128.04,
+      "spriteEndSec": 153.04,
       "spritePublishedInRepo": true
      }
     }
@@ -2133,7 +2203,14 @@
     "مشهور بالكبة والكباب بالكرز",
     "مذكور في أدلة مطاعم سوريا"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.top-rated.online/places/ChIJKw95pdbmGBURZ7qMR-o0X1U/3afc2bcd9b1b4dea3b966a7a816fb31b37c9a4c96573cc4a7d80b5a86893a4c6.webp",
+     "author": "www.top-rated.online",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.top-rated.online/cities/Ancient+Damascus+Region/place/p/2169499/Naranj"
+    }
+   ],
    "sources": [
     {
      "name": "Syria Scope Travel — Restaurants in Syria",
@@ -2158,15 +2235,16 @@
     "ar": {
      "file": "audio/sy/sy-naranj.opus",
      "webFile": true,
-     "duration": 18.1,
+     "duration": 18.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
-      "spriteStartSec": 150.4,
-      "spriteEndSec": 168.5,
+      "spriteUrl": "audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 153.54,
+      "spriteEndSec": 171.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "sy-beit-jabri",
@@ -2222,11 +2300,11 @@
     "ar": {
      "file": "audio/sy/sy-beit-jabri.opus",
      "webFile": true,
-     "duration": 20.7,
+     "duration": 20.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
-      "spriteStartSec": 168.5,
-      "spriteEndSec": 189.2,
+      "spriteUrl": "audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 172.12,
+      "spriteEndSec": 192.8,
       "spritePublishedInRepo": true
      }
     }
@@ -2254,7 +2332,14 @@
     "مطبخ شامي تقليدي",
     "مذكور في أدلة مطاعم دمشق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://images.mnstatic.com/a7/27/a72714d58e4ce5fecd8b90e0d7a14f8c.jpg?quality=75&format=png&fit=crop&width=980&height=880&aspect_ratio=980%3A880",
+     "author": "www.minube.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.minube.com/rincon/restaurante-alkhawali-a461391"
+    }
+   ],
    "sources": [
     {
      "name": "Koryo Tours — Damascus travel guide",
@@ -2279,26 +2364,27 @@
     "ar": {
      "file": "audio/sy/sy-al-khawali.opus",
      "webFile": true,
-     "duration": 18.4,
+     "duration": 18.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-3.opus.b64",
-      "spriteStartSec": 189.2,
-      "spriteEndSec": 207.6,
+      "spriteUrl": "audio/sprites/sy-3.opus.b64",
+      "spriteStartSec": 193.3,
+      "spriteEndSec": 211.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/sy/country.opus",
    "webFile": true,
-   "duration": 43.1,
+   "duration": 43.04,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/sy-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 43.1,
+    "spriteUrl": "audio/sprites/sy-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 43.34,
     "spritePublishedInRepo": true
    }
   }

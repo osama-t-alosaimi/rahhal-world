@@ -170,15 +170,33 @@
     "ar": {
      "file": "audio/mt/region-valletta.opus",
      "webFile": true,
-     "duration": 8.5,
+     "duration": 8.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 35.4,
-      "spriteEndSec": 44.0,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 36.24,
+      "spriteEndSec": 44.76,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "St John's Co-Cathedral — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/St_John%27s_Co-Cathedral"
+    },
+    {
+     "name": "Upper Barrakka Gardens — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Upper_Barrakka_Gardens"
+    },
+    {
+     "name": "Grand Master's Palace — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Grand_Master's_Palace"
+    },
+    {
+     "name": "Fort St Elmo — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Fort_Saint_Elmo"
+    }
+   ]
   },
   {
    "name": "المدن الثلاث",
@@ -213,15 +231,21 @@
     "ar": {
      "file": "audio/mt/region-three-cities.opus",
      "webFile": true,
-     "duration": 8.2,
+     "duration": 8.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 44.0,
-      "spriteEndSec": 52.2,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 45.26,
+      "spriteEndSec": 53.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Birgu Waterfront — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Birgu"
+    }
+   ]
   },
   {
    "name": "سليما وسانت جوليان",
@@ -256,15 +280,25 @@
     "ar": {
      "file": "audio/mt/region-sliema-st-julians.opus",
      "webFile": true,
-     "duration": 7.2,
+     "duration": 7.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 52.2,
-      "spriteEndSec": 59.4,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 54.0,
+      "spriteEndSec": 61.16,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Spinola Bay — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/St._Julian's,_Malta"
+    },
+    {
+     "name": "AX The Palace — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sliema"
+    }
+   ]
   },
   {
    "name": "مدينا ورابات",
@@ -308,13 +342,27 @@
      "webFile": true,
      "duration": 7.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 59.4,
-      "spriteEndSec": 66.6,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 61.66,
+      "spriteEndSec": 68.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mdina — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mdina"
+    },
+    {
+     "name": "St Paul's Catacombs — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/St_Paul%27s_Catacombs"
+    },
+    {
+     "name": "Corinthia Palace Malta — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Attard"
+    }
+   ]
   },
   {
    "name": "الشمال",
@@ -349,15 +397,22 @@
     "ar": {
      "file": "audio/mt/region-north-malta.opus",
      "webFile": true,
-     "duration": 7.3,
+     "duration": 7.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 66.6,
-      "spriteEndSec": 73.9,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 69.36,
+      "spriteEndSec": 76.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Popeye Village — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Popeye_Village"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "الجنوب",
@@ -406,15 +461,30 @@
     "ar": {
      "file": "audio/mt/region-south-malta.opus",
      "webFile": true,
-     "duration": 7.2,
+     "duration": 7.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 73.9,
-      "spriteEndSec": 81.2,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 77.18,
+      "spriteEndSec": 84.42,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ħaġar Qim and Mnajdra — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/%C4%A6a%C4%A1ar_Qim"
+    },
+    {
+     "name": "Blue Grotto — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Blue_Grotto_%28Malta%29"
+    },
+    {
+     "name": "Marsaxlokk Harbour — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Marsaxlokk"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "غوزو",
@@ -463,15 +533,34 @@
     "ar": {
      "file": "audio/mt/region-gozo.opus",
      "webFile": true,
-     "duration": 7.0,
+     "duration": 7.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 81.2,
-      "spriteEndSec": 88.2,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 84.92,
+      "spriteEndSec": 91.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Gozo Citadel — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cittadella_%28Gozo%29"
+    },
+    {
+     "name": "Ġgantija Temples — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/%C4%A0gantija"
+    },
+    {
+     "name": "Ramla Bay — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ramla_Bay"
+    },
+    {
+     "name": "Kempinski Hotel San Lawrenz — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/San_Lawrenz"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "كومينو",
@@ -506,15 +595,21 @@
     "ar": {
      "file": "audio/mt/region-comino.opus",
      "webFile": true,
-     "duration": 7.1,
+     "duration": 7.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 88.2,
-      "spriteEndSec": 95.3,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 92.46,
+      "spriteEndSec": 99.54,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Blue Lagoon, Comino — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Comino"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -574,11 +669,11 @@
     "ar": {
      "file": "audio/mt/mt-st-johns-co-cathedral.opus",
      "webFile": true,
-     "duration": 20.0,
+     "duration": 20.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 95.3,
-      "spriteEndSec": 115.3,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 100.04,
+      "spriteEndSec": 120.08,
       "spritePublishedInRepo": true
      }
     }
@@ -640,11 +735,11 @@
     "ar": {
      "file": "audio/mt/mt-upper-barrakka.opus",
      "webFile": true,
-     "duration": 17.9,
+     "duration": 17.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 115.3,
-      "spriteEndSec": 133.3,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 120.58,
+      "spriteEndSec": 138.5,
       "spritePublishedInRepo": true
      }
     }
@@ -689,7 +784,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Grandmaster%27s_Palace"
+     "url": "https://en.wikipedia.org/wiki/Grand_Master's_Palace"
     }
    ],
    "stars": null,
@@ -708,9 +803,9 @@
      "webFile": true,
      "duration": 17.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 133.3,
-      "spriteEndSec": 150.9,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 139.0,
+      "spriteEndSec": 156.6,
       "spritePublishedInRepo": true
      }
     }
@@ -772,11 +867,11 @@
     "ar": {
      "file": "audio/mt/mt-fort-st-elmo.opus",
      "webFile": true,
-     "duration": 17.2,
+     "duration": 17.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 150.9,
-      "spriteEndSec": 168.1,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 157.1,
+      "spriteEndSec": 174.34,
       "spritePublishedInRepo": true
      }
     }
@@ -840,9 +935,9 @@
      "webFile": true,
      "duration": 19.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 168.1,
-      "spriteEndSec": 187.9,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 174.84,
+      "spriteEndSec": 194.64,
       "spritePublishedInRepo": true
      }
     }
@@ -887,7 +982,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/St_Julian%27s%2C_Malta"
+     "url": "https://en.wikipedia.org/wiki/St._Julian's,_Malta"
     }
    ],
    "stars": null,
@@ -904,11 +999,11 @@
     "ar": {
      "file": "audio/mt/mt-spinola-bay.opus",
      "webFile": true,
-     "duration": 17.0,
+     "duration": 16.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 187.9,
-      "spriteEndSec": 204.9,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 195.14,
+      "spriteEndSec": 212.1,
       "spritePublishedInRepo": true
      }
     }
@@ -970,15 +1065,16 @@
     "ar": {
      "file": "audio/mt/mt-mdina.opus",
      "webFile": true,
-     "duration": 18.7,
+     "duration": 18.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 204.9,
-      "spriteEndSec": 223.6,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 212.6,
+      "spriteEndSec": 231.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mt-st-pauls-catacombs",
@@ -1036,11 +1132,11 @@
     "ar": {
      "file": "audio/mt/mt-st-pauls-catacombs.opus",
      "webFile": true,
-     "duration": 15.0,
+     "duration": 14.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 223.6,
-      "spriteEndSec": 238.6,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 231.82,
+      "spriteEndSec": 246.78,
       "spritePublishedInRepo": true
      }
     }
@@ -1104,9 +1200,9 @@
      "webFile": true,
      "duration": 21.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 238.6,
-      "spriteEndSec": 259.6,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 247.28,
+      "spriteEndSec": 268.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1168,11 +1264,11 @@
     "ar": {
      "file": "audio/mt/mt-blue-grotto.opus",
      "webFile": true,
-     "duration": 17.5,
+     "duration": 17.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 259.6,
-      "spriteEndSec": 277.1,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 268.78,
+      "spriteEndSec": 286.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1236,9 +1332,9 @@
      "webFile": true,
      "duration": 15.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-      "spriteStartSec": 277.1,
-      "spriteEndSec": 292.1,
+      "spriteUrl": "audio/sprites/mt-1.opus.b64",
+      "spriteStartSec": 286.8,
+      "spriteEndSec": 301.8,
       "spritePublishedInRepo": true
      }
     }
@@ -1302,13 +1398,14 @@
      "webFile": true,
      "duration": 17.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 17.2,
+      "spriteUrl": "audio/sprites/mt-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 17.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mt-gozo-citadel",
@@ -1366,11 +1463,11 @@
     "ar": {
      "file": "audio/mt/mt-gozo-citadel.opus",
      "webFile": true,
-     "duration": 15.5,
+     "duration": 15.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-2.opus.b64",
-      "spriteStartSec": 17.2,
-      "spriteEndSec": 32.7,
+      "spriteUrl": "audio/sprites/mt-2.opus.b64",
+      "spriteStartSec": 18.0,
+      "spriteEndSec": 33.48,
       "spritePublishedInRepo": true
      }
     }
@@ -1432,11 +1529,11 @@
     "ar": {
      "file": "audio/mt/mt-ggantija.opus",
      "webFile": true,
-     "duration": 16.3,
+     "duration": 16.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-2.opus.b64",
-      "spriteStartSec": 32.7,
-      "spriteEndSec": 49.0,
+      "spriteUrl": "audio/sprites/mt-2.opus.b64",
+      "spriteStartSec": 33.98,
+      "spriteEndSec": 50.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1498,11 +1595,11 @@
     "ar": {
      "file": "audio/mt/mt-ramla-bay.opus",
      "webFile": true,
-     "duration": 16.1,
+     "duration": 16.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-2.opus.b64",
-      "spriteStartSec": 49.0,
-      "spriteEndSec": 65.1,
+      "spriteUrl": "audio/sprites/mt-2.opus.b64",
+      "spriteStartSec": 50.8,
+      "spriteEndSec": 66.92,
       "spritePublishedInRepo": true
      }
     }
@@ -1566,9 +1663,9 @@
      "webFile": true,
      "duration": 20.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-2.opus.b64",
-      "spriteStartSec": 65.1,
-      "spriteEndSec": 85.4,
+      "spriteUrl": "audio/sprites/mt-2.opus.b64",
+      "spriteStartSec": 67.42,
+      "spriteEndSec": 87.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1626,11 +1723,11 @@
     "ar": {
      "file": "audio/mt/mt-phoenicia.opus",
      "webFile": true,
-     "duration": 14.8,
+     "duration": 14.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-2.opus.b64",
-      "spriteStartSec": 85.4,
-      "spriteEndSec": 100.2,
+      "spriteUrl": "audio/sprites/mt-2.opus.b64",
+      "spriteStartSec": 88.12,
+      "spriteEndSec": 102.96,
       "spritePublishedInRepo": true
      }
     }
@@ -1688,13 +1785,14 @@
      "webFile": true,
      "duration": 18.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-2.opus.b64",
-      "spriteStartSec": 100.2,
-      "spriteEndSec": 118.8,
+      "spriteUrl": "audio/sprites/mt-2.opus.b64",
+      "spriteStartSec": 103.46,
+      "spriteEndSec": 122.06,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "mt-hilton-malta",
@@ -1729,7 +1827,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/St_Julian%27s%2C_Malta"
+     "url": "https://en.wikipedia.org/wiki/St._Julian's,_Malta"
     }
    ],
    "stars": null,
@@ -1746,11 +1844,11 @@
     "ar": {
      "file": "audio/mt/mt-hilton-malta.opus",
      "webFile": true,
-     "duration": 14.7,
+     "duration": 14.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-2.opus.b64",
-      "spriteStartSec": 118.8,
-      "spriteEndSec": 133.5,
+      "spriteUrl": "audio/sprites/mt-2.opus.b64",
+      "spriteStartSec": 122.56,
+      "spriteEndSec": 137.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1789,7 +1887,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/St_Julian%27s%2C_Malta"
+     "url": "https://en.wikipedia.org/wiki/St._Julian's,_Malta"
     }
    ],
    "stars": null,
@@ -1806,11 +1904,11 @@
     "ar": {
      "file": "audio/mt/mt-marriott-malta.opus",
      "webFile": true,
-     "duration": 12.5,
+     "duration": 12.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-2.opus.b64",
-      "spriteStartSec": 133.5,
-      "spriteEndSec": 146.0,
+      "spriteUrl": "audio/sprites/mt-2.opus.b64",
+      "spriteStartSec": 137.78,
+      "spriteEndSec": 150.26,
       "spritePublishedInRepo": true
      }
     }
@@ -1838,7 +1936,14 @@
     "مسبح سطح",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://images.sphinx.christiantour.ro/hotel-images/200755-ax-the-palace/3250162-ax-the-palace.jpg",
+     "author": "christiantour.ro",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://christiantour.ro/sejur-oferte-vacante/malta-mt/sliema-122511/ax-the-palace-200755"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1859,11 +1964,11 @@
     "ar": {
      "file": "audio/mt/mt-ax-palace.opus",
      "webFile": true,
-     "duration": 13.6,
+     "duration": 13.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-2.opus.b64",
-      "spriteStartSec": 146.0,
-      "spriteEndSec": 159.6,
+      "spriteUrl": "audio/sprites/mt-2.opus.b64",
+      "spriteStartSec": 150.76,
+      "spriteEndSec": 164.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1919,11 +2024,11 @@
     "ar": {
      "file": "audio/mt/mt-kempinski-gozo.opus",
      "webFile": true,
-     "duration": 16.8,
+     "duration": 16.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-2.opus.b64",
-      "spriteStartSec": 159.6,
-      "spriteEndSec": 176.4,
+      "spriteUrl": "audio/sprites/mt-2.opus.b64",
+      "spriteStartSec": 164.82,
+      "spriteEndSec": 181.58,
       "spritePublishedInRepo": true
      }
     }
@@ -1951,7 +2056,14 @@
     "حدائق ومسابح",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.luxurylink.com/images/sho_549d1e0d/11463_16-2048/Corinthia%2BPalace%2BHotel%2B%2526%2BSpa.jpg",
+     "author": "www.luxurylink.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.luxurylink.com/5star/hotels/malta/corinthia-palace-hotel-and-spa?v=S&dtin=2024-07-06&dtout=2024-07-09&guests=2&rooms=0"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1972,15 +2084,16 @@
     "ar": {
      "file": "audio/mt/mt-corinthia-palace.opus",
      "webFile": true,
-     "duration": 16.9,
+     "duration": 16.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-2.opus.b64",
-      "spriteStartSec": 176.4,
-      "spriteEndSec": 193.3,
+      "spriteUrl": "audio/sprites/mt-2.opus.b64",
+      "spriteStartSec": 182.08,
+      "spriteEndSec": 199.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -2006,7 +2119,14 @@
     "نجمة ميشلان",
     "يُنصح بالحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.feastjournal.com/wp-content/uploads/2025/12/Interior-5.webp",
+     "author": "www.feastjournal.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.feastjournal.com/noni-valletta-where-memory-meets-the-plate/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -2027,11 +2147,11 @@
     "ar": {
      "file": "audio/mt/mt-noni.opus",
      "webFile": true,
-     "duration": 17.7,
+     "duration": 17.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-2.opus.b64",
-      "spriteStartSec": 193.3,
-      "spriteEndSec": 211.0,
+      "spriteUrl": "audio/sprites/mt-2.opus.b64",
+      "spriteStartSec": 199.5,
+      "spriteEndSec": 217.18,
       "spritePublishedInRepo": true
      }
     }
@@ -2063,7 +2183,14 @@
     "نجمة ميشلان",
     "قائمة تذوق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://grain.mt/wp-content/uploads/2025/05/Michelin-Star-Restaurant-Valletta-Malta-Under-Grain-1.jpg",
+     "author": "grain.mt",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://grain.mt/concept/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -2086,9 +2213,9 @@
      "webFile": true,
      "duration": 15.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-2.opus.b64",
-      "spriteStartSec": 211.0,
-      "spriteEndSec": 226.8,
+      "spriteUrl": "audio/sprites/mt-2.opus.b64",
+      "spriteStartSec": 217.68,
+      "spriteEndSec": 233.48,
       "spritePublishedInRepo": true
      }
     }
@@ -2120,7 +2247,14 @@
     "نجمة ميشلان",
     "إطلالة شاملة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://demondion.xaracollection.com/wp-content/uploads/sites/3/2023/04/De-Mondion-15th-September-2022-1592-1024x681.jpg",
+     "author": "demondion.xaracollection.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://demondion.xaracollection.com/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -2141,11 +2275,11 @@
     "ar": {
      "file": "audio/mt/mt-de-mondion.opus",
      "webFile": true,
-     "duration": 17.0,
+     "duration": 17.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-2.opus.b64",
-      "spriteStartSec": 226.8,
-      "spriteEndSec": 243.8,
+      "spriteUrl": "audio/sprites/mt-2.opus.b64",
+      "spriteStartSec": 233.98,
+      "spriteEndSec": 251.02,
       "spritePublishedInRepo": true
      }
     }
@@ -2153,18 +2287,19 @@
    "cuisine": "مطبخ حديث",
    "cuisineEn": "Modern",
    "price": null,
-   "placement": "normal"
+   "placement": "normal",
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/mt/country.opus",
    "webFile": true,
-   "duration": 35.4,
+   "duration": 35.44,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/mt-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 35.4,
+    "spriteUrl": "audio/sprites/mt-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 35.74,
     "spritePublishedInRepo": true
    }
   }

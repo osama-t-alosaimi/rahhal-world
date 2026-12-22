@@ -187,15 +187,25 @@
     "ar": {
      "file": "audio/qa/region-doha.opus",
      "webFile": true,
-     "duration": 10.1,
+     "duration": 10.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-1.opus.b64",
-      "spriteStartSec": 37.2,
-      "spriteEndSec": 47.3,
+      "spriteUrl": "audio/sprites/qa-1.opus.b64",
+      "spriteStartSec": 37.96,
+      "spriteEndSec": 48.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Museum of Islamic Art — Visit Qatar",
+     "url": "https://visitqatar.com"
+    },
+    {
+     "name": "IDAM by Alain Ducasse — MICHELIN Guide Doha 2026 (Marhaba)",
+     "url": "https://marhaba.qa/michelin-guide-doha-2026-restaurants-unveiled/"
+    }
+   ]
   },
   {
    "name": "الريان",
@@ -251,15 +261,21 @@
     "ar": {
      "file": "audio/qa/region-al-rayyan.opus",
      "webFile": true,
-     "duration": 8.7,
+     "duration": 8.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-1.opus.b64",
-      "spriteStartSec": 47.3,
-      "spriteEndSec": 56.0,
+      "spriteUrl": "audio/sprites/qa-1.opus.b64",
+      "spriteStartSec": 48.54,
+      "spriteEndSec": 57.18,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Khalifa International Stadium and Aspire Zone — Visit Qatar",
+     "url": "https://visitqatar.com"
+    }
+   ]
   },
   {
    "name": "الوكرة",
@@ -317,13 +333,19 @@
      "webFile": true,
      "duration": 9.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-1.opus.b64",
-      "spriteStartSec": 56.0,
-      "spriteEndSec": 65.4,
+      "spriteUrl": "audio/sprites/qa-1.opus.b64",
+      "spriteStartSec": 57.68,
+      "spriteEndSec": 67.08,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Souq Al Wakrah — Visit Qatar",
+     "url": "https://visitqatar.com"
+    }
+   ]
   },
   {
    "name": "الخور والذخيرة",
@@ -393,15 +415,21 @@
     "ar": {
      "file": "audio/qa/region-al-khor-and-al-thakhira.opus",
      "webFile": true,
-     "duration": 11.0,
+     "duration": 10.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-1.opus.b64",
-      "spriteStartSec": 65.4,
-      "spriteEndSec": 76.4,
+      "spriteUrl": "audio/sprites/qa-1.opus.b64",
+      "spriteStartSec": 67.58,
+      "spriteEndSec": 78.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Al Khor Island (Purple Island) — Visit Qatar",
+     "url": "https://visitqatar.com"
+    }
+   ]
   },
   {
    "name": "الشمال",
@@ -457,15 +485,25 @@
     "ar": {
      "file": "audio/qa/region-al-shamal.opus",
      "webFile": true,
-     "duration": 8.6,
+     "duration": 8.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-1.opus.b64",
-      "spriteStartSec": 76.4,
-      "spriteEndSec": 85.0,
+      "spriteUrl": "audio/sprites/qa-1.opus.b64",
+      "spriteStartSec": 79.0,
+      "spriteEndSec": 87.52,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Al Zubarah Archaeological Site — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1402"
+    },
+    {
+     "name": "Al Zubarah Archaeological Site — Visit Qatar",
+     "url": "https://visitqatar.com"
+    }
+   ]
   },
   {
    "name": "أم صلال",
@@ -523,13 +561,19 @@
      "webFile": true,
      "duration": 9.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-1.opus.b64",
-      "spriteStartSec": 85.0,
-      "spriteEndSec": 94.8,
+      "spriteUrl": "audio/sprites/qa-1.opus.b64",
+      "spriteStartSec": 88.02,
+      "spriteEndSec": 97.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Barzan Towers — Visit Qatar",
+     "url": "https://visitqatar.com"
+    }
+   ]
   },
   {
    "name": "الشحانية",
@@ -585,15 +629,21 @@
     "ar": {
      "file": "audio/qa/region-al-shahaniya.opus",
      "webFile": true,
-     "duration": 9.8,
+     "duration": 9.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-1.opus.b64",
-      "spriteStartSec": 94.8,
-      "spriteEndSec": 104.6,
+      "spriteUrl": "audio/sprites/qa-1.opus.b64",
+      "spriteStartSec": 98.32,
+      "spriteEndSec": 108.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Zekreet — Visit Qatar",
+     "url": "https://visitqatar.com"
+    }
+   ]
   },
   {
    "name": "الضعاين",
@@ -663,15 +713,25 @@
     "ar": {
      "file": "audio/qa/region-al-daayen.opus",
      "webFile": true,
-     "duration": 9.2,
+     "duration": 9.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-1.opus.b64",
-      "spriteStartSec": 104.6,
-      "spriteEndSec": 113.8,
+      "spriteUrl": "audio/sprites/qa-1.opus.b64",
+      "spriteStartSec": 108.54,
+      "spriteEndSec": 117.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lusail City — Visit Qatar",
+     "url": "https://visitqatar.com"
+    },
+    {
+     "name": "Alba — MICHELIN Guide Doha 2026 (Marhaba)",
+     "url": "https://marhaba.qa/michelin-guide-doha-2026-restaurants-unveiled/"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -747,11 +807,11 @@
     "ar": {
      "file": "audio/qa/qa-museum-islamic-art.opus",
      "webFile": true,
-     "duration": 48.4,
+     "duration": 48.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-1.opus.b64",
-      "spriteStartSec": 113.8,
-      "spriteEndSec": 162.2,
+      "spriteUrl": "audio/sprites/qa-1.opus.b64",
+      "spriteStartSec": 118.2,
+      "spriteEndSec": 166.56,
       "spritePublishedInRepo": true
      }
     }
@@ -829,11 +889,11 @@
     "ar": {
      "file": "audio/qa/qa-national-museum.opus",
      "webFile": true,
-     "duration": 42.7,
+     "duration": 42.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-1.opus.b64",
-      "spriteStartSec": 162.2,
-      "spriteEndSec": 204.9,
+      "spriteUrl": "audio/sprites/qa-1.opus.b64",
+      "spriteStartSec": 167.06,
+      "spriteEndSec": 209.7,
       "spritePublishedInRepo": true
      }
     }
@@ -911,11 +971,11 @@
     "ar": {
      "file": "audio/qa/qa-souq-waqif.opus",
      "webFile": true,
-     "duration": 36.4,
+     "duration": 36.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-1.opus.b64",
-      "spriteStartSec": 204.9,
-      "spriteEndSec": 241.3,
+      "spriteUrl": "audio/sprites/qa-1.opus.b64",
+      "spriteStartSec": 210.2,
+      "spriteEndSec": 246.52,
       "spritePublishedInRepo": true
      }
     }
@@ -993,11 +1053,11 @@
     "ar": {
      "file": "audio/qa/qa-katara.opus",
      "webFile": true,
-     "duration": 42.9,
+     "duration": 42.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 42.9,
+      "spriteUrl": "audio/sprites/qa-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 43.18,
       "spritePublishedInRepo": true
      }
     }
@@ -1075,11 +1135,11 @@
     "ar": {
      "file": "audio/qa/qa-the-pearl.opus",
      "webFile": true,
-     "duration": 38.7,
+     "duration": 38.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-2.opus.b64",
-      "spriteStartSec": 42.9,
-      "spriteEndSec": 81.6,
+      "spriteUrl": "audio/sprites/qa-2.opus.b64",
+      "spriteStartSec": 43.68,
+      "spriteEndSec": 82.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1136,7 +1196,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Imam_Muhammad_ibn_Abd_al-Wahhab_Mosque"
+     "url": "https://en.wikipedia.org/wiki/Qatar_State_Mosque"
     },
     {
      "name": "Visit Qatar",
@@ -1157,11 +1217,11 @@
     "ar": {
      "file": "audio/qa/qa-state-grand-mosque.opus",
      "webFile": true,
-     "duration": 44.1,
+     "duration": 44.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-2.opus.b64",
-      "spriteStartSec": 81.6,
-      "spriteEndSec": 125.7,
+      "spriteUrl": "audio/sprites/qa-2.opus.b64",
+      "spriteStartSec": 82.82,
+      "spriteEndSec": 126.9,
       "spritePublishedInRepo": true
      }
     }
@@ -1243,11 +1303,11 @@
     "ar": {
      "file": "audio/qa/qa-al-zubarah.opus",
      "webFile": true,
-     "duration": 43.5,
+     "duration": 43.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-2.opus.b64",
-      "spriteStartSec": 125.7,
-      "spriteEndSec": 169.2,
+      "spriteUrl": "audio/sprites/qa-2.opus.b64",
+      "spriteStartSec": 127.4,
+      "spriteEndSec": 170.88,
       "spritePublishedInRepo": true
      }
     }
@@ -1327,9 +1387,9 @@
      "webFile": true,
      "duration": 40.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-2.opus.b64",
-      "spriteStartSec": 169.2,
-      "spriteEndSec": 209.8,
+      "spriteUrl": "audio/sprites/qa-2.opus.b64",
+      "spriteStartSec": 171.38,
+      "spriteEndSec": 211.98,
       "spritePublishedInRepo": true
      }
     }
@@ -1407,11 +1467,11 @@
     "ar": {
      "file": "audio/qa/qa-souq-al-wakrah.opus",
      "webFile": true,
-     "duration": 38.1,
+     "duration": 38.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-2.opus.b64",
-      "spriteStartSec": 209.8,
-      "spriteEndSec": 247.9,
+      "spriteUrl": "audio/sprites/qa-2.opus.b64",
+      "spriteStartSec": 212.48,
+      "spriteEndSec": 250.52,
       "spritePublishedInRepo": true
      }
     }
@@ -1489,15 +1549,16 @@
     "ar": {
      "file": "audio/qa/qa-al-khor-island.opus",
      "webFile": true,
-     "duration": 40.4,
+     "duration": 40.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-2.opus.b64",
-      "spriteStartSec": 247.9,
-      "spriteEndSec": 288.3,
+      "spriteUrl": "audio/sprites/qa-2.opus.b64",
+      "spriteStartSec": 251.02,
+      "spriteEndSec": 291.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "qa-al-bayt-stadium",
@@ -1567,9 +1628,9 @@
      "webFile": true,
      "duration": 39.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-2.opus.b64",
-      "spriteStartSec": 288.3,
-      "spriteEndSec": 327.5,
+      "spriteUrl": "audio/sprites/qa-2.opus.b64",
+      "spriteStartSec": 291.84,
+      "spriteEndSec": 331.04,
       "spritePublishedInRepo": true
      }
     }
@@ -1647,11 +1708,11 @@
     "ar": {
      "file": "audio/qa/qa-zekreet.opus",
      "webFile": true,
-     "duration": 39.4,
+     "duration": 39.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-2.opus.b64",
-      "spriteStartSec": 327.5,
-      "spriteEndSec": 366.9,
+      "spriteUrl": "audio/sprites/qa-2.opus.b64",
+      "spriteStartSec": 331.54,
+      "spriteEndSec": 370.9,
       "spritePublishedInRepo": true
      }
     }
@@ -1729,11 +1790,11 @@
     "ar": {
      "file": "audio/qa/qa-lusail.opus",
      "webFile": true,
-     "duration": 41.5,
+     "duration": 41.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-2.opus.b64",
-      "spriteStartSec": 366.9,
-      "spriteEndSec": 408.4,
+      "spriteUrl": "audio/sprites/qa-2.opus.b64",
+      "spriteStartSec": 371.4,
+      "spriteEndSec": 412.88,
       "spritePublishedInRepo": true
      }
     }
@@ -1811,11 +1872,11 @@
     "ar": {
      "file": "audio/qa/qa-khalifa-stadium.opus",
      "webFile": true,
-     "duration": 40.1,
+     "duration": 40.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-2.opus.b64",
-      "spriteStartSec": 408.4,
-      "spriteEndSec": 448.5,
+      "spriteUrl": "audio/sprites/qa-2.opus.b64",
+      "spriteStartSec": 413.38,
+      "spriteEndSec": 453.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1896,9 +1957,9 @@
      "webFile": true,
      "duration": 33.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-2.opus.b64",
-      "spriteStartSec": 448.5,
-      "spriteEndSec": 482.1,
+      "spriteUrl": "audio/sprites/qa-2.opus.b64",
+      "spriteStartSec": 453.92,
+      "spriteEndSec": 487.52,
       "spritePublishedInRepo": true
      }
     }
@@ -1975,11 +2036,11 @@
     "ar": {
      "file": "audio/qa/qa-ritz-carlton-doha.opus",
      "webFile": true,
-     "duration": 34.3,
+     "duration": 34.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 34.3,
+      "spriteUrl": "audio/sprites/qa-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 34.54,
       "spritePublishedInRepo": true
      }
     }
@@ -2056,11 +2117,11 @@
     "ar": {
      "file": "audio/qa/qa-marsa-malaz-kempinski.opus",
      "webFile": true,
-     "duration": 34.2,
+     "duration": 34.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-3.opus.b64",
-      "spriteStartSec": 34.3,
-      "spriteEndSec": 68.5,
+      "spriteUrl": "audio/sprites/qa-3.opus.b64",
+      "spriteStartSec": 35.04,
+      "spriteEndSec": 69.2,
       "spritePublishedInRepo": true
      }
     }
@@ -2131,11 +2192,11 @@
     "ar": {
      "file": "audio/qa/qa-banana-island-anantara.opus",
      "webFile": true,
-     "duration": 37.4,
+     "duration": 37.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-3.opus.b64",
-      "spriteStartSec": 68.5,
-      "spriteEndSec": 105.9,
+      "spriteUrl": "audio/sprites/qa-3.opus.b64",
+      "spriteStartSec": 69.7,
+      "spriteEndSec": 107.06,
       "spritePublishedInRepo": true
      }
     }
@@ -2214,9 +2275,9 @@
      "webFile": true,
      "duration": 34.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-3.opus.b64",
-      "spriteStartSec": 105.9,
-      "spriteEndSec": 140.7,
+      "spriteUrl": "audio/sprites/qa-3.opus.b64",
+      "spriteStartSec": 107.56,
+      "spriteEndSec": 142.36,
       "spritePublishedInRepo": true
      }
     }
@@ -2293,11 +2354,11 @@
     "ar": {
      "file": "audio/qa/qa-st-regis-doha.opus",
      "webFile": true,
-     "duration": 31.0,
+     "duration": 30.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-3.opus.b64",
-      "spriteStartSec": 140.7,
-      "spriteEndSec": 171.7,
+      "spriteUrl": "audio/sprites/qa-3.opus.b64",
+      "spriteStartSec": 142.86,
+      "spriteEndSec": 173.82,
       "spritePublishedInRepo": true
      }
     }
@@ -2374,11 +2435,11 @@
     "ar": {
      "file": "audio/qa/qa-raffles-doha.opus",
      "webFile": true,
-     "duration": 35.0,
+     "duration": 34.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-3.opus.b64",
-      "spriteStartSec": 171.7,
-      "spriteEndSec": 206.7,
+      "spriteUrl": "audio/sprites/qa-3.opus.b64",
+      "spriteStartSec": 174.32,
+      "spriteEndSec": 209.28,
       "spritePublishedInRepo": true
      }
     }
@@ -2408,7 +2469,14 @@
     "داخل متحف الفن الإسلامي",
     "مطبخ فرنسي معاصر"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://whitewall.art/wp-content/uploads/2026/02/IDAM-by-Alain-Ducasse.jpg",
+     "author": "whitewall.art",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://whitewall.art/whitewaller/best-doha-restaurants-during-art-basel-qatar/"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Doha 2026 (Marhaba)",
@@ -2433,11 +2501,11 @@
     "ar": {
      "file": "audio/qa/qa-idam.opus",
      "webFile": true,
-     "duration": 18.8,
+     "duration": 18.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-3.opus.b64",
-      "spriteStartSec": 206.7,
-      "spriteEndSec": 225.5,
+      "spriteUrl": "audio/sprites/qa-3.opus.b64",
+      "spriteStartSec": 209.78,
+      "spriteEndSec": 228.54,
       "spritePublishedInRepo": true
      }
     }
@@ -2465,7 +2533,14 @@
     "في شيراتون جراند الدوحة",
     "مطبخ هندي شمالي وساحلي"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://newindoha.com/wp-content/uploads/2022/11/Sheraton_Jamavar4743-1024x683.jpg",
+     "author": "newindoha.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://newindoha.com/jamavar-doha-has-launched-a-new-winter-menu/"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Doha 2026 (Marhaba)",
@@ -2490,11 +2565,11 @@
     "ar": {
      "file": "audio/qa/qa-jamavar.opus",
      "webFile": true,
-     "duration": 17.4,
+     "duration": 17.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-3.opus.b64",
-      "spriteStartSec": 225.5,
-      "spriteEndSec": 242.9,
+      "spriteUrl": "audio/sprites/qa-3.opus.b64",
+      "spriteStartSec": 229.04,
+      "spriteEndSec": 246.4,
       "spritePublishedInRepo": true
      }
     }
@@ -2522,7 +2597,14 @@
     "في أبراج كتارا بلوسيل",
     "مطبخ إيطالي فاخر"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://s3.us-east-1.amazonaws.com/uploads.thevendry.co/23050/1709045221345_318427412_816394796122564_8784913921911772833_n.jpg",
+     "author": "thevendry.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://thevendry.com/venue/274932/alba-by-enrico-crippa-lusail-qatar/space/176469"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide Doha 2026 (Marhaba)",
@@ -2547,26 +2629,27 @@
     "ar": {
      "file": "audio/qa/qa-alba.opus",
      "webFile": true,
-     "duration": 18.3,
+     "duration": 18.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-3.opus.b64",
-      "spriteStartSec": 242.9,
-      "spriteEndSec": 261.2,
+      "spriteUrl": "audio/sprites/qa-3.opus.b64",
+      "spriteStartSec": 246.9,
+      "spriteEndSec": 265.18,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/qa/country.opus",
    "webFile": true,
-   "duration": 37.2,
+   "duration": 37.16,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/qa-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 37.2,
+    "spriteUrl": "audio/sprites/qa-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 37.46,
     "spritePublishedInRepo": true
    }
   }
