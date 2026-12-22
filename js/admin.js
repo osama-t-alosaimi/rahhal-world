@@ -711,7 +711,7 @@ function renderMessages(){
    var msgs=messagesAll();var m=msgs[+f.dataset.msgReply];if(!m)return;
    m.reply=String(new FormData(f).get("reply")||"").trim();
    if(!m.reply)return;
-   m.status="answered";store.set("admin:messages",msgs);
+   m.status="answered";store.set("admin:messages",msgs);pushHelpRemote(m);
    renderMessages();toast("حُفظ ردك — يظهر للزائر في محادثة المساعدة.");});
  });
 }
@@ -1001,7 +1001,7 @@ function renderAds(){
    if(act==="request-pay"){
     ad.status="approved";ad.payStatus="requested";ad.payRequestedAt=new Date().toISOString();
     if(!ad.price)ad.price=adAmount(ad);
-    store.set("admin:ads",ads);syncMyAd(ad);
+    store.set("admin:ads",ads);syncMyAd(ad);pushAdRemote(ad);
     var msg=adPayMessage(ad), digits=String(ad.whatsapp||"").replace(/\D/g,"");
     renderAds();
     if(digits){window.open("https://wa.me/"+digits+"?text="+encodeURIComponent(msg),"_blank","noopener");
@@ -1012,7 +1012,7 @@ function renderAds(){
     else toast("💳 طُلب الدفع — تظهر خطوة الدفع للمعلن في «أعلن معنا».");
     return;
    }
-   store.set("admin:ads",ads);syncMyAd(ad);renderAds();
+   store.set("admin:ads",ads);syncMyAd(ad);pushAdRemote(ad);renderAds();
   };});
  document.querySelectorAll("[data-ad-receipt]").forEach(function(b){
   b.onclick=function(){
@@ -1569,16 +1569,50 @@ function renderSubsPanel(){
  renderSubsList();
 }
 
-function subsPausedHTML(){
- return '<div class="subs-paused"><b>⏸ الحسابات لا تظهر لأن مشروع Appwrite متوقف لعدم النشاط</b>'+
- '<p>خطوتك الوحيدة: افتح <span dir="ltr">console.appwrite.io</span> وسجّل دخولك واضغط <b>Restore</b> للمشروع <b>Rahhal World</b>، ثم أنشئ جدولي <span dir="ltr">profiles/inbox</span> والدالة الخادمية.</p>'+
- '<p class="muted small">حتى تتم هذه الخطوة لا تُعرض هنا أي حسابات، ولا توجد بيانات وهمية.</p>'+
- '<div class="row-btns"><a class="btn" href="https://console.appwrite.io" target="_blank" rel="noopener">فتح كونسول Appwrite ↗</a></div></div>';
+/* مزامنة طلبات الإعلان ورسائل المساعدة من الدالة الخادمية (للمسؤول وحده) */
+var remoteSyncDone=false;
+function adminApiCall(path,method,body){
+ if(!subsEndpoint()||!window.RahhalAuth||!RahhalAuth.user())return Promise.reject(new Error("not-ready"));
+ return RahhalAuth.createJWT().then(function(jwt){
+  return fetch(subsEndpoint()+path,{method:method||"GET",
+   headers:{"Content-Type":"application/json","X-Appwrite-User-JWT":jwt},
+   body:body==null?undefined:JSON.stringify(body)});
+ }).then(function(r){if(!r.ok)throw new Error("http-"+r.status);return r.json();});
+}
+function syncRemoteRequests(){
+ if(remoteSyncDone||!subsEndpoint())return;
+ var u=window.RahhalAuth&&RahhalAuth.user();
+ if(!u||String(u.email||"").toLowerCase()!==subsOwner())return;
+ remoteSyncDone=true;
+ adminApiCall("/admin/ad-requests").then(function(d){
+  var remote=(d&&d.requests)||[];if(!remote.length)return;
+  var local=adsAll(),byId={};local.forEach(function(a){byId[a.id]=a;});
+  remote.forEach(function(r){r.remoteId=r.id;
+   if(byId[r.id])Object.assign(byId[r.id],r);else local.unshift(r);});
+  store.set("admin:ads",local);renderAds();renderAdRequestStrip();
+ }).catch(function(){remoteSyncDone=false;});
+ adminApiCall("/admin/help").then(function(d){
+  var remote=(d&&d.requests)||[];if(!remote.length)return;
+  var local=messagesAll(),byId={};local.forEach(function(m){byId[m.id]=m;});
+  remote.forEach(function(r){r.remoteId=r.id;
+   if(byId[r.id])Object.assign(byId[r.id],r);else local.unshift(r);});
+  store.set("admin:messages",local);renderMessages();
+ }).catch(function(){});
+}
+function pushAdRemote(ad){
+ if(!ad||!ad.remoteId)return;
+ adminApiCall("/admin/ad-request","POST",{id:ad.remoteId,status:ad.status,payStatus:ad.payStatus,price:adAmount(ad)})
+  .catch(function(){toast("حُفظ محلياً — تعذّرت مزامنة الحالة للمعلن الآن.");});
+}
+function pushHelpRemote(m){
+ if(!m||!m.remoteId)return;
+ adminApiCall("/admin/help/reply","POST",{id:m.remoteId,reply:m.reply})
+  .catch(function(){toast("حُفظ الرد محلياً — تعذّرت مزامنته للزائر الآن.");});
 }
 function subsGateHTML(){
  var u=window.RahhalAuth&&RahhalAuth.user();
  if(!u){
-  return subsPausedHTML()+'<p class="muted">هذه الخانة مقفلة: سجّل دخولك ببريدك أنت فقط لفتحها.</p>'+
+  return '<p class="muted">هذه الخانة مقفلة: سجّل دخولك ببريدك أنت فقط لفتحها.</p>'+
    '<form class="adm-form" id="subsLoginForm">'+
    field("email","بريد المسؤول",subsOwner(),"email",true,'dir="ltr" required')+
    '<div class="row-btns"><button class="btn" type="submit">إرسال رمز الدخول</button></div></form>'+
@@ -1587,13 +1621,13 @@ function subsGateHTML(){
    '<div class="row-btns"><button class="btn" type="submit">تأكيد الدخول</button></div></form>';
  }
  if(String(u.email||"").toLowerCase()!==subsOwner()){
-  return subsPausedHTML()+'<p class="muted">⛔ هذا الحساب ليس حساب المسؤول، فلا تُعرض هنا أي بيانات مشتركين.</p>'+
+  return '<p class="muted">⛔ هذا الحساب ليس حساب المسؤول، فلا تُعرض هنا أي بيانات مشتركين.</p>'+
    '<div class="row-btns"><button class="btn secondary" type="button" id="subsLogout">تسجيل الخروج</button></div>';
  }
  if(!subsEndpoint()){
-  return subsPausedHTML();
+  return '<p class="muted">الدالة الخادمية غير مضبوطة بعد.</p>';
  }
- return subsPausedHTML()+'<p class="muted">جارٍ قراءة المشتركين من الدالة الخادمية…</p>';
+ return '<p class="muted">جارٍ قراءة المشتركين…</p>';
 }
 function wireSubsGate(){
  var lf=$("#subsLoginForm");
@@ -1617,7 +1651,7 @@ function loadSubscribers(){
  var body=$("#subsBody"); if(!body)return;
  subsDemo=false;
  if(!window.RahhalAuth||!RahhalAuth.enabled){
-  body.innerHTML=subsPausedHTML();return;
+  body.innerHTML='<p class="muted">تسجيل الدخول غير متاح حالياً.</p>';return;
  }
  Promise.race([RahhalAuth.refreshUser().catch(function(){return null;}),
   new Promise(function(r){setTimeout(r,6000);})]).then(function(){
@@ -1629,9 +1663,9 @@ function loadSubscribers(){
   RahhalAuth.createJWT().then(function(jwt){
    return fetch(subsEndpoint()+"/subscribers",{headers:{"X-Appwrite-User-JWT":jwt}});
   }).then(function(r){if(!r.ok)throw new Error("http-"+r.status);return r.json();})
-   .then(function(d){subsAll=(d&&d.subscribers)||[];renderSubsPanel();})
-   .catch(function(){
-    body.innerHTML=subsPausedHTML()+'<p class="muted">تعذّرت قراءة المشتركين من الدالة الخادمية — لا بيانات معروضة، ولم يُدّعَ نجاح القراءة.</p>'+
+   .then(function(d){subsAll=(d&&d.subscribers)||[];renderSubsPanel();syncRemoteRequests();})
+   .catch(function(e){
+    body.innerHTML='<p class="muted">تعذّرت قراءة المشتركين ('+String(e&&e.message||e)+') — تحقق أنك مسجل ببريد المسؤول ثم أعد المحاولة.</p>'+
      '<div class="row-btns"><button class="btn secondary" type="button" id="subsRetry">إعادة المحاولة</button></div>';
     $("#subsRetry").addEventListener("click",loadSubscribers);
    });
