@@ -264,8 +264,8 @@ function regionFormHTML() {
       field("tagline", "شعار قصير", r.tagline, "text", true) +
       field("taglineEn", "الشعار بالإنجليزية", r.taglineEn, "text", true)) +
     step(2, "الموقع والتعريف",
-      field("lat", "خط العرض", r.lat, "number", false, 'step="any"') +
-      field("lng", "خط الطول", r.lng, "number", false, 'step="any"') +
+      field("lat", "خط العرض (-90 إلى 90)", r.lat, "number", false, 'step="any" min="-90" max="90"') +
+      field("lng", "خط الطول (-180 إلى 180)", r.lng, "number", false, 'step="any" min="-180" max="180"') +
       area("about", "عن المنطقة", r.about)) +
     step(3, "الصورة الموثقة", photoFields("region", (r.images || [])[0])) +
     '<div class="row-btns"><button class="btn" type="submit">' + (editing.region != null ? "حفظ تعديل المنطقة" : "إضافة المنطقة") + "</button>" +
@@ -303,8 +303,8 @@ function placeFormHTML(kind) {
       field("category", kind === "restaurant" ? "المطبخ/التصنيف" : "التصنيف", p.category || (isHotel ? "فندق" : kind === "restaurant" ? "مطعم" : "")) +
       field("id", "المعرّف الإنجليزي (id) — اتركه فارغاً للتوليد", p.id)) +
     step(2, "الموقع",
-      field("lat", "خط العرض", p.lat, "number", false, 'step="any"') +
-      field("lng", "خط الطول", p.lng, "number", false, 'step="any"')) +
+      field("lat", "خط العرض (-90 إلى 90)", p.lat, "number", false, 'step="any" min="-90" max="90"') +
+      field("lng", "خط الطول (-180 إلى 180)", p.lng, "number", false, 'step="any" min="-180" max="180"')) +
     step(3, isBiz ? "المحتوى والتفاصيل الموثقة" : "المحتوى والتاريخ",
       area("summary", "ملخص قصير", p.summary, 2) +
       area("description", "الوصف", p.description, 4) +
@@ -800,6 +800,36 @@ function renderAll() {
 
 /* ---------- حفظ النماذج ---------- */
 function num(v) { var n = parseFloat(v); return isNaN(n) ? null : n; }
+/* تحقق إحداثيات: زوج كامل أو فارغ، داخل النطاق، ليست (0,0).
+   يرجع {lat,lng} أو {error} — لا تُحفظ إحداثيات فاسدة أبداً. */
+function coordsFrom(fd) {
+  var la = String(fd.get("lat") == null ? "" : fd.get("lat")).trim();
+  var ln = String(fd.get("lng") == null ? "" : fd.get("lng")).trim();
+  if (!la && !ln) return { lat: null, lng: null };
+  if (!la || !ln) return { error: "الإحداثيات ناقصة: أدخل خط العرض وخط الطول معاً أو اتركهما فارغين." };
+  var lat = Number(la), lng = Number(ln);
+  if (!isFinite(lat) || !isFinite(lng)) return { error: "الإحداثيات ليست أرقاماً صالحة." };
+  if (lat < -90 || lat > 90) return { error: "خط العرض خارج النطاق (-90 إلى 90) — هل بُدّل مع خط الطول؟" };
+  if (lng < -180 || lng > 180) return { error: "خط الطول خارج النطاق (-180 إلى 180)." };
+  if (lat === 0 && lng === 0) return { error: "الإحداثيات (0,0) نقطة افتراضية في المحيط — أدخل موقعاً حقيقياً أو اتركها فارغة." };
+  return { lat: lat, lng: lng };
+}
+function validCoordPair(lat, lng) {
+  if (lat == null && lng == null) return true;
+  var la = +lat, ln = +lng;
+  return lat != null && lng != null && isFinite(la) && isFinite(ln) &&
+    la >= -90 && la <= 90 && ln >= -180 && ln <= 180 && !(la === 0 && ln === 0);
+}
+function coordWarnings(lat, lng, selfId) {
+  var warns = [];
+  if (lat == null) return warns;
+  var dec = function (v) { var str = String(v), d = str.indexOf("."); return d === -1 ? 0 : str.length - d - 1; };
+  if (dec(lat) <= 2 && dec(lng) <= 2) warns.push("إحداثيات خشنة (منزلتان عشريتان أو أقل) — ستظهر للزائر تقريبية");
+  var dup = (pack.landmarks || []).concat(pack.hotels || [], pack.restaurants || [])
+    .filter(function (x) { return x.id !== selfId && +x.lat === lat && +x.lng === lng; });
+  if (dup.length) warns.push("نفس نقطة «" + dup[0].name + "» تماماً — تحقق أنها ليست نسخاً");
+  return warns;
+}
 function bindForms() {
   $("#countrySel").addEventListener("change", function (e) { loadCountry(e.target.value); });
   $("#countryForm").addEventListener("submit", function (e) {
@@ -810,6 +840,7 @@ function bindForms() {
     var newCode = String(fd.get("code") || code).trim().toLowerCase();
     if (newCode !== code) {
       if (!/^[a-z]{2}$/.test(newCode)) { toast("رمز الدولة حرفان إنجليزيان."); return; }
+      if (newCode === "il") { toast("هذا الرمز غير معتمد في رحّال العالم."); return; }
       if ((index.countries || []).some(function (c) { return c.code === newCode; })) { toast("الرمز مستخدم لدولة أخرى."); return; }
       meta().code = newCode;
       store.del("admin:pack:" + code);
@@ -828,12 +859,14 @@ function bindForms() {
   $("#regionForm").addEventListener("submit", function (e) {
     e.preventDefault();
     var fd = new FormData(e.target);
+    var rc = coordsFrom(fd);
+    if (rc.error) { toast(rc.error); return; }
     var existing = editing.region != null ? pack.regions[editing.region] : {};
     var region = Object.assign({}, existing, {
       name: String(fd.get("name") || "").trim(), nameEn: String(fd.get("nameEn") || "").trim(),
       capital: String(fd.get("capital") || "").trim(), capitalEn: String(fd.get("capitalEn") || "").trim(),
       tagline: String(fd.get("tagline") || "").trim(), taglineEn: String(fd.get("taglineEn") || "").trim(),
-      lat: num(fd.get("lat")), lng: num(fd.get("lng")),
+      lat: rc.lat, lng: rc.lng,
       about: String(fd.get("about") || "").trim(),
       images: imagesFrom(fd, "region", existing)
     });
@@ -855,6 +888,8 @@ function bindForms() {
     return function (e) {
       e.preventDefault();
       var fd = new FormData(e.target);
+      var pc = coordsFrom(fd);
+      if (pc.error) { toast(pc.error); return; }
       var list = kind === "hotel" ? pack.hotels : kind === "restaurant" ? (pack.restaurants = pack.restaurants || []) : pack.landmarks;
       var existing = editing[kind] != null ? list[editing[kind]] : {};
       var nameEn = String(fd.get("nameEn") || "").trim();
@@ -863,7 +898,7 @@ function bindForms() {
         type: kind, name: String(fd.get("name") || "").trim(), nameEn: nameEn,
         region: String(fd.get("region") || ""), city: String(fd.get("city") || "").trim(),
         category: String(fd.get("category") || "").trim(),
-        lat: num(fd.get("lat")), lng: num(fd.get("lng")),
+        lat: pc.lat, lng: pc.lng,
         summary: String(fd.get("summary") || "").trim(),
         description: String(fd.get("description") || "").trim(),
         images: imagesFrom(fd, kind, existing),
@@ -896,10 +931,12 @@ function bindForms() {
         store.set(bizKey(kind, place.id), biz);
         if (biz.annualAmount) upsertInvoice(kind, place, biz);
       }
+      var warns = coordWarnings(pc.lat, pc.lng, place.id);
       clearTimeout(draftTimer);
       clearDraft(kind);
       editing[kind] = null; devicePhoto[kind] = "";
       saveAll();
+      if (warns.length) toast("تنبيه إحداثيات: " + warns.join("؛ "));
     };
   }
   $("#landmarkForm").addEventListener("submit", placeSubmit("landmark"));
@@ -952,6 +989,13 @@ function bindExportImport() {
       var data = JSON.parse(text);
       var importedPack = data.pack || (data.landmarks ? data : null);
       if (!importedPack || !importedPack.code) { toast("ملف غير صالح: لا حزمة دولة فيه."); return; }
+      if (String(importedPack.code).toLowerCase() === "il") { toast("حزمة برمز غير معتمد في رحّال العالم — رُفض الاستيراد."); return; }
+      var badCoords = 0;
+      ["regions", "landmarks", "hotels", "restaurants"].forEach(function (k) {
+        (importedPack[k] || []).forEach(function (x) {
+          if (!validCoordPair(x.lat, x.lng)) { x.lat = null; x.lng = null; badCoords++; }
+        });
+      });
       code = importedPack.code;
       pack = importedPack;
       pack.regions = pack.regions || []; pack.landmarks = pack.landmarks || [];
@@ -962,7 +1006,8 @@ function bindExportImport() {
       index.comingSoon = (index.comingSoon || []).filter(function (c) { return c.code !== code; });
       editing = { region: null, landmark: null, hotel: null, restaurant: null, offer: null };
       ["country", "region", "landmark", "hotel"].forEach(clearDraftsFor);
-      saveAll("استُوردت الحزمة وحُفظت محلياً للمعاينة — لم تُنشر بعد.");
+      saveAll("استُوردت الحزمة وحُفظت محلياً للمعاينة — لم تُنشر بعد." +
+        (badCoords ? " صُفّرت إحداثيات " + badCoords + " عنصر فاسدة." : ""));
     }).catch(function () { toast("تعذّرت قراءة الملف — تأكد أنه JSON صالح."); });
     e.target.value = "";
   });

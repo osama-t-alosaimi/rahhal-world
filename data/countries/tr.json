@@ -177,15 +177,21 @@
     "ar": {
      "file": "audio/tr/region-istanbul.opus",
      "webFile": true,
-     "duration": 12.9,
+     "duration": 12.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
-      "spriteStartSec": 34.9,
-      "spriteEndSec": 47.8,
+      "spriteUrl": "audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 35.64,
+      "spriteEndSec": 48.52,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "TURK Fatih Tutak — MICHELIN Guide Türkiye — starred restaurants list",
+     "url": "https://travelatelier.com/destination/turkey/michelin-restaurants/"
+    }
+   ]
   },
   {
    "name": "كابادوكيا",
@@ -241,15 +247,30 @@
     "ar": {
      "file": "audio/tr/region-cappadocia.opus",
      "webFile": true,
-     "duration": 13.4,
+     "duration": 13.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
-      "spriteStartSec": 47.8,
-      "spriteEndSec": 61.2,
+      "spriteUrl": "audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 49.02,
+      "spriteEndSec": 62.38,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Göreme and Cappadocia — Wikipedia – Göreme and Cappadocia",
+     "url": "https://en.wikipedia.org/wiki/G%C3%B6reme"
+    },
+    {
+     "name": "Derinkuyu Underground City — Wikipedia – Derinkuyu Underground City",
+     "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+    },
+    {
+     "name": "Museum Hotel Cappadocia — Wikipedia – Cappadocia",
+     "url": "https://en.wikipedia.org/wiki/Cappadocia"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أنطاليا والمتوسط",
@@ -298,15 +319,30 @@
     "ar": {
      "file": "audio/tr/region-antalya-and-the-mediterranean.opus",
      "webFile": true,
-     "duration": 11.2,
+     "duration": 11.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
-      "spriteStartSec": 61.2,
-      "spriteEndSec": 72.4,
+      "spriteUrl": "audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 62.88,
+      "spriteEndSec": 74.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Aspendos Theatre — Wikipedia – Aspendos Theatre",
+     "url": "https://en.wikipedia.org/wiki/Aspendos"
+    },
+    {
+     "name": "Antalya Kaleiçi (Old Town) — Wikipedia – Antalya Kaleiçi (Old Town)",
+     "url": "https://en.wikipedia.org/wiki/Kalei%C3%A7i"
+    },
+    {
+     "name": "Rixos Premium Antalya — Wikipedia – Antalya",
+     "url": "https://en.wikipedia.org/wiki/Antalya"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بحر إيجه",
@@ -357,13 +393,28 @@
      "webFile": true,
      "duration": 10.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
-      "spriteStartSec": 72.4,
-      "spriteEndSec": 82.4,
+      "spriteUrl": "audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 74.54,
+      "spriteEndSec": 84.54,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ephesus and the Library of Celsus — Wikipedia – Ephesus and the Library of Celsus",
+     "url": "https://en.wikipedia.org/wiki/Ephesus"
+    },
+    {
+     "name": "Pamukkale — Wikipedia – Pamukkale",
+     "url": "https://en.wikipedia.org/wiki/Pamukkale"
+    },
+    {
+     "name": "Swissôtel Büyük Efes İzmir — Wikipedia – İzmir",
+     "url": "https://en.wikipedia.org/wiki/%C4%B0zmir"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أنقرة والوسط",
@@ -414,13 +465,28 @@
      "webFile": true,
      "duration": 12.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
-      "spriteStartSec": 82.4,
-      "spriteEndSec": 94.6,
+      "spriteUrl": "audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 85.04,
+      "spriteEndSec": 97.24,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Anıtkabir (Atatürk Mausoleum) — Wikipedia – Anıtkabir (Atatürk Mausoleum)",
+     "url": "https://en.wikipedia.org/wiki/An%C4%B1tkabir"
+    },
+    {
+     "name": "Mevlâna Museum, Konya — Wikipedia – Mevlâna Museum, Konya",
+     "url": "https://en.wikipedia.org/wiki/Mevl%C3%A2na_Museum"
+    },
+    {
+     "name": "Divan Ankara Hotel — Wikipedia – Ankara",
+     "url": "https://en.wikipedia.org/wiki/Ankara"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "الجنوب الشرقي",
@@ -469,15 +535,30 @@
     "ar": {
      "file": "audio/tr/region-southeastern-anatolia.opus",
      "webFile": true,
-     "duration": 12.3,
+     "duration": 12.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
-      "spriteStartSec": 94.6,
-      "spriteEndSec": 106.9,
+      "spriteUrl": "audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 97.74,
+      "spriteEndSec": 110.02,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Göbekli Tepe — Wikipedia – Göbekli Tepe",
+     "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+    },
+    {
+     "name": "Mount Nemrut — Wikipedia – Mount Nemrut",
+     "url": "https://en.wikipedia.org/wiki/Mount_Nemrut"
+    },
+    {
+     "name": "Zeugma Mosaic Museum — Wikipedia – Zeugma Mosaic Museum",
+     "url": "https://en.wikipedia.org/wiki/Zeugma_Mosaic_Museum"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "البحر الأسود",
@@ -526,15 +607,22 @@
     "ar": {
      "file": "audio/tr/region-black-sea.opus",
      "webFile": true,
-     "duration": 10.5,
+     "duration": 10.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
-      "spriteStartSec": 106.9,
-      "spriteEndSec": 117.4,
+      "spriteUrl": "audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 110.52,
+      "spriteEndSec": 120.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Sümela Monastery — Wikipedia – Sümela Monastery",
+     "url": "https://en.wikipedia.org/wiki/Sumela_Monastery"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "شرق الأناضول",
@@ -583,15 +671,30 @@
     "ar": {
      "file": "audio/tr/region-eastern-anatolia.opus",
      "webFile": true,
-     "duration": 11.9,
+     "duration": 11.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
-      "spriteStartSec": 117.4,
-      "spriteEndSec": 129.3,
+      "spriteUrl": "audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 121.46,
+      "spriteEndSec": 133.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ruins of Ani — Wikipedia – Ruins of Ani",
+     "url": "https://en.wikipedia.org/wiki/Ani"
+    },
+    {
+     "name": "İshak Pasha Palace — Wikipedia – İshak Pasha Palace",
+     "url": "https://en.wikipedia.org/wiki/%C4%B0shak_Pasha_Palace"
+    },
+    {
+     "name": "Akdamar Church and Lake Van — Wikipedia – Akdamar Church and Lake Van",
+     "url": "https://en.wikipedia.org/wiki/Akdamar_Island"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -657,11 +760,11 @@
     "ar": {
      "file": "audio/tr/tr-hagia-sophia.opus",
      "webFile": true,
-     "duration": 18.8,
+     "duration": 18.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
-      "spriteStartSec": 129.3,
-      "spriteEndSec": 148.1,
+      "spriteUrl": "audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 133.8,
+      "spriteEndSec": 152.56,
       "spritePublishedInRepo": true
      }
     }
@@ -729,11 +832,11 @@
     "ar": {
      "file": "audio/tr/tr-blue-mosque.opus",
      "webFile": true,
-     "duration": 19.4,
+     "duration": 19.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
-      "spriteStartSec": 148.1,
-      "spriteEndSec": 167.5,
+      "spriteUrl": "audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 153.06,
+      "spriteEndSec": 172.38,
       "spritePublishedInRepo": true
      }
     }
@@ -797,9 +900,9 @@
      "webFile": true,
      "duration": 16.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
-      "spriteStartSec": 167.5,
-      "spriteEndSec": 183.5,
+      "spriteUrl": "audio/sprites/tr-1.opus.b64",
+      "spriteStartSec": 172.88,
+      "spriteEndSec": 188.88,
       "spritePublishedInRepo": true
      }
     }
@@ -867,11 +970,11 @@
     "ar": {
      "file": "audio/tr/tr-galata-tower.opus",
      "webFile": true,
-     "duration": 15.8,
+     "duration": 15.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 15.8,
+      "spriteUrl": "audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 16.02,
       "spritePublishedInRepo": true
      }
     }
@@ -939,11 +1042,11 @@
     "ar": {
      "file": "audio/tr/tr-ephesus.opus",
      "webFile": true,
-     "duration": 18.4,
+     "duration": 18.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
-      "spriteStartSec": 15.8,
-      "spriteEndSec": 34.2,
+      "spriteUrl": "audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 16.52,
+      "spriteEndSec": 34.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1013,9 +1116,9 @@
      "webFile": true,
      "duration": 18.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
-      "spriteStartSec": 34.2,
-      "spriteEndSec": 52.4,
+      "spriteUrl": "audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 35.34,
+      "spriteEndSec": 53.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1083,11 +1186,11 @@
     "ar": {
      "file": "audio/tr/tr-goreme.opus",
      "webFile": true,
-     "duration": 17.4,
+     "duration": 17.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
-      "spriteStartSec": 52.4,
-      "spriteEndSec": 69.8,
+      "spriteUrl": "audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 54.04,
+      "spriteEndSec": 71.36,
       "spritePublishedInRepo": true
      }
     }
@@ -1155,11 +1258,11 @@
     "ar": {
      "file": "audio/tr/tr-derinkuyu.opus",
      "webFile": true,
-     "duration": 16.7,
+     "duration": 16.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
-      "spriteStartSec": 69.8,
-      "spriteEndSec": 86.5,
+      "spriteUrl": "audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 71.86,
+      "spriteEndSec": 88.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1227,11 +1330,11 @@
     "ar": {
      "file": "audio/tr/tr-aspendos.opus",
      "webFile": true,
-     "duration": 16.0,
+     "duration": 15.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
-      "spriteStartSec": 86.5,
-      "spriteEndSec": 102.5,
+      "spriteUrl": "audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 89.04,
+      "spriteEndSec": 105.0,
       "spritePublishedInRepo": true
      }
     }
@@ -1299,11 +1402,11 @@
     "ar": {
      "file": "audio/tr/tr-antalya-kaleici.opus",
      "webFile": true,
-     "duration": 19.8,
+     "duration": 19.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
-      "spriteStartSec": 102.5,
-      "spriteEndSec": 122.3,
+      "spriteUrl": "audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 105.5,
+      "spriteEndSec": 125.26,
       "spritePublishedInRepo": true
      }
     }
@@ -1371,11 +1474,11 @@
     "ar": {
      "file": "audio/tr/tr-anitkabir.opus",
      "webFile": true,
-     "duration": 16.0,
+     "duration": 15.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
-      "spriteStartSec": 122.3,
-      "spriteEndSec": 138.3,
+      "spriteUrl": "audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 125.76,
+      "spriteEndSec": 141.68,
       "spritePublishedInRepo": true
      }
     }
@@ -1425,8 +1528,8 @@
    ],
    "sources": [
     {
-     "name": "Wikipedia – Mevlana Museum, Konya",
-     "url": "https://en.wikipedia.org/wiki/Mevlana_Museum"
+     "name": "Wikipedia – Mevlâna Museum, Konya",
+     "url": "https://en.wikipedia.org/wiki/Mevl%C3%A2na_Museum"
     }
    ],
    "stars": null,
@@ -1443,11 +1546,11 @@
     "ar": {
      "file": "audio/tr/tr-mevlana-konya.opus",
      "webFile": true,
-     "duration": 17.4,
+     "duration": 17.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
-      "spriteStartSec": 138.3,
-      "spriteEndSec": 155.7,
+      "spriteUrl": "audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 142.18,
+      "spriteEndSec": 159.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1515,11 +1618,11 @@
     "ar": {
      "file": "audio/tr/tr-gobekli-tepe.opus",
      "webFile": true,
-     "duration": 17.4,
+     "duration": 17.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
-      "spriteStartSec": 155.7,
-      "spriteEndSec": 173.1,
+      "spriteUrl": "audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 160.04,
+      "spriteEndSec": 177.4,
       "spritePublishedInRepo": true
      }
     }
@@ -1587,15 +1690,16 @@
     "ar": {
      "file": "audio/tr/tr-mount-nemrut.opus",
      "webFile": true,
-     "duration": 17.9,
+     "duration": 17.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
-      "spriteStartSec": 173.1,
-      "spriteEndSec": 191.0,
+      "spriteUrl": "audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 177.9,
+      "spriteEndSec": 195.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tr-zeugma-museum",
@@ -1659,11 +1763,11 @@
     "ar": {
      "file": "audio/tr/tr-zeugma-museum.opus",
      "webFile": true,
-     "duration": 16.3,
+     "duration": 16.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-2.opus.b64",
-      "spriteStartSec": 191.0,
-      "spriteEndSec": 207.3,
+      "spriteUrl": "audio/sprites/tr-2.opus.b64",
+      "spriteStartSec": 196.24,
+      "spriteEndSec": 212.48,
       "spritePublishedInRepo": true
      }
     }
@@ -1731,11 +1835,11 @@
     "ar": {
      "file": "audio/tr/tr-sumela.opus",
      "webFile": true,
-     "duration": 15.2,
+     "duration": 15.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 15.2,
+      "spriteUrl": "audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 15.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1803,11 +1907,11 @@
     "ar": {
      "file": "audio/tr/tr-ani.opus",
      "webFile": true,
-     "duration": 16.1,
+     "duration": 16.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
-      "spriteStartSec": 15.2,
-      "spriteEndSec": 31.3,
+      "spriteUrl": "audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 15.92,
+      "spriteEndSec": 32.0,
       "spritePublishedInRepo": true
      }
     }
@@ -1875,11 +1979,11 @@
     "ar": {
      "file": "audio/tr/tr-ishak-pasha.opus",
      "webFile": true,
-     "duration": 19.5,
+     "duration": 19.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
-      "spriteStartSec": 31.3,
-      "spriteEndSec": 50.8,
+      "spriteUrl": "audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 32.5,
+      "spriteEndSec": 51.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1949,9 +2053,9 @@
      "webFile": true,
      "duration": 18.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
-      "spriteStartSec": 50.8,
-      "spriteEndSec": 68.8,
+      "spriteUrl": "audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 52.44,
+      "spriteEndSec": 70.44,
       "spritePublishedInRepo": true
      }
     }
@@ -2015,11 +2119,11 @@
     "ar": {
      "file": "audio/tr/tr-pera-palace.opus",
      "webFile": true,
-     "duration": 33.7,
+     "duration": 33.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
-      "spriteStartSec": 68.8,
-      "spriteEndSec": 102.5,
+      "spriteUrl": "audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 70.94,
+      "spriteEndSec": 104.62,
       "spritePublishedInRepo": true
      }
     }
@@ -2075,11 +2179,11 @@
     "ar": {
      "file": "audio/tr/tr-ciragan-palace.opus",
      "webFile": true,
-     "duration": 32.6,
+     "duration": 32.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
-      "spriteStartSec": 102.5,
-      "spriteEndSec": 135.1,
+      "spriteUrl": "audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 105.12,
+      "spriteEndSec": 137.68,
       "spritePublishedInRepo": true
      }
     }
@@ -2135,11 +2239,11 @@
     "ar": {
      "file": "audio/tr/tr-four-seasons-sultanahmet.opus",
      "webFile": true,
-     "duration": 30.6,
+     "duration": 30.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
-      "spriteStartSec": 135.1,
-      "spriteEndSec": 165.7,
+      "spriteUrl": "audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 138.18,
+      "spriteEndSec": 168.74,
       "spritePublishedInRepo": true
      }
     }
@@ -2195,11 +2299,11 @@
     "ar": {
      "file": "audio/tr/tr-museum-hotel-cappadocia.opus",
      "webFile": true,
-     "duration": 31.9,
+     "duration": 31.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
-      "spriteStartSec": 165.7,
-      "spriteEndSec": 197.6,
+      "spriteUrl": "audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 169.24,
+      "spriteEndSec": 201.12,
       "spritePublishedInRepo": true
      }
     }
@@ -2255,11 +2359,11 @@
     "ar": {
      "file": "audio/tr/tr-argos-cappadocia.opus",
      "webFile": true,
-     "duration": 29.9,
+     "duration": 29.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
-      "spriteStartSec": 197.6,
-      "spriteEndSec": 227.5,
+      "spriteUrl": "audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 201.62,
+      "spriteEndSec": 231.5,
       "spritePublishedInRepo": true
      }
     }
@@ -2308,15 +2412,16 @@
     "ar": {
      "file": "audio/tr/tr-rixos-antalya.opus",
      "webFile": true,
-     "duration": 30.1,
+     "duration": 30.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
-      "spriteStartSec": 227.5,
-      "spriteEndSec": 257.6,
+      "spriteUrl": "audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 232.0,
+      "spriteEndSec": 262.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "tr-swissotel-izmir",
@@ -2368,11 +2473,11 @@
     "ar": {
      "file": "audio/tr/tr-swissotel-izmir.opus",
      "webFile": true,
-     "duration": 30.3,
+     "duration": 30.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
-      "spriteStartSec": 257.6,
-      "spriteEndSec": 287.9,
+      "spriteUrl": "audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 262.54,
+      "spriteEndSec": 292.82,
       "spritePublishedInRepo": true
      }
     }
@@ -2428,15 +2533,16 @@
     "ar": {
      "file": "audio/tr/tr-divan-ankara.opus",
      "webFile": true,
-     "duration": 29.4,
+     "duration": 29.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-3.opus.b64",
-      "spriteStartSec": 287.9,
-      "spriteEndSec": 317.3,
+      "spriteUrl": "audio/sprites/tr-3.opus.b64",
+      "spriteStartSec": 293.32,
+      "spriteEndSec": 322.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -2494,11 +2600,11 @@
     "ar": {
      "file": "audio/tr/tr-turk-fatih-tutak-istanbul.opus",
      "webFile": true,
-     "duration": 35.8,
+     "duration": 35.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-4.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 35.8,
+      "spriteUrl": "audio/sprites/tr-4.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 36.02,
       "spritePublishedInRepo": true
      }
     }
@@ -2558,11 +2664,11 @@
     "ar": {
      "file": "audio/tr/tr-mikla-istanbul.opus",
      "webFile": true,
-     "duration": 31.5,
+     "duration": 31.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-4.opus.b64",
-      "spriteStartSec": 35.8,
-      "spriteEndSec": 67.3,
+      "spriteUrl": "audio/sprites/tr-4.opus.b64",
+      "spriteStartSec": 36.52,
+      "spriteEndSec": 68.0,
       "spritePublishedInRepo": true
      }
     }
@@ -2624,9 +2730,9 @@
      "webFile": true,
      "duration": 33.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-4.opus.b64",
-      "spriteStartSec": 67.3,
-      "spriteEndSec": 100.9,
+      "spriteUrl": "audio/sprites/tr-4.opus.b64",
+      "spriteStartSec": 68.5,
+      "spriteEndSec": 102.1,
       "spritePublishedInRepo": true
      }
     }
@@ -2637,11 +2743,11 @@
   "ar": {
    "file": "audio/tr/country.opus",
    "webFile": true,
-   "duration": 34.9,
+   "duration": 34.84,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/tr-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 34.9,
+    "spriteUrl": "audio/sprites/tr-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 35.14,
     "spritePublishedInRepo": true
    }
   }
