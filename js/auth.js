@@ -398,6 +398,33 @@
       .catch(function () { return false; });
   }
 
+  /* ---- دالة المسؤول الخادمية: طلبات إعلان ومساعدة بلا كشف بيانات ----
+     المعلن/طالب المساعدة قد لا يكون مسجلاً؛ يولّد العميل رمزاً سرياً
+     عشوائياً يحفظه محلياً، والدالة تحفظ بصمته فقط وتتحقق منه عند
+     قراءة الحالة/رفع الحوالة/التعديل. لا صلاحية قراءة عامة للجدولين. */
+  var ADMIN_API = String(((window.RAHHAL_CONFIG || {}).adminApi || {}).endpoint || "").replace(/\/$/, "");
+  function adminApiEnabled() { return !!ADMIN_API; }
+  function adminApi(path, method, body) {
+    if (!ADMIN_API) return Promise.reject(new Error("admin-api-not-active"));
+    return fetch(ADMIN_API + path, {
+      method: method || "GET",
+      headers: { "Content-Type": "application/json" },
+      body: body == null ? undefined : JSON.stringify(body)
+    }).then(function (res) {
+      return res.text().then(function (txt) {
+        var data = null; try { data = txt ? JSON.parse(txt) : null; } catch (e) {}
+        if (!res.ok) { var err = new Error((data && data.error) || ("http-" + res.status)); err.code = res.status; throw err; }
+        return data;
+      });
+    });
+  }
+  function clientToken() {
+    var a = new Uint8Array(24);
+    if (window.crypto && crypto.getRandomValues) crypto.getRandomValues(a);
+    else for (var i = 0; i < a.length; i++) a[i] = Math.floor(Math.random() * 256);
+    return Array.prototype.map.call(a, function (b) { return ("0" + b.toString(16)).slice(-2); }).join("");
+  }
+
   window.RahhalAuth = {
     enabled: enabled,
     provider: "appwrite",
@@ -426,10 +453,23 @@
        هو اسامه نفسه قبل إرجاع أي حساب مشترك. */
     createJWT: function () {
       requireUser();
-      return api("POST", "/account/jwts", {}).then(function (d) { return d && d.jwt; });
+      return api("POST", "/account/jwts", {}).then(function (d) { if (!d || !d.jwt) throw new Error("jwt-empty"); return d.jwt; });
     },
     syncProfile: syncProfile,
     fetchInbox: fetchInbox,
-    markInboxRead: markInboxRead
+    markInboxRead: markInboxRead,
+    adminApiEnabled: adminApiEnabled,
+    clientToken: clientToken,
+    submitAdRequest: function (req) { return adminApi("/ad-request", "POST", req); },
+    fetchAdRequest: function (id, token) {
+      return adminApi("/ad-request?id=" + encodeURIComponent(id) + "&token=" + encodeURIComponent(token));
+    },
+    updateAdRequest: function (id, token, patch) {
+      return adminApi("/ad-request/update", "POST", Object.assign({ id: id, token: token }, patch || {}));
+    },
+    submitHelpMessage: function (req) { return adminApi("/help", "POST", req); },
+    fetchHelpMessage: function (id, token) {
+      return adminApi("/help?id=" + encodeURIComponent(id) + "&token=" + encodeURIComponent(token));
+    }
   };
 })();
