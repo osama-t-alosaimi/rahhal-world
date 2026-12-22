@@ -18,7 +18,8 @@ Checks, naming every missing/broken item individually:
   7. Android     — package/version/SDK/permissions, OTA mirror repo,
                    __rahhalBack contract on both Java and JS sides.
 
-Usage: python3 tools/verify.py [--strict]
+Usage: python3 tools/verify.py [--strict] [--online]
+--online: rate-limited source-link check; stops hard on HTTP 429.
 Default: not-yet-built parts (parallel UI/data work) are warnings.
 --strict: warnings fail too — use it as the pre-publish gate.
 Exit code 1 when errors (or, with --strict, warnings) exist.
@@ -88,6 +89,19 @@ if not exists("update.json"):
 
 # --------------------------------------------------------------------- data
 counts_report = []
+all_categories = set()
+all_source_urls = set()
+
+
+def check_url_hygiene(label, url):
+    if not url or not isinstance(url, str):
+        return
+    if url.startswith("http"):
+        all_source_urls.add(url)
+    if url.startswith("http://"):
+        warn(f"{label}: رابط http غير مشفر: {url}")
+    if any(ord(c) > 127 or c == " " for c in url):
+        err(f"{label}: رابط فيه عربي/مسافات غير مرمزة: {url}")
 index = load_json("data/index.json") if exists("data/index.json") else None
 seen_ids = {}
 if index is not None:
@@ -113,12 +127,20 @@ if index is not None:
         for region in regions:
             if not region.get("name"):
                 err(f"{pack_rel}: منطقة بلا name")
+            if not region.get("sources"):
+                err(f"{pack_rel}: منطقة «{region.get('name')}» بلا مصادر خاصة بها (region.sources)")
+            for src in region.get("sources") or []:
+                check_url_hygiene(f"{code}/region/{region.get('name')}", src.get("url", ""))
+            for i, img in enumerate(region.get("images") or []):
+                for field in ("url", "author", "license", "sourcePage"):
+                    if not img.get(field):
+                        err(f"{pack_rel}: منطقة «{region.get('name')}» صورة #{i + 1} ينقصها {field}")
             lat, lng = region.get("lat"), region.get("lng")
             if not (isinstance(lat, (int, float)) and -90 <= lat <= 90
                     and isinstance(lng, (int, float)) and -180 <= lng <= 180):
                 err(f"{pack_rel}: إحداثيات منطقة «{region.get('name')}» غير صالحة ({lat},{lng})")
         photos = 0
-        for kind in ("landmarks", "hotels"):
+        for kind in ("landmarks", "hotels", "restaurants"):
             for place in pack.get(kind) or []:
                 pid = place.get("id") or "؟"
                 label = f"{code}/{kind}/{pid} «{place.get('name', 'بلا اسم')}»"
@@ -138,13 +160,21 @@ if index is not None:
                 photos += len(images)
                 if not images:
                     warn(f"{label}: بلا صورة موثقة")
+                if place.get("category"):
+                    all_categories.add(place["category"])
                 for i, img in enumerate(images):
-                    for field in ("url", "author", "license"):
+                    for field in ("url", "author", "license", "sourcePage"):
                         if not img.get(field):
                             err(f"{label}: صورة #{i + 1} ينقصها {field}")
+                    check_url_hygiene(label, img.get("url", ""))
+                    check_url_hygiene(label, img.get("sourcePage", ""))
+                if not place.get("sources"):
+                    err(f"{label}: بلا أي مصدر موثق")
                 for src in place.get("sources") or []:
                     if not str(src.get("url", "")).startswith("http"):
                         err(f"{label}: مصدر بلا رابط صالح: {src}")
+                    check_url_hygiene(label, src.get("url", ""))
+                check_url_hygiene(label, place.get("officialUrl") or "")
                 price = place.get("pricePerNight")
                 if price is not None and not (isinstance(price, (int, float)) and price >= 0):
                     err(f"{label}: pricePerNight غير صالح: {price}")
@@ -160,6 +190,7 @@ if index is not None:
                         err(f"{label}: سعر غرفة «{room.get('name')}» غير صالح: {rp}")
         actual = {"landmarks": len(pack.get("landmarks") or []),
                   "hotels": len(pack.get("hotels") or []),
+                  "restaurants": len(pack.get("restaurants") or []),
                   "regions": len(regions), "photos": photos}
         declared = country.get("counts") or {}
         for key, value in actual.items():
@@ -167,7 +198,7 @@ if index is not None:
                 err(f"data/index.json دولة {code}: counts.{key}={declared[key]} "
                     f"والفعلي {value}")
         counts_report.append(f"{code}: {actual['landmarks']} معلم، {actual['hotels']} فندق، "
-                             f"{actual['regions']} منطقة، {actual['photos']} صورة")
+                             f"{actual['restaurants']} مطعم، {actual['regions']} منطقة، {actual['photos']} صورة")
         hero = country.get("hero") or {}
         if hero and not (hero.get("author") and hero.get("license")):
             err(f"data/index.json دولة {code}: hero بلا author/license")
@@ -323,8 +354,8 @@ if exists("android/AndroidManifest.xml"):
             err(f"AndroidManifest.xml: ينقص {label}")
 if exists("android/src/com/osama/rahhalworld/OtaUpdater.java"):
     ota_java = read("android/src/com/osama/rahhalworld/OtaUpdater.java")
-    if "cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/" not in ota_java:
-        err("OtaUpdater.java: رابط مرآة jsDelivr ليس لمستودع rahhal-world")
+    if "osama-t-alosaimi.github.io/rahhal-world/" not in ota_java:
+        err("OtaUpdater.java: رابط OTA ليس Pages لرحّال العالم")
     if "SHA-256" not in ota_java:
         err("OtaUpdater.java: لا تحقق SHA-256")
 if exists("android/src/com/osama/rahhalworld/MainActivity.java"):
@@ -338,6 +369,107 @@ if exists("android/src/com/osama/rahhalworld/MainActivity.java"):
                 js_text += read(rel(os.path.join(dirpath, name)))
     if js_text and "__rahhalBack" not in js_text:
         err("js/: الواجهة لا تعرّف window.__rahhalBack (زر رجوع الهاتف لن يرجع خطوة)")
+
+
+# --------------------------------------------------------------------- i18n
+def js_block_keys(text, header, closer=None):
+    m = re.search(re.escape(header), text)
+    if not m:
+        return set()
+    depth, i, in_str = 1, m.end(), False
+    while i < len(text) and depth:
+        ch = text[i]
+        if in_str:
+            if ch == "\\":
+                i += 1
+            elif ch == '"':
+                in_str = False
+        elif ch == '"':
+            in_str = True
+        elif ch == "{":
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+        i += 1
+    block = text[m.end():i]
+    return set(re.findall(r'(?:^|[,{\n])\s*"?([A-Za-z][A-Za-z0-9]*)"?\s*:', block))
+
+
+if exists("js/i18n.js") and exists("js/app.js"):
+    i18n_text, app_text = read("js/i18n.js"), read("js/app.js")
+    union = (js_block_keys(app_text, "\n  ar: {", "\n  },")
+             | js_block_keys(app_text, "\n  en: {", "\n  },")
+             | js_block_keys(i18n_text, "\n    ar: {", "\n    },")
+             | js_block_keys(i18n_text, "\n    en: {", "\n    },"))
+    for lang in ("fr", "es", "ur", "zh"):
+        have = js_block_keys(i18n_text, f"\n    {lang}: {{", "\n    },")
+        for key in sorted(union - have):
+            err(f"i18n: مفتاح «{key}» مفقود في {lang}")
+    cat_region = i18n_text[i18n_text.index("categories:"):] if "categories:" in i18n_text else ""
+    translated = {}
+    for m in re.finditer(r'"((?:[^"\\]|\\.)*)": \{ en: "((?:[^"\\]|\\.)*)", fr: "((?:[^"\\]|\\.)*)", '
+                         r'es: "((?:[^"\\]|\\.)*)", ur: "((?:[^"\\]|\\.)*)", zh: "((?:[^"\\]|\\.)*)" \}',
+                         cat_region):
+        translated[json.loads(f'"{m.group(1)}"')] = m.groups()[1:]
+    for cat in sorted(all_categories):
+        if cat not in translated or not all(translated[cat]):
+            err(f"i18n: تصنيف «{cat}» غير مترجم في كل اللغات (en/fr/es/ur/zh)")
+    notes.append(f"i18n: {len(union)} مفتاحاً أساسياً، تصنيفات مترجمة "
+                 f"{sum(1 for c in all_categories if c in translated)}/{len(all_categories)}")
+
+# ------------------------------------------------------------------- offers
+if exists("data/offers.json"):
+    offers_doc = load_json("data/offers.json") or {}
+    known = {c.get("code") for c in (index or {}).get("countries") or []} | {"global"}
+    import datetime
+    today = datetime.date.today().isoformat()
+    for offer in offers_doc.get("offers") or []:
+        oid = offer.get("id") or "؟"
+        for field in ("id", "title", "country"):
+            if not offer.get(field):
+                err(f"offers: عرض {oid} ينقصه {field}")
+        oc = str(offer.get("country", "")).lower()
+        if oc != "global" and not re.fullmatch(r"[a-z]{2}", oc):
+            err(f"offers: عرض {oid} رمز دولة غير صالح «{offer.get('country')}»")
+        for field in ("starts", "ends"):
+            value = offer.get(field)
+            if value and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(value)):
+                err(f"offers: عرض {oid} تاريخ {field} غير صالح: {value}")
+        if offer.get("active") is not False and offer.get("ends") and offer["ends"] < today:
+            warn(f"offers: عرض {oid} منتهٍ ({offer['ends']}) وما زال active")
+        check_url_hygiene(f"offers/{oid}", offer.get("branchUrl") or "")
+
+# ------------------------------------------------- online link check (opt-in)
+if "--online" in sys.argv:
+    # Optional, rate-limited. Stops immediately on HTTP 429 (provider limit):
+    # never retry around a 429. Only 404/410 count as dead; 403/connection
+    # errors are usually bot protection and are reported as unverified.
+    import time
+    import urllib.error
+    import urllib.request
+    dead = unverified = checked = 0
+    for url in sorted(all_source_urls):
+        req = urllib.request.Request(url, method="HEAD", headers={
+            "User-Agent": "RahhalWorld-verify/1.0 (link audit; contact via app)"})
+        try:
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                status = resp.status
+        except urllib.error.HTTPError as exc:
+            status = exc.code
+        except Exception:
+            status = 0
+        checked += 1
+        if status == 429:
+            err(f"online: توقف فوري عند 429 (حد مزود) بعد {checked} رابطاً: {url}")
+            break
+        if status in (404, 410):
+            dead += 1
+            err(f"online: رابط مصدر ميت {status}: {url}")
+        elif status == 0 or status >= 400:
+            unverified += 1
+            warn(f"online: لم يتحقق ({status}): {url}")
+        time.sleep(0.35)
+    notes.append(f"online: فُحص {checked} رابطاً، ميت {dead}، غير متحقق {unverified}")
 
 # ------------------------------------------------------------------- report
 for note in notes:

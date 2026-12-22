@@ -4,10 +4,9 @@
 Usage: python3 tools/make-update-manifest.py [version]
 Without a version, increments the version in the existing update.json
 (starts at 1). The installed app downloads every listed file from the
-jsDelivr mirror of github.com/osama-t-alosaimi/rahhal-world, verifies
+GitHub Pages (osama-t-alosaimi.github.io/rahhal-world), verifies
 each SHA-256 and byte count, then swaps the whole set in atomically
-(see android/.../OtaUpdater.java). After publishing, purge the mirror
-cache: https://purge.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/<path>
+(see android/.../OtaUpdater.java). Pages serves the same origin; no mirror purge needed.
 
 Included: the web app only — root pages/manifest/sw, css/, js/, data/
 (country packs included), icons/, flags/. Excluded: android/, docs/, tools/,
@@ -20,7 +19,7 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ROOT_FILES = ["index.html", "privacy.html", "manifest.webmanifest", "sw.js", "admin.html", "admin.webmanifest"]
+ROOT_FILES = ["index.html", "privacy.html", "manifest.webmanifest", "sw.js"]  # admin excluded: owner-only, never shipped to visitors
 WEB_DIRS = ["css", "js", "data", "icons", "flags"]
 ALLOWED_EXT = {".html", ".css", ".js", ".json", ".webmanifest", ".svg",
                ".png", ".jpg", ".jpeg", ".webp", ".ico", ".txt"}
@@ -43,6 +42,8 @@ def collect():
                 if os.path.getsize(os.path.join(ROOT, rel)) > MAX_FILE_BYTES:
                     print(f"excluded (>5MiB, ships in APK): {rel}", file=sys.stderr)
                     continue
+                if rel in ("js/admin.js", "css/admin.css"):
+                    print(f"excluded (admin): {rel}", file=sys.stderr); continue
                 rels.append(rel)
     return sorted(rels), missing
 
