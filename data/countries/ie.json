@@ -177,15 +177,29 @@
     "ar": {
      "file": "audio/ie/region-county-dublin.opus",
      "webFile": true,
-     "duration": 13.5,
+     "duration": 13.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
-      "spriteStartSec": 31.8,
-      "spriteEndSec": 45.3,
+      "spriteUrl": "audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 32.6,
+      "spriteEndSec": 46.08,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "The Shelbourne — Official hotel",
+     "url": "https://theshelbourne.com/"
+    },
+    {
+     "name": "The Merrion Hotel — Official hotel",
+     "url": "https://www.merrionhotel.com/"
+    },
+    {
+     "name": "Chapter One by Mickael Viljanen — Ireland.com – Michelin's star restaurants in Ireland",
+     "url": "https://www.ireland.com/en-ca/magazine/food-and-drink/michelin-star-restaurants-ireland/"
+    }
+   ]
   },
   {
    "name": "مقاطعة ميث",
@@ -234,15 +248,21 @@
     "ar": {
      "file": "audio/ie/region-county-meath.opus",
      "webFile": true,
-     "duration": 11.9,
+     "duration": 11.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
-      "spriteStartSec": 45.3,
-      "spriteEndSec": 57.2,
+      "spriteUrl": "audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 46.58,
+      "spriteEndSec": 58.46,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Newgrange — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Newgrange"
+    }
+   ]
   },
   {
    "name": "مقاطعة ويكلو",
@@ -291,15 +311,21 @@
     "ar": {
      "file": "audio/ie/region-county-wicklow.opus",
      "webFile": true,
-     "duration": 11.9,
+     "duration": 11.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
-      "spriteStartSec": 57.2,
-      "spriteEndSec": 69.1,
+      "spriteUrl": "audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 58.96,
+      "spriteEndSec": 70.84,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Glendalough — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Glendalough"
+    }
+   ]
   },
   {
    "name": "مقاطعة كيلكيني",
@@ -350,13 +376,19 @@
      "webFile": true,
      "duration": 13.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
-      "spriteStartSec": 69.1,
-      "spriteEndSec": 82.1,
+      "spriteUrl": "audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 71.34,
+      "spriteEndSec": 84.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mount Juliet Estate — Official hotel",
+     "url": "https://www.mountjuliet.ie/"
+    }
+   ]
   },
   {
    "name": "مقاطعة كورك",
@@ -412,15 +444,25 @@
     "ar": {
      "file": "audio/ie/region-county-cork.opus",
      "webFile": true,
-     "duration": 11.1,
+     "duration": 11.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
-      "spriteStartSec": 82.1,
-      "spriteEndSec": 93.2,
+      "spriteUrl": "audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 84.84,
+      "spriteEndSec": 95.92,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hayfield Manor — Official hotel",
+     "url": "https://www.hayfieldmanor.ie/"
+    },
+    {
+     "name": "Dede — Ireland.com – Michelin's star restaurants in Ireland",
+     "url": "https://www.ireland.com/en-ca/magazine/food-and-drink/michelin-star-restaurants-ireland/"
+    }
+   ]
   },
   {
    "name": "مقاطعة كيري",
@@ -476,15 +518,21 @@
     "ar": {
      "file": "audio/ie/region-county-kerry.opus",
      "webFile": true,
-     "duration": 12.2,
+     "duration": 12.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
-      "spriteStartSec": 93.2,
-      "spriteEndSec": 105.4,
+      "spriteUrl": "audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 96.42,
+      "spriteEndSec": 108.54,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Muckross Park Hotel & Spa — Official hotel",
+     "url": "https://www.muckrosspark.com/"
+    }
+   ]
   },
   {
    "name": "مقاطعة كلير",
@@ -540,15 +588,21 @@
     "ar": {
      "file": "audio/ie/region-county-clare.opus",
      "webFile": true,
-     "duration": 11.4,
+     "duration": 11.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
-      "spriteStartSec": 105.4,
-      "spriteEndSec": 116.8,
+      "spriteUrl": "audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 109.04,
+      "spriteEndSec": 120.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Dromoland Castle — Official hotel",
+     "url": "https://www.dromoland.ie/"
+    }
+   ]
   },
   {
    "name": "مقاطعة غالواي",
@@ -604,15 +658,21 @@
     "ar": {
      "file": "audio/ie/region-county-galway.opus",
      "webFile": true,
-     "duration": 10.9,
+     "duration": 10.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
-      "spriteStartSec": 116.8,
-      "spriteEndSec": 127.7,
+      "spriteUrl": "audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 120.86,
+      "spriteEndSec": 131.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Glenlo Abbey Hotel & Estate — Official hotel",
+     "url": "https://www.glenloabbeyhotel.ie/"
+    }
+   ]
   },
   {
    "name": "مقاطعة دونيغال",
@@ -620,8 +680,8 @@
    "capital": "ليفورد",
    "capitalEn": "Lifford",
    "about": "أقصى شمال غرب أيرلندا البري، فيه جروف سليف ليغ الأعلى بحرياً وجبال وشواطئ خالية وبلدات ناطقة بالأيرلندية وتويد شهير.",
-   "lat": 54.8317,
-   "lng": -7.4839,
+   "lat": 54.9566,
+   "lng": -7.7203,
    "tagline": "دونيغال البري الشمالي",
    "taglineEn": "Wild northern Donegal",
    "images": [
@@ -661,15 +721,22 @@
     "ar": {
      "file": "audio/ie/region-county-donegal.opus",
      "webFile": true,
-     "duration": 13.0,
+     "duration": 12.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
-      "spriteStartSec": 127.7,
-      "spriteEndSec": 140.7,
+      "spriteUrl": "audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 132.24,
+      "spriteEndSec": 145.2,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Slieve League — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Slieve_League"
+    }
+   ],
+   "coordNote": "نقطة المنطقة عند Letterkenny (أكبر تجمع)؛ العاصمة النصية ليفورد على الحد النهري — المصدر: https://en.wikipedia.org/wiki/Letterkenny"
   }
  ],
  "landmarks": [
@@ -729,11 +796,11 @@
     "ar": {
      "file": "audio/ie/ie-trinity-college-dublin.opus",
      "webFile": true,
-     "duration": 27.2,
+     "duration": 27.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
-      "spriteStartSec": 140.7,
-      "spriteEndSec": 167.9,
+      "spriteUrl": "audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 145.7,
+      "spriteEndSec": 172.82,
       "spritePublishedInRepo": true
      }
     }
@@ -795,11 +862,11 @@
     "ar": {
      "file": "audio/ie/ie-st-patricks-cathedral-dublin.opus",
      "webFile": true,
-     "duration": 24.4,
+     "duration": 24.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
-      "spriteStartSec": 167.9,
-      "spriteEndSec": 192.3,
+      "spriteUrl": "audio/sprites/ie-1.opus.b64",
+      "spriteStartSec": 173.32,
+      "spriteEndSec": 197.64,
       "spritePublishedInRepo": true
      }
     }
@@ -861,11 +928,11 @@
     "ar": {
      "file": "audio/ie/ie-kilmainham-gaol.opus",
      "webFile": true,
-     "duration": 24.6,
+     "duration": 24.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 24.6,
+      "spriteUrl": "audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 24.82,
       "spritePublishedInRepo": true
      }
     }
@@ -927,11 +994,11 @@
     "ar": {
      "file": "audio/ie/ie-newgrange.opus",
      "webFile": true,
-     "duration": 27.6,
+     "duration": 27.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
-      "spriteStartSec": 24.6,
-      "spriteEndSec": 52.2,
+      "spriteUrl": "audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 25.32,
+      "spriteEndSec": 52.84,
       "spritePublishedInRepo": true
      }
     }
@@ -993,11 +1060,11 @@
     "ar": {
      "file": "audio/ie/ie-glendalough.opus",
      "webFile": true,
-     "duration": 27.9,
+     "duration": 27.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
-      "spriteStartSec": 52.2,
-      "spriteEndSec": 80.1,
+      "spriteUrl": "audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 53.34,
+      "spriteEndSec": 81.18,
       "spritePublishedInRepo": true
      }
     }
@@ -1059,11 +1126,11 @@
     "ar": {
      "file": "audio/ie/ie-kilkenny-castle.opus",
      "webFile": true,
-     "duration": 22.7,
+     "duration": 22.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
-      "spriteStartSec": 80.1,
-      "spriteEndSec": 102.8,
+      "spriteUrl": "audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 81.68,
+      "spriteEndSec": 104.36,
       "spritePublishedInRepo": true
      }
     }
@@ -1125,11 +1192,11 @@
     "ar": {
      "file": "audio/ie/ie-blarney-castle.opus",
      "webFile": true,
-     "duration": 25.5,
+     "duration": 25.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
-      "spriteStartSec": 102.8,
-      "spriteEndSec": 128.3,
+      "spriteUrl": "audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 104.86,
+      "spriteEndSec": 130.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1191,11 +1258,11 @@
     "ar": {
      "file": "audio/ie/ie-st-colmans-cathedral-cobh.opus",
      "webFile": true,
-     "duration": 25.9,
+     "duration": 25.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
-      "spriteStartSec": 128.3,
-      "spriteEndSec": 154.2,
+      "spriteUrl": "audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 130.8,
+      "spriteEndSec": 156.64,
       "spritePublishedInRepo": true
      }
     }
@@ -1257,11 +1324,11 @@
     "ar": {
      "file": "audio/ie/ie-killarney-national-park.opus",
      "webFile": true,
-     "duration": 22.7,
+     "duration": 22.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
-      "spriteStartSec": 154.2,
-      "spriteEndSec": 176.9,
+      "spriteUrl": "audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 157.14,
+      "spriteEndSec": 179.78,
       "spritePublishedInRepo": true
      }
     }
@@ -1323,15 +1390,16 @@
     "ar": {
      "file": "audio/ie/ie-skellig-michael.opus",
      "webFile": true,
-     "duration": 27.8,
+     "duration": 27.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
-      "spriteStartSec": 176.9,
-      "spriteEndSec": 204.7,
+      "spriteUrl": "audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 180.28,
+      "spriteEndSec": 208.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "ie-cliffs-of-moher",
@@ -1391,9 +1459,9 @@
      "webFile": true,
      "duration": 26.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
-      "spriteStartSec": 204.7,
-      "spriteEndSec": 230.7,
+      "spriteUrl": "audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 208.5,
+      "spriteEndSec": 234.5,
       "spritePublishedInRepo": true
      }
     }
@@ -1455,15 +1523,16 @@
     "ar": {
      "file": "audio/ie/ie-the-burren.opus",
      "webFile": true,
-     "duration": 30.7,
+     "duration": 30.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
-      "spriteStartSec": 230.7,
-      "spriteEndSec": 261.4,
+      "spriteUrl": "audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 235.0,
+      "spriteEndSec": 265.64,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "ie-spanish-arch-galway",
@@ -1521,11 +1590,11 @@
     "ar": {
      "file": "audio/ie/ie-spanish-arch-galway.opus",
      "webFile": true,
-     "duration": 24.0,
+     "duration": 23.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
-      "spriteStartSec": 261.4,
-      "spriteEndSec": 285.4,
+      "spriteUrl": "audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 266.14,
+      "spriteEndSec": 290.06,
       "spritePublishedInRepo": true
      }
     }
@@ -1587,11 +1656,11 @@
     "ar": {
      "file": "audio/ie/ie-kylemore-abbey.opus",
      "webFile": true,
-     "duration": 23.7,
+     "duration": 23.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-2.opus.b64",
-      "spriteStartSec": 285.4,
-      "spriteEndSec": 309.1,
+      "spriteUrl": "audio/sprites/ie-2.opus.b64",
+      "spriteStartSec": 290.56,
+      "spriteEndSec": 314.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1653,11 +1722,11 @@
     "ar": {
      "file": "audio/ie/ie-slieve-league.opus",
      "webFile": true,
-     "duration": 25.8,
+     "duration": 25.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 25.8,
+      "spriteUrl": "audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 26.06,
       "spritePublishedInRepo": true
      }
     }
@@ -1715,11 +1784,11 @@
     "ar": {
      "file": "audio/ie/ie-the-shelbourne.opus",
      "webFile": true,
-     "duration": 24.6,
+     "duration": 24.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
-      "spriteStartSec": 25.8,
-      "spriteEndSec": 50.4,
+      "spriteUrl": "audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 26.56,
+      "spriteEndSec": 51.08,
       "spritePublishedInRepo": true
      }
     }
@@ -1777,9 +1846,9 @@
      "webFile": true,
      "duration": 25.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
-      "spriteStartSec": 50.4,
-      "spriteEndSec": 75.4,
+      "spriteUrl": "audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 51.58,
+      "spriteEndSec": 76.58,
       "spritePublishedInRepo": true
      }
     }
@@ -1835,11 +1904,11 @@
     "ar": {
      "file": "audio/ie/ie-mount-juliet-estate.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
-      "spriteStartSec": 75.4,
-      "spriteEndSec": 103.1,
+      "spriteUrl": "audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 77.08,
+      "spriteEndSec": 104.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1895,11 +1964,11 @@
     "ar": {
      "file": "audio/ie/ie-hayfield-manor.opus",
      "webFile": true,
-     "duration": 26.1,
+     "duration": 26.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
-      "spriteStartSec": 103.1,
-      "spriteEndSec": 129.2,
+      "spriteUrl": "audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 105.26,
+      "spriteEndSec": 131.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1955,11 +2024,11 @@
     "ar": {
      "file": "audio/ie/ie-muckross-park-hotel.opus",
      "webFile": true,
-     "duration": 27.2,
+     "duration": 27.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
-      "spriteStartSec": 129.2,
-      "spriteEndSec": 156.4,
+      "spriteUrl": "audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 131.8,
+      "spriteEndSec": 158.96,
       "spritePublishedInRepo": true
      }
     }
@@ -2015,11 +2084,11 @@
     "ar": {
      "file": "audio/ie/ie-dromoland-castle.opus",
      "webFile": true,
-     "duration": 26.7,
+     "duration": 26.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
-      "spriteStartSec": 156.4,
-      "spriteEndSec": 183.1,
+      "spriteUrl": "audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 159.46,
+      "spriteEndSec": 186.14,
       "spritePublishedInRepo": true
      }
     }
@@ -2075,11 +2144,11 @@
     "ar": {
      "file": "audio/ie/ie-glenlo-abbey.opus",
      "webFile": true,
-     "duration": 25.0,
+     "duration": 24.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
-      "spriteStartSec": 183.1,
-      "spriteEndSec": 208.1,
+      "spriteUrl": "audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 186.64,
+      "spriteEndSec": 211.6,
       "spritePublishedInRepo": true
      }
     }
@@ -2111,7 +2180,14 @@
     "المطبخ: مطبخ أيرلندي معاصر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://media.thebicestercollection.com/3z73vs69pqez/5Pn8Llk1WfIqbNX4FBZ7Dl/caa7b23c9dbb22288af708886eea29bf/Portrait_0002_Midleton_Room_Chapter_One_by_Mickael_Viljanen__photographer_Donal_murphy___copy.jpg?w=750&h=1200&q=80&fm=webp",
+     "author": "www.thebicestercollection.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.thebicestercollection.com/kildare-village/ar/campaign/luxury-holiday-inspiration-in-ireland"
+    }
+   ],
    "sources": [
     {
      "name": "Ireland.com – Michelin's star restaurants in Ireland",
@@ -2134,11 +2210,11 @@
     "ar": {
      "file": "audio/ie/ie-chapter-one-dublin.opus",
      "webFile": true,
-     "duration": 31.4,
+     "duration": 31.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
-      "spriteStartSec": 208.1,
-      "spriteEndSec": 239.5,
+      "spriteUrl": "audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 212.1,
+      "spriteEndSec": 243.46,
       "spritePublishedInRepo": true
      }
     }
@@ -2168,7 +2244,14 @@
     "المطبخ: مطبخ أيرلندي معاصر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://s3.us-east-1.amazonaws.com/uploads.thevendry.co/24989/1698677765914_IMG_20190316_191048.jpg",
+     "author": "thevendry.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://thevendry.com/venue/249123/liath-restaurant-blackrock-ireland/space/146000"
+    }
+   ],
    "sources": [
     {
      "name": "Ireland.com – Michelin's star restaurants in Ireland",
@@ -2191,11 +2274,11 @@
     "ar": {
      "file": "audio/ie/ie-liath-blackrock.opus",
      "webFile": true,
-     "duration": 32.4,
+     "duration": 32.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
-      "spriteStartSec": 239.5,
-      "spriteEndSec": 271.9,
+      "spriteUrl": "audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 243.96,
+      "spriteEndSec": 276.28,
       "spritePublishedInRepo": true
      }
     }
@@ -2255,11 +2338,11 @@
     "ar": {
      "file": "audio/ie/ie-dede-baltimore.opus",
      "webFile": true,
-     "duration": 34.4,
+     "duration": 34.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-3.opus.b64",
-      "spriteStartSec": 271.9,
-      "spriteEndSec": 306.3,
+      "spriteUrl": "audio/sprites/ie-3.opus.b64",
+      "spriteStartSec": 276.78,
+      "spriteEndSec": 311.14,
       "spritePublishedInRepo": true
      }
     }
@@ -2272,9 +2355,9 @@
    "webFile": true,
    "duration": 31.8,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ie-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 31.8,
+    "spriteUrl": "audio/sprites/ie-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 32.1,
     "spritePublishedInRepo": true
    }
   }

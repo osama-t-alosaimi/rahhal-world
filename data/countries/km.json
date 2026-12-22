@@ -177,15 +177,25 @@
     "ar": {
      "file": "audio/km/region-moroni-and-west-grande-comore.opus",
      "webFile": true,
-     "duration": 14.6,
+     "duration": 14.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-1.opus.b64",
-      "spriteStartSec": 36.7,
-      "spriteEndSec": 51.3,
+      "spriteUrl": "audio/sprites/km-1.opus.b64",
+      "spriteStartSec": 37.44,
+      "spriteEndSec": 51.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Golden Tulip Grande Comore Resort & Spa — Office National du Tourisme des Comores – Entités Économiques",
+     "url": "https://comorostourism.com/en/entites-economiques?categorie=1&sort=designation_desc"
+    },
+    {
+     "name": "L'Escale — Standard Abroad – Best Restaurants in Moroni",
+     "url": "https://www.standardabroad.com/comoros/articles/best-restaurants-in-moroni"
+    }
+   ]
   },
   {
    "name": "شمال القمر الكبرى",
@@ -241,15 +251,26 @@
     "ar": {
      "file": "audio/km/region-north-grande-comore.opus",
      "webFile": true,
-     "duration": 10.0,
+     "duration": 9.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-1.opus.b64",
-      "spriteStartSec": 51.3,
-      "spriteEndSec": 61.3,
+      "spriteUrl": "audio/sprites/km-1.opus.b64",
+      "spriteStartSec": 52.46,
+      "spriteEndSec": 62.38,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lac Salé — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Comoros"
+    },
+    {
+     "name": "Mitsamiouli Beach — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mitsamiouli"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "جنوب القمر الكبرى",
@@ -305,15 +326,26 @@
     "ar": {
      "file": "audio/km/region-south-grande-comore.opus",
      "webFile": true,
-     "duration": 10.5,
+     "duration": 10.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-1.opus.b64",
-      "spriteStartSec": 61.3,
-      "spriteEndSec": 71.8,
+      "spriteUrl": "audio/sprites/km-1.opus.b64",
+      "spriteStartSec": 62.88,
+      "spriteEndSec": 73.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Chindini Beach — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chindini"
+    },
+    {
+     "name": "Iconi and Kaviridjeo Palace — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Comoros"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أنجوان الشمالية",
@@ -369,15 +401,22 @@
     "ar": {
      "file": "audio/km/region-north-anjouan.opus",
      "webFile": true,
-     "duration": 9.3,
+     "duration": 9.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-1.opus.b64",
-      "spriteStartSec": 71.8,
-      "spriteEndSec": 81.1,
+      "spriteUrl": "audio/sprites/km-1.opus.b64",
+      "spriteStartSec": 73.86,
+      "spriteEndSec": 83.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Al-Amal Hotel — Office National du Tourisme des Comores – Entités Économiques",
+     "url": "https://comorostourism.com/en/entites-economiques?categorie=1&sort=designation_desc"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أنجوان الشرقية والجنوبية",
@@ -419,15 +458,22 @@
     "ar": {
      "file": "audio/km/region-east-and-south-anjouan.opus",
      "webFile": true,
-     "duration": 10.4,
+     "duration": 10.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-1.opus.b64",
-      "spriteStartSec": 81.1,
-      "spriteEndSec": 91.5,
+      "spriteUrl": "audio/sprites/km-1.opus.b64",
+      "spriteStartSec": 83.64,
+      "spriteEndSec": 94.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Domoni Old Town — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Comoros"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "موهيلي",
@@ -478,13 +524,20 @@
      "webFile": true,
      "duration": 10.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-1.opus.b64",
-      "spriteStartSec": 91.5,
-      "spriteEndSec": 101.7,
+      "spriteUrl": "audio/sprites/km-1.opus.b64",
+      "spriteStartSec": 94.5,
+      "spriteEndSec": 104.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mohéli Laka Lodge — Office National du Tourisme des Comores – Entités Économiques",
+     "url": "https://comorostourism.com/en/entites-economiques?categorie=1&sort=designation_desc"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -544,15 +597,16 @@
     "ar": {
      "file": "audio/km/km-karthala.opus",
      "webFile": true,
-     "duration": 25.8,
+     "duration": 25.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-1.opus.b64",
-      "spriteStartSec": 101.7,
-      "spriteEndSec": 127.5,
+      "spriteUrl": "audio/sprites/km-1.opus.b64",
+      "spriteStartSec": 105.2,
+      "spriteEndSec": 130.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "km-moroni-old-friday-mosque",
@@ -610,11 +664,11 @@
     "ar": {
      "file": "audio/km/km-moroni-old-friday-mosque.opus",
      "webFile": true,
-     "duration": 24.7,
+     "duration": 24.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-1.opus.b64",
-      "spriteStartSec": 127.5,
-      "spriteEndSec": 152.2,
+      "spriteUrl": "audio/sprites/km-1.opus.b64",
+      "spriteStartSec": 131.46,
+      "spriteEndSec": 156.14,
       "spritePublishedInRepo": true
      }
     }
@@ -676,11 +730,11 @@
     "ar": {
      "file": "audio/km/km-moroni-medina.opus",
      "webFile": true,
-     "duration": 22.9,
+     "duration": 22.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-1.opus.b64",
-      "spriteStartSec": 152.2,
-      "spriteEndSec": 175.1,
+      "spriteUrl": "audio/sprites/km-1.opus.b64",
+      "spriteStartSec": 156.64,
+      "spriteEndSec": 179.48,
       "spritePublishedInRepo": true
      }
     }
@@ -742,15 +796,16 @@
     "ar": {
      "file": "audio/km/km-lac-sale.opus",
      "webFile": true,
-     "duration": 23.9,
+     "duration": 23.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-1.opus.b64",
-      "spriteStartSec": 175.1,
-      "spriteEndSec": 199.0,
+      "spriteUrl": "audio/sprites/km-1.opus.b64",
+      "spriteStartSec": 179.98,
+      "spriteEndSec": 203.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "km-mitsamiouli-beach",
@@ -810,13 +865,14 @@
      "webFile": true,
      "duration": 21.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-1.opus.b64",
-      "spriteStartSec": 199.0,
-      "spriteEndSec": 220.0,
+      "spriteUrl": "audio/sprites/km-1.opus.b64",
+      "spriteStartSec": 204.36,
+      "spriteEndSec": 225.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "km-chindini-beach",
@@ -874,15 +930,16 @@
     "ar": {
      "file": "audio/km/km-chindini-beach.opus",
      "webFile": true,
-     "duration": 22.7,
+     "duration": 22.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 22.7,
+      "spriteUrl": "audio/sprites/km-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 22.94,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "km-mutsamudu-medina",
@@ -942,9 +999,9 @@
      "webFile": true,
      "duration": 22.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-2.opus.b64",
-      "spriteStartSec": 22.7,
-      "spriteEndSec": 45.5,
+      "spriteUrl": "audio/sprites/km-2.opus.b64",
+      "spriteStartSec": 23.44,
+      "spriteEndSec": 46.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1006,11 +1063,11 @@
     "ar": {
      "file": "audio/km/km-mutsamudu-citadel.opus",
      "webFile": true,
-     "duration": 22.6,
+     "duration": 22.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-2.opus.b64",
-      "spriteStartSec": 45.5,
-      "spriteEndSec": 68.1,
+      "spriteUrl": "audio/sprites/km-2.opus.b64",
+      "spriteStartSec": 46.74,
+      "spriteEndSec": 69.26,
       "spritePublishedInRepo": true
      }
     }
@@ -1072,11 +1129,11 @@
     "ar": {
      "file": "audio/km/km-domoni.opus",
      "webFile": true,
-     "duration": 22.3,
+     "duration": 22.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-2.opus.b64",
-      "spriteStartSec": 68.1,
-      "spriteEndSec": 90.4,
+      "spriteUrl": "audio/sprites/km-2.opus.b64",
+      "spriteStartSec": 69.76,
+      "spriteEndSec": 92.0,
       "spritePublishedInRepo": true
      }
     }
@@ -1138,15 +1195,16 @@
     "ar": {
      "file": "audio/km/km-nioumachoua.opus",
      "webFile": true,
-     "duration": 21.3,
+     "duration": 21.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-2.opus.b64",
-      "spriteStartSec": 90.4,
-      "spriteEndSec": 111.7,
+      "spriteUrl": "audio/sprites/km-2.opus.b64",
+      "spriteStartSec": 92.5,
+      "spriteEndSec": 113.78,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "km-moheli-park",
@@ -1204,15 +1262,16 @@
     "ar": {
      "file": "audio/km/km-moheli-park.opus",
      "webFile": true,
-     "duration": 25.4,
+     "duration": 25.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-2.opus.b64",
-      "spriteStartSec": 111.7,
-      "spriteEndSec": 137.1,
+      "spriteUrl": "audio/sprites/km-2.opus.b64",
+      "spriteStartSec": 114.28,
+      "spriteEndSec": 139.6,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "km-fomboni",
@@ -1270,15 +1329,16 @@
     "ar": {
      "file": "audio/km/km-fomboni.opus",
      "webFile": true,
-     "duration": 23.6,
+     "duration": 23.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-2.opus.b64",
-      "spriteStartSec": 137.1,
-      "spriteEndSec": 160.7,
+      "spriteUrl": "audio/sprites/km-2.opus.b64",
+      "spriteStartSec": 140.1,
+      "spriteEndSec": 163.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "km-moroni-markets",
@@ -1336,15 +1396,16 @@
     "ar": {
      "file": "audio/km/km-moroni-markets.opus",
      "webFile": true,
-     "duration": 20.1,
+     "duration": 20.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-2.opus.b64",
-      "spriteStartSec": 160.7,
-      "spriteEndSec": 180.8,
+      "spriteUrl": "audio/sprites/km-2.opus.b64",
+      "spriteStartSec": 164.12,
+      "spriteEndSec": 184.16,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "km-iconi",
@@ -1402,15 +1463,16 @@
     "ar": {
      "file": "audio/km/km-iconi.opus",
      "webFile": true,
-     "duration": 25.0,
+     "duration": 24.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-2.opus.b64",
-      "spriteStartSec": 180.8,
-      "spriteEndSec": 205.8,
+      "spriteUrl": "audio/sprites/km-2.opus.b64",
+      "spriteStartSec": 184.66,
+      "spriteEndSec": 209.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "hotels": [
@@ -1436,7 +1498,14 @@
     "ضمن منطقة موروني والقمر الكبرى الغربية",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/0226l12000kzg8cuiF1DE_R_960_660_R5_D.jpg",
+     "author": "www.trip.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.trip.com/hotels/ntsoudjini-hotel-detail-13872182/golden-tulip-grande-comore-moroni-resort-and-spa/"
+    }
+   ],
    "sources": [
     {
      "name": "Office National du Tourisme des Comores – Entités Économiques",
@@ -1457,15 +1526,16 @@
     "ar": {
      "file": "audio/km/km-hotel-golden-tulip.opus",
      "webFile": true,
-     "duration": 30.2,
+     "duration": 30.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-2.opus.b64",
-      "spriteStartSec": 205.8,
-      "spriteEndSec": 236.0,
+      "spriteUrl": "audio/sprites/km-2.opus.b64",
+      "spriteStartSec": 210.08,
+      "spriteEndSec": 240.24,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "km-hotel-retaj",
@@ -1517,15 +1587,16 @@
     "ar": {
      "file": "audio/km/km-hotel-retaj.opus",
      "webFile": true,
-     "duration": 28.1,
+     "duration": 28.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-2.opus.b64",
-      "spriteStartSec": 236.0,
-      "spriteEndSec": 264.1,
+      "spriteUrl": "audio/sprites/km-2.opus.b64",
+      "spriteStartSec": 240.74,
+      "spriteEndSec": 268.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "km-hotel-les-arcades",
@@ -1577,11 +1648,11 @@
     "ar": {
      "file": "audio/km/km-hotel-les-arcades.opus",
      "webFile": true,
-     "duration": 29.2,
+     "duration": 29.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-2.opus.b64",
-      "spriteStartSec": 264.1,
-      "spriteEndSec": 293.3,
+      "spriteUrl": "audio/sprites/km-2.opus.b64",
+      "spriteStartSec": 269.32,
+      "spriteEndSec": 298.48,
       "spritePublishedInRepo": true
      }
     }
@@ -1637,15 +1708,16 @@
     "ar": {
      "file": "audio/km/km-hotel-jardin-paix.opus",
      "webFile": true,
-     "duration": 30.0,
+     "duration": 29.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 30.0,
+      "spriteUrl": "audio/sprites/km-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 30.26,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "km-hotel-al-amal",
@@ -1697,15 +1769,16 @@
     "ar": {
      "file": "audio/km/km-hotel-al-amal.opus",
      "webFile": true,
-     "duration": 31.9,
+     "duration": 31.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-3.opus.b64",
-      "spriteStartSec": 30.0,
-      "spriteEndSec": 61.9,
+      "spriteUrl": "audio/sprites/km-3.opus.b64",
+      "spriteStartSec": 30.76,
+      "spriteEndSec": 62.6,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "km-hotel-laka-lodge",
@@ -1729,7 +1802,14 @@
     "ضمن منطقة موهيلي",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://a.otcdn.com/imglib/roomphotos/5/8/5494/hotel-moheli-laka-lodge-nioumachoua-20240730140502163200.webp",
+     "author": "destinia.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://destinia.com/ko/%ED%98%B8%ED%85%94/%EC%95%84%ED%94%84%EB%A6%AC%EC%B9%B4/%EC%BD%94%EB%AA%A8%EB%A1%9C/nioumachoua/nioumachoua/moheli-laka-lodge/ho-5494955"
+    }
+   ],
    "sources": [
     {
      "name": "Office National du Tourisme des Comores – Entités Économiques",
@@ -1750,15 +1830,16 @@
     "ar": {
      "file": "audio/km/km-hotel-laka-lodge.opus",
      "webFile": true,
-     "duration": 28.9,
+     "duration": 28.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-3.opus.b64",
-      "spriteStartSec": 61.9,
-      "spriteEndSec": 90.8,
+      "spriteUrl": "audio/sprites/km-3.opus.b64",
+      "spriteStartSec": 63.1,
+      "spriteEndSec": 91.94,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "km-hotel-vanilla-lodge",
@@ -1810,15 +1891,16 @@
     "ar": {
      "file": "audio/km/km-hotel-vanilla-lodge.opus",
      "webFile": true,
-     "duration": 27.6,
+     "duration": 27.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-3.opus.b64",
-      "spriteStartSec": 90.8,
-      "spriteEndSec": 118.4,
+      "spriteUrl": "audio/sprites/km-3.opus.b64",
+      "spriteStartSec": 92.44,
+      "spriteEndSec": 120.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -1846,7 +1928,14 @@
     "المطبخ: قمري ومأكولات بحرية",
     "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://api.cloudly.space/resize/cropratio/1920/1080/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvMTY1LzYzLzM1OTk1NTU3LmpwZw==/image.webp",
+     "author": "en.portesdusoleil.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://en.portesdusoleil.com/offers/restaurant-lheritage-by-lescale-chatel-en-3899519/"
+    }
+   ],
    "sources": [
     {
      "name": "Standard Abroad – Best Restaurants in Moroni",
@@ -1869,11 +1958,11 @@
     "ar": {
      "file": "audio/km/km-lescale.opus",
      "webFile": true,
-     "duration": 34.9,
+     "duration": 34.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-3.opus.b64",
-      "spriteStartSec": 118.4,
-      "spriteEndSec": 153.3,
+      "spriteUrl": "audio/sprites/km-3.opus.b64",
+      "spriteStartSec": 120.5,
+      "spriteEndSec": 155.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1903,7 +1992,14 @@
     "المطبخ: فرنسي وأوروبي",
     "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://laptopfriendly.co/images/places/moroni/new-select-restaurant/thumb_new-select-restaurant--under-review.jpg",
+     "author": "laptopfriendly.co",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://laptopfriendly.co/moroni"
+    }
+   ],
    "sources": [
     {
      "name": "Standard Abroad – Best Restaurants in Moroni",
@@ -1926,11 +2022,11 @@
     "ar": {
      "file": "audio/km/km-le-new-select.opus",
      "webFile": true,
-     "duration": 31.9,
+     "duration": 31.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-3.opus.b64",
-      "spriteStartSec": 153.3,
-      "spriteEndSec": 185.2,
+      "spriteUrl": "audio/sprites/km-3.opus.b64",
+      "spriteStartSec": 155.84,
+      "spriteEndSec": 187.68,
       "spritePublishedInRepo": true
      }
     }
@@ -1960,7 +2056,14 @@
     "المطبخ: قمري وعالمي",
     "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://media.evendo.com/locations-resized/RestaurantImages/1200x630/d3c0011b-2568-42e3-8986-aa07c4c69aa2",
+     "author": "evendo.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://evendo.com/locations/comoros/itsandra/restaurant/restaurant-grill-le-coraya/best-experiences"
+    }
+   ],
    "sources": [
     {
      "name": "Standard Abroad – Best Restaurants in Moroni",
@@ -1983,26 +2086,28 @@
     "ar": {
      "file": "audio/km/km-le-coraya.opus",
      "webFile": true,
-     "duration": 35.5,
+     "duration": 35.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-3.opus.b64",
-      "spriteStartSec": 185.2,
-      "spriteEndSec": 220.7,
+      "spriteUrl": "audio/sprites/km-3.opus.b64",
+      "spriteStartSec": 188.18,
+      "spriteEndSec": 223.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "imageNote": "الصورة الحالية مكسورة (404 من media.evendo.com، فُحص 2026-12-21) ولا بديل موثق في ملف الإصلاحات؛ المكان باقٍ ظاهراً بانتظار صورة موثقة/قرار اسامه.",
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/km/country.opus",
    "webFile": true,
-   "duration": 36.7,
+   "duration": 36.64,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/km-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 36.7,
+    "spriteUrl": "audio/sprites/km-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 36.94,
     "spritePublishedInRepo": true
    }
   }

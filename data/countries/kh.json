@@ -170,15 +170,34 @@
     "ar": {
      "file": "audio/kh/region-phnom-penh.opus",
      "webFile": true,
-     "duration": 8.8,
+     "duration": 8.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 33.5,
-      "spriteEndSec": 42.3,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 34.28,
+      "spriteEndSec": 43.12,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Raffles Hotel Le Royal — Raffles – Le Royal",
+     "url": "https://www.raffles.com/phnom-penh/"
+    },
+    {
+     "name": "Rosewood Phnom Penh — Rosewood – Phnom Penh",
+     "url": "https://www.rosewoodhotels.com/en/phnom-penh"
+    },
+    {
+     "name": "Sofitel Phnom Penh Phokeethra — Sofitel – Phnom Penh",
+     "url": "https://all.accor.com/hotel/6526/index.en.shtml"
+    },
+    {
+     "name": "Malis Restaurant — Malis – official",
+     "url": "https://malis-restaurant.com/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "سييم ريب",
@@ -227,15 +246,34 @@
     "ar": {
      "file": "audio/kh/region-siem-reap.opus",
      "webFile": true,
-     "duration": 7.2,
+     "duration": 7.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 42.3,
-      "spriteEndSec": 49.5,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 43.62,
+      "spriteEndSec": 50.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Park Hyatt Siem Reap — Hyatt – Park Hyatt Siem Reap",
+     "url": "https://www.hyatt.com/park-hyatt/en-US/repph-park-hyatt-siem-reap"
+    },
+    {
+     "name": "Raffles Grand Hotel d'Angkor — Raffles – Grand Hotel d'Angkor",
+     "url": "https://www.raffles.com/siem-reap/"
+    },
+    {
+     "name": "Shinta Mani Angkor — Shinta Mani – official",
+     "url": "https://shintamani.com/angkor/"
+    },
+    {
+     "name": "Cuisine Wat Damnak — Cuisine Wat Damnak – official",
+     "url": "https://www.cuisinewatdamnak.com/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "برياه فيهير",
@@ -279,13 +317,24 @@
      "webFile": true,
      "duration": 8.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 49.5,
-      "spriteEndSec": 58.1,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 51.36,
+      "spriteEndSec": 59.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Preah Vihear Temple — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Preah_Vihear"
+    },
+    {
+     "name": "Koh Ker — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Koh_Ker"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "كامبوت",
@@ -322,13 +371,20 @@
      "webFile": true,
      "duration": 7.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 58.1,
-      "spriteEndSec": 65.3,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 60.46,
+      "spriteEndSec": 67.66,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Bokor Hill Station — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bokor_Hill_Station"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "برياه سيهانوك",
@@ -365,13 +421,20 @@
      "webFile": true,
      "duration": 7.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 65.3,
-      "spriteEndSec": 73.1,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 68.16,
+      "spriteEndSec": 75.96,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Song Saa Private Island — Song Saa – official",
+     "url": "https://songsaa.com/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "كراتيه",
@@ -406,15 +469,22 @@
     "ar": {
      "file": "audio/kh/region-kratie.opus",
      "webFile": true,
-     "duration": 7.3,
+     "duration": 7.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 73.1,
-      "spriteEndSec": 80.4,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 76.46,
+      "spriteEndSec": 83.78,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Kratie Irrawaddy Dolphins — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Irrawaddy_dolphin"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "راتاناكيري",
@@ -449,15 +519,22 @@
     "ar": {
      "file": "audio/kh/region-ratanakiri.opus",
      "webFile": true,
-     "duration": 7.3,
+     "duration": 7.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 80.4,
-      "spriteEndSec": 87.7,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 84.28,
+      "spriteEndSec": 91.56,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Yeak Laom Lake — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Yeak_Laom"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "باتامبانغ",
@@ -499,15 +576,30 @@
     "ar": {
      "file": "audio/kh/region-battambang.opus",
      "webFile": true,
-     "duration": 7.2,
+     "duration": 7.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 87.7,
-      "spriteEndSec": 94.9,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 92.06,
+      "spriteEndSec": 99.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — UNESCO – Cambodia",
+     "url": "https://whc.unesco.org/en/statesparties/kh"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Tourism Cambodia – official",
+     "url": "https://www.tourismcambodia.com/"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Wikipedia – Cambodia",
+     "url": "https://en.wikipedia.org/wiki/Cambodia"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -569,9 +661,9 @@
      "webFile": true,
      "duration": 21.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 94.9,
-      "spriteEndSec": 116.3,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 99.8,
+      "spriteEndSec": 121.2,
       "spritePublishedInRepo": true
      }
     }
@@ -633,11 +725,11 @@
     "ar": {
      "file": "audio/kh/kh-bayon.opus",
      "webFile": true,
-     "duration": 19.9,
+     "duration": 19.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 116.3,
-      "spriteEndSec": 136.2,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 121.7,
+      "spriteEndSec": 141.62,
       "spritePublishedInRepo": true
      }
     }
@@ -699,11 +791,11 @@
     "ar": {
      "file": "audio/kh/kh-ta-prohm.opus",
      "webFile": true,
-     "duration": 20.6,
+     "duration": 20.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 136.2,
-      "spriteEndSec": 156.8,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 142.12,
+      "spriteEndSec": 162.68,
       "spritePublishedInRepo": true
      }
     }
@@ -765,11 +857,11 @@
     "ar": {
      "file": "audio/kh/kh-banteay-srei.opus",
      "webFile": true,
-     "duration": 20.0,
+     "duration": 20.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 156.8,
-      "spriteEndSec": 176.8,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 163.18,
+      "spriteEndSec": 183.22,
       "spritePublishedInRepo": true
      }
     }
@@ -831,11 +923,11 @@
     "ar": {
      "file": "audio/kh/kh-royal-palace-phnom-penh.opus",
      "webFile": true,
-     "duration": 22.3,
+     "duration": 22.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 176.8,
-      "spriteEndSec": 199.1,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 183.72,
+      "spriteEndSec": 206.0,
       "spritePublishedInRepo": true
      }
     }
@@ -897,11 +989,11 @@
     "ar": {
      "file": "audio/kh/kh-silver-pagoda.opus",
      "webFile": true,
-     "duration": 22.4,
+     "duration": 22.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 199.1,
-      "spriteEndSec": 221.5,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 206.5,
+      "spriteEndSec": 228.94,
       "spritePublishedInRepo": true
      }
     }
@@ -963,11 +1055,11 @@
     "ar": {
      "file": "audio/kh/kh-wat-phnom.opus",
      "webFile": true,
-     "duration": 17.6,
+     "duration": 17.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 221.5,
-      "spriteEndSec": 239.1,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 229.44,
+      "spriteEndSec": 247.08,
       "spritePublishedInRepo": true
      }
     }
@@ -1029,11 +1121,11 @@
     "ar": {
      "file": "audio/kh/kh-national-museum-cambodia.opus",
      "webFile": true,
-     "duration": 19.6,
+     "duration": 19.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 239.1,
-      "spriteEndSec": 258.7,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 247.58,
+      "spriteEndSec": 267.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1097,9 +1189,9 @@
      "webFile": true,
      "duration": 21.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-      "spriteStartSec": 258.7,
-      "spriteEndSec": 280.1,
+      "spriteUrl": "audio/sprites/kh-1.opus.b64",
+      "spriteStartSec": 267.72,
+      "spriteEndSec": 289.12,
       "spritePublishedInRepo": true
      }
     }
@@ -1161,11 +1253,11 @@
     "ar": {
      "file": "audio/kh/kh-choeung-ek.opus",
      "webFile": true,
-     "duration": 22.3,
+     "duration": 22.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 22.3,
+      "spriteUrl": "audio/sprites/kh-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 22.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1210,7 +1302,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Preah_Vihear_Temple"
+     "url": "https://en.wikipedia.org/wiki/Preah_Vihear"
     }
    ],
    "stars": null,
@@ -1229,9 +1321,9 @@
      "webFile": true,
      "duration": 21.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-2.opus.b64",
-      "spriteStartSec": 22.3,
-      "spriteEndSec": 43.5,
+      "spriteUrl": "audio/sprites/kh-2.opus.b64",
+      "spriteStartSec": 23.12,
+      "spriteEndSec": 44.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1287,11 +1379,11 @@
     "ar": {
      "file": "audio/kh/kh-koh-ker.opus",
      "webFile": true,
-     "duration": 19.6,
+     "duration": 19.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-2.opus.b64",
-      "spriteStartSec": 43.5,
-      "spriteEndSec": 63.1,
+      "spriteUrl": "audio/sprites/kh-2.opus.b64",
+      "spriteStartSec": 44.82,
+      "spriteEndSec": 64.38,
       "spritePublishedInRepo": true
      }
     }
@@ -1353,11 +1445,11 @@
     "ar": {
      "file": "audio/kh/kh-bokor-hill.opus",
      "webFile": true,
-     "duration": 21.4,
+     "duration": 21.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-2.opus.b64",
-      "spriteStartSec": 63.1,
-      "spriteEndSec": 84.5,
+      "spriteUrl": "audio/sprites/kh-2.opus.b64",
+      "spriteStartSec": 64.88,
+      "spriteEndSec": 86.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1419,11 +1511,11 @@
     "ar": {
      "file": "audio/kh/kh-koh-rong.opus",
      "webFile": true,
-     "duration": 17.6,
+     "duration": 17.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-2.opus.b64",
-      "spriteStartSec": 84.5,
-      "spriteEndSec": 102.1,
+      "spriteUrl": "audio/sprites/kh-2.opus.b64",
+      "spriteStartSec": 86.74,
+      "spriteEndSec": 104.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1485,11 +1577,11 @@
     "ar": {
      "file": "audio/kh/kh-kratie-dolphins.opus",
      "webFile": true,
-     "duration": 20.6,
+     "duration": 20.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-2.opus.b64",
-      "spriteStartSec": 102.1,
-      "spriteEndSec": 122.7,
+      "spriteUrl": "audio/sprites/kh-2.opus.b64",
+      "spriteStartSec": 104.8,
+      "spriteEndSec": 125.44,
       "spritePublishedInRepo": true
      }
     }
@@ -1551,11 +1643,11 @@
     "ar": {
      "file": "audio/kh/kh-yeak-laom.opus",
      "webFile": true,
-     "duration": 21.4,
+     "duration": 21.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-2.opus.b64",
-      "spriteStartSec": 122.7,
-      "spriteEndSec": 144.1,
+      "spriteUrl": "audio/sprites/kh-2.opus.b64",
+      "spriteStartSec": 125.94,
+      "spriteEndSec": 147.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1613,11 +1705,11 @@
     "ar": {
      "file": "audio/kh/kh-raffles-le-royal.opus",
      "webFile": true,
-     "duration": 29.9,
+     "duration": 29.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-2.opus.b64",
-      "spriteStartSec": 144.1,
-      "spriteEndSec": 174.0,
+      "spriteUrl": "audio/sprites/kh-2.opus.b64",
+      "spriteStartSec": 147.8,
+      "spriteEndSec": 177.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1645,7 +1737,14 @@
     "ضمن منطقة بنوم بنه",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://i.travelapi.com/lodging/18000000/17180000/17171500/17171429/41d948cf_z.jpg",
+     "author": "www.klook.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.klook.com/hotels/detail/488355-rosewood-phnom-penh/"
+    }
+   ],
    "sources": [
     {
      "name": "Rosewood – Phnom Penh",
@@ -1666,11 +1765,11 @@
     "ar": {
      "file": "audio/kh/kh-rosewood-phnom-penh.opus",
      "webFile": true,
-     "duration": 32.1,
+     "duration": 32.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-2.opus.b64",
-      "spriteStartSec": 174.0,
-      "spriteEndSec": 206.1,
+      "spriteUrl": "audio/sprites/kh-2.opus.b64",
+      "spriteStartSec": 178.22,
+      "spriteEndSec": 210.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1698,7 +1797,14 @@
     "ضمن منطقة بنوم بنه",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.sofitel-phnompenh-phokeethra.com/wp-content/uploads/sites/90/2022/05/FinalHOME-1500x690.png",
+     "author": "www.sofitel-phnompenh-phokeethra.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.sofitel-phnompenh-phokeethra.com/"
+    }
+   ],
    "sources": [
     {
      "name": "Sofitel – Phnom Penh",
@@ -1719,11 +1825,11 @@
     "ar": {
      "file": "audio/kh/kh-sofitel-phnom-penh.opus",
      "webFile": true,
-     "duration": 30.0,
+     "duration": 29.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-2.opus.b64",
-      "spriteStartSec": 206.1,
-      "spriteEndSec": 236.1,
+      "spriteUrl": "audio/sprites/kh-2.opus.b64",
+      "spriteStartSec": 210.8,
+      "spriteEndSec": 240.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1751,7 +1857,14 @@
     "ضمن منطقة سييم ريب",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.classictravel.com/Content/Pictures/Hotels/HY/29855/Park-Hyatt-Siem-Reap-Facade-Book-on-ClassicTravel-com-crop-1092x0.jpg",
+     "author": "www.classictravel.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.classictravel.com/hotels/park-hyatt-siem-reap?agent=Maya"
+    }
+   ],
    "sources": [
     {
      "name": "Hyatt – Park Hyatt Siem Reap",
@@ -1774,9 +1887,9 @@
      "webFile": true,
      "duration": 29.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-2.opus.b64",
-      "spriteStartSec": 236.1,
-      "spriteEndSec": 265.1,
+      "spriteUrl": "audio/sprites/kh-2.opus.b64",
+      "spriteStartSec": 241.26,
+      "spriteEndSec": 270.26,
       "spritePublishedInRepo": true
      }
     }
@@ -1832,11 +1945,11 @@
     "ar": {
      "file": "audio/kh/kh-raffles-grand-angkor.opus",
      "webFile": true,
-     "duration": 30.7,
+     "duration": 30.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-2.opus.b64",
-      "spriteStartSec": 265.1,
-      "spriteEndSec": 295.8,
+      "spriteUrl": "audio/sprites/kh-2.opus.b64",
+      "spriteStartSec": 270.76,
+      "spriteEndSec": 301.44,
       "spritePublishedInRepo": true
      }
     }
@@ -1864,7 +1977,14 @@
     "ضمن منطقة سييم ريب",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.cfmedia.vfmleonardo.com/imageRepo/7/0/150/287/836/Shinta_Mani_Angkor_18_O.jpg",
+     "author": "www.businesstravelnews.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.businesstravelnews.com/Hotels/Surin-Thailand?cmp=1&pg=14"
+    }
+   ],
    "sources": [
     {
      "name": "Shinta Mani – official",
@@ -1887,9 +2007,9 @@
      "webFile": true,
      "duration": 28.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 28.8,
+      "spriteUrl": "audio/sprites/kh-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 29.1,
       "spritePublishedInRepo": true
      }
     }
@@ -1917,7 +2037,14 @@
     "ضمن منطقة برياه سيهانوك",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://designverse-files.oss-cn-shanghai.aliyuncs.com/7371bbdc2294469a443e.jpg",
+     "author": "www.designverse.com.cn",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.designverse.com.cn/en/article/space/451597"
+    }
+   ],
    "sources": [
     {
      "name": "Song Saa – official",
@@ -1938,11 +2065,11 @@
     "ar": {
      "file": "audio/kh/kh-song-saa.opus",
      "webFile": true,
-     "duration": 30.2,
+     "duration": 30.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-3.opus.b64",
-      "spriteStartSec": 28.8,
-      "spriteEndSec": 59.0,
+      "spriteUrl": "audio/sprites/kh-3.opus.b64",
+      "spriteStartSec": 29.6,
+      "spriteEndSec": 59.76,
       "spritePublishedInRepo": true
      }
     }
@@ -2004,11 +2131,11 @@
     "ar": {
      "file": "audio/kh/kh-malis-phnom-penh.opus",
      "webFile": true,
-     "duration": 26.0,
+     "duration": 26.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-3.opus.b64",
-      "spriteStartSec": 59.0,
-      "spriteEndSec": 85.0,
+      "spriteUrl": "audio/sprites/kh-3.opus.b64",
+      "spriteStartSec": 60.26,
+      "spriteEndSec": 86.3,
       "spritePublishedInRepo": true
      }
     }
@@ -2038,7 +2165,14 @@
     "مطبخ خميري",
     "يُنصح بالتحقق من ساعات العمل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cambodiatravel.com/images/2020/12/romdeng-restaurant-phnom-penh.jpg",
+     "author": "cambodiatravel.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://cambodiatravel.com/best-restaurants-in-phnom-penh/"
+    }
+   ],
    "sources": [
     {
      "name": "Romdeng – official",
@@ -2061,11 +2195,11 @@
     "ar": {
      "file": "audio/kh/kh-romdeng.opus",
      "webFile": true,
-     "duration": 27.5,
+     "duration": 27.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-3.opus.b64",
-      "spriteStartSec": 85.0,
-      "spriteEndSec": 112.5,
+      "spriteUrl": "audio/sprites/kh-3.opus.b64",
+      "spriteStartSec": 86.8,
+      "spriteEndSec": 114.28,
       "spritePublishedInRepo": true
      }
     }
@@ -2095,7 +2229,14 @@
     "مطبخ خميري حديث",
     "يُنصح بالتحقق من ساعات العمل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.holidify.com/images/cmsuploads/compressed/CuisineWatDamnak_20200303172645.jpg",
+     "author": "www.holidify.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.holidify.com/pages/restaurants-in-siem-reap-4057.html"
+    }
+   ],
    "sources": [
     {
      "name": "Cuisine Wat Damnak – official",
@@ -2118,11 +2259,11 @@
     "ar": {
      "file": "audio/kh/kh-cuisine-wat-damnak.opus",
      "webFile": true,
-     "duration": 28.7,
+     "duration": 28.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-3.opus.b64",
-      "spriteStartSec": 112.5,
-      "spriteEndSec": 141.2,
+      "spriteUrl": "audio/sprites/kh-3.opus.b64",
+      "spriteStartSec": 114.78,
+      "spriteEndSec": 143.5,
       "spritePublishedInRepo": true
      }
     }
@@ -2133,11 +2274,11 @@
   "ar": {
    "file": "audio/kh/country.opus",
    "webFile": true,
-   "duration": 33.5,
+   "duration": 33.48,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kh-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 33.5,
+    "spriteUrl": "audio/sprites/kh-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 33.78,
     "spritePublishedInRepo": true
    }
   }

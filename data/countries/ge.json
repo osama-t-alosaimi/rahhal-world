@@ -179,13 +179,32 @@
      "webFile": true,
      "duration": 9.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
-      "spriteStartSec": 32.3,
-      "spriteEndSec": 41.7,
+      "spriteUrl": "audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 33.08,
+      "spriteEndSec": 42.48,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Rooms Hotel Tbilisi — Official hotel",
+     "url": "https://roomshotels.com/hotel/rooms-hotel-tbilisi/"
+    },
+    {
+     "name": "Stamba Hotel — Official hotel",
+     "url": "https://stambahotel.com/"
+    },
+    {
+     "name": "Tbilisi Marriott Hotel — Official hotel",
+     "url": "https://www.marriott.com/en-us/hotels/tbsmc-tbilisi-marriott-hotel/overview/"
+    },
+    {
+     "name": "Radisson Blu Iveria Hotel — Official hotel",
+     "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-tbilisi-iveria"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "متسخيتا-متيانيتي",
@@ -241,15 +260,22 @@
     "ar": {
      "file": "audio/ge/region-mtskheta-mtianeti.opus",
      "webFile": true,
-     "duration": 9.9,
+     "duration": 9.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
-      "spriteStartSec": 41.7,
-      "spriteEndSec": 51.6,
+      "spriteUrl": "audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 42.98,
+      "spriteEndSec": 52.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Rooms Hotel Kazbegi — Official hotel",
+     "url": "https://roomshotels.com/hotel/rooms-hotel-kazbegi/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "كاخيتي",
@@ -307,13 +333,20 @@
      "webFile": true,
      "duration": 9.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
-      "spriteStartSec": 51.6,
-      "spriteEndSec": 60.8,
+      "spriteUrl": "audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 53.32,
+      "spriteEndSec": 62.52,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lopota Lake Resort & Spa — Official hotel",
+     "url": "https://lopota.ge/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "ساميتسخه-جافاخيتي",
@@ -369,15 +402,26 @@
     "ar": {
      "file": "audio/ge/region-samtskhe-javakheti.opus",
      "webFile": true,
-     "duration": 8.7,
+     "duration": 8.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
-      "spriteStartSec": 60.8,
-      "spriteEndSec": 69.5,
+      "spriteUrl": "audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 63.02,
+      "spriteEndSec": 71.66,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Vardzia — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vardzia"
+    },
+    {
+     "name": "Rabati Castle — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Akhaltsikhe_Castle"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "شيدا كارتلي",
@@ -433,15 +477,22 @@
     "ar": {
      "file": "audio/ge/region-shida-kartli.opus",
      "webFile": true,
-     "duration": 9.3,
+     "duration": 9.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
-      "spriteStartSec": 69.5,
-      "spriteEndSec": 78.8,
+      "spriteUrl": "audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 72.16,
+      "spriteEndSec": 81.4,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Uplistsikhe — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Uplistsikhe"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "إيميريتي",
@@ -497,15 +548,22 @@
     "ar": {
      "file": "audio/ge/region-imereti.opus",
      "webFile": true,
-     "duration": 9.3,
+     "duration": 9.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
-      "spriteStartSec": 78.8,
-      "spriteEndSec": 88.1,
+      "spriteUrl": "audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 81.9,
+      "spriteEndSec": 91.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Prometheus Cave — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tsqaltubo"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أجارا",
@@ -561,15 +619,22 @@
     "ar": {
      "file": "audio/ge/region-adjara.opus",
      "webFile": true,
-     "duration": 8.6,
+     "duration": 8.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
-      "spriteStartSec": 88.1,
-      "spriteEndSec": 96.7,
+      "spriteUrl": "audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 91.64,
+      "spriteEndSec": 100.16,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hilton Batumi — Official hotel",
+     "url": "https://www.hilton.com/en/hotels/bushihi-hilton-batumi/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "ساميغريلو-زيمو سفانيتي",
@@ -625,15 +690,22 @@
     "ar": {
      "file": "audio/ge/region-samegrelo-zemo-svaneti.opus",
      "webFile": true,
-     "duration": 9.3,
+     "duration": 9.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
-      "spriteStartSec": 96.7,
-      "spriteEndSec": 106.0,
+      "spriteUrl": "audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 100.66,
+      "spriteEndSec": 109.94,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ushguli — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ushguli"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -693,11 +765,11 @@
     "ar": {
      "file": "audio/ge/ge-narikala.opus",
      "webFile": true,
-     "duration": 17.2,
+     "duration": 17.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
-      "spriteStartSec": 106.0,
-      "spriteEndSec": 123.2,
+      "spriteUrl": "audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 110.44,
+      "spriteEndSec": 127.6,
       "spritePublishedInRepo": true
      }
     }
@@ -761,9 +833,9 @@
      "webFile": true,
      "duration": 19.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
-      "spriteStartSec": 123.2,
-      "spriteEndSec": 143.0,
+      "spriteUrl": "audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 128.1,
+      "spriteEndSec": 147.9,
       "spritePublishedInRepo": true
      }
     }
@@ -825,11 +897,11 @@
     "ar": {
      "file": "audio/ge/ge-sameba-cathedral.opus",
      "webFile": true,
-     "duration": 16.3,
+     "duration": 16.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
-      "spriteStartSec": 143.0,
-      "spriteEndSec": 159.3,
+      "spriteUrl": "audio/sprites/ge-1.opus.b64",
+      "spriteStartSec": 148.4,
+      "spriteEndSec": 164.64,
       "spritePublishedInRepo": true
      }
     }
@@ -893,9 +965,9 @@
      "webFile": true,
      "duration": 17.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 17.0,
+      "spriteUrl": "audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 17.3,
       "spritePublishedInRepo": true
      }
     }
@@ -957,11 +1029,11 @@
     "ar": {
      "file": "audio/ge/ge-jvari-monastery.opus",
      "webFile": true,
-     "duration": 18.8,
+     "duration": 18.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
-      "spriteStartSec": 17.0,
-      "spriteEndSec": 35.8,
+      "spriteUrl": "audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 17.8,
+      "spriteEndSec": 36.52,
       "spritePublishedInRepo": true
      }
     }
@@ -1023,11 +1095,11 @@
     "ar": {
      "file": "audio/ge/ge-gergeti-trinity.opus",
      "webFile": true,
-     "duration": 18.1,
+     "duration": 18.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
-      "spriteStartSec": 35.8,
-      "spriteEndSec": 53.9,
+      "spriteUrl": "audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 37.02,
+      "spriteEndSec": 55.06,
       "spritePublishedInRepo": true
      }
     }
@@ -1091,9 +1163,9 @@
      "webFile": true,
      "duration": 17.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
-      "spriteStartSec": 53.9,
-      "spriteEndSec": 70.9,
+      "spriteUrl": "audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 55.56,
+      "spriteEndSec": 72.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1155,11 +1227,11 @@
     "ar": {
      "file": "audio/ge/ge-uplistsikhe.opus",
      "webFile": true,
-     "duration": 17.6,
+     "duration": 17.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
-      "spriteStartSec": 70.9,
-      "spriteEndSec": 88.5,
+      "spriteUrl": "audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 73.06,
+      "spriteEndSec": 90.58,
       "spritePublishedInRepo": true
      }
     }
@@ -1221,11 +1293,11 @@
     "ar": {
      "file": "audio/ge/ge-vardzia.opus",
      "webFile": true,
-     "duration": 17.3,
+     "duration": 17.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
-      "spriteStartSec": 88.5,
-      "spriteEndSec": 105.8,
+      "spriteUrl": "audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 91.08,
+      "spriteEndSec": 108.36,
       "spritePublishedInRepo": true
      }
     }
@@ -1287,11 +1359,11 @@
     "ar": {
      "file": "audio/ge/ge-rabati-castle.opus",
      "webFile": true,
-     "duration": 18.2,
+     "duration": 18.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
-      "spriteStartSec": 105.8,
-      "spriteEndSec": 124.0,
+      "spriteUrl": "audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 108.86,
+      "spriteEndSec": 126.98,
       "spritePublishedInRepo": true
      }
     }
@@ -1353,11 +1425,11 @@
     "ar": {
      "file": "audio/ge/ge-prometheus-cave.opus",
      "webFile": true,
-     "duration": 15.0,
+     "duration": 14.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
-      "spriteStartSec": 124.0,
-      "spriteEndSec": 139.0,
+      "spriteUrl": "audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 127.48,
+      "spriteEndSec": 142.4,
       "spritePublishedInRepo": true
      }
     }
@@ -1419,11 +1491,11 @@
     "ar": {
      "file": "audio/ge/ge-batumi-boulevard.opus",
      "webFile": true,
-     "duration": 18.9,
+     "duration": 18.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
-      "spriteStartSec": 139.0,
-      "spriteEndSec": 157.9,
+      "spriteUrl": "audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 142.9,
+      "spriteEndSec": 161.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1485,11 +1557,11 @@
     "ar": {
      "file": "audio/ge/ge-ushguli.opus",
      "webFile": true,
-     "duration": 19.5,
+     "duration": 19.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
-      "spriteStartSec": 157.9,
-      "spriteEndSec": 177.4,
+      "spriteUrl": "audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 162.24,
+      "spriteEndSec": 181.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1551,11 +1623,11 @@
     "ar": {
      "file": "audio/ge/ge-sighnaghi.opus",
      "webFile": true,
-     "duration": 17.8,
+     "duration": 17.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
-      "spriteStartSec": 177.4,
-      "spriteEndSec": 195.2,
+      "spriteUrl": "audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 182.22,
+      "spriteEndSec": 199.98,
       "spritePublishedInRepo": true
      }
     }
@@ -1619,9 +1691,9 @@
      "webFile": true,
      "duration": 17.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-2.opus.b64",
-      "spriteStartSec": 195.2,
-      "spriteEndSec": 212.4,
+      "spriteUrl": "audio/sprites/ge-2.opus.b64",
+      "spriteStartSec": 200.48,
+      "spriteEndSec": 217.68,
       "spritePublishedInRepo": true
      }
     }
@@ -1679,15 +1751,16 @@
     "ar": {
      "file": "audio/ge/ge-rooms-tbilisi.opus",
      "webFile": true,
-     "duration": 25.0,
+     "duration": 24.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 25.0,
+      "spriteUrl": "audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 25.22,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "ge-stamba-hotel",
@@ -1741,13 +1814,14 @@
      "webFile": true,
      "duration": 24.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
-      "spriteStartSec": 25.0,
-      "spriteEndSec": 49.0,
+      "spriteUrl": "audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 25.72,
+      "spriteEndSec": 49.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "ge-tbilisi-marriott",
@@ -1799,11 +1873,11 @@
     "ar": {
      "file": "audio/ge/ge-tbilisi-marriott.opus",
      "webFile": true,
-     "duration": 22.8,
+     "duration": 22.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
-      "spriteStartSec": 49.0,
-      "spriteEndSec": 71.8,
+      "spriteUrl": "audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 50.22,
+      "spriteEndSec": 72.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1859,11 +1933,11 @@
     "ar": {
      "file": "audio/ge/ge-radisson-blu-iveria.opus",
      "webFile": true,
-     "duration": 24.6,
+     "duration": 24.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
-      "spriteStartSec": 71.8,
-      "spriteEndSec": 96.4,
+      "spriteUrl": "audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 73.44,
+      "spriteEndSec": 97.96,
       "spritePublishedInRepo": true
      }
     }
@@ -1919,11 +1993,11 @@
     "ar": {
      "file": "audio/ge/ge-rooms-kazbegi.opus",
      "webFile": true,
-     "duration": 26.8,
+     "duration": 26.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
-      "spriteStartSec": 96.4,
-      "spriteEndSec": 123.2,
+      "spriteUrl": "audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 98.46,
+      "spriteEndSec": 125.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1981,9 +2055,9 @@
      "webFile": true,
      "duration": 22.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
-      "spriteStartSec": 123.2,
-      "spriteEndSec": 145.2,
+      "spriteUrl": "audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 125.72,
+      "spriteEndSec": 147.72,
       "spritePublishedInRepo": true
      }
     }
@@ -2039,15 +2113,16 @@
     "ar": {
      "file": "audio/ge/ge-lopota-lake-resort.opus",
      "webFile": true,
-     "duration": 24.7,
+     "duration": 24.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
-      "spriteStartSec": 145.2,
-      "spriteEndSec": 169.9,
+      "spriteUrl": "audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 148.22,
+      "spriteEndSec": 172.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -2105,15 +2180,16 @@
     "ar": {
      "file": "audio/ge/ge-barbarestan.opus",
      "webFile": true,
-     "duration": 25.1,
+     "duration": 25.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
-      "spriteStartSec": 169.9,
-      "spriteEndSec": 195.0,
+      "spriteUrl": "audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 173.36,
+      "spriteEndSec": 198.4,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "ge-shavi-lomi",
@@ -2169,11 +2245,11 @@
     "ar": {
      "file": "audio/ge/ge-shavi-lomi.opus",
      "webFile": true,
-     "duration": 24.0,
+     "duration": 23.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
-      "spriteStartSec": 195.0,
-      "spriteEndSec": 219.0,
+      "spriteUrl": "audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 198.9,
+      "spriteEndSec": 222.86,
       "spritePublishedInRepo": true
      }
     }
@@ -2233,26 +2309,27 @@
     "ar": {
      "file": "audio/ge/ge-cafe-littera.opus",
      "webFile": true,
-     "duration": 24.1,
+     "duration": 24.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-3.opus.b64",
-      "spriteStartSec": 219.0,
-      "spriteEndSec": 243.1,
+      "spriteUrl": "audio/sprites/ge-3.opus.b64",
+      "spriteStartSec": 223.36,
+      "spriteEndSec": 247.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/ge/country.opus",
    "webFile": true,
-   "duration": 32.3,
+   "duration": 32.28,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ge-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 32.3,
+    "spriteUrl": "audio/sprites/ge-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 32.58,
     "spritePublishedInRepo": true
    }
   }

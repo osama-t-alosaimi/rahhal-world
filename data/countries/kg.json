@@ -156,15 +156,34 @@
     "ar": {
      "file": "audio/kg/region-bishkek.opus",
      "webFile": true,
-     "duration": 6.7,
+     "duration": 6.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 21.9,
-      "spriteEndSec": 28.6,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 22.72,
+      "spriteEndSec": 29.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hyatt Regency Bishkek — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Hyatt%20Regency%20Bishkek%20Bishkek"
+    },
+    {
+     "name": "Orion Hotel Bishkek — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Orion%20Hotel%20Bishkek%20Bishkek"
+    },
+    {
+     "name": "Jannat Regency Hotel — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Jannat%20Regency%20Hotel%20Bishkek"
+    },
+    {
+     "name": "Park Hotel Bishkek — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Park%20Hotel%20Bishkek%20Bishkek"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "تشوي",
@@ -206,15 +225,26 @@
     "ar": {
      "file": "audio/kg/region-chuy.opus",
      "webFile": true,
-     "duration": 6.0,
+     "duration": 5.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 28.6,
-      "spriteEndSec": 34.6,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 29.94,
+      "spriteEndSec": 35.9,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Burana Tower — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Burana_Tower"
+    },
+    {
+     "name": "Ala Archa National Park — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ala-Archa_Nature_Park"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "إيسيك كول",
@@ -270,15 +300,26 @@
     "ar": {
      "file": "audio/kg/region-issyk-kul.opus",
      "webFile": true,
-     "duration": 6.0,
+     "duration": 6.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 34.6,
-      "spriteEndSec": 40.6,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 36.4,
+      "spriteEndSec": 42.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Karven Four Seasons — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Karven%20Four%20Seasons%20Cholpon-Ata"
+    },
+    {
+     "name": "Kapriz Issyk-Kul Resort — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Kapriz%20Issyk-Kul%20Resort%20Bosteri"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أوش",
@@ -320,15 +361,22 @@
     "ar": {
      "file": "audio/kg/region-osh.opus",
      "webFile": true,
-     "duration": 6.1,
+     "duration": 6.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 40.6,
-      "spriteEndSec": 46.7,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 42.94,
+      "spriteEndSec": 49.06,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Classic Hotel Osh — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Classic%20Hotel%20Osh%20Osh"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "نارين",
@@ -377,15 +425,30 @@
     "ar": {
      "file": "audio/kg/region-naryn.opus",
      "webFile": true,
-     "duration": 6.0,
+     "duration": 6.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 46.7,
-      "spriteEndSec": 52.7,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 49.56,
+      "spriteEndSec": 55.6,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Tash Rabat — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tash_Rabat"
+    },
+    {
+     "name": "Song-Kul — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Song-Kul"
+    },
+    {
+     "name": "Köl-Suu — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/K%C3%B6l-Suu"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "جلال آباد",
@@ -427,15 +490,26 @@
     "ar": {
      "file": "audio/kg/region-jalal-abad.opus",
      "webFile": true,
-     "duration": 6.0,
+     "duration": 5.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 52.7,
-      "spriteEndSec": 58.7,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 56.1,
+      "spriteEndSec": 62.06,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Arslanbob — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Arslanbob"
+    },
+    {
+     "name": "Saimaluu-Tash — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Saimaluu-Tash"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "تالاس",
@@ -470,15 +544,22 @@
     "ar": {
      "file": "audio/kg/region-talas.opus",
      "webFile": true,
-     "duration": 5.3,
+     "duration": 5.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 58.7,
-      "spriteEndSec": 64.0,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 62.56,
+      "spriteEndSec": 67.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Manas Ordo — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Manas_Ordo"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "باتكن",
@@ -520,15 +601,22 @@
     "ar": {
      "file": "audio/kg/region-batken.opus",
      "webFile": true,
-     "duration": 5.6,
+     "duration": 5.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 64.0,
-      "spriteEndSec": 69.6,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 68.38,
+      "spriteEndSec": 74.02,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Aigul-Tash — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Aigul_flower"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -588,11 +676,11 @@
     "ar": {
      "file": "audio/kg/kg-ala-too-square.opus",
      "webFile": true,
-     "duration": 14.3,
+     "duration": 14.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 69.6,
-      "spriteEndSec": 83.9,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 74.52,
+      "spriteEndSec": 88.8,
       "spritePublishedInRepo": true
      }
     }
@@ -656,9 +744,9 @@
      "webFile": true,
      "duration": 16.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 83.9,
-      "spriteEndSec": 100.1,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 89.3,
+      "spriteEndSec": 105.5,
       "spritePublishedInRepo": true
      }
     }
@@ -722,13 +810,14 @@
      "webFile": true,
      "duration": 15.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 100.1,
-      "spriteEndSec": 115.7,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 106.0,
+      "spriteEndSec": 121.6,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kg-issyk-kul",
@@ -786,11 +875,11 @@
     "ar": {
      "file": "audio/kg/kg-issyk-kul.opus",
      "webFile": true,
-     "duration": 17.2,
+     "duration": 17.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 115.7,
-      "spriteEndSec": 132.9,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 122.1,
+      "spriteEndSec": 139.34,
       "spritePublishedInRepo": true
      }
     }
@@ -852,11 +941,11 @@
     "ar": {
      "file": "audio/kg/kg-jeti-oguz.opus",
      "webFile": true,
-     "duration": 14.7,
+     "duration": 14.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 132.9,
-      "spriteEndSec": 147.6,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 139.84,
+      "spriteEndSec": 154.56,
       "spritePublishedInRepo": true
      }
     }
@@ -918,11 +1007,11 @@
     "ar": {
      "file": "audio/kg/kg-skazka-canyon.opus",
      "webFile": true,
-     "duration": 15.6,
+     "duration": 15.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 147.6,
-      "spriteEndSec": 163.2,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 155.06,
+      "spriteEndSec": 170.7,
       "spritePublishedInRepo": true
      }
     }
@@ -984,11 +1073,11 @@
     "ar": {
      "file": "audio/kg/kg-tash-rabat.opus",
      "webFile": true,
-     "duration": 16.9,
+     "duration": 16.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 163.2,
-      "spriteEndSec": 180.1,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 171.2,
+      "spriteEndSec": 188.12,
       "spritePublishedInRepo": true
      }
     }
@@ -1052,9 +1141,9 @@
      "webFile": true,
      "duration": 17.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 180.1,
-      "spriteEndSec": 197.1,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 188.62,
+      "spriteEndSec": 205.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1118,9 +1207,9 @@
      "webFile": true,
      "duration": 15.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 197.1,
-      "spriteEndSec": 212.7,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 206.12,
+      "spriteEndSec": 221.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1184,9 +1273,9 @@
      "webFile": true,
      "duration": 15.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 212.7,
-      "spriteEndSec": 227.7,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 222.22,
+      "spriteEndSec": 237.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1248,11 +1337,11 @@
     "ar": {
      "file": "audio/kg/kg-arslanbob.opus",
      "webFile": true,
-     "duration": 14.2,
+     "duration": 14.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 227.7,
-      "spriteEndSec": 241.9,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 237.72,
+      "spriteEndSec": 251.88,
       "spritePublishedInRepo": true
      }
     }
@@ -1314,11 +1403,11 @@
     "ar": {
      "file": "audio/kg/kg-saimaluu-tash.opus",
      "webFile": true,
-     "duration": 15.8,
+     "duration": 15.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 241.9,
-      "spriteEndSec": 257.7,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 252.38,
+      "spriteEndSec": 268.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1374,11 +1463,11 @@
     "ar": {
      "file": "audio/kg/kg-kol-suu.opus",
      "webFile": true,
-     "duration": 16.4,
+     "duration": 16.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 257.7,
-      "spriteEndSec": 274.1,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 268.72,
+      "spriteEndSec": 285.08,
       "spritePublishedInRepo": true
      }
     }
@@ -1434,11 +1523,11 @@
     "ar": {
      "file": "audio/kg/kg-cholpon-ata-petroglyphs.opus",
      "webFile": true,
-     "duration": 13.4,
+     "duration": 13.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 274.1,
-      "spriteEndSec": 287.5,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 285.58,
+      "spriteEndSec": 299.02,
       "spritePublishedInRepo": true
      }
     }
@@ -1500,11 +1589,11 @@
     "ar": {
      "file": "audio/kg/kg-manas-ordo.opus",
      "webFile": true,
-     "duration": 16.1,
+     "duration": 16.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-      "spriteStartSec": 287.5,
-      "spriteEndSec": 303.6,
+      "spriteUrl": "audio/sprites/kg-1.opus.b64",
+      "spriteStartSec": 299.52,
+      "spriteEndSec": 315.64,
       "spritePublishedInRepo": true
      }
     }
@@ -1532,7 +1621,14 @@
     "إزهار ربيعي",
     "محمية طبيعية"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://bookit.kg/views/images/kyrgyzstan/attractions/batken/aigul-tash/thumbs/gallery-01.jpg",
+     "author": "bookit.kg",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://bookit.kg/en/kyrgyzstan/batken/kan-i-gut"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1553,15 +1649,16 @@
     "ar": {
      "file": "audio/kg/kg-aigul-tash.opus",
      "webFile": true,
-     "duration": 14.3,
+     "duration": 14.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 14.3,
+      "spriteUrl": "audio/sprites/kg-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 14.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "hotels": [
@@ -1587,7 +1684,14 @@
     "ضمن منطقة بيشكيك",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2017/09/01/1205/Hyatt-Regency-Bishkek-P068-Exterior.jpg/Hyatt-Regency-Bishkek-P068-Exterior.4x3.jpg",
+     "author": "www.hyatt.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.hyatt.com/hyatt-regency/en-US/bishk-hyatt-regency-bishkek"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1610,9 +1714,9 @@
      "webFile": true,
      "duration": 29.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-2.opus.b64",
-      "spriteStartSec": 14.3,
-      "spriteEndSec": 43.9,
+      "spriteUrl": "audio/sprites/kg-2.opus.b64",
+      "spriteStartSec": 15.12,
+      "spriteEndSec": 44.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1640,7 +1744,14 @@
     "ضمن منطقة بيشكيك",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://i.travelapi.com/lodging/16000000/15290000/15282800/15282721/cf111e15_z.jpg",
+     "author": "hotels.com.au",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://hotels.com.au/property/15282721/orion-hotel-bishkek"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1661,11 +1772,11 @@
     "ar": {
      "file": "audio/kg/kg-orion-bishkek.opus",
      "webFile": true,
-     "duration": 28.4,
+     "duration": 28.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-2.opus.b64",
-      "spriteStartSec": 43.9,
-      "spriteEndSec": 72.3,
+      "spriteUrl": "audio/sprites/kg-2.opus.b64",
+      "spriteStartSec": 45.22,
+      "spriteEndSec": 73.66,
       "spritePublishedInRepo": true
      }
     }
@@ -1693,7 +1804,14 @@
     "ضمن منطقة بيشكيك",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://i.travelapi.com/lodging/3000000/2240000/2239000/2238997/8764d3b4_z.jpg",
+     "author": "hotels.com.au",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://hotels.com.au/property/2238997/jannat-regency"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1714,15 +1832,16 @@
     "ar": {
      "file": "audio/kg/kg-jannat-regency.opus",
      "webFile": true,
-     "duration": 27.8,
+     "duration": 27.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-2.opus.b64",
-      "spriteStartSec": 72.3,
-      "spriteEndSec": 100.1,
+      "spriteUrl": "audio/sprites/kg-2.opus.b64",
+      "spriteStartSec": 74.16,
+      "spriteEndSec": 101.92,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kg-park-bishkek",
@@ -1746,7 +1865,14 @@
     "ضمن منطقة بيشكيك",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://i.travelapi.com/lodging/5000000/4650000/4640300/4640228/307beae1_z.jpg",
+     "author": "hotels.com.au",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://hotels.com.au/property/4640228/park-hotel-bishkek"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1769,9 +1895,9 @@
      "webFile": true,
      "duration": 27.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-2.opus.b64",
-      "spriteStartSec": 100.1,
-      "spriteEndSec": 127.9,
+      "spriteUrl": "audio/sprites/kg-2.opus.b64",
+      "spriteStartSec": 102.42,
+      "spriteEndSec": 130.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1799,7 +1925,14 @@
     "ضمن منطقة إيسيك كول",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://d3w13n53foase7.cloudfront.net/https%3A//itinari-images.s3.eu-west-1.amazonaws.com/activity/images/original/19eea248-0f66-4486-9fd2-f11e26d96ac0-29665094_1763952570335278_7884582832893805236_o.jpg_image.jpg",
+     "author": "www.livetheworld.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.livetheworld.com/activities/kyrgyzstan/karven-four-seasons"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1822,13 +1955,14 @@
      "webFile": true,
      "duration": 31.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-2.opus.b64",
-      "spriteStartSec": 127.9,
-      "spriteEndSec": 159.3,
+      "spriteUrl": "audio/sprites/kg-2.opus.b64",
+      "spriteStartSec": 130.72,
+      "spriteEndSec": 162.12,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kg-kapriz-issykkul",
@@ -1852,7 +1986,14 @@
     "ضمن منطقة إيسيك كول",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://photos.travelmyth.com/hotels/480/87/m-87949.jpg",
+     "author": "www.travelmyth.es",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.travelmyth.es/Ysyk-Kol/Hoteles/gimnasio-piscina_climatizada-piscina_interior"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1873,15 +2014,16 @@
     "ar": {
      "file": "audio/kg/kg-kapriz-issykkul.opus",
      "webFile": true,
-     "duration": 27.4,
+     "duration": 27.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-2.opus.b64",
-      "spriteStartSec": 159.3,
-      "spriteEndSec": 186.7,
+      "spriteUrl": "audio/sprites/kg-2.opus.b64",
+      "spriteStartSec": 162.62,
+      "spriteEndSec": 190.06,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kg-classic-osh",
@@ -1905,7 +2047,14 @@
     "ضمن منطقة أوش",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://dimg04.c-ctrip.com/images/02Y2m120008l1x08aC53A_R_1080_808_Q90.jpg",
+     "author": "www.tripadvisor.cn",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.tripadvisor.cn/Hotel_Review-g800374-d7122871-Reviews-Classic_Hotel-Osh.html"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1926,11 +2075,11 @@
     "ar": {
      "file": "audio/kg/kg-classic-osh.opus",
      "webFile": true,
-     "duration": 28.3,
+     "duration": 28.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-2.opus.b64",
-      "spriteStartSec": 186.7,
-      "spriteEndSec": 215.0,
+      "spriteUrl": "audio/sprites/kg-2.opus.b64",
+      "spriteStartSec": 190.56,
+      "spriteEndSec": 218.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1962,7 +2111,14 @@
     "مطبخ قيرغيزي تقليدي",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://i.pinimg.com/originals/6c/d1/be/6cd1bec6fe6076c0a11112df244b951f.jpg",
+     "author": "aatour.ru",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://aatour.ru/tourism/supara-bishkek"
+    }
+   ],
    "sources": [
     {
      "name": "TripAdvisor search",
@@ -1987,13 +2143,14 @@
      "webFile": true,
      "duration": 27.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-2.opus.b64",
-      "spriteStartSec": 215.0,
-      "spriteEndSec": 242.8,
+      "spriteUrl": "audio/sprites/kg-2.opus.b64",
+      "spriteStartSec": 219.34,
+      "spriteEndSec": 247.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kg-navat-bishkek",
@@ -2019,7 +2176,14 @@
     "مطبخ آسيا الوسطى",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://en.navat.kg/images/slider/7.jpg",
+     "author": "en.navat.kg",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://en.navat.kg/branches-bishkek.html?block=rec666496638"
+    }
+   ],
    "sources": [
     {
      "name": "TripAdvisor search",
@@ -2042,11 +2206,11 @@
     "ar": {
      "file": "audio/kg/kg-navat-bishkek.opus",
      "webFile": true,
-     "duration": 25.3,
+     "duration": 25.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-2.opus.b64",
-      "spriteStartSec": 242.8,
-      "spriteEndSec": 268.1,
+      "spriteUrl": "audio/sprites/kg-2.opus.b64",
+      "spriteStartSec": 247.64,
+      "spriteEndSec": 272.96,
       "spritePublishedInRepo": true
      }
     }
@@ -2076,7 +2240,14 @@
     "مطبخ دونغان وقيرغيزي",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://dimg04.c-ctrip.com/images/02Y5212000afp5wzz9A12_R_1080_808_Q90.jpg",
+     "author": "www.tripadvisor.cn",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.tripadvisor.cn/Restaurant_Review-g293948-d3293344-Reviews-Arzu-Bishkek.html"
+    }
+   ],
    "sources": [
     {
      "name": "TripAdvisor search",
@@ -2099,26 +2270,27 @@
     "ar": {
      "file": "audio/kg/kg-arzu.opus",
      "webFile": true,
-     "duration": 26.2,
+     "duration": 26.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-2.opus.b64",
-      "spriteStartSec": 268.1,
-      "spriteEndSec": 294.3,
+      "spriteUrl": "audio/sprites/kg-2.opus.b64",
+      "spriteStartSec": 273.46,
+      "spriteEndSec": 299.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/kg/country.opus",
    "webFile": true,
-   "duration": 21.9,
+   "duration": 21.92,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kg-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 21.9,
+    "spriteUrl": "audio/sprites/kg-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 22.22,
     "spritePublishedInRepo": true
    }
   }

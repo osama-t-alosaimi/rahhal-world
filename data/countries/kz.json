@@ -170,15 +170,30 @@
     "ar": {
      "file": "audio/kz/region-astana.opus",
      "webFile": true,
-     "duration": 7.2,
+     "duration": 7.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 24.0,
-      "spriteEndSec": 31.2,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 24.84,
+      "spriteEndSec": 32.08,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "The Ritz-Carlton, Astana — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=The%20Ritz-Carlton%2C%20Astana%20Astana"
+    },
+    {
+     "name": "The St. Regis Astana — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=The%20St.%20Regis%20Astana%20Astana"
+    },
+    {
+     "name": "Qazaq Gourmet — TripAdvisor search",
+     "url": "https://www.tripadvisor.com/Search?q=Qazaq%20Gourmet%20Astana"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "ألماتي",
@@ -234,15 +249,34 @@
     "ar": {
      "file": "audio/kz/region-almaty.opus",
      "webFile": true,
-     "duration": 7.4,
+     "duration": 7.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 31.2,
-      "spriteEndSec": 38.6,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 32.58,
+      "spriteEndSec": 40.02,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Rixos Almaty — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Rixos%20Almaty%20Almaty"
+    },
+    {
+     "name": "InterContinental Almaty — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=InterContinental%20Almaty%20Almaty"
+    },
+    {
+     "name": "The Ritz-Carlton, Almaty — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=The%20Ritz-Carlton%2C%20Almaty%20Almaty"
+    },
+    {
+     "name": "Sandyq — TripAdvisor search",
+     "url": "https://www.tripadvisor.com/Search?q=Sandyq%20Almaty"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "تركستان",
@@ -279,13 +313,20 @@
      "webFile": true,
      "duration": 5.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 38.6,
-      "spriteEndSec": 44.2,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 40.52,
+      "spriteEndSec": 46.12,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Rixos Turkistan — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Rixos%20Turkistan%20Turkistan"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "جامبيل",
@@ -320,15 +361,22 @@
     "ar": {
      "file": "audio/kz/region-zhambyl.opus",
      "webFile": true,
-     "duration": 6.0,
+     "duration": 5.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 44.2,
-      "spriteEndSec": 50.2,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 46.62,
+      "spriteEndSec": 52.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Aisha Bibi Mausoleum — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Aisha_Bibi_Mausoleum"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "مانغيستاو",
@@ -363,15 +411,22 @@
     "ar": {
      "file": "audio/kz/region-mangystau.opus",
      "webFile": true,
-     "duration": 6.1,
+     "duration": 6.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 50.2,
-      "spriteEndSec": 56.3,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 53.08,
+      "spriteEndSec": 59.2,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Caspian Riviera Grand Palace — OpenStreetMap search",
+     "url": "https://www.openstreetmap.org/search?query=Caspian%20Riviera%20Grand%20Palace%20Aktau"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أكمولا",
@@ -406,15 +461,22 @@
     "ar": {
      "file": "audio/kz/region-akmola.opus",
      "webFile": true,
-     "duration": 5.5,
+     "duration": 5.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 56.3,
-      "spriteEndSec": 61.8,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 59.7,
+      "spriteEndSec": 65.22,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Burabay National Park — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Burabay_National_Park"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "شرق كازاخستان",
@@ -449,15 +511,22 @@
     "ar": {
      "file": "audio/kz/region-east-kazakhstan.opus",
      "webFile": true,
-     "duration": 6.6,
+     "duration": 6.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 61.8,
-      "spriteEndSec": 68.4,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 65.72,
+      "spriteEndSec": 72.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Katon-Karagay National Park — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Katon-Karagay_National_Park"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "كاراغاندا",
@@ -492,15 +561,22 @@
     "ar": {
      "file": "audio/kz/region-karaganda.opus",
      "webFile": true,
-     "duration": 5.4,
+     "duration": 5.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 68.4,
-      "spriteEndSec": 73.8,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 72.86,
+      "spriteEndSec": 78.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Karlag Museum — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Karlag"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أكتوبي",
@@ -535,15 +611,22 @@
     "ar": {
      "file": "audio/kz/region-aktobe.opus",
      "webFile": true,
-     "duration": 6.9,
+     "duration": 6.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 73.8,
-      "spriteEndSec": 80.7,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 78.8,
+      "spriteEndSec": 85.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Nur Gasyr Mosque — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nur_Gasyr_Mosque"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -603,11 +686,11 @@
     "ar": {
      "file": "audio/kz/kz-bayterek.opus",
      "webFile": true,
-     "duration": 19.0,
+     "duration": 19.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 80.7,
-      "spriteEndSec": 99.7,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 86.22,
+      "spriteEndSec": 105.26,
       "spritePublishedInRepo": true
      }
     }
@@ -669,11 +752,11 @@
     "ar": {
      "file": "audio/kz/kz-khan-shatyr.opus",
      "webFile": true,
-     "duration": 18.0,
+     "duration": 17.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 99.7,
-      "spriteEndSec": 117.7,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 105.76,
+      "spriteEndSec": 123.72,
       "spritePublishedInRepo": true
      }
     }
@@ -729,11 +812,11 @@
     "ar": {
      "file": "audio/kz/kz-hazrat-sultan.opus",
      "webFile": true,
-     "duration": 19.4,
+     "duration": 19.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 117.7,
-      "spriteEndSec": 137.1,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 124.22,
+      "spriteEndSec": 143.66,
       "spritePublishedInRepo": true
      }
     }
@@ -795,11 +878,11 @@
     "ar": {
      "file": "audio/kz/kz-kok-tobe.opus",
      "webFile": true,
-     "duration": 15.9,
+     "duration": 15.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 137.1,
-      "spriteEndSec": 153.0,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 144.16,
+      "spriteEndSec": 160.04,
       "spritePublishedInRepo": true
      }
     }
@@ -861,11 +944,11 @@
     "ar": {
      "file": "audio/kz/kz-medeu.opus",
      "webFile": true,
-     "duration": 19.7,
+     "duration": 19.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 153.0,
-      "spriteEndSec": 172.7,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 160.54,
+      "spriteEndSec": 180.22,
       "spritePublishedInRepo": true
      }
     }
@@ -927,11 +1010,11 @@
     "ar": {
      "file": "audio/kz/kz-big-almaty-lake.opus",
      "webFile": true,
-     "duration": 18.8,
+     "duration": 18.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 172.7,
-      "spriteEndSec": 191.5,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 180.72,
+      "spriteEndSec": 199.48,
       "spritePublishedInRepo": true
      }
     }
@@ -993,15 +1076,16 @@
     "ar": {
      "file": "audio/kz/kz-charyn-canyon.opus",
      "webFile": true,
-     "duration": 15.9,
+     "duration": 15.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 191.5,
-      "spriteEndSec": 207.4,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 199.98,
+      "spriteEndSec": 215.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kz-kolsai-lakes",
@@ -1061,9 +1145,9 @@
      "webFile": true,
      "duration": 16.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 207.4,
-      "spriteEndSec": 223.6,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 216.36,
+      "spriteEndSec": 232.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1125,11 +1209,11 @@
     "ar": {
      "file": "audio/kz/kz-tamgaly.opus",
      "webFile": true,
-     "duration": 16.1,
+     "duration": 16.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 223.6,
-      "spriteEndSec": 239.7,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 233.06,
+      "spriteEndSec": 249.18,
       "spritePublishedInRepo": true
      }
     }
@@ -1191,11 +1275,11 @@
     "ar": {
      "file": "audio/kz/kz-yasawi-mausoleum.opus",
      "webFile": true,
-     "duration": 19.3,
+     "duration": 19.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 239.7,
-      "spriteEndSec": 259.0,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 249.68,
+      "spriteEndSec": 268.96,
       "spritePublishedInRepo": true
      }
     }
@@ -1257,11 +1341,11 @@
     "ar": {
      "file": "audio/kz/kz-aisha-bibi.opus",
      "webFile": true,
-     "duration": 18.0,
+     "duration": 18.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 259.0,
-      "spriteEndSec": 277.0,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 269.46,
+      "spriteEndSec": 287.5,
       "spritePublishedInRepo": true
      }
     }
@@ -1325,13 +1409,14 @@
      "webFile": true,
      "duration": 15.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 277.0,
-      "spriteEndSec": 292.0,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 288.0,
+      "spriteEndSec": 303.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kz-burabay",
@@ -1389,11 +1474,11 @@
     "ar": {
      "file": "audio/kz/kz-burabay.opus",
      "webFile": true,
-     "duration": 14.4,
+     "duration": 14.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 292.0,
-      "spriteEndSec": 306.4,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 303.5,
+      "spriteEndSec": 317.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1455,15 +1540,16 @@
     "ar": {
      "file": "audio/kz/kz-katon-karagay.opus",
      "webFile": true,
-     "duration": 17.6,
+     "duration": 17.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-      "spriteStartSec": 306.4,
-      "spriteEndSec": 324.0,
+      "spriteUrl": "audio/sprites/kz-1.opus.b64",
+      "spriteStartSec": 318.44,
+      "spriteEndSec": 336.08,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kz-karlag",
@@ -1515,11 +1601,11 @@
     "ar": {
      "file": "audio/kz/kz-karlag.opus",
      "webFile": true,
-     "duration": 18.3,
+     "duration": 18.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 18.3,
+      "spriteUrl": "audio/sprites/kz-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 18.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1547,7 +1633,14 @@
     "قبة زرقاء",
     "قلب أكتوبي"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.planetesoterica.com/wp-content/uploads/2021/05/nur-gasyr-mosque-aktobe-kazakhstan-768x512.jpg",
+     "author": "www.planetesoterica.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.planetesoterica.com/aktau/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1570,9 +1663,9 @@
      "webFile": true,
      "duration": 15.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-2.opus.b64",
-      "spriteStartSec": 18.3,
-      "spriteEndSec": 33.3,
+      "spriteUrl": "audio/sprites/kz-2.opus.b64",
+      "spriteStartSec": 19.12,
+      "spriteEndSec": 34.12,
       "spritePublishedInRepo": true
      }
     }
@@ -1602,7 +1695,14 @@
     "ضمن منطقة أستانا",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.travoh.com/wp-content/uploads/2022/03/003-The-Ritz-Carlton-Astana-Hotel-Nur-Sultan-Kazakhstan-Exterior-Night.jpg",
+     "author": "www.travoh.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.travoh.com/stays/the-ritz-carlton-astana-hotel-nur-sultan-kazakhstan/attachment/003-the-ritz-carlton-astana-hotel-nur-sultan-kazakhstan-exterior-night/"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1623,11 +1723,11 @@
     "ar": {
      "file": "audio/kz/kz-ritz-astana.opus",
      "webFile": true,
-     "duration": 28.4,
+     "duration": 28.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-2.opus.b64",
-      "spriteStartSec": 33.3,
-      "spriteEndSec": 61.7,
+      "spriteUrl": "audio/sprites/kz-2.opus.b64",
+      "spriteStartSec": 34.62,
+      "spriteEndSec": 63.06,
       "spritePublishedInRepo": true
      }
     }
@@ -1683,11 +1783,11 @@
     "ar": {
      "file": "audio/kz/kz-stregis-astana.opus",
      "webFile": true,
-     "duration": 30.3,
+     "duration": 30.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-2.opus.b64",
-      "spriteStartSec": 61.7,
-      "spriteEndSec": 92.0,
+      "spriteUrl": "audio/sprites/kz-2.opus.b64",
+      "spriteStartSec": 63.56,
+      "spriteEndSec": 93.88,
       "spritePublishedInRepo": true
      }
     }
@@ -1715,7 +1815,14 @@
     "ضمن منطقة ألماتي",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://images.luxuryescapes.com/fl_progressive,q_auto:good,c_scale,w_800/fsd8de4m6lsz4ylznz6.webp",
+     "author": "luxuryescapes.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://luxuryescapes.com/gb/offer/rixos-almaty-kazakhstan-asia/006RF00000JjtiKYAR?adults=2&children=none"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1738,9 +1845,9 @@
      "webFile": true,
      "duration": 27.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-2.opus.b64",
-      "spriteStartSec": 92.0,
-      "spriteEndSec": 119.2,
+      "spriteUrl": "audio/sprites/kz-2.opus.b64",
+      "spriteStartSec": 94.38,
+      "spriteEndSec": 121.58,
       "spritePublishedInRepo": true
      }
     }
@@ -1768,7 +1875,14 @@
     "ضمن منطقة ألماتي",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.odysseys-unlimited.com/wp-content/uploads/2023/05/InterContinental-Almaty-1.jpg",
+     "author": "mrmz.space",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://mrmz.space/trip/silk-road-tours-central-asia"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1789,11 +1903,11 @@
     "ar": {
      "file": "audio/kz/kz-intercontinental-almaty.opus",
      "webFile": true,
-     "duration": 31.1,
+     "duration": 31.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-2.opus.b64",
-      "spriteStartSec": 119.2,
-      "spriteEndSec": 150.3,
+      "spriteUrl": "audio/sprites/kz-2.opus.b64",
+      "spriteStartSec": 122.08,
+      "spriteEndSec": 153.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1849,11 +1963,11 @@
     "ar": {
      "file": "audio/kz/kz-ritz-almaty.opus",
      "webFile": true,
-     "duration": 29.7,
+     "duration": 29.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-2.opus.b64",
-      "spriteStartSec": 150.3,
-      "spriteEndSec": 180.0,
+      "spriteUrl": "audio/sprites/kz-2.opus.b64",
+      "spriteStartSec": 153.7,
+      "spriteEndSec": 183.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1881,7 +1995,14 @@
     "ضمن منطقة تركستان",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.regent-holidays.co.uk/upload-files/product-hotels-gallery/rixos-turkistan-kazakhstan_1_rixos-turkistan-exterior.jpg",
+     "author": "www.regent-holidays.co.uk",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.regent-holidays.co.uk/holiday/kazakhstan/rixos-turkistan/"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1902,11 +2023,11 @@
     "ar": {
      "file": "audio/kz/kz-rixos-turkistan.opus",
      "webFile": true,
-     "duration": 27.9,
+     "duration": 27.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-2.opus.b64",
-      "spriteStartSec": 180.0,
-      "spriteEndSec": 207.9,
+      "spriteUrl": "audio/sprites/kz-2.opus.b64",
+      "spriteStartSec": 183.92,
+      "spriteEndSec": 211.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1934,7 +2055,14 @@
     "ضمن منطقة مانغيستاو",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn3.enuygun.com/media/lib/1x420/uploads/image/caspian-riviera-grand-palace-aktau-one-cikan-gorsel-48867655.jpg",
+     "author": "www.enuygun.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.enuygun.com/ucak-bileti/aktau-da-yapilacaklar/mangistau-nun-tarihi-bolgesi-tupkaragan-i-kesfedin/"
+    }
+   ],
    "sources": [
     {
      "name": "OpenStreetMap search",
@@ -1955,11 +2083,11 @@
     "ar": {
      "file": "audio/kz/kz-caspian-riviera.opus",
      "webFile": true,
-     "duration": 29.9,
+     "duration": 29.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-2.opus.b64",
-      "spriteStartSec": 207.9,
-      "spriteEndSec": 237.8,
+      "spriteUrl": "audio/sprites/kz-2.opus.b64",
+      "spriteStartSec": 212.34,
+      "spriteEndSec": 242.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1991,7 +2119,14 @@
     "مطبخ كازاخي حديث",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://wikicity.kz/fotos/Company_26930_GIUdh9PXTflmXPTLFlJpTWE.jpeg",
+     "author": "broizo.ru",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://broizo.ru/restoraniy-kazaxstana"
+    }
+   ],
    "sources": [
     {
      "name": "TripAdvisor search",
@@ -2014,15 +2149,16 @@
     "ar": {
      "file": "audio/kz/kz-qazaq-gourmet.opus",
      "webFile": true,
-     "duration": 29.6,
+     "duration": 29.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-2.opus.b64",
-      "spriteStartSec": 237.8,
-      "spriteEndSec": 267.4,
+      "spriteUrl": "audio/sprites/kz-2.opus.b64",
+      "spriteStartSec": 242.72,
+      "spriteEndSec": 272.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "kz-sandyq",
@@ -2048,7 +2184,14 @@
     "مطبخ كازاخي تقليدي",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.meganstarr.com/wp-content/uploads/2026/02/Where-to-try-beshbarmak-in-Almaty-Restaurant-Sandyq-2.jpg",
+     "author": "www.meganstarr.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.meganstarr.com/beshbarmak-in-almaty-kazakhstan/"
+    }
+   ],
    "sources": [
     {
      "name": "TripAdvisor search",
@@ -2071,11 +2214,11 @@
     "ar": {
      "file": "audio/kz/kz-sandyq.opus",
      "webFile": true,
-     "duration": 27.9,
+     "duration": 27.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-2.opus.b64",
-      "spriteStartSec": 267.4,
-      "spriteEndSec": 295.3,
+      "spriteUrl": "audio/sprites/kz-2.opus.b64",
+      "spriteStartSec": 272.86,
+      "spriteEndSec": 300.74,
       "spritePublishedInRepo": true
      }
     }
@@ -2135,26 +2278,27 @@
     "ar": {
      "file": "audio/kz/kz-navat-almaty.opus",
      "webFile": true,
-     "duration": 26.1,
+     "duration": 26.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-2.opus.b64",
-      "spriteStartSec": 295.3,
-      "spriteEndSec": 321.4,
+      "spriteUrl": "audio/sprites/kz-2.opus.b64",
+      "spriteStartSec": 301.24,
+      "spriteEndSec": 327.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/kz/country.opus",
    "webFile": true,
-   "duration": 24.0,
+   "duration": 24.04,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kz-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 24.0,
+    "spriteUrl": "audio/sprites/kz-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 24.34,
     "spritePublishedInRepo": true
    }
   }

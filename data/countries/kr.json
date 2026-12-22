@@ -173,15 +173,21 @@
     "ar": {
      "file": "audio/kr/region-seoul.opus",
      "webFile": true,
-     "duration": 10.8,
+     "duration": 10.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
-      "spriteStartSec": 30.0,
-      "spriteEndSec": 40.8,
+      "spriteUrl": "audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 30.72,
+      "spriteEndSec": 41.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mingles — MICHELIN Guide – Seoul",
+     "url": "https://guide.michelin.com/kr/en"
+    }
+   ]
   },
   {
    "name": "غيونغي",
@@ -239,13 +245,23 @@
      "webFile": true,
      "duration": 9.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
-      "spriteStartSec": 40.8,
-      "spriteEndSec": 50.6,
+      "spriteUrl": "audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 41.94,
+      "spriteEndSec": 51.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hwaseong Fortress — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hwaseong_Fortress"
+    },
+    {
+     "name": "Imjingak and the DMZ — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Imjingak"
+    }
+   ]
   },
   {
    "name": "غيونغسانغ الشمالية",
@@ -301,15 +317,29 @@
     "ar": {
      "file": "audio/kr/region-north-gyeongsang.opus",
      "webFile": true,
-     "duration": 10.8,
+     "duration": 10.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
-      "spriteStartSec": 50.6,
-      "spriteEndSec": 61.4,
+      "spriteUrl": "audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 52.24,
+      "spriteEndSec": 63.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Bulguksa Temple — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bulguksa"
+    },
+    {
+     "name": "Seokguram Grotto — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seokguram"
+    },
+    {
+     "name": "Hahoe Folk Village — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hahoe_Folk_Village"
+    }
+   ]
   },
   {
    "name": "بوسان",
@@ -365,15 +395,25 @@
     "ar": {
      "file": "audio/kr/region-busan.opus",
      "webFile": true,
-     "duration": 10.9,
+     "duration": 10.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
-      "spriteStartSec": 61.4,
-      "spriteEndSec": 72.3,
+      "spriteUrl": "audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 63.5,
+      "spriteEndSec": 74.38,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Park Hyatt Busan — Hyatt — Park Hyatt Busan (official)",
+     "url": "https://www.hyatt.com/park-hyatt/en-US/busph-park-hyatt-busan"
+    },
+    {
+     "name": "Paradise Hotel Busan — Paradise Hotel Busan — official site",
+     "url": "https://www.busanparadisehotel.co.kr/front?language=EN"
+    }
+   ]
   },
   {
    "name": "جيجو",
@@ -431,13 +471,19 @@
      "webFile": true,
      "duration": 10.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
-      "spriteStartSec": 72.3,
-      "spriteEndSec": 82.3,
+      "spriteUrl": "audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 74.88,
+      "spriteEndSec": 84.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lotte Hotel Jeju — LOTTE HOTEL JEJU — official site",
+     "url": "https://www.lottehotel.com/jeju-hotel/en/about/information"
+    }
+   ]
   },
   {
    "name": "جيونلا الشمالية",
@@ -486,15 +532,21 @@
     "ar": {
      "file": "audio/kr/region-north-jeolla.opus",
      "webFile": true,
-     "duration": 11.1,
+     "duration": 11.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
-      "spriteStartSec": 82.3,
-      "spriteEndSec": 93.4,
+      "spriteUrl": "audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 85.38,
+      "spriteEndSec": 96.46,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Jeonju Hanok Village — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jeonju_Hanok_Village"
+    }
+   ]
   },
   {
    "name": "غانغوون",
@@ -550,15 +602,21 @@
     "ar": {
      "file": "audio/kr/region-gangwon.opus",
      "webFile": true,
-     "duration": 10.6,
+     "duration": 10.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
-      "spriteStartSec": 93.4,
-      "spriteEndSec": 104.0,
+      "spriteUrl": "audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 96.96,
+      "spriteEndSec": 107.48,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Seoraksan National Park — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seoraksan"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -620,9 +678,9 @@
      "webFile": true,
      "duration": 21.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
-      "spriteStartSec": 104.0,
-      "spriteEndSec": 125.2,
+      "spriteUrl": "audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 107.98,
+      "spriteEndSec": 129.18,
       "spritePublishedInRepo": true
      }
     }
@@ -684,11 +742,11 @@
     "ar": {
      "file": "audio/kr/kr-changdeokgung.opus",
      "webFile": true,
-     "duration": 17.6,
+     "duration": 17.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
-      "spriteStartSec": 125.2,
-      "spriteEndSec": 142.8,
+      "spriteUrl": "audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 129.68,
+      "spriteEndSec": 147.2,
       "spritePublishedInRepo": true
      }
     }
@@ -750,11 +808,11 @@
     "ar": {
      "file": "audio/kr/kr-bukchon.opus",
      "webFile": true,
-     "duration": 18.6,
+     "duration": 18.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
-      "spriteStartSec": 142.8,
-      "spriteEndSec": 161.4,
+      "spriteUrl": "audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 147.7,
+      "spriteEndSec": 166.22,
       "spritePublishedInRepo": true
      }
     }
@@ -799,7 +857,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/N_Seoul_Tower"
+     "url": "https://en.wikipedia.org/wiki/Namsan_Seoul_Tower"
     }
    ],
    "stars": null,
@@ -816,11 +874,11 @@
     "ar": {
      "file": "audio/kr/kr-n-seoul-tower.opus",
      "webFile": true,
-     "duration": 15.5,
+     "duration": 15.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
-      "spriteStartSec": 161.4,
-      "spriteEndSec": 176.9,
+      "spriteUrl": "audio/sprites/kr-1.opus.b64",
+      "spriteStartSec": 166.72,
+      "spriteEndSec": 182.2,
       "spritePublishedInRepo": true
      }
     }
@@ -882,11 +940,11 @@
     "ar": {
      "file": "audio/kr/kr-ddp.opus",
      "webFile": true,
-     "duration": 16.8,
+     "duration": 16.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 16.8,
+      "spriteUrl": "audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 17.06,
       "spritePublishedInRepo": true
      }
     }
@@ -950,9 +1008,9 @@
      "webFile": true,
      "duration": 16.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
-      "spriteStartSec": 16.8,
-      "spriteEndSec": 32.8,
+      "spriteUrl": "audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 17.56,
+      "spriteEndSec": 33.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1016,9 +1074,9 @@
      "webFile": true,
      "duration": 18.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
-      "spriteStartSec": 32.8,
-      "spriteEndSec": 51.0,
+      "spriteUrl": "audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 34.06,
+      "spriteEndSec": 52.26,
       "spritePublishedInRepo": true
      }
     }
@@ -1082,9 +1140,9 @@
      "webFile": true,
      "duration": 16.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
-      "spriteStartSec": 51.0,
-      "spriteEndSec": 67.2,
+      "spriteUrl": "audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 52.76,
+      "spriteEndSec": 68.96,
       "spritePublishedInRepo": true
      }
     }
@@ -1146,11 +1204,11 @@
     "ar": {
      "file": "audio/kr/kr-seokguram.opus",
      "webFile": true,
-     "duration": 18.1,
+     "duration": 18.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
-      "spriteStartSec": 67.2,
-      "spriteEndSec": 85.3,
+      "spriteUrl": "audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 69.46,
+      "spriteEndSec": 87.5,
       "spritePublishedInRepo": true
      }
     }
@@ -1214,9 +1272,9 @@
      "webFile": true,
      "duration": 15.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
-      "spriteStartSec": 85.3,
-      "spriteEndSec": 101.1,
+      "spriteUrl": "audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 88.0,
+      "spriteEndSec": 103.8,
       "spritePublishedInRepo": true
      }
     }
@@ -1278,11 +1336,11 @@
     "ar": {
      "file": "audio/kr/kr-haeundae.opus",
      "webFile": true,
-     "duration": 17.2,
+     "duration": 17.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
-      "spriteStartSec": 101.1,
-      "spriteEndSec": 118.3,
+      "spriteUrl": "audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 104.3,
+      "spriteEndSec": 121.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1344,11 +1402,11 @@
     "ar": {
      "file": "audio/kr/kr-gamcheon.opus",
      "webFile": true,
-     "duration": 16.1,
+     "duration": 16.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
-      "spriteStartSec": 118.3,
-      "spriteEndSec": 134.4,
+      "spriteUrl": "audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 121.92,
+      "spriteEndSec": 138.0,
       "spritePublishedInRepo": true
      }
     }
@@ -1410,11 +1468,11 @@
     "ar": {
      "file": "audio/kr/kr-hallasan.opus",
      "webFile": true,
-     "duration": 17.3,
+     "duration": 17.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
-      "spriteStartSec": 134.4,
-      "spriteEndSec": 151.7,
+      "spriteUrl": "audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 138.5,
+      "spriteEndSec": 155.78,
       "spritePublishedInRepo": true
      }
     }
@@ -1476,11 +1534,11 @@
     "ar": {
      "file": "audio/kr/kr-seongsan.opus",
      "webFile": true,
-     "duration": 15.5,
+     "duration": 15.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
-      "spriteStartSec": 151.7,
-      "spriteEndSec": 167.2,
+      "spriteUrl": "audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 156.28,
+      "spriteEndSec": 171.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1542,11 +1600,11 @@
     "ar": {
      "file": "audio/kr/kr-jeonju-hanok.opus",
      "webFile": true,
-     "duration": 16.8,
+     "duration": 16.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
-      "spriteStartSec": 167.2,
-      "spriteEndSec": 184.0,
+      "spriteUrl": "audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 172.26,
+      "spriteEndSec": 189.02,
       "spritePublishedInRepo": true
      }
     }
@@ -1608,11 +1666,11 @@
     "ar": {
      "file": "audio/kr/kr-seoraksan.opus",
      "webFile": true,
-     "duration": 17.9,
+     "duration": 17.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-2.opus.b64",
-      "spriteStartSec": 184.0,
-      "spriteEndSec": 201.9,
+      "spriteUrl": "audio/sprites/kr-2.opus.b64",
+      "spriteStartSec": 189.52,
+      "spriteEndSec": 207.36,
       "spritePublishedInRepo": true
      }
     }
@@ -1670,11 +1728,11 @@
     "ar": {
      "file": "audio/kr/kr-hotel-shilla.opus",
      "webFile": true,
-     "duration": 26.3,
+     "duration": 26.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 26.3,
+      "spriteUrl": "audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 26.58,
       "spritePublishedInRepo": true
      }
     }
@@ -1713,7 +1771,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Lotte_Hotel_Seoul"
+     "url": "https://en.wikipedia.org/wiki/Lotte_Hotels_%26_Resorts"
     }
    ],
    "stars": null,
@@ -1730,11 +1788,11 @@
     "ar": {
      "file": "audio/kr/kr-hotel-lotte-seoul.opus",
      "webFile": true,
-     "duration": 26.8,
+     "duration": 26.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
-      "spriteStartSec": 26.3,
-      "spriteEndSec": 53.1,
+      "spriteUrl": "audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 27.08,
+      "spriteEndSec": 53.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1792,9 +1850,9 @@
      "webFile": true,
      "duration": 25.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
-      "spriteStartSec": 53.1,
-      "spriteEndSec": 78.5,
+      "spriteUrl": "audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 54.34,
+      "spriteEndSec": 79.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1822,7 +1880,14 @@
     "ضمن منطقة سيول",
     "الأسعار والتوفر يُتحقق منهما رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://kmp.ru/upload/iblock/f40/tn3puuxb9n320hd5hoohwdugeq45z6mw/four_seasons_hotel_seoul_yuzhnaya_koreya_ann.jpg",
+     "author": "kmp.ru",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://kmp.ru/countries/cn/hotels/jw-marriott-hotel-seoul/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1845,9 +1910,9 @@
      "webFile": true,
      "duration": 23.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
-      "spriteStartSec": 78.5,
-      "spriteEndSec": 102.3,
+      "spriteUrl": "audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 80.24,
+      "spriteEndSec": 104.04,
       "spritePublishedInRepo": true
      }
     }
@@ -1883,14 +1948,19 @@
      "sourcePage": "https://fast-method-148309.framer.app/hotel/park-hyatt-busan"
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "name": "Hyatt — Park Hyatt Busan (official)",
+     "url": "https://www.hyatt.com/park-hyatt/en-US/busph-park-hyatt-busan"
+    }
+   ],
    "stars": null,
    "amenities": [],
    "rooms": [],
    "pricePerNight": null,
    "currency": "الوون الكوري (KRW)",
    "contact": null,
-   "officialUrl": null,
+   "officialUrl": "https://www.hyatt.com/park-hyatt/en-US/busph-park-hyatt-busan",
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -1898,11 +1968,11 @@
     "ar": {
      "file": "audio/kr/kr-hotel-park-hyatt-busan.opus",
      "webFile": true,
-     "duration": 24.1,
+     "duration": 24.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
-      "spriteStartSec": 102.3,
-      "spriteEndSec": 126.4,
+      "spriteUrl": "audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 104.54,
+      "spriteEndSec": 128.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1938,14 +2008,19 @@
      "sourcePage": "https://commons.wikimedia.org/wiki/File:Korea-Busan-Paradise_Busan_Hotel-02.jpg"
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "name": "Paradise Hotel Busan — official site",
+     "url": "https://www.busanparadisehotel.co.kr/front?language=EN"
+    }
+   ],
    "stars": null,
    "amenities": [],
    "rooms": [],
    "pricePerNight": null,
    "currency": "الوون الكوري (KRW)",
    "contact": null,
-   "officialUrl": null,
+   "officialUrl": "https://www.busanparadisehotel.co.kr/front?language=EN",
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -1953,11 +2028,11 @@
     "ar": {
      "file": "audio/kr/kr-hotel-paradise-busan.opus",
      "webFile": true,
-     "duration": 25.1,
+     "duration": 25.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
-      "spriteStartSec": 126.4,
-      "spriteEndSec": 151.5,
+      "spriteUrl": "audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 129.12,
+      "spriteEndSec": 154.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1993,14 +2068,19 @@
      "sourcePage": "https://www.toseogwipo.com/es/property/lottejeju/amenities.html"
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "name": "LOTTE HOTEL JEJU — official site",
+     "url": "https://www.lottehotel.com/jeju-hotel/en/about/information"
+    }
+   ],
    "stars": null,
    "amenities": [],
    "rooms": [],
    "pricePerNight": null,
    "currency": "الوون الكوري (KRW)",
    "contact": null,
-   "officialUrl": null,
+   "officialUrl": "https://www.lottehotel.com/jeju-hotel/en/about/information",
    "mapUrl": null,
    "googleRating": null,
    "bookingStatus": null,
@@ -2008,11 +2088,11 @@
     "ar": {
      "file": "audio/kr/kr-hotel-lotte-jeju.opus",
      "webFile": true,
-     "duration": 26.7,
+     "duration": 26.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
-      "spriteStartSec": 151.5,
-      "spriteEndSec": 178.2,
+      "spriteUrl": "audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 154.7,
+      "spriteEndSec": 181.34,
       "spritePublishedInRepo": true
      }
     }
@@ -2074,11 +2154,11 @@
     "ar": {
      "file": "audio/kr/kr-mingles.opus",
      "webFile": true,
-     "duration": 32.5,
+     "duration": 32.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
-      "spriteStartSec": 178.2,
-      "spriteEndSec": 210.7,
+      "spriteUrl": "audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 181.84,
+      "spriteEndSec": 214.28,
       "spritePublishedInRepo": true
      }
     }
@@ -2108,7 +2188,14 @@
     "المطبخ: مطبخ كوري حديث",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.luxuryrestaurantawards.com/wp-content/uploads/sites/9/2024/10/Interior_JUNGSIK-SEOUL_4-scaled.jpg",
+     "author": "www.luxuryrestaurantawards.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.luxuryrestaurantawards.com/restaurant/jungsik-seoul/"
+    }
+   ],
    "sources": [
     {
      "name": "MICHELIN Guide – Seoul",
@@ -2131,11 +2218,11 @@
     "ar": {
      "file": "audio/kr/kr-jungsik.opus",
      "webFile": true,
-     "duration": 31.9,
+     "duration": 31.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
-      "spriteStartSec": 210.7,
-      "spriteEndSec": 242.6,
+      "spriteUrl": "audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 214.78,
+      "spriteEndSec": 246.62,
       "spritePublishedInRepo": true
      }
     }
@@ -2195,11 +2282,11 @@
     "ar": {
      "file": "audio/kr/kr-mosu.opus",
      "webFile": true,
-     "duration": 31.1,
+     "duration": 31.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-3.opus.b64",
-      "spriteStartSec": 242.6,
-      "spriteEndSec": 273.7,
+      "spriteUrl": "audio/sprites/kr-3.opus.b64",
+      "spriteStartSec": 247.12,
+      "spriteEndSec": 278.2,
       "spritePublishedInRepo": true
      }
     }
@@ -2210,11 +2297,11 @@
   "ar": {
    "file": "audio/kr/country.opus",
    "webFile": true,
-   "duration": 30.0,
+   "duration": 29.92,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/kr-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 30.0,
+    "spriteUrl": "audio/sprites/kr-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 30.22,
     "spritePublishedInRepo": true
    }
   }

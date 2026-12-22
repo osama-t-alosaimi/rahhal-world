@@ -169,15 +169,29 @@
     "ar": {
      "file": "audio/lb/region-beirut.opus",
      "webFile": true,
-     "duration": 21.1,
+     "duration": 21.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
-      "spriteStartSec": 42.4,
-      "spriteEndSec": 63.5,
+      "spriteUrl": "audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 43.2,
+      "spriteEndSec": 64.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Em Sherif — Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "Em Sherif — MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    },
+    {
+     "name": "Baron — MENA's 50 Best Restaurants 2023",
+     "url": "https://www.sharecast.com/press_note/market_reports/orfali-bros-bistro-takes-no1-spot-as-the-middle-east-north-africas-50-best-restaurants-list-is-revealed-for-2023--12137146.html"
+    }
+   ]
   },
   {
    "name": "جبل لبنان",
@@ -233,15 +247,21 @@
     "ar": {
      "file": "audio/lb/region-mount-lebanon.opus",
      "webFile": true,
-     "duration": 20.1,
+     "duration": 20.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
-      "spriteStartSec": 63.5,
-      "spriteEndSec": 83.6,
+      "spriteUrl": "audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 64.78,
+      "spriteEndSec": 84.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ancient Byblos — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/295/"
+    }
+   ]
   },
   {
    "name": "الشمال",
@@ -297,15 +317,21 @@
     "ar": {
      "file": "audio/lb/region-north-lebanon.opus",
      "webFile": true,
-     "duration": 16.2,
+     "duration": 16.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
-      "spriteStartSec": 83.6,
-      "spriteEndSec": 99.8,
+      "spriteUrl": "audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 85.32,
+      "spriteEndSec": 101.48,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Cedars of God, Bsharri — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/850/"
+    }
+   ]
   },
   {
    "name": "البقاع",
@@ -361,15 +387,25 @@
     "ar": {
      "file": "audio/lb/region-bekaa.opus",
      "webFile": true,
-     "duration": 18.6,
+     "duration": 18.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
-      "spriteStartSec": 99.8,
-      "spriteEndSec": 118.4,
+      "spriteUrl": "audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 101.98,
+      "spriteEndSec": 120.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Baalbek Temples — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/294/"
+    },
+    {
+     "name": "Ancient Anjar — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/293/"
+    }
+   ]
   },
   {
    "name": "الجنوب",
@@ -425,15 +461,21 @@
     "ar": {
      "file": "audio/lb/region-south-lebanon.opus",
      "webFile": true,
-     "duration": 17.1,
+     "duration": 17.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
-      "spriteStartSec": 118.4,
-      "spriteEndSec": 135.5,
+      "spriteUrl": "audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 121.0,
+      "spriteEndSec": 138.08,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ancient Tyre — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/299/"
+    }
+   ]
   },
   {
    "name": "النبطية",
@@ -491,13 +533,19 @@
      "webFile": true,
      "duration": 15.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
-      "spriteStartSec": 135.5,
-      "spriteEndSec": 151.1,
+      "spriteUrl": "audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 138.58,
+      "spriteEndSec": 154.18,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Beaufort Castle — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Beaufort_Castle,_Lebanon"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -563,11 +611,11 @@
     "ar": {
      "file": "audio/lb/lb-raouche-rocks.opus",
      "webFile": true,
-     "duration": 33.8,
+     "duration": 33.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
-      "spriteStartSec": 151.1,
-      "spriteEndSec": 184.9,
+      "spriteUrl": "audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 154.68,
+      "spriteEndSec": 188.4,
       "spritePublishedInRepo": true
      }
     }
@@ -635,11 +683,11 @@
     "ar": {
      "file": "audio/lb/lb-national-museum-beirut.opus",
      "webFile": true,
-     "duration": 41.7,
+     "duration": 41.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
-      "spriteStartSec": 184.9,
-      "spriteEndSec": 226.6,
+      "spriteUrl": "audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 188.9,
+      "spriteEndSec": 230.54,
       "spritePublishedInRepo": true
      }
     }
@@ -707,11 +755,11 @@
     "ar": {
      "file": "audio/lb/lb-byblos.opus",
      "webFile": true,
-     "duration": 35.2,
+     "duration": 35.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
-      "spriteStartSec": 226.6,
-      "spriteEndSec": 261.8,
+      "spriteUrl": "audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 231.04,
+      "spriteEndSec": 266.2,
       "spritePublishedInRepo": true
      }
     }
@@ -779,11 +827,11 @@
     "ar": {
      "file": "audio/lb/lb-jeita-grotto.opus",
      "webFile": true,
-     "duration": 36.3,
+     "duration": 36.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
-      "spriteStartSec": 261.8,
-      "spriteEndSec": 298.1,
+      "spriteUrl": "audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 266.7,
+      "spriteEndSec": 302.98,
       "spritePublishedInRepo": true
      }
     }
@@ -851,11 +899,11 @@
     "ar": {
      "file": "audio/lb/lb-beiteddine-palace.opus",
      "webFile": true,
-     "duration": 36.2,
+     "duration": 36.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
-      "spriteStartSec": 298.1,
-      "spriteEndSec": 334.3,
+      "spriteUrl": "audio/sprites/lb-1.opus.b64",
+      "spriteStartSec": 303.48,
+      "spriteEndSec": 339.6,
       "spritePublishedInRepo": true
      }
     }
@@ -923,11 +971,11 @@
     "ar": {
      "file": "audio/lb/lb-harissa.opus",
      "webFile": true,
-     "duration": 36.7,
+     "duration": 36.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 36.7,
+      "spriteUrl": "audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 36.94,
       "spritePublishedInRepo": true
      }
     }
@@ -978,7 +1026,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Citadel_of_Raymond_de_Saint-Gilles"
+     "url": "https://en.wikipedia.org/wiki/Citadel_of_Tripoli"
     }
    ],
    "stars": null,
@@ -995,11 +1043,11 @@
     "ar": {
      "file": "audio/lb/lb-tripoli-citadel.opus",
      "webFile": true,
-     "duration": 35.0,
+     "duration": 34.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
-      "spriteStartSec": 36.7,
-      "spriteEndSec": 71.7,
+      "spriteUrl": "audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 37.44,
+      "spriteEndSec": 72.36,
       "spritePublishedInRepo": true
      }
     }
@@ -1067,11 +1115,11 @@
     "ar": {
      "file": "audio/lb/lb-cedars-of-god.opus",
      "webFile": true,
-     "duration": 36.9,
+     "duration": 36.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
-      "spriteStartSec": 71.7,
-      "spriteEndSec": 108.6,
+      "spriteUrl": "audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 72.86,
+      "spriteEndSec": 109.7,
       "spritePublishedInRepo": true
      }
     }
@@ -1139,15 +1187,16 @@
     "ar": {
      "file": "audio/lb/lb-qadisha-valley.opus",
      "webFile": true,
-     "duration": 34.1,
+     "duration": 34.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
-      "spriteStartSec": 108.6,
-      "spriteEndSec": 142.7,
+      "spriteUrl": "audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 110.2,
+      "spriteEndSec": 144.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "lb-baalbek",
@@ -1211,11 +1260,11 @@
     "ar": {
      "file": "audio/lb/lb-baalbek.opus",
      "webFile": true,
-     "duration": 37.5,
+     "duration": 37.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
-      "spriteStartSec": 142.7,
-      "spriteEndSec": 180.2,
+      "spriteUrl": "audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 144.78,
+      "spriteEndSec": 182.26,
       "spritePublishedInRepo": true
      }
     }
@@ -1283,11 +1332,11 @@
     "ar": {
      "file": "audio/lb/lb-anjar.opus",
      "webFile": true,
-     "duration": 35.4,
+     "duration": 35.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
-      "spriteStartSec": 180.2,
-      "spriteEndSec": 215.6,
+      "spriteUrl": "audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 182.76,
+      "spriteEndSec": 218.08,
       "spritePublishedInRepo": true
      }
     }
@@ -1355,11 +1404,11 @@
     "ar": {
      "file": "audio/lb/lb-tyre.opus",
      "webFile": true,
-     "duration": 36.8,
+     "duration": 36.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
-      "spriteStartSec": 215.6,
-      "spriteEndSec": 252.4,
+      "spriteUrl": "audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 218.58,
+      "spriteEndSec": 255.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1427,11 +1476,11 @@
     "ar": {
      "file": "audio/lb/lb-sidon-sea-castle.opus",
      "webFile": true,
-     "duration": 34.9,
+     "duration": 34.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
-      "spriteStartSec": 252.4,
-      "spriteEndSec": 287.3,
+      "spriteUrl": "audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 255.8,
+      "spriteEndSec": 290.68,
       "spritePublishedInRepo": true
      }
     }
@@ -1505,11 +1554,11 @@
     "ar": {
      "file": "audio/lb/lb-beaufort-castle.opus",
      "webFile": true,
-     "duration": 35.6,
+     "duration": 35.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
-      "spriteStartSec": 287.3,
-      "spriteEndSec": 322.9,
+      "spriteUrl": "audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 291.18,
+      "spriteEndSec": 326.7,
       "spritePublishedInRepo": true
      }
     }
@@ -1567,11 +1616,11 @@
     "ar": {
      "file": "audio/lb/lb-phoenicia-hotel-beirut.opus",
      "webFile": true,
-     "duration": 30.3,
+     "duration": 30.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
-      "spriteStartSec": 322.9,
-      "spriteEndSec": 353.2,
+      "spriteUrl": "audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 327.2,
+      "spriteEndSec": 357.48,
       "spritePublishedInRepo": true
      }
     }
@@ -1599,7 +1648,14 @@
     "فندق فاخر في وسط بيروت بإطلالات على البحر والميناء.",
     "يقع ضمن منطقة بيروت في لبنان"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ik.imgkit.net/3vlqs5axxjf/external/https://www.cfmedia.vfmleonardo.com/imageRepo/1/0/34/101/18/BEIexterior_O.jpg?tr=w-1200%2Cfo-auto",
+     "author": "www.businesstravelnews.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.businesstravelnews.com/Hotels/Beirut/Four-Seasons-Hotel-p3231889"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1620,11 +1676,11 @@
     "ar": {
      "file": "audio/lb/lb-four-seasons-beirut.opus",
      "webFile": true,
-     "duration": 25.5,
+     "duration": 25.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
-      "spriteStartSec": 353.2,
-      "spriteEndSec": 378.7,
+      "spriteUrl": "audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 357.98,
+      "spriteEndSec": 383.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1682,9 +1738,9 @@
      "webFile": true,
      "duration": 26.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-2.opus.b64",
-      "spriteStartSec": 378.7,
-      "spriteEndSec": 404.9,
+      "spriteUrl": "audio/sprites/lb-2.opus.b64",
+      "spriteStartSec": 383.92,
+      "spriteEndSec": 410.12,
       "spritePublishedInRepo": true
      }
     }
@@ -1740,11 +1796,11 @@
     "ar": {
      "file": "audio/lb/lb-movenpick-beirut.opus",
      "webFile": true,
-     "duration": 25.5,
+     "duration": 25.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 25.5,
+      "spriteUrl": "audio/sprites/lb-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 25.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1808,9 +1864,9 @@
      "webFile": true,
      "duration": 25.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-3.opus.b64",
-      "spriteStartSec": 25.5,
-      "spriteEndSec": 50.9,
+      "spriteUrl": "audio/sprites/lb-3.opus.b64",
+      "spriteStartSec": 26.24,
+      "spriteEndSec": 51.64,
       "spritePublishedInRepo": true
      }
     }
@@ -1872,11 +1928,11 @@
     "ar": {
      "file": "audio/lb/lb-palmyra-hotel-baalbek.opus",
      "webFile": true,
-     "duration": 28.7,
+     "duration": 28.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-3.opus.b64",
-      "spriteStartSec": 50.9,
-      "spriteEndSec": 79.6,
+      "spriteUrl": "audio/sprites/lb-3.opus.b64",
+      "spriteStartSec": 52.14,
+      "spriteEndSec": 80.82,
       "spritePublishedInRepo": true
      }
     }
@@ -1942,15 +1998,16 @@
     "ar": {
      "file": "audio/lb/lb-em-sherif.opus",
      "webFile": true,
-     "duration": 19.8,
+     "duration": 19.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-3.opus.b64",
-      "spriteStartSec": 79.6,
-      "spriteEndSec": 99.4,
+      "spriteUrl": "audio/sprites/lb-3.opus.b64",
+      "spriteStartSec": 81.32,
+      "spriteEndSec": 101.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "lb-baron",
@@ -2010,11 +2067,11 @@
     "ar": {
      "file": "audio/lb/lb-baron.opus",
      "webFile": true,
-     "duration": 18.8,
+     "duration": 18.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-3.opus.b64",
-      "spriteStartSec": 99.4,
-      "spriteEndSec": 118.2,
+      "spriteUrl": "audio/sprites/lb-3.opus.b64",
+      "spriteStartSec": 101.54,
+      "spriteEndSec": 120.3,
       "spritePublishedInRepo": true
      }
     }
@@ -2042,7 +2099,14 @@
     "طهاة بيتيون من مناطق لبنانية مختلفة",
     "ضمن مشروع سوق الطيب"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://beninwanderland.com/wp-content/uploads/2024/11/Tawlet-Mar-Mikhael-Beirut-Lebanon.jpg.webp",
+     "author": "beninwanderland.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://beninwanderland.com/where-to-stay-in-beirut-7-best-areas-where-to-avoid/"
+    }
+   ],
    "sources": [
     {
      "name": "MENA's 50 Best Restaurants 2023",
@@ -2069,9 +2133,9 @@
      "webFile": true,
      "duration": 21.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-3.opus.b64",
-      "spriteStartSec": 118.2,
-      "spriteEndSec": 140.0,
+      "spriteUrl": "audio/sprites/lb-3.opus.b64",
+      "spriteStartSec": 120.8,
+      "spriteEndSec": 142.6,
       "spritePublishedInRepo": true
      }
     }
@@ -2084,9 +2148,9 @@
    "webFile": true,
    "duration": 42.4,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/lb-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 42.4,
+    "spriteUrl": "audio/sprites/lb-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 42.7,
     "spritePublishedInRepo": true
    }
   }

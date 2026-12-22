@@ -177,15 +177,21 @@
     "ar": {
      "file": "audio/gb/region-london.opus",
      "webFile": true,
-     "duration": 12.5,
+     "duration": 12.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-1.opus.b64",
-      "spriteStartSec": 35.0,
-      "spriteEndSec": 47.5,
+      "spriteUrl": "audio/sprites/gb-1.opus.b64",
+      "spriteStartSec": 35.8,
+      "spriteEndSec": 48.24,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "The Ledbury — Visit London – Michelin-starred restaurants",
+     "url": "https://www.visitlondon.com/things-to-do/food-and-drink/restaurant/best-michelin-starred-restaurants"
+    }
+   ]
   },
   {
    "name": "جنوب شرق إنجلترا",
@@ -234,15 +240,25 @@
     "ar": {
      "file": "audio/gb/region-south-east-england.opus",
      "webFile": true,
-     "duration": 13.2,
+     "duration": 13.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-1.opus.b64",
-      "spriteStartSec": 47.5,
-      "spriteEndSec": 60.7,
+      "spriteUrl": "audio/sprites/gb-1.opus.b64",
+      "spriteStartSec": 48.74,
+      "spriteEndSec": 61.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Canterbury Cathedral — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Canterbury_Cathedral"
+    },
+    {
+     "name": "The Grand Brighton — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Grand_Brighton_Hotel"
+    }
+   ]
   },
   {
    "name": "جنوب غرب إنجلترا",
@@ -291,15 +307,29 @@
     "ar": {
      "file": "audio/gb/region-south-west-england.opus",
      "webFile": true,
-     "duration": 12.6,
+     "duration": 12.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-1.opus.b64",
-      "spriteStartSec": 60.7,
-      "spriteEndSec": 73.3,
+      "spriteUrl": "audio/sprites/gb-1.opus.b64",
+      "spriteStartSec": 62.36,
+      "spriteEndSec": 74.92,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Stonehenge — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Stonehenge"
+    },
+    {
+     "name": "Roman Baths, Bath — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Roman_Baths_%28Bath%29"
+    },
+    {
+     "name": "The Royal Crescent Hotel & Spa — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Royal_Crescent"
+    }
+   ]
   },
   {
    "name": "شمال إنجلترا",
@@ -348,15 +378,29 @@
     "ar": {
      "file": "audio/gb/region-northern-england.opus",
      "webFile": true,
-     "duration": 13.7,
+     "duration": 13.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-1.opus.b64",
-      "spriteStartSec": 73.3,
-      "spriteEndSec": 87.0,
+      "spriteUrl": "audio/sprites/gb-1.opus.b64",
+      "spriteStartSec": 75.42,
+      "spriteEndSec": 89.1,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "York Minster — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/York_Minster"
+    },
+    {
+     "name": "Lake Windermere, Lake District — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Windermere"
+    },
+    {
+     "name": "The Midland Manchester — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Midland_Hotel%2C_Manchester"
+    }
+   ]
   },
   {
    "name": "اسكتلندا",
@@ -405,15 +449,29 @@
     "ar": {
      "file": "audio/gb/region-scotland.opus",
      "webFile": true,
-     "duration": 13.6,
+     "duration": 13.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-1.opus.b64",
-      "spriteStartSec": 87.0,
-      "spriteEndSec": 100.6,
+      "spriteUrl": "audio/sprites/gb-1.opus.b64",
+      "spriteStartSec": 89.6,
+      "spriteEndSec": 103.16,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Edinburgh Castle — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Edinburgh_Castle"
+    },
+    {
+     "name": "Old Man of Storr, Isle of Skye — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Storr"
+    },
+    {
+     "name": "The Balmoral Edinburgh — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Balmoral_Hotel"
+    }
+   ]
   },
   {
    "name": "ويلز",
@@ -462,15 +520,29 @@
     "ar": {
      "file": "audio/gb/region-wales.opus",
      "webFile": true,
-     "duration": 12.7,
+     "duration": 12.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-1.opus.b64",
-      "spriteStartSec": 100.6,
-      "spriteEndSec": 113.3,
+      "spriteUrl": "audio/sprites/gb-1.opus.b64",
+      "spriteStartSec": 103.66,
+      "spriteEndSec": 116.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Yr Wyddfa (Snowdon) — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Snowdon"
+    },
+    {
+     "name": "Conwy Castle — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Conwy_Castle"
+    },
+    {
+     "name": "Celtic Manor Resort — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Celtic_Manor_Resort"
+    }
+   ]
   },
   {
    "name": "أيرلندا الشمالية",
@@ -519,15 +591,21 @@
     "ar": {
      "file": "audio/gb/region-northern-ireland.opus",
      "webFile": true,
-     "duration": 13.7,
+     "duration": 13.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-1.opus.b64",
-      "spriteStartSec": 113.3,
-      "spriteEndSec": 127.0,
+      "spriteUrl": "audio/sprites/gb-1.opus.b64",
+      "spriteStartSec": 116.84,
+      "spriteEndSec": 130.48,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Giant’s Causeway — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Giant%27s_Causeway"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -587,11 +665,11 @@
     "ar": {
      "file": "audio/gb/gb-tower-bridge.opus",
      "webFile": true,
-     "duration": 20.0,
+     "duration": 19.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-1.opus.b64",
-      "spriteStartSec": 127.0,
-      "spriteEndSec": 147.0,
+      "spriteUrl": "audio/sprites/gb-1.opus.b64",
+      "spriteStartSec": 130.98,
+      "spriteEndSec": 150.9,
       "spritePublishedInRepo": true
      }
     }
@@ -653,11 +731,11 @@
     "ar": {
      "file": "audio/gb/gb-tower-of-london.opus",
      "webFile": true,
-     "duration": 21.2,
+     "duration": 21.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-1.opus.b64",
-      "spriteStartSec": 147.0,
-      "spriteEndSec": 168.2,
+      "spriteUrl": "audio/sprites/gb-1.opus.b64",
+      "spriteStartSec": 151.4,
+      "spriteEndSec": 172.56,
       "spritePublishedInRepo": true
      }
     }
@@ -719,11 +797,11 @@
     "ar": {
      "file": "audio/gb/gb-palace-of-westminster.opus",
      "webFile": true,
-     "duration": 22.0,
+     "duration": 21.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-1.opus.b64",
-      "spriteStartSec": 168.2,
-      "spriteEndSec": 190.2,
+      "spriteUrl": "audio/sprites/gb-1.opus.b64",
+      "spriteStartSec": 173.06,
+      "spriteEndSec": 195.02,
       "spritePublishedInRepo": true
      }
     }
@@ -785,11 +863,11 @@
     "ar": {
      "file": "audio/gb/gb-buckingham-palace.opus",
      "webFile": true,
-     "duration": 21.6,
+     "duration": 21.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-1.opus.b64",
-      "spriteStartSec": 190.2,
-      "spriteEndSec": 211.8,
+      "spriteUrl": "audio/sprites/gb-1.opus.b64",
+      "spriteStartSec": 195.52,
+      "spriteEndSec": 217.08,
       "spritePublishedInRepo": true
      }
     }
@@ -851,11 +929,11 @@
     "ar": {
      "file": "audio/gb/gb-british-museum.opus",
      "webFile": true,
-     "duration": 23.6,
+     "duration": 23.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 23.6,
+      "spriteUrl": "audio/sprites/gb-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 23.82,
       "spritePublishedInRepo": true
      }
     }
@@ -919,9 +997,9 @@
      "webFile": true,
      "duration": 23.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-2.opus.b64",
-      "spriteStartSec": 23.6,
-      "spriteEndSec": 47.2,
+      "spriteUrl": "audio/sprites/gb-2.opus.b64",
+      "spriteStartSec": 24.32,
+      "spriteEndSec": 47.92,
       "spritePublishedInRepo": true
      }
     }
@@ -983,11 +1061,11 @@
     "ar": {
      "file": "audio/gb/gb-stonehenge.opus",
      "webFile": true,
-     "duration": 21.0,
+     "duration": 20.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-2.opus.b64",
-      "spriteStartSec": 47.2,
-      "spriteEndSec": 68.2,
+      "spriteUrl": "audio/sprites/gb-2.opus.b64",
+      "spriteStartSec": 48.42,
+      "spriteEndSec": 69.38,
       "spritePublishedInRepo": true
      }
     }
@@ -1049,11 +1127,11 @@
     "ar": {
      "file": "audio/gb/gb-roman-baths-bath.opus",
      "webFile": true,
-     "duration": 25.2,
+     "duration": 25.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-2.opus.b64",
-      "spriteStartSec": 68.2,
-      "spriteEndSec": 93.4,
+      "spriteUrl": "audio/sprites/gb-2.opus.b64",
+      "spriteStartSec": 69.88,
+      "spriteEndSec": 95.04,
       "spritePublishedInRepo": true
      }
     }
@@ -1115,11 +1193,11 @@
     "ar": {
      "file": "audio/gb/gb-york-minster.opus",
      "webFile": true,
-     "duration": 23.4,
+     "duration": 23.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-2.opus.b64",
-      "spriteStartSec": 93.4,
-      "spriteEndSec": 116.8,
+      "spriteUrl": "audio/sprites/gb-2.opus.b64",
+      "spriteStartSec": 95.54,
+      "spriteEndSec": 118.86,
       "spritePublishedInRepo": true
      }
     }
@@ -1181,11 +1259,11 @@
     "ar": {
      "file": "audio/gb/gb-lake-windermere.opus",
      "webFile": true,
-     "duration": 24.0,
+     "duration": 23.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-2.opus.b64",
-      "spriteStartSec": 116.8,
-      "spriteEndSec": 140.8,
+      "spriteUrl": "audio/sprites/gb-2.opus.b64",
+      "spriteStartSec": 119.36,
+      "spriteEndSec": 143.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1249,9 +1327,9 @@
      "webFile": true,
      "duration": 22.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-2.opus.b64",
-      "spriteStartSec": 140.8,
-      "spriteEndSec": 163.0,
+      "spriteUrl": "audio/sprites/gb-2.opus.b64",
+      "spriteStartSec": 143.82,
+      "spriteEndSec": 166.02,
       "spritePublishedInRepo": true
      }
     }
@@ -1313,11 +1391,11 @@
     "ar": {
      "file": "audio/gb/gb-old-man-of-storr.opus",
      "webFile": true,
-     "duration": 23.9,
+     "duration": 23.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-2.opus.b64",
-      "spriteStartSec": 163.0,
-      "spriteEndSec": 186.9,
+      "spriteUrl": "audio/sprites/gb-2.opus.b64",
+      "spriteStartSec": 166.52,
+      "spriteEndSec": 190.4,
       "spritePublishedInRepo": true
      }
     }
@@ -1381,9 +1459,9 @@
      "webFile": true,
      "duration": 23.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-2.opus.b64",
-      "spriteStartSec": 186.9,
-      "spriteEndSec": 210.5,
+      "spriteUrl": "audio/sprites/gb-2.opus.b64",
+      "spriteStartSec": 190.9,
+      "spriteEndSec": 214.5,
       "spritePublishedInRepo": true
      }
     }
@@ -1445,11 +1523,11 @@
     "ar": {
      "file": "audio/gb/gb-conwy-castle.opus",
      "webFile": true,
-     "duration": 21.5,
+     "duration": 21.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-2.opus.b64",
-      "spriteStartSec": 210.5,
-      "spriteEndSec": 232.0,
+      "spriteUrl": "audio/sprites/gb-2.opus.b64",
+      "spriteStartSec": 215.0,
+      "spriteEndSec": 236.44,
       "spritePublishedInRepo": true
      }
     }
@@ -1511,11 +1589,11 @@
     "ar": {
      "file": "audio/gb/gb-giants-causeway.opus",
      "webFile": true,
-     "duration": 19.4,
+     "duration": 19.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-2.opus.b64",
-      "spriteStartSec": 232.0,
-      "spriteEndSec": 251.4,
+      "spriteUrl": "audio/sprites/gb-2.opus.b64",
+      "spriteStartSec": 236.94,
+      "spriteEndSec": 256.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1573,11 +1651,11 @@
     "ar": {
      "file": "audio/gb/gb-the-ritz-london.opus",
      "webFile": true,
-     "duration": 26.5,
+     "duration": 26.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-2.opus.b64",
-      "spriteStartSec": 251.4,
-      "spriteEndSec": 277.9,
+      "spriteUrl": "audio/sprites/gb-2.opus.b64",
+      "spriteStartSec": 256.8,
+      "spriteEndSec": 283.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1633,11 +1711,11 @@
     "ar": {
      "file": "audio/gb/gb-the-savoy-london.opus",
      "webFile": true,
-     "duration": 25.5,
+     "duration": 25.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 25.5,
+      "spriteUrl": "audio/sprites/gb-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 25.78,
       "spritePublishedInRepo": true
      }
     }
@@ -1693,11 +1771,11 @@
     "ar": {
      "file": "audio/gb/gb-the-balmoral-edinburgh.opus",
      "webFile": true,
-     "duration": 25.9,
+     "duration": 25.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-3.opus.b64",
-      "spriteStartSec": 25.5,
-      "spriteEndSec": 51.4,
+      "spriteUrl": "audio/sprites/gb-3.opus.b64",
+      "spriteStartSec": 26.28,
+      "spriteEndSec": 52.16,
       "spritePublishedInRepo": true
      }
     }
@@ -1753,11 +1831,11 @@
     "ar": {
      "file": "audio/gb/gb-the-midland-manchester.opus",
      "webFile": true,
-     "duration": 26.7,
+     "duration": 26.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-3.opus.b64",
-      "spriteStartSec": 51.4,
-      "spriteEndSec": 78.1,
+      "spriteUrl": "audio/sprites/gb-3.opus.b64",
+      "spriteStartSec": 52.66,
+      "spriteEndSec": 79.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1813,11 +1891,11 @@
     "ar": {
      "file": "audio/gb/gb-grand-hotel-brighton.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-3.opus.b64",
-      "spriteStartSec": 78.1,
-      "spriteEndSec": 105.8,
+      "spriteUrl": "audio/sprites/gb-3.opus.b64",
+      "spriteStartSec": 79.84,
+      "spriteEndSec": 107.48,
       "spritePublishedInRepo": true
      }
     }
@@ -1873,11 +1951,11 @@
     "ar": {
      "file": "audio/gb/gb-royal-crescent-hotel-bath.opus",
      "webFile": true,
-     "duration": 25.4,
+     "duration": 25.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-3.opus.b64",
-      "spriteStartSec": 105.8,
-      "spriteEndSec": 131.2,
+      "spriteUrl": "audio/sprites/gb-3.opus.b64",
+      "spriteStartSec": 107.98,
+      "spriteEndSec": 133.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1933,11 +2011,11 @@
     "ar": {
      "file": "audio/gb/gb-celtic-manor-newport.opus",
      "webFile": true,
-     "duration": 26.7,
+     "duration": 26.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-3.opus.b64",
-      "spriteStartSec": 131.2,
-      "spriteEndSec": 157.9,
+      "spriteUrl": "audio/sprites/gb-3.opus.b64",
+      "spriteStartSec": 133.84,
+      "spriteEndSec": 160.52,
       "spritePublishedInRepo": true
      }
     }
@@ -1999,11 +2077,11 @@
     "ar": {
      "file": "audio/gb/gb-the-ledbury-london.opus",
      "webFile": true,
-     "duration": 34.3,
+     "duration": 34.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-3.opus.b64",
-      "spriteStartSec": 157.9,
-      "spriteEndSec": 192.2,
+      "spriteUrl": "audio/sprites/gb-3.opus.b64",
+      "spriteStartSec": 161.02,
+      "spriteEndSec": 195.26,
       "spritePublishedInRepo": true
      }
     }
@@ -2063,11 +2141,11 @@
     "ar": {
      "file": "audio/gb/gb-alain-ducasse-at-the-dorchester-london.opus",
      "webFile": true,
-     "duration": 36.6,
+     "duration": 36.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-3.opus.b64",
-      "spriteStartSec": 192.2,
-      "spriteEndSec": 228.8,
+      "spriteUrl": "audio/sprites/gb-3.opus.b64",
+      "spriteStartSec": 195.76,
+      "spriteEndSec": 232.28,
       "spritePublishedInRepo": true
      }
     }
@@ -2127,11 +2205,11 @@
     "ar": {
      "file": "audio/gb/gb-helene-darroze-at-the-connaught-london.opus",
      "webFile": true,
-     "duration": 34.4,
+     "duration": 34.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-3.opus.b64",
-      "spriteStartSec": 228.8,
-      "spriteEndSec": 263.2,
+      "spriteUrl": "audio/sprites/gb-3.opus.b64",
+      "spriteStartSec": 232.78,
+      "spriteEndSec": 267.14,
       "spritePublishedInRepo": true
      }
     }
@@ -2144,9 +2222,9 @@
    "webFile": true,
    "duration": 35.0,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/gb-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 35.0,
+    "spriteUrl": "audio/sprites/gb-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 35.3,
     "spritePublishedInRepo": true
    }
   }

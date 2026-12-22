@@ -177,15 +177,21 @@
     "ar": {
      "file": "audio/jp/region-kanto.opus",
      "webFile": true,
-     "duration": 13.7,
+     "duration": 13.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-1.opus.b64",
-      "spriteStartSec": 34.6,
-      "spriteEndSec": 48.3,
+      "spriteUrl": "audio/sprites/jp-1.opus.b64",
+      "spriteStartSec": 35.4,
+      "spriteEndSec": 49.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Sézanne — Asia's 50 Best Restaurants 2025 — official list",
+     "url": "https://www.the50.com/restaurants/best-in-asia/list/1-50"
+    }
+   ]
   },
   {
    "name": "تشوبو",
@@ -234,15 +240,25 @@
     "ar": {
      "file": "audio/jp/region-chubu.opus",
      "webFile": true,
-     "duration": 11.8,
+     "duration": 11.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-1.opus.b64",
-      "spriteStartSec": 48.3,
-      "spriteEndSec": 60.1,
+      "spriteUrl": "audio/sprites/jp-1.opus.b64",
+      "spriteStartSec": 49.54,
+      "spriteEndSec": 61.26,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mount Fuji — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mount_Fuji"
+    },
+    {
+     "name": "Shirakawa-go Village — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Shirakawa"
+    }
+   ]
   },
   {
    "name": "كانساي",
@@ -298,15 +314,33 @@
     "ar": {
      "file": "audio/jp/region-kansai.opus",
      "webFile": true,
-     "duration": 13.1,
+     "duration": 13.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-1.opus.b64",
-      "spriteStartSec": 60.1,
-      "spriteEndSec": 73.2,
+      "spriteUrl": "audio/sprites/jp-1.opus.b64",
+      "spriteStartSec": 61.76,
+      "spriteEndSec": 74.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Fushimi Inari Shrine — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Fushimi_Inari-taisha"
+    },
+    {
+     "name": "Kinkaku-ji (Golden Pavilion) — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kinkaku-ji"
+    },
+    {
+     "name": "Himeji Castle — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Himeji_Castle"
+    },
+    {
+     "name": "Todai-ji Temple — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji"
+    }
+   ]
   },
   {
    "name": "تشوغوكو",
@@ -355,15 +389,21 @@
     "ar": {
      "file": "audio/jp/region-chugoku.opus",
      "webFile": true,
-     "duration": 13.3,
+     "duration": 13.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-1.opus.b64",
-      "spriteStartSec": 73.2,
-      "spriteEndSec": 86.5,
+      "spriteUrl": "audio/sprites/jp-1.opus.b64",
+      "spriteStartSec": 75.3,
+      "spriteEndSec": 88.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Itsukushima Shrine — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Itsukushima_Shrine"
+    }
+   ]
   },
   {
    "name": "هوكايدو",
@@ -412,15 +452,25 @@
     "ar": {
      "file": "audio/jp/region-hokkaido.opus",
      "webFile": true,
-     "duration": 13.4,
+     "duration": 13.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-1.opus.b64",
-      "spriteStartSec": 86.5,
-      "spriteEndSec": 99.9,
+      "spriteUrl": "audio/sprites/jp-1.opus.b64",
+      "spriteStartSec": 89.08,
+      "spriteEndSec": 102.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Sapporo Clock Tower — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sapporo_Clock_Tower"
+    },
+    {
+     "name": "JR Tower Hotel Nikko Sapporo — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sapporo_Station"
+    }
+   ]
   },
   {
    "name": "كيوشو",
@@ -471,13 +521,23 @@
      "webFile": true,
      "duration": 13.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-1.opus.b64",
-      "spriteStartSec": 99.9,
-      "spriteEndSec": 113.3,
+      "spriteUrl": "audio/sprites/jp-1.opus.b64",
+      "spriteStartSec": 102.94,
+      "spriteEndSec": 116.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Nagasaki Peace Park — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nagasaki_Peace_Park"
+    },
+    {
+     "name": "Hotel Nikko Fukuoka — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hotel_Nikko_Fukuoka"
+    }
+   ]
   },
   {
    "name": "أوكيناوا",
@@ -526,15 +586,25 @@
     "ar": {
      "file": "audio/jp/region-okinawa.opus",
      "webFile": true,
-     "duration": 13.7,
+     "duration": 13.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-1.opus.b64",
-      "spriteStartSec": 113.3,
-      "spriteEndSec": 127.0,
+      "spriteUrl": "audio/sprites/jp-1.opus.b64",
+      "spriteStartSec": 116.84,
+      "spriteEndSec": 130.48,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Shuri Castle — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Shuri_Castle"
+    },
+    {
+     "name": "Hyatt Regency Naha Okinawa — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Naha"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -596,9 +666,9 @@
      "webFile": true,
      "duration": 28.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-1.opus.b64",
-      "spriteStartSec": 127.0,
-      "spriteEndSec": 155.4,
+      "spriteUrl": "audio/sprites/jp-1.opus.b64",
+      "spriteStartSec": 130.98,
+      "spriteEndSec": 159.38,
       "spritePublishedInRepo": true
      }
     }
@@ -660,11 +730,11 @@
     "ar": {
      "file": "audio/jp/jp-tokyo-skytree.opus",
      "webFile": true,
-     "duration": 26.0,
+     "duration": 25.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-1.opus.b64",
-      "spriteStartSec": 155.4,
-      "spriteEndSec": 181.4,
+      "spriteUrl": "audio/sprites/jp-1.opus.b64",
+      "spriteStartSec": 159.88,
+      "spriteEndSec": 185.84,
       "spritePublishedInRepo": true
      }
     }
@@ -728,9 +798,9 @@
      "webFile": true,
      "duration": 26.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-1.opus.b64",
-      "spriteStartSec": 181.4,
-      "spriteEndSec": 208.2,
+      "spriteUrl": "audio/sprites/jp-1.opus.b64",
+      "spriteStartSec": 186.34,
+      "spriteEndSec": 213.14,
       "spritePublishedInRepo": true
      }
     }
@@ -792,11 +862,11 @@
     "ar": {
      "file": "audio/jp/jp-nikko-toshogu.opus",
      "webFile": true,
-     "duration": 25.9,
+     "duration": 25.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-1.opus.b64",
-      "spriteStartSec": 208.2,
-      "spriteEndSec": 234.1,
+      "spriteUrl": "audio/sprites/jp-1.opus.b64",
+      "spriteStartSec": 213.64,
+      "spriteEndSec": 239.48,
       "spritePublishedInRepo": true
      }
     }
@@ -858,11 +928,11 @@
     "ar": {
      "file": "audio/jp/jp-mount-fuji.opus",
      "webFile": true,
-     "duration": 25.4,
+     "duration": 25.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 25.4,
+      "spriteUrl": "audio/sprites/jp-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 25.62,
       "spritePublishedInRepo": true
      }
     }
@@ -907,7 +977,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Shirakawa,_Gifu"
+     "url": "https://en.wikipedia.org/wiki/Shirakawa"
     }
    ],
    "stars": null,
@@ -924,11 +994,11 @@
     "ar": {
      "file": "audio/jp/jp-shirakawa-go.opus",
      "webFile": true,
-     "duration": 25.8,
+     "duration": 25.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-2.opus.b64",
-      "spriteStartSec": 25.4,
-      "spriteEndSec": 51.2,
+      "spriteUrl": "audio/sprites/jp-2.opus.b64",
+      "spriteStartSec": 26.12,
+      "spriteEndSec": 51.84,
       "spritePublishedInRepo": true
      }
     }
@@ -992,9 +1062,9 @@
      "webFile": true,
      "duration": 27.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-2.opus.b64",
-      "spriteStartSec": 51.2,
-      "spriteEndSec": 79.0,
+      "spriteUrl": "audio/sprites/jp-2.opus.b64",
+      "spriteStartSec": 52.34,
+      "spriteEndSec": 80.14,
       "spritePublishedInRepo": true
      }
     }
@@ -1056,11 +1126,11 @@
     "ar": {
      "file": "audio/jp/jp-kinkaku-ji.opus",
      "webFile": true,
-     "duration": 27.2,
+     "duration": 27.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-2.opus.b64",
-      "spriteStartSec": 79.0,
-      "spriteEndSec": 106.2,
+      "spriteUrl": "audio/sprites/jp-2.opus.b64",
+      "spriteStartSec": 80.64,
+      "spriteEndSec": 107.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1122,11 +1192,11 @@
     "ar": {
      "file": "audio/jp/jp-himeji-castle.opus",
      "webFile": true,
-     "duration": 23.4,
+     "duration": 23.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-2.opus.b64",
-      "spriteStartSec": 106.2,
-      "spriteEndSec": 129.6,
+      "spriteUrl": "audio/sprites/jp-2.opus.b64",
+      "spriteStartSec": 108.26,
+      "spriteEndSec": 131.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1188,11 +1258,11 @@
     "ar": {
      "file": "audio/jp/jp-todai-ji.opus",
      "webFile": true,
-     "duration": 29.2,
+     "duration": 29.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-2.opus.b64",
-      "spriteStartSec": 129.6,
-      "spriteEndSec": 158.8,
+      "spriteUrl": "audio/sprites/jp-2.opus.b64",
+      "spriteStartSec": 132.12,
+      "spriteEndSec": 161.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1256,9 +1326,9 @@
      "webFile": true,
      "duration": 25.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-2.opus.b64",
-      "spriteStartSec": 158.8,
-      "spriteEndSec": 184.6,
+      "spriteUrl": "audio/sprites/jp-2.opus.b64",
+      "spriteStartSec": 161.74,
+      "spriteEndSec": 187.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1322,9 +1392,9 @@
      "webFile": true,
      "duration": 26.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-2.opus.b64",
-      "spriteStartSec": 184.6,
-      "spriteEndSec": 211.2,
+      "spriteUrl": "audio/sprites/jp-2.opus.b64",
+      "spriteStartSec": 188.04,
+      "spriteEndSec": 214.64,
       "spritePublishedInRepo": true
      }
     }
@@ -1388,9 +1458,9 @@
      "webFile": true,
      "duration": 26.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-2.opus.b64",
-      "spriteStartSec": 211.2,
-      "spriteEndSec": 237.2,
+      "spriteUrl": "audio/sprites/jp-2.opus.b64",
+      "spriteStartSec": 215.14,
+      "spriteEndSec": 241.14,
       "spritePublishedInRepo": true
      }
     }
@@ -1452,11 +1522,11 @@
     "ar": {
      "file": "audio/jp/jp-nagasaki-peace-park.opus",
      "webFile": true,
-     "duration": 25.2,
+     "duration": 25.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-2.opus.b64",
-      "spriteStartSec": 237.2,
-      "spriteEndSec": 262.4,
+      "spriteUrl": "audio/sprites/jp-2.opus.b64",
+      "spriteStartSec": 241.64,
+      "spriteEndSec": 266.8,
       "spritePublishedInRepo": true
      }
     }
@@ -1520,9 +1590,9 @@
      "webFile": true,
      "duration": 27.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-2.opus.b64",
-      "spriteStartSec": 262.4,
-      "spriteEndSec": 289.6,
+      "spriteUrl": "audio/sprites/jp-2.opus.b64",
+      "spriteStartSec": 267.3,
+      "spriteEndSec": 294.5,
       "spritePublishedInRepo": true
      }
     }
@@ -1580,11 +1650,11 @@
     "ar": {
      "file": "audio/jp/jp-imperial-hotel-tokyo.opus",
      "webFile": true,
-     "duration": 26.0,
+     "duration": 25.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-2.opus.b64",
-      "spriteStartSec": 289.6,
-      "spriteEndSec": 315.6,
+      "spriteUrl": "audio/sprites/jp-2.opus.b64",
+      "spriteStartSec": 295.0,
+      "spriteEndSec": 320.92,
       "spritePublishedInRepo": true
      }
     }
@@ -1640,11 +1710,11 @@
     "ar": {
      "file": "audio/jp/jp-hotel-new-otani-tokyo.opus",
      "webFile": true,
-     "duration": 27.3,
+     "duration": 27.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 27.3,
+      "spriteUrl": "audio/sprites/jp-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 27.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1700,11 +1770,11 @@
     "ar": {
      "file": "audio/jp/jp-hotel-granvia-kyoto.opus",
      "webFile": true,
-     "duration": 24.9,
+     "duration": 24.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-3.opus.b64",
-      "spriteStartSec": 27.3,
-      "spriteEndSec": 52.2,
+      "spriteUrl": "audio/sprites/jp-3.opus.b64",
+      "spriteStartSec": 28.04,
+      "spriteEndSec": 52.88,
       "spritePublishedInRepo": true
      }
     }
@@ -1760,11 +1830,11 @@
     "ar": {
      "file": "audio/jp/jp-swissotel-nankai-osaka.opus",
      "webFile": true,
-     "duration": 30.6,
+     "duration": 30.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-3.opus.b64",
-      "spriteStartSec": 52.2,
-      "spriteEndSec": 82.8,
+      "spriteUrl": "audio/sprites/jp-3.opus.b64",
+      "spriteStartSec": 53.38,
+      "spriteEndSec": 83.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1820,11 +1890,11 @@
     "ar": {
      "file": "audio/jp/jp-hotel-nikko-fukuoka.opus",
      "webFile": true,
-     "duration": 25.4,
+     "duration": 25.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-3.opus.b64",
-      "spriteStartSec": 82.8,
-      "spriteEndSec": 108.2,
+      "spriteUrl": "audio/sprites/jp-3.opus.b64",
+      "spriteStartSec": 84.44,
+      "spriteEndSec": 109.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1880,11 +1950,11 @@
     "ar": {
      "file": "audio/jp/jp-jr-tower-hotel-nikko-sapporo.opus",
      "webFile": true,
-     "duration": 29.3,
+     "duration": 29.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-3.opus.b64",
-      "spriteStartSec": 108.2,
-      "spriteEndSec": 137.5,
+      "spriteUrl": "audio/sprites/jp-3.opus.b64",
+      "spriteStartSec": 110.26,
+      "spriteEndSec": 139.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1948,9 +2018,9 @@
      "webFile": true,
      "duration": 27.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-3.opus.b64",
-      "spriteStartSec": 137.5,
-      "spriteEndSec": 165.1,
+      "spriteUrl": "audio/sprites/jp-3.opus.b64",
+      "spriteStartSec": 140.04,
+      "spriteEndSec": 167.64,
       "spritePublishedInRepo": true
      }
     }
@@ -1992,8 +2062,8 @@
    ],
    "sources": [
     {
-     "name": "Asia's 50 Best Restaurants 2025",
-     "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
+     "name": "Asia's 50 Best Restaurants 2025 — official list",
+     "url": "https://www.the50.com/restaurants/best-in-asia/list/1-50"
     }
    ],
    "stars": null,
@@ -2012,11 +2082,11 @@
     "ar": {
      "file": "audio/jp/jp-sezanne-tokyo.opus",
      "webFile": true,
-     "duration": 39.3,
+     "duration": 39.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-3.opus.b64",
-      "spriteStartSec": 165.1,
-      "spriteEndSec": 204.4,
+      "spriteUrl": "audio/sprites/jp-3.opus.b64",
+      "spriteStartSec": 168.14,
+      "spriteEndSec": 207.38,
       "spritePublishedInRepo": true
      }
     }
@@ -2056,8 +2126,8 @@
    ],
    "sources": [
     {
-     "name": "Asia's 50 Best Restaurants 2025",
-     "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
+     "name": "Asia's 50 Best Restaurants 2025 — official list",
+     "url": "https://www.the50.com/restaurants/best-in-asia/list/1-50"
     }
    ],
    "stars": null,
@@ -2076,11 +2146,11 @@
     "ar": {
      "file": "audio/jp/jp-narisawa-tokyo.opus",
      "webFile": true,
-     "duration": 36.8,
+     "duration": 36.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-3.opus.b64",
-      "spriteStartSec": 204.4,
-      "spriteEndSec": 241.2,
+      "spriteUrl": "audio/sprites/jp-3.opus.b64",
+      "spriteStartSec": 207.88,
+      "spriteEndSec": 244.64,
       "spritePublishedInRepo": true
      }
     }
@@ -2110,11 +2180,18 @@
     "المطبخ: مطبخ ياباني معاصر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://bani.md/wp-content/uploads/2022/07/restaurantul-den-tokyo-japonia.png",
+     "author": "broizo.ru",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://broizo.ru/50-luchshix-restoranov"
+    }
+   ],
    "sources": [
     {
-     "name": "Asia's 50 Best Restaurants 2025",
-     "url": "https://www.prnewswire.co.uk/news-releases/gaggan-in-bangkok-is-named-no-1-in-the-list-of-asias-50-best-restaurants-2025-302410789.html"
+     "name": "Asia's 50 Best Restaurants 2025 — official list",
+     "url": "https://www.the50.com/restaurants/best-in-asia/list/1-50"
     }
    ],
    "stars": null,
@@ -2133,11 +2210,11 @@
     "ar": {
      "file": "audio/jp/jp-den-tokyo.opus",
      "webFile": true,
-     "duration": 34.5,
+     "duration": 34.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-3.opus.b64",
-      "spriteStartSec": 241.2,
-      "spriteEndSec": 275.7,
+      "spriteUrl": "audio/sprites/jp-3.opus.b64",
+      "spriteStartSec": 245.14,
+      "spriteEndSec": 279.62,
       "spritePublishedInRepo": true
      }
     }
@@ -2150,9 +2227,9 @@
    "webFile": true,
    "duration": 34.6,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jp-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 34.6,
+    "spriteUrl": "audio/sprites/jp-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 34.9,
     "spritePublishedInRepo": true
    }
   }

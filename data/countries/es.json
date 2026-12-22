@@ -170,15 +170,21 @@
     "ar": {
      "file": "audio/es/region-madrid.opus",
      "webFile": true,
-     "duration": 10.9,
+     "duration": 10.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-1.opus.b64",
-      "spriteStartSec": 34.2,
-      "spriteEndSec": 45.1,
+      "spriteUrl": "audio/sprites/es-1.opus.b64",
+      "spriteStartSec": 35.0,
+      "spriteEndSec": 45.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "DiverXO — The World's 50 Best Restaurants 2024",
+     "url": "https://www.prnewswire.com/news-releases/disfrutar-barcelona-is-named-no1-in-the-list-of-the-worlds-50-best-restaurants-2024-302165948.html"
+    }
+   ]
   },
   {
    "name": "كتالونيا",
@@ -227,15 +233,21 @@
     "ar": {
      "file": "audio/es/region-catalonia.opus",
      "webFile": true,
-     "duration": 13.3,
+     "duration": 13.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-1.opus.b64",
-      "spriteStartSec": 45.1,
-      "spriteEndSec": 58.4,
+      "spriteUrl": "audio/sprites/es-1.opus.b64",
+      "spriteStartSec": 46.38,
+      "spriteEndSec": 59.66,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Disfrutar — The World's 50 Best Restaurants 2024",
+     "url": "https://www.prnewswire.com/news-releases/disfrutar-barcelona-is-named-no1-in-the-list-of-the-worlds-50-best-restaurants-2024-302165948.html"
+    }
+   ]
   },
   {
    "name": "الأندلس",
@@ -291,15 +303,21 @@
     "ar": {
      "file": "audio/es/region-andalusia.opus",
      "webFile": true,
-     "duration": 13.6,
+     "duration": 13.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-1.opus.b64",
-      "spriteStartSec": 58.4,
-      "spriteEndSec": 72.0,
+      "spriteUrl": "audio/sprites/es-1.opus.b64",
+      "spriteStartSec": 60.16,
+      "spriteEndSec": 73.68,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Parador de Granada — Official / reference",
+     "url": "https://paradores.es/en/parador-de-granada"
+    }
+   ]
   },
   {
    "name": "بلنسية",
@@ -348,15 +366,21 @@
     "ar": {
      "file": "audio/es/region-valencia.opus",
      "webFile": true,
-     "duration": 14.4,
+     "duration": 14.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-1.opus.b64",
-      "spriteStartSec": 72.0,
-      "spriteEndSec": 86.4,
+      "spriteUrl": "audio/sprites/es-1.opus.b64",
+      "spriteStartSec": 74.18,
+      "spriteEndSec": 88.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hotel Las Arenas Balneario Resort — Official / reference",
+     "url": "https://www.hotelvalencialasarenas.com/en/"
+    }
+   ]
   },
   {
    "name": "الباسك",
@@ -405,15 +429,25 @@
     "ar": {
      "file": "audio/es/region-basque-country.opus",
      "webFile": true,
-     "duration": 11.9,
+     "duration": 11.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-1.opus.b64",
-      "spriteStartSec": 86.4,
-      "spriteEndSec": 98.3,
+      "spriteUrl": "audio/sprites/es-1.opus.b64",
+      "spriteStartSec": 89.0,
+      "spriteEndSec": 100.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hotel Maria Cristina, San Sebastian — Official / reference",
+     "url": "https://commons.wikimedia.org/wiki/File:Hotel_Maria_Cristina_-_April_2019.jpg"
+    },
+    {
+     "name": "Asador Etxebarri — The World's 50 Best Restaurants 2024",
+     "url": "https://www.prnewswire.com/news-releases/disfrutar-barcelona-is-named-no1-in-the-list-of-the-worlds-50-best-restaurants-2024-302165948.html"
+    }
+   ]
   },
   {
    "name": "غاليسيا",
@@ -464,13 +498,23 @@
      "webFile": true,
      "duration": 13.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-1.opus.b64",
-      "spriteStartSec": 98.3,
-      "spriteEndSec": 111.3,
+      "spriteUrl": "audio/sprites/es-1.opus.b64",
+      "spriteStartSec": 101.38,
+      "spriteEndSec": 114.38,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Santiago de Compostela Cathedral — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Santiago_de_Compostela_Cathedral"
+    },
+    {
+     "name": "Parador de Santiago de Compostela — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hostal_dos_Reis_Cat%C3%B3licos"
+    }
+   ]
   },
   {
    "name": "قشتالة",
@@ -519,15 +563,25 @@
     "ar": {
      "file": "audio/es/region-castile.opus",
      "webFile": true,
-     "duration": 12.2,
+     "duration": 12.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-1.opus.b64",
-      "spriteStartSec": 111.3,
-      "spriteEndSec": 123.5,
+      "spriteUrl": "audio/sprites/es-1.opus.b64",
+      "spriteStartSec": 114.88,
+      "spriteEndSec": 127.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Alcazar of Segovia — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Alc%C3%A1zar_of_Segovia"
+    },
+    {
+     "name": "Historic City of Toledo — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Toledo%2C_Spain"
+    }
+   ]
   },
   {
    "name": "جزر البليار",
@@ -576,15 +630,21 @@
     "ar": {
      "file": "audio/es/region-balearic-islands.opus",
      "webFile": true,
-     "duration": 13.6,
+     "duration": 13.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-1.opus.b64",
-      "spriteStartSec": 123.5,
-      "spriteEndSec": 137.1,
+      "spriteUrl": "audio/sprites/es-1.opus.b64",
+      "spriteStartSec": 127.5,
+      "spriteEndSec": 141.02,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Palma Cathedral (La Seu) — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Palma_Cathedral"
+    }
+   ]
   },
   {
    "name": "جزر الكناري",
@@ -633,15 +693,21 @@
     "ar": {
      "file": "audio/es/region-canary-islands.opus",
      "webFile": true,
-     "duration": 13.1,
+     "duration": 13.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-1.opus.b64",
-      "spriteStartSec": 137.1,
-      "spriteEndSec": 150.2,
+      "spriteUrl": "audio/sprites/es-1.opus.b64",
+      "spriteStartSec": 141.52,
+      "spriteEndSec": 154.6,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mount Teide — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Teide"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -701,11 +767,11 @@
     "ar": {
      "file": "audio/es/es-prado-museum.opus",
      "webFile": true,
-     "duration": 19.5,
+     "duration": 19.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-1.opus.b64",
-      "spriteStartSec": 150.2,
-      "spriteEndSec": 169.7,
+      "spriteUrl": "audio/sprites/es-1.opus.b64",
+      "spriteStartSec": 155.1,
+      "spriteEndSec": 174.58,
       "spritePublishedInRepo": true
      }
     }
@@ -767,11 +833,11 @@
     "ar": {
      "file": "audio/es/es-royal-palace-madrid.opus",
      "webFile": true,
-     "duration": 24.7,
+     "duration": 24.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-1.opus.b64",
-      "spriteStartSec": 169.7,
-      "spriteEndSec": 194.4,
+      "spriteUrl": "audio/sprites/es-1.opus.b64",
+      "spriteStartSec": 175.08,
+      "spriteEndSec": 199.76,
       "spritePublishedInRepo": true
      }
     }
@@ -833,11 +899,11 @@
     "ar": {
      "file": "audio/es/es-sagrada-familia.opus",
      "webFile": true,
-     "duration": 24.6,
+     "duration": 24.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 24.6,
+      "spriteUrl": "audio/sprites/es-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 24.82,
       "spritePublishedInRepo": true
      }
     }
@@ -899,11 +965,11 @@
     "ar": {
      "file": "audio/es/es-park-guell.opus",
      "webFile": true,
-     "duration": 21.3,
+     "duration": 21.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-2.opus.b64",
-      "spriteStartSec": 24.6,
-      "spriteEndSec": 45.9,
+      "spriteUrl": "audio/sprites/es-2.opus.b64",
+      "spriteStartSec": 25.32,
+      "spriteEndSec": 46.6,
       "spritePublishedInRepo": true
      }
     }
@@ -965,11 +1031,11 @@
     "ar": {
      "file": "audio/es/es-alhambra-granada.opus",
      "webFile": true,
-     "duration": 25.9,
+     "duration": 25.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-2.opus.b64",
-      "spriteStartSec": 45.9,
-      "spriteEndSec": 71.8,
+      "spriteUrl": "audio/sprites/es-2.opus.b64",
+      "spriteStartSec": 47.1,
+      "spriteEndSec": 72.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1031,11 +1097,11 @@
     "ar": {
      "file": "audio/es/es-mezquita-cordoba.opus",
      "webFile": true,
-     "duration": 22.8,
+     "duration": 22.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-2.opus.b64",
-      "spriteStartSec": 71.8,
-      "spriteEndSec": 94.6,
+      "spriteUrl": "audio/sprites/es-2.opus.b64",
+      "spriteStartSec": 73.44,
+      "spriteEndSec": 96.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1097,11 +1163,11 @@
     "ar": {
      "file": "audio/es/es-seville-cathedral-giralda.opus",
      "webFile": true,
-     "duration": 22.3,
+     "duration": 22.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-2.opus.b64",
-      "spriteStartSec": 94.6,
-      "spriteEndSec": 116.9,
+      "spriteUrl": "audio/sprites/es-2.opus.b64",
+      "spriteStartSec": 96.7,
+      "spriteEndSec": 118.98,
       "spritePublishedInRepo": true
      }
     }
@@ -1163,11 +1229,11 @@
     "ar": {
      "file": "audio/es/es-ronda-puente-nuevo.opus",
      "webFile": true,
-     "duration": 23.6,
+     "duration": 23.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-2.opus.b64",
-      "spriteStartSec": 116.9,
-      "spriteEndSec": 140.5,
+      "spriteUrl": "audio/sprites/es-2.opus.b64",
+      "spriteStartSec": 119.48,
+      "spriteEndSec": 143.04,
       "spritePublishedInRepo": true
      }
     }
@@ -1231,9 +1297,9 @@
      "webFile": true,
      "duration": 25.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-2.opus.b64",
-      "spriteStartSec": 140.5,
-      "spriteEndSec": 165.7,
+      "spriteUrl": "audio/sprites/es-2.opus.b64",
+      "spriteStartSec": 143.54,
+      "spriteEndSec": 168.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1295,11 +1361,11 @@
     "ar": {
      "file": "audio/es/es-guggenheim-bilbao.opus",
      "webFile": true,
-     "duration": 23.6,
+     "duration": 23.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-2.opus.b64",
-      "spriteStartSec": 165.7,
-      "spriteEndSec": 189.3,
+      "spriteUrl": "audio/sprites/es-2.opus.b64",
+      "spriteStartSec": 169.24,
+      "spriteEndSec": 192.8,
       "spritePublishedInRepo": true
      }
     }
@@ -1361,11 +1427,11 @@
     "ar": {
      "file": "audio/es/es-santiago-cathedral.opus",
      "webFile": true,
-     "duration": 26.2,
+     "duration": 26.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-2.opus.b64",
-      "spriteStartSec": 189.3,
-      "spriteEndSec": 215.5,
+      "spriteUrl": "audio/sprites/es-2.opus.b64",
+      "spriteStartSec": 193.3,
+      "spriteEndSec": 219.46,
       "spritePublishedInRepo": true
      }
     }
@@ -1429,9 +1495,9 @@
      "webFile": true,
      "duration": 27.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-2.opus.b64",
-      "spriteStartSec": 215.5,
-      "spriteEndSec": 243.1,
+      "spriteUrl": "audio/sprites/es-2.opus.b64",
+      "spriteStartSec": 219.96,
+      "spriteEndSec": 247.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1493,11 +1559,11 @@
     "ar": {
      "file": "audio/es/es-toledo-old-city.opus",
      "webFile": true,
-     "duration": 25.5,
+     "duration": 25.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-2.opus.b64",
-      "spriteStartSec": 243.1,
-      "spriteEndSec": 268.6,
+      "spriteUrl": "audio/sprites/es-2.opus.b64",
+      "spriteStartSec": 248.06,
+      "spriteEndSec": 273.5,
       "spritePublishedInRepo": true
      }
     }
@@ -1559,11 +1625,11 @@
     "ar": {
      "file": "audio/es/es-palma-cathedral.opus",
      "webFile": true,
-     "duration": 24.1,
+     "duration": 24.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-2.opus.b64",
-      "spriteStartSec": 268.6,
-      "spriteEndSec": 292.7,
+      "spriteUrl": "audio/sprites/es-2.opus.b64",
+      "spriteStartSec": 274.0,
+      "spriteEndSec": 298.08,
       "spritePublishedInRepo": true
      }
     }
@@ -1625,11 +1691,11 @@
     "ar": {
      "file": "audio/es/es-mount-teide.opus",
      "webFile": true,
-     "duration": 23.2,
+     "duration": 23.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 23.2,
+      "spriteUrl": "audio/sprites/es-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 23.46,
       "spritePublishedInRepo": true
      }
     }
@@ -1687,11 +1753,11 @@
     "ar": {
      "file": "audio/es/es-mandarin-oriental-ritz-madrid.opus",
      "webFile": true,
-     "duration": 31.3,
+     "duration": 31.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-3.opus.b64",
-      "spriteStartSec": 23.2,
-      "spriteEndSec": 54.5,
+      "spriteUrl": "audio/sprites/es-3.opus.b64",
+      "spriteStartSec": 23.96,
+      "spriteEndSec": 55.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1747,11 +1813,11 @@
     "ar": {
      "file": "audio/es/es-hotel-alfonso-xiii-seville.opus",
      "webFile": true,
-     "duration": 30.7,
+     "duration": 30.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-3.opus.b64",
-      "spriteStartSec": 54.5,
-      "spriteEndSec": 85.2,
+      "spriteUrl": "audio/sprites/es-3.opus.b64",
+      "spriteStartSec": 55.7,
+      "spriteEndSec": 86.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1807,11 +1873,11 @@
     "ar": {
      "file": "audio/es/es-parador-de-granada.opus",
      "webFile": true,
-     "duration": 25.5,
+     "duration": 25.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-3.opus.b64",
-      "spriteStartSec": 85.2,
-      "spriteEndSec": 110.7,
+      "spriteUrl": "audio/sprites/es-3.opus.b64",
+      "spriteStartSec": 86.84,
+      "spriteEndSec": 112.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1869,9 +1935,9 @@
      "webFile": true,
      "duration": 30.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-3.opus.b64",
-      "spriteStartSec": 110.7,
-      "spriteEndSec": 140.9,
+      "spriteUrl": "audio/sprites/es-3.opus.b64",
+      "spriteStartSec": 112.78,
+      "spriteEndSec": 142.98,
       "spritePublishedInRepo": true
      }
     }
@@ -1927,11 +1993,11 @@
     "ar": {
      "file": "audio/es/es-hotel-arts-barcelona.opus",
      "webFile": true,
-     "duration": 26.8,
+     "duration": 26.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-3.opus.b64",
-      "spriteStartSec": 140.9,
-      "spriteEndSec": 167.7,
+      "spriteUrl": "audio/sprites/es-3.opus.b64",
+      "spriteStartSec": 143.48,
+      "spriteEndSec": 170.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1989,9 +2055,9 @@
      "webFile": true,
      "duration": 30.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-3.opus.b64",
-      "spriteStartSec": 167.7,
-      "spriteEndSec": 197.9,
+      "spriteUrl": "audio/sprites/es-3.opus.b64",
+      "spriteStartSec": 170.7,
+      "spriteEndSec": 200.9,
       "spritePublishedInRepo": true
      }
     }
@@ -2047,11 +2113,11 @@
     "ar": {
      "file": "audio/es/es-hotel-las-arenas-valencia.opus",
      "webFile": true,
-     "duration": 26.0,
+     "duration": 25.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-3.opus.b64",
-      "spriteStartSec": 197.9,
-      "spriteEndSec": 223.9,
+      "spriteUrl": "audio/sprites/es-3.opus.b64",
+      "spriteStartSec": 201.4,
+      "spriteEndSec": 227.32,
       "spritePublishedInRepo": true
      }
     }
@@ -2113,11 +2179,11 @@
     "ar": {
      "file": "audio/es/es-disfrutar-barcelona.opus",
      "webFile": true,
-     "duration": 33.8,
+     "duration": 33.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-3.opus.b64",
-      "spriteStartSec": 223.9,
-      "spriteEndSec": 257.7,
+      "spriteUrl": "audio/sprites/es-3.opus.b64",
+      "spriteStartSec": 227.82,
+      "spriteEndSec": 261.58,
       "spritePublishedInRepo": true
      }
     }
@@ -2177,11 +2243,11 @@
     "ar": {
      "file": "audio/es/es-asador-etxebarri-atxondo.opus",
      "webFile": true,
-     "duration": 35.8,
+     "duration": 35.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-3.opus.b64",
-      "spriteStartSec": 257.7,
-      "spriteEndSec": 293.5,
+      "spriteUrl": "audio/sprites/es-3.opus.b64",
+      "spriteStartSec": 262.08,
+      "spriteEndSec": 297.84,
       "spritePublishedInRepo": true
      }
     }
@@ -2241,11 +2307,11 @@
     "ar": {
      "file": "audio/es/es-diverxo-madrid.opus",
      "webFile": true,
-     "duration": 33.2,
+     "duration": 33.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-3.opus.b64",
-      "spriteStartSec": 293.5,
-      "spriteEndSec": 326.7,
+      "spriteUrl": "audio/sprites/es-3.opus.b64",
+      "spriteStartSec": 298.34,
+      "spriteEndSec": 331.5,
       "spritePublishedInRepo": true
      }
     }
@@ -2258,9 +2324,9 @@
    "webFile": true,
    "duration": 34.2,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/es-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 34.2,
+    "spriteUrl": "audio/sprites/es-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 34.5,
     "spritePublishedInRepo": true
    }
   }

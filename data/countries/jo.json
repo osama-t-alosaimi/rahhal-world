@@ -169,15 +169,29 @@
     "ar": {
      "file": "audio/jo/region-amman.opus",
      "webFile": true,
-     "duration": 12.2,
+     "duration": 12.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-1.opus.b64",
-      "spriteStartSec": 32.4,
-      "spriteEndSec": 44.6,
+      "spriteUrl": "audio/sprites/jo-1.opus.b64",
+      "spriteStartSec": 33.16,
+      "spriteEndSec": 45.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Shams El Balad — Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "Shams El Balad — MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    },
+    {
+     "name": "Fakhreldin — MENA's 50 Best Restaurants 2023",
+     "url": "https://www.sharecast.com/press_note/market_reports/orfali-bros-bistro-takes-no1-spot-as-the-middle-east-north-africas-50-best-restaurants-list-is-revealed-for-2023--12137146.html"
+    }
+   ]
   },
   {
    "name": "البتراء",
@@ -233,15 +247,29 @@
     "ar": {
      "file": "audio/jo/region-petra.opus",
      "webFile": true,
-     "duration": 10.3,
+     "duration": 10.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-1.opus.b64",
-      "spriteStartSec": 44.6,
-      "spriteEndSec": 54.9,
+      "spriteUrl": "audio/sprites/jo-1.opus.b64",
+      "spriteStartSec": 45.82,
+      "spriteEndSec": 56.06,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Al-Khazneh (The Treasury), Petra — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Al-Khazneh"
+    },
+    {
+     "name": "Ed-Deir, Petra (The Monastery), Petra — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ed-Deir,_Petra"
+    },
+    {
+     "name": "Mövenpick Resort Petra — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Wadi_Musa"
+    }
+   ]
   },
   {
    "name": "جرش وعجلون",
@@ -297,15 +325,26 @@
     "ar": {
      "file": "audio/jo/region-jerash-and-ajloun.opus",
      "webFile": true,
-     "duration": 10.7,
+     "duration": 10.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-1.opus.b64",
-      "spriteStartSec": 54.9,
-      "spriteEndSec": 65.6,
+      "spriteUrl": "audio/sprites/jo-1.opus.b64",
+      "spriteStartSec": 56.56,
+      "spriteEndSec": 67.24,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Jerash Ruins — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jerash"
+    },
+    {
+     "name": "Ajloun Castle — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ajloun_Castle"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "مادبا والبحر الميت",
@@ -363,13 +402,32 @@
      "webFile": true,
      "duration": 11.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-1.opus.b64",
-      "spriteStartSec": 65.6,
-      "spriteEndSec": 76.6,
+      "spriteUrl": "audio/sprites/jo-1.opus.b64",
+      "spriteStartSec": 67.74,
+      "spriteEndSec": 78.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mount Nebo — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mount_Nebo"
+    },
+    {
+     "name": "Madaba Mosaic Map — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Madaba_Map"
+    },
+    {
+     "name": "Dead Sea — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dead_Sea"
+    },
+    {
+     "name": "Al-Maghtas (Baptism Site) — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Al-Maghtas"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "وادي رم والعقبة",
@@ -425,15 +483,30 @@
     "ar": {
      "file": "audio/jo/region-wadi-rum-and-aqaba.opus",
      "webFile": true,
-     "duration": 11.2,
+     "duration": 11.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-1.opus.b64",
-      "spriteStartSec": 76.6,
-      "spriteEndSec": 87.8,
+      "spriteUrl": "audio/sprites/jo-1.opus.b64",
+      "spriteStartSec": 79.24,
+      "spriteEndSec": 90.4,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Wadi Rum — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Wadi_Rum"
+    },
+    {
+     "name": "Aqaba Fort — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Aqaba_Fort"
+    },
+    {
+     "name": "InterContinental Aqaba Resort — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Aqaba"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "الكرك والشوبك",
@@ -491,13 +564,24 @@
      "webFile": true,
      "duration": 11.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-1.opus.b64",
-      "spriteStartSec": 87.8,
-      "spriteEndSec": 99.0,
+      "spriteUrl": "audio/sprites/jo-1.opus.b64",
+      "spriteStartSec": 90.9,
+      "spriteEndSec": 102.1,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Kerak Castle — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kerak_Castle"
+    },
+    {
+     "name": "Montreal (castle) — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Montreal_(castle)"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "إربد وأم قيس",
@@ -555,13 +639,24 @@
      "webFile": true,
      "duration": 11.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-1.opus.b64",
-      "spriteStartSec": 99.0,
-      "spriteEndSec": 110.8,
+      "spriteUrl": "audio/sprites/jo-1.opus.b64",
+      "spriteStartSec": 102.6,
+      "spriteEndSec": 114.4,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Umm Qais — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Umm_Qais"
+    },
+    {
+     "name": "Pella (Tabaqat Fahl) — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pella,_Jordan"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -633,11 +728,11 @@
     "ar": {
      "file": "audio/jo/jo-amman-citadel.opus",
      "webFile": true,
-     "duration": 33.7,
+     "duration": 33.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-1.opus.b64",
-      "spriteStartSec": 110.8,
-      "spriteEndSec": 144.5,
+      "spriteUrl": "audio/sprites/jo-1.opus.b64",
+      "spriteStartSec": 114.9,
+      "spriteEndSec": 148.58,
       "spritePublishedInRepo": true
      }
     }
@@ -699,11 +794,11 @@
     "ar": {
      "file": "audio/jo/jo-roman-theatre-amman.opus",
      "webFile": true,
-     "duration": 33.1,
+     "duration": 33.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-1.opus.b64",
-      "spriteStartSec": 144.5,
-      "spriteEndSec": 177.6,
+      "spriteUrl": "audio/sprites/jo-1.opus.b64",
+      "spriteStartSec": 149.08,
+      "spriteEndSec": 182.12,
       "spritePublishedInRepo": true
      }
     }
@@ -777,11 +872,11 @@
     "ar": {
      "file": "audio/jo/jo-petra-treasury.opus",
      "webFile": true,
-     "duration": 34.4,
+     "duration": 34.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-1.opus.b64",
-      "spriteStartSec": 177.6,
-      "spriteEndSec": 212.0,
+      "spriteUrl": "audio/sprites/jo-1.opus.b64",
+      "spriteStartSec": 182.62,
+      "spriteEndSec": 216.94,
       "spritePublishedInRepo": true
      }
     }
@@ -832,7 +927,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Ad_Deir"
+     "url": "https://en.wikipedia.org/wiki/Ed-Deir,_Petra"
     }
    ],
    "stars": null,
@@ -849,11 +944,11 @@
     "ar": {
      "file": "audio/jo/jo-petra-monastery.opus",
      "webFile": true,
-     "duration": 33.6,
+     "duration": 33.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-1.opus.b64",
-      "spriteStartSec": 212.0,
-      "spriteEndSec": 245.6,
+      "spriteUrl": "audio/sprites/jo-1.opus.b64",
+      "spriteStartSec": 217.44,
+      "spriteEndSec": 251.0,
       "spritePublishedInRepo": true
      }
     }
@@ -929,9 +1024,9 @@
      "webFile": true,
      "duration": 33.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 33.6,
+      "spriteUrl": "audio/sprites/jo-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 33.9,
       "spritePublishedInRepo": true
      }
     }
@@ -1005,11 +1100,11 @@
     "ar": {
      "file": "audio/jo/jo-ajloun-castle.opus",
      "webFile": true,
-     "duration": 34.3,
+     "duration": 34.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-2.opus.b64",
-      "spriteStartSec": 33.6,
-      "spriteEndSec": 67.9,
+      "spriteUrl": "audio/sprites/jo-2.opus.b64",
+      "spriteStartSec": 34.4,
+      "spriteEndSec": 68.64,
       "spritePublishedInRepo": true
      }
     }
@@ -1085,9 +1180,9 @@
      "webFile": true,
      "duration": 32.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-2.opus.b64",
-      "spriteStartSec": 67.9,
-      "spriteEndSec": 100.3,
+      "spriteUrl": "audio/sprites/jo-2.opus.b64",
+      "spriteStartSec": 69.14,
+      "spriteEndSec": 101.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1149,11 +1244,11 @@
     "ar": {
      "file": "audio/jo/jo-madaba-mosaic.opus",
      "webFile": true,
-     "duration": 35.3,
+     "duration": 35.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-2.opus.b64",
-      "spriteStartSec": 100.3,
-      "spriteEndSec": 135.6,
+      "spriteUrl": "audio/sprites/jo-2.opus.b64",
+      "spriteStartSec": 102.04,
+      "spriteEndSec": 137.28,
       "spritePublishedInRepo": true
      }
     }
@@ -1227,15 +1322,16 @@
     "ar": {
      "file": "audio/jo/jo-dead-sea.opus",
      "webFile": true,
-     "duration": 33.0,
+     "duration": 32.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-2.opus.b64",
-      "spriteStartSec": 135.6,
-      "spriteEndSec": 168.6,
+      "spriteUrl": "audio/sprites/jo-2.opus.b64",
+      "spriteStartSec": 137.78,
+      "spriteEndSec": 170.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "jo-baptism-site",
@@ -1247,8 +1343,8 @@
    "city": "المغطس",
    "cityEn": "Bethany Beyond the Jordan",
    "category": "ديني",
-   "lat": 31.837,
-   "lng": 35.55,
+   "lat": 31.83722,
+   "lng": 35.55278,
    "summary": "موقع معمودية السيد المسيح على ضفة نهر الأردن الشرقية.",
    "summaryEn": "Site of Jesus's baptism on the east bank of the Jordan River.",
    "description": "يقع موقع المغطس على الضفة الشرقية لنهر الأردن قرب البحر الميت، حيث دلت الحفريات على كنائس وبرك معمودية بيزنطية متعاقبة. يعد الموقع في التقاليد المسيحية مكان معمودية السيد المسيح على يد يوحنا المعمدان، وقد أدرجته اليونسكو في التراث العالمي. تحيط به أحراش الطرفاء في وادٍ هادئ يقصده الحجاج من العالم.",
@@ -1288,7 +1384,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Bethany_Beyond_the_Jordan"
+     "url": "https://en.wikipedia.org/wiki/Al-Maghtas"
     }
    ],
    "stars": null,
@@ -1307,13 +1403,14 @@
      "webFile": true,
      "duration": 35.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-2.opus.b64",
-      "spriteStartSec": 168.6,
-      "spriteEndSec": 203.6,
+      "spriteUrl": "audio/sprites/jo-2.opus.b64",
+      "spriteStartSec": 171.24,
+      "spriteEndSec": 206.24,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثية UNESCO الموثقة على الضفة الشرقية — المصدر: https://whc.unesco.org/en/list/1446/maps/"
   },
   {
    "id": "jo-wadi-rum",
@@ -1383,11 +1480,11 @@
     "ar": {
      "file": "audio/jo/jo-wadi-rum.opus",
      "webFile": true,
-     "duration": 34.5,
+     "duration": 34.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-2.opus.b64",
-      "spriteStartSec": 203.6,
-      "spriteEndSec": 238.1,
+      "spriteUrl": "audio/sprites/jo-2.opus.b64",
+      "spriteStartSec": 206.74,
+      "spriteEndSec": 241.18,
       "spritePublishedInRepo": true
      }
     }
@@ -1461,11 +1558,11 @@
     "ar": {
      "file": "audio/jo/jo-aqaba-fort.opus",
      "webFile": true,
-     "duration": 31.6,
+     "duration": 31.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-2.opus.b64",
-      "spriteStartSec": 238.1,
-      "spriteEndSec": 269.7,
+      "spriteUrl": "audio/sprites/jo-2.opus.b64",
+      "spriteStartSec": 241.68,
+      "spriteEndSec": 273.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1522,7 +1619,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Karak_Castle"
+     "url": "https://en.wikipedia.org/wiki/Kerak_Castle"
     }
    ],
    "stars": null,
@@ -1539,11 +1636,11 @@
     "ar": {
      "file": "audio/jo/jo-karak-castle.opus",
      "webFile": true,
-     "duration": 34.4,
+     "duration": 34.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-2.opus.b64",
-      "spriteStartSec": 269.7,
-      "spriteEndSec": 304.1,
+      "spriteUrl": "audio/sprites/jo-2.opus.b64",
+      "spriteStartSec": 273.74,
+      "spriteEndSec": 308.1,
       "spritePublishedInRepo": true
      }
     }
@@ -1600,7 +1697,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Shobak_Castle"
+     "url": "https://en.wikipedia.org/wiki/Montreal_(castle)"
     }
    ],
    "stars": null,
@@ -1619,9 +1716,9 @@
      "webFile": true,
      "duration": 33.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-2.opus.b64",
-      "spriteStartSec": 304.1,
-      "spriteEndSec": 337.7,
+      "spriteUrl": "audio/sprites/jo-2.opus.b64",
+      "spriteStartSec": 308.6,
+      "spriteEndSec": 342.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1695,11 +1792,11 @@
     "ar": {
      "file": "audio/jo/jo-umm-qais.opus",
      "webFile": true,
-     "duration": 34.1,
+     "duration": 34.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-2.opus.b64",
-      "spriteStartSec": 337.7,
-      "spriteEndSec": 371.8,
+      "spriteUrl": "audio/sprites/jo-2.opus.b64",
+      "spriteStartSec": 342.7,
+      "spriteEndSec": 376.78,
       "spritePublishedInRepo": true
      }
     }
@@ -1767,11 +1864,11 @@
     "ar": {
      "file": "audio/jo/jo-pella.opus",
      "webFile": true,
-     "duration": 33.9,
+     "duration": 33.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-2.opus.b64",
-      "spriteStartSec": 371.8,
-      "spriteEndSec": 405.7,
+      "spriteUrl": "audio/sprites/jo-2.opus.b64",
+      "spriteStartSec": 377.28,
+      "spriteEndSec": 411.16,
       "spritePublishedInRepo": true
      }
     }
@@ -1835,11 +1932,11 @@
     "ar": {
      "file": "audio/jo/jo-movenpick-petra.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 27.7,
+      "spriteUrl": "audio/sprites/jo-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 27.98,
       "spritePublishedInRepo": true
      }
     }
@@ -1895,11 +1992,11 @@
     "ar": {
      "file": "audio/jo/jo-petra-marriott.opus",
      "webFile": true,
-     "duration": 25.5,
+     "duration": 25.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-3.opus.b64",
-      "spriteStartSec": 27.7,
-      "spriteEndSec": 53.2,
+      "spriteUrl": "audio/sprites/jo-3.opus.b64",
+      "spriteStartSec": 28.48,
+      "spriteEndSec": 53.92,
       "spritePublishedInRepo": true
      }
     }
@@ -1961,11 +2058,11 @@
     "ar": {
      "file": "audio/jo/jo-kempinski-ishtar.opus",
      "webFile": true,
-     "duration": 28.4,
+     "duration": 28.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-3.opus.b64",
-      "spriteStartSec": 53.2,
-      "spriteEndSec": 81.6,
+      "spriteUrl": "audio/sprites/jo-3.opus.b64",
+      "spriteStartSec": 54.42,
+      "spriteEndSec": 82.78,
       "spritePublishedInRepo": true
      }
     }
@@ -2033,11 +2130,11 @@
     "ar": {
      "file": "audio/jo/jo-four-seasons-amman.opus",
      "webFile": true,
-     "duration": 27.5,
+     "duration": 27.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-3.opus.b64",
-      "spriteStartSec": 81.6,
-      "spriteEndSec": 109.1,
+      "spriteUrl": "audio/sprites/jo-3.opus.b64",
+      "spriteStartSec": 83.28,
+      "spriteEndSec": 110.76,
       "spritePublishedInRepo": true
      }
     }
@@ -2099,11 +2196,11 @@
     "ar": {
      "file": "audio/jo/jo-intercontinental-aqaba.opus",
      "webFile": true,
-     "duration": 27.6,
+     "duration": 27.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-3.opus.b64",
-      "spriteStartSec": 109.1,
-      "spriteEndSec": 136.7,
+      "spriteUrl": "audio/sprites/jo-3.opus.b64",
+      "spriteStartSec": 111.26,
+      "spriteEndSec": 138.78,
       "spritePublishedInRepo": true
      }
     }
@@ -2159,11 +2256,11 @@
     "ar": {
      "file": "audio/jo/jo-grand-hyatt-amman.opus",
      "webFile": true,
-     "duration": 26.0,
+     "duration": 25.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-3.opus.b64",
-      "spriteStartSec": 136.7,
-      "spriteEndSec": 162.7,
+      "spriteUrl": "audio/sprites/jo-3.opus.b64",
+      "spriteStartSec": 139.28,
+      "spriteEndSec": 165.24,
       "spritePublishedInRepo": true
      }
     }
@@ -2231,13 +2328,14 @@
      "webFile": true,
      "duration": 19.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-3.opus.b64",
-      "spriteStartSec": 162.7,
-      "spriteEndSec": 182.5,
+      "spriteUrl": "audio/sprites/jo-3.opus.b64",
+      "spriteStartSec": 165.74,
+      "spriteEndSec": 185.54,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "jo-fakhreldin",
@@ -2297,15 +2395,16 @@
     "ar": {
      "file": "audio/jo/jo-fakhreldin.opus",
      "webFile": true,
-     "duration": 18.3,
+     "duration": 18.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-3.opus.b64",
-      "spriteStartSec": 182.5,
-      "spriteEndSec": 200.8,
+      "spriteUrl": "audio/sprites/jo-3.opus.b64",
+      "spriteStartSec": 186.04,
+      "spriteEndSec": 204.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "jo-alee",
@@ -2365,26 +2464,27 @@
     "ar": {
      "file": "audio/jo/jo-alee.opus",
      "webFile": true,
-     "duration": 15.1,
+     "duration": 15.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-3.opus.b64",
-      "spriteStartSec": 200.8,
-      "spriteEndSec": 215.9,
+      "spriteUrl": "audio/sprites/jo-3.opus.b64",
+      "spriteStartSec": 204.78,
+      "spriteEndSec": 219.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/jo/country.opus",
    "webFile": true,
-   "duration": 32.4,
+   "duration": 32.36,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/jo-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 32.4,
+    "spriteUrl": "audio/sprites/jo-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 32.66,
     "spritePublishedInRepo": true
    }
   }

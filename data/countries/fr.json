@@ -177,15 +177,21 @@
     "ar": {
      "file": "audio/fr/region-ile-de-france.opus",
      "webFile": true,
-     "duration": 12.1,
+     "duration": 12.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
-      "spriteStartSec": 29.0,
-      "spriteEndSec": 41.1,
+      "spriteUrl": "audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 29.76,
+      "spriteEndSec": 41.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Table by Bruno Verjus — The World's 50 Best Restaurants 2025",
+     "url": "https://www.tatlerasia.com/dining/food/maido-lima-worlds-best-restaurant-2025"
+    }
+   ]
   },
   {
    "name": "نورماندي",
@@ -236,13 +242,23 @@
      "webFile": true,
      "duration": 11.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
-      "spriteStartSec": 41.1,
-      "spriteEndSec": 52.5,
+      "spriteUrl": "audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 42.3,
+      "spriteEndSec": 53.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Mont Saint-Michel — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+    },
+    {
+     "name": "Etretat Cliffs — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/%C3%89tretat"
+    }
+   ]
   },
   {
    "name": "بريتاني",
@@ -291,15 +307,21 @@
     "ar": {
      "file": "audio/fr/region-brittany.opus",
      "webFile": true,
-     "duration": 11.0,
+     "duration": 10.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
-      "spriteStartSec": 52.5,
-      "spriteEndSec": 63.5,
+      "spriteUrl": "audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 54.2,
+      "spriteEndSec": 65.16,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Saint-Malo — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Saint-Malo"
+    }
+   ]
   },
   {
    "name": "سانتر فال دو لوار",
@@ -348,15 +370,21 @@
     "ar": {
      "file": "audio/fr/region-centre-val-de-loire.opus",
      "webFile": true,
-     "duration": 10.9,
+     "duration": 10.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
-      "spriteStartSec": 63.5,
-      "spriteEndSec": 74.4,
+      "spriteUrl": "audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 65.66,
+      "spriteEndSec": 76.54,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Chateau de Chambord — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord"
+    }
+   ]
   },
   {
    "name": "أوفيرن رون ألب",
@@ -405,15 +433,25 @@
     "ar": {
      "file": "audio/fr/region-auvergne-rhone-alpes.opus",
      "webFile": true,
-     "duration": 12.8,
+     "duration": 12.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
-      "spriteStartSec": 74.4,
-      "spriteEndSec": 87.2,
+      "spriteUrl": "audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 77.04,
+      "spriteEndSec": 89.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Basilica of Notre-Dame de Fourviere — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Basilica_of_Notre-Dame_de_Fourvi%C3%A8re"
+    },
+    {
+     "name": "Sofitel Lyon Bellecour — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lyon"
+    }
+   ]
   },
   {
    "name": "بروفانس ألب كوت دازور",
@@ -464,13 +502,31 @@
      "webFile": true,
      "duration": 12.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
-      "spriteStartSec": 87.2,
-      "spriteEndSec": 99.2,
+      "spriteUrl": "audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 90.3,
+      "spriteEndSec": 102.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Notre-Dame de la Garde — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Notre-Dame_de_la_Garde"
+    },
+    {
+     "name": "Promenade des Anglais, Nice — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Promenade_des_Anglais"
+    },
+    {
+     "name": "InterContinental Marseille - Hotel Dieu — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/InterContinental_Marseille_%E2%80%93_Hotel_Dieu"
+    },
+    {
+     "name": "Hotel Negresco Nice — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hotel_Negresco"
+    }
+   ]
   },
   {
    "name": "أوكسيتاني",
@@ -519,15 +575,25 @@
     "ar": {
      "file": "audio/fr/region-occitanie.opus",
      "webFile": true,
-     "duration": 10.6,
+     "duration": 10.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
-      "spriteStartSec": 99.2,
-      "spriteEndSec": 109.8,
+      "spriteUrl": "audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 102.8,
+      "spriteEndSec": 113.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Pont du Gard — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pont_du_Gard"
+    },
+    {
+     "name": "Carcassonne Citadel — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Carcassonne"
+    }
+   ]
   },
   {
    "name": "نوفيل أكيتين",
@@ -578,13 +644,23 @@
      "webFile": true,
      "duration": 12.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
-      "spriteStartSec": 109.8,
-      "spriteEndSec": 121.8,
+      "spriteUrl": "audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 113.82,
+      "spriteEndSec": 125.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Dune of Pilat — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dune_of_Pilat"
+    },
+    {
+     "name": "Hotel du Palais Biarritz — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/H%C3%B4tel_du_Palais,_Biarritz"
+    }
+   ]
   },
   {
    "name": "غراند إيست",
@@ -633,15 +709,21 @@
     "ar": {
      "file": "audio/fr/region-grand-est.opus",
      "webFile": true,
-     "duration": 11.3,
+     "duration": 11.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
-      "spriteStartSec": 121.8,
-      "spriteEndSec": 133.1,
+      "spriteUrl": "audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 126.32,
+      "spriteEndSec": 137.56,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Strasbourg Cathedral — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Strasbourg_Cathedral"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -701,11 +783,11 @@
     "ar": {
      "file": "audio/fr/fr-eiffel-tower.opus",
      "webFile": true,
-     "duration": 23.6,
+     "duration": 23.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
-      "spriteStartSec": 133.1,
-      "spriteEndSec": 156.7,
+      "spriteUrl": "audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 138.06,
+      "spriteEndSec": 161.58,
       "spritePublishedInRepo": true
      }
     }
@@ -767,11 +849,11 @@
     "ar": {
      "file": "audio/fr/fr-louvre-museum.opus",
      "webFile": true,
-     "duration": 23.8,
+     "duration": 23.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
-      "spriteStartSec": 156.7,
-      "spriteEndSec": 180.5,
+      "spriteUrl": "audio/sprites/fr-1.opus.b64",
+      "spriteStartSec": 162.08,
+      "spriteEndSec": 185.84,
       "spritePublishedInRepo": true
      }
     }
@@ -835,9 +917,9 @@
      "webFile": true,
      "duration": 27.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 27.8,
+      "spriteUrl": "audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 28.1,
       "spritePublishedInRepo": true
      }
     }
@@ -899,11 +981,11 @@
     "ar": {
      "file": "audio/fr/fr-palace-of-versailles.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
-      "spriteStartSec": 27.8,
-      "spriteEndSec": 55.5,
+      "spriteUrl": "audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 28.6,
+      "spriteEndSec": 56.28,
       "spritePublishedInRepo": true
      }
     }
@@ -965,11 +1047,11 @@
     "ar": {
      "file": "audio/fr/fr-mont-saint-michel.opus",
      "webFile": true,
-     "duration": 27.6,
+     "duration": 27.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
-      "spriteStartSec": 55.5,
-      "spriteEndSec": 83.1,
+      "spriteUrl": "audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 56.78,
+      "spriteEndSec": 84.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1033,9 +1115,9 @@
      "webFile": true,
      "duration": 24.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
-      "spriteStartSec": 83.1,
-      "spriteEndSec": 107.1,
+      "spriteUrl": "audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 84.84,
+      "spriteEndSec": 108.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1097,11 +1179,11 @@
     "ar": {
      "file": "audio/fr/fr-saint-malo.opus",
      "webFile": true,
-     "duration": 23.0,
+     "duration": 22.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
-      "spriteStartSec": 107.1,
-      "spriteEndSec": 130.1,
+      "spriteUrl": "audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 109.34,
+      "spriteEndSec": 132.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1165,9 +1247,9 @@
      "webFile": true,
      "duration": 23.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
-      "spriteStartSec": 130.1,
-      "spriteEndSec": 153.7,
+      "spriteUrl": "audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 132.8,
+      "spriteEndSec": 156.4,
       "spritePublishedInRepo": true
      }
     }
@@ -1231,9 +1313,9 @@
      "webFile": true,
      "duration": 27.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
-      "spriteStartSec": 153.7,
-      "spriteEndSec": 180.7,
+      "spriteUrl": "audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 156.9,
+      "spriteEndSec": 183.9,
       "spritePublishedInRepo": true
      }
     }
@@ -1297,9 +1379,9 @@
      "webFile": true,
      "duration": 26.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
-      "spriteStartSec": 180.7,
-      "spriteEndSec": 207.1,
+      "spriteUrl": "audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 184.4,
+      "spriteEndSec": 210.8,
       "spritePublishedInRepo": true
      }
     }
@@ -1361,11 +1443,11 @@
     "ar": {
      "file": "audio/fr/fr-promenade-des-anglais-nice.opus",
      "webFile": true,
-     "duration": 24.0,
+     "duration": 23.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
-      "spriteStartSec": 207.1,
-      "spriteEndSec": 231.1,
+      "spriteUrl": "audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 211.3,
+      "spriteEndSec": 235.26,
       "spritePublishedInRepo": true
      }
     }
@@ -1427,11 +1509,11 @@
     "ar": {
      "file": "audio/fr/fr-pont-du-gard.opus",
      "webFile": true,
-     "duration": 24.5,
+     "duration": 24.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
-      "spriteStartSec": 231.1,
-      "spriteEndSec": 255.6,
+      "spriteUrl": "audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 235.76,
+      "spriteEndSec": 260.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1493,11 +1575,11 @@
     "ar": {
      "file": "audio/fr/fr-carcassonne-citadel.opus",
      "webFile": true,
-     "duration": 27.2,
+     "duration": 27.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
-      "spriteStartSec": 255.6,
-      "spriteEndSec": 282.8,
+      "spriteUrl": "audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 260.7,
+      "spriteEndSec": 287.86,
       "spritePublishedInRepo": true
      }
     }
@@ -1559,11 +1641,11 @@
     "ar": {
      "file": "audio/fr/fr-dune-of-pilat.opus",
      "webFile": true,
-     "duration": 25.4,
+     "duration": 25.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-2.opus.b64",
-      "spriteStartSec": 282.8,
-      "spriteEndSec": 308.2,
+      "spriteUrl": "audio/sprites/fr-2.opus.b64",
+      "spriteStartSec": 288.36,
+      "spriteEndSec": 313.68,
       "spritePublishedInRepo": true
      }
     }
@@ -1625,11 +1707,11 @@
     "ar": {
      "file": "audio/fr/fr-strasbourg-cathedral.opus",
      "webFile": true,
-     "duration": 29.3,
+     "duration": 29.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 29.3,
+      "spriteUrl": "audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 29.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1687,11 +1769,11 @@
     "ar": {
      "file": "audio/fr/fr-le-bristol-paris.opus",
      "webFile": true,
-     "duration": 27.2,
+     "duration": 27.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
-      "spriteStartSec": 29.3,
-      "spriteEndSec": 56.5,
+      "spriteUrl": "audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 30.04,
+      "spriteEndSec": 57.16,
       "spritePublishedInRepo": true
      }
     }
@@ -1730,7 +1812,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Ritz_Paris"
+     "url": "https://en.wikipedia.org/wiki/H%C3%B4tel_Ritz_Paris"
     }
    ],
    "stars": null,
@@ -1747,11 +1829,11 @@
     "ar": {
      "file": "audio/fr/fr-ritz-paris.opus",
      "webFile": true,
-     "duration": 24.8,
+     "duration": 24.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
-      "spriteStartSec": 56.5,
-      "spriteEndSec": 81.3,
+      "spriteUrl": "audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 57.66,
+      "spriteEndSec": 82.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1807,11 +1889,11 @@
     "ar": {
      "file": "audio/fr/fr-intercontinental-marseille-hotel-dieu.opus",
      "webFile": true,
-     "duration": 31.1,
+     "duration": 31.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
-      "spriteStartSec": 81.3,
-      "spriteEndSec": 112.4,
+      "spriteUrl": "audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 82.92,
+      "spriteEndSec": 114.0,
       "spritePublishedInRepo": true
      }
     }
@@ -1850,7 +1932,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Le_Negresco"
+     "url": "https://en.wikipedia.org/wiki/Hotel_Negresco"
     }
    ],
    "stars": null,
@@ -1867,11 +1949,11 @@
     "ar": {
      "file": "audio/fr/fr-hotel-negresco-nice.opus",
      "webFile": true,
-     "duration": 28.1,
+     "duration": 28.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
-      "spriteStartSec": 112.4,
-      "spriteEndSec": 140.5,
+      "spriteUrl": "audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 114.5,
+      "spriteEndSec": 142.58,
       "spritePublishedInRepo": true
      }
     }
@@ -1927,11 +2009,11 @@
     "ar": {
      "file": "audio/fr/fr-hotel-barriere-le-majestic-cannes.opus",
      "webFile": true,
-     "duration": 28.7,
+     "duration": 28.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
-      "spriteStartSec": 140.5,
-      "spriteEndSec": 169.2,
+      "spriteUrl": "audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 143.08,
+      "spriteEndSec": 171.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1987,11 +2069,11 @@
     "ar": {
      "file": "audio/fr/fr-hotel-du-palais-biarritz.opus",
      "webFile": true,
-     "duration": 27.4,
+     "duration": 27.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
-      "spriteStartSec": 169.2,
-      "spriteEndSec": 196.6,
+      "spriteUrl": "audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 172.26,
+      "spriteEndSec": 199.62,
       "spritePublishedInRepo": true
      }
     }
@@ -2047,11 +2129,11 @@
     "ar": {
      "file": "audio/fr/fr-sofitel-lyon-bellecour.opus",
      "webFile": true,
-     "duration": 28.8,
+     "duration": 28.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
-      "spriteStartSec": 196.6,
-      "spriteEndSec": 225.4,
+      "spriteUrl": "audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 200.12,
+      "spriteEndSec": 228.88,
       "spritePublishedInRepo": true
      }
     }
@@ -2115,9 +2197,9 @@
      "webFile": true,
      "duration": 37.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
-      "spriteStartSec": 225.4,
-      "spriteEndSec": 263.0,
+      "spriteUrl": "audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 229.38,
+      "spriteEndSec": 266.98,
       "spritePublishedInRepo": true
      }
     }
@@ -2177,11 +2259,11 @@
     "ar": {
      "file": "audio/fr/fr-plenitude-paris.opus",
      "webFile": true,
-     "duration": 34.4,
+     "duration": 34.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
-      "spriteStartSec": 263.0,
-      "spriteEndSec": 297.4,
+      "spriteUrl": "audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 267.48,
+      "spriteEndSec": 301.8,
       "spritePublishedInRepo": true
      }
     }
@@ -2241,11 +2323,11 @@
     "ar": {
      "file": "audio/fr/fr-septime-paris.opus",
      "webFile": true,
-     "duration": 34.4,
+     "duration": 34.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-3.opus.b64",
-      "spriteStartSec": 297.4,
-      "spriteEndSec": 331.8,
+      "spriteUrl": "audio/sprites/fr-3.opus.b64",
+      "spriteStartSec": 302.3,
+      "spriteEndSec": 336.66,
       "spritePublishedInRepo": true
      }
     }
@@ -2256,11 +2338,11 @@
   "ar": {
    "file": "audio/fr/country.opus",
    "webFile": true,
-   "duration": 29.0,
+   "duration": 28.96,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/fr-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 29.0,
+    "spriteUrl": "audio/sprites/fr-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 29.26,
     "spritePublishedInRepo": true
    }
   }
