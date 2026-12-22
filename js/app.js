@@ -18,24 +18,12 @@ var store = {
   set: function (k, v) { try { localStorage.setItem("rahhal-world:" + k, JSON.stringify(v)); return true; } catch (e) { logWarn("store.set " + k + " (quota/private mode?)", e); return false; } },
   del: function (k) { try { localStorage.removeItem("rahhal-world:" + k); } catch (e) { logWarn("store.del " + k, e); } }
 };
-/* تجاوزات الإدارة المحلية (معاينة على جهاز اسامه) لا تُقرأ صامتة:
-   أي استعمال لها يُظهر شريط «معاينة إدارة محلية غير منشورة» أعلى الصفحة */
-var adminPreviewOn = false;
+/* الزائر يرى المنشور فقط: لا تجاوزات محلية ولا أي أثر إداري في هذا التطبيق */
 /* داخل دولة: لا تظهر أماكن/صور دول أخرى في الأخيرة والمفضلة والقوائم */
 function currentCountryKeys(keys) {
   if (!state.country) return keys || [];
   return (keys || []).filter(function (k) { return String(k).split(":")[0] === state.country; });
 }
-function markAdminPreview() {
-  if (adminPreviewOn) return;
-  adminPreviewOn = true;
-  var bar = document.getElementById("adminPreview");
-  if (bar) {
-    bar.textContent = "⚠ معاينة إدارة محلية غير منشورة — المعروض من تعديلات هذا الجهاز فقط، وليس ما يراه الزوار";
-    bar.hidden = false;
-  }
-}
-
 /* ---------- اللغة ---------- */
 var T = {
   ar: {
@@ -66,8 +54,8 @@ var T = {
     remove: "حذف", addedFav: "أُضيف للمفضلة", removedFav: "أُزيل من المفضلة",
     addedVisited: "عُلّم كـ«زرتها»", removedVisited: "أُزيل من «زرتها»",
     addedPlan: "أُضيف إلى الخطة", linkCopied: "نُسخ الرابط",
-    email: "البريد الإلكتروني", code: "رمز الدخول", sendCode: "إرسال الرمز", confirm: "تأكيد الدخول", byEmail: "بالبريد", byWhatsApp: "بواتساب", phone: "رقم الجوال", waSoon: "دخول واتساب قيد التفعيل — يحتاج رقم أعمال وقالب مصادقة. دخول البريد يعمل الآن.", waCodeSent: "أُرسل رمز من 6 أرقام إلى واتسابك، صالح 10 دقائق.",
-    loginOff: "تسجيل الدخول غير مفعّل بعد — يُفعّل بعد ربط Appwrite بهذا التطبيق. يمكنك التصفح والمفضلة والخطط محلياً دون حساب.",
+    email: "البريد الإلكتروني", code: "رمز الدخول", sendCode: "إرسال الرمز", confirm: "تأكيد الدخول", byEmail: "بالبريد", byWhatsApp: "بواتساب", phone: "رقم الجوال", waSoon: "دخول واتساب قيد التفعيل قريباً — دخول البريد يعمل الآن.", waCodeSent: "أُرسل رمز من 6 أرقام إلى واتسابك، صالح 10 دقائق.",
+    loginOff: "الدخول متوقف مؤقتاً — تصفحك ومفضلتك وخططك تعمل كالمعتاد دون حساب.",
     clearData: "مسح البيانات المحلية", cleared: "مُسحت البيانات المحلية",
     version: "الإصدار", privacy: "سياسة الخصوصية",
     supportText: "رحّال العالم تطبيق مستقل لاستكشاف معالم وتراث وفنادق الدول. للملاحظات أو تصحيح معلومة أو صورة، تواصل مع مطوّر التطبيق عبر قنواته الرسمية عند إتاحتها.",
@@ -99,7 +87,7 @@ var T = {
     location: "Location", rooms: "Rooms & suites", amenities: "Amenities", contact: "Contact",
     officialSite: "Official site", bookWhats: "Booking request via WhatsApp", capacity: "guests",
     rate: "Rate your visit", comments: "Comments", yourName: "Your name", yourComment: "Write a comment…",
-    publish: "Post", localNote: "Ratings and comments are local to this device for now; shared ones activate after Appwrite is connected.",
+    publish: "Post", localNote: "Ratings and comments are shared with all visitors; sign in to join in.",
     sources: "Sources", photoBy: "Photo", license: "License",
     menu: "Menu", login: "Sign in", loginSub: "With a code sent to your email", videos: "Videos", culture: "Traditional dress & food", clothing: "Traditional dress", food: "Local food", founded: "Founded", narration: "Narration", play: "Play", pause: "Pause", visits: "visits", heartsShared: "hearts", report: "Report", deleteMine: "Delete my comment", logout: "Sign out", deleteAccount: "Delete my account and content", yourDisplayName: "Your display name", save: "Save", codeSent: "A 6-digit code was sent to your email, valid for 15 minutes. Check Spam if it does not arrive.", needLogin: "Sign in first to join in", sharedNote: "Comments and ratings are shared with all visitors", avgRating: "Average rating", profile: "About the region", social: "Photographers' posts & videos",
     changeCountry: "Change country", notifications: "Notifications", notifSub: "Local alerts on this device",
@@ -112,8 +100,8 @@ var T = {
     remove: "Remove", addedFav: "Added to favorites", removedFav: "Removed from favorites",
     addedVisited: "Marked as visited", removedVisited: "Removed from visited",
     addedPlan: "Added to plan", linkCopied: "Link copied",
-    email: "Email", code: "Sign-in code", sendCode: "Send code", confirm: "Confirm sign-in", byEmail: "By email", byWhatsApp: "By WhatsApp", phone: "Mobile number", waSoon: "WhatsApp sign-in is being activated — it needs a business number and an authentication template. Email sign-in works now.", waCodeSent: "A 6-digit code was sent to your WhatsApp, valid for 10 minutes.",
-    loginOff: "Sign-in is not active yet — it activates after Appwrite is connected to this app. Browsing, favorites and plans work locally without an account.",
+    email: "Email", code: "Sign-in code", sendCode: "Send code", confirm: "Confirm sign-in", byEmail: "By email", byWhatsApp: "By WhatsApp", phone: "Mobile number", waSoon: "WhatsApp sign-in is coming soon — email sign-in works now.", waCodeSent: "A 6-digit code was sent to your WhatsApp, valid for 10 minutes.",
+    loginOff: "Sign-in is temporarily paused — browsing, favorites and plans keep working as usual without an account.",
     clearData: "Clear local data", cleared: "Local data cleared",
     version: "Version", privacy: "Privacy policy",
     supportText: "Rahhal World is an independent app for exploring countries' landmarks, heritage and hotels. For corrections or feedback, contact the developer through official channels once available.",
@@ -257,8 +245,6 @@ function fetchJSON(url) {
   });
 }
 function loadIndex() {
-  var adminIndex = store.get("admin:index", null);
-  if (adminIndex && adminIndex.countries) { markAdminPreview(); state.index = adminIndex; return Promise.resolve(adminIndex); }
   return fetchJSON("data/index.json").then(function (idx) {
     state.index = idx; store.set("cache:index", idx); return idx;
   }).catch(function (e) {
@@ -270,8 +256,6 @@ function loadIndex() {
 }
 function loadPack(code) {
   if (state.packs[code]) return Promise.resolve(state.packs[code]);
-  var adminPack = store.get("admin:pack:" + code, null);
-  if (adminPack && adminPack.code === code) { markAdminPreview(); state.packs[code] = adminPack; return Promise.resolve(adminPack); }
   var meta = (state.index.countries || []).filter(function (c) { return c.code === code; })[0];
   var url = (meta && meta.pack) || ("data/countries/" + code + ".json");
   return fetchJSON(url).then(function (pack) {
@@ -556,6 +540,7 @@ function authErr(err) {
   if (m === "empty-comment") return ar ? "اكتب تعليقك أولاً." : "Write your comment first.";
   if (m === "invalid-name") return ar ? "أدخل اسماً ظاهراً." : "Enter a display name.";
   if (code === 401) return ar ? "الرمز غير صحيح أو انتهت الجلسة — اطلب رمزاً جديداً." : "Wrong code or session ended — request a new code.";
+  if (/paused/i.test(m)) return t("loginOff");
   if (code === 403) return ar ? "لا صلاحية لهذا الإجراء على هذا المحتوى." : "You do not have permission for this content.";
   if (code === 404) return ar ? "المحتوى غير موجود — ربما حُذف." : "Content not found — it may have been deleted.";
   if (code === 409) return ar ? "موجود مسبقاً — حدّث الصفحة." : "Already exists — refresh the page.";
@@ -1199,16 +1184,10 @@ function wireNear(root) {
 var offersCache=null;
 function loadOffers(){
  if(offersCache)return Promise.resolve(offersCache);
- var local=store.get("admin:offers",[]);
  return fetchJSON("data/offers.json").then(function(d){
-   var pub=(d&&d.offers)||[]; var ids={}; pub.forEach(function(o){ids[o.id]=1;});
-   var extra=local.filter(function(o){return o.active&&!ids[o.id];});
-   if(extra.length)markAdminPreview();
-   offersCache=pub.concat(extra); return offersCache;
- }).catch(function(e){logWarn("loadOffers: published offers unavailable, local fallback",e);
-   offersCache=local.filter(function(o){return o.active;});
-   if(offersCache.length)markAdminPreview();
-   return offersCache;});
+   offersCache=(d&&d.offers)||[]; return offersCache;
+ }).catch(function(e){logWarn("loadOffers: published offers unavailable",e);
+   offersCache=[]; return offersCache;});
 }
 function activeOffers(list,code){
  var today=new Date().toISOString().slice(0,10);
@@ -1272,16 +1251,10 @@ function maybeOfferReminder(list,code){
 var adsCache=null;
 function loadAds(){
  if(adsCache)return Promise.resolve(adsCache);
- var local=store.get("admin:ads",[]);
  return fetchJSON("data/ads.json").then(function(d){
-  var pub=(d&&d.ads)||[];var ids={};pub.forEach(function(a){ids[a.id]=1;});
-  var extra=local.filter(function(a){return !ids[a.id]&&a.status==="approved"&&a.payStatus==="paid";});
-  if(extra.length)markAdminPreview();
-  adsCache={packages:(d&&d.packages)||[],ads:pub.concat(local.filter(function(a){return !ids[a.id];}))};return adsCache;
- }).catch(function(e){logWarn("loadAds: published ads unavailable, local fallback",e);
-  adsCache={packages:[],ads:local};
-  if(local.some(function(a){return a.status==="approved"&&a.payStatus==="paid";}))markAdminPreview();
-  return adsCache;});
+  adsCache={packages:(d&&d.packages)||[],ads:(d&&d.ads)||[]};return adsCache;
+ }).catch(function(e){logWarn("loadAds: published ads unavailable",e);
+  adsCache={packages:[],ads:[]};return adsCache;});
 }
 function liveAds(list,code,slot){
  var today=new Date().toISOString().slice(0,10);
@@ -1319,18 +1292,76 @@ function renderAdvertise(app){
   var packs=data.packages.length?data.packages:[{id:"starter",name:"الأساسية",price:299,currency:"SAR",days:30}];
   var base=packs[0];
   var mine=store.get("myAdRequest",null);
+  /* حالة طلب المعلن نفسه على هذا الجهاز تنعكس هنا فور قرارها */
+  if(mine&&mine.id){
+   var rec=store.get("admin:ads",[]).filter(function(a){return a.id===mine.id;})[0];
+   if(rec){["status","payStatus","price","currency","days","receiptImage","payRequestedAt","paidAt"].forEach(function(k){
+     if(rec[k]!==undefined)mine[k]=rec[k];});
+    store.set("myAdRequest",mine);}
+  }
   function chips(name,opts,sel){return '<div class="choice-row" data-choice="'+name+'">'+opts.map(function(o){
    return '<button type="button" class="choice'+(String(o[0])===String(sel)?' selected':'')+'" data-val="'+esc(o[0])+'">'+esc(o[1])+'</button>';}).join("")+'</div>';}
   function priceFor(days){return Math.round(base.price*days/base.days);}
-  function statusHTML(req){
-   return '<div class="ad-status"><span class="ad-status-badge">⏳ قيد مراجعة الطلب</span>'+
-   '<button class="btn secondary ad-edit-btn" type="button" id="adEditBtn">✏️ تعديل</button></div>'+
-   '<div class="ad-preview"><span class="ad-label">'+esc(t("adLabel"))+'</span>'+
+  function curLabel(v){return (!v||v==="SAR"||v==="ر.س")?"ر.س":v;}
+  function slotLabel(v){return {"home-banner":"الرئيسية","sponsored-card":"بطاقة مموّلة","country":"صفحة الدولة","offers":"العروض"}[v]||"الرئيسية";}
+  function amountOf(req){return +req.price>0?+req.price:priceFor(+req.days||30);}
+  function persistMine(){
+   var all=store.get("admin:ads",[]);
+   var i=all.findIndex(function(a){return a.id===mine.id;});
+   if(i===-1)all.unshift(mine);else all[i]=Object.assign({},all[i],mine);
+   store.set("admin:ads",all);store.set("myAdRequest",mine);
+  }
+  function previewHTML(req){
+   return '<div class="ad-preview"><span class="ad-label">'+esc(t("adLabel"))+'</span>'+
    (req.image?'<img class="ad-img" src="'+esc(req.image)+'" alt="" onerror="this.remove()">':"")+
    '<b>'+esc(req.title||"")+'</b><p>'+esc(req.company||"")+'</p>'+
-   '<p class="muted small">'+esc(req.days||30)+' يوم · '+esc(priceFor(+req.days||30))+' '+esc(base.currency||"SAR")+
-   ' · واتساب <span dir="ltr">'+esc(req.whatsapp||"")+'</span></p></div>'+
-   '<p class="notice">وصل طلبك للمسؤول جاهزاً. نراجعه ونتواصل معك، ولا يظهر الإعلان إلا بعد الاعتماد وتأكيد الدفع.</p>'+
+   '<p class="muted small">'+esc(req.days||30)+' يوم · '+esc(amountOf(req))+' '+esc(curLabel(req.currency||base.currency))+
+   ' · '+slotLabel(req.slot)+' · واتساب <span dir="ltr">'+esc(req.whatsapp||"")+'</span></p></div>';
+  }
+  function honestyHTML(){
+   return '<p class="muted small ad-honesty">تنبيه صغير: حالة طلبك وصورة الحوالة تُحفظ على هذا الجهاز نفسه، فتابع طلبك من الجهاز نفسه.</p>';
+  }
+  function uploadHTML(label){
+   return '<label class="receipt-upload"><span>'+label+'</span>'+
+   '<input type="file" id="receiptFile" accept="image/*"></label>';
+  }
+  function statusHTML(req){
+   var st=req.status||"pending", pay=req.payStatus||"pending";
+   var badge, body="";
+   if(st==="rejected"){
+    badge='<span class="ad-status-badge bad">✕ رُفض الطلب</span>';
+    body='<p class="notice">نعتذر، لم يُعتمد طلبك هذه المرة. يمكنك إرسال طلب جديد ببيانات أو صورة أوضح.</p>';
+   }else if(st==="stopped"){
+    badge='<span class="ad-status-badge bad">⏸ إعلانك موقوف</span>';
+    body='<p class="notice">أوقف المسؤول إعلانك مؤقتاً. تواصل معنا عبر واتساب للاستفسار.</p>';
+   }else if(st==="approved"&&pay==="paid"){
+    badge='<span class="ad-status-badge good">✅ مدفوع — إعلانك فعال</span>';
+    body='<p class="notice">تم تأكيد استلام الحوالة، وإعلانك فعال الآن. شكراً لثقتك 🌹</p>'+
+     (req.receiptImage?'<img class="receipt-thumb" src="'+esc(req.receiptImage)+'" alt="صورة الحوالة">':"");
+   }else if(st==="approved"&&pay==="receipt_sent"){
+    badge='<span class="ad-status-badge wait">🧾 أُرسلت الحوالة — بانتظار تأكيد المسؤول</span>';
+    body='<p class="notice">وصلت صورة حوالتك. يراجعها المسؤول ويؤكد الاستلام، ثم يصبح إعلانك فعالاً.</p>'+
+     (req.receiptImage?'<img class="receipt-thumb" src="'+esc(req.receiptImage)+'" alt="صورة الحوالة المرسلة">':"")+
+     uploadHTML("📷 استبدال صورة الحوالة");
+   }else if(st==="approved"&&pay==="requested"){
+    badge='<span class="ad-status-badge pay">✓ اعتُمد إعلانك — خطوة الدفع 💳</span>';
+    body='<div class="pay-step"><h3>💳 خطوة الدفع</h3>'+
+     '<p class="pay-amount">'+esc(amountOf(req))+' <small>'+esc(curLabel(req.currency||base.currency))+'</small></p>'+
+     '<p class="muted">المدة: <b>'+esc(req.days||30)+' يوم</b> · الموضع: <b>'+slotLabel(req.slot)+'</b></p>'+
+     '<ol class="pay-steps"><li>حوّل المبلغ إلى الحساب الذي أرسله لك المسؤول عبر واتساب.</li>'+
+     '<li>صوّر إيصال/شاشة الحوالة.</li><li>ارفع الصورة هنا، وسنفعّل إعلانك فور تأكيد الاستلام.</li></ol>'+
+     uploadHTML("📷 ارفع صورة الحوالة")+'</div>';
+   }else if(st==="approved"){
+    badge='<span class="ad-status-badge wait">✓ اعتُمد إعلانك — بانتظار طلب الدفع</span>';
+    body='<p class="notice">اعتُمد طلبك. سيطلب المسؤول الدفع ('+esc(amountOf(req))+' '+esc(curLabel(req.currency||base.currency))+
+     ' لمدة '+esc(req.days||30)+' يوم) عبر واتساب، وستظهر هنا خطوة رفع صورة الحوالة.</p>';
+   }else{
+    badge='<span class="ad-status-badge wait">⏳ قيد مراجعة الطلب</span>';
+    body='<p class="notice">وصل طلبك للمسؤول جاهزاً. نراجعه ونتواصل معك، ولا يظهر الإعلان إلا بعد الاعتماد وتأكيد الدفع.</p>';
+   }
+   return '<div class="ad-status">'+badge+
+   (st==="pending"?'<button class="btn secondary ad-edit-btn" type="button" id="adEditBtn">✏️ تعديل</button>':"")+'</div>'+
+   previewHTML(req)+body+honestyHTML()+
    '<button class="btn secondary" type="button" id="adNewBtn">طلب جديد</button>';
   }
   function formHTML(req){
@@ -1338,7 +1369,7 @@ function renderAdvertise(app){
    return '<ol class="ad-steps"><li>المدة</li><li>الموضع</li><li>المتطلبات</li><li>إرسال</li></ol>'+
    '<h3>١ · مدة الاشتراك</h3>'+
    chips("days",[["7","أسبوع · "+priceFor(7)],["30","شهر · "+priceFor(30)],["90","٣ أشهر · "+priceFor(90)],["365","سنة · "+priceFor(365)]],req.days||"30")+
-   '<p class="muted small">الأسعار بـ'+esc(base.currency||"SAR")+' تجريبية، والدفع بعد الاعتماد.</p>'+
+   '<p class="muted small">الأسعار بـ'+esc(curLabel(base.currency))+' تجريبية، والدفع بعد الاعتماد.</p>'+
    '<h3>٢ · موضع الإعلان</h3>'+
    chips("slot",[["home-banner","الرئيسية"],["sponsored-card","بطاقة مموّلة"],["country","صفحة الدولة"],["offers","العروض"]],req.slot||"home-banner")+
    '<form id="adRequestForm" class="comment-form"><h3>٣ · المتطلبات</h3>'+
@@ -1354,12 +1385,35 @@ function renderAdvertise(app){
    '<textarea name="text" placeholder="نص الإعلان" rows="2">'+esc(req.text||"")+'</textarea></details>'+
    '<div class="ad-preview"><span class="ad-label">'+esc(t("adLabel"))+'</span><b id="adPrevTitle">'+esc(req.title||"عنوان إعلانك")+'</b><p id="adPrevCompany">'+esc(req.company||"اسم متجرك")+'</p><span class="action-btn">اعرف أكثر</span></div>'+
    '<button class="btn ad-submit" type="submit">'+(req.id?"حفظ التعديل وإعادة الإرسال":"٤ · إرسال الطلب")+'</button>'+
-   '<p class="notice">يصل طلبك لوحة المسؤول جاهزاً، ولا يظهر إلا بعد الاعتماد وتأكيد الدفع.</p></form>';
+   '<p class="notice">يصل طلبك إلينا جاهزاً، ولا يظهر إلا بعد الاعتماد وتأكيد الدفع.</p>'+honestyHTML()+'</form>';
+  }
+  function saveReceipt(file){
+   if(!file)return;
+   if(!/^image\//.test(file.type||"")){toast("اختر صورة الحوالة (صورة فقط).");return;}
+   var url=URL.createObjectURL(file), img=new Image();
+   img.onload=function(){
+    try{
+     var max=900, sc=Math.min(1,max/Math.max(img.width,img.height));
+     var cv=document.createElement("canvas");
+     cv.width=Math.max(1,Math.round(img.width*sc));cv.height=Math.max(1,Math.round(img.height*sc));
+     cv.getContext("2d").drawImage(img,0,0,cv.width,cv.height);
+     mine.receiptImage=cv.toDataURL("image/jpeg",0.82);
+     mine.payStatus="receipt_sent";mine.receiptAt=new Date().toISOString();
+     persistMine();
+     toast("🧾 أُرسلت الحوالة — بانتظار تأكيد المسؤول.");
+     showStatus();
+    }catch(e){toast("تعذّر حفظ الصورة على هذا الجهاز — جرّب صورة أصغر.");}
+    URL.revokeObjectURL(url);
+   };
+   img.onerror=function(){URL.revokeObjectURL(url);toast("تعذّرت قراءة الصورة — جرّب صورة أخرى.");};
+   img.src=url;
   }
   function showStatus(){
    $("#advPanel").innerHTML=statusHTML(mine);
-   $("#adEditBtn").addEventListener("click",function(){showForm(mine);});
+   var eb=$("#adEditBtn"); if(eb)eb.addEventListener("click",function(){showForm(mine);});
    $("#adNewBtn").addEventListener("click",function(){showForm(null);});
+   var rf=$("#receiptFile");
+   if(rf)rf.addEventListener("change",function(){saveReceipt(rf.files&&rf.files[0]);});
   }
   function showForm(req){
    $("#advPanel").innerHTML=formHTML(req);
@@ -1381,10 +1435,8 @@ function renderAdvertise(app){
     out.package=base.id;out.price=priceFor(+chosen.days);out.currency=base.currency||"SAR";
     out.country=state.country||"";out.id=(req&&req.id)||("ad-req-"+Date.now());
     out.status="pending";out.payStatus="pending";out.date=new Date().toISOString();
-    var all=store.get("admin:ads",[]);
-    var i=all.findIndex(function(a){return a.id===out.id;});
-    if(i===-1)all.unshift(out);else all[i]=Object.assign({},all[i],out);
-    store.set("admin:ads",all);store.set("myAdRequest",out);mine=out;
+    delete out.receiptImage;
+    mine=out;persistMine();
     toast("وصل طلبك للمسؤول — قيد مراجعة الطلب.");
     showStatus();});
   }
@@ -2961,9 +3013,12 @@ function renderLogin(app) {
   var user = AUTH_ON ? RahhalAuth.user() : null;
   if (!AUTH_ON) {
     app.innerHTML = '<div class="page-head"><h1>' + t("login") + "</h1></div>" +
-      '<p class="notice">' + t("loginOff") + "</p>" +
-      '<form class="panel"><div class="field"><label>' + t("email") + '</label><input type="email" disabled placeholder="name@example.com"></div>' +
-      '<p style="margin-top:14px"><button class="btn" disabled>' + t("sendCode") + "</button></p></form>";
+      '<form class="panel" id="loginFormOff"><div class="field"><label for="loginEmailOff">' + t("email") + '</label>' +
+      '<input id="loginEmailOff" type="email" autocomplete="email" placeholder="name@example.com" required></div>' +
+      '<p style="margin-top:14px"><button class="btn" type="submit">' + t("sendCode") + "</button></p></form>";
+    $("#loginFormOff").addEventListener("submit", function (e) {
+      e.preventDefault(); toast(t("loginOff"));
+    });
     return;
   }
   if (user) {
@@ -3035,7 +3090,8 @@ function renderLogin(app) {
     RahhalAuth.sendCode($("#loginEmail").value).then(function () {
       $("#codeSentNote").hidden = false; $("#loginCode").focus();
       setTimeout(function () { btn.disabled = false; }, 60000);
-    }).catch(function (err) { btn.disabled = false; toast(authErr(err)); });
+    }).catch(function (err) { btn.disabled = false;
+      toast(err && (err.code === 403 || /paused/i.test(String(err.message || ""))) ? t("loginOff") : authErr(err)); });
   });
   $("#confirmBtn").addEventListener("click", function () {
     RahhalAuth.verifyCode($("#loginCode").value).then(function () { toast(t("login")); render(); })
@@ -3064,8 +3120,8 @@ function renderSettings(app) {
     });
   });
   $("#clearBtn").addEventListener("click", function () {
-    ["favorites", "likes", "visited", "plans", "ratings", "comments", "notifications", "suggestions", "admin:index"].forEach(function (k) { store.del(k); });
-    ((state.index && state.index.countries) || []).forEach(function (c) { store.del("admin:pack:" + c.code); }); state.packs = {};
+    ["favorites", "likes", "visited", "plans", "ratings", "comments", "notifications", "suggestions", "cache:index"].forEach(function (k) { store.del(k); });
+    ((state.index && state.index.countries) || []).forEach(function (c) { store.del("cache:pack:" + c.code); }); state.packs = {};
     toast(t("cleared")); render();
   });
 }
@@ -3080,7 +3136,86 @@ function helpPlaceBtn(p,code){
  return '<button class="help-place" type="button" data-help-place="'+esc(code)+":"+esc(p.id)+'">📍 '+
   esc(p.name)+(p.city?" · "+esc(p.city):"")+'</button>';
 }
-function helpAnswer(q){
+/* مساعد ذكي من بيانات التطبيق نفسه: يصمم خطط رحلات فعلية من معالم
+   الدولة الحالية ومطاعمها وفنادقها. بصدق: ليس نموذجاً خارجياً ولا
+   يحتاج خادماً — ذكاؤه من بيانات رحّال العالم على جهازك. */
+var lastHelpPlan="";
+var PLAN_INTERESTS={
+ history:{label:"🏛️ تاريخ وآثار",keys:["أثري","تاريخ","ثقافي","ديني","قصر","قلعة","متحف","حصن","قديم"],
+  tip:"ركّزنا على الأثري والتاريخي — خذ وقتك في كل موقع واقرأ قصته من صفحته."},
+ nature:{label:"🌿 طبيعة",keys:["طبيع","ساحل","جبلي","وادي","شلال","جزيرة","بحر","جبل","غابة","صحراء","بحيرة"],
+  tip:"ركّزنا على الطبيعة — ابدأ مبكراً لتفادي الحر واستمتع بالإطلالات."},
+ family:{label:"👨‍👩‍👧 عائلة وأطفال",keys:["حديقة","منتزه","شاطئ","بحري","ترفيه","أكواريوم","ملاهي","ساحل","طبيع"],
+  tip:"اخترنا أماكن مريحة للعائلة والأطفال، بإيقاع هادئ وفواصل راحة."},
+ romantic:{label:"💑 رومانسي",keys:["ساحل","طبيع","شاطئ","جزيرة","بحر","إطلالة","غروب","وادي"],
+  tip:"أجواء هادئة وإطلالات جميلة — المساء عند الغروب هو ذروة اليوم."},
+ budget:{label:"💰 ميزانية خفيفة",keys:["طبيع","ساحل","ثقافي","سوق","حديقة","منتزه"],
+  tip:"اخترنا معالم عامة ومفتوحة غالباً؛ الأسعار غير المؤكدة لا نعرضها — «السعر عند التواصل»."},
+ general:{label:"✨ الأبرز",keys:[],tip:"جمعنا لك أبرز ما في الدولة بإيقاع متوازن."}
+};
+function planParseDays(nq){
+ if(/يومين|يومان|ليلتين/.test(nq))return 2;
+ if(/اسبوع|أسبوع/.test(nq))return 7;
+ var m=/([0-9٠-٩]+)\s*(ايام|يوم|ليال|ليالي)/.exec(nq);
+ if(m){var d=parseInt(m[1].replace(/[٠-٩]/g,function(c){return "٠١٢٣٤٥٦٧٨٩".indexOf(c);}),10);
+  if(d>=1&&d<=14)return d;}
+ if(/ثلاث|٣/.test(nq)&&/ايام/.test(nq))return 3;
+ if(/خمس|٥/.test(nq)&&/ايام/.test(nq))return 5;
+ if(/يوم واحد|خطه يوم|خطة يوم/.test(nq))return 1;
+ return 0;
+}
+function planParseInterest(nq){
+ if(/عائله|عائلة|اطفال|أطفال|اسره|أسرة/.test(nq))return "family";
+ if(/رومانسي|شهر عسل|زوج/.test(nq))return "romantic";
+ if(/ميزانيه|ميزانية|رخيص|اقتصادي|توفير/.test(nq))return "budget";
+ if(/تاريخ|اثار|آثار|اثري|أثري|تراث/.test(nq))return "history";
+ if(/طبيعه|طبيعة|جبال|شواطئ|بحر/.test(nq))return "nature";
+ return "";
+}
+function planScore(place,interest){
+ var keys=(PLAN_INTERESTS[interest]||PLAN_INTERESTS.general).keys;
+ var hay=[place.category,place.name,place.city,place.region].join(" ");
+ var sc=0; keys.forEach(function(k){if(hay.indexOf(k)!==-1)sc+=3;});
+ if(place.images&&place.images.length)sc+=1;
+ return sc;
+}
+function buildTripPlan(pack,meta,code,days,interest){
+ interest=interest||"general";
+ var info=PLAN_INTERESTS[interest]||PLAN_INTERESTS.general;
+ var landmarks=(pack.landmarks||[]).slice().sort(function(a,b){
+  return planScore(b,interest)-planScore(a,interest);});
+ var rests=(pack.restaurants||[]).slice();
+ var hotels=(pack.hotels||[]).slice().sort(function(a,b){
+  return planScore(b,interest)-planScore(a,interest);});
+ if(!landmarks.length)return {text:"لا معالم موثقة في "+nameOf(meta)+" بعد لبناء خطة."};
+ var dayNames=["اليوم الأول","اليوم الثاني","اليوم الثالث","اليوم الرابع","اليوم الخامس","اليوم السادس","اليوم السابع"];
+ var html="",plain="✨ خطة "+(days===1?"يوم":days+" أيام")+" في "+nameOf(meta)+" — "+info.label+"\n"+info.tip+"\n";
+ for(var d=0;d<days;d++){
+  var morning=landmarks[(d*2)%landmarks.length];
+  var afternoon=landmarks[(d*2+1)%landmarks.length];
+  var dinner=rests.length?rests[d%rests.length]:null;
+  var title=dayNames[d]||("اليوم "+(d+1));
+  html+='<div class="plan-day"><b class="plan-day-title">🗓️ '+title+'</b>'+
+   '<span class="plan-when">☀️ صباحاً</span>'+helpPlaceBtn(morning,code)+
+   (afternoon&&afternoon.id!==morning.id?'<span class="plan-when">🌤️ عصراً</span>'+helpPlaceBtn(afternoon,code):"")+
+   (dinner?'<span class="plan-when">🌙 مساءً — عشاء</span>'+helpPlaceBtn(dinner,code):"")+'</div>';
+  plain+="\n"+title+":\n☀️ صباحاً: "+morning.name+(morning.city?" ("+morning.city+")":"")+
+   (afternoon&&afternoon.id!==morning.id?"\n🌤️ عصراً: "+afternoon.name+(afternoon.city?" ("+afternoon.city+")":""):"")+
+   (dinner?"\n🌙 عشاء: "+dinner.name+(dinner.city?" ("+dinner.city+")":""):"")+"\n";
+ }
+ if(hotels.length){
+  html+='<div class="plan-day plan-stay"><b class="plan-day-title">🏨 أين تسكن؟</b>'+
+   hotels.slice(0,2).map(function(h){return helpPlaceBtn(h,code);}).join("")+'</div>';
+  plain+="\n🏨 السكن: "+hotels.slice(0,2).map(function(h){return h.name;}).join(" · ")+"\n";
+ }
+ plain+="\n— خطة من بيانات رحّال العالم";
+ lastHelpPlan=plain;
+ html+='<button class="help-place plan-copy" type="button" data-copy-plan="1">📋 نسخ الخطة</button>';
+ return {text:"✨ خطتك في "+nameOf(meta)+" ("+(days===1?"يوم واحد":days+" أيام")+" · "+info.label+") جاهزة — اضغط أي مكان لفتح صفحته. "+info.tip,
+  html:html,plain:plain};
+}
+function helpAnswer(q,opts){
+ opts=opts||{};
  var nq=helpNorm(q), code=state.country, pack=state.packs[code];
  var meta=code&&countryMeta(code);
  function top(list,label){
@@ -3089,16 +3224,34 @@ function helpAnswer(q){
   return Promise.resolve({text:"أبرز "+label+" في "+nameOf(meta)+":",
    html:items.map(function(p){return helpPlaceBtn(p,code);}).join("")});
  }
+ function ensurePack(fn){
+  if(pack)return Promise.resolve(fn(pack));
+  return loadPack(code).then(function(pk){pack=pk;return fn(pk);})
+   .catch(function(){return {text:"تعذّر تحميل بيانات الدولة الآن — حاول مجدداً."};});
+ }
+ /* مصمم الرحلات */
+ var wantsPlan=opts.forcePlan||/خطه|رحله|برنامج|صمم|يومين|يومان|ايام/.test(nq);
+ if(wantsPlan){
+  var days=opts.days||planParseDays(nq);
+  var interest=opts.interest||planParseInterest(nq);
+  if(!days){
+   return Promise.resolve({text:"✨ بكل سرور! كم مدة رحلتك في "+(meta?nameOf(meta):"الدولة")+"؟",
+    html:[[1,"يوم واحد"],[2,"يومان"],[3,"٣ أيام"],[5,"٥ أيام"]].map(function(o){
+     return '<button class="help-place plan-choice" type="button" data-plan-days="'+o[0]+'"'+
+      (interest?' data-plan-interest="'+interest+'"':"")+'>🗓️ '+o[1]+'</button>';}).join("")});
+  }
+  return ensurePack(function(pk){return buildTripPlan(pk,meta,code,days,interest||"general");});
+ }
  if(/^(سلام|مرحبا|هلا|اهلا|hi|hello)/.test(nq))
-  return Promise.resolve({text:"أهلاً بك 👋 اسألني عن معلم أو فندق أو مطعم أو عرض، أو اضغط أحد الاقتراحات."});
+  return Promise.resolve({text:"أهلاً بك 👋 جرّب «✨ صمم لي رحلة» وسأبني لك خطة أيام من معالم "+(meta?nameOf(meta):"الدولة")+" ومطاعمها وفنادقها، أو اسألني عن أي مكان."});
  if(/اعلان|اعلن|متجر|اشتراك|advertis/.test(nq))
-  return Promise.resolve({text:"للإعلان: اختر المدة والموضع، اكتب اسم متجرك وواتساب وعنوان الإعلان، وأرسل — يصل المسؤول جاهزاً ويبقى «قيد مراجعة الطلب» حتى الاعتماد.",
+  return Promise.resolve({text:"للإعلان: اختر المدة والموضع، اكتب اسم متجرك وواتساب وعنوان الإعلان، وأرسل — يصل المسؤول جاهزاً ويبقى «قيد مراجعة الطلب» حتى الاعتماد وطلب الدفع.",
    html:'<button class="help-place" type="button" data-help-go="advertise">📣 افتح «أعلن معنا»</button>'});
  if(/عرض|عروض|خصم|باقه|offer/.test(nq))
   return loadOffers().then(function(all){
    var offers=activeOffers(all,visitorOffersCode());
    if(!offers.length)return {text:"لا عروض فعالة في "+(meta?nameOf(meta):"دولتك")+" حالياً."};
-   return {text:"عروض "+nameOf(meta)+" الفعالة:",html:offers.slice(0,3).map(function(o){
+   return {text:"🎁 عروض "+nameOf(meta)+" الفعالة:",html:offers.slice(0,3).map(function(o){
     return '<div class="help-offer">🎁 <b>'+esc(o.title)+'</b> '+esc(o.discount||"")+
      (o.ends?' <small>حتى '+esc(o.ends)+'</small>':"")+'</div>';}).join("")};
   });
@@ -3110,7 +3263,6 @@ function helpAnswer(q){
  if(/قريب|موقعي|near/.test(nq))
   return Promise.resolve({text:state.pos?"موقعك محدد — قسم «قريب منك» في الرئيسية يعرض الأقرب ضمن ١٠٠ كم.":
    "اضغط «حدد موقعي» في الشريط أعلى الرئيسية، وسأعرض أقرب المعالم والفنادق والمطاعم. موقعك يبقى على جهازك."});
- /* دولة مذكورة بالاسم؟ */
  var countries=(state.index&&state.index.countries)||[];
  var hitC=countries.filter(function(c){return c.available!==false&&
   (nq.indexOf(helpNorm(c.name))!==-1||nq.indexOf(helpNorm(c.nameEn))!==-1);})[0];
@@ -3121,43 +3273,77 @@ function helpAnswer(q){
     html:(pk.landmarks||[]).slice(0,3).map(function(p){return helpPlaceBtn(p,hitC.code);}).join("")+
      '<button class="help-place" type="button" data-help-country="'+esc(hitC.code)+'">🌍 افتح '+esc(nameOf(hitC))+'</button>'};
   }).catch(function(){return {text:"تعذّر تحميل بيانات "+nameOf(hitC)+" الآن."};});
- if(!pack)return loadPack(code).then(function(){return helpAnswer(q);})
-  .catch(function(){return {text:"تعذّر تحميل بيانات الدولة الآن — حاول مجدداً."};});
- if(/فندق|فنادق|hotel/.test(nq)&&!/قريب/.test(nq))return top(pack.hotels,"الفنادق");
- if(/مطعم|مطاعم|اكل|restaurant/.test(nq))return top(pack.restaurants,"المطاعم");
- if(/معلم|معالم|اثار|سياح|landmark/.test(nq))return top(pack.landmarks,"المعالم");
- /* بحث حر في أماكن الدولة الحالية */
- var words=nq.split(" ").filter(function(w){return w.length>2;});
- var all=(pack.landmarks||[]).concat(pack.hotels||[],pack.restaurants||[]);
- var scored=all.map(function(p){
-  var hay=helpNorm([p.name,p.nameEn,p.city,p.region,p.category].join(" "));
-  var sc=words.reduce(function(s,w){return s+(hay.indexOf(w)!==-1?1:0);},0);
-  return {p:p,sc:sc};}).filter(function(x){return x.sc>0;})
-  .sort(function(a,b){return b.sc-a.sc;}).slice(0,3);
- if(scored.length)
-  return Promise.resolve({text:"وجدت لك في "+nameOf(meta)+":",
-   html:scored.map(function(x){return helpPlaceBtn(x.p,code);}).join("")});
- return Promise.resolve({text:"لم أجد إجابة مؤكدة من بيانات التطبيق. جرّب اسم معلم أو فندق أو دولة، أو راسل الإدارة وسيساعدك اسامه بنفسه."});
+ if(/فندق|فنادق|hotel|اسكن|سكن/.test(nq)&&!/قريب/.test(nq))
+  return ensurePack(function(pk){return top(pk.hotels,"الفنادق");}).then(function(r){return r;});
+ if(/مطعم|مطاعم|اكل|جوع|restaurant/.test(nq))
+  return ensurePack(function(pk){return top(pk.restaurants,"المطاعم");}).then(function(r){return r;});
+ if(/معلم|معالم|اثار|سياح|landmark/.test(nq))
+  return ensurePack(function(pk){return top(pk.landmarks,"المعالم");}).then(function(r){return r;});
+ /* اهتمام وحده (عائلة/رومانسي/تاريخ/طبيعة/ميزانية): اقتراحات مخصصة */
+ var interestOnly=planParseInterest(nq);
+ if(interestOnly)
+  return ensurePack(function(pk){
+   var info=PLAN_INTERESTS[interestOnly];
+   var items=(pk.landmarks||[]).slice().sort(function(a,b){
+    return planScore(b,interestOnly)-planScore(a,interestOnly);}).slice(0,3);
+   return {text:info.label+" في "+nameOf(meta)+" — "+info.tip,
+    html:items.map(function(p){return helpPlaceBtn(p,code);}).join("")+
+     '<button class="help-place plan-choice" type="button" data-plan-days="3" data-plan-interest="'+interestOnly+'">✨ حوّلها إلى خطة ٣ أيام</button>'};
+  });
+ return ensurePack(function(pk){
+  var words=nq.split(" ").filter(function(w){return w.length>2;});
+  var all=(pk.landmarks||[]).concat(pk.hotels||[],pk.restaurants||[]);
+  var scored=all.map(function(p){
+   var hay=helpNorm([p.name,p.nameEn,p.city,p.region,p.category].join(" "));
+   var sc=words.reduce(function(s,w){return s+(hay.indexOf(w)!==-1?1:0);},0);
+   return {p:p,sc:sc};}).filter(function(x){return x.sc>0;})
+   .sort(function(a,b){return b.sc-a.sc;}).slice(0,3);
+  if(scored.length)
+   return {text:"وجدت لك في "+nameOf(meta)+":",
+    html:scored.map(function(x){return helpPlaceBtn(x.p,code);}).join("")};
+  return {text:"لم أجد إجابة مؤكدة من بيانات التطبيق. جرّب «✨ صمم لي رحلة» أو اسم معلم أو فندق أو دولة، أو راسل الإدارة وسيساعدك اسامه بنفسه."};
+ });
 }
 function renderSupport(app) {
  var ar=state.lang==="ar";
- app.innerHTML='<div class="page-head"><h1>'+(ar?"مساعدة 🤖":"Help 🤖")+'</h1></div>'+
-  '<section class="panel help-panel"><div class="help-msgs" id="helpMsgs" aria-live="polite"></div>'+
+ var meta=state.country&&countryMeta(state.country);
+ app.innerHTML='<div class="page-head"><h1>'+(ar?"مساعد رحّال الذكي ✨":"Rahhal Smart Assistant ✨")+'</h1></div>'+
+  '<section class="panel help-panel">'+
+  '<div class="help-head"><span class="help-avatar" aria-hidden="true">✨</span>'+
+  '<span class="help-head-txt"><b>مساعد رحّال الذكي</b><small><i class="help-dot"></i> يصمم رحلتك من بيانات '+
+  esc(meta?nameOf(meta):"التطبيق")+' مباشرة</small></span></div>'+
+  '<div class="help-msgs" id="helpMsgs" aria-live="polite"></div>'+
   '<div class="help-chips">'+
-  ["أبرز المعالم","أبرز الفنادق","عروض اليوم","كيف أعلن؟"].map(function(c){
-   return '<button class="choice help-chip" type="button" data-help-q="'+esc(c)+'">'+esc(c)+'</button>';}).join("")+
+  '<button class="choice help-chip help-chip-main" type="button" data-help-action="plan">✨ صمم لي رحلة</button>'+
+  '<button class="choice help-chip" type="button" data-help-action="day">🗺️ خطة يوم</button>'+
+  '<button class="choice help-chip" type="button" data-help-action="hotel">🏨 أفضل فندق</button>'+
+  '<button class="choice help-chip" type="button" data-help-action="food">🍽️ أين آكل؟</button>'+
+  '<button class="choice help-chip" type="button" data-help-action="offers">🎁 عروض اليوم</button>'+
   '<button class="choice help-chip help-admin-chip" type="button" id="helpAdminBtn">✉️ مراسلة الإدارة</button></div>'+
-  '<form class="help-form" id="helpForm"><input name="q" placeholder="اسأل المساعد…" autocomplete="off" required>'+
-  '<button class="btn" type="submit" aria-label="إرسال">➤</button></form>'+
+  '<form class="help-form" id="helpForm"><input name="q" placeholder="اسأل المساعد… مثال: خطة ٣ أيام عائلية" autocomplete="off" required>'+
+  '<button class="btn help-send" type="submit" aria-label="إرسال">➤</button></form>'+
   '<div id="helpAdminBox" hidden></div>'+
-  '<p class="muted small">مساعد محلي يجيب من بيانات التطبيق فوراً. محادثة AI حرة تحتاج خدمة خارجية لاحقاً.</p></section>';
+  '<p class="muted small">مساعد ذكي يعمل من بيانات التطبيق على جهازك — ليس نموذجاً خارجياً، ولا يخترع أسعاراً أو أماكن.</p></section>';
  var msgsEl=$("#helpMsgs");
  var history=store.get("helpChat",[]);
+ var planState={days:null,interest:null};
+ function scrollMsgs(){msgsEl.scrollTop=msgsEl.scrollHeight;}
  function bubble(who,text,html){
   var d=document.createElement("div");
   d.className="help-msg "+who;
-  d.innerHTML='<div class="help-bubble">'+(who==="bot"?"🤖 ":"")+esc(text)+(html||"")+"</div>";
-  msgsEl.appendChild(d); msgsEl.scrollTop=msgsEl.scrollHeight;
+  d.innerHTML='<div class="help-bubble">'+(who==="bot"?'<span class="help-bot-ico">✨</span> ':"")+esc(text)+(html||"")+"</div>";
+  msgsEl.appendChild(d); scrollMsgs();
+  wireBubble(d);
+  return d;
+ }
+ function typingBubble(){
+  var d=document.createElement("div");
+  d.className="help-msg bot";
+  d.innerHTML='<div class="help-bubble help-typing" aria-label="يكتب"><span></span><span></span><span></span></div>';
+  msgsEl.appendChild(d); scrollMsgs();
+  return d;
+ }
+ function wireBubble(d){
   d.querySelectorAll("[data-help-place]").forEach(function(b){
    b.addEventListener("click",function(){var p=b.dataset.helpPlace.split(":");
     nav({view:"place",code:p[0],id:p.slice(1).join(":")});});});
@@ -3166,11 +3352,51 @@ function renderSupport(app) {
   d.querySelectorAll("[data-help-country]").forEach(function(b){
    b.addEventListener("click",function(){state.country=b.dataset.helpCountry;
     store.set("country",state.country);nav({view:"home"});});});
-  return d;
+  d.querySelectorAll("[data-copy-plan]").forEach(function(b){
+   b.addEventListener("click",function(){
+    var done=function(){toast("📋 نُسخت خطتك — الصقها أين تشاء.");};
+    if(navigator.clipboard&&navigator.clipboard.writeText)
+     navigator.clipboard.writeText(lastHelpPlan).then(done).catch(function(){toast("تعذّر النسخ التلقائي.");});
+    else toast("تعذّر النسخ التلقائي على هذا الجهاز.");
+   });});
+  d.querySelectorAll("[data-plan-days]").forEach(function(b){
+   b.addEventListener("click",function(){
+    planState.days=+b.dataset.planDays;
+    if(b.dataset.planInterest){planState.interest=b.dataset.planInterest;finishPlan();}
+    else askInterest();
+   });});
+  d.querySelectorAll("[data-plan-interest]").forEach(function(b){
+   if(b.hasAttribute("data-plan-days"))return;
+   b.addEventListener("click",function(){
+    planState.interest=b.dataset.planInterest;finishPlan();});
+  });
  }
- if(!history.length)bubble("bot","أهلاً 👋 أنا مساعد رحّال العالم. اسألني عن المعالم والفنادق والمطاعم والعروض والإعلان.");
+ function askInterest(){
+  bubble("me",planState.days===1?"يوم واحد":planState.days+" أيام");
+  bubble("bot","جميل 🗓️ ما اهتمامك الأكبر في الرحلة؟",
+   Object.keys(PLAN_INTERESTS).filter(function(k){return k!=="general";}).map(function(k){
+    return '<button class="help-place plan-choice" type="button" data-plan-interest="'+k+'">'+PLAN_INTERESTS[k].label+'</button>';}).join("")+
+   '<button class="help-place plan-choice" type="button" data-plan-interest="general">✨ الأبرز عموماً</button>');
+ }
+ function finishPlan(){
+  bubble("me",(PLAN_INTERESTS[planState.interest]||PLAN_INTERESTS.general).label);
+  var typing=typingBubble();
+  var started=Date.now();
+  helpAnswer("",{forcePlan:true,days:planState.days,interest:planState.interest}).then(function(ans){
+   var wait=Math.max(0,650-(Date.now()-started));
+   setTimeout(function(){typing.remove();bubble("bot",ans.text,ans.html);
+    history.push({who:"bot",text:ans.text});store.set("helpChat",history.slice(-30));},wait);
+  }).catch(function(){typing.remove();bubble("bot","تعذّر بناء الخطة الآن — حاول مجدداً.");});
+ }
+ function startPlan(){
+  bubble("me","✨ صمم لي رحلة");
+  planState={days:null,interest:null};
+  bubble("bot","✨ بكل سرور! سأصمم لك خطة من معالم "+(meta?nameOf(meta):"الدولة")+" ومطاعمها وفنادقها. كم مدة رحلتك؟",
+   [[1,"يوم واحد"],[2,"يومان"],[3,"٣ أيام"],[5,"٥ أيام"]].map(function(o){
+    return '<button class="help-place plan-choice" type="button" data-plan-days="'+o[0]+'">🗓️ '+o[1]+'</button>';}).join(""));
+ }
+ if(!history.length)bubble("bot","أهلاً 👋 أنا مساعد رحّال الذكي. اضغط «✨ صمم لي رحلة» وسأبني لك خطة أيام حقيقية من بيانات "+(meta?nameOf(meta):"الدولة")+"، أو اسألني عن فندق ومطعم وعروض.");
  else history.slice(-20).forEach(function(m){bubble(m.who,m.text);});
- /* رد الإدارة إن وصل */
  var myReq=store.get("myHelpRequest",null);
  if(myReq){
   var rec=store.get("admin:messages",[]).filter(function(m){return m.id===myReq.id;})[0];
@@ -3182,16 +3408,25 @@ function renderSupport(app) {
  function ask(q){
   bubble("me",q);
   history.push({who:"me",text:q});store.set("helpChat",history.slice(-30));
-  var typing=bubble("bot","يكتب…");
+  var typing=typingBubble();
+  var started=Date.now();
   helpAnswer(q).then(function(ans){
-   typing.remove();bubble("bot",ans.text,ans.html);
-   history.push({who:"bot",text:ans.text});store.set("helpChat",history.slice(-30));
+   var wait=Math.max(0,650-(Date.now()-started));
+   setTimeout(function(){typing.remove();bubble("bot",ans.text,ans.html);
+    history.push({who:"bot",text:ans.text});store.set("helpChat",history.slice(-30));},wait);
   }).catch(function(){typing.remove();bubble("bot","تعذّرت الإجابة الآن — حاول مجدداً أو راسل الإدارة.");});
  }
  $("#helpForm").addEventListener("submit",function(e){e.preventDefault();
   var q=e.target.q.value.trim();if(!q)return;e.target.q.value="";ask(q);});
- app.querySelectorAll("[data-help-q]").forEach(function(b){
-  b.addEventListener("click",function(){ask(b.dataset.helpQ);});});
+ app.querySelectorAll("[data-help-action]").forEach(function(b){
+  b.addEventListener("click",function(){
+   var a=b.dataset.helpAction;
+   if(a==="plan")startPlan();
+   else if(a==="day")ask("🗺️ خطة يوم واحد");
+   else if(a==="hotel")ask("🏨 أفضل فندق");
+   else if(a==="food")ask("🍽️ أين آكل؟");
+   else if(a==="offers")ask("🎁 عروض اليوم");
+  });});
  $("#helpAdminBtn").addEventListener("click",function(){
   var box=$("#helpAdminBox");box.hidden=!box.hidden;
   if(box.hidden||box.innerHTML)return;

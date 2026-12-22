@@ -509,10 +509,7 @@ html[data-theme="dark"] .app-footer{background:linear-gradient(180deg,transparen
 .clear-filters-btn:active{transform:scale(.97)}
 
 /* مؤشر معاينة الإدارة المحلية: يظهر فقط إن قرأ الزائر تجاوزات إدارة على هذا الجهاز */
-.admin-preview{position:sticky;top:0;z-index:45;text-align:center;font-size:.82rem;font-weight:800;
-  padding:7px 12px;color:#4a3200;background:repeating-linear-gradient(45deg,#f2d492,#f2d492 14px,#ecca7d 14px,#ecca7d 28px)}
-html[data-theme="dark"] .admin-preview{color:#2a1e00}
-/* صفحة المكان: أقسام ثانوية مطوية بدل تكديس لوحات مفتوحة */
+html[data-theme="dark"] /* صفحة المكان: أقسام ثانوية مطوية بدل تكديس لوحات مفتوحة */
 .place-details{padding:0;overflow:hidden}
 .place-details>summary{list-style:none;cursor:pointer;padding:15px 16px;display:flex;align-items:center;gap:10px;min-height:52px}
 .place-details>summary::-webkit-details-marker{display:none}
@@ -665,3 +662,62 @@ html[data-theme="dark"] .sec-badge{border-color:#14262f}
 .help-form input{flex:1;min-height:52px;border-radius:14px;border:1.5px solid var(--border);
  padding:10px 14px;font:inherit;background:var(--bg);color:inherit}
 .help-admin-form{margin-top:12px}
+
+/* ===== خطوة دفع المعلن + مساعد ذكي إبداعي 2026-12-22 ===== */
+.ad-status-badge.good{color:#087443;background:#dff5e9;border-color:#7fd1a8}
+.ad-status-badge.bad{color:#b3261e;background:#fde3e3;border-color:#f2a9a9}
+.ad-status-badge.pay{color:#14509e;background:#e3f0ff;border-color:#9ec3f2}
+.ad-honesty{margin-top:12px;line-height:1.8}
+.pay-step{border:2px solid #e9b949;background:linear-gradient(155deg,#fff8e6,#fff);border-radius:20px;padding:18px;margin:12px 0;box-shadow:0 14px 32px rgba(201,154,46,.2)}
+.pay-step h3{margin:0 0 6px;color:#7a5800}
+.pay-amount{font-size:2.3rem;font-weight:900;color:#0a5a68;margin:4px 0;line-height:1.15}
+.pay-amount small{font-size:1.05rem;color:#52707a}
+.pay-steps{margin:10px 0 14px;padding-inline-start:22px;line-height:2;font-weight:700;color:#33545e}
+.receipt-upload{display:flex;align-items:center;justify-content:center;min-height:58px;border-radius:16px;cursor:pointer;
+ background:linear-gradient(135deg,#0a7c86,#12b5a5);color:#fff;font-weight:900;font-size:1.05rem;
+ box-shadow:0 12px 26px rgba(10,124,134,.32);padding:12px;text-align:center;transition:.18s}
+.receipt-upload:active{transform:scale(.98)}
+.receipt-upload input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+.receipt-thumb{display:block;max-width:220px;width:100%;border-radius:15px;border:1.5px solid var(--border);margin:10px 0}
+.help-panel{overflow:hidden}
+.help-head{display:flex;align-items:center;gap:13px;margin:-4px -4px 14px;padding:15px 17px;border-radius:19px;color:#fff;
+ background:linear-gradient(120deg,#07333c,#0a7c86 55%,#12b5a5 82%,#c99a2e);box-shadow:0 16px 34px rgba(10,90,104,.3);
+ background-size:180% 180%;animation:helpGrad 7s ease infinite}
+@keyframes helpGrad{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.help-avatar{width:52px;height:52px;flex:0 0 auto;display:grid;place-items:center;font-size:27px;border-radius:17px;
+ background:rgba(255,255,255,.18);border:1.5px solid rgba(255,255,255,.45);animation:helpFloat 3.2s ease-in-out infinite}
+@keyframes helpFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.help-head-txt{display:flex;flex-direction:column;gap:3px;min-width:0}
+.help-head-txt b{font-size:1.13rem}
+.help-head-txt small{opacity:.92;font-weight:700}
+.help-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#7dffa8;margin-inline-end:5px;animation:helpPulse 1.8s ease infinite}
+@keyframes helpPulse{0%,100%{box-shadow:0 0 0 0 rgba(125,255,168,.55)}50%{box-shadow:0 0 0 6px rgba(125,255,168,0)}}
+.help-msgs{max-height:56dvh}
+.help-msg{animation:helpIn .32s ease both}
+@keyframes helpIn{from{opacity:0;transform:translateY(9px) scale(.98)}to{opacity:1;transform:none}}
+.help-bubble{border-radius:19px;padding:13px 16px;box-shadow:0 8px 20px rgba(10,90,104,.1)}
+.help-msg.bot .help-bubble{background:linear-gradient(150deg,#e6faf6,#fff8e6);border:1.5px solid rgba(18,181,165,.35);border-end-end-radius:6px}
+.help-msg.me .help-bubble{border-end-start-radius:6px}
+.help-bot-ico{display:inline-grid;place-items:center;width:25px;height:25px;border-radius:9px;vertical-align:-6px;
+ background:linear-gradient(135deg,#0a7c86,#c99a2e);font-size:14px}
+.help-typing{display:flex;gap:6px;align-items:center;min-height:48px}
+.help-typing span{width:9px;height:9px;border-radius:50%;background:#0a7c86;animation:helpBounce 1.05s ease infinite}
+.help-typing span:nth-child(2){animation-delay:.16s;background:#12b5a5}
+.help-typing span:nth-child(3){animation-delay:.32s;background:#c99a2e}
+@keyframes helpBounce{0%,60%,100%{transform:translateY(0);opacity:.45}30%{transform:translateY(-7px);opacity:1}}
+.help-chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:5px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.help-chips::-webkit-scrollbar{display:none}
+.help-chip{flex:0 0 auto;border-radius:999px}
+.help-chip-main{background:linear-gradient(135deg,#0a7c86,#12b5a5 70%,#c99a2e);color:#fff;border-color:transparent;box-shadow:0 10px 22px rgba(10,124,134,.32)}
+.help-send{border-radius:15px;min-width:56px;font-size:1.15rem}
+.plan-day{margin-top:11px;padding:12px;border-radius:16px;background:rgba(255,255,255,.82);border:1.5px solid rgba(18,181,165,.35)}
+.plan-day-title{display:block;color:#0a5a68;margin-bottom:4px}
+.plan-when{display:block;margin-top:9px;font-weight:900;color:#8a5a00;font-size:.9rem}
+.plan-stay{border-color:#e9b949;background:linear-gradient(150deg,#fff8e6,rgba(255,255,255,.85))}
+.plan-copy{background:linear-gradient(135deg,#c99a2e,#e9b949)!important;color:#4a3500!important;border-color:transparent!important;text-align:center}
+.plan-choice{text-align:center}
+html[data-theme="dark"] .help-msg.bot .help-bubble{background:linear-gradient(150deg,#173b42,#24384a);color:#fff7e6}
+html[data-theme="dark"] .plan-day{background:rgba(23,43,56,.85)}
+html[data-theme="dark"] .pay-step{background:linear-gradient(155deg,#2b2413,#1b2b38);color:#fff7e6}
+html[data-theme="dark"] .pay-steps{color:#e8ddc4}
+@media(prefers-reduced-motion:reduce){.help-head,.help-avatar,.help-dot,.help-msg,.help-typing span{animation:none}}
