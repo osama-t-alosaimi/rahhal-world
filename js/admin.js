@@ -1559,7 +1559,7 @@ function renderSubsPanel(){
   var btn=$("#subsSendBtn"); btn.disabled=true; btn.textContent="جارٍ الإرسال…";
   RahhalAuth.createJWT().then(function(jwt){
    return fetch(subsEndpoint()+"/campaign",{method:"POST",
-    headers:{"Content-Type":"application/json","X-Appwrite-User-JWT":jwt},
+    headers:{"Content-Type":"application/json","Authorization":"Bearer "+jwt},
     body:JSON.stringify({title:title,body:body,url:url,userIds:targets.map(function(s){return s.userId;})})});
   }).then(function(r){if(!r.ok)throw new Error("http-"+r.status);return r.json();})
    .then(function(d){toast("أُرسل الإشعار إلى "+fmt(d.sent||targets.length)+" مشترك محدد.");})
@@ -1575,7 +1575,7 @@ function adminApiCall(path,method,body){
  if(!subsEndpoint()||!window.RahhalAuth||!RahhalAuth.user())return Promise.reject(new Error("not-ready"));
  return RahhalAuth.createJWT().then(function(jwt){
   return fetch(subsEndpoint()+path,{method:method||"GET",
-   headers:{"Content-Type":"application/json","X-Appwrite-User-JWT":jwt},
+   headers:{"Content-Type":"application/json","Authorization":"Bearer "+jwt},
    body:body==null?undefined:JSON.stringify(body)});
  }).then(function(r){if(!r.ok)throw new Error("http-"+r.status);return r.json();});
 }
@@ -1661,8 +1661,8 @@ function loadSubscribers(){
   }
   body.innerHTML=subsGateHTML();
   RahhalAuth.createJWT().then(function(jwt){
-   return fetch(subsEndpoint()+"/subscribers",{headers:{"X-Appwrite-User-JWT":jwt}});
-  }).then(function(r){if(!r.ok)throw new Error("http-"+r.status);return r.json();})
+   return fetch(subsEndpoint()+"/subscribers",{headers:{"Authorization":"Bearer "+jwt}});
+  }).then(function(r){return r.json().catch(function(){return{};}).then(function(d){if(!r.ok)throw new Error("http-"+r.status+(d.reason?" · "+d.reason:""));return d;});})
    .then(function(d){subsAll=(d&&d.subscribers)||[];renderSubsPanel();syncRemoteRequests();})
    .catch(function(e){
     body.innerHTML='<p class="muted">تعذّرت قراءة المشتركين ('+String(e&&e.message||e)+') — تحقق أنك مسجل ببريد المسؤول ثم أعد المحاولة.</p>'+

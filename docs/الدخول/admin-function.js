@@ -22,7 +22,7 @@ const crypto = require("crypto");
 const CORS = {
   "Access-Control-Allow-Origin": "https://osama-t-alosaimi.github.io",
   "Access-Control-Allow-Methods": "GET,POST,OPTIONS",
-  "Access-Control-Allow-Headers": "Content-Type,X-Appwrite-User-JWT",
+  "Access-Control-Allow-Headers": "Content-Type,Authorization,X-Appwrite-User-JWT",
   "Access-Control-Max-Age": "86400"
 };
 function json(res, code, obj) { return res.json(obj, code, CORS); }
@@ -78,16 +78,17 @@ module.exports = async ({ req, res, log, error }) => {
   }
   async function requireOwner() {
     const h = req.headers || {};
-    const jwt = h["x-appwrite-user-jwt"] || h["X-Appwrite-User-JWT"] ||
-      String(h.authorization || h.Authorization || "").replace(/^Bearer\s+/i, "");
-    if (!jwt) { log("owner-check: no-jwt"); return false; }
+    /* Authorization أولاً: ترويسات X-Appwrite-* محجوزة للمنصة وقد لا تصل الدالة. */
+    const jwt = String(h.authorization || h.Authorization || "").replace(/^Bearer\s+/i, "").trim() ||
+      h["x-appwrite-user-jwt"] || h["X-Appwrite-User-JWT"] || "";
+    if (!jwt) { log("owner-check: no-jwt"); return "no-jwt"; }
     try {
       const uc = new sdk.Client().setEndpoint(endpoint).setProject(projectId).setJWT(jwt);
       const me = await new sdk.Account(uc).get();
       const ok = [ownerEmail, "osama.t.alosaimi@gmail.com"].includes(String(me.email || "").trim().toLowerCase());
       log("owner-check: " + (ok ? "ok" : "email-mismatch"));
-      return ok;
-    } catch (e) { log("owner-check: jwt-invalid"); return false; }
+      return ok ? true : "email-mismatch";
+    } catch (e) { log("owner-check: jwt-invalid " + String(e && e.message || e)); return "jwt-invalid"; }
   }
 
   try {
@@ -153,7 +154,8 @@ module.exports = async ({ req, res, log, error }) => {
     }
 
     /* ---------- المسؤول وحده ---------- */
-    if (!(await requireOwner())) return json(res, 403, { error: "forbidden" });
+    const ownerCheck = await requireOwner();
+    if (ownerCheck !== true) return json(res, 403, { error: "forbidden", reason: ownerCheck });
 
     if (req.method === "GET" && req.path === "/subscribers") {
       const rows = (await listAll("profiles", [])).sort((a,b)=>String(b.lastSeen||"").localeCompare(String(a.lastSeen||"")));
