@@ -341,6 +341,19 @@
       }).catch(function () { return false; });
   }
 
+  /* عدّ تنزيل/تثبيت PWA مرة واحدة لكل جهاز: صف حدث __download__
+     في جدول visits، مجهول تماماً، والعلم المحلي يمنع التكرار. */
+  function recordDownload() {
+    if (!enabled) return Promise.resolve(false);
+    var key = "rw-download-counted-v1";
+    try { if (localStorage.getItem(key)) return Promise.resolve(false); } catch (e) {}
+    return createRow("visits", uniqueId(), { placeKey: "__download__" }, ['read("any")'])
+      .then(function () {
+        try { localStorage.setItem(key, "1"); } catch (e) {}
+        return true;
+      }).catch(function () { return false; });
+  }
+
   /* ---------------- ملف المشترك الخاص ----------------
      صف واحد لكل حساب مسجّل، صلاحيته لصاحبه فقط (لا read("any") أبداً):
      لا يراه زائر آخر ولا يظهر في أي بيانات عامة. قراءة كل المشتركين
