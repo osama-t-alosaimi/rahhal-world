@@ -166,15 +166,34 @@
     "ar": {
      "file": "audio/bn/region-bandar-seri-begawan.opus",
      "webFile": true,
-     "duration": 7.6,
+     "duration": 7.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 34.3,
-      "spriteEndSec": 41.9,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 35.08,
+      "spriteEndSec": 42.64,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Omar Ali Saifuddien Mosque — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Omar_Ali_Saifuddien_Mosque"
+    },
+    {
+     "name": "Jame' Asr Hassanil Bolkiah Mosque — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jame%27_Asr_Hassanil_Bolkiah_Mosque"
+    },
+    {
+     "name": "Kampong Ayer — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kampong_Ayer"
+    },
+    {
+     "name": "Istana Nurul Iman — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Istana_Nurul_Iman"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "جادونغ وجيرودونغ",
@@ -216,15 +235,34 @@
     "ar": {
      "file": "audio/bn/region-gadong-jerudong.opus",
      "webFile": true,
-     "duration": 7.4,
+     "duration": 7.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 41.9,
-      "spriteEndSec": 49.2,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 43.14,
+      "spriteEndSec": 50.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Gadong Night Market — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gadong"
+    },
+    {
+     "name": "Jerudong Park — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jerudong_Park"
+    },
+    {
+     "name": "The Empire Brunei — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Empire_Brunei"
+    },
+    {
+     "name": "Aminah Arif — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ambuyat"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "موارا",
@@ -259,15 +297,22 @@
     "ar": {
      "file": "audio/bn/region-muara.opus",
      "webFile": true,
-     "duration": 6.1,
+     "duration": 6.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 49.2,
-      "spriteEndSec": 55.3,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 51.0,
+      "spriteEndSec": 57.12,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Muara Beach — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Muara%2C_Brunei"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "توتونغ",
@@ -309,15 +354,26 @@
     "ar": {
      "file": "audio/bn/region-tutong.opus",
      "webFile": true,
-     "duration": 6.2,
+     "duration": 6.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 55.3,
-      "spriteEndSec": 61.5,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 57.62,
+      "spriteEndSec": 63.78,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Pantai Seri Kenangan — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tutong_District"
+    },
+    {
+     "name": "Tasek Merimbun — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tasek_Merimbun"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "بيلايت",
@@ -359,15 +415,22 @@
     "ar": {
      "file": "audio/bn/region-belait.opus",
      "webFile": true,
-     "duration": 6.6,
+     "duration": 6.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 61.5,
-      "spriteEndSec": 68.1,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 64.28,
+      "spriteEndSec": 70.84,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Billionth Barrel Monument — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seria"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "تيمبورونغ",
@@ -402,15 +465,22 @@
     "ar": {
      "file": "audio/bn/region-temburong.opus",
      "webFile": true,
-     "duration": 6.8,
+     "duration": 6.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 68.1,
-      "spriteEndSec": 74.8,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 71.34,
+      "spriteEndSec": 78.1,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ulu Temburong National Park — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ulu_Temburong_National_Park"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -470,11 +540,11 @@
     "ar": {
      "file": "audio/bn/bn-omar-ali-mosque.opus",
      "webFile": true,
-     "duration": 19.3,
+     "duration": 19.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 74.8,
-      "spriteEndSec": 94.1,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 78.6,
+      "spriteEndSec": 97.88,
       "spritePublishedInRepo": true
      }
     }
@@ -538,9 +608,9 @@
      "webFile": true,
      "duration": 17.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 94.1,
-      "spriteEndSec": 111.3,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 98.38,
+      "spriteEndSec": 115.58,
       "spritePublishedInRepo": true
      }
     }
@@ -602,11 +672,11 @@
     "ar": {
      "file": "audio/bn/bn-kampong-ayer.opus",
      "webFile": true,
-     "duration": 20.5,
+     "duration": 20.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 111.3,
-      "spriteEndSec": 131.9,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 116.08,
+      "spriteEndSec": 136.6,
       "spritePublishedInRepo": true
      }
     }
@@ -668,11 +738,11 @@
     "ar": {
      "file": "audio/bn/bn-istana-nurul-iman.opus",
      "webFile": true,
-     "duration": 19.4,
+     "duration": 19.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 131.9,
-      "spriteEndSec": 151.2,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 137.1,
+      "spriteEndSec": 156.46,
       "spritePublishedInRepo": true
      }
     }
@@ -734,11 +804,11 @@
     "ar": {
      "file": "audio/bn/bn-royal-regalia.opus",
      "webFile": true,
-     "duration": 17.4,
+     "duration": 17.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 151.2,
-      "spriteEndSec": 168.7,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 156.96,
+      "spriteEndSec": 174.4,
       "spritePublishedInRepo": true
      }
     }
@@ -800,11 +870,11 @@
     "ar": {
      "file": "audio/bn/bn-tamu-kianggeh.opus",
      "webFile": true,
-     "duration": 16.1,
+     "duration": 16.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 168.7,
-      "spriteEndSec": 184.8,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 174.9,
+      "spriteEndSec": 190.98,
       "spritePublishedInRepo": true
      }
     }
@@ -866,11 +936,11 @@
     "ar": {
      "file": "audio/bn/bn-tasek-lama.opus",
      "webFile": true,
-     "duration": 14.4,
+     "duration": 14.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 184.8,
-      "spriteEndSec": 199.1,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 191.48,
+      "spriteEndSec": 205.84,
       "spritePublishedInRepo": true
      }
     }
@@ -932,11 +1002,11 @@
     "ar": {
      "file": "audio/bn/bn-gadong-night-market.opus",
      "webFile": true,
-     "duration": 15.6,
+     "duration": 15.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 199.1,
-      "spriteEndSec": 214.7,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 206.34,
+      "spriteEndSec": 221.9,
       "spritePublishedInRepo": true
      }
     }
@@ -998,11 +1068,11 @@
     "ar": {
      "file": "audio/bn/bn-jerudong-park.opus",
      "webFile": true,
-     "duration": 15.6,
+     "duration": 15.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 214.7,
-      "spriteEndSec": 230.3,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 222.4,
+      "spriteEndSec": 238.04,
       "spritePublishedInRepo": true
      }
     }
@@ -1066,13 +1136,14 @@
      "webFile": true,
      "duration": 14.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 230.3,
-      "spriteEndSec": 245.2,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 238.54,
+      "spriteEndSec": 253.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bn-seri-kenangan",
@@ -1130,15 +1201,16 @@
     "ar": {
      "file": "audio/bn/bn-seri-kenangan.opus",
      "webFile": true,
-     "duration": 14.7,
+     "duration": 14.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 245.2,
-      "spriteEndSec": 259.8,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 253.84,
+      "spriteEndSec": 268.52,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bn-tasek-merimbun",
@@ -1196,11 +1268,11 @@
     "ar": {
      "file": "audio/bn/bn-tasek-merimbun.opus",
      "webFile": true,
-     "duration": 16.8,
+     "duration": 16.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 259.8,
-      "spriteEndSec": 276.7,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 269.02,
+      "spriteEndSec": 285.86,
       "spritePublishedInRepo": true
      }
     }
@@ -1262,11 +1334,11 @@
     "ar": {
      "file": "audio/bn/bn-billionth-barrel.opus",
      "webFile": true,
-     "duration": 17.7,
+     "duration": 17.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-      "spriteStartSec": 276.7,
-      "spriteEndSec": 294.4,
+      "spriteUrl": "audio/sprites/bn-1.opus.b64",
+      "spriteStartSec": 286.36,
+      "spriteEndSec": 304.04,
       "spritePublishedInRepo": true
      }
     }
@@ -1328,15 +1400,16 @@
     "ar": {
      "file": "audio/bn/bn-oil-gas-centre.opus",
      "webFile": true,
-     "duration": 16.8,
+     "duration": 16.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 16.8,
+      "spriteUrl": "audio/sprites/bn-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 17.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bn-ulu-temburong",
@@ -1394,15 +1467,16 @@
     "ar": {
      "file": "audio/bn/bn-ulu-temburong.opus",
      "webFile": true,
-     "duration": 18.8,
+     "duration": 18.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-2.opus.b64",
-      "spriteStartSec": 16.8,
-      "spriteEndSec": 35.6,
+      "spriteUrl": "audio/sprites/bn-2.opus.b64",
+      "spriteStartSec": 17.64,
+      "spriteEndSec": 36.4,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "hotels": [
@@ -1456,15 +1530,16 @@
     "ar": {
      "file": "audio/bn/bn-empire-brunei.opus",
      "webFile": true,
-     "duration": 15.4,
+     "duration": 15.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-2.opus.b64",
-      "spriteStartSec": 35.6,
-      "spriteEndSec": 51.1,
+      "spriteUrl": "audio/sprites/bn-2.opus.b64",
+      "spriteStartSec": 36.9,
+      "spriteEndSec": 52.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bn-radisson-brunei",
@@ -1516,11 +1591,11 @@
     "ar": {
      "file": "audio/bn/bn-radisson-brunei.opus",
      "webFile": true,
-     "duration": 13.3,
+     "duration": 13.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-2.opus.b64",
-      "spriteStartSec": 51.1,
-      "spriteEndSec": 64.4,
+      "spriteUrl": "audio/sprites/bn-2.opus.b64",
+      "spriteStartSec": 52.84,
+      "spriteEndSec": 66.16,
       "spritePublishedInRepo": true
      }
     }
@@ -1576,15 +1651,16 @@
     "ar": {
      "file": "audio/bn/bn-rizqun.opus",
      "webFile": true,
-     "duration": 14.3,
+     "duration": 14.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-2.opus.b64",
-      "spriteStartSec": 64.4,
-      "spriteEndSec": 78.7,
+      "spriteUrl": "audio/sprites/bn-2.opus.b64",
+      "spriteStartSec": 66.66,
+      "spriteEndSec": 80.98,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bn-centrepoint",
@@ -1608,7 +1684,14 @@
     "حي تجاري",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://arhbrunei.co/thecentrepointhotel/wp-content/uploads/2023/03/DJI_0147-scaled.jpg",
+     "author": "www.thecentrepointhotel.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.thecentrepointhotel.com/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1629,15 +1712,16 @@
     "ar": {
      "file": "audio/bn/bn-centrepoint.opus",
      "webFile": true,
-     "duration": 12.2,
+     "duration": 12.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-2.opus.b64",
-      "spriteStartSec": 78.7,
-      "spriteEndSec": 91.0,
+      "spriteUrl": "audio/sprites/bn-2.opus.b64",
+      "spriteStartSec": 81.48,
+      "spriteEndSec": 93.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bn-higher-hotel",
@@ -1689,15 +1773,16 @@
     "ar": {
      "file": "audio/bn/bn-higher-hotel.opus",
      "webFile": true,
-     "duration": 12.9,
+     "duration": 12.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-2.opus.b64",
-      "spriteStartSec": 91.0,
-      "spriteEndSec": 103.9,
+      "spriteUrl": "audio/sprites/bn-2.opus.b64",
+      "spriteStartSec": 94.22,
+      "spriteEndSec": 107.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bn-times-hotel",
@@ -1721,7 +1806,14 @@
     "مجمع تسوق",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://times-hotel-bandar-seri-begawan.hotelmix.id/data/Photos/OriginalPhoto/17188/1718895/1718895678/Times-Hotel-Brunei-Bandar-Seri-Begawan-Exterior.JPEG",
+     "author": "times-hotel-bandar-seri-begawan.hotelmix.id",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://times-hotel-bandar-seri-begawan.hotelmix.id/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1742,11 +1834,11 @@
     "ar": {
      "file": "audio/bn/bn-times-hotel.opus",
      "webFile": true,
-     "duration": 13.9,
+     "duration": 13.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-2.opus.b64",
-      "spriteStartSec": 103.9,
-      "spriteEndSec": 117.8,
+      "spriteUrl": "audio/sprites/bn-2.opus.b64",
+      "spriteStartSec": 107.64,
+      "spriteEndSec": 121.52,
       "spritePublishedInRepo": true
      }
     }
@@ -1774,7 +1866,14 @@
     "قرب المسجد",
     "السعر عند التواصل"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://imgcy.trivago.com/c_fill,d_dummy.jpeg,e_sharpen:60,f_auto,h_534,q_40,w_800/partner-images/37/57/f0012cc590930ea57fc378f9abb26d68e66f5f23de1c23bb9698ddf61551.jpeg",
+     "author": "www.trivago.dk",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.trivago.dk/da/oar/mulia-hotel-bandar-seri-begawan?search=100-326976"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1795,11 +1894,11 @@
     "ar": {
      "file": "audio/bn/bn-mulia-hotel.opus",
      "webFile": true,
-     "duration": 13.7,
+     "duration": 13.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-2.opus.b64",
-      "spriteStartSec": 117.8,
-      "spriteEndSec": 131.5,
+      "spriteUrl": "audio/sprites/bn-2.opus.b64",
+      "spriteStartSec": 122.02,
+      "spriteEndSec": 135.7,
       "spritePublishedInRepo": true
      }
     }
@@ -1829,7 +1928,14 @@
     "أمبويات تقليدي",
     "مطعم عائلي"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://itin-dev.wanderlogstatic.com/freeImage/A1TEk4OQM79cqRTv2t0OoAStYNpUgNsF",
+     "author": "wanderlog.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://wanderlog.com/place/details/5289840/aminah-arif-restaurant"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1850,11 +1956,11 @@
     "ar": {
      "file": "audio/bn/bn-aminah-arif.opus",
      "webFile": true,
-     "duration": 15.8,
+     "duration": 15.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-2.opus.b64",
-      "spriteStartSec": 131.5,
-      "spriteEndSec": 147.2,
+      "spriteUrl": "audio/sprites/bn-2.opus.b64",
+      "spriteStartSec": 136.2,
+      "spriteEndSec": 151.96,
       "spritePublishedInRepo": true
      }
     }
@@ -1862,7 +1968,8 @@
    "cuisine": "مطبخ بروناوي",
    "cuisineEn": "Bruneian",
    "price": null,
-   "placement": "normal"
+   "placement": "normal",
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bn-kaizen-sushi",
@@ -1886,7 +1993,14 @@
     "سوشي",
     "يُنصح بالحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.traveltourxp.com/wp-content/uploads/2016/12/Kaizen-Sushi.jpg",
+     "author": "www.traveltourxp.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.traveltourxp.com/top-12-hotels-and-restaurants-brunei/"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1907,11 +2021,11 @@
     "ar": {
      "file": "audio/bn/bn-kaizen-sushi.opus",
      "webFile": true,
-     "duration": 14.4,
+     "duration": 14.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-2.opus.b64",
-      "spriteStartSec": 147.2,
-      "spriteEndSec": 161.7,
+      "spriteUrl": "audio/sprites/bn-2.opus.b64",
+      "spriteStartSec": 152.46,
+      "spriteEndSec": 166.9,
       "spritePublishedInRepo": true
      }
     }
@@ -1919,7 +2033,8 @@
    "cuisine": "مطبخ ياباني",
    "cuisineEn": "Japanese",
    "price": null,
-   "placement": "normal"
+   "placement": "normal",
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bn-emperors-court",
@@ -1943,7 +2058,14 @@
     "مطبخ صيني",
     "داخل منتجع"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_rrJoIgnD5k7U4ePixUxDL1MNJhKlOJecG9HBayFtEQmSgDszIeTJJ_eBr5s0JeFtbWVjMTS9TeIeanJBg76ZOuuxYWIuNa7RM4pJirPvXBxRB6OFjRxIyvQavIgDZZv3UIf4bA/?imgmax=800",
+     "author": "www.thanislim.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "http://www.thanislim.com/2018/05/brunei-sungkai-2018-emperors-court.html"
+    }
+   ],
    "sources": [
     {
      "name": "Wikipedia",
@@ -1966,9 +2088,9 @@
      "webFile": true,
      "duration": 13.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-2.opus.b64",
-      "spriteStartSec": 161.7,
-      "spriteEndSec": 174.9,
+      "spriteUrl": "audio/sprites/bn-2.opus.b64",
+      "spriteStartSec": 167.4,
+      "spriteEndSec": 180.6,
       "spritePublishedInRepo": true
      }
     }
@@ -1976,18 +2098,20 @@
    "cuisine": "مطبخ صيني",
    "cuisineEn": "Chinese",
    "price": null,
-   "placement": "normal"
+   "placement": "normal",
+   "imageNote": "رابط صفحة مصدر الصورة http فقط؛ جُرّبت نسخة https في 2026-12-21 وفشل الاتصال (000) فبقي الرابط الأصلي دون تخمين.",
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/bn/country.opus",
    "webFile": true,
-   "duration": 34.3,
+   "duration": 34.28,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bn-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 34.3,
+    "spriteUrl": "audio/sprites/bn-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 34.58,
     "spritePublishedInRepo": true
    }
   }

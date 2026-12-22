@@ -172,13 +172,19 @@
      "webFile": true,
      "duration": 11.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-1.opus.b64",
-      "spriteStartSec": 28.8,
-      "spriteEndSec": 40.6,
+      "spriteUrl": "audio/sprites/de-1.opus.b64",
+      "spriteStartSec": 29.56,
+      "spriteEndSec": 41.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Rutz — Guide Michelin Deutschland 2025",
+     "url": "https://home.1und1.de/magazine/ratgeber/essen-trinken/deutschland-sterne-restaurants-zuvor-41089704"
+    }
+   ]
   },
   {
    "name": "براندنبورغ",
@@ -227,15 +233,21 @@
     "ar": {
      "file": "audio/de/region-brandenburg.opus",
      "webFile": true,
-     "duration": 10.9,
+     "duration": 10.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-1.opus.b64",
-      "spriteStartSec": 40.6,
-      "spriteEndSec": 51.5,
+      "spriteUrl": "audio/sprites/de-1.opus.b64",
+      "spriteStartSec": 41.86,
+      "spriteEndSec": 52.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Sanssouci Palace — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sanssouci"
+    }
+   ]
   },
   {
    "name": "بافاريا",
@@ -293,13 +305,19 @@
      "webFile": true,
      "duration": 12.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-1.opus.b64",
-      "spriteStartSec": 51.5,
-      "spriteEndSec": 63.5,
+      "spriteUrl": "audio/sprites/de-1.opus.b64",
+      "spriteStartSec": 53.24,
+      "spriteEndSec": 65.24,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "JAN — Guide Michelin Deutschland 2025",
+     "url": "https://home.1und1.de/magazine/ratgeber/essen-trinken/deutschland-sterne-restaurants-zuvor-41089704"
+    }
+   ]
   },
   {
    "name": "بادن فورتمبيرغ",
@@ -348,15 +366,21 @@
     "ar": {
      "file": "audio/de/region-baden-wuerttemberg.opus",
      "webFile": true,
-     "duration": 11.9,
+     "duration": 11.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-1.opus.b64",
-      "spriteStartSec": 63.5,
-      "spriteEndSec": 75.4,
+      "spriteUrl": "audio/sprites/de-1.opus.b64",
+      "spriteStartSec": 65.74,
+      "spriteEndSec": 77.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Schwarzwaldstube — Guide Michelin Deutschland 2025",
+     "url": "https://home.1und1.de/magazine/ratgeber/essen-trinken/deutschland-sterne-restaurants-zuvor-41089704"
+    }
+   ]
   },
   {
    "name": "شمال الراين وستفاليا",
@@ -405,15 +429,29 @@
     "ar": {
      "file": "audio/de/region-north-rhine-westphalia.opus",
      "webFile": true,
-     "duration": 11.9,
+     "duration": 11.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-1.opus.b64",
-      "spriteStartSec": 75.4,
-      "spriteEndSec": 87.3,
+      "spriteUrl": "audio/sprites/de-1.opus.b64",
+      "spriteStartSec": 78.12,
+      "spriteEndSec": 90.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Cologne Cathedral — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cologne_Cathedral"
+    },
+    {
+     "name": "Aachen Cathedral — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Aachen_Cathedral"
+    },
+    {
+     "name": "Excelsior Hotel Ernst — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Excelsior_Hotel_Ernst"
+    }
+   ]
   },
   {
    "name": "شمال ألمانيا",
@@ -462,15 +500,29 @@
     "ar": {
      "file": "audio/de/region-northern-germany.opus",
      "webFile": true,
-     "duration": 13.2,
+     "duration": 13.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-1.opus.b64",
-      "spriteStartSec": 87.3,
-      "spriteEndSec": 100.5,
+      "spriteUrl": "audio/sprites/de-1.opus.b64",
+      "spriteStartSec": 90.5,
+      "spriteEndSec": 103.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Speicherstadt, Hamburg — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Speicherstadt"
+    },
+    {
+     "name": "Holstentor, Luebeck — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Holsten_Gate"
+    },
+    {
+     "name": "Fairmont Hotel Vier Jahreszeiten — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hotel_Vier_Jahreszeiten_%28Hamburg%29"
+    }
+   ]
   },
   {
    "name": "ساكسونيا",
@@ -519,15 +571,25 @@
     "ar": {
      "file": "audio/de/region-saxony.opus",
      "webFile": true,
-     "duration": 12.2,
+     "duration": 12.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-1.opus.b64",
-      "spriteStartSec": 100.5,
-      "spriteEndSec": 112.7,
+      "spriteUrl": "audio/sprites/de-1.opus.b64",
+      "spriteStartSec": 104.12,
+      "spriteEndSec": 116.24,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Frauenkirche, Dresden — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Frauenkirche%2C_Dresden"
+    },
+    {
+     "name": "Hotel Taschenbergpalais Kempinski — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Taschenbergpalais"
+    }
+   ]
   },
   {
    "name": "راينلاند بالاتينات",
@@ -578,13 +640,19 @@
      "webFile": true,
      "duration": 13.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-1.opus.b64",
-      "spriteStartSec": 112.7,
-      "spriteEndSec": 125.9,
+      "spriteUrl": "audio/sprites/de-1.opus.b64",
+      "spriteStartSec": 116.74,
+      "spriteEndSec": 129.94,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Steigenberger Hotel Bad Neuenahr — Official / reference",
+     "url": "https://www.steigenberger.com/en/hotels/all-hotels/germany/bad-neuenahr/steigenberger-hotel-bad-neuenahr"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -644,11 +712,11 @@
     "ar": {
      "file": "audio/de/de-brandenburg-gate.opus",
      "webFile": true,
-     "duration": 23.5,
+     "duration": 23.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-1.opus.b64",
-      "spriteStartSec": 125.9,
-      "spriteEndSec": 149.4,
+      "spriteUrl": "audio/sprites/de-1.opus.b64",
+      "spriteStartSec": 130.44,
+      "spriteEndSec": 153.88,
       "spritePublishedInRepo": true
      }
     }
@@ -710,11 +778,11 @@
     "ar": {
      "file": "audio/de/de-east-side-gallery.opus",
      "webFile": true,
-     "duration": 25.3,
+     "duration": 25.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-1.opus.b64",
-      "spriteStartSec": 149.4,
-      "spriteEndSec": 174.7,
+      "spriteUrl": "audio/sprites/de-1.opus.b64",
+      "spriteStartSec": 154.38,
+      "spriteEndSec": 179.62,
       "spritePublishedInRepo": true
      }
     }
@@ -778,9 +846,9 @@
      "webFile": true,
      "duration": 23.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-1.opus.b64",
-      "spriteStartSec": 174.7,
-      "spriteEndSec": 198.5,
+      "spriteUrl": "audio/sprites/de-1.opus.b64",
+      "spriteStartSec": 180.12,
+      "spriteEndSec": 203.92,
       "spritePublishedInRepo": true
      }
     }
@@ -842,11 +910,11 @@
     "ar": {
      "file": "audio/de/de-neuschwanstein-castle.opus",
      "webFile": true,
-     "duration": 24.1,
+     "duration": 24.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 24.1,
+      "spriteUrl": "audio/sprites/de-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 24.34,
       "spritePublishedInRepo": true
      }
     }
@@ -908,11 +976,11 @@
     "ar": {
      "file": "audio/de/de-rothenburg-ob-der-tauber.opus",
      "webFile": true,
-     "duration": 23.4,
+     "duration": 23.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-2.opus.b64",
-      "spriteStartSec": 24.1,
-      "spriteEndSec": 47.5,
+      "spriteUrl": "audio/sprites/de-2.opus.b64",
+      "spriteStartSec": 24.84,
+      "spriteEndSec": 48.2,
       "spritePublishedInRepo": true
      }
     }
@@ -974,11 +1042,11 @@
     "ar": {
      "file": "audio/de/de-nuremberg-castle.opus",
      "webFile": true,
-     "duration": 22.6,
+     "duration": 22.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-2.opus.b64",
-      "spriteStartSec": 47.5,
-      "spriteEndSec": 70.1,
+      "spriteUrl": "audio/sprites/de-2.opus.b64",
+      "spriteStartSec": 48.7,
+      "spriteEndSec": 71.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1040,11 +1108,11 @@
     "ar": {
      "file": "audio/de/de-zugspitze.opus",
      "webFile": true,
-     "duration": 21.1,
+     "duration": 21.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-2.opus.b64",
-      "spriteStartSec": 70.1,
-      "spriteEndSec": 91.2,
+      "spriteUrl": "audio/sprites/de-2.opus.b64",
+      "spriteStartSec": 71.72,
+      "spriteEndSec": 92.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1108,9 +1176,9 @@
      "webFile": true,
      "duration": 23.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-2.opus.b64",
-      "spriteStartSec": 91.2,
-      "spriteEndSec": 115.0,
+      "spriteUrl": "audio/sprites/de-2.opus.b64",
+      "spriteStartSec": 93.26,
+      "spriteEndSec": 117.06,
       "spritePublishedInRepo": true
      }
     }
@@ -1172,11 +1240,11 @@
     "ar": {
      "file": "audio/de/de-triberg-waterfalls.opus",
      "webFile": true,
-     "duration": 21.1,
+     "duration": 21.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-2.opus.b64",
-      "spriteStartSec": 115.0,
-      "spriteEndSec": 136.1,
+      "spriteUrl": "audio/sprites/de-2.opus.b64",
+      "spriteStartSec": 117.56,
+      "spriteEndSec": 138.6,
       "spritePublishedInRepo": true
      }
     }
@@ -1238,11 +1306,11 @@
     "ar": {
      "file": "audio/de/de-cologne-cathedral.opus",
      "webFile": true,
-     "duration": 23.7,
+     "duration": 23.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-2.opus.b64",
-      "spriteStartSec": 136.1,
-      "spriteEndSec": 159.8,
+      "spriteUrl": "audio/sprites/de-2.opus.b64",
+      "spriteStartSec": 139.1,
+      "spriteEndSec": 162.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1306,9 +1374,9 @@
      "webFile": true,
      "duration": 23.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-2.opus.b64",
-      "spriteStartSec": 159.8,
-      "spriteEndSec": 183.0,
+      "spriteUrl": "audio/sprites/de-2.opus.b64",
+      "spriteStartSec": 163.24,
+      "spriteEndSec": 186.44,
       "spritePublishedInRepo": true
      }
     }
@@ -1370,11 +1438,11 @@
     "ar": {
      "file": "audio/de/de-speicherstadt-hamburg.opus",
      "webFile": true,
-     "duration": 27.3,
+     "duration": 27.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-2.opus.b64",
-      "spriteStartSec": 183.0,
-      "spriteEndSec": 210.3,
+      "spriteUrl": "audio/sprites/de-2.opus.b64",
+      "spriteStartSec": 186.94,
+      "spriteEndSec": 214.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1436,11 +1504,11 @@
     "ar": {
      "file": "audio/de/de-holstentor-luebeck.opus",
      "webFile": true,
-     "duration": 23.8,
+     "duration": 23.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-2.opus.b64",
-      "spriteStartSec": 210.3,
-      "spriteEndSec": 234.1,
+      "spriteUrl": "audio/sprites/de-2.opus.b64",
+      "spriteStartSec": 214.72,
+      "spriteEndSec": 238.44,
       "spritePublishedInRepo": true
      }
     }
@@ -1502,11 +1570,11 @@
     "ar": {
      "file": "audio/de/de-frauenkirche-dresden.opus",
      "webFile": true,
-     "duration": 23.3,
+     "duration": 23.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-2.opus.b64",
-      "spriteStartSec": 234.1,
-      "spriteEndSec": 257.4,
+      "spriteUrl": "audio/sprites/de-2.opus.b64",
+      "spriteStartSec": 238.94,
+      "spriteEndSec": 262.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1568,11 +1636,11 @@
     "ar": {
      "file": "audio/de/de-lorelei-rhine.opus",
      "webFile": true,
-     "duration": 25.9,
+     "duration": 25.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-2.opus.b64",
-      "spriteStartSec": 257.4,
-      "spriteEndSec": 283.3,
+      "spriteUrl": "audio/sprites/de-2.opus.b64",
+      "spriteStartSec": 262.72,
+      "spriteEndSec": 288.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1630,11 +1698,11 @@
     "ar": {
      "file": "audio/de/de-hotel-adlon-berlin.opus",
      "webFile": true,
-     "duration": 25.2,
+     "duration": 25.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 25.2,
+      "spriteUrl": "audio/sprites/de-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 25.46,
       "spritePublishedInRepo": true
      }
     }
@@ -1690,11 +1758,11 @@
     "ar": {
      "file": "audio/de/de-bayerischer-hof-munich.opus",
      "webFile": true,
-     "duration": 25.3,
+     "duration": 25.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-3.opus.b64",
-      "spriteStartSec": 25.2,
-      "spriteEndSec": 50.5,
+      "spriteUrl": "audio/sprites/de-3.opus.b64",
+      "spriteStartSec": 25.96,
+      "spriteEndSec": 51.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1750,11 +1818,11 @@
     "ar": {
      "file": "audio/de/de-vier-jahreszeiten-hamburg.opus",
      "webFile": true,
-     "duration": 28.0,
+     "duration": 27.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-3.opus.b64",
-      "spriteStartSec": 50.5,
-      "spriteEndSec": 78.5,
+      "spriteUrl": "audio/sprites/de-3.opus.b64",
+      "spriteStartSec": 51.74,
+      "spriteEndSec": 79.66,
       "spritePublishedInRepo": true
      }
     }
@@ -1810,11 +1878,11 @@
     "ar": {
      "file": "audio/de/de-brenners-park-hotel-baden-baden.opus",
      "webFile": true,
-     "duration": 30.6,
+     "duration": 30.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-3.opus.b64",
-      "spriteStartSec": 78.5,
-      "spriteEndSec": 109.1,
+      "spriteUrl": "audio/sprites/de-3.opus.b64",
+      "spriteStartSec": 80.16,
+      "spriteEndSec": 110.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1872,9 +1940,9 @@
      "webFile": true,
      "duration": 26.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-3.opus.b64",
-      "spriteStartSec": 109.1,
-      "spriteEndSec": 135.7,
+      "spriteUrl": "audio/sprites/de-3.opus.b64",
+      "spriteStartSec": 111.22,
+      "spriteEndSec": 137.82,
       "spritePublishedInRepo": true
      }
     }
@@ -1932,9 +2000,9 @@
      "webFile": true,
      "duration": 28.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-3.opus.b64",
-      "spriteStartSec": 135.7,
-      "spriteEndSec": 164.1,
+      "spriteUrl": "audio/sprites/de-3.opus.b64",
+      "spriteStartSec": 138.32,
+      "spriteEndSec": 166.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1990,11 +2058,11 @@
     "ar": {
      "file": "audio/de/de-steigenberger-bad-neuenahr.opus",
      "webFile": true,
-     "duration": 31.9,
+     "duration": 31.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-3.opus.b64",
-      "spriteStartSec": 164.1,
-      "spriteEndSec": 196.0,
+      "spriteUrl": "audio/sprites/de-3.opus.b64",
+      "spriteStartSec": 167.22,
+      "spriteEndSec": 199.1,
       "spritePublishedInRepo": true
      }
     }
@@ -2026,7 +2094,14 @@
     "المطبخ: مطبخ ألماني معاصر",
     "الأسعار والحجز يُتحقق منهما رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/6694c2db2145ed3febe82fff/1752143520447-OUXAZMLUISXH708S2S50/WG_Rutz_002_HR.jpg",
+     "author": "www.numeronetherlands.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.numeronetherlands.com/lifestyle?offset=1752569725045"
+    }
+   ],
    "sources": [
     {
      "name": "Guide Michelin Deutschland 2025",
@@ -2049,11 +2124,11 @@
     "ar": {
      "file": "audio/de/de-rutz-berlin.opus",
      "webFile": true,
-     "duration": 30.2,
+     "duration": 30.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-3.opus.b64",
-      "spriteStartSec": 196.0,
-      "spriteEndSec": 226.2,
+      "spriteUrl": "audio/sprites/de-3.opus.b64",
+      "spriteStartSec": 199.6,
+      "spriteEndSec": 229.72,
       "spritePublishedInRepo": true
      }
     }
@@ -2113,11 +2188,11 @@
     "ar": {
      "file": "audio/de/de-schwarzwaldstube-baiersbronn.opus",
      "webFile": true,
-     "duration": 35.0,
+     "duration": 34.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-3.opus.b64",
-      "spriteStartSec": 226.2,
-      "spriteEndSec": 261.2,
+      "spriteUrl": "audio/sprites/de-3.opus.b64",
+      "spriteStartSec": 230.22,
+      "spriteEndSec": 265.14,
       "spritePublishedInRepo": true
      }
     }
@@ -2177,11 +2252,11 @@
     "ar": {
      "file": "audio/de/de-jan-munich.opus",
      "webFile": true,
-     "duration": 32.0,
+     "duration": 31.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-3.opus.b64",
-      "spriteStartSec": 261.2,
-      "spriteEndSec": 293.2,
+      "spriteUrl": "audio/sprites/de-3.opus.b64",
+      "spriteStartSec": 265.64,
+      "spriteEndSec": 297.56,
       "spritePublishedInRepo": true
      }
     }
@@ -2192,11 +2267,11 @@
   "ar": {
    "file": "audio/de/country.opus",
    "webFile": true,
-   "duration": 28.8,
+   "duration": 28.76,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/de-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 28.8,
+    "spriteUrl": "audio/sprites/de-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 29.06,
     "spritePublishedInRepo": true
    }
   }

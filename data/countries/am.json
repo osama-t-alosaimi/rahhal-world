@@ -177,15 +177,34 @@
     "ar": {
      "file": "audio/am/region-yerevan.opus",
      "webFile": true,
-     "duration": 11.0,
+     "duration": 10.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-1.opus.b64",
-      "spriteStartSec": 33.3,
-      "spriteEndSec": 44.3,
+      "spriteUrl": "audio/sprites/am-1.opus.b64",
+      "spriteStartSec": 34.08,
+      "spriteEndSec": 45.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Armenia Marriott Hotel Yerevan — Official hotel",
+     "url": "https://www.marriott.com/en-us/hotels/evnmc-armenia-marriott-hotel-yerevan/overview/"
+    },
+    {
+     "name": "Grand Hotel Yerevan — Official hotel",
+     "url": "https://grandhotelyerevan.com/"
+    },
+    {
+     "name": "The Alexander, a Luxury Collection Hotel — Official hotel",
+     "url": "https://www.marriott.com/en-us/hotels/evnlc-the-alexander-a-luxury-collection-hotel-yerevan/overview/"
+    },
+    {
+     "name": "Best Western Plus Congress Hotel — Official hotel",
+     "url": "https://www.congresshotelyerevan.com/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "كوتايك",
@@ -241,15 +260,22 @@
     "ar": {
      "file": "audio/am/region-kotayk.opus",
      "webFile": true,
-     "duration": 8.4,
+     "duration": 8.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-1.opus.b64",
-      "spriteStartSec": 44.3,
-      "spriteEndSec": 52.7,
+      "spriteUrl": "audio/sprites/am-1.opus.b64",
+      "spriteStartSec": 45.5,
+      "spriteEndSec": 53.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Tsaghkadzor Marriott Hotel — Official hotel",
+     "url": "https://www.marriott.com/en-us/hotels/evntk-tsaghkadzor-marriott-hotel/overview/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "غيغاركونيك",
@@ -307,13 +333,20 @@
      "webFile": true,
      "duration": 8.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-1.opus.b64",
-      "spriteStartSec": 52.7,
-      "spriteEndSec": 61.1,
+      "spriteUrl": "audio/sprites/am-1.opus.b64",
+      "spriteStartSec": 54.32,
+      "spriteEndSec": 62.72,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lake Sevan — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sevanavank"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "لوري",
@@ -369,15 +402,26 @@
     "ar": {
      "file": "audio/am/region-lori.opus",
      "webFile": true,
-     "duration": 7.4,
+     "duration": 7.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-1.opus.b64",
-      "spriteStartSec": 61.1,
-      "spriteEndSec": 68.5,
+      "spriteUrl": "audio/sprites/am-1.opus.b64",
+      "spriteStartSec": 63.22,
+      "spriteEndSec": 70.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Haghpat Monastery — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Haghpat_Monastery"
+    },
+    {
+     "name": "Sanahin Monastery — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sanahin_Monastery"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "تافوش",
@@ -433,15 +477,22 @@
     "ar": {
      "file": "audio/am/region-tavush.opus",
      "webFile": true,
-     "duration": 8.5,
+     "duration": 8.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-1.opus.b64",
-      "spriteStartSec": 68.5,
-      "spriteEndSec": 77.0,
+      "spriteUrl": "audio/sprites/am-1.opus.b64",
+      "spriteStartSec": 71.08,
+      "spriteEndSec": 79.52,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Tufenkian Old Dilijan Complex — Official hotel",
+     "url": "https://tufenkianhotels.com/hotel/old-dilijan-complex/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أرارات",
@@ -497,15 +548,22 @@
     "ar": {
      "file": "audio/am/region-ararat.opus",
      "webFile": true,
-     "duration": 8.6,
+     "duration": 8.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-1.opus.b64",
-      "spriteStartSec": 77.0,
-      "spriteEndSec": 85.6,
+      "spriteUrl": "audio/sprites/am-1.opus.b64",
+      "spriteStartSec": 80.02,
+      "spriteEndSec": 88.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Khor Virap — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Khor_Virap"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أرمافير",
@@ -561,15 +619,26 @@
     "ar": {
      "file": "audio/am/region-armavir.opus",
      "webFile": true,
-     "duration": 9.2,
+     "duration": 9.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-1.opus.b64",
-      "spriteStartSec": 85.6,
-      "spriteEndSec": 94.8,
+      "spriteUrl": "audio/sprites/am-1.opus.b64",
+      "spriteStartSec": 89.08,
+      "spriteEndSec": 98.2,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Etchmiadzin Cathedral — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Etchmiadzin_Cathedral"
+    },
+    {
+     "name": "Zvartnots Cathedral — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Zvartnots_Cathedral"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "سيونيك",
@@ -627,13 +696,20 @@
      "webFile": true,
      "duration": 8.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-1.opus.b64",
-      "spriteStartSec": 94.8,
-      "spriteEndSec": 102.8,
+      "spriteUrl": "audio/sprites/am-1.opus.b64",
+      "spriteStartSec": 98.7,
+      "spriteEndSec": 106.7,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Tatev Monastery — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tatev_Monastery"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "فايوتس دزور",
@@ -689,15 +765,22 @@
     "ar": {
      "file": "audio/am/region-vayots-dzor.opus",
      "webFile": true,
-     "duration": 8.4,
+     "duration": 8.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-1.opus.b64",
-      "spriteStartSec": 102.8,
-      "spriteEndSec": 111.2,
+      "spriteUrl": "audio/sprites/am-1.opus.b64",
+      "spriteStartSec": 107.2,
+      "spriteEndSec": 115.52,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Jermuk Hotel & Spa — Official hotel",
+     "url": "https://jermukhotel.am/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -757,11 +840,11 @@
     "ar": {
      "file": "audio/am/am-republic-square.opus",
      "webFile": true,
-     "duration": 19.0,
+     "duration": 18.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-1.opus.b64",
-      "spriteStartSec": 111.2,
-      "spriteEndSec": 130.2,
+      "spriteUrl": "audio/sprites/am-1.opus.b64",
+      "spriteStartSec": 116.02,
+      "spriteEndSec": 134.98,
       "spritePublishedInRepo": true
      }
     }
@@ -823,11 +906,11 @@
     "ar": {
      "file": "audio/am/am-cascade.opus",
      "webFile": true,
-     "duration": 17.2,
+     "duration": 17.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-1.opus.b64",
-      "spriteStartSec": 130.2,
-      "spriteEndSec": 147.4,
+      "spriteUrl": "audio/sprites/am-1.opus.b64",
+      "spriteStartSec": 135.48,
+      "spriteEndSec": 152.6,
       "spritePublishedInRepo": true
      }
     }
@@ -891,9 +974,9 @@
      "webFile": true,
      "duration": 19.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 19.0,
+      "spriteUrl": "audio/sprites/am-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 19.3,
       "spritePublishedInRepo": true
      }
     }
@@ -955,11 +1038,11 @@
     "ar": {
      "file": "audio/am/am-tsitsernakaberd.opus",
      "webFile": true,
-     "duration": 19.0,
+     "duration": 18.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-2.opus.b64",
-      "spriteStartSec": 19.0,
-      "spriteEndSec": 38.0,
+      "spriteUrl": "audio/sprites/am-2.opus.b64",
+      "spriteStartSec": 19.8,
+      "spriteEndSec": 38.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1021,11 +1104,11 @@
     "ar": {
      "file": "audio/am/am-garni-temple.opus",
      "webFile": true,
-     "duration": 19.5,
+     "duration": 19.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-2.opus.b64",
-      "spriteStartSec": 38.0,
-      "spriteEndSec": 57.5,
+      "spriteUrl": "audio/sprites/am-2.opus.b64",
+      "spriteStartSec": 39.26,
+      "spriteEndSec": 58.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1087,11 +1170,11 @@
     "ar": {
      "file": "audio/am/am-geghard.opus",
      "webFile": true,
-     "duration": 15.6,
+     "duration": 15.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-2.opus.b64",
-      "spriteStartSec": 57.5,
-      "spriteEndSec": 73.1,
+      "spriteUrl": "audio/sprites/am-2.opus.b64",
+      "spriteStartSec": 59.24,
+      "spriteEndSec": 74.8,
       "spritePublishedInRepo": true
      }
     }
@@ -1153,11 +1236,11 @@
     "ar": {
      "file": "audio/am/am-lake-sevan.opus",
      "webFile": true,
-     "duration": 20.1,
+     "duration": 20.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-2.opus.b64",
-      "spriteStartSec": 73.1,
-      "spriteEndSec": 93.2,
+      "spriteUrl": "audio/sprites/am-2.opus.b64",
+      "spriteStartSec": 75.3,
+      "spriteEndSec": 95.38,
       "spritePublishedInRepo": true
      }
     }
@@ -1219,11 +1302,11 @@
     "ar": {
      "file": "audio/am/am-khor-virap.opus",
      "webFile": true,
-     "duration": 15.7,
+     "duration": 15.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-2.opus.b64",
-      "spriteStartSec": 93.2,
-      "spriteEndSec": 108.9,
+      "spriteUrl": "audio/sprites/am-2.opus.b64",
+      "spriteStartSec": 95.88,
+      "spriteEndSec": 111.56,
       "spritePublishedInRepo": true
      }
     }
@@ -1285,11 +1368,11 @@
     "ar": {
      "file": "audio/am/am-noravank.opus",
      "webFile": true,
-     "duration": 17.6,
+     "duration": 17.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-2.opus.b64",
-      "spriteStartSec": 108.9,
-      "spriteEndSec": 126.5,
+      "spriteUrl": "audio/sprites/am-2.opus.b64",
+      "spriteStartSec": 112.06,
+      "spriteEndSec": 129.62,
       "spritePublishedInRepo": true
      }
     }
@@ -1351,11 +1434,11 @@
     "ar": {
      "file": "audio/am/am-tatev-monastery.opus",
      "webFile": true,
-     "duration": 17.0,
+     "duration": 16.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-2.opus.b64",
-      "spriteStartSec": 126.5,
-      "spriteEndSec": 143.5,
+      "spriteUrl": "audio/sprites/am-2.opus.b64",
+      "spriteStartSec": 130.12,
+      "spriteEndSec": 147.04,
       "spritePublishedInRepo": true
      }
     }
@@ -1417,11 +1500,11 @@
     "ar": {
      "file": "audio/am/am-haghpat.opus",
      "webFile": true,
-     "duration": 14.6,
+     "duration": 14.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-2.opus.b64",
-      "spriteStartSec": 143.5,
-      "spriteEndSec": 158.1,
+      "spriteUrl": "audio/sprites/am-2.opus.b64",
+      "spriteStartSec": 147.54,
+      "spriteEndSec": 162.1,
       "spritePublishedInRepo": true
      }
     }
@@ -1483,11 +1566,11 @@
     "ar": {
      "file": "audio/am/am-sanahin.opus",
      "webFile": true,
-     "duration": 16.8,
+     "duration": 16.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-2.opus.b64",
-      "spriteStartSec": 158.1,
-      "spriteEndSec": 174.9,
+      "spriteUrl": "audio/sprites/am-2.opus.b64",
+      "spriteStartSec": 162.6,
+      "spriteEndSec": 179.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1549,11 +1632,11 @@
     "ar": {
      "file": "audio/am/am-echmiadzin.opus",
      "webFile": true,
-     "duration": 17.1,
+     "duration": 17.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-2.opus.b64",
-      "spriteStartSec": 174.9,
-      "spriteEndSec": 192.0,
+      "spriteUrl": "audio/sprites/am-2.opus.b64",
+      "spriteStartSec": 179.82,
+      "spriteEndSec": 196.86,
       "spritePublishedInRepo": true
      }
     }
@@ -1615,11 +1698,11 @@
     "ar": {
      "file": "audio/am/am-zvartnots.opus",
      "webFile": true,
-     "duration": 18.4,
+     "duration": 18.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-2.opus.b64",
-      "spriteStartSec": 192.0,
-      "spriteEndSec": 210.4,
+      "spriteUrl": "audio/sprites/am-2.opus.b64",
+      "spriteStartSec": 197.36,
+      "spriteEndSec": 215.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1683,9 +1766,9 @@
      "webFile": true,
      "duration": 16.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 16.0,
+      "spriteUrl": "audio/sprites/am-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 16.3,
       "spritePublishedInRepo": true
      }
     }
@@ -1745,9 +1828,9 @@
      "webFile": true,
      "duration": 25.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-3.opus.b64",
-      "spriteStartSec": 16.0,
-      "spriteEndSec": 41.2,
+      "spriteUrl": "audio/sprites/am-3.opus.b64",
+      "spriteStartSec": 16.8,
+      "spriteEndSec": 42.0,
       "spritePublishedInRepo": true
      }
     }
@@ -1803,11 +1886,11 @@
     "ar": {
      "file": "audio/am/am-grand-hotel-yerevan.opus",
      "webFile": true,
-     "duration": 23.7,
+     "duration": 23.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-3.opus.b64",
-      "spriteStartSec": 41.2,
-      "spriteEndSec": 64.9,
+      "spriteUrl": "audio/sprites/am-3.opus.b64",
+      "spriteStartSec": 42.5,
+      "spriteEndSec": 66.14,
       "spritePublishedInRepo": true
      }
     }
@@ -1863,11 +1946,11 @@
     "ar": {
      "file": "audio/am/am-the-alexander.opus",
      "webFile": true,
-     "duration": 25.1,
+     "duration": 25.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-3.opus.b64",
-      "spriteStartSec": 64.9,
-      "spriteEndSec": 90.0,
+      "spriteUrl": "audio/sprites/am-3.opus.b64",
+      "spriteStartSec": 66.64,
+      "spriteEndSec": 91.72,
       "spritePublishedInRepo": true
      }
     }
@@ -1925,9 +2008,9 @@
      "webFile": true,
      "duration": 25.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-3.opus.b64",
-      "spriteStartSec": 90.0,
-      "spriteEndSec": 115.2,
+      "spriteUrl": "audio/sprites/am-3.opus.b64",
+      "spriteStartSec": 92.22,
+      "spriteEndSec": 117.42,
       "spritePublishedInRepo": true
      }
     }
@@ -1985,9 +2068,9 @@
      "webFile": true,
      "duration": 26.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-3.opus.b64",
-      "spriteStartSec": 115.2,
-      "spriteEndSec": 141.4,
+      "spriteUrl": "audio/sprites/am-3.opus.b64",
+      "spriteStartSec": 117.92,
+      "spriteEndSec": 144.12,
       "spritePublishedInRepo": true
      }
     }
@@ -2043,15 +2126,16 @@
     "ar": {
      "file": "audio/am/am-tufenkian-dilijan.opus",
      "webFile": true,
-     "duration": 23.0,
+     "duration": 22.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-3.opus.b64",
-      "spriteStartSec": 141.4,
-      "spriteEndSec": 164.4,
+      "spriteUrl": "audio/sprites/am-3.opus.b64",
+      "spriteStartSec": 144.62,
+      "spriteEndSec": 167.54,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "am-jermuk-hotel",
@@ -2103,15 +2187,16 @@
     "ar": {
      "file": "audio/am/am-jermuk-hotel.opus",
      "webFile": true,
-     "duration": 24.6,
+     "duration": 24.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-3.opus.b64",
-      "spriteStartSec": 164.4,
-      "spriteEndSec": 189.0,
+      "spriteUrl": "audio/sprites/am-3.opus.b64",
+      "spriteStartSec": 168.04,
+      "spriteEndSec": 192.6,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -2169,11 +2254,11 @@
     "ar": {
      "file": "audio/am/am-dolmama.opus",
      "webFile": true,
-     "duration": 25.0,
+     "duration": 24.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-3.opus.b64",
-      "spriteStartSec": 189.0,
-      "spriteEndSec": 214.0,
+      "spriteUrl": "audio/sprites/am-3.opus.b64",
+      "spriteStartSec": 193.1,
+      "spriteEndSec": 218.02,
       "spritePublishedInRepo": true
      }
     }
@@ -2233,11 +2318,11 @@
     "ar": {
      "file": "audio/am/am-lavash-yerevan.opus",
      "webFile": true,
-     "duration": 22.4,
+     "duration": 22.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-3.opus.b64",
-      "spriteStartSec": 214.0,
-      "spriteEndSec": 236.4,
+      "spriteUrl": "audio/sprites/am-3.opus.b64",
+      "spriteStartSec": 218.52,
+      "spriteEndSec": 240.88,
       "spritePublishedInRepo": true
      }
     }
@@ -2297,11 +2382,11 @@
     "ar": {
      "file": "audio/am/am-sherep-yerevan.opus",
      "webFile": true,
-     "duration": 24.1,
+     "duration": 24.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-3.opus.b64",
-      "spriteStartSec": 236.4,
-      "spriteEndSec": 260.5,
+      "spriteUrl": "audio/sprites/am-3.opus.b64",
+      "spriteStartSec": 241.38,
+      "spriteEndSec": 265.42,
       "spritePublishedInRepo": true
      }
     }
@@ -2312,11 +2397,11 @@
   "ar": {
    "file": "audio/am/country.opus",
    "webFile": true,
-   "duration": 33.3,
+   "duration": 33.28,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/am-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 33.3,
+    "spriteUrl": "audio/sprites/am-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 33.58,
     "spritePublishedInRepo": true
    }
   }

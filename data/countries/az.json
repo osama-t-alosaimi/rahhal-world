@@ -177,15 +177,34 @@
     "ar": {
      "file": "audio/az/region-baku.opus",
      "webFile": true,
-     "duration": 10.0,
+     "duration": 9.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
-      "spriteStartSec": 34.1,
-      "spriteEndSec": 44.1,
+      "spriteUrl": "audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 34.84,
+      "spriteEndSec": 44.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Fairmont Baku, Flame Towers — Official hotel",
+     "url": "https://www.fairmont.com/baku/"
+    },
+    {
+     "name": "Four Seasons Hotel Baku — Official hotel",
+     "url": "https://www.fourseasons.com/baku/"
+    },
+    {
+     "name": "JW Marriott Absheron Baku — Official hotel",
+     "url": "https://www.marriott.com/en-us/hotels/gydjw-jw-marriott-absheron-baku/overview/"
+    },
+    {
+     "name": "Hilton Baku — Official hotel",
+     "url": "https://www.hilton.com/en/hotels/gydhihi-hilton-baku/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "أبشيرون-خيزي",
@@ -241,15 +260,26 @@
     "ar": {
      "file": "audio/az/region-absheron-khizi.opus",
      "webFile": true,
-     "duration": 9.4,
+     "duration": 9.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
-      "spriteStartSec": 44.1,
-      "spriteEndSec": 53.5,
+      "spriteUrl": "audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 45.3,
+      "spriteEndSec": 54.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ateshgah of Baku — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ateshgah_of_Baku"
+    },
+    {
+     "name": "Yanar Dag — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Yanar_Dagh"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "شيكي-زاغاتالا",
@@ -305,15 +335,22 @@
     "ar": {
      "file": "audio/az/region-shaki-zaqatala.opus",
      "webFile": true,
-     "duration": 9.8,
+     "duration": 9.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
-      "spriteStartSec": 53.5,
-      "spriteEndSec": 63.3,
+      "spriteUrl": "audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 55.12,
+      "spriteEndSec": 64.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Marxal Resort & Spa — Official hotel",
+     "url": "https://marxal.az/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "قوبا-خاتشماز",
@@ -369,15 +406,22 @@
     "ar": {
      "file": "audio/az/region-quba-khachmaz.opus",
      "webFile": true,
-     "duration": 9.1,
+     "duration": 9.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
-      "spriteStartSec": 63.3,
-      "spriteEndSec": 72.4,
+      "spriteUrl": "audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 65.38,
+      "spriteEndSec": 74.42,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Pik Palace, Shahdag — Official hotel",
+     "url": "https://www.pikpalaceshahdag.com/"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "غنجة-داشكاسان",
@@ -433,15 +477,22 @@
     "ar": {
      "file": "audio/az/region-ganja-dashkasan.opus",
      "webFile": true,
-     "duration": 8.4,
+     "duration": 8.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
-      "spriteStartSec": 72.4,
-      "spriteEndSec": 80.8,
+      "spriteUrl": "audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 74.92,
+      "spriteEndSec": 83.24,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lake Goygol — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/G%C3%B6yg%C3%B6l_%28lake%29"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "لنقران-أستارا",
@@ -497,15 +548,30 @@
     "ar": {
      "file": "audio/az/region-lankaran-astara.opus",
      "webFile": true,
-     "duration": 9.4,
+     "duration": 9.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
-      "spriteStartSec": 80.8,
-      "spriteEndSec": 90.2,
+      "spriteUrl": "audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 83.74,
+      "spriteEndSec": 93.06,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — UNESCO – Azerbaijan",
+     "url": "https://whc.unesco.org/en/statesparties/az"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Azerbaijan Tourism Board",
+     "url": "https://azerbaijan.travel/"
+    },
+    {
+     "name": "مصادر الدولة (لا مصدر خاص بالمنطقة بعد) — Wikipedia – Azerbaijan",
+     "url": "https://en.wikipedia.org/wiki/Azerbaijan"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "قره باغ",
@@ -561,15 +627,22 @@
     "ar": {
      "file": "audio/az/region-karabakh.opus",
      "webFile": true,
-     "duration": 7.4,
+     "duration": 7.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
-      "spriteStartSec": 90.2,
-      "spriteEndSec": 97.6,
+      "spriteUrl": "audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 93.56,
+      "spriteEndSec": 100.92,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Shusha Fortress — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Shusha_fortress"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "ناختشيفان",
@@ -625,15 +698,26 @@
     "ar": {
      "file": "audio/az/region-nakhchivan.opus",
      "webFile": true,
-     "duration": 8.4,
+     "duration": 8.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
-      "spriteStartSec": 97.6,
-      "spriteEndSec": 106.0,
+      "spriteUrl": "audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 101.42,
+      "spriteEndSec": 109.74,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Momine Khatun Mausoleum — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Momine_Khatun_Mausoleum"
+    },
+    {
+     "name": "Alinja Castle — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Alinja_Tower"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "شيرفان الجبلية",
@@ -691,13 +775,20 @@
      "webFile": true,
      "duration": 9.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
-      "spriteStartSec": 106.0,
-      "spriteEndSec": 115.2,
+      "spriteUrl": "audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 110.24,
+      "spriteEndSec": 119.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lahij — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lah%C4%B1c"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -757,11 +848,11 @@
     "ar": {
      "file": "audio/az/az-maiden-tower.opus",
      "webFile": true,
-     "duration": 19.7,
+     "duration": 19.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
-      "spriteStartSec": 115.2,
-      "spriteEndSec": 134.9,
+      "spriteUrl": "audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 119.94,
+      "spriteEndSec": 139.58,
       "spritePublishedInRepo": true
      }
     }
@@ -823,11 +914,11 @@
     "ar": {
      "file": "audio/az/az-palace-shirvanshahs.opus",
      "webFile": true,
-     "duration": 17.7,
+     "duration": 17.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
-      "spriteStartSec": 134.9,
-      "spriteEndSec": 152.6,
+      "spriteUrl": "audio/sprites/az-1.opus.b64",
+      "spriteStartSec": 140.08,
+      "spriteEndSec": 157.76,
       "spritePublishedInRepo": true
      }
     }
@@ -889,11 +980,11 @@
     "ar": {
      "file": "audio/az/az-flame-towers.opus",
      "webFile": true,
-     "duration": 17.7,
+     "duration": 17.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 17.7,
+      "spriteUrl": "audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 17.98,
       "spritePublishedInRepo": true
      }
     }
@@ -955,11 +1046,11 @@
     "ar": {
      "file": "audio/az/az-heydar-aliyev-center.opus",
      "webFile": true,
-     "duration": 18.2,
+     "duration": 18.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
-      "spriteStartSec": 17.7,
-      "spriteEndSec": 35.9,
+      "spriteUrl": "audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 18.48,
+      "spriteEndSec": 36.6,
       "spritePublishedInRepo": true
      }
     }
@@ -1023,9 +1114,9 @@
      "webFile": true,
      "duration": 18.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
-      "spriteStartSec": 35.9,
-      "spriteEndSec": 54.7,
+      "spriteUrl": "audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 37.1,
+      "spriteEndSec": 55.9,
       "spritePublishedInRepo": true
      }
     }
@@ -1087,11 +1178,11 @@
     "ar": {
      "file": "audio/az/az-yanar-dag.opus",
      "webFile": true,
-     "duration": 17.9,
+     "duration": 17.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
-      "spriteStartSec": 54.7,
-      "spriteEndSec": 72.6,
+      "spriteUrl": "audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 56.4,
+      "spriteEndSec": 74.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1153,11 +1244,11 @@
     "ar": {
      "file": "audio/az/az-gobustan.opus",
      "webFile": true,
-     "duration": 17.1,
+     "duration": 17.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
-      "spriteStartSec": 72.6,
-      "spriteEndSec": 89.7,
+      "spriteUrl": "audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 74.74,
+      "spriteEndSec": 91.82,
       "spritePublishedInRepo": true
      }
     }
@@ -1219,11 +1310,11 @@
     "ar": {
      "file": "audio/az/az-sheki-khan-palace.opus",
      "webFile": true,
-     "duration": 19.6,
+     "duration": 19.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
-      "spriteStartSec": 89.7,
-      "spriteEndSec": 109.3,
+      "spriteUrl": "audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 92.32,
+      "spriteEndSec": 111.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1285,11 +1376,11 @@
     "ar": {
      "file": "audio/az/az-khinalug.opus",
      "webFile": true,
-     "duration": 18.7,
+     "duration": 18.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
-      "spriteStartSec": 109.3,
-      "spriteEndSec": 128.0,
+      "spriteUrl": "audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 112.34,
+      "spriteEndSec": 130.98,
       "spritePublishedInRepo": true
      }
     }
@@ -1351,11 +1442,11 @@
     "ar": {
      "file": "audio/az/az-lahij.opus",
      "webFile": true,
-     "duration": 17.4,
+     "duration": 17.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
-      "spriteStartSec": 128.0,
-      "spriteEndSec": 145.4,
+      "spriteUrl": "audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 131.48,
+      "spriteEndSec": 148.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1417,11 +1508,11 @@
     "ar": {
      "file": "audio/az/az-shusha-fortress.opus",
      "webFile": true,
-     "duration": 16.8,
+     "duration": 16.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
-      "spriteStartSec": 145.4,
-      "spriteEndSec": 162.2,
+      "spriteUrl": "audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 149.34,
+      "spriteEndSec": 166.06,
       "spritePublishedInRepo": true
      }
     }
@@ -1483,11 +1574,11 @@
     "ar": {
      "file": "audio/az/az-momine-khatun.opus",
      "webFile": true,
-     "duration": 16.5,
+     "duration": 16.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
-      "spriteStartSec": 162.2,
-      "spriteEndSec": 178.7,
+      "spriteUrl": "audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 166.56,
+      "spriteEndSec": 183.0,
       "spritePublishedInRepo": true
      }
     }
@@ -1551,9 +1642,9 @@
      "webFile": true,
      "duration": 18.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
-      "spriteStartSec": 178.7,
-      "spriteEndSec": 196.9,
+      "spriteUrl": "audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 183.5,
+      "spriteEndSec": 201.7,
       "spritePublishedInRepo": true
      }
     }
@@ -1615,11 +1706,11 @@
     "ar": {
      "file": "audio/az/az-lake-goygol.opus",
      "webFile": true,
-     "duration": 18.2,
+     "duration": 18.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-2.opus.b64",
-      "spriteStartSec": 196.9,
-      "spriteEndSec": 215.1,
+      "spriteUrl": "audio/sprites/az-2.opus.b64",
+      "spriteStartSec": 202.2,
+      "spriteEndSec": 220.36,
       "spritePublishedInRepo": true
      }
     }
@@ -1681,11 +1772,11 @@
     "ar": {
      "file": "audio/az/az-kish-church.opus",
      "webFile": true,
-     "duration": 16.0,
+     "duration": 15.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 16.0,
+      "spriteUrl": "audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 16.26,
       "spritePublishedInRepo": true
      }
     }
@@ -1745,9 +1836,9 @@
      "webFile": true,
      "duration": 26.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
-      "spriteStartSec": 16.0,
-      "spriteEndSec": 42.0,
+      "spriteUrl": "audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 16.76,
+      "spriteEndSec": 42.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1803,15 +1894,16 @@
     "ar": {
      "file": "audio/az/az-four-seasons-baku.opus",
      "webFile": true,
-     "duration": 22.1,
+     "duration": 22.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
-      "spriteStartSec": 42.0,
-      "spriteEndSec": 64.1,
+      "spriteUrl": "audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 43.26,
+      "spriteEndSec": 65.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "az-jw-marriott-absheron",
@@ -1863,11 +1955,11 @@
     "ar": {
      "file": "audio/az/az-jw-marriott-absheron.opus",
      "webFile": true,
-     "duration": 24.2,
+     "duration": 24.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
-      "spriteStartSec": 64.1,
-      "spriteEndSec": 88.3,
+      "spriteUrl": "audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 65.8,
+      "spriteEndSec": 89.92,
       "spritePublishedInRepo": true
      }
     }
@@ -1923,11 +2015,11 @@
     "ar": {
      "file": "audio/az/az-hilton-baku.opus",
      "webFile": true,
-     "duration": 23.4,
+     "duration": 23.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
-      "spriteStartSec": 88.3,
-      "spriteEndSec": 111.7,
+      "spriteUrl": "audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 90.42,
+      "spriteEndSec": 113.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1983,11 +2075,11 @@
     "ar": {
      "file": "audio/az/az-boulevard-hotel-baku.opus",
      "webFile": true,
-     "duration": 23.3,
+     "duration": 23.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
-      "spriteStartSec": 111.7,
-      "spriteEndSec": 135.0,
+      "spriteUrl": "audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 114.24,
+      "spriteEndSec": 137.48,
       "spritePublishedInRepo": true
      }
     }
@@ -2043,15 +2135,16 @@
     "ar": {
      "file": "audio/az/az-marxal-sheki.opus",
      "webFile": true,
-     "duration": 25.9,
+     "duration": 25.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
-      "spriteStartSec": 135.0,
-      "spriteEndSec": 160.9,
+      "spriteUrl": "audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 137.98,
+      "spriteEndSec": 163.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "az-pik-palace-shahdag",
@@ -2103,15 +2196,16 @@
     "ar": {
      "file": "audio/az/az-pik-palace-shahdag.opus",
      "webFile": true,
-     "duration": 24.1,
+     "duration": 24.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
-      "spriteStartSec": 160.9,
-      "spriteEndSec": 185.0,
+      "spriteUrl": "audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 164.36,
+      "spriteEndSec": 188.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -2139,7 +2233,14 @@
     "مطبخ أذربيجاني تقليدي",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://img9.digsty.com/LGBh00hTzYkUe6Sq7pB4uOPPPDcy_YHM2VxpyyZzpzc/rs:fill:1500:1500:1/g:fp:0.5:0.5/czM6Ly9hcm91bmR1cy82Mi8xNzIzODUyMjEtZmRlNDA0NGIuanBn.jpg",
+     "author": "aroundus.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://aroundus.com/p/172361415-shirvanshah-museum-restaurant"
+    }
+   ],
    "sources": [
     {
      "name": "Culture Trip – The 10 Best Restaurants in Baku",
@@ -2162,11 +2263,11 @@
     "ar": {
      "file": "audio/az/az-shirvanshah-museum.opus",
      "webFile": true,
-     "duration": 25.3,
+     "duration": 25.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
-      "spriteStartSec": 185.0,
-      "spriteEndSec": 210.3,
+      "spriteUrl": "audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 188.94,
+      "spriteEndSec": 214.18,
       "spritePublishedInRepo": true
      }
     }
@@ -2196,7 +2297,14 @@
     "مطبخ أذربيجاني",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://d3w13n53foase7.cloudfront.net/https%3A//itinari-images.s3.eu-west-1.amazonaws.com/activity/images/original/8dd3d8f0-6699-4449-9eae-df13fe89a665-firuze-restorani-_13.jpg_image.jpg",
+     "author": "www.livetheworld.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.livetheworld.com/activities/azerbaijan/firuza-restaurant-baku"
+    }
+   ],
    "sources": [
     {
      "name": "Culture Trip – The 10 Best Restaurants in Baku",
@@ -2219,11 +2327,11 @@
     "ar": {
      "file": "audio/az/az-firuze-baku.opus",
      "webFile": true,
-     "duration": 22.8,
+     "duration": 22.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
-      "spriteStartSec": 210.3,
-      "spriteEndSec": 233.1,
+      "spriteUrl": "audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 214.68,
+      "spriteEndSec": 237.4,
       "spritePublishedInRepo": true
      }
     }
@@ -2253,7 +2361,14 @@
     "مطبخ أذربيجاني وفارسي",
     "يُنصح بالحجز المسبق"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://ecarch.com/wp-content/uploads/2024/08/2009_res_baku_sahil_02-1024x767.jpg",
+     "author": "Erginoğlu & Çalışlar (ECArch)",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://ecarch.com/projeler/sahil-restaurant/"
+    }
+   ],
    "sources": [
     {
      "name": "Lonely Planet – Must-see restaurants in Baku",
@@ -2276,26 +2391,27 @@
     "ar": {
      "file": "audio/az/az-sahil-baku.opus",
      "webFile": true,
-     "duration": 25.2,
+     "duration": 25.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-3.opus.b64",
-      "spriteStartSec": 233.1,
-      "spriteEndSec": 258.3,
+      "spriteUrl": "audio/sprites/az-3.opus.b64",
+      "spriteStartSec": 237.9,
+      "spriteEndSec": 263.06,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/az/country.opus",
    "webFile": true,
-   "duration": 34.1,
+   "duration": 34.04,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/az-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 34.1,
+    "spriteUrl": "audio/sprites/az-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 34.34,
     "spritePublishedInRepo": true
    }
   }

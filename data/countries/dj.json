@@ -177,15 +177,25 @@
     "ar": {
      "file": "audio/dj/region-djibouti-city.opus",
      "webFile": true,
-     "duration": 10.2,
+     "duration": 10.16,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
-      "spriteStartSec": 32.4,
-      "spriteEndSec": 42.6,
+      "spriteUrl": "audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 33.16,
+      "spriteEndSec": 43.32,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Djibouti Palace Kempinski — Agence Nationale du Tourisme de Djibouti – Liste des Hôtels",
+     "url": "https://guide.visitdjibouti.dj/liste-des-hotels/"
+    },
+    {
+     "name": "Moukbasa Central – Chez Youssouf — The Culture Trip – The 10 Best Restaurants In Djibouti City",
+     "url": "https://theculturetrip.com/africa/djibouti/articles/the-10-best-restaurants-in-djibouti-city"
+    }
+   ]
   },
   {
    "name": "علي صبيح",
@@ -234,15 +244,25 @@
     "ar": {
      "file": "audio/dj/region-ali-sabieh.opus",
      "webFile": true,
-     "duration": 11.1,
+     "duration": 11.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
-      "spriteStartSec": 42.6,
-      "spriteEndSec": 53.7,
+      "spriteUrl": "audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 43.82,
+      "spriteEndSec": 54.9,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ali Sabieh Town — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ali_Sabieh"
+    },
+    {
+     "name": "Assamo and its Fort — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Assamo"
+    }
+   ]
   },
   {
    "name": "أرتا",
@@ -291,15 +311,25 @@
     "ar": {
      "file": "audio/dj/region-arta.opus",
      "webFile": true,
-     "duration": 12.0,
+     "duration": 11.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
-      "spriteStartSec": 53.7,
-      "spriteEndSec": 65.7,
+      "spriteUrl": "audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 55.4,
+      "spriteEndSec": 67.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ardoukoba Volcano — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ardoukoba"
+    },
+    {
+     "name": "Grand Bara Desert — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Djibouti"
+    }
+   ]
   },
   {
    "name": "دخيل",
@@ -355,15 +385,21 @@
     "ar": {
      "file": "audio/dj/region-dikhil.opus",
      "webFile": true,
-     "duration": 10.7,
+     "duration": 10.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
-      "spriteStartSec": 65.7,
-      "spriteEndSec": 76.4,
+      "spriteUrl": "audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 67.86,
+      "spriteEndSec": 78.5,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lake Abbe — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lake_Abbe"
+    }
+   ]
   },
   {
    "name": "أوبوك",
@@ -419,15 +455,21 @@
     "ar": {
      "file": "audio/dj/region-obock.opus",
      "webFile": true,
-     "duration": 9.5,
+     "duration": 9.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
-      "spriteStartSec": 76.4,
-      "spriteEndSec": 85.9,
+      "spriteUrl": "audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 79.0,
+      "spriteEndSec": 88.44,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Obock Old Town — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Obock"
+    }
+   ]
   },
   {
    "name": "تاجورة",
@@ -483,15 +525,33 @@
     "ar": {
      "file": "audio/dj/region-tadjoura.opus",
      "webFile": true,
-     "duration": 10.9,
+     "duration": 10.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
-      "spriteStartSec": 85.9,
-      "spriteEndSec": 96.8,
+      "spriteUrl": "audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 88.94,
+      "spriteEndSec": 99.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Lake Assal — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lake_Assal"
+    },
+    {
+     "name": "Day Forest National Park — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Day_Forest_National_Park"
+    },
+    {
+     "name": "Randa — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Randa%2C_Djibouti"
+    },
+    {
+     "name": "Bankouale — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bankouale"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -551,15 +611,16 @@
     "ar": {
      "file": "audio/dj/dj-lake-assal.opus",
      "webFile": true,
-     "duration": 26.4,
+     "duration": 26.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
-      "spriteStartSec": 96.8,
-      "spriteEndSec": 123.2,
+      "spriteUrl": "audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 100.32,
+      "spriteEndSec": 126.64,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "dj-lake-abhe",
@@ -600,7 +661,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Lake_Abhe"
+     "url": "https://en.wikipedia.org/wiki/Lake_Abbe"
     }
    ],
    "stars": null,
@@ -619,13 +680,14 @@
      "webFile": true,
      "duration": 24.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
-      "spriteStartSec": 123.2,
-      "spriteEndSec": 148.0,
+      "spriteUrl": "audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 127.14,
+      "spriteEndSec": 151.94,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "dj-day-forest",
@@ -685,13 +747,14 @@
      "webFile": true,
      "duration": 28.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
-      "spriteStartSec": 148.0,
-      "spriteEndSec": 176.6,
+      "spriteUrl": "audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 152.44,
+      "spriteEndSec": 181.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "dj-hamoudi-mosque",
@@ -749,11 +812,11 @@
     "ar": {
      "file": "audio/dj/dj-hamoudi-mosque.opus",
      "webFile": true,
-     "duration": 22.3,
+     "duration": 22.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
-      "spriteStartSec": 176.6,
-      "spriteEndSec": 198.9,
+      "spriteUrl": "audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 181.54,
+      "spriteEndSec": 203.78,
       "spritePublishedInRepo": true
      }
     }
@@ -817,9 +880,9 @@
      "webFile": true,
      "duration": 22.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
-      "spriteStartSec": 198.9,
-      "spriteEndSec": 221.5,
+      "spriteUrl": "audio/sprites/dj-1.opus.b64",
+      "spriteStartSec": 204.28,
+      "spriteEndSec": 226.88,
       "spritePublishedInRepo": true
      }
     }
@@ -881,11 +944,11 @@
     "ar": {
      "file": "audio/dj/dj-obock.opus",
      "webFile": true,
-     "duration": 26.6,
+     "duration": 26.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 26.6,
+      "spriteUrl": "audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 26.82,
       "spritePublishedInRepo": true
      }
     }
@@ -949,13 +1012,14 @@
      "webFile": true,
      "duration": 26.6,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
-      "spriteStartSec": 26.6,
-      "spriteEndSec": 53.2,
+      "spriteUrl": "audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 27.32,
+      "spriteEndSec": 53.92,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "dj-khor-ambado",
@@ -1013,15 +1077,16 @@
     "ar": {
      "file": "audio/dj/dj-khor-ambado.opus",
      "webFile": true,
-     "duration": 24.1,
+     "duration": 24.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
-      "spriteStartSec": 53.2,
-      "spriteEndSec": 77.3,
+      "spriteUrl": "audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 54.42,
+      "spriteEndSec": 78.46,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "dj-randa",
@@ -1081,13 +1146,14 @@
      "webFile": true,
      "duration": 23.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
-      "spriteStartSec": 77.3,
-      "spriteEndSec": 100.7,
+      "spriteUrl": "audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 78.96,
+      "spriteEndSec": 102.36,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "dj-bankouale",
@@ -1145,15 +1211,16 @@
     "ar": {
      "file": "audio/dj/dj-bankouale.opus",
      "webFile": true,
-     "duration": 20.5,
+     "duration": 20.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
-      "spriteStartSec": 100.7,
-      "spriteEndSec": 121.2,
+      "spriteUrl": "audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 102.86,
+      "spriteEndSec": 123.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "dj-tadjoura-town",
@@ -1211,11 +1278,11 @@
     "ar": {
      "file": "audio/dj/dj-tadjoura-town.opus",
      "webFile": true,
-     "duration": 26.4,
+     "duration": 26.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
-      "spriteStartSec": 121.2,
-      "spriteEndSec": 147.6,
+      "spriteUrl": "audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 123.84,
+      "spriteEndSec": 150.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1277,11 +1344,11 @@
     "ar": {
      "file": "audio/dj/dj-ali-sabieh.opus",
      "webFile": true,
-     "duration": 22.4,
+     "duration": 22.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
-      "spriteStartSec": 147.6,
-      "spriteEndSec": 170.0,
+      "spriteUrl": "audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 150.7,
+      "spriteEndSec": 173.02,
       "spritePublishedInRepo": true
      }
     }
@@ -1343,11 +1410,11 @@
     "ar": {
      "file": "audio/dj/dj-place-menelik.opus",
      "webFile": true,
-     "duration": 27.8,
+     "duration": 27.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
-      "spriteStartSec": 170.0,
-      "spriteEndSec": 197.8,
+      "spriteUrl": "audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 173.52,
+      "spriteEndSec": 201.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1411,13 +1478,14 @@
      "webFile": true,
      "duration": 24.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
-      "spriteStartSec": 197.8,
-      "spriteEndSec": 222.6,
+      "spriteUrl": "audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 201.74,
+      "spriteEndSec": 226.54,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "dj-assamo",
@@ -1477,13 +1545,14 @@
      "webFile": true,
      "duration": 21.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
-      "spriteStartSec": 222.6,
-      "spriteEndSec": 243.6,
+      "spriteUrl": "audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 227.04,
+      "spriteEndSec": 248.04,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "hotels": [
@@ -1537,15 +1606,16 @@
     "ar": {
      "file": "audio/dj/dj-hotel-kempinski.opus",
      "webFile": true,
-     "duration": 30.1,
+     "duration": 30.08,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
-      "spriteStartSec": 243.6,
-      "spriteEndSec": 273.7,
+      "spriteUrl": "audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 248.54,
+      "spriteEndSec": 278.62,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "dj-hotel-sheraton",
@@ -1597,15 +1667,16 @@
     "ar": {
      "file": "audio/dj/dj-hotel-sheraton.opus",
      "webFile": true,
-     "duration": 28.8,
+     "duration": 28.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-2.opus.b64",
-      "spriteStartSec": 273.7,
-      "spriteEndSec": 302.5,
+      "spriteUrl": "audio/sprites/dj-2.opus.b64",
+      "spriteStartSec": 279.12,
+      "spriteEndSec": 307.88,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "dj-hotel-acacias",
@@ -1629,7 +1700,14 @@
     "ضمن منطقة مدينة جيبوتي",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://topofhotel.com/hotels/les-acacias-hotel-djibouti/trip-1.webp",
+     "author": "topofhotel.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://topofhotel.com/top10-djibouti-city-hotels/"
+    }
+   ],
    "sources": [
     {
      "name": "Agence Nationale du Tourisme de Djibouti – Liste des Hôtels",
@@ -1650,15 +1728,16 @@
     "ar": {
      "file": "audio/dj/dj-hotel-acacias.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 27.7,
+      "spriteUrl": "audio/sprites/dj-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 27.94,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "dj-hotel-atlantic",
@@ -1682,7 +1761,14 @@
     "ضمن منطقة مدينة جيبوتي",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://twomonkeystravelgroup.com/wp-content/uploads/2017/02/Ultimate-List-of-Best-Luxury-Hotels-in-Djibouti-Atlantic-Hotel.jpg",
+     "author": "twomonkeystravelgroup.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://twomonkeystravelgroup.com/djibouti-best-hotels/"
+    }
+   ],
    "sources": [
     {
      "name": "Agence Nationale du Tourisme de Djibouti – Liste des Hôtels",
@@ -1703,11 +1789,11 @@
     "ar": {
      "file": "audio/dj/dj-hotel-atlantic.opus",
      "webFile": true,
-     "duration": 29.4,
+     "duration": 29.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-3.opus.b64",
-      "spriteStartSec": 27.7,
-      "spriteEndSec": 57.1,
+      "spriteUrl": "audio/sprites/dj-3.opus.b64",
+      "spriteStartSec": 28.44,
+      "spriteEndSec": 57.76,
       "spritePublishedInRepo": true
      }
     }
@@ -1763,15 +1849,16 @@
     "ar": {
      "file": "audio/dj/dj-hotel-escale.opus",
      "webFile": true,
-     "duration": 31.0,
+     "duration": 30.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-3.opus.b64",
-      "spriteStartSec": 57.1,
-      "spriteEndSec": 88.1,
+      "spriteUrl": "audio/sprites/dj-3.opus.b64",
+      "spriteStartSec": 58.26,
+      "spriteEndSec": 89.22,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "dj-hotel-ras-dika",
@@ -1795,7 +1882,14 @@
     "ضمن منطقة مدينة جيبوتي",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://i.travelapi.com/lodging/77000000/76310000/76303700/76303645/86d54273_z.jpg",
+     "author": "www.tatilsepeti.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.tatilsepeti.com/ras-dika-hotel-cibuti-yd-538560322"
+    }
+   ],
    "sources": [
     {
      "name": "Agence Nationale du Tourisme de Djibouti – Liste des Hôtels",
@@ -1816,11 +1910,11 @@
     "ar": {
      "file": "audio/dj/dj-hotel-ras-dika.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-3.opus.b64",
-      "spriteStartSec": 88.1,
-      "spriteEndSec": 115.8,
+      "spriteUrl": "audio/sprites/dj-3.opus.b64",
+      "spriteStartSec": 89.72,
+      "spriteEndSec": 117.36,
       "spritePublishedInRepo": true
      }
     }
@@ -1848,7 +1942,14 @@
     "ضمن منطقة مدينة جيبوتي",
     "السعر عند التواصل، ويُتحقق من التوفر رسمياً قبل الحجز"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://topofhotel.com/hotels/best-western-premier-dj-hotel-djibouti/trip-1.webp",
+     "author": "topofhotel.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://topofhotel.com/top10-djibouti-city-hotels/"
+    }
+   ],
    "sources": [
     {
      "name": "Agence Nationale du Tourisme de Djibouti – Liste des Hôtels",
@@ -1869,15 +1970,16 @@
     "ar": {
      "file": "audio/dj/dj-hotel-best-western.opus",
      "webFile": true,
-     "duration": 29.2,
+     "duration": 29.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-3.opus.b64",
-      "spriteStartSec": 115.8,
-      "spriteEndSec": 145.0,
+      "spriteUrl": "audio/sprites/dj-3.opus.b64",
+      "spriteStartSec": 117.86,
+      "spriteEndSec": 146.98,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "restaurants": [
@@ -1905,7 +2007,14 @@
     "المطبخ: يمني وجيبوتي",
     "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://dimg04.c-ctrip.com/images/02Y4012000adx72x73BA5_R_1080_808_Q90.jpg",
+     "author": "www.tripadvisor.cn",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://www.tripadvisor.cn/Restaurant_Review-g293787-d7211435-Reviews-Mukbassa_Central_Chez_Youssouf-Djibouti.html"
+    }
+   ],
    "sources": [
     {
      "name": "The Culture Trip – The 10 Best Restaurants In Djibouti City",
@@ -1928,11 +2037,11 @@
     "ar": {
      "file": "audio/dj/dj-moukbasa-youssouf.opus",
      "webFile": true,
-     "duration": 34.4,
+     "duration": 34.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-3.opus.b64",
-      "spriteStartSec": 145.0,
-      "spriteEndSec": 179.4,
+      "spriteUrl": "audio/sprites/dj-3.opus.b64",
+      "spriteStartSec": 147.48,
+      "spriteEndSec": 181.8,
       "spritePublishedInRepo": true
      }
     }
@@ -1967,7 +2076,7 @@
      "url": "https://storage.kempinski.com/cdn-cgi/image/w=1920,f=auto,fit=scale-down,g=auto/ki-cms-prod/images/8/2/5/7/147528-1-eng-GB/33fbf73c0c98-73669939_4K.jpg",
      "author": "www.kempinski.com",
      "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
-     "sourcePage": "http://www.kempinski.com/en/djibouti/djibouti-palace/dining/restaurants/tentazioni/"
+     "sourcePage": "https://www.kempinski.com/en/djibouti/djibouti-palace/dining/restaurants/tentazioni/"
     }
    ],
    "sources": [
@@ -1992,15 +2101,16 @@
     "ar": {
      "file": "audio/dj/dj-tentazioni.opus",
      "webFile": true,
-     "duration": 30.6,
+     "duration": 30.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-3.opus.b64",
-      "spriteStartSec": 179.4,
-      "spriteEndSec": 210.0,
+      "spriteUrl": "audio/sprites/dj-3.opus.b64",
+      "spriteStartSec": 182.3,
+      "spriteEndSec": 212.86,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية مشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "dj-cafe-de-la-gare",
@@ -2026,7 +2136,14 @@
     "المطبخ: فرنسي",
     "السعر عند التواصل، ويُتحقق من الحجز رسمياً قبل الزيارة"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://lh3.googleusercontent.com/p/AF1QipPSiOvQ8ll3kq_QcdJdmPmAavg_1b_znqTf7MWM=s1600-w640",
+     "author": "mapstr.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://mapstr.com/place/UNACvK9Ilvg/restaurant-cafe-de-la-gare-djibouti-restaurant-not_been_yet-french"
+    }
+   ],
    "sources": [
     {
      "name": "The Culture Trip – The 10 Best Restaurants In Djibouti City",
@@ -2049,11 +2166,11 @@
     "ar": {
      "file": "audio/dj/dj-cafe-de-la-gare.opus",
      "webFile": true,
-     "duration": 31.7,
+     "duration": 31.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-3.opus.b64",
-      "spriteStartSec": 210.0,
-      "spriteEndSec": 241.7,
+      "spriteUrl": "audio/sprites/dj-3.opus.b64",
+      "spriteStartSec": 213.36,
+      "spriteEndSec": 245.04,
       "spritePublishedInRepo": true
      }
     }
@@ -2064,11 +2181,11 @@
   "ar": {
    "file": "audio/dj/country.opus",
    "webFile": true,
-   "duration": 32.4,
+   "duration": 32.36,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/dj-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 32.4,
+    "spriteUrl": "audio/sprites/dj-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 32.66,
     "spritePublishedInRepo": true
    }
   }

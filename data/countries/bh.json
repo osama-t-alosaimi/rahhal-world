@@ -169,15 +169,33 @@
     "ar": {
      "file": "audio/bh/region-manama.opus",
      "webFile": true,
-     "duration": 13.8,
+     "duration": 13.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-1.opus.b64",
-      "spriteStartSec": 33.1,
-      "spriteEndSec": 46.9,
+      "spriteUrl": "audio/sprites/bh-1.opus.b64",
+      "spriteStartSec": 33.88,
+      "spriteEndSec": 47.6,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Fusions by Tala — Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "Fusions by Tala — MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    },
+    {
+     "name": "CUT by Wolfgang Puck — Bahrain Confidential — MENA 50 Best 2023",
+     "url": "https://www.bahrain-confidential.com/bahrain-confidential-attends-the-mena-50-best-awards/"
+    },
+    {
+     "name": "Rasoi by Vineet — The Atlas Index — Manama award-winning restaurants",
+     "url": "https://www.theatlasindex.com/cities/manama-bahrain/"
+    }
+   ]
   },
   {
    "name": "المحرق",
@@ -235,13 +253,31 @@
      "webFile": true,
      "duration": 12.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-1.opus.b64",
-      "spriteStartSec": 46.9,
-      "spriteEndSec": 59.1,
+      "spriteUrl": "audio/sprites/bh-1.opus.b64",
+      "spriteStartSec": 48.1,
+      "spriteEndSec": 60.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Arad Fort — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Arad_Fort"
+    },
+    {
+     "name": "Sheikh Isa Bin Ali House — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sheikh_Isa_bin_Ali_House"
+    },
+    {
+     "name": "Siyadi House — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Siyadi_House"
+    },
+    {
+     "name": "Mövenpick Hotel Bahrain — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Muharraq"
+    }
+   ]
   },
   {
    "name": "المحافظة الشمالية",
@@ -299,13 +335,27 @@
      "webFile": true,
      "duration": 11.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-1.opus.b64",
-      "spriteStartSec": 59.1,
-      "spriteEndSec": 70.1,
+      "spriteUrl": "audio/sprites/bh-1.opus.b64",
+      "spriteStartSec": 60.8,
+      "spriteEndSec": 71.8,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Qal'at al-Bahrain — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Qal%27at_al-Bahrain"
+    },
+    {
+     "name": "Barbar Temple — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Barbar_Temple"
+    },
+    {
+     "name": "A'ali Burial Mounds — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dilmun_Burial_Mounds"
+    }
+   ]
   },
   {
    "name": "الرفاع والمحافظة الجنوبية",
@@ -361,15 +411,26 @@
     "ar": {
      "file": "audio/bh/region-riffa-and-southern-governorate.opus",
      "webFile": true,
-     "duration": 13.3,
+     "duration": 13.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-1.opus.b64",
-      "spriteStartSec": 70.1,
-      "spriteEndSec": 83.4,
+      "spriteUrl": "audio/sprites/bh-1.opus.b64",
+      "spriteStartSec": 72.3,
+      "spriteEndSec": 85.58,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Riffa Fort — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Riffa_Fort"
+    },
+    {
+     "name": "Tree of Life — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tree_of_Life_(Bahrain)"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "الزلاق والساحل الغربي",
@@ -427,13 +488,28 @@
      "webFile": true,
      "duration": 11.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-1.opus.b64",
-      "spriteStartSec": 83.4,
-      "spriteEndSec": 94.4,
+      "spriteUrl": "audio/sprites/bh-1.opus.b64",
+      "spriteStartSec": 86.08,
+      "spriteEndSec": 97.08,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Al Areen Wildlife Park — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Al_Areen_Wildlife_Park"
+    },
+    {
+     "name": "Bahrain International Circuit — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bahrain_International_Circuit"
+    },
+    {
+     "name": "Sofitel Bahrain Zallaq Thalassa Sea & Spa — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Zallaq"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "name": "سترة وجزر حوار",
@@ -489,15 +565,26 @@
     "ar": {
      "file": "audio/bh/region-sitra-and-hawar-islands.opus",
      "webFile": true,
-     "duration": 12.3,
+     "duration": 12.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-1.opus.b64",
-      "spriteStartSec": 94.4,
-      "spriteEndSec": 106.7,
+      "spriteUrl": "audio/sprites/bh-1.opus.b64",
+      "spriteStartSec": 97.58,
+      "spriteEndSec": 109.82,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Hawar Islands — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hawar_Islands"
+    },
+    {
+     "name": "Sitra Dhow Harbour — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sitra"
+    }
+   ],
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "landmarks": [
@@ -569,11 +656,11 @@
     "ar": {
      "file": "audio/bh/bh-bab-al-bahrain.opus",
      "webFile": true,
-     "duration": 29.6,
+     "duration": 29.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-1.opus.b64",
-      "spriteStartSec": 106.7,
-      "spriteEndSec": 136.3,
+      "spriteUrl": "audio/sprites/bh-1.opus.b64",
+      "spriteStartSec": 110.32,
+      "spriteEndSec": 139.88,
       "spritePublishedInRepo": true
      }
     }
@@ -647,11 +734,11 @@
     "ar": {
      "file": "audio/bh/bh-national-museum.opus",
      "webFile": true,
-     "duration": 33.2,
+     "duration": 33.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-1.opus.b64",
-      "spriteStartSec": 136.3,
-      "spriteEndSec": 169.5,
+      "spriteUrl": "audio/sprites/bh-1.opus.b64",
+      "spriteStartSec": 140.38,
+      "spriteEndSec": 173.5,
       "spritePublishedInRepo": true
      }
     }
@@ -725,11 +812,11 @@
     "ar": {
      "file": "audio/bh/bh-al-fateh-mosque.opus",
      "webFile": true,
-     "duration": 31.4,
+     "duration": 31.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-1.opus.b64",
-      "spriteStartSec": 169.5,
-      "spriteEndSec": 200.9,
+      "spriteUrl": "audio/sprites/bh-1.opus.b64",
+      "spriteStartSec": 174.0,
+      "spriteEndSec": 205.36,
       "spritePublishedInRepo": true
      }
     }
@@ -791,11 +878,11 @@
     "ar": {
      "file": "audio/bh/bh-beit-al-quran.opus",
      "webFile": true,
-     "duration": 32.7,
+     "duration": 32.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-1.opus.b64",
-      "spriteStartSec": 200.9,
-      "spriteEndSec": 233.6,
+      "spriteUrl": "audio/sprites/bh-1.opus.b64",
+      "spriteStartSec": 205.86,
+      "spriteEndSec": 238.54,
       "spritePublishedInRepo": true
      }
     }
@@ -857,11 +944,11 @@
     "ar": {
      "file": "audio/bh/bh-arad-fort.opus",
      "webFile": true,
-     "duration": 31.7,
+     "duration": 31.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-1.opus.b64",
-      "spriteStartSec": 233.6,
-      "spriteEndSec": 265.3,
+      "spriteUrl": "audio/sprites/bh-1.opus.b64",
+      "spriteStartSec": 239.04,
+      "spriteEndSec": 270.72,
       "spritePublishedInRepo": true
      }
     }
@@ -935,11 +1022,11 @@
     "ar": {
      "file": "audio/bh/bh-sheikh-isa-house.opus",
      "webFile": true,
-     "duration": 34.7,
+     "duration": 34.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 34.7,
+      "spriteUrl": "audio/sprites/bh-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 34.98,
       "spritePublishedInRepo": true
      }
     }
@@ -1013,11 +1100,11 @@
     "ar": {
      "file": "audio/bh/bh-siyadi-house.opus",
      "webFile": true,
-     "duration": 33.1,
+     "duration": 33.04,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-2.opus.b64",
-      "spriteStartSec": 34.7,
-      "spriteEndSec": 67.8,
+      "spriteUrl": "audio/sprites/bh-2.opus.b64",
+      "spriteStartSec": 35.48,
+      "spriteEndSec": 68.52,
       "spritePublishedInRepo": true
      }
     }
@@ -1091,11 +1178,11 @@
     "ar": {
      "file": "audio/bh/bh-qalat-al-bahrain.opus",
      "webFile": true,
-     "duration": 38.0,
+     "duration": 37.96,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-2.opus.b64",
-      "spriteStartSec": 67.8,
-      "spriteEndSec": 105.8,
+      "spriteUrl": "audio/sprites/bh-2.opus.b64",
+      "spriteStartSec": 69.02,
+      "spriteEndSec": 106.98,
       "spritePublishedInRepo": true
      }
     }
@@ -1169,11 +1256,11 @@
     "ar": {
      "file": "audio/bh/bh-barbar-temple.opus",
      "webFile": true,
-     "duration": 32.8,
+     "duration": 32.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-2.opus.b64",
-      "spriteStartSec": 105.8,
-      "spriteEndSec": 138.6,
+      "spriteUrl": "audio/sprites/bh-2.opus.b64",
+      "spriteStartSec": 107.48,
+      "spriteEndSec": 140.24,
       "spritePublishedInRepo": true
      }
     }
@@ -1237,9 +1324,9 @@
      "webFile": true,
      "duration": 35.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-2.opus.b64",
-      "spriteStartSec": 138.6,
-      "spriteEndSec": 173.8,
+      "spriteUrl": "audio/sprites/bh-2.opus.b64",
+      "spriteStartSec": 140.74,
+      "spriteEndSec": 175.94,
       "spritePublishedInRepo": true
      }
     }
@@ -1307,11 +1394,11 @@
     "ar": {
      "file": "audio/bh/bh-riffa-fort.opus",
      "webFile": true,
-     "duration": 32.4,
+     "duration": 32.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-2.opus.b64",
-      "spriteStartSec": 173.8,
-      "spriteEndSec": 206.2,
+      "spriteUrl": "audio/sprites/bh-2.opus.b64",
+      "spriteStartSec": 176.44,
+      "spriteEndSec": 208.8,
       "spritePublishedInRepo": true
      }
     }
@@ -1368,7 +1455,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Tree_of_Life,_Bahrain"
+     "url": "https://en.wikipedia.org/wiki/Tree_of_Life_(Bahrain)"
     }
    ],
    "stars": null,
@@ -1385,11 +1472,11 @@
     "ar": {
      "file": "audio/bh/bh-tree-of-life.opus",
      "webFile": true,
-     "duration": 32.9,
+     "duration": 32.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-2.opus.b64",
-      "spriteStartSec": 206.2,
-      "spriteEndSec": 239.1,
+      "spriteUrl": "audio/sprites/bh-2.opus.b64",
+      "spriteStartSec": 209.3,
+      "spriteEndSec": 242.14,
       "spritePublishedInRepo": true
      }
     }
@@ -1463,11 +1550,11 @@
     "ar": {
      "file": "audio/bh/bh-al-areen.opus",
      "webFile": true,
-     "duration": 32.8,
+     "duration": 32.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-2.opus.b64",
-      "spriteStartSec": 239.1,
-      "spriteEndSec": 271.9,
+      "spriteUrl": "audio/sprites/bh-2.opus.b64",
+      "spriteStartSec": 242.64,
+      "spriteEndSec": 275.36,
       "spritePublishedInRepo": true
      }
     }
@@ -1529,11 +1616,11 @@
     "ar": {
      "file": "audio/bh/bh-international-circuit.opus",
      "webFile": true,
-     "duration": 34.3,
+     "duration": 34.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-2.opus.b64",
-      "spriteStartSec": 271.9,
-      "spriteEndSec": 306.2,
+      "spriteUrl": "audio/sprites/bh-2.opus.b64",
+      "spriteStartSec": 275.86,
+      "spriteEndSec": 310.1,
       "spritePublishedInRepo": true
      }
     }
@@ -1601,15 +1688,16 @@
     "ar": {
      "file": "audio/bh/bh-hawar-islands.opus",
      "webFile": true,
-     "duration": 34.4,
+     "duration": 34.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-2.opus.b64",
-      "spriteStartSec": 306.2,
-      "spriteEndSec": 340.6,
+      "spriteUrl": "audio/sprites/bh-2.opus.b64",
+      "spriteStartSec": 310.6,
+      "spriteEndSec": 344.92,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bh-sitra-dhow-harbour",
@@ -1673,11 +1761,11 @@
     "ar": {
      "file": "audio/bh/bh-sitra-dhow-harbour.opus",
      "webFile": true,
-     "duration": 37.2,
+     "duration": 37.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-2.opus.b64",
-      "spriteStartSec": 340.6,
-      "spriteEndSec": 377.8,
+      "spriteUrl": "audio/sprites/bh-2.opus.b64",
+      "spriteStartSec": 345.42,
+      "spriteEndSec": 382.54,
       "spritePublishedInRepo": true
      }
     }
@@ -1737,9 +1825,9 @@
      "webFile": true,
      "duration": 31.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-2.opus.b64",
-      "spriteStartSec": 377.8,
-      "spriteEndSec": 408.8,
+      "spriteUrl": "audio/sprites/bh-2.opus.b64",
+      "spriteStartSec": 383.04,
+      "spriteEndSec": 414.04,
       "spritePublishedInRepo": true
      }
     }
@@ -1797,9 +1885,9 @@
      "webFile": true,
      "duration": 27.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 27.4,
+      "spriteUrl": "audio/sprites/bh-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 27.7,
       "spritePublishedInRepo": true
      }
     }
@@ -1855,11 +1943,11 @@
     "ar": {
      "file": "audio/bh/bh-gulf-hotel.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-3.opus.b64",
-      "spriteStartSec": 27.4,
-      "spriteEndSec": 55.1,
+      "spriteUrl": "audio/sprites/bh-3.opus.b64",
+      "spriteStartSec": 28.2,
+      "spriteEndSec": 55.84,
       "spritePublishedInRepo": true
      }
     }
@@ -1917,9 +2005,9 @@
      "webFile": true,
      "duration": 27.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-3.opus.b64",
-      "spriteStartSec": 55.1,
-      "spriteEndSec": 82.5,
+      "spriteUrl": "audio/sprites/bh-3.opus.b64",
+      "spriteStartSec": 56.34,
+      "spriteEndSec": 83.74,
       "spritePublishedInRepo": true
      }
     }
@@ -1975,11 +2063,11 @@
     "ar": {
      "file": "audio/bh/bh-movenpick-bahrain.opus",
      "webFile": true,
-     "duration": 27.2,
+     "duration": 27.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-3.opus.b64",
-      "spriteStartSec": 82.5,
-      "spriteEndSec": 109.7,
+      "spriteUrl": "audio/sprites/bh-3.opus.b64",
+      "spriteStartSec": 84.24,
+      "spriteEndSec": 111.36,
       "spritePublishedInRepo": true
      }
     }
@@ -2012,7 +2100,7 @@
      "url": "https://storagelargeimg.imgix.net/art-rotana-amwaj-islands-01.jpg?fm=jpg&auto=format",
      "author": "newgctest.southalltravel.co.uk",
      "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
-     "sourcePage": "https://newgctest.southalltravel.co.uk/holidays/middle-east/bahrain/the-art-hotel-and-resort.aspx?hid=The Art Hotel @ Resort&dest=Bahrain&night=7&BB=Half Board&Star=5"
+     "sourcePage": "https://newgctest.southalltravel.co.uk/holidays/middle-east/bahrain/the-art-hotel-and-resort.aspx?hid=The%20Art%20Hotel%20@%20Resort&dest=Bahrain&night=7&BB=Half%20Board&Star=5"
     }
    ],
    "sources": [
@@ -2035,11 +2123,11 @@
     "ar": {
      "file": "audio/bh/bh-art-rotana-amwaj.opus",
      "webFile": true,
-     "duration": 29.8,
+     "duration": 29.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-3.opus.b64",
-      "spriteStartSec": 109.7,
-      "spriteEndSec": 139.5,
+      "spriteUrl": "audio/sprites/bh-3.opus.b64",
+      "spriteStartSec": 111.86,
+      "spriteEndSec": 141.62,
       "spritePublishedInRepo": true
      }
     }
@@ -2105,15 +2193,16 @@
     "ar": {
      "file": "audio/bh/bh-fusions-by-tala.opus",
      "webFile": true,
-     "duration": 19.9,
+     "duration": 19.88,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-3.opus.b64",
-      "spriteStartSec": 139.5,
-      "spriteEndSec": 159.4,
+      "spriteUrl": "audio/sprites/bh-3.opus.b64",
+      "spriteStartSec": 142.12,
+      "spriteEndSec": 162.0,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bh-cut-wolfgang-puck",
@@ -2173,15 +2262,16 @@
     "ar": {
      "file": "audio/bh/bh-cut-wolfgang-puck.opus",
      "webFile": true,
-     "duration": 18.6,
+     "duration": 18.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-3.opus.b64",
-      "spriteStartSec": 159.4,
-      "spriteEndSec": 178.0,
+      "spriteUrl": "audio/sprites/bh-3.opus.b64",
+      "spriteStartSec": 162.5,
+      "spriteEndSec": 181.02,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "bh-rasoi-by-vineet",
@@ -2205,7 +2295,14 @@
     "في فندق الخليج بالمنامة",
     "مدرج في 50 Best Discovery"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "https://media.alotea.com/rasoi-by-vineet-manama-cover.webp",
+     "author": "alotea.com",
+     "license": "صورة من المصدر الموثق — الاستخدام بتصريح اسامه من الجهات/الدول",
+     "sourcePage": "https://alotea.com/manama/guides/best-restaurants-manama"
+    }
+   ],
    "sources": [
     {
      "name": "The Atlas Index — Manama award-winning restaurants",
@@ -2230,26 +2327,27 @@
     "ar": {
      "file": "audio/bh/bh-rasoi-by-vineet.opus",
      "webFile": true,
-     "duration": 20.7,
+     "duration": 20.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-3.opus.b64",
-      "spriteStartSec": 178.0,
-      "spriteEndSec": 198.7,
+      "spriteUrl": "audio/sprites/bh-3.opus.b64",
+      "spriteStartSec": 181.52,
+      "spriteEndSec": 202.16,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة ومشتركة حرفياً مع مكان آخر — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/bh/country.opus",
    "webFile": true,
-   "duration": 33.1,
+   "duration": 33.08,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/bh-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 33.1,
+    "spriteUrl": "audio/sprites/bh-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 33.38,
     "spritePublishedInRepo": true
    }
   }

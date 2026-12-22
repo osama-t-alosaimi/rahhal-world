@@ -189,13 +189,23 @@
      "webFile": true,
      "duration": 9.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
-      "spriteStartSec": 36.7,
-      "spriteEndSec": 46.5,
+      "spriteUrl": "audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 37.48,
+      "spriteEndSec": 47.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Sheikh Zayed Grand Mosque — Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    },
+    {
+     "name": "Al Jahili Fort — UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1343"
+    }
+   ]
   },
   {
    "name": "دبي",
@@ -267,13 +277,31 @@
      "webFile": true,
      "duration": 8.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
-      "spriteStartSec": 46.5,
-      "spriteEndSec": 54.9,
+      "spriteUrl": "audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 47.78,
+      "spriteEndSec": 56.18,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Burj Khalifa — Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    },
+    {
+     "name": "Orfali Bros Bistro — Middle East & North Africa's 50 Best Restaurants 2025",
+     "url": "https://www.the50.com/stories/News/mena-50-best-restaurants-2025-list-revealed.html"
+    },
+    {
+     "name": "Orfali Bros Bistro — MICHELIN Guide Dubai 2025 (Khaleej Times)",
+     "url": "https://www.khaleejtimes.com/uae/dubai-gets-first-3-star-michelin-restaurants-full-list-revealed"
+    },
+    {
+     "name": "Kinoya — MENA's 50 Best Restaurants 2025 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/unveiling-middle-east--north-africas-50-best-restaurants-for-2025-with-orfali-bros-bistro-securing-the-no1-spot-302362534.html"
+    }
+   ]
   },
   {
    "name": "الشارقة",
@@ -343,15 +371,21 @@
     "ar": {
      "file": "audio/ae/region-sharjah.opus",
      "webFile": true,
-     "duration": 10.3,
+     "duration": 10.24,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
-      "spriteStartSec": 54.9,
-      "spriteEndSec": 65.2,
+      "spriteUrl": "audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 56.68,
+      "spriteEndSec": 66.92,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Sharjah Museum of Islamic Civilization — Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ]
   },
   {
    "name": "عجمان",
@@ -407,15 +441,21 @@
     "ar": {
      "file": "audio/ae/region-ajman.opus",
      "webFile": true,
-     "duration": 9.0,
+     "duration": 8.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
-      "spriteStartSec": 65.2,
-      "spriteEndSec": 74.2,
+      "spriteUrl": "audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 67.42,
+      "spriteEndSec": 76.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Ajman Museum — Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ]
   },
   {
    "name": "أم القيوين",
@@ -471,15 +511,21 @@
     "ar": {
      "file": "audio/ae/region-umm-al-quwain.opus",
      "webFile": true,
-     "duration": 9.5,
+     "duration": 9.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
-      "spriteStartSec": 74.2,
-      "spriteEndSec": 83.7,
+      "spriteUrl": "audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 76.84,
+      "spriteEndSec": 86.28,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Umm Al Quwain Fort — Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ]
   },
   {
    "name": "رأس الخيمة",
@@ -549,15 +595,21 @@
     "ar": {
      "file": "audio/ae/region-ras-al-khaimah.opus",
      "webFile": true,
-     "duration": 9.4,
+     "duration": 9.36,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
-      "spriteStartSec": 83.7,
-      "spriteEndSec": 93.1,
+      "spriteUrl": "audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 86.78,
+      "spriteEndSec": 96.14,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Dhayah Fort — Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ]
   },
   {
    "name": "الفجيرة",
@@ -627,15 +679,21 @@
     "ar": {
      "file": "audio/ae/region-fujairah.opus",
      "webFile": true,
-     "duration": 8.8,
+     "duration": 8.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
-      "spriteStartSec": 93.1,
-      "spriteEndSec": 101.9,
+      "spriteUrl": "audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 96.64,
+      "spriteEndSec": 105.4,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "sources": [
+    {
+     "name": "Al Bidya Mosque — Visit Dubai / Visit Abu Dhabi",
+     "url": "https://www.visitdubai.com"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -705,11 +763,11 @@
     "ar": {
      "file": "audio/ae/ae-sheikh-zayed-mosque.opus",
      "webFile": true,
-     "duration": 45.7,
+     "duration": 45.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
-      "spriteStartSec": 101.9,
-      "spriteEndSec": 147.6,
+      "spriteUrl": "audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 105.9,
+      "spriteEndSec": 151.54,
       "spritePublishedInRepo": true
      }
     }
@@ -787,11 +845,11 @@
     "ar": {
      "file": "audio/ae/ae-qasr-al-watan.opus",
      "webFile": true,
-     "duration": 40.3,
+     "duration": 40.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
-      "spriteStartSec": 147.6,
-      "spriteEndSec": 187.9,
+      "spriteUrl": "audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 152.04,
+      "spriteEndSec": 192.32,
       "spritePublishedInRepo": true
      }
     }
@@ -871,9 +929,9 @@
      "webFile": true,
      "duration": 44.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
-      "spriteStartSec": 187.9,
-      "spriteEndSec": 231.9,
+      "spriteUrl": "audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 192.82,
+      "spriteEndSec": 236.82,
       "spritePublishedInRepo": true
      }
     }
@@ -957,9 +1015,9 @@
      "webFile": true,
      "duration": 40.0,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
-      "spriteStartSec": 231.9,
-      "spriteEndSec": 271.9,
+      "spriteUrl": "audio/sprites/ae-1.opus.b64",
+      "spriteStartSec": 237.32,
+      "spriteEndSec": 277.32,
       "spritePublishedInRepo": true
      }
     }
@@ -1037,11 +1095,11 @@
     "ar": {
      "file": "audio/ae/ae-burj-khalifa.opus",
      "webFile": true,
-     "duration": 42.0,
+     "duration": 41.92,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 42.0,
+      "spriteUrl": "audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 42.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1119,11 +1177,11 @@
     "ar": {
      "file": "audio/ae/ae-palm-jumeirah.opus",
      "webFile": true,
-     "duration": 36.8,
+     "duration": 36.72,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
-      "spriteStartSec": 42.0,
-      "spriteEndSec": 78.8,
+      "spriteUrl": "audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 42.72,
+      "spriteEndSec": 79.44,
       "spritePublishedInRepo": true
      }
     }
@@ -1203,9 +1261,9 @@
      "webFile": true,
      "duration": 44.4,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
-      "spriteStartSec": 78.8,
-      "spriteEndSec": 123.2,
+      "spriteUrl": "audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 79.94,
+      "spriteEndSec": 124.34,
       "spritePublishedInRepo": true
      }
     }
@@ -1283,11 +1341,11 @@
     "ar": {
      "file": "audio/ae/ae-sharjah-islamic-museum.opus",
      "webFile": true,
-     "duration": 43.4,
+     "duration": 43.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
-      "spriteStartSec": 123.2,
-      "spriteEndSec": 166.6,
+      "spriteUrl": "audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 124.84,
+      "spriteEndSec": 168.16,
       "spritePublishedInRepo": true
      }
     }
@@ -1359,11 +1417,11 @@
     "ar": {
      "file": "audio/ae/ae-al-noor-mosque.opus",
      "webFile": true,
-     "duration": 40.5,
+     "duration": 40.48,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
-      "spriteStartSec": 166.6,
-      "spriteEndSec": 207.1,
+      "spriteUrl": "audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 168.66,
+      "spriteEndSec": 209.14,
       "spritePublishedInRepo": true
      }
     }
@@ -1441,11 +1499,11 @@
     "ar": {
      "file": "audio/ae/ae-ajman-museum.opus",
      "webFile": true,
-     "duration": 39.4,
+     "duration": 39.32,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
-      "spriteStartSec": 207.1,
-      "spriteEndSec": 246.5,
+      "spriteUrl": "audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 209.64,
+      "spriteEndSec": 248.96,
       "spritePublishedInRepo": true
      }
     }
@@ -1523,11 +1581,11 @@
     "ar": {
      "file": "audio/ae/ae-umm-al-quwain-fort.opus",
      "webFile": true,
-     "duration": 38.2,
+     "duration": 38.12,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
-      "spriteStartSec": 246.5,
-      "spriteEndSec": 284.7,
+      "spriteUrl": "audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 249.46,
+      "spriteEndSec": 287.58,
       "spritePublishedInRepo": true
      }
     }
@@ -1605,11 +1663,11 @@
     "ar": {
      "file": "audio/ae/ae-dhayah-fort.opus",
      "webFile": true,
-     "duration": 40.6,
+     "duration": 40.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
-      "spriteStartSec": 284.7,
-      "spriteEndSec": 325.3,
+      "spriteUrl": "audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 288.08,
+      "spriteEndSec": 328.64,
       "spritePublishedInRepo": true
      }
     }
@@ -1625,8 +1683,8 @@
    "city": "رأس الخيمة",
    "cityEn": "Ras Al Khaimah",
    "category": "طبيعي",
-   "lat": 25.9531,
-   "lng": 56.1842,
+   "lat": 25.937936,
+   "lng": 56.130772,
    "summary": "أعلى قمم الإمارات، طريق جبلي متعرج ومنصات إطلالة وأطول مسار انزلاقي في العالم.",
    "summaryEn": "The UAE's highest peak, with a winding mountain road, viewing decks and a record zipline.",
    "description": "ترتفع سلسلة جبل جيس في جبال الحجر شمال رأس الخيمة، ويصعد طريق متعرج حديث إلى منصات إطلالة فوق أودية عميقة وقمم صخرية رمادية. تنخفض الحرارة في الأعلى عن الساحل، فتصبح القمة ملاذاً صيفياً ومقصداً للمشي والتخييم. يضم الجبل مسار جيس فلايت الانزلاقي الشهير ومطاعم ومخيمات جبلية. وتكشف الإطلالات في الأيام الصافية امتداد الجبال حتى البحر.",
@@ -1687,15 +1745,16 @@
     "ar": {
      "file": "audio/ae/ae-jebel-jais.opus",
      "webFile": true,
-     "duration": 40.8,
+     "duration": 40.76,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
-      "spriteStartSec": 325.3,
-      "spriteEndSec": 366.1,
+      "spriteUrl": "audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 329.14,
+      "spriteEndSec": 369.9,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "نقطة الزائر الإماراتية (Viewing Deck Park)؛ القمة نفسها على الجانب العُماني من الحد — المصدر: https://en.wikipedia.org/wiki/Jebel_Jais"
   },
   {
    "id": "ae-al-bidyah-mosque",
@@ -1771,9 +1830,9 @@
      "webFile": true,
      "duration": 40.8,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
-      "spriteStartSec": 366.1,
-      "spriteEndSec": 406.9,
+      "spriteUrl": "audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 370.4,
+      "spriteEndSec": 411.2,
       "spritePublishedInRepo": true
      }
     }
@@ -1851,11 +1910,11 @@
     "ar": {
      "file": "audio/ae/ae-fujairah-fort.opus",
      "webFile": true,
-     "duration": 35.6,
+     "duration": 35.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
-      "spriteStartSec": 406.9,
-      "spriteEndSec": 442.5,
+      "spriteUrl": "audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 411.7,
+      "spriteEndSec": 447.22,
       "spritePublishedInRepo": true
      }
     }
@@ -1908,7 +1967,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Emirates_Palace"
+     "url": "https://en.wikipedia.org/wiki/Emirates_Palace_Mandarin_Oriental,_Abu_Dhabi"
     },
     {
      "name": "Visit Dubai / Visit Abu Dhabi",
@@ -1934,11 +1993,11 @@
     "ar": {
      "file": "audio/ae/ae-emirates-palace.opus",
      "webFile": true,
-     "duration": 35.6,
+     "duration": 35.52,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-2.opus.b64",
-      "spriteStartSec": 442.5,
-      "spriteEndSec": 478.1,
+      "spriteUrl": "audio/sprites/ae-2.opus.b64",
+      "spriteStartSec": 447.72,
+      "spriteEndSec": 483.24,
       "spritePublishedInRepo": true
      }
     }
@@ -2015,11 +2074,11 @@
     "ar": {
      "file": "audio/ae/ae-qasr-al-sarab.opus",
      "webFile": true,
-     "duration": 33.7,
+     "duration": 33.64,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
-      "spriteStartSec": 0.0,
-      "spriteEndSec": 33.7,
+      "spriteUrl": "audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 0.3,
+      "spriteEndSec": 33.94,
       "spritePublishedInRepo": true
      }
     }
@@ -2096,11 +2155,11 @@
     "ar": {
      "file": "audio/ae/ae-burj-al-arab.opus",
      "webFile": true,
-     "duration": 36.5,
+     "duration": 36.44,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
-      "spriteStartSec": 33.7,
-      "spriteEndSec": 70.2,
+      "spriteUrl": "audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 34.44,
+      "spriteEndSec": 70.88,
       "spritePublishedInRepo": true
      }
     }
@@ -2151,7 +2210,7 @@
    "sources": [
     {
      "name": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Atlantis_The_Palm"
+     "url": "https://en.wikipedia.org/wiki/Atlantis,_The_Palm"
     },
     {
      "name": "Visit Dubai / Visit Abu Dhabi",
@@ -2177,11 +2236,11 @@
     "ar": {
      "file": "audio/ae/ae-atlantis-the-palm.opus",
      "webFile": true,
-     "duration": 34.6,
+     "duration": 34.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
-      "spriteStartSec": 70.2,
-      "spriteEndSec": 104.8,
+      "spriteUrl": "audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 71.38,
+      "spriteEndSec": 105.94,
       "spritePublishedInRepo": true
      }
     }
@@ -2258,11 +2317,11 @@
     "ar": {
      "file": "audio/ae/ae-jumeirah-beach-hotel.opus",
      "webFile": true,
-     "duration": 31.6,
+     "duration": 31.56,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
-      "spriteStartSec": 104.8,
-      "spriteEndSec": 136.4,
+      "spriteUrl": "audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 106.44,
+      "spriteEndSec": 138.0,
       "spritePublishedInRepo": true
      }
     }
@@ -2339,11 +2398,11 @@
     "ar": {
      "file": "audio/ae/ae-address-downtown.opus",
      "webFile": true,
-     "duration": 29.9,
+     "duration": 29.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
-      "spriteStartSec": 136.4,
-      "spriteEndSec": 166.3,
+      "spriteUrl": "audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 138.5,
+      "spriteEndSec": 168.34,
       "spritePublishedInRepo": true
      }
     }
@@ -2420,11 +2479,11 @@
     "ar": {
      "file": "audio/ae/ae-fairmont-the-palm.opus",
      "webFile": true,
-     "duration": 27.7,
+     "duration": 27.68,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
-      "spriteStartSec": 166.3,
-      "spriteEndSec": 194.0,
+      "spriteUrl": "audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 168.84,
+      "spriteEndSec": 196.52,
       "spritePublishedInRepo": true
      }
     }
@@ -2490,15 +2549,16 @@
     "ar": {
      "file": "audio/ae/ae-orfali-bros.opus",
      "webFile": true,
-     "duration": 23.3,
+     "duration": 23.28,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
-      "spriteStartSec": 194.0,
-      "spriteEndSec": 217.3,
+      "spriteUrl": "audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 197.02,
+      "spriteEndSec": 220.3,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   },
   {
    "id": "ae-tresind-studio",
@@ -2558,11 +2618,11 @@
     "ar": {
      "file": "audio/ae/ae-tresind-studio.opus",
      "webFile": true,
-     "duration": 16.9,
+     "duration": 16.84,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
-      "spriteStartSec": 217.3,
-      "spriteEndSec": 234.2,
+      "spriteUrl": "audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 220.8,
+      "spriteEndSec": 237.64,
       "spritePublishedInRepo": true
      }
     }
@@ -2628,24 +2688,25 @@
      "webFile": true,
      "duration": 14.2,
      "web": {
-      "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-3.opus.b64",
-      "spriteStartSec": 234.2,
-      "spriteEndSec": 248.4,
+      "spriteUrl": "audio/sprites/ae-3.opus.b64",
+      "spriteStartSec": 238.14,
+      "spriteEndSec": 252.34,
       "spritePublishedInRepo": true
      }
     }
-   }
+   },
+   "coordNote": "إحداثيات تقريبية خشنة (منزلتان عشريتان أو أقل في المحورين) — تحتاج تدقيقاً موثقاً"
   }
  ],
  "audio": {
   "ar": {
    "file": "audio/ae/country.opus",
    "webFile": true,
-   "duration": 36.7,
+   "duration": 36.68,
    "web": {
-    "spriteUrl": "https://cdn.jsdelivr.net/gh/osama-t-alosaimi/rahhal-world@main/audio/sprites/ae-1.opus.b64",
-    "spriteStartSec": 0.0,
-    "spriteEndSec": 36.7,
+    "spriteUrl": "audio/sprites/ae-1.opus.b64",
+    "spriteStartSec": 0.3,
+    "spriteEndSec": 36.98,
     "spritePublishedInRepo": true
    }
   }
