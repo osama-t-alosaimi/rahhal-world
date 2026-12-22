@@ -1484,19 +1484,19 @@ function renderSubsList(){
  el.innerHTML=rows.length?rows.map(function(s){
   var acct=s.email||s.phone||"—";
   var where=subsCountryName(s.country)+(s.region?" · "+s.region:"");
-  return '<label class="sub-row" title="'+esc((s.displayName||"")+" · "+acct+" · "+where+
+  return '<label class="sub-row'+(subsSel[s.userId]?" selected":"")+'" title="'+esc((s.displayName||"")+" · "+acct+" · "+where+
    " · آخر دخول "+String(s.lastSeen||"—").slice(0,10))+'">'+
    '<input type="checkbox" data-sub="'+esc(s.userId)+'"'+(subsSel[s.userId]?" checked":"")+'>'+
-   '<b>'+esc(s.displayName||"مشترك")+'</b>'+
+   '<span class="sub-main"><b>'+esc(s.displayName||"مشترك")+'</b>'+
    '<span class="sub-acct" dir="ltr">'+esc(acct)+'</span>'+
-   '<span class="sub-where">'+esc(where)+'</span>'+
-   '<span aria-hidden="true">'+(s.notifConsent?"🔔":"🔕")+'</span></label>';
+   '<span class="sub-where">📍 '+esc(where)+'</span></span>'+
+   '<span class="sub-bell'+(s.notifConsent?" on":"")+'" title="'+(s.notifConsent?"موافق على الإشعارات":"غير موافق على الإشعارات")+'">'+(s.notifConsent?"🔔":"🔕")+'</span></label>';
  }).join(""):'<p class="muted small">لا مطابقين.</p>';
  el.querySelectorAll("[data-sub]").forEach(function(cb){
   cb.addEventListener("change",function(){subsSel[cb.dataset.sub]=cb.checked;renderSubsList();});
  });
  var open=$("#subsNotifyOpen");
- if(open){open.disabled=!selConsent;open.textContent="📣 إشعار ("+fmt(selConsent)+")";}
+ if(open){open.disabled=!selConsent;open.textContent="📣 إرسال إشعار للمحددين ("+fmt(selConsent)+")";}
  var send=$("#subsSendBtn"); if(send)send.disabled=!selConsent;
 }
 function renderSubsPanel(){
@@ -1506,19 +1506,24 @@ function renderSubsPanel(){
  $("#subsBody").innerHTML=
   (subsDemo?'<p class="subs-demo-note">⚠ بيانات تجريبية للمعاينة فقط.</p>':"")+
   '<div class="subs-filters">'+
-  '<input class="adm-search subs-search" id="subsSearch" type="search" placeholder="🔍 بحث…" aria-label="بحث">'+
-  '<div class="subs-filter-row">'+
+  '<label class="subs-field subs-field-wide"><span>بحث</span>'+
+  '<input class="adm-search subs-search" id="subsSearch" type="search" placeholder="الاسم أو الحساب أو المنطقة…" aria-label="بحث"></label>'+
+  '<div class="subs-filter-grid">'+
+  '<label class="subs-field"><span>الدولة</span>'+
   '<select class="adm-search" id="subsCountry" aria-label="الدولة"><option value="">كل الدول</option>'+
-   Object.keys(countries).sort().map(function(c){return '<option value="'+esc(c)+'">'+esc(subsCountryName(c))+"</option>";}).join("")+"</select>"+
+   Object.keys(countries).sort().map(function(c){return '<option value="'+esc(c)+'">'+esc(subsCountryName(c))+"</option>";}).join("")+"</select></label>"+
+  '<label class="subs-field"><span>المنطقة</span>'+
   '<select class="adm-search" id="subsRegion" aria-label="المنطقة"><option value="">كل المناطق</option>'+
-   Object.keys(regions).sort().map(function(r){return '<option value="'+esc(r)+'">'+esc(r)+"</option>";}).join("")+"</select>"+
-  '<label class="subs-check" title="الموافقون على الإشعارات فقط"><input type="checkbox" id="subsConsentOnly">🔔</label>'+
-  '<button class="mini-btn" type="button" id="subsSelectFiltered" title="تحديد المعروضين">☑ الكل</button>'+
-  '<button class="mini-btn" type="button" id="subsClearSel" title="إلغاء التحديد">✕</button>'+
-  '<button class="mini-btn" type="button" id="subsRefresh" title="تحديث">↻</button>'+
+   Object.keys(regions).sort().map(function(r){return '<option value="'+esc(r)+'">'+esc(r)+"</option>";}).join("")+"</select></label></div>"+
+  '<label class="subs-consent"><input type="checkbox" id="subsConsentOnly">'+
+  '<span>🔔 الموافقون على الإشعارات فقط</span></label>'+
+  '<div class="subs-actions">'+
+  '<button class="mini-btn" type="button" id="subsSelectFiltered">☑ تحديد الكل</button>'+
+  '<button class="mini-btn" type="button" id="subsClearSel">✕ إلغاء</button>'+
+  '<button class="mini-btn" type="button" id="subsRefresh">↻ تحديث</button>'+
   "</div></div>"+
   '<div class="subs-bar"><span class="list-count" id="subsCount"></span>'+
-  '<button class="btn subs-notify-btn" type="button" id="subsNotifyOpen" disabled>📣 إشعار (0)</button></div>'+
+  '<button class="btn subs-notify-btn" type="button" id="subsNotifyOpen" disabled>📣 إرسال إشعار للمحددين (0)</button></div>'+
   '<div class="subs-list" id="subsList"></div>'+
   '<div class="subs-modal-wrap" id="subsModalWrap" hidden>'+
   '<div class="offers-modal-scrim" data-close-subs-modal></div>'+
