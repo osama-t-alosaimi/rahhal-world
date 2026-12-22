@@ -864,3 +864,44 @@ body[data-window="home"] .quick-actions{display:none}
 .country-bar .current{font-size:.82rem!important;margin-top:4px!important}
 .side-qa{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .side-qa .qa{font-size:.82rem;padding:7px 10px}
+
+/* ===== إعلانات واضحة 2026-12-22: فلاتر وبطاقات وأزرار كبيرة ===== */
+.ad-manual{border:1.5px dashed rgba(10,124,134,.4);border-radius:18px;padding:4px 14px;margin-bottom:14px;background:rgba(255,255,255,.6)}
+.ad-manual>summary{cursor:pointer;font-weight:900;color:var(--teal-dark,#0a5a68);padding:13px 0;font-size:1.02rem;list-style:none}
+.ad-manual>summary::-webkit-details-marker{display:none}
+.ad-manual-body{padding-bottom:12px}
+.ad-filters{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 12px}
+.ad-filter{min-height:46px;padding:9px 15px;border-radius:999px;border:2px solid #bfe3de;background:#fff;font:inherit;font-weight:900;color:#0a5a68;cursor:pointer;transition:.2s}
+.ad-filter.selected{background:linear-gradient(135deg,#0a7c86,#12b5a5);color:#fff;border-color:transparent;box-shadow:0 10px 22px rgba(10,124,134,.3)}
+.ad-card2{display:flex;flex-direction:column;gap:9px;padding:17px;border-radius:20px;background:linear-gradient(145deg,#fff,#eefaf8);border:1.5px solid rgba(18,181,165,.4);box-shadow:0 12px 30px rgba(10,90,104,.12);margin-bottom:13px;animation:rise .4s both}
+.ad-card2.live{border-color:#12b5a5;box-shadow:0 12px 30px rgba(18,181,165,.28)}
+.ad-card2-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.ad-card2-head .who{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ad-card2-head .who b{font-size:1.12rem;color:#07333c}
+.ad-card2-head .who span{color:#52707a;font-weight:700}
+.ad-badges{display:flex;gap:7px;flex-wrap:wrap}
+.ad-badge{padding:6px 13px;border-radius:999px;font-weight:900;font-size:.88rem;border:1.5px solid transparent}
+.ad-badge.st-pending,.ad-badge.pay-pending{background:#fff3d6;color:#8a5a00;border-color:#e9b949}
+.ad-badge.st-approved{background:#dff5e9;color:#087443;border-color:#7fd1a8}
+.ad-badge.st-rejected{background:#fde3e3;color:#b3261e;border-color:#f2a9a9}
+.ad-badge.st-stopped{background:#e8edf0;color:#43565f;border-color:#b9c6cc}
+.ad-badge.pay-requested{background:#e3f0ff;color:#14509e;border-color:#9ec3f2}
+.ad-badge.pay-receipt_sent{background:#f3e8ff;color:#6b21a8;border-color:#cfa9f2}
+.ad-badge.pay-paid,.ad-badge.live{background:#dff5e9;color:#087443;border-color:#7fd1a8}
+.ad-meta{margin:0;color:#33545e;font-weight:700;line-height:1.8}
+.ad-meta.small{font-size:.88rem;color:#52707a}
+.ad-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:3px}
+.ad-act{min-height:54px;border-radius:15px;border:2px solid transparent;font:inherit;font-weight:900;font-size:1rem;cursor:pointer;transition:.18s;padding:10px 8px}
+.ad-act:active{transform:scale(.97)}
+.ad-act.ok{background:linear-gradient(135deg,#0a7c86,#12b5a5);color:#fff;box-shadow:0 10px 22px rgba(10,124,134,.3)}
+.ad-act.pay{background:linear-gradient(135deg,#c99a2e,#e9b949);color:#4a3500;box-shadow:0 10px 22px rgba(201,154,46,.35)}
+.ad-act.danger{background:#fff;color:#b3261e;border-color:#f2a9a9}
+.ad-act.ghost{background:#fff;color:#0a5a68;border-color:#bfe3de}
+.ad-receipt{display:flex;align-items:center;gap:12px;text-align:start;background:#fff;border:1.5px solid #cfa9f2;border-radius:15px;padding:9px 12px;font:inherit;font-weight:900;color:#6b21a8;cursor:pointer}
+.ad-receipt img{width:58px;height:58px;object-fit:cover;border-radius:11px;border:1px solid #e3d3f7}
+.ad-receipt-overlay{position:fixed;inset:0;z-index:120;background:rgba(4,32,38,.88);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px}
+.ad-receipt-overlay img{max-width:100%;max-height:78dvh;border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.subs-paused{background:linear-gradient(150deg,#fff8e6,#fff3d6);border:2px solid #e9b949;border-radius:18px;padding:16px 18px;margin-bottom:14px;color:#5c4300;line-height:1.85}
+.subs-paused b{color:#7a5800}
+.subs-paused p{margin:7px 0}
+@media(max-width:420px){.ad-actions{grid-template-columns:1fr 1fr}.ad-act{font-size:.94rem;min-height:52px}}

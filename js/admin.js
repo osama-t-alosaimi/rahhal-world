@@ -873,65 +873,165 @@ function openInvoice(i){
 
 function adsAll(){return store.get("admin:ads",[]);}
 function adStats(id){var st=store.get("adStats:"+id,{imp:0,click:0,dir:0});st.dir=st.dir||0;return st;}
+/* ---------- إعلانات: بطاقات عربية واضحة، أزرار ظاهرة بلا طيّ ---------- */
+var adFilter = "all";
+function adStatusLabel(v){return {pending:"⏳ قيد المراجعة",approved:"✓ معتمد",rejected:"✕ مرفوض",stopped:"⏸ موقوف"}[v]||"⏳ قيد المراجعة";}
+function adPayLabel(v){return {pending:"بانتظار الدفع",requested:"💳 طُلب الدفع",receipt_sent:"🧾 أُرسلت الحوالة",paid:"✅ مدفوع مؤكد",overdue:"متأخر"}[v]||"بانتظار الدفع";}
+function adSlotLabel(v){return {"home-banner":"الرئيسية","sponsored-card":"بطاقة مموّلة","country":"صفحة الدولة","offers":"العروض"}[v]||"الرئيسية";}
+function adCurrencyLabel(v){return (!v||v==="SAR"||v==="ر.س")?"ر.س":v;}
+function adCountryName(c){
+ var m=(index&&index.countries||[]).filter(function(x){return x.code===String(c||"").toLowerCase();})[0];
+ return m?(m.name||"دولة غير محددة"):"دولة غير محددة";
+}
+function adDays(ad){return +ad.days||(ad.package==="annual"?365:30);}
+function adAmount(ad){
+ if(+ad.price>0)return +ad.price;
+ var base={starter:299,featured:699,annual:4999}[ad.package]||299;
+ var baseDays=ad.package==="annual"?365:30;
+ return Math.round(base*adDays(ad)/baseDays);
+}
+function syncMyAd(ad){
+ var mine=store.get("myAdRequest",null);
+ if(mine&&mine.id===ad.id){
+  ["status","payStatus","price","currency","days","receiptImage","payRequestedAt","paidAt"].forEach(function(k){
+   if(ad[k]!==undefined)mine[k]=ad[k];});
+  store.set("myAdRequest",mine);
+ }
+}
+function adPayMessage(ad){
+ return "مرحباً "+(ad.company||"")+" 👋\nاعتُمد إعلانك «"+(ad.title||"")+"» في رحّال العالم ✓\n"+
+  "المبلغ: "+fmt(adAmount(ad))+" "+adCurrencyLabel(ad.currency)+"\n"+
+  "المدة: "+fmt(adDays(ad))+" يوم · الموضع: "+adSlotLabel(ad.slot)+" · الدولة: "+adCountryName(ad.country)+"\n"+
+  "فضلاً حوّل المبلغ إلى الحساب الذي أرسلناه لك، ثم ارفع صورة الحوالة من صفحة «أعلن معنا» في التطبيق، وسنفعّل إعلانك فور تأكيد الاستلام. شكراً لك 🌹";
+}
 function renderAds(){
  var form=$("#adForm"); if(!form)return; var ads=adsAll(); renderAdRequestStrip(); renderMessages();
  $("#badgeAds").textContent=fmt(ads.length);var ta=$("#tileAds");if(ta)ta.textContent=fmt(ads.length)+" إعلان";
  function sel(name,label,opts){return '<label>'+label+'<select name="'+name+'">'+opts.map(function(o){return '<option value="'+o[0]+'">'+o[1]+'</option>';}).join("")+'</select></label>';}
- form.innerHTML=step(1,"الشركة والمسؤول",
+ form.innerHTML='<details class="ad-manual"><summary>➕ إضافة إعلان يدوياً</summary><div class="ad-manual-body">'+
+  step(1,"الشركة والمسؤول",
   field("company","اسم الشركة *","","text",false,"required")+field("manager","اسم المسؤول")+
   field("whatsapp","جوال واتساب","","tel")+field("email","البريد","","email")+
   field("iban","الحساب البنكي/الآيبان — محلي فقط","","text",true,'dir="ltr" autocomplete="off"'))+
   step(2,"الاستهداف والموضع",
-  field("country","رمز الدولة المستهدفة",code)+field("city","المدينة")+field("category","التصنيف")+
-  sel("slot","الموضع",[["home-banner","بانر رئيسي"],["sponsored-card","بطاقة مموّلة"],["country","صفحة دولة/منطقة"],["offers","قسم العروض"]])+
+  field("country","الدولة المستهدفة",adCountryName(code))+field("city","المدينة")+field("category","التصنيف")+
+  sel("slot","الموضع",[["home-banner","الرئيسية"],["sponsored-card","بطاقة مموّلة"],["country","صفحة الدولة"],["offers","العروض"]])+
   field("starts","البداية","","date")+field("ends","النهاية","","date"))+
   step(3,"محتوى الإعلان",
   field("title","عنوان الإعلان *","","text",true,"required")+area("text","نص الإعلان","",2)+
   field("image","صورة/شعار (رابط)","","url",true)+field("cta","نص الزر","اعرف أكثر")+field("url","رابط الإعلان","","url",true))+
   step(4,"الباقة والدفع والاعتماد",
   sel("package","الباقة (أسعار تجريبية)",[["starter","الأساسية — 299 ر.س/30 يوم"],["featured","المميزة — 699 ر.س/30 يوم"],["annual","السنوية — 4999 ر.س/365 يوم"]])+
-  field("price","السعر","","number",false,'min="0" step="any"')+field("currency","العملة","SAR")+
-  sel("payStatus","حالة الدفع",[["pending","بانتظار الدفع"],["paid","مدفوع — مؤكد"]])+
-  sel("status","الاعتماد",[["pending","بانتظار اعتماد اسامه"],["approved","معتمد"],["stopped","موقوف"]])+
+  field("price","السعر","","number",false,'min="0" step="any"')+field("currency","العملة","ر.س")+
+  sel("payStatus","حالة الدفع",[["pending","بانتظار الدفع"],["requested","طُلب الدفع"],["receipt_sent","أُرسلت الحوالة"],["paid","مدفوع مؤكد"]])+
+  sel("status","الاعتماد",[["pending","قيد المراجعة"],["approved","معتمد"],["rejected","مرفوض"],["stopped","موقوف"]])+
   field("priority","الأولوية (الأعلى أولاً)","1","number")+field("freqCap","حد التكرار لكل زائر يومياً","3","number"))+
-  '<div class="row-btns"><button class="btn" type="submit">حفظ الإعلان محلياً</button></div>';
+  '<div class="row-btns"><button class="btn" type="submit">حفظ الإعلان محلياً</button></div></div></details>';
  form.onsubmit=function(e){e.preventDefault();var fd=new FormData(form);var g=function(k){return String(fd.get(k)||"").trim();};
+  var ctry=g("country"), hit=(index&&index.countries||[]).filter(function(c){
+   return c.code===ctry.toLowerCase()||c.name===ctry||String(c.nameEn||"").toLowerCase()===ctry.toLowerCase();})[0];
   var ad={id:"ad-"+Date.now(),company:g("company"),manager:g("manager"),whatsapp:g("whatsapp"),email:g("email"),iban:g("iban").replace(/\s+/g,""),
-   country:g("country").toLowerCase(),city:g("city"),category:g("category"),slot:g("slot"),starts:g("starts"),ends:g("ends"),
+   country:hit?hit.code:code,city:g("city"),category:g("category"),slot:g("slot"),starts:g("starts"),ends:g("ends"),
    title:g("title"),text:g("text"),image:g("image"),cta:g("cta"),url:g("url"),package:g("package"),price:num(fd.get("price")),
-   currency:g("currency")||"SAR",payStatus:g("payStatus"),status:g("status"),priority:num(fd.get("priority"))||1,freqCap:num(fd.get("freqCap"))||3};
+   days:g("package")==="annual"?365:30,
+   currency:(g("currency")==="ر.س"||!g("currency"))?"SAR":g("currency"),payStatus:g("payStatus"),status:g("status"),priority:num(fd.get("priority"))||1,freqCap:num(fd.get("freqCap"))||3};
   ads.unshift(ad);store.set("admin:ads",ads);
   if(ad.price)upsertInvoice("ad",{id:ad.id,name:ad.company+" — إعلان",branchUrl:ad.url,placement:"normal"},
    {ownerName:ad.manager,ownerPhone:ad.whatsapp,ownerEmail:ad.email,iban:ad.iban,annualAmount:ad.price,currency:ad.currency,payStatus:ad.payStatus,subStart:ad.starts,subEnd:ad.ends});
   renderAds();renderCommerce();toast("حُفظ الإعلان محلياً — لا يظهر إلا معتمداً ومدفوعاً وبعد تصدير ads.json ونشره.");};
  var tot=ads.reduce(function(t,ad){var st=adStats(ad.id);t.imp+=st.imp;t.click+=st.click;t.dir+=st.dir;return t;},{imp:0,click:0,dir:0});
+ function inFilter(ad){
+  if(adFilter==="review")return ad.status==="pending";
+  if(adFilter==="pay")return ad.status==="approved"&&ad.payStatus!=="paid";
+  if(adFilter==="active")return ad.status==="approved"&&ad.payStatus==="paid";
+  return true;
+ }
+ var counts={all:ads.length,
+  review:ads.filter(function(a){return a.status==="pending";}).length,
+  pay:ads.filter(function(a){return a.status==="approved"&&a.payStatus!=="paid";}).length,
+  active:ads.filter(function(a){return a.status==="approved"&&a.payStatus==="paid";}).length};
+ var filters=[["all","الكل"],["review","قيد المراجعة"],["pay","بانتظار الدفع"],["active","فعالة"]].map(function(f){
+  return '<button type="button" class="ad-filter'+(adFilter===f[0]?" selected":"")+'" data-ad-filter="'+f[0]+'">'+f[1]+' ('+fmt(counts[f[0]])+')</button>';}).join("");
+ var shown=ads.map(function(ad,i){return {ad:ad,i:i};}).filter(function(x){return inFilter(x.ad);});
  $("#adList").innerHTML='<div class="stat-grid ad-totals">'+
   statCard("i-eye",tot.imp,"مشاهدات الإعلانات","كل الحملات","hero-stat")+
   statCard("i-offer",tot.click,"نقرات الإعلانات","كل الحملات","gold hero-stat")+
   statCard("i-map",tot.dir,"توجهات","فتح رابط/واتساب/اتجاهات","hero-stat")+'</div>'+
-  ads.map(function(ad,i){var st=adStats(ad.id);var ctr=st.imp?Math.round(st.click/st.imp*1000)/10:0;
+  '<div class="ad-filters" role="tablist" aria-label="تصفية الإعلانات">'+filters+'</div>'+
+  (shown.map(function(x){var ad=x.ad,i=x.i,st=adStats(ad.id);
+  var ctr=st.imp?Math.round(st.click/st.imp*1000)/10:0;
   var live=ad.status==="approved"&&ad.payStatus==="paid";
-  return '<div class="ad-stat-card"><div class="who"><b>'+esc(ad.company)+' · '+esc(ad.title)+'</b><small>'+
-  esc(ad.country+" · "+ad.slot+" · "+(live?"حملة فعالة":ad.status+" · "+ad.payStatus)+" · "+(ad.starts||"—")+" ← "+(ad.ends||"—"))+'</small></div>'+
-  '<div class="ad-metrics"><span><b>'+fmt(st.imp)+'</b><small>مشاهدات</small></span><span><b>'+fmt(st.click)+'</b><small>نقرات</small></span>'+
-  '<span><b>'+fmt(st.dir)+'</b><small>توجهات</small></span><span><b>'+ctr+'٪</b><small>نسبة النقر</small></span></div><span class="ops">'
-  '<details class="ad-more"><summary>التفاصيل والإجراءات</summary><span class="ops"><button class="mini-btn" type="button" data-ad-approve="'+i+'">اعتماد</button>'+
-  '<button class="mini-btn" type="button" data-ad-pay="'+i+'">تأكيد الدفع</button>'+
-  '<button class="mini-btn del" type="button" data-ad-stop="'+i+'">إيقاف</button>'+
-  '<button class="mini-btn" type="button" data-ad-report="'+i+'">تقرير الشركة</button></span></details></div>';}).join("")||'<p class="muted small">لا إعلانات بعد.</p>';
- function upd(attr,fn){document.querySelectorAll("["+attr+"]").forEach(function(b){b.onclick=function(){fn(ads[+b.getAttribute(attr)]);store.set("admin:ads",ads);renderAds();};});}
- upd("data-ad-approve",function(ad){ad.status="approved";toast("اعتُمد الإعلان — يظهر بعد تأكيد الدفع والنشر.");});
- upd("data-ad-pay",function(ad){ad.payStatus="paid";toast("أُكد الدفع — صدّر ads.json وانشره ليظهر.");});
- upd("data-ad-stop",function(ad){ad.status="stopped";toast("أُوقف الإعلان.");});
+  var btns="";
+  if(ad.status==="pending"||ad.status==="rejected"||ad.status==="stopped")
+   btns+='<button class="ad-act ok" type="button" data-ad-act="approve" data-i="'+i+'">اعتماد ✓</button>';
+  if(ad.status==="pending")
+   btns+='<button class="ad-act danger" type="button" data-ad-act="reject" data-i="'+i+'">رفض ✕</button>';
+  if(ad.status==="approved"&&ad.payStatus!=="paid"&&ad.payStatus!=="receipt_sent")
+   btns+='<button class="ad-act pay" type="button" data-ad-act="request-pay" data-i="'+i+'">طلب الدفع 💳</button>';
+  if(ad.payStatus==="receipt_sent"||ad.receiptImage)
+   btns+='<button class="ad-act ok" type="button" data-ad-act="confirm-receipt" data-i="'+i+'">تأكيد استلام الحوالة ✓</button>';
+  else if(ad.status==="approved"&&ad.payStatus!=="paid")
+   btns+='<button class="ad-act ghost" type="button" data-ad-act="confirm-receipt" data-i="'+i+'">تأكيد الدفع يدوياً</button>';
+  if(ad.status==="approved")
+   btns+='<button class="ad-act danger" type="button" data-ad-act="stop" data-i="'+i+'">إيقاف ⏸</button>';
+  btns+='<button class="ad-act ghost" type="button" data-ad-report="'+i+'">تقرير الشركة</button>';
+  return '<article class="ad-card2'+(live?" live":"")+'">'+
+  '<div class="ad-card2-head"><div class="who"><b>'+esc(ad.company||"شركة")+'</b><span>'+esc(ad.title||"")+'</span></div>'+
+  (live?'<span class="ad-badge live">🟢 فعال</span>':"")+'</div>'+
+  '<div class="ad-badges"><span class="ad-badge st-'+esc(ad.status||"pending")+'">'+adStatusLabel(ad.status)+'</span>'+
+  '<span class="ad-badge pay-'+esc(ad.payStatus||"pending")+'">'+adPayLabel(ad.payStatus)+'</span></div>'+
+  '<p class="ad-meta">'+esc(adCountryName(ad.country))+(ad.city?" · "+esc(ad.city):"")+' · '+adSlotLabel(ad.slot)+
+  ' · '+fmt(adDays(ad))+' يوم · <b>'+fmt(adAmount(ad))+' '+adCurrencyLabel(ad.currency)+'</b>'+
+  (ad.whatsapp?' · واتساب <span dir="ltr">'+esc(ad.whatsapp)+'</span>':"")+
+  ((ad.starts||ad.ends)?' · '+esc(ad.starts||"—")+' ← '+esc(ad.ends||"—"):"")+'</p>'+
+  '<p class="ad-meta small">👁 '+fmt(st.imp)+' مشاهدة · 👆 '+fmt(st.click)+' نقرة · 🧭 '+fmt(st.dir)+' توجه · '+ctr+'٪ نسبة النقر</p>'+
+  (ad.receiptImage?'<button type="button" class="ad-receipt" data-ad-receipt="'+i+'" aria-label="تكبير صورة الحوالة"><img src="'+esc(ad.receiptImage)+'" alt="صورة الحوالة"><span>🧾 صورة الحوالة — اضغط للتكبير</span></button>':"")+
+  '<div class="ad-actions">'+btns+'</div></article>';}).join("")||
+  '<p class="muted small">لا إعلانات في هذا القسم بعد.</p>');
+ document.querySelectorAll("[data-ad-filter]").forEach(function(b){
+  b.onclick=function(){adFilter=b.dataset.adFilter;renderAds();};});
+ document.querySelectorAll("[data-ad-act]").forEach(function(b){
+  b.onclick=function(){
+   var ad=ads[+b.dataset.i]; if(!ad)return; var act=b.dataset.adAct;
+   if(act==="approve"){ad.status="approved";toast("اعتُمد الإعلان ✓ الخطوة التالية: اضغط «طلب الدفع 💳».");}
+   if(act==="reject"){ad.status="rejected";toast("رُفض الطلب — يظهر الرفض للمعلن مع زر طلب جديد.");}
+   if(act==="stop"){ad.status="stopped";toast("أُوقف الإعلان.");}
+   if(act==="confirm-receipt"){ad.status="approved";ad.payStatus="paid";ad.paidAt=new Date().toISOString();
+    toast("✅ أُكد استلام الحوالة — الإعلان فعال. صدّر ads.json وانشره ليظهر للجميع.");}
+   if(act==="request-pay"){
+    ad.status="approved";ad.payStatus="requested";ad.payRequestedAt=new Date().toISOString();
+    if(!ad.price)ad.price=adAmount(ad);
+    store.set("admin:ads",ads);syncMyAd(ad);
+    var msg=adPayMessage(ad), digits=String(ad.whatsapp||"").replace(/\D/g,"");
+    renderAds();
+    if(digits){window.open("https://wa.me/"+digits+"?text="+encodeURIComponent(msg),"_blank","noopener");
+     toast("💳 طُلب الدفع — فُتحت رسالة واتساب جاهزة للمعلن بالمبلغ.");}
+    else if(navigator.clipboard&&navigator.clipboard.writeText){
+     navigator.clipboard.writeText(msg).then(function(){toast("💳 طُلب الدفع — نُسخت رسالة المعلن، الصقها له في واتساب.");})
+      .catch(function(){toast("💳 طُلب الدفع — تظهر خطوة الدفع للمعلن في «أعلن معنا».");});}
+    else toast("💳 طُلب الدفع — تظهر خطوة الدفع للمعلن في «أعلن معنا».");
+    return;
+   }
+   store.set("admin:ads",ads);syncMyAd(ad);renderAds();
+  };});
+ document.querySelectorAll("[data-ad-receipt]").forEach(function(b){
+  b.onclick=function(){
+   var ad=ads[+b.dataset.adReceipt]; if(!ad||!ad.receiptImage)return;
+   var ov=document.createElement("div");ov.className="ad-receipt-overlay";
+   ov.innerHTML='<img src="'+esc(ad.receiptImage)+'" alt="صورة الحوالة مكبرة"><button type="button" class="btn">إغلاق ✕</button>';
+   ov.onclick=function(){ov.remove();};
+   document.body.appendChild(ov);
+  };});
  document.querySelectorAll("[data-ad-report]").forEach(function(b){b.onclick=function(){var ad=ads[+b.dataset.adReport];var st=adStats(ad.id);
-  var html='<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>تقرير إعلان '+esc(ad.company)+'</title><style>body{font-family:system-ui;background:#eef7f6;color:#07333c;padding:24px}.card{max-width:680px;margin:auto;background:#fff;border-radius:24px;padding:28px;box-shadow:0 18px 50px #0a5a6822}.n{font-size:42px;font-weight:900;color:#0a7c86}</style><div class="card"><small>رحّال العالم</small><h1>تقرير حملة '+esc(ad.company)+'</h1><p>'+esc(ad.title)+'</p><p>الظهور<br><span class="n">'+st.imp+'</span></p><p>النقرات<br><span class="n">'+st.click+'</span></p><p>نسبة النقر CTR: <b>'+(st.imp?Math.round(st.click/st.imp*1000)/10:0)+'٪</b></p><p>الموضع: '+esc(ad.slot)+' · الدولة: '+esc(ad.country)+'</p></div><script>setTimeout(function(){window.print()},350)<\/script>';
+  var html='<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>تقرير إعلان '+esc(ad.company)+'</title><style>body{font-family:system-ui;background:#eef7f6;color:#07333c;padding:24px}.card{max-width:680px;margin:auto;background:#fff;border-radius:24px;padding:28px;box-shadow:0 18px 50px #0a5a6822}.n{font-size:42px;font-weight:900;color:#0a7c86}</style><div class="card"><small>رحّال العالم</small><h1>تقرير حملة '+esc(ad.company)+'</h1><p>'+esc(ad.title)+'</p><p>الظهور<br><span class="n">'+st.imp+'</span></p><p>النقرات<br><span class="n">'+st.click+'</span></p><p>نسبة النقر CTR: <b>'+(st.imp?Math.round(st.click/st.imp*1000)/10:0)+'٪</b></p><p>الموضع: '+adSlotLabel(ad.slot)+' · الدولة: '+esc(adCountryName(ad.country))+'</p></div><script>setTimeout(function(){window.print()},350)<\/script>';
   var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([html],{type:"text/html"}));a.target="_blank";document.body.appendChild(a);a.click();};});
  var ex=$("#exportAdsBtn");if(ex)ex.onclick=function(){
   var pub=ads.filter(function(ad){return ad.status==="approved"&&ad.payStatus==="paid";}).map(function(ad){
-   var c=Object.assign({},ad);delete c.iban;delete c.manager;delete c.whatsapp;delete c.email;delete c.payStatus;return c;});
+   var c=Object.assign({},ad);delete c.iban;delete c.manager;delete c.whatsapp;delete c.email;delete c.payStatus;
+   delete c.receiptImage;delete c.receiptAt;delete c.payRequestedAt;delete c.paidAt;return c;});
   download("ads.json",{version:1,updatedAt:new Date().toISOString().slice(0,10),
    packages:[{id:"starter",name:"الأساسية",price:299,currency:"SAR",days:30,note:"سعر تجريبي قابل للتعديل"},{id:"featured",name:"المميزة",price:699,currency:"SAR",days:30,note:"سعر تجريبي قابل للتعديل"},{id:"annual",name:"السنوية",price:4999,currency:"SAR",days:365,note:"سعر تجريبي قابل للتعديل"}],ads:pub});
-  toast("صُدّرت الإعلانات المعتمدة المدفوعة فقط، بلا بيانات بنكية — ارفعها إلى data/ads.json.");};
+  toast("صُدّرت الإعلانات المعتمدة المدفوعة فقط، بلا بيانات بنكية أو صور حوالات — ارفعها إلى data/ads.json.");};
 }
 function renderCommerce(){
  renderAds(); var of=$("#offerForm"); if(!of)return;
@@ -1362,17 +1462,6 @@ function subsCountryName(c){
  var m=(index&&index.countries||[]).filter(function(x){return x.code===c;})[0];
  return m?(m.name||c):(c?c.toUpperCase():"غير معروفة");
 }
-function subsDemoData(){
- /* معاينة محلية فقط (?demo=1): أسماء تجريبية صريحة، ليست مشتركين حقيقيين */
- return [
-  {userId:"demo1",displayName:"مشترك تجريبي ١",email:"demo1@example.com",phone:"",country:"sa",region:"منطقة الرياض",notifConsent:true,lastSeen:"2026-12-22T08:00:00Z"},
-  {userId:"demo2",displayName:"مشترك تجريبي ٢",email:"",phone:"+966500000002",country:"sa",region:"منطقة مكة المكرمة",notifConsent:true,lastSeen:"2026-12-21T20:00:00Z"},
-  {userId:"demo3",displayName:"مشترك تجريبي ٣",email:"demo3@example.com",phone:"",country:"sa",region:"منطقة الرياض",notifConsent:false,lastSeen:"2026-12-20T12:00:00Z"},
-  {userId:"demo4",displayName:"مشترك تجريبي ٤",email:"demo4@example.com",phone:"",country:"ye",region:"إب",notifConsent:true,lastSeen:"2026-12-22T07:00:00Z"},
-  {userId:"demo5",displayName:"مشترك تجريبي ٥",email:"",phone:"+967700000005",country:"ye",region:"أمانة العاصمة",notifConsent:true,lastSeen:"2026-12-19T09:00:00Z"},
-  {userId:"demo6",displayName:"مشترك تجريبي ٦",email:"demo6@example.com",phone:"",country:"qa",region:"الدوحة",notifConsent:true,lastSeen:"2026-12-18T09:00:00Z"}
- ];
-}
 function subsFiltered(){
  var c=($("#subsCountry")||{}).value||"", r=($("#subsRegion")||{}).value||"",
      q=String(($("#subsSearch")||{}).value||"").trim().toLowerCase(),
@@ -1479,10 +1568,17 @@ function renderSubsPanel(){
  });
  renderSubsList();
 }
+
+function subsPausedHTML(){
+ return '<div class="subs-paused"><b>⏸ الحسابات لا تظهر لأن مشروع Appwrite متوقف لعدم النشاط</b>'+
+ '<p>خطوتك الوحيدة: افتح <span dir="ltr">console.appwrite.io</span> وسجّل دخولك واضغط <b>Restore</b> للمشروع <b>Rahhal World</b>، ثم أنشئ جدولي <span dir="ltr">profiles/inbox</span> والدالة الخادمية.</p>'+
+ '<p class="muted small">حتى تتم هذه الخطوة لا تُعرض هنا أي حسابات، ولا توجد بيانات وهمية.</p>'+
+ '<div class="row-btns"><a class="btn" href="https://console.appwrite.io" target="_blank" rel="noopener">فتح كونسول Appwrite ↗</a></div></div>';
+}
 function subsGateHTML(){
  var u=window.RahhalAuth&&RahhalAuth.user();
  if(!u){
-  return '<p class="muted">هذه الخانة مقفلة: سجّل دخولك ببريدك أنت فقط لفتحها.</p>'+
+  return subsPausedHTML()+'<p class="muted">هذه الخانة مقفلة: سجّل دخولك ببريدك أنت فقط لفتحها.</p>'+
    '<form class="adm-form" id="subsLoginForm">'+
    field("email","بريد المسؤول",subsOwner(),"email",true,'dir="ltr" required')+
    '<div class="row-btns"><button class="btn" type="submit">إرسال رمز الدخول</button></div></form>'+
@@ -1491,14 +1587,13 @@ function subsGateHTML(){
    '<div class="row-btns"><button class="btn" type="submit">تأكيد الدخول</button></div></form>';
  }
  if(String(u.email||"").toLowerCase()!==subsOwner()){
-  return '<p class="muted">⛔ هذا الحساب ليس حساب المسؤول، فلا تُعرض هنا أي بيانات مشتركين.</p>'+
+  return subsPausedHTML()+'<p class="muted">⛔ هذا الحساب ليس حساب المسؤول، فلا تُعرض هنا أي بيانات مشتركين.</p>'+
    '<div class="row-btns"><button class="btn secondary" type="button" id="subsLogout">تسجيل الخروج</button></div>';
  }
  if(!subsEndpoint()){
-  return '<p class="muted">دخلت بحسابك يا اسامه ✓ — بقيت خطوة تفعيل واحدة حتى تظهر الحسابات هنا فعلياً: إنشاء جدولي <span dir="ltr">profiles/inbox</span> والدالة الخادمية في Appwrite (مفتاحها داخلها هي فقط) ثم وضع رابطها في الإعدادات. حتى ذلك الحين لا تُعرض أي بيانات، ولا يُدّعى أن القائمة تعمل.</p>'+
-   '<div class="row-btns"><a class="btn secondary" href="admin.html?demo=1#sec-subscribers">معاينة شكل الخانة ببيانات تجريبية</a></div>';
+  return subsPausedHTML();
  }
- return '<p class="muted">جارٍ قراءة المشتركين من الدالة الخادمية…</p>';
+ return subsPausedHTML()+'<p class="muted">جارٍ قراءة المشتركين من الدالة الخادمية…</p>';
 }
 function wireSubsGate(){
  var lf=$("#subsLoginForm");
@@ -1520,10 +1615,9 @@ function wireSubsGate(){
 }
 function loadSubscribers(){
  var body=$("#subsBody"); if(!body)return;
- try{subsDemo=new URLSearchParams(location.search).get("demo")==="1";}catch(e){subsDemo=false;}
- if(subsDemo){subsAll=subsDemoData();renderSubsPanel();return;}
+ subsDemo=false;
  if(!window.RahhalAuth||!RahhalAuth.enabled){
-  body.innerHTML='<p class="muted">الدخول غير مهيأ في الإعدادات، فلا تُعرض أي بيانات مشتركين.</p>';return;
+  body.innerHTML=subsPausedHTML();return;
  }
  Promise.race([RahhalAuth.refreshUser().catch(function(){return null;}),
   new Promise(function(r){setTimeout(r,6000);})]).then(function(){
@@ -1537,7 +1631,7 @@ function loadSubscribers(){
   }).then(function(r){if(!r.ok)throw new Error("http-"+r.status);return r.json();})
    .then(function(d){subsAll=(d&&d.subscribers)||[];renderSubsPanel();})
    .catch(function(){
-    body.innerHTML='<p class="muted">تعذّرت قراءة المشتركين من الدالة الخادمية — لا بيانات معروضة، ولم يُدّعَ نجاح القراءة.</p>'+
+    body.innerHTML=subsPausedHTML()+'<p class="muted">تعذّرت قراءة المشتركين من الدالة الخادمية — لا بيانات معروضة، ولم يُدّعَ نجاح القراءة.</p>'+
      '<div class="row-btns"><button class="btn secondary" type="button" id="subsRetry">إعادة المحاولة</button></div>';
     $("#subsRetry").addEventListener("click",loadSubscribers);
    });
