@@ -17,7 +17,7 @@ window.RAHHAL_CONFIG = {
   /* دالة Appwrite الخادمية للمشتركين والحملات: تُفعّل بعد إنشائها في
      الكونسول ووضع مفتاح API داخل بيئتها هي فقط (لا هنا أبداً).
      فارغة = قسم المشتركين يعرض حالة «بانتظار التفعيل» بصدق. */
-  adminApi: { endpoint: "" },
+  adminApi: { endpoint: "https://rahhal-admin.fra.appwrite.run/" },
   appwrite: {
     endpoint: "https://fra.cloud.appwrite.io/v1",
     projectId: "6b1fb727003c2a798840",
@@ -29,7 +29,9 @@ window.RAHHAL_CONFIG = {
       reports: "reports",
       visits: "visits",
       profiles: "profiles",
-      inbox: "inbox"
+      inbox: "inbox",
+      adRequests: "ad_requests",
+      helpMessages: "help_messages"
     }
   }
 };
