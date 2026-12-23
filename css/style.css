@@ -726,7 +726,7 @@ html[data-theme="dark"] .pay-steps{color:#e8ddc4}
 .sig-bar{flex-direction:column;gap:10px}
 .social-icons{display:flex;align-items:center;justify-content:center;gap:18px}
 .social-icon{display:flex;flex-direction:column;align-items:center;gap:5px;text-decoration:none;font-size:11px;font-weight:800;color:var(--teal-dark)}
-.social-icon svg{width:26px;height:26px;padding:10px;border-radius:50%;color:#fff;box-shadow:0 6px 16px rgba(0,0,0,.22);transition:transform .15s ease}
+.social-icon svg{width:34px;height:34px;padding:8px;border-radius:50%;color:#fff;box-shadow:0 6px 16px rgba(0,0,0,.22);transition:transform .15s ease}
 .social-icon:active svg{transform:scale(.92)}
 .social-linkedin svg{background:#0a66c2}
 .social-mail svg{background:linear-gradient(145deg,#0e7c86,#14a3a3)}
